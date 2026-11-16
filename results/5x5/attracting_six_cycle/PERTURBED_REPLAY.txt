@@ -1,0 +1,12 @@
+  after 50 periods: max|log X(k+6)-log X(k)| = 2.03e-17
+  after 100 periods: max|log X(k+6)-log X(k)| = 2.88e-30
+  after 150 periods: max|log X(k+6)-log X(k)| = 4.08e-43
+  after 200 periods: max|log X(k+6)-log X(k)| = 5.78e-56
+  after 250 periods: max|log X(k+6)-log X(k)| = 8.19e-69
+  eps=0.0001 seed=1: final min phase separation 49.857 nats, max L1 row error 1.41
+  after 50 periods: max|log X(k+6)-log X(k)| = 6.48e-16
+  after 100 periods: max|log X(k+6)-log X(k)| = 3.03e-29
+  after 150 periods: max|log X(k+6)-log X(k)| = 1.42e-42
+  after 200 periods: max|log X(k+6)-log X(k)| = 6.62e-56
+  after 250 periods: max|log X(k+6)-log X(k)| = 3.1e-69
+  eps=0.01 seed=1: final min phase separation 49.875 nats, max L1 row error 1.42

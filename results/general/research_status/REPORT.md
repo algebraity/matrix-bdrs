@@ -6,28 +6,92 @@ agent-specific ledgers reconstruct the chronology. This page is a current
 navigation aid; individual result reports contain exact parameter, solver,
 arithmetic, timing and verification metadata. No claim of literature priority.
 
-## Current investigation, 2026-11-16 18:08 UTC
+## Current investigation, 2026-11-16 19:10 UTC
 
-Every positive m×2 matrix converges, while arbitrary positive2×n and3×3 remain open. The [requested-extension report](../../2xn/two_column_extension_request/REPORT.md) explains why transposition does not directly transfer the scalar energy proof. The exact Bernoulli/original-start identities and quadratic transposition-error bound are formal; actual global velocity decay is still missing.
+Following the user's **18:18 UTC** direction, this team focuses on
+**2×n, 3×3, 3×n and m×3**, pursuing convergence proofs or
+counterexamples within those families. Claude owns other smaller-shape
+counterexample reductions and reports examples down to 5×4. The proposed
+6×5 continuation was cancelled before production launch. This status
+page distinguishes this team's completed Lean theorems from externally
+maintained interval examples.
 
-The [strict Hermite physical-witness criterion](../../2xn/strict_hermite_stieltjes_realization/REPORT.md) now has a complete independently rebuilt21-module Lean proof: explicit strict feasible data construct a positive finite-column periodic counterexample with a valid original input/start. No feasible word is known. The complete bounded-pole criterion including singular measures remains analytic. The fully peer-reviewed analytic [amplitude gap](../../2xn/six_cycle_amplitude_gap/REPORT.md) forces max/min state>5/3 for every nonconstant two-row six-cycle; its combined Lean binding remains pending. The [2,000 fixed-word exclusions](../../2xn/coefficient_cycle_exclusions/ADMISSIBLE_REPORT.md) are exact finite exclusions, not all-period convergence.
+Every positive **m×2** matrix converges. Universal positive **2×n**,
+**3×3**, **3×n** and **m×3** convergence remains open. The
+[extension report](../../2xn/two_column_extension_request/REPORT.md)
+explains why the direct transpose changes the scalar history dependence.
 
-An [installed-version/source audit](../z3_timeout_resume_audit/REPORT.md) found that the old15-minute checks restarted internal NLSAT search. Those UNKNOWN checks are separate attempts, not cumulative progress. The [corrected campaign](../uninterrupted_smt_campaign/REPORT.md) launched36 actual workers at16:32:16UTC, including all twenty requested3×3 shards, using one remaining-four-hour-budget check per fresh process. All36 were solving at2026-11-16T17:54:32.836673+00:00; 29 continue their initial check, while seven jobs have retried memory failures in fresh processes. Initial formulas, backend choices and seeds were preserved; retries retain the original period/seed/box palette. There is no certified two-row/3×3 periodic witness or proof-checked general UNSAT answer. Existing mathematical certificates are unaffected.
+The new [universal two-row period-six exclusion](../../2xn/no_period_six/REPORT.md)
+has a complete independently rebuilt **28-module, 39-file Lean proof**.
+The root empty-cache run passed **18:56:23 UTC**, and Agent3's separate
+empty-cache run passed **18:56:04 UTC**. Every nonconstant positive
+physical scalar six-word, projective six-profile and actual matrix tail
+of period six is excluded, for arbitrary positive row and column masses
+and repeated phases. The temporal proof changes to the genuinely
+different physical row-dual model where needed; it assumes no single-map
+reciprocal symmetry or auxiliary periodicity. Earlier period-two through
+period-five exclusions leave periods seven and above and aperiodic
+failure open. No solver UNSAT verdict follows automatically.
 
-New fully reviewed analytic restrictions include an [all-fixed-period amplitude theorem](../../2xn/relative_curvature_amplitude_gap/REPORT.md): D²exp(3D)>=256/(81p²), D²>=32/(81p²), and max/min>1+5/(8p). Its real operator proof retains the physical damping factor; the sharper six-period bound remains separate. Five new [lag-root product cuts](../../2xn/lag_root_product_constraints/REPORT.md) apply to every ordered six-word and all row ratios. Their combined Lean bindings remain pending; no running input has been changed.
+A separate complete, independently rebuilt [global two-row convergence theorem](../../2xn/quadratic_crossratio_convergence/REPORT.md)
+covers every positive matrix with largest cross-ratio **at most 676/25
+= 27.04**, arbitrary positive equal-total marginals and every positive
+original start. A fixed quadratic form contracts the actual scalar
+log-history pair globally by the energy factor 99/100. All three full
+analytic reviews, two independent exact algebra implementations and
+physical derivative controls pass. Two independent full 24-module
+empty-cache Lean rebuilds passed **19:07:52** and **19:07:57 UTC**,
+matching all 31 frozen files and ten final theorem reports. This is
+an actual all-start convergence theorem on its stated contrast class;
+unrestricted 2×n remains open.
 
-A new [reciprocal-symmetric no-six theorem](../../2xn/reciprocal_symmetric_no_six/REPORT.md) now has a complete independently rebuilt 24-module Lean proof, passed **17:58:50 UTC**. It excludes every nonconstant period-six word and actual projective six-cycle for balanced rows and a finite positive column measure invariant under reciprocal ratios, including repeated phases and the constant-ratio case. It excluded the staged symmetric2×3 period-six family before solver launch. It does not prove convergence, all-period exclusion or a result for arbitrary balanced-row data.
+Claude's [eventually one-sided convergence lemma](../../2xn/one_sided_orbit_convergence/REPORT.md)
+is fully formal for the same original input/start, with positive limit
+factors and both prescribed marginals. The new
+[actual output comparison](../../2xn/threshold_jump_energy/OUTPUT_REPORT.md)
+also has a complete 23-module formal closure: Agent3's full cold replay
+passed **18:20:05 UTC**; root's explicit union of 21 independently verified
+dependencies and two fresh leaves passed **18:21:23 UTC**. It proves that
+vanishing actual scalar velocity implies vanishing actual output forcing.
+Unconditional velocity decay remains unproved. Complete analytic energy,
+conditional-information, paid-turn and opposite-transition inequalities
+now isolate the persistent-crossing branch-work gap. None alone closes it.
 
-Claude's [eventually one-sided two-row convergence lemma](../../2xn/one_sided_orbit_convergence/REPORT.md) now has a complete independently rebuilt fourteen-module Lean proof, passed **18:06:33 UTC**. It proves convergence of the SAME original input/start to positive scaling factors with both prescribed marginals; any nonconvergent orbit must visit both strict scalar sides arbitrarily late. The quantitative excursion horizon remains analytic. The [forced inverse-sigma energy](../../2xn/threshold_jump_energy/REPORT.md) proves convergence under square-summable forcing and a positive recurrent-jump threshold for any failure. The planar hole obstruction and weak existential periodic-index alternative retain their exact restricted scopes. Full new energy/topology Lean bindings and control of recurrent crossing remain open; no universal two-row theorem or new production cut is asserted.
+For three rows or columns, the [actual row-pair derivative](../two_reversible_row_metrics/REPORT.md)
+contains two positive reversible stochastic factors with different
+reversible metrics. Its intrinsic rank-three pair state has dimension
+four. The finite-difference and common-metric assumptions needed to
+transfer a planar proof are not automatic; no global three-row theorem
+is asserted. Three-column low-degree scalar-defect structure and explicit
+local-basin/finite-cover routes are also being investigated.
 
-The smallest certified failing shape currently obtained is **7×5**, with a complete independently rebuilt Lean proof. The new [weighted-column seven-row example](../../7x5/compact_state_six_cycle/REPORT.md) passed its 31-module empty-cache rebuild at **17:52:05 UTC**, with all 41 frozen files matching. It has a positive actual matrix/start, fixed rational probability marginals, six distinct actual phases, least tail period six and nonconvergence. Rank five and seven nonproportional rows have separate exact/analytic checks. The [README update receipt](../../7x5/compact_state_six_cycle/README_UPDATE_CHECK.json) verifies that only the requested example and its shape-map cell changed. Six columns and row divisibility by six are unnecessary for failure; arbitrary three- and four-column behavior remains open.
+At **19:09 UTC**, all **37** existing solver searches remained live:
+36 in the [corrected uninterrupted campaign](../uninterrupted_smt_campaign/REPORT.md),
+including the user's twenty additional 3×3 shards, and one audited
+reciprocal-balanced two-row anti-period-eight query. Their source files
+and inputs remain frozen. Each fresh worker performs one check using the
+remaining four-hour campaign budget; retries follow terminal memory
+failures only. The earlier short-timeout UNKNOWN attempts were separate
+searches, as the [installed-version audit](../z3_timeout_resume_audit/REPORT.md)
+showed. No certified two-row/3×3 witness or proof-checked general UNSAT
+has been reported.
 
-At **17:53 UTC**, the existing 36-worker campaign and the separately audited one-worker reciprocal-symmetric 2×3 anti-period-eight search were all running, giving 37 live searches. No physical two-row/3×3 SAT or checked general UNSAT had been reported. Running source files and queries remain frozen.
+This team's complete small failing point theorem remains the weighted
+[7×5 example](../../7x5/compact_state_six_cycle/REPORT.md), independently
+rebuilt at **17:52:05 UTC**. The
+[17:53 README receipt](../../7x5/compact_state_six_cycle/README_UPDATE_CHECK.json)
+records exactly our requested example and shape-map edit at that time.
+The shared README was subsequently updated externally with the 5×4
+interval example at **18:40 UTC**; those edits are preserved. This team
+has made no further README change. A new convergence entry remains
+reserved for the user's requested full universal 2×n proof.
 
 ## Fully formal results, independently rebuilt in this continuation
 
 | Result | Scope | Evidence |
 | --- | --- | --- |
+| Two-row global contrast convergence | Every positive2×n matrix with largest cross-ratio<=676/25, arbitrary positive equal-total marginals and every positive start; positive limiting factors/both marginals, scalar log-energy factor(99/100)^n | [Complete24-module theorem and two independent cold rebuilds](../../2xn/quadratic_crossratio_convergence/REPORT.md) |
+| Universal two-row period-six exclusion | Every positive finite-column two-row physical model; any nonconstant scalar/projective six-profile or original six-periodic matrix tail, including time zero, is excluded | [Complete28-module Lean proof and two independent cold rebuilds](../../2xn/no_period_six/REPORT.md) |
 | Two-column convergence | Every positive m×2 matrix; all positive equal-total marginals and initializations | [Complete Lean theorem](../../../lean/mx2/implicit_energy_extension/VERIFICATION.md) |
 | At most two proportional column classes | Arbitrary positive sizes, equal-total marginals and starts; includes the one-column/rank-one case | [Complete Lean theorem](../../../lean/mxn/two_column_directions/VERIFICATION.md) |
 | Marginal-weighted row-overlap convergence | All shapes with positive row-pair spread bounds B and sum_i r_i/(sum_l r_l B_li)>2/3; arbitrary positive c and starts | [Complete Lean theorem](../../../lean/general/marginal_overlap_convergence/VERIFICATION.md) |
@@ -60,7 +124,7 @@ At **17:53 UTC**, the existing 36-worker campaign and the separately audited one
 | Arbitrary phase-image rank factorization | Arbitrary positive phase data and independent gauges; reciprocal phase rank is at most kernel rank and row count, with oversized minors zero; no permutation or covariance assumption | [Complete general theorem and fresh independent rebuild](../../mxn/periodic_gradient_rank/ROOT_REBUILD.json) |
 | Primitive sixth-harmonic necessity | Half-turn-invariant positive column masses, arbitrary positive rows and independent opposite-phase gauges; a full six-rotation profile has E²+F²>0 | [Complete Lean baseline and fresh independent rebuild](../../6columns/rotating_gradient_rank/ROOT_PRIMITIVE_REBUILD.json) |
 | Opposite-order necessity | Under half-turn-invariant positive column masses and independent opposite-phase gauges, non-halfturn profiles require both strict signs among (q3−q0,q1−q4,q5−q2); includes the zero-pairing boundary and quantitative primitive bound | [Full actual-phase proof](../../../proofs/6columns/rotating_gradient_rank/ORDER_VERIFICATION.md), [independent fresh rebuild](../../6columns/rotating_gradient_rank/ROOT_ORDER_REBUILD.json) |
-| No two-row projective four- or five-cycles | Every positive 2×n matrix, every finite n, positive marginals and arbitrary phase scalars; any periodic failure has minimal period at least six | [Period 4](../../../proofs/2xn/no_period_four/VERIFICATION.md), [period 5](../../../proofs/2xn/no_period_five/VERIFICATION.md) |
+| No two-row projective four- or five-cycles | Earlier exclusions for every positive2×n model; the new universal period-six theorem above strengthens the combined minimal-period bound to seven | [Period 4](../../../proofs/2xn/no_period_four/VERIFICATION.md), [period 5](../../../proofs/2xn/no_period_five/VERIFICATION.md) |
 | Actual two-row scalar recurrence | Arbitrary positive two-row kernels, actual initializations and projective cycles; exact polynomial column equations and generic coefficient separator | [Formal reduction audit](../../2xn/row_ratio_reduction/LEAN_AUDIT.md) |
 | Scalar-cycle realization | Any nonconstant positive periodic solution of the actual two-row scalar recurrence would produce a positive equal-total, valid-start original matrix failure; no such solution is asserted | [Full formal converse](../../../proofs/2xn/scalar_cycle_realization/VERIFICATION.md) |
 | General positive-state cycle realization | Arbitrary positive finite shape and normalized current-first pair-map periodic root; explicit valid original M/start, all updates, actual tail-period equivalence and distinct-phase/least-period transfer; concrete root existence is separate | [Complete generic Lean theorem](../../../proofs/general/projective_cycle_realization/VERIFICATION.md), [fresh independent rebuild](../projective_cycle_realization/ROOT_REBUILD.json) |
@@ -319,16 +383,26 @@ At **17:53 UTC**, the existing 36-worker campaign and the separately audited one
 
 ## Open work
 
+The user's **19:09 UTC** question challenges a period-by-period research
+strategy. No maximum possible period has been proved. Excluding finitely
+many periods is not a convergence proof; even excluding all periodic
+orbits would require an additional argument against aperiodic failure.
+The priority is a direct global energy, complete-excursion or trapping
+argument. Existing exclusions remain useful structural and solver
+restrictions, with no new higher-period exclusion series planned.
+
 [Current two-row extension request](../../2xn/two_column_extension_request/REPORT.md): the exact scalar-proof obstruction and new Bernoulli-momentum proof work are documented separately. No universal two-row theorem is claimed.
 
 Universal all-start convergence remains open for general 2×n, 3×3 and m×3
 matrices. General period-four exclusion for three columns is also open.
-Four-column failure remains open. Five-column failure now has the
-complete independently rebuilt compact-model Lean theorem above; the
+Claude's separate four-column interval examples are externally maintained;
+this team is now assigned the two-row and three-row/column frontier.
+Five-column failure has the complete independently rebuilt compact-model
+Lean theorem above; the
 different original uniform/weighted packets retain separate interval
 and analytic bindings. The current row upper bound for six
 columns is seven by a complete independently rebuilt Lean theorem;
-eight rows suffice at five columns by a separate complete Lean theorem.
+seven rows suffice at five columns by the complete Lean theorem above.
 There is no matching lower bound.
 Attracting failure and
 almost-every-start convergence remain unresolved.

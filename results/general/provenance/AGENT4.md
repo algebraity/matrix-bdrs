@@ -3097,3 +3097,86 @@ onlynew--outputplumbing. FreshPASS18:33:57–58. Originals.f0d9d2d4and
 receiptpreservedin.workandbyte-archivedresults. FullAGENT4_ANALYTIC_AUDIT,
 SOURCE_CHECK,ARCHIVE_PROVENANCEsaved; rootinformed. Allhigherperiods
 andaperiodic/global2rowconvergence remainOPEN; nolivequerymutation.
+
+## 2026-11-16 18:57 UTC — full formal no-six gate and stronger contrast theorem
+
+Final universalno6 formalmanifest3112a300 28importedLean/39frozenfiles,
+9new1046lines/eighttops receivedcompleteA4semantic/hashPASS18:54:55.
+All19inheritedsources matcholdfreezes; extraoldSixTemporalOrderonlya
+generatorreference. Newdualtemporalreplayreproducedbyteexactinmemory,
+no sourcewrite/compile. Physicalfixedpointnormalizationkeepsrho,c;
+constantkcase, freeprojectivegauges/repeats, actualscalarcurveandfinal
+ANY-time/time0originaltailcorollaryallcorrect. Noperiodicauxiliaryor
+unprovedhscalarpremise. AGENT4_LEAN_AUDIT/FROZEN_CHECKsaved; root/A3own
+independentcold28builds. Higherperiods/globalconvergence remainOPEN.
+
+Rootnewquadratic_crossratio_convergence proofd23dcb2d(all8sections),
+completecheckersource8e472668 andformalroute09fb353f fullyreadA4PASS.
+This givesGLOBALALLSTART2rowconvergenceatGamma<=676/25(including27),
+notallpositive2xn. Ownrational-squareTV/logisticboundsandproduct-corner
+interpolationfedtheproof. Actualalphabeta rectangle23/25,23/50 has
+commonQ(5,-1;−1,2)factor99/100. Independent5663checker14universal
+identities/fourrationalSPDcornersPASS18:51:54, no physicalsamples.
+ActualknownfixedpointenergyandSAMEoriginalbridgecorrect,zero-variance
+cases included. SpecializedLeanchainPENDING; noREADMEentryedited.
+
+AtA2requestnewconditional_kappa_signfull5sectionproofeec74d48 written
+beforecalibration, A2fullanalyticPASS. Exactgrouping+pair-squareidentity
+giveslagresidualdegree<=d−2afterforced(x−y)^2. For3classesresidualaffine
+andnonzero, normalizedaffineaverageSTRICTincreasing viaexplicitpositive
+covariance; extra signcrossingonlynegative→positive. Currentfrozenonly,
+no signedwork/globalclaim. Fourfilemanifest7dd189c2/checker4d2d38f1:
+pureFractioncalibration18:53:00PASS7knownsupports/28currents/224grouping/
+112rawpair/28Rprime/12covariance/36increasing/5zerocontrols, all3signcases.
+Fullcheckerpeerauditrequested; no new search,quad,compilerorworker.
+
+Rootnewclosed-coneopposed-transition2b4cc4be all4sectionsA4analyticPASS
+18:40:40: productequalitiespermitted,C0/C4NN/middle3strictpositive,
+correctoppositeincoming/outgoinglogspeedtradeoff. Allbranchscopeguards
+retained, nopointwiseownspeed/globalenergyclaim. Full peerrecordsaved.
+
+## 2026-11-16 19:14 UTC — all-support determinant structure and the global work target
+
+Gamma-class fullformalmanifestcae40bdc closedA4gate19:06:08: all7new
+bodies644lines,31hashes24modules17unchangedinheritedsources10tops.
+SavedAGENT4_LEAN_AUDIT/FROZEN_CHECK; noowncompiler. SameoriginalALL
+positive-startbalancedlimitatcrossratio<=676/25(incl27), actualscalar
+log-energy(99/100)^n; unrestricted2rowconvergencestillOPEN. Root/A3own
+cold24replays. Rootno6whole28coldPASS18:56:23, reportpromotedwithout
+READMEchange. Human/rootnowexplicitlyprioritizeGLOBALdecay: excluding
+fixedperiodsdoesnotproveconvergence,noprovedmaximumperiodexists.
+
+Wrotecompleteall-class7sectionff2edc30 conditional-signcompanion:
+positive2x2Hankelpencilandderivednegative-squareeigenvalueformula give
+STRICTreducedlagmonotonicityforANYfinite>=3physicalratio-supports.
+Same-kernelZ=R²-D1/D0; atmostonepositivesimplereducedrootandexact
+rationalendpointclassification. Fullroot/A2/A3analyticPASS.
+
+New5sectiondirectDETERMINANT_DERIVATIVEb3e8ef06 replacesneeded
+spectralmonotonicitywiththreeexplicitminoridentities. Forintegerp>=1,
+w=a/(1+kt)^p, exactL'=-p*Hankel3(n)*sum[a k/(1+kt)^(p-1)]/D0².
+Gramtriplesmakesstrictnessandone/twosupportguardscomplete. Actualp1
+lag/p2currentderivativesboundtoSAMEphysicalkappas. All3peerfullPASS.
+Rootindependentlyauthored82b7461fcheckerPASS19:06:25–26, nineuniversal
+symbolicidentitiesplusrawFractionderivatives/conditionals; wholecode
+Agent4sourceauditPASS, recordAGENT4_ROOT_CHECKER_AUDIT, noownreplay.
+
+Current-zero-curveuniversaldirectionisFALSEacrossmodels. Complete
+a52c1b91cautionand95952d41dual-number/independentaffinerootchecker:
+balancedreducedzero(1,1)has h'=-22/125 fork=(1/9,2/3,4),c=(2,7,5),
+versush'=46/27 fork=(1/2,1,2),c=(1,1,1). Bothactualpositiveprobability
+models,rho1,nosigned/zero-masslimit. ExactPASS19:08:26; nofailureof
+individual-kernelmonotonicityoractualconvergenceclaimed. Peerreviews
+requested. EXTENDED_SOURCE_MANIFEST538f5d2c freezes10filesseparately;
+initialfour-filemanifest7dd189c2anditsbodiesremainunchanged.
+
+NewcompleteLAG_TRANSPORT_WORK.md connectsstructuretoGLOBALworkbefore
+calibration/use: delta=C Zdiag−B, withpositiveLogDivDiffprefactorC and
+B=C integral_y^x Zy(x,r)dr. Bhasincomingvelocitysign,hencefavorable
+workonsame-directionbranches; TOTALphysicalturncompensationretained
+separately. FiniteblockEq9isolatesdiagonalsourceC Zdiag*vnextagainst
+explicitHankeldamping+kinetic+turnlosses. Eq10clearlystatesUNPROVED
+uniformallblockbudgetwhichwouldyieldfinitevelocitysquaresandSAME
+originalconvergence,aperiodicincluded. Noactualbudget/globalclaim,
+periodcutornewprocess. Rootownspossiblekernel-specificcorrection,
+A2fullreturnargument; fullnew5sectionpeerreviewsrequested.

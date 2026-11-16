@@ -16,10 +16,9 @@ binding, and below the level of the 7×6, 7×5 and 8×5 theorems.
 are at most 1e-15. At every phase the row sums are already within 4.1e-16 (in L1) of r, and
 two phases differ by at most 2.04e-16 in any entry (140-digit replay, total mass one). The
 iterates therefore fail to converge only at that absolute scale, although individual small
-entries change by factors of up to 10^263 between phases. A cycle with errors of order one is
-certified at
-6×4 and 6×5 (see the [session record](../../general/provenance/CLAUDE_SHRINK_20261116.md));
-none is known at 5×4.
+entries change by factors of up to 10^263 between phases. A different 5×4 cycle with
+row error 0.80, at much higher contrast, is certified in the
+[macroscopic 5×4 report](../macroscopic_six_cycle/REPORT.md).
 
 ## Search record
 
@@ -133,9 +132,9 @@ steps, from the search agent's timestamped notes (`.work/claude-shrink-20261116/
 * Not claimed: a Lean theorem for this matrix; an oscillation of visible size; stability or an
   open set of failing inputs; uniform or prescribed marginals; that 5×4 is the smallest
   failing shape.
-* A neighbouring 5×4 cycle on the same family is numerically attracting (perturbed 80-digit
-  runs return to it). That observation is not certified and is recorded only in the session
-  record.
+* The cycle of this report is a saddle (numerical leading multiplier 1.001). A neighbouring
+  5×4 cycle on the same family is attracting, with an interval-certified multiplier bound; see
+  the [attracting 5×4 report](../attracting_six_cycle/REPORT.md).
 * Splitting rows or columns of this example into proportional copies gives a period-six
   failure at every m×n with m ≥ 5 and n ≥ 4, by the argument of the
   [splitting lifts](../../mxn/positive_column_splitting/REPORT.md). The Lean proofs of those

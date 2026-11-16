@@ -62,7 +62,7 @@ The [8×5 example](results/8x5/compact_state_six_cycle/REPORT.md) has uniform co
 
 ### Four columns, five rows
 
-The [5×4 example](results/5x4/continuation_six_cycle/REPORT.md) has column marginals c ≈ (2.04e-16, 1.41e-35, 9.60e-59, 1.00), rank four and five pairwise nonproportional rows. It has no Lean theorem yet: its period-six root and six distinct phases are certified by 330-digit interval arithmetic, and its exact data are in the [state certificate](results/5x4/continuation_six_cycle/interval_certificate.json). The start is v ≈ (1.00, 9.05e29, 5.26e120, 1). Its oscillation is tiny in absolute terms, with every phase within 4.1e-16 of the target row sums; certified cycles with errors of order one exist at 6×4 and 6×5.
+The [5×4 example](results/5x4/continuation_six_cycle/REPORT.md) has column marginals c ≈ (2.04e-16, 1.41e-35, 9.60e-59, 1.00), rank four and five pairwise nonproportional rows. It has no Lean theorem yet: its period-six root and six distinct phases are certified by 330-digit interval arithmetic, and its exact data are in the [state certificate](results/5x4/continuation_six_cycle/interval_certificate.json). The start is v ≈ (1.00, 9.05e29, 5.26e120, 1). Its oscillation is tiny in absolute terms, with every phase within 4.1e-16 of the target row sums. A [second 5×4 example](results/5x4/macroscopic_six_cycle/REPORT.md) has row-sum errors of 0.80 at the cost of much higher contrast, and it and a [5×5 example](results/5x5/attracting_six_cycle/REPORT.md) of moderate contrast have interval-certified attracting cycles, so BDRS fails on an open set of inputs and starts around each.
 
 | Row | Column 1 | Column 2 | Column 3 | Column 4 | r |
 | :-: | --: | --: | --: | --: | --: |

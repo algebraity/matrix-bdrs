@@ -1,0 +1,38 @@
+{
+  "status": "PASS independent universal Hankel derivative identities and raw physical controls",
+  "author": "root",
+  "started_utc": "2026-11-16T19:06:25.905890+00:00",
+  "stopped_utc": "2026-11-16T19:06:26.185811+00:00",
+  "universal_symbolic_identities": [
+    "first minor identity",
+    "second minor identity",
+    "third minor identity",
+    "D0 moment substitution",
+    "D1 moment substitution",
+    "D0 actual product derivative",
+    "D1 actual product derivative",
+    "universal quotient numerator",
+    "four-support Gram triple expansion"
+  ],
+  "counts": {
+    "general_weight_derivatives": 54,
+    "zero_minors_guard": 18,
+    "gram_triple_expansions": 72,
+    "raw_physical_defect_identities": 32,
+    "physical_lag_derivatives": 24,
+    "physical_current_derivatives": 24,
+    "physical_R_derivatives": 24,
+    "endpoint_order_controls": 24
+  },
+  "source_hashes": {
+    "code/2xn/conditional_kappa_sign/independent_root_moment_check.py": "82b7461fa6ed77819d1666486e393c8e7852b3ab17a25226e40975e2f9d1f133",
+    "proofs/2xn/conditional_kappa_sign/PROOF.md": "eec74d48613d669ad5f3399319148dc2978d04b8730e315d1067850c8bf7a966",
+    "proofs/2xn/conditional_kappa_sign/ALL_CLASS_MONOTONICITY.md": "ff2edc3099ba1789152d9d2630e35079b6ed1a2781219efa8aac29fdb5f0b1c0",
+    "proofs/2xn/conditional_kappa_sign/DETERMINANT_DERIVATIVE.md": "b3e8ef06ca4e9c406d5a6b2ddb1517287ad5a58ba66f9291dffead9837885161"
+  },
+  "sympy_version": "1.14.0",
+  "arithmetic": "Exact abstract symbolic polynomial expansion and unbounded Fraction finite probabilities; no logs, roots, eigenvalue approximations or floating point",
+  "solver_calls": 0,
+  "compiler_calls": 0,
+  "scope": "Universal identities support the full analytic proof; finite controls do not establish universal inequalities alone. Fixed-current lag-sign ordering only; no sign of current derivative, inter-current work, higher-period exclusion or global convergence."
+}

@@ -1,0 +1,17 @@
+{
+  "author": "agent4",
+  "utc": "2026-11-16T19:22:46.127780+00:00",
+  "status": "PASS complete analytic/source audit",
+  "source_hashes": {
+    "code/2xn/output_energy_image_descent/check_obstruction.py": "b7f1ca0c2aa822e426e19cb8b5e9ab983fd193cc67f6a13d887c158bd48c2488",
+    "proofs/2xn/output_energy_image_descent/OBSTRUCTION.md": "85e7829fe883b0cc98bd71a2e3254c9eab276e73c27e5ca87f5ea9d02e3bd448",
+    "proofs/2xn/output_energy_image_descent/REDUCTION.md": "4a1d48bb54f565e927e2cd1b5ebc4f22a21d9e8d505133543972867b6a6d4d7f"
+  },
+  "author_certificate_sha256": "a856ca240af919101cb1ec2f37c74fa104556006439ba729d76b19d57bf97090",
+  "audit_sha256": "3e58479f60fb41d7639699ae222df64d53b684ab502476249bec58dd3299bc38",
+  "scope": "Complete six-section/checker source read and pinned author receipt. No duplicate replay; author/A2 own independent exact calibration. D1 candidate-energy obstruction only, no nonconvergence.",
+  "compiler_calls": 0,
+  "solver_calls": 0,
+  "replay_calls": 0,
+  "worker_launches": 0
+}

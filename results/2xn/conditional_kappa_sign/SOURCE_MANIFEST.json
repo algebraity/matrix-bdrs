@@ -1,0 +1,10 @@
+{
+  "recorded_utc": "2026-11-16T18:55:56.903066+00:00",
+  "scope": "Exact same-model conditional kappa sign polynomial and three-class monotonic normalized affine residual; no global/energy/solver claim.",
+  "files": {
+    "proofs/2xn/conditional_kappa_sign/PROOF.md": "eec74d48613d669ad5f3399319148dc2978d04b8730e315d1067850c8bf7a966",
+    "code/2xn/conditional_kappa_sign/check.py": "4d2d38f1d7961b530fb578fb36018ead8a3879448be3fd03eff046b37037b923",
+    "results/2xn/conditional_kappa_sign/exact_check.json": "05f07c14f8cf593c1300a94aced4de846d9522a8202f2ca09dcd9e9baac89002",
+    "results/2xn/conditional_kappa_sign/REPORT.md": "ffc3727681e64dceb4c9c80c591154660736dc9eea264a53aafad049df5ddfb2"
+  }
+}

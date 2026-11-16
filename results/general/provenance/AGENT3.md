@@ -5586,3 +5586,113 @@
 - 2026-11-16 18:41:13 UTC: Started Lean module: -R lean/2xn/no_period_six -o .work/lean/PhysicalSixData.olean lean/2xn/no_period_six/PhysicalSixData.lean
 
 - 2026-11-16 18:41:18 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 18:42:51 UTC: Started Lean module: -R lean/2xn/no_period_six -o .work/lean/NoSixScalar.olean lean/2xn/no_period_six/NoSixScalar.lean
+
+- 2026-11-16 18:42:57 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 18:43:50 UTC: Started Lean module: -R lean/2xn/no_period_six -o .work/lean/NoSixScalar.olean lean/2xn/no_period_six/NoSixScalar.lean
+
+- 2026-11-16 18:43:55 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 18:45:23 UTC: Started Lean module: -R lean/2xn/no_period_six -o .work/lean/ProjectiveNoSix.olean lean/2xn/no_period_six/ProjectiveNoSix.lean
+
+- 2026-11-16 18:45:28 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 18:46:34 UTC: Started Lean module: -R lean/2xn/no_period_six -o .work/lean/OriginalSixCurve.olean lean/2xn/no_period_six/OriginalSixCurve.lean
+
+- 2026-11-16 18:46:41 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 18:48:51 UTC: Started Lean module: -R lean/2xn/no_period_six -o .work/lean/OriginalNoSix.olean lean/2xn/no_period_six/OriginalNoSix.lean
+
+- 2026-11-16 18:51:29 UTC: Started Lean module: -R lean/2xn/no_period_six -o .work/lean/OriginalNoSix.olean lean/2xn/no_period_six/OriginalNoSix.lean
+
+- 2026-11-16 18:51:35 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 18:51:56 UTC: Started Lean module: -R lean/2xn/no_period_six -o .work/lean/OriginalNoSix.olean lean/2xn/no_period_six/OriginalNoSix.lean
+
+- 2026-11-16 18:52:02 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 18:57:31 UTC: Started Lean module: -R lean/2xn/quadratic_crossratio_convergence -o .work/lean/LogisticTilt.olean lean/2xn/quadratic_crossratio_convergence/LogisticTilt.lean
+
+- 2026-11-16 18:57:40 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 18:58:59 UTC: Started Lean module: -R lean/2xn/quadratic_crossratio_convergence -o .work/lean/PhysicalWeights.olean lean/2xn/quadratic_crossratio_convergence/PhysicalWeights.lean
+
+- 2026-11-16 18:59:07 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 18:59:43 UTC: Started Lean module: -R lean/2xn/quadratic_crossratio_convergence -o .work/lean/PhysicalRectangle.olean lean/2xn/quadratic_crossratio_convergence/PhysicalRectangle.lean
+
+- 2026-11-16 18:59:50 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 19:00:06 UTC: Started Lean module: -R lean/2xn/quadratic_crossratio_convergence -o .work/lean/PhysicalRectangle.olean lean/2xn/quadratic_crossratio_convergence/PhysicalRectangle.lean
+
+- 2026-11-16 19:00:14 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 19:01:23 UTC: Started Lean module: -R lean/2xn/quadratic_crossratio_convergence -o .work/lean/QuadraticRectangle.olean lean/2xn/quadratic_crossratio_convergence/QuadraticRectangle.lean
+
+- 2026-11-16 19:01:32 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 19:02:04 UTC: Started Lean module: -R lean/2xn/quadratic_crossratio_convergence -o .work/lean/QuadraticRectangle.olean lean/2xn/quadratic_crossratio_convergence/QuadraticRectangle.lean
+
+- 2026-11-16 19:02:11 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 19:02:51 UTC: Started Lean module: -R lean/2xn/quadratic_crossratio_convergence -o .work/lean/PairContraction.olean lean/2xn/quadratic_crossratio_convergence/PairContraction.lean
+
+- 2026-11-16 19:02:57 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 19:03:23 UTC: Started Lean module: -R lean/2xn/quadratic_crossratio_convergence -o .work/lean/ScalarQuadraticConvergence.olean lean/2xn/quadratic_crossratio_convergence/ScalarQuadraticConvergence.lean
+
+- 2026-11-16 19:03:29 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 19:03:48 UTC: Started Lean module: -R lean/2xn/quadratic_crossratio_convergence -o .work/lean/OriginalQuadraticConvergence.olean lean/2xn/quadratic_crossratio_convergence/OriginalQuadraticConvergence.lean
+
+- 2026-11-16 19:03:53 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 19:11:39 UTC: Started Lean module: -R lean/2xn/conditional_kappa_sign -o .work/lean/HankelAlgebra.olean lean/2xn/conditional_kappa_sign/HankelAlgebra.lean
+
+- 2026-11-16 19:11:44 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 19:12:40 UTC: Started Lean module: -R lean/2xn/conditional_kappa_sign -o .work/lean/GramMoments.olean lean/2xn/conditional_kappa_sign/GramMoments.lean
+
+- 2026-11-16 19:12:51 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 19:13:55 UTC: Started Lean module: -R lean/2xn/conditional_kappa_sign -o .work/lean/GramMoments.olean lean/2xn/conditional_kappa_sign/GramMoments.lean
+
+- 2026-11-16 19:14:06 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 19:14:48 UTC: Started Lean module: -R lean/2xn/conditional_kappa_sign -o .work/lean/GramMoments.olean lean/2xn/conditional_kappa_sign/GramMoments.lean
+
+- 2026-11-16 19:14:58 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 19:15:57 UTC: Started Lean module: -R lean/2xn/conditional_kappa_sign -o .work/lean/PowerMoments.olean lean/2xn/conditional_kappa_sign/PowerMoments.lean
+
+- 2026-11-16 19:16:05 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 19:16:30 UTC: Started Lean module: -R lean/2xn/conditional_kappa_sign -o .work/lean/PowerMoments.olean lean/2xn/conditional_kappa_sign/PowerMoments.lean
+
+- 2026-11-16 19:16:39 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 19:18:02 UTC: Started Lean module: -R lean/2xn/conditional_kappa_sign -o .work/lean/PowerMoments.olean lean/2xn/conditional_kappa_sign/PowerMoments.lean
+
+- 2026-11-16 19:18:09 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 19:19:16 UTC: Started Lean module: -R lean/2xn/conditional_kappa_sign -o .work/lean/PowerMoments.olean lean/2xn/conditional_kappa_sign/PowerMoments.lean
+
+- 2026-11-16 19:19:22 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 19:19:58 UTC: Started Lean module: -R lean/2xn/conditional_kappa_sign -o .work/lean/PowerRatioDerivative.olean lean/2xn/conditional_kappa_sign/PowerRatioDerivative.lean
+
+- 2026-11-16 19:20:05 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 19:21:04 UTC: Started Lean module: -R lean/2xn/conditional_kappa_sign -o .work/lean/PowerRatioDerivative.olean lean/2xn/conditional_kappa_sign/PowerRatioDerivative.lean
+
+- 2026-11-16 19:21:12 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 19:22:02 UTC: Started Lean module: -R lean/2xn/conditional_kappa_sign -o .work/lean/PhysicalConditionalMoments.olean lean/2xn/conditional_kappa_sign/PhysicalConditionalMoments.lean
+
+- 2026-11-16 19:22:11 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 19:22:35 UTC: Started Lean module: -R lean/2xn/conditional_kappa_sign -o .work/lean/ConditionalSignClients.olean lean/2xn/conditional_kappa_sign/ConditionalSignClients.lean
+
+- 2026-11-16 19:22:41 UTC: Lean module stopped, exit 0.

@@ -1,0 +1,69 @@
+{
+  "status": "PASS exact opposite current orientations at physical reduced zeros",
+  "author": "agent4",
+  "started_utc": "2026-11-16T19:08:26.426589+00:00",
+  "finished_utc": "2026-11-16T19:08:26.438269+00:00",
+  "fixtures": [
+    {
+      "k": [
+        "1/9",
+        "2/3",
+        "4"
+      ],
+      "c": [
+        "2",
+        "7",
+        "5"
+      ],
+      "exact_values": {
+        "W0": "7",
+        "W1": "7",
+        "D0": "2793/1250",
+        "D1": "2793/1250",
+        "Delta_v": "294/25",
+        "S1": "133/50",
+        "H": "3087/6250",
+        "Z": "0",
+        "Z_x": "22/475",
+        "Z_y": "5/19",
+        "hprime": "-22/125"
+      },
+      "normalized_c_preserves_sign_and_curve_derivatives": true,
+      "balanced_scalar_fixed_at_one": true
+    },
+    {
+      "k": [
+        "1/2",
+        "1",
+        "2"
+      ],
+      "c": [
+        "1",
+        "1",
+        "1"
+      ],
+      "exact_values": {
+        "W0": "3/2",
+        "W1": "3/2",
+        "D0": "25/648",
+        "D1": "25/648",
+        "Delta_v": "1/6",
+        "S1": "25/36",
+        "H": "1/11664",
+        "Z": "0",
+        "Z_x": "-46/675",
+        "Z_y": "1/25",
+        "hprime": "46/27"
+      },
+      "normalized_c_preserves_sign_and_curve_derivatives": true,
+      "balanced_scalar_fixed_at_one": true
+    }
+  ],
+  "proof_sha256": "a52c1b914764e4b31d8342a4ae45bfaf8537a06e01b26b24440ade98f5ffc98b",
+  "checker_sha256": "95952d41b4ce5a8ca8cdb03a55a523f70b85e168f415a984c72b8e9587eb1004",
+  "arithmetic": "Unbounded Fraction two-variable first jets, independently cleared affine-root derivative",
+  "solver_calls": 0,
+  "worker_launches": 0,
+  "compiler_calls": 0,
+  "scope": "No universal direction of the reduced-zero curve over all models. No failure of fixed-model monotonicity, energy, actual convergence or divergence follows."
+}

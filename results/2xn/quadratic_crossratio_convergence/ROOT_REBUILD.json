@@ -1,0 +1,241 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T19:05:10.504151+00:00",
+  "stopped_utc": "2026-11-16T19:07:57.406347+00:00",
+  "manifest_sha256": "cae40bdca2f52b911457dc55955d8c52e4ed9c5a390110dc2d94ddae0304e4fa",
+  "files_checked": 31,
+  "all_main_and_copied_hashes_match": true,
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-quadratic-crossratio-cold-isolated/.work/lean",
+  "entrypoint": "code/2xn/quadratic_crossratio_convergence/check_lean.sh",
+  "canonical_whole_driver_run": true,
+  "ordered_modules": [
+    "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean",
+    "lean/general/hybrid_overlap_convergence/SharpStochastic.lean",
+    "lean/2xn/quadratic_crossratio_convergence/LogisticTilt.lean",
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean",
+    "lean/2xn/row_ratio_reduction/RowRatio.lean",
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+    "lean/2x2/implicit_energy/ScalarBridge.lean",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+    "lean/2xn/no_period_four/TwoRowProperties.lean",
+    "lean/2xn/reciprocal_symmetric_no_six/CurrentMonotonicity.lean",
+    "lean/2xn/quadratic_crossratio_convergence/PhysicalWeights.lean",
+    "lean/2xn/quadratic_crossratio_convergence/PhysicalRectangle.lean",
+    "lean/2xn/quadratic_crossratio_convergence/QuadraticRectangle.lean",
+    "lean/2xn/quadratic_crossratio_convergence/PairContraction.lean",
+    "lean/2xn/no_period_four/TwoRowDiagonal.lean",
+    "lean/2xn/quadratic_crossratio_convergence/ScalarQuadraticConvergence.lean",
+    "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean",
+    "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean",
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean",
+    "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean",
+    "lean/2xn/quadratic_crossratio_convergence/OriginalQuadraticConvergence.lean"
+  ],
+  "ordered_module_exit_codes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "module_objects": [
+    {
+      "source": "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-quadratic-crossratio-cold-isolated/.work/lean/OverlapPrimitives.olean",
+      "bytes": 398328
+    },
+    {
+      "source": "lean/general/hybrid_overlap_convergence/SharpStochastic.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-quadratic-crossratio-cold-isolated/.work/lean/SharpStochastic.olean",
+      "bytes": 487584
+    },
+    {
+      "source": "lean/2xn/quadratic_crossratio_convergence/LogisticTilt.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-quadratic-crossratio-cold-isolated/.work/lean/LogisticTilt.olean",
+      "bytes": 455672
+    },
+    {
+      "source": "lean/general/dynamics/Cycle.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-quadratic-crossratio-cold-isolated/.work/lean/Cycle.olean",
+      "bytes": 257632
+    },
+    {
+      "source": "lean/general/dynamics/Dynamics.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-quadratic-crossratio-cold-isolated/.work/lean/Dynamics.olean",
+      "bytes": 249920
+    },
+    {
+      "source": "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-quadratic-crossratio-cold-isolated/.work/lean/ProjectiveReduction.olean",
+      "bytes": 859224
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/RowRatio.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-quadratic-crossratio-cold-isolated/.work/lean/RowRatio.olean",
+      "bytes": 461688
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-quadratic-crossratio-cold-isolated/.work/lean/ColumnEquations.olean",
+      "bytes": 474712
+    },
+    {
+      "source": "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-quadratic-crossratio-cold-isolated/.work/lean/ImplicitEnergy.olean",
+      "bytes": 879488
+    },
+    {
+      "source": "lean/2x2/implicit_energy/ScalarBridge.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-quadratic-crossratio-cold-isolated/.work/lean/ScalarBridge.olean",
+      "bytes": 375496
+    },
+    {
+      "source": "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-quadratic-crossratio-cold-isolated/.work/lean/TwoColumn.olean",
+      "bytes": 886768
+    },
+    {
+      "source": "lean/2xn/no_period_four/TwoRowProperties.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-quadratic-crossratio-cold-isolated/.work/lean/TwoRowProperties.olean",
+      "bytes": 336224
+    },
+    {
+      "source": "lean/2xn/reciprocal_symmetric_no_six/CurrentMonotonicity.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-quadratic-crossratio-cold-isolated/.work/lean/CurrentMonotonicity.olean",
+      "bytes": 574904
+    },
+    {
+      "source": "lean/2xn/quadratic_crossratio_convergence/PhysicalWeights.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-quadratic-crossratio-cold-isolated/.work/lean/PhysicalWeights.olean",
+      "bytes": 421664
+    },
+    {
+      "source": "lean/2xn/quadratic_crossratio_convergence/PhysicalRectangle.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-quadratic-crossratio-cold-isolated/.work/lean/PhysicalRectangle.olean",
+      "bytes": 469136
+    },
+    {
+      "source": "lean/2xn/quadratic_crossratio_convergence/QuadraticRectangle.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-quadratic-crossratio-cold-isolated/.work/lean/QuadraticRectangle.olean",
+      "bytes": 946864
+    },
+    {
+      "source": "lean/2xn/quadratic_crossratio_convergence/PairContraction.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-quadratic-crossratio-cold-isolated/.work/lean/PairContraction.olean",
+      "bytes": 227192
+    },
+    {
+      "source": "lean/2xn/no_period_four/TwoRowDiagonal.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-quadratic-crossratio-cold-isolated/.work/lean/TwoRowDiagonal.olean",
+      "bytes": 470784
+    },
+    {
+      "source": "lean/2xn/quadratic_crossratio_convergence/ScalarQuadraticConvergence.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-quadratic-crossratio-cold-isolated/.work/lean/ScalarQuadraticConvergence.olean",
+      "bytes": 191984
+    },
+    {
+      "source": "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-quadratic-crossratio-cold-isolated/.work/lean/OneSidedOrder.olean",
+      "bytes": 191344
+    },
+    {
+      "source": "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-quadratic-crossratio-cold-isolated/.work/lean/PhysicalOneSided.olean",
+      "bytes": 336032
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-quadratic-crossratio-cold-isolated/.work/lean/TwoRowOriginal.olean",
+      "bytes": 167096
+    },
+    {
+      "source": "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-quadratic-crossratio-cold-isolated/.work/lean/OriginalOneSided.olean",
+      "bytes": 328848
+    },
+    {
+      "source": "lean/2xn/quadratic_crossratio_convergence/OriginalQuadraticConvergence.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-quadratic-crossratio-cold-isolated/.work/lean/OriginalQuadraticConvergence.olean",
+      "bytes": 227392
+    }
+  ],
+  "top_axiom_lists": {
+    "BDRS.TwoRow.Quadratic.tilted_logistic_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Quadratic.coefficient_rectangle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Quadratic.logMap_current_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Quadratic.logMap_lag_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Quadratic.rectangle_energy_contraction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Quadratic.pair_energy_contraction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Quadratic.scalar_log_energy_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Quadratic.scalar_converges_under_contrast": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Quadratic.original_converges_under_crossratio_cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Quadratic.original_converges_under_crossratio_twenty_seven": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "all_reported_axiom_lists_checked": 45,
+  "errors": [],
+  "log": "/hdd/math/matrix-bdrs/.work/root-quadratic-crossratio-cold.log",
+  "scope": "Complete global convergence of every positive original two-row matrix/start with arbitrary positive equal-total marginals when all cleared row cross-ratios are <=676/25 (including cap27). All finite nonempty column counts, constant/repeated ratios and unnormalized positive column masses are included. The same physical map log partials are kernel-bound to a global independent coefficient rectangle; one fixed positive quadratic form gives actual pair contraction, explicit scalar log-energy factor(99/100)^n, a positive scalar equilibrium limit and SAME-original convergence to positive scaling factors with both prescribed marginals. No asymptotic-regularity, vanishing forcing, eventual-small-velocity or unresolved universal scalar-convergence premise. This is a sufficient contrast class, not unrestricted two-row or three-row/column convergence; no solver verdict, production cut, runtime source/input change or README claim."
+}

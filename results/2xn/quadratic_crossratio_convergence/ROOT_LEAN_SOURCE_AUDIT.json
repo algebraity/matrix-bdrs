@@ -1,0 +1,161 @@
+{
+  "status": "PASS full seven-source semantics and frozen import closure",
+  "recorded_utc": "2026-11-16T19:06:54.798273+00:00",
+  "author": "root",
+  "manifest_sha256": "cae40bdca2f52b911457dc55955d8c52e4ed9c5a390110dc2d94ddae0304e4fa",
+  "frozen_files_checked": 31,
+  "modules": 24,
+  "new_sources_fully_read": [
+    "lean/2xn/quadratic_crossratio_convergence/LogisticTilt.lean",
+    "lean/2xn/quadratic_crossratio_convergence/PhysicalWeights.lean",
+    "lean/2xn/quadratic_crossratio_convergence/PhysicalRectangle.lean",
+    "lean/2xn/quadratic_crossratio_convergence/QuadraticRectangle.lean",
+    "lean/2xn/quadratic_crossratio_convergence/PairContraction.lean",
+    "lean/2xn/quadratic_crossratio_convergence/ScalarQuadraticConvergence.lean",
+    "lean/2xn/quadratic_crossratio_convergence/OriginalQuadraticConvergence.lean"
+  ],
+  "new_source_lines": 644,
+  "local_import_edges": [
+    [
+      "lean/general/hybrid_overlap_convergence/SharpStochastic.lean",
+      "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean"
+    ],
+    [
+      "lean/2xn/quadratic_crossratio_convergence/LogisticTilt.lean",
+      "lean/general/hybrid_overlap_convergence/SharpStochastic.lean"
+    ],
+    [
+      "lean/general/dynamics/Dynamics.lean",
+      "lean/general/dynamics/Cycle.lean"
+    ],
+    [
+      "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "lean/general/dynamics/Dynamics.lean"
+    ],
+    [
+      "lean/2xn/row_ratio_reduction/RowRatio.lean",
+      "lean/general/projective_reduction/ProjectiveReduction.lean"
+    ],
+    [
+      "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+      "lean/2xn/row_ratio_reduction/RowRatio.lean"
+    ],
+    [
+      "lean/2x2/implicit_energy/ScalarBridge.lean",
+      "lean/2x2/implicit_energy/ImplicitEnergy.lean"
+    ],
+    [
+      "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+      "lean/2x2/implicit_energy/ScalarBridge.lean"
+    ],
+    [
+      "lean/2xn/no_period_four/TwoRowProperties.lean",
+      "lean/2xn/row_ratio_reduction/ColumnEquations.lean"
+    ],
+    [
+      "lean/2xn/no_period_four/TwoRowProperties.lean",
+      "lean/mx2/implicit_energy_extension/TwoColumn.lean"
+    ],
+    [
+      "lean/2xn/reciprocal_symmetric_no_six/CurrentMonotonicity.lean",
+      "lean/2xn/no_period_four/TwoRowProperties.lean"
+    ],
+    [
+      "lean/2xn/quadratic_crossratio_convergence/PhysicalWeights.lean",
+      "lean/2xn/quadratic_crossratio_convergence/LogisticTilt.lean"
+    ],
+    [
+      "lean/2xn/quadratic_crossratio_convergence/PhysicalWeights.lean",
+      "lean/2xn/reciprocal_symmetric_no_six/CurrentMonotonicity.lean"
+    ],
+    [
+      "lean/2xn/quadratic_crossratio_convergence/PhysicalRectangle.lean",
+      "lean/2xn/quadratic_crossratio_convergence/PhysicalWeights.lean"
+    ],
+    [
+      "lean/2xn/quadratic_crossratio_convergence/PairContraction.lean",
+      "lean/2xn/quadratic_crossratio_convergence/PhysicalRectangle.lean"
+    ],
+    [
+      "lean/2xn/quadratic_crossratio_convergence/PairContraction.lean",
+      "lean/2xn/quadratic_crossratio_convergence/QuadraticRectangle.lean"
+    ],
+    [
+      "lean/2xn/no_period_four/TwoRowDiagonal.lean",
+      "lean/2xn/no_period_four/TwoRowProperties.lean"
+    ],
+    [
+      "lean/2xn/quadratic_crossratio_convergence/ScalarQuadraticConvergence.lean",
+      "lean/2xn/quadratic_crossratio_convergence/PairContraction.lean"
+    ],
+    [
+      "lean/2xn/quadratic_crossratio_convergence/ScalarQuadraticConvergence.lean",
+      "lean/2xn/no_period_four/TwoRowDiagonal.lean"
+    ],
+    [
+      "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean",
+      "lean/general/dynamics/Cycle.lean"
+    ],
+    [
+      "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean",
+      "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean"
+    ],
+    [
+      "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean",
+      "lean/2xn/no_period_four/TwoRowDiagonal.lean"
+    ],
+    [
+      "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean",
+      "lean/2xn/row_ratio_reduction/RowRatio.lean"
+    ],
+    [
+      "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean",
+      "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean"
+    ],
+    [
+      "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean",
+      "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean"
+    ],
+    [
+      "lean/2xn/quadratic_crossratio_convergence/OriginalQuadraticConvergence.lean",
+      "lean/2xn/quadratic_crossratio_convergence/ScalarQuadraticConvergence.lean"
+    ],
+    [
+      "lean/2xn/quadratic_crossratio_convergence/OriginalQuadraticConvergence.lean",
+      "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean"
+    ]
+  ],
+  "all_imports_closed_and_topological": true,
+  "top_theorems": [
+    "BDRS.TwoRow.Quadratic.tilted_logistic_upper",
+    "BDRS.TwoRow.Quadratic.coefficient_rectangle",
+    "BDRS.TwoRow.Quadratic.logMap_current_derivative",
+    "BDRS.TwoRow.Quadratic.logMap_lag_derivative",
+    "BDRS.TwoRow.Quadratic.rectangle_energy_contraction",
+    "BDRS.TwoRow.Quadratic.pair_energy_contraction",
+    "BDRS.TwoRow.Quadratic.scalar_log_energy_bound",
+    "BDRS.TwoRow.Quadratic.scalar_converges_under_contrast",
+    "BDRS.TwoRow.Quadratic.original_converges_under_crossratio_cap",
+    "BDRS.TwoRow.Quadratic.original_converges_under_crossratio_twenty_seven"
+  ],
+  "semantic_points": [
+    "Sharp positive tilt bound and physical logistic range each supply21/31",
+    "Literal same physical finiteweights; no original columnmass normalization assumption",
+    "Kernel-bound current and laglogderivatives",
+    "Independent coefficientrectangle with repeated/constant ratios",
+    "One fixed positiveQ plus exact fourcorner/interpolation proof",
+    "Independent one-coordinate secants including reversed/equal endpoints",
+    "Known positiveequilibrium; unconditional explicit scalar logenergy bound",
+    "SAME-original deterministichistory; no universal scalarconvergence premise",
+    "Cleared physical crossratio cap676/25 and cap27; arbitrary positiveequal-total r,c andoriginalstart",
+    "Positive factor limit and both prescribed marginals included"
+  ],
+  "independent_root_cold_rebuild": {
+    "status": "PASS",
+    "started_utc": "2026-11-16T19:05:10.504151+00:00",
+    "stopped_utc": "2026-11-16T19:07:57.406347+00:00",
+    "owned_session_consumed_exit0": 57732,
+    "receipt": "results/2xn/quadratic_crossratio_convergence/ROOT_REBUILD.json"
+  },
+  "no_unrestricted_or_three_row_convergence_claim": true
+}

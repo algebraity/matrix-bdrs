@@ -1,0 +1,14 @@
+{
+  "recorded_utc": "2026-11-16T18:59:43.183852+00:00",
+  "scope": "Complete analytic global same-original two-row convergence for Gamma<=676/25; specialized full Lean pending.",
+  "files": {
+    "proofs/2xn/quadratic_crossratio_convergence/PROOF.md": "d23dcb2d47c03902b9c27487222ba844e1830ce5526ce1a8c1f177729056525e",
+    "proofs/2xn/quadratic_crossratio_convergence/FORMAL_ROUTE.md": "09fb353ff8fe4cbbfe67e581aa956bd657476d0cb15e7e403683dfb3dc0e5c4a",
+    "code/2xn/quadratic_crossratio_convergence/check.py": "8e4726683b3e03498b6db1af9ba54752450c55b110c42a9c7334e53cabf08b4f",
+    "code/2xn/quadratic_crossratio_convergence/independent_agent4_check.py": "5663aa1f64495eeeebed9c637a34b84d153a02f549f5a3d45632fd29ac98f7c6"
+  },
+  "proof_sections": 8,
+  "contrast_bound": "676/25",
+  "energy_factor": "99/100",
+  "solver_calls": 0
+}

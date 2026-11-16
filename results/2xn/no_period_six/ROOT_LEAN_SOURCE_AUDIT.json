@@ -1,0 +1,176 @@
+{
+  "status": "PASS full nine-source semantics, frozen closure, canonical imports and independent rebuild",
+  "recorded_utc": "2026-11-16T18:59:43.183852+00:00",
+  "author": "root",
+  "manifest_sha256": "3112a3007abd93ede428f2df2ffbe702c45efde7921590da10617ea3a5f479f4",
+  "all_frozen_hashes_match": true,
+  "files_checked": 39,
+  "new_sources_fully_read": [
+    "lean/2xn/no_period_six/DualSixTemporalOrder.lean",
+    "lean/2xn/no_period_six/AffineSixPieces.lean",
+    "lean/2xn/no_period_six/QuarticSixSeparator.lean",
+    "lean/2xn/no_period_six/OrderedSix.lean",
+    "lean/2xn/no_period_six/PhysicalSixData.lean",
+    "lean/2xn/no_period_six/NoSixScalar.lean",
+    "lean/2xn/no_period_six/ProjectiveNoSix.lean",
+    "lean/2xn/no_period_six/OriginalSixCurve.lean",
+    "lean/2xn/no_period_six/OriginalNoSix.lean"
+  ],
+  "new_source_lines": 1046,
+  "local_import_edges": [
+    [
+      "lean/general/dynamics/Dynamics.lean",
+      "lean/general/dynamics/Cycle.lean"
+    ],
+    [
+      "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "lean/general/dynamics/Dynamics.lean"
+    ],
+    [
+      "lean/2xn/row_ratio_reduction/RowRatio.lean",
+      "lean/general/projective_reduction/ProjectiveReduction.lean"
+    ],
+    [
+      "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+      "lean/2xn/row_ratio_reduction/RowRatio.lean"
+    ],
+    [
+      "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean",
+      "lean/2xn/row_ratio_reduction/RowRatio.lean"
+    ],
+    [
+      "lean/2xn/row_ratio_reduction/TwoRowCycles.lean",
+      "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean"
+    ],
+    [
+      "lean/2xn/row_ratio_reduction/TwoRowCycles.lean",
+      "lean/2xn/row_ratio_reduction/ColumnEquations.lean"
+    ],
+    [
+      "lean/2x2/implicit_energy/ScalarBridge.lean",
+      "lean/2x2/implicit_energy/ImplicitEnergy.lean"
+    ],
+    [
+      "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+      "lean/2x2/implicit_energy/ScalarBridge.lean"
+    ],
+    [
+      "lean/2xn/no_period_four/TwoRowProperties.lean",
+      "lean/2xn/row_ratio_reduction/ColumnEquations.lean"
+    ],
+    [
+      "lean/2xn/no_period_four/TwoRowProperties.lean",
+      "lean/mx2/implicit_energy_extension/TwoColumn.lean"
+    ],
+    [
+      "lean/2xn/no_period_four/TwoRowDiagonal.lean",
+      "lean/2xn/no_period_four/TwoRowProperties.lean"
+    ],
+    [
+      "lean/2xn/no_period_four/TwoRowNoPeriodFour.lean",
+      "lean/2xn/no_period_four/TwoRowDiagonal.lean"
+    ],
+    [
+      "lean/2xn/no_period_four/TwoRowNoPeriodFour.lean",
+      "lean/2xn/no_period_four/FourCycleOrder.lean"
+    ],
+    [
+      "lean/2xn/no_period_four/TwoRowNoPeriodFour.lean",
+      "lean/2xn/row_ratio_reduction/TwoRowCycles.lean"
+    ],
+    [
+      "lean/2xn/no_period_five/TwoRowReciprocal.lean",
+      "lean/2xn/no_period_four/TwoRowNoPeriodFour.lean"
+    ],
+    [
+      "lean/2xn/reciprocal_symmetric_no_six/CurrentMonotonicity.lean",
+      "lean/2xn/no_period_four/TwoRowProperties.lean"
+    ],
+    [
+      "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean",
+      "lean/general/dynamics/Cycle.lean"
+    ],
+    [
+      "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean",
+      "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean"
+    ],
+    [
+      "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean",
+      "lean/2xn/no_period_four/TwoRowDiagonal.lean"
+    ],
+    [
+      "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean",
+      "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean"
+    ],
+    [
+      "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean",
+      "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean"
+    ],
+    [
+      "lean/2xn/no_period_six/QuarticSixSeparator.lean",
+      "lean/2xn/no_period_six/AffineSixPieces.lean"
+    ],
+    [
+      "lean/2xn/no_period_six/OrderedSix.lean",
+      "lean/2xn/no_period_six/QuarticSixSeparator.lean"
+    ],
+    [
+      "lean/2xn/no_period_six/OrderedSix.lean",
+      "lean/2xn/no_period_six/DualSixTemporalOrder.lean"
+    ],
+    [
+      "lean/2xn/no_period_six/OrderedSix.lean",
+      "lean/2xn/reciprocal_symmetric_no_six/CurrentMonotonicity.lean"
+    ],
+    [
+      "lean/2xn/no_period_six/PhysicalSixData.lean",
+      "lean/2xn/no_period_six/OrderedSix.lean"
+    ],
+    [
+      "lean/2xn/no_period_six/PhysicalSixData.lean",
+      "lean/2xn/no_period_five/TwoRowReciprocal.lean"
+    ],
+    [
+      "lean/2xn/no_period_six/NoSixScalar.lean",
+      "lean/2xn/no_period_six/PhysicalSixData.lean"
+    ],
+    [
+      "lean/2xn/no_period_six/ProjectiveNoSix.lean",
+      "lean/2xn/no_period_six/NoSixScalar.lean"
+    ],
+    [
+      "lean/2xn/no_period_six/ProjectiveNoSix.lean",
+      "lean/2xn/row_ratio_reduction/TwoRowCycles.lean"
+    ],
+    [
+      "lean/2xn/no_period_six/OriginalSixCurve.lean",
+      "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean"
+    ],
+    [
+      "lean/2xn/no_period_six/OriginalNoSix.lean",
+      "lean/2xn/no_period_six/OriginalSixCurve.lean"
+    ],
+    [
+      "lean/2xn/no_period_six/OriginalNoSix.lean",
+      "lean/2xn/no_period_six/NoSixScalar.lean"
+    ]
+  ],
+  "local_import_closure_and_canonical_order_pass": true,
+  "semantic_points": [
+    "Different reciprocal row-dual model rather than same-map symmetry",
+    "Finite minimum and maximum temporal order includes ties",
+    "Positive affine-endpoint and quartic decompositions for arbitrary positive rho",
+    "Actual same-column positive means contradict pointwise separator",
+    "Constant-ratio and nonconstant-ratio branches both included",
+    "Positive fixed-point rescaling binds the physical finite model",
+    "Projective gauges remain arbitrary positive; no auxiliary periodicity premise",
+    "Original scalar curve derives from deterministic Q0=1/v,Q1=1 seeds",
+    "Original six-periodic matrix tail from any time, including zero, is constant"
+  ],
+  "root_cold_rebuild": "results/2xn/no_period_six/ROOT_REBUILD.json",
+  "root_started_utc": "2026-11-16T18:53:09.147927+00:00",
+  "root_stopped_utc": "2026-11-16T18:56:23.375323+00:00",
+  "agent3_independent_rebuild": "results/2xn/no_period_six/AGENT3_REBUILD.json",
+  "all_eight_top_axioms_standard_three": true,
+  "scope": "Universal two-row nonconstant period-six exclusion. Higher periods, aperiodic failure and unrestricted convergence remain open; no solver verdict or live-query mutation."
+}

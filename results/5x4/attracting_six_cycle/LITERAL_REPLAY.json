@@ -1,0 +1,32 @@
+{
+ "file": "results/5x4/attracting_six_cycle/interval_certificate.json",
+ "shape": [
+  5,
+  4
+ ],
+ "period": 6,
+ "dps": 140,
+ "exact_positive": true,
+ "exact_marginal_sums_one": true,
+ "exact_rank": 4,
+ "exact_rows_pairwise_nonproportional": true,
+ "log2_max_cross_ratio": 1135.463357421528,
+ "min_r": "3.33e-104",
+ "min_c": "8.0e-59",
+ "newton_iterations": 0,
+ "newton_residual": "1.68e-139",
+ "state_shift_from_certificate_centre_log": "0.0",
+ "return_error_log_last_period": "4.82e-139",
+ "min_phase_separation_log_entries": "103.964",
+ "min_phase_separation_abs_entries": "2.08e-42",
+ "L1_row_marginal_error_by_phase": [
+  "3.83e-16",
+  "3.83e-16",
+  "3.83e-16",
+  "3.83e-16",
+  "2.5e-35",
+  "2.7e-39"
+ ],
+ "max_L1_column_marginal_error": "1.31e-141",
+ "oscillation": "microscopic"
+}

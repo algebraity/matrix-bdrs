@@ -51,14 +51,27 @@ production run; the existing small-shape solver searches continue.
   orbits remain the unresolved case; this is not universal two-row
   convergence.
 
-  A new [complete analytic period-six exclusion](results/2xn/no_period_six/REPORT.md)
-  now covers **every positive two-row finite-column model**, with
-  arbitrary positive row ratio and repeated phases. Its explicit
-  weighted opposite-phase quartic is strictly positive on the full
-  necessary ordered region; independent analytic reviews and exact
-  symbolic identities pass. The complete new Lean proof, including
-  the different row-dual model and original clients, is in progress.
-  Higher periods and aperiodic nonconvergence remain open.
+  A new [universal period-six exclusion](results/2xn/no_period_six/REPORT.md)
+  now has a complete independently rebuilt **28-module Lean proof**.
+  It covers every positive two-row finite-column model, arbitrary
+  positive row ratio, repeated phases and original matrix tails
+  beginning at any finite time, including zero. The independent
+  root cold rebuild passed **18:56:23 UTC**; Agent3's separate cold
+  rebuild passed **18:56:04 UTC**, with all 39 frozen files matching.
+  The proof uses the actual different row-dual model and an explicit
+  positive opposite-phase quartic. No auxiliary periodicity or
+  reciprocal symmetry is assumed. Higher periods and aperiodic
+  nonconvergence remain open; no solver UNSAT verdict is claimed.
+
+  A separate complete, independently rebuilt [global contrast theorem](results/2xn/quadratic_crossratio_convergence/REPORT.md)
+  proves convergence for every positive two-row matrix with largest
+  cross-ratio **at most 676/25 = 27.04**, arbitrary positive equal-total
+  marginals and every positive start. A fixed quadratic form contracts
+  the actual log-history pair globally. Its complete 24-module Lean
+  proof passed two independent empty-cache rebuilds at **19:07:52**
+  and **19:07:57 UTC**, with all 31 frozen files matching. The theorem
+  includes positive limit factors and both prescribed marginals.
+  This is a sufficient contrast class, not unrestricted two-row convergence.
 
 * **A positive 24×6 counterexample is certified**, reducing the known row
   upper bound from 36. Its exact rational SAT/Krawczyk check and independently

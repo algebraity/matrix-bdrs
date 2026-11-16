@@ -1,0 +1,23 @@
+{
+  "status": "FULL_ANALYTIC_AND_CHECKER_SOURCE_PASS",
+  "author": "agent4",
+  "checked_utc": "2026-11-16T18:55:56.903747+00:00",
+  "full_proof_sections": 8,
+  "full_formal_route_read": true,
+  "root_checker_full_source_read": true,
+  "author_checker_replay": "Agent2 independent receipt; not rerun by Agent4",
+  "own_independent_identity_controls": 14,
+  "own_corner_checks": 4,
+  "files": {
+    "proofs/2xn/quadratic_crossratio_convergence/PROOF.md": "d23dcb2d47c03902b9c27487222ba844e1830ce5526ce1a8c1f177729056525e",
+    "proofs/2xn/quadratic_crossratio_convergence/FORMAL_ROUTE.md": "09fb353ff8fe4cbbfe67e581aa956bd657476d0cb15e7e403683dfb3dc0e5c4a",
+    "code/2xn/quadratic_crossratio_convergence/check.py": "8e4726683b3e03498b6db1af9ba54752450c55b110c42a9c7334e53cabf08b4f",
+    "code/2xn/quadratic_crossratio_convergence/independent_agent4_check.py": "5663aa1f64495eeeebed9c637a34b84d153a02f549f5a3d45632fd29ac98f7c6",
+    "results/2xn/quadratic_crossratio_convergence/AGENT4_EXACT_REPLAY.json": "d3d3b17f0996c330ba4cfa60876d1bb78327eb347e849ef1c1376d574b911364",
+    "results/2xn/quadratic_crossratio_convergence/AGENT4_ANALYTIC_AUDIT.md": "c856a19e5163f5559eb69ed6c60e14a3ccdd0027a908519d69973004379cb3d9"
+  },
+  "compiler_calls": 0,
+  "solver_checks": 0,
+  "worker_launches": 0,
+  "specialized_formal_binding": "pending"
+}

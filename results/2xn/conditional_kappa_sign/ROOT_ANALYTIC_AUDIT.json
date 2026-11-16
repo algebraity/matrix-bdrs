@@ -1,0 +1,24 @@
+{
+  "status": "PASS complete analytic source review",
+  "recorded_utc": "2026-11-16T19:04:48.565518+00:00",
+  "author": "root",
+  "sections_fully_read": [
+    5,
+    7,
+    6
+  ],
+  "files": {
+    "proofs/2xn/conditional_kappa_sign/PROOF.md": "eec74d48613d669ad5f3399319148dc2978d04b8730e315d1067850c8bf7a966",
+    "proofs/2xn/conditional_kappa_sign/ALL_CLASS_MONOTONICITY.md": "ff2edc3099ba1789152d9d2630e35079b6ed1a2781219efa8aac29fdb5f0b1c0",
+    "proofs/general/two_reversible_row_metrics/ROW_BASIN_AND_COVER.md": "ddef35095f28001a94c70883738ba2f82adfedff7ec6ce8dfe7b7ad5b3250246"
+  },
+  "points": [
+    "Exact grouping and raw moment-to-polynomial prefactor; identically-zero guards",
+    "Positive/simple Hankel nodes and finite orthogonality cancellation",
+    "Strict negative-square derivatives for at least three distinct ratios",
+    "Reduced-root simplicity, forced square zero and endpoint equalities retained",
+    "Exact same-row balancing conjugacy; zero-mode-safe fixed metric local basin",
+    "Explicit row/column absorbing boxes; full-branch acyclic-cover criterion conditional on actual cover"
+  ],
+  "limitations": "Analytic structural/local results only; no global convergence or actual finite cover, specialized Lean, new solver assertion or numerical orbit"
+}

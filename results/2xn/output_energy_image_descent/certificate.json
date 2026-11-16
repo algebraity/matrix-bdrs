@@ -1,0 +1,80 @@
+{
+  "status": "PASS exact positive D1 premises for OUTPUT-E increase>1/6",
+  "started_utc": "2026-11-16T19:21:48.562159+00:00",
+  "stopped_utc": "2026-11-16T19:21:48.570193+00:00",
+  "shape": "2x5",
+  "k": [
+    "134217728",
+    "4194304",
+    "262144",
+    "9007199254740992",
+    "1/4"
+  ],
+  "c": [
+    "1/68736352257",
+    "65536/68736352257",
+    "68719476736/68736352257",
+    "16777216/68736352257",
+    "32768/68736352257"
+  ],
+  "r": [
+    "1/513",
+    "512/513"
+  ],
+  "rho": "1/512",
+  "older": "1/67108864",
+  "previous": "1/1048576",
+  "current": "784975674221822567344405326382355495225700797/105360175178615341334400074829670355766723082484449280",
+  "following": "15970043916004878737788267354989594134343169353895502317735839659788084073842714474311556001809064200354207152020802287309856836528489290978896556225268990929036754663641160289589381604739943985272127453590708546058217187932712197982590499145224817165257691737796128192287091199855776464798413719804979319192580918085736666997852971483853156953140980767482780174427385410316317288510537000906466633651/29688389107052458235999978626874942474158526705053208601737614432161125712804739459797713332819034668700350712244517890370911933658843828949392203032491360775904054979996668457143044951767343313184541867680938209892237966192320259821057641496262430370901018431619171622851004869640995303345488212828385191500840176772913719346601447163413000306920792929242627641524942021040887545989623066645081051154704498688",
+  "premises": {
+    "exact_absorbing_endpoints": true,
+    "older_and_previous_inside_I": true,
+    "all_four_states_inside_I": true,
+    "exact_image_strip_compatibility": true,
+    "strict_state_order_z_x_y": true,
+    "lower_root_bracket_z_less_Tz": true,
+    "upper_root_bracket_Tx_less_x": true,
+    "A_ratio_bounds": true,
+    "B_ratio_bounds": true,
+    "C_ratio_bounds": true
+  },
+  "two_literal_original_updates_checked": true,
+  "initial_matrix": [
+    [
+      "128/8866989441153",
+      "262144/343681761285",
+      "68719476736/343681761285",
+      "144115188075855872/590440770049037926401",
+      "32768/288301225953296385"
+    ],
+    [
+      "1/8866989441153",
+      "65536/343681761285",
+      "274877906944/343681761285",
+      "16777216/590440770049037926401",
+      "137438953472/288301225953296385"
+    ]
+  ],
+  "initial_auxiliary": [
+    "1/43",
+    "17/80",
+    "257/320",
+    "14913081/954437177",
+    "268435457/268435520"
+  ],
+  "analytic_energy_lower": "3793/22400",
+  "asserted_strict_threshold": "1/6",
+  "rational_margin": "179/67200",
+  "source_hashes": {
+    "code/2xn/output_energy_image_descent/check_obstruction.py": "b7f1ca0c2aa822e426e19cb8b5e9ab983fd193cc67f6a13d887c158bd48c2488",
+    "proofs/2xn/output_energy_image_descent/OBSTRUCTION.md": "85e7829fe883b0cc98bd71a2e3254c9eab276e73c27e5ca87f5ea9d02e3bd448",
+    "proofs/2xn/output_energy_image_descent/REDUCTION.md": "4a1d48bb54f565e927e2cd1b5ebc4f22a21d9e8d505133543972867b6a6d4d7f"
+  },
+  "arithmetic": "Unbounded exact integers/Fractions; logarithm and integral inequalities from the complete analytic proof",
+  "precision": "Exact rational; no floating or interval computation",
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "quadrature_calls": 0,
+  "scope": "A candidate OUTPUT-energy obstruction on compact actual image D1 after two valid positive original updates. No periodicity/nonconvergence theorem or solver verdict; specialized Lean remains separate."
+}

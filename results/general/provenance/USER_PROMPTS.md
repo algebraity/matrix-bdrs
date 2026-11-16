@@ -76,3 +76,9 @@ Verbatim human prompt.
 Verbatim human prompt.
 
 > News: Claude has found down to 5x4 counterexamples. I want you to focus on proving 2xn and 3x3 or 3xn, mx3 from now on ot finding counterexamples there. Claude focuses on finding smaller counterexanples, your team focuses on proving convergence for small sizes.
+
+## Prompt observed 2026-11-16T19:10:33.025710+00:00
+
+Verbatim human prompt; observation/archive time recorded during active work.
+
+> Why is it useful to show that certain periods are impossible? Do you have a maximimum possible period size? If not, is this useless, as you can just keep proving periods are impossible forever without proving that nothing converges?

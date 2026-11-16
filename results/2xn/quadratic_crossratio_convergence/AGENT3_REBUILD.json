@@ -1,0 +1,602 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T19:05:03.122321+00:00",
+  "stopped_utc": "2026-11-16T19:07:52.068579+00:00",
+  "exit_code": 0,
+  "manifest_sha256": "cae40bdca2f52b911457dc55955d8c52e4ed9c5a390110dc2d94ddae0304e4fa",
+  "manifest_hash_checks": {
+    "main": true,
+    "copy": true
+  },
+  "canonical_whole_driver_run": true,
+  "private_cache_empty_before": true,
+  "method": "Fresh private copy, empty project olean cache, complete unchanged canonical 24-module driver. Shared installed Mathlib dependencies are read-only. Every main/copied frozen source/packet hash, compiler order/exit, nonempty object and named top axiom report checked.",
+  "module_count": 24,
+  "file_count": 31,
+  "pre_source_hash_checks": {
+    "code/2xn/quadratic_crossratio_convergence/check.py": true,
+    "code/2xn/quadratic_crossratio_convergence/check_lean.sh": true,
+    "code/2xn/quadratic_crossratio_convergence/independent_agent4_check.py": true,
+    "code/general/lean/check.sh": true,
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean": true,
+    "lean/2x2/implicit_energy/ScalarBridge.lean": true,
+    "lean/2xn/no_period_four/TwoRowDiagonal.lean": true,
+    "lean/2xn/no_period_four/TwoRowProperties.lean": true,
+    "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean": true,
+    "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean": true,
+    "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean": true,
+    "lean/2xn/quadratic_crossratio_convergence/LogisticTilt.lean": true,
+    "lean/2xn/quadratic_crossratio_convergence/OriginalQuadraticConvergence.lean": true,
+    "lean/2xn/quadratic_crossratio_convergence/PairContraction.lean": true,
+    "lean/2xn/quadratic_crossratio_convergence/PhysicalRectangle.lean": true,
+    "lean/2xn/quadratic_crossratio_convergence/PhysicalWeights.lean": true,
+    "lean/2xn/quadratic_crossratio_convergence/QuadraticRectangle.lean": true,
+    "lean/2xn/quadratic_crossratio_convergence/ScalarQuadraticConvergence.lean": true,
+    "lean/2xn/reciprocal_symmetric_no_six/CurrentMonotonicity.lean": true,
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean": true,
+    "lean/2xn/row_ratio_reduction/RowRatio.lean": true,
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean": true,
+    "lean/general/dynamics/Cycle.lean": true,
+    "lean/general/dynamics/Dynamics.lean": true,
+    "lean/general/hybrid_overlap_convergence/SharpStochastic.lean": true,
+    "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean": true,
+    "lean/general/projective_reduction/ProjectiveReduction.lean": true,
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean": true,
+    "proofs/2xn/quadratic_crossratio_convergence/FORMAL_ROUTE.md": true,
+    "proofs/2xn/quadratic_crossratio_convergence/PROOF.md": true,
+    "results/2xn/quadratic_crossratio_convergence/SOURCE_MANIFEST.json": true
+  },
+  "source_hash_checks": {
+    "code/2xn/quadratic_crossratio_convergence/check.py": true,
+    "code/2xn/quadratic_crossratio_convergence/check_lean.sh": true,
+    "code/2xn/quadratic_crossratio_convergence/independent_agent4_check.py": true,
+    "code/general/lean/check.sh": true,
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean": true,
+    "lean/2x2/implicit_energy/ScalarBridge.lean": true,
+    "lean/2xn/no_period_four/TwoRowDiagonal.lean": true,
+    "lean/2xn/no_period_four/TwoRowProperties.lean": true,
+    "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean": true,
+    "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean": true,
+    "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean": true,
+    "lean/2xn/quadratic_crossratio_convergence/LogisticTilt.lean": true,
+    "lean/2xn/quadratic_crossratio_convergence/OriginalQuadraticConvergence.lean": true,
+    "lean/2xn/quadratic_crossratio_convergence/PairContraction.lean": true,
+    "lean/2xn/quadratic_crossratio_convergence/PhysicalRectangle.lean": true,
+    "lean/2xn/quadratic_crossratio_convergence/PhysicalWeights.lean": true,
+    "lean/2xn/quadratic_crossratio_convergence/QuadraticRectangle.lean": true,
+    "lean/2xn/quadratic_crossratio_convergence/ScalarQuadraticConvergence.lean": true,
+    "lean/2xn/reciprocal_symmetric_no_six/CurrentMonotonicity.lean": true,
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean": true,
+    "lean/2xn/row_ratio_reduction/RowRatio.lean": true,
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean": true,
+    "lean/general/dynamics/Cycle.lean": true,
+    "lean/general/dynamics/Dynamics.lean": true,
+    "lean/general/hybrid_overlap_convergence/SharpStochastic.lean": true,
+    "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean": true,
+    "lean/general/projective_reduction/ProjectiveReduction.lean": true,
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean": true,
+    "proofs/2xn/quadratic_crossratio_convergence/FORMAL_ROUTE.md": true,
+    "proofs/2xn/quadratic_crossratio_convergence/PROOF.md": true,
+    "results/2xn/quadratic_crossratio_convergence/SOURCE_MANIFEST.json": true
+  },
+  "copied_hash_checks": {
+    "code/2xn/quadratic_crossratio_convergence/check.py": true,
+    "code/2xn/quadratic_crossratio_convergence/check_lean.sh": true,
+    "code/2xn/quadratic_crossratio_convergence/independent_agent4_check.py": true,
+    "code/general/lean/check.sh": true,
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean": true,
+    "lean/2x2/implicit_energy/ScalarBridge.lean": true,
+    "lean/2xn/no_period_four/TwoRowDiagonal.lean": true,
+    "lean/2xn/no_period_four/TwoRowProperties.lean": true,
+    "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean": true,
+    "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean": true,
+    "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean": true,
+    "lean/2xn/quadratic_crossratio_convergence/LogisticTilt.lean": true,
+    "lean/2xn/quadratic_crossratio_convergence/OriginalQuadraticConvergence.lean": true,
+    "lean/2xn/quadratic_crossratio_convergence/PairContraction.lean": true,
+    "lean/2xn/quadratic_crossratio_convergence/PhysicalRectangle.lean": true,
+    "lean/2xn/quadratic_crossratio_convergence/PhysicalWeights.lean": true,
+    "lean/2xn/quadratic_crossratio_convergence/QuadraticRectangle.lean": true,
+    "lean/2xn/quadratic_crossratio_convergence/ScalarQuadraticConvergence.lean": true,
+    "lean/2xn/reciprocal_symmetric_no_six/CurrentMonotonicity.lean": true,
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean": true,
+    "lean/2xn/row_ratio_reduction/RowRatio.lean": true,
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean": true,
+    "lean/general/dynamics/Cycle.lean": true,
+    "lean/general/dynamics/Dynamics.lean": true,
+    "lean/general/hybrid_overlap_convergence/SharpStochastic.lean": true,
+    "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean": true,
+    "lean/general/projective_reduction/ProjectiveReduction.lean": true,
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean": true,
+    "proofs/2xn/quadratic_crossratio_convergence/FORMAL_ROUTE.md": true,
+    "proofs/2xn/quadratic_crossratio_convergence/PROOF.md": true,
+    "results/2xn/quadratic_crossratio_convergence/SOURCE_MANIFEST.json": true
+  },
+  "ordered_modules": [
+    "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean",
+    "lean/general/hybrid_overlap_convergence/SharpStochastic.lean",
+    "lean/2xn/quadratic_crossratio_convergence/LogisticTilt.lean",
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean",
+    "lean/2xn/row_ratio_reduction/RowRatio.lean",
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+    "lean/2x2/implicit_energy/ScalarBridge.lean",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+    "lean/2xn/no_period_four/TwoRowProperties.lean",
+    "lean/2xn/reciprocal_symmetric_no_six/CurrentMonotonicity.lean",
+    "lean/2xn/quadratic_crossratio_convergence/PhysicalWeights.lean",
+    "lean/2xn/quadratic_crossratio_convergence/PhysicalRectangle.lean",
+    "lean/2xn/quadratic_crossratio_convergence/QuadraticRectangle.lean",
+    "lean/2xn/quadratic_crossratio_convergence/PairContraction.lean",
+    "lean/2xn/no_period_four/TwoRowDiagonal.lean",
+    "lean/2xn/quadratic_crossratio_convergence/ScalarQuadraticConvergence.lean",
+    "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean",
+    "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean",
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean",
+    "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean",
+    "lean/2xn/quadratic_crossratio_convergence/OriginalQuadraticConvergence.lean"
+  ],
+  "ordered_compiler_exits": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "objects": [
+    {
+      "source": "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean",
+      "object": ".work/agent3-quadratic-contrast-cold-isolated/.work/lean/OverlapPrimitives.olean",
+      "bytes": 398328,
+      "sha256": "43f3013ab86c5eb10986ca837f3d936dd94db5ea8ba258b6b83aac77fde4f060"
+    },
+    {
+      "source": "lean/general/hybrid_overlap_convergence/SharpStochastic.lean",
+      "object": ".work/agent3-quadratic-contrast-cold-isolated/.work/lean/SharpStochastic.olean",
+      "bytes": 487584,
+      "sha256": "868cc99815417e7f09acca9ba124a9df619c49c1bca9101a6bdf7d3d27dead45"
+    },
+    {
+      "source": "lean/2xn/quadratic_crossratio_convergence/LogisticTilt.lean",
+      "object": ".work/agent3-quadratic-contrast-cold-isolated/.work/lean/LogisticTilt.olean",
+      "bytes": 455672,
+      "sha256": "760b9772ee8f257be874848c97e7b2018d7ab580a1b914ab0783952a618e8ebb"
+    },
+    {
+      "source": "lean/general/dynamics/Cycle.lean",
+      "object": ".work/agent3-quadratic-contrast-cold-isolated/.work/lean/Cycle.olean",
+      "bytes": 257632,
+      "sha256": "61d873b90cbbec8d3e206db89355d2b291ad1bfb5651e662802c7eb227faef1a"
+    },
+    {
+      "source": "lean/general/dynamics/Dynamics.lean",
+      "object": ".work/agent3-quadratic-contrast-cold-isolated/.work/lean/Dynamics.olean",
+      "bytes": 249920,
+      "sha256": "dab06c5e1f452590b3d5ae900276239e5ede618c8e587c6d78b9baf9e732f0a9"
+    },
+    {
+      "source": "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "object": ".work/agent3-quadratic-contrast-cold-isolated/.work/lean/ProjectiveReduction.olean",
+      "bytes": 859224,
+      "sha256": "cecaa73ee626b1f59674e46e74f443b621b86b86a54766d58badc2ed0b872b15"
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/RowRatio.lean",
+      "object": ".work/agent3-quadratic-contrast-cold-isolated/.work/lean/RowRatio.olean",
+      "bytes": 461688,
+      "sha256": "169936452e6ff04d714819124cf5300ecf51a89919525956d830bcec993ff252"
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+      "object": ".work/agent3-quadratic-contrast-cold-isolated/.work/lean/ColumnEquations.olean",
+      "bytes": 474712,
+      "sha256": "83a38e3a37e22ca86b417495143467aebf38bce70bbd6b867da6edb021df0203"
+    },
+    {
+      "source": "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+      "object": ".work/agent3-quadratic-contrast-cold-isolated/.work/lean/ImplicitEnergy.olean",
+      "bytes": 879488,
+      "sha256": "70ebb673ed1ffc13c49866eff8ebf811d1fff10ba3b4cfc393cdaa3cafb6088f"
+    },
+    {
+      "source": "lean/2x2/implicit_energy/ScalarBridge.lean",
+      "object": ".work/agent3-quadratic-contrast-cold-isolated/.work/lean/ScalarBridge.olean",
+      "bytes": 375496,
+      "sha256": "adce24b3655529a3847048b6e6ec7db63401c91001c28b9d690d5c5bbde0099d"
+    },
+    {
+      "source": "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+      "object": ".work/agent3-quadratic-contrast-cold-isolated/.work/lean/TwoColumn.olean",
+      "bytes": 886768,
+      "sha256": "4cca85d9a5ee35478344cfbc8bef842dc9290b11254240ad4042e4f1636cb2f1"
+    },
+    {
+      "source": "lean/2xn/no_period_four/TwoRowProperties.lean",
+      "object": ".work/agent3-quadratic-contrast-cold-isolated/.work/lean/TwoRowProperties.olean",
+      "bytes": 336224,
+      "sha256": "bafb03b3ed9cd7a51d475145b47e70cf6a162e19e1eef16ca1746ec09ac683c6"
+    },
+    {
+      "source": "lean/2xn/reciprocal_symmetric_no_six/CurrentMonotonicity.lean",
+      "object": ".work/agent3-quadratic-contrast-cold-isolated/.work/lean/CurrentMonotonicity.olean",
+      "bytes": 574904,
+      "sha256": "97c598d6d6f3ff722049db5f77e803911484a61435a99254a080357900893cd1"
+    },
+    {
+      "source": "lean/2xn/quadratic_crossratio_convergence/PhysicalWeights.lean",
+      "object": ".work/agent3-quadratic-contrast-cold-isolated/.work/lean/PhysicalWeights.olean",
+      "bytes": 421664,
+      "sha256": "8a92ba7bee4c9a500bbd16b364e72cb2613074f26e81d348d66e7e9d7af7e4cf"
+    },
+    {
+      "source": "lean/2xn/quadratic_crossratio_convergence/PhysicalRectangle.lean",
+      "object": ".work/agent3-quadratic-contrast-cold-isolated/.work/lean/PhysicalRectangle.olean",
+      "bytes": 469136,
+      "sha256": "6e05e034dc00a72188649dd231440356623db76726b2151d08e87cad54d96f21"
+    },
+    {
+      "source": "lean/2xn/quadratic_crossratio_convergence/QuadraticRectangle.lean",
+      "object": ".work/agent3-quadratic-contrast-cold-isolated/.work/lean/QuadraticRectangle.olean",
+      "bytes": 946864,
+      "sha256": "f220046a29cbaa701f348f8a03279db62019d87fdfe3b5625e31291fd4eac275"
+    },
+    {
+      "source": "lean/2xn/quadratic_crossratio_convergence/PairContraction.lean",
+      "object": ".work/agent3-quadratic-contrast-cold-isolated/.work/lean/PairContraction.olean",
+      "bytes": 227192,
+      "sha256": "0e2e83b92efd87eafc3c0342ce08e2c2c7fd4c1b9bd65992b483c3911ea11702"
+    },
+    {
+      "source": "lean/2xn/no_period_four/TwoRowDiagonal.lean",
+      "object": ".work/agent3-quadratic-contrast-cold-isolated/.work/lean/TwoRowDiagonal.olean",
+      "bytes": 470784,
+      "sha256": "933a83cf12144d02152817c62c5d3b3d5772751933dd71b8c03c6fa8d8bde4d3"
+    },
+    {
+      "source": "lean/2xn/quadratic_crossratio_convergence/ScalarQuadraticConvergence.lean",
+      "object": ".work/agent3-quadratic-contrast-cold-isolated/.work/lean/ScalarQuadraticConvergence.olean",
+      "bytes": 191984,
+      "sha256": "0b3244531df367ad79af1a18e2657c58d663250658d43cf2c794ca9c34596216"
+    },
+    {
+      "source": "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean",
+      "object": ".work/agent3-quadratic-contrast-cold-isolated/.work/lean/OneSidedOrder.olean",
+      "bytes": 191344,
+      "sha256": "8d6718a1ecb2e92052a05e0ab1db18213f3691e654542021f3c932be9d96b242"
+    },
+    {
+      "source": "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean",
+      "object": ".work/agent3-quadratic-contrast-cold-isolated/.work/lean/PhysicalOneSided.olean",
+      "bytes": 336032,
+      "sha256": "10b0efd9177be002aa1209f75aa87b91c55bd946cc7fa19e776c69f299ca3828"
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean",
+      "object": ".work/agent3-quadratic-contrast-cold-isolated/.work/lean/TwoRowOriginal.olean",
+      "bytes": 167096,
+      "sha256": "640090f4fce2c90b5ba4c78559fbac0be08ac2b6500bdf71e67819da702d6f4f"
+    },
+    {
+      "source": "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean",
+      "object": ".work/agent3-quadratic-contrast-cold-isolated/.work/lean/OriginalOneSided.olean",
+      "bytes": 328848,
+      "sha256": "08cfad270f4ff4f698b2e8080b07d03f7114b75f7057cce7008d13e3a0662fbd"
+    },
+    {
+      "source": "lean/2xn/quadratic_crossratio_convergence/OriginalQuadraticConvergence.lean",
+      "object": ".work/agent3-quadratic-contrast-cold-isolated/.work/lean/OriginalQuadraticConvergence.olean",
+      "bytes": 227392,
+      "sha256": "284f4cacf6788f5cebeda73780e913e43ba8b61f3c73e8012decd35b1e187e5c"
+    }
+  ],
+  "axioms": {
+    "BDRS.OverlapPrimitives.common_row_difference_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.OverlapPrimitives.inertial_error_tendsto_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.OverlapPrimitives.inertial_error_geometric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.SharpStochastic.positive_gap_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.SharpStochastic.stochastic_difference_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Quadratic.tilted_logistic_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveReduction.R1_original": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveReduction.R2_original": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveReduction.R3_orbit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveReduction.R3_start": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveReduction.original_has_recurrence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.scalarMap_eq_iff_column_equation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.scalarMap_eq_iff_cleared_equation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.no_positive_column_mixture_of_coefficients": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.scalar_orbit_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoColumn.sigma_orbit_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.scalarMap_previous_antitone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.scalarMap_previous_product_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Reciprocal.scalarMap_current_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Reciprocal.scalarMap_current_monotone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Quadratic.meanGap_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Quadratic.current_gap_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Quadratic.lag_gap_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Quadratic.coefficient_rectangle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Quadratic.logMap_current_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Quadratic.logMap_lag_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Quadratic.rectangle_energy_contraction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Quadratic.secant_coefficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Quadratic.pair_energy_contraction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.scalarMap_diagonal_squeeze": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Quadratic.scalar_log_energy_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Quadratic.scalar_converges_under_contrast": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.OneSided.eventually_one_sided_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.OneSided.scalarMap_uniform_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.OneSided.scalar_converges_of_eventually_one_sided": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.original_has_two_row_scalar_recurrence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.scalar_recurrence_of_column_recurrence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.OneSided.original_scalar_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.OneSided.original_converges_of_actual_scalar_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.OneSided.original_converges_of_eventually_one_sided": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.OneSided.original_has_one_sided_convergence_threshold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.OneSided.nonconvergence_forces_both_sides": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Quadratic.ratio_spread_of_cleared_cross": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Quadratic.original_converges_under_crossratio_cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Quadratic.original_converges_under_crossratio_twenty_seven": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "axiom_subset_checks": {
+    "BDRS.OverlapPrimitives.common_row_difference_bound": true,
+    "BDRS.OverlapPrimitives.inertial_error_tendsto_zero": true,
+    "BDRS.OverlapPrimitives.inertial_error_geometric": true,
+    "BDRS.SharpStochastic.positive_gap_bound": true,
+    "BDRS.SharpStochastic.stochastic_difference_bound": true,
+    "BDRS.TwoRow.Quadratic.tilted_logistic_upper": true,
+    "BDRS.ProjectiveReduction.R1_original": true,
+    "BDRS.ProjectiveReduction.R2_original": true,
+    "BDRS.ProjectiveReduction.R3_orbit": true,
+    "BDRS.ProjectiveReduction.R3_start": true,
+    "BDRS.ProjectiveReduction.original_has_recurrence": true,
+    "BDRS.TwoRow.scalarMap_eq_iff_column_equation": true,
+    "BDRS.TwoRow.scalarMap_eq_iff_cleared_equation": true,
+    "BDRS.TwoRow.no_positive_column_mixture_of_coefficients": true,
+    "BDRS.scalar_orbit_converges": true,
+    "BDRS.TwoColumn.sigma_orbit_converges": true,
+    "BDRS.TwoRow.scalarMap_previous_antitone": true,
+    "BDRS.TwoRow.scalarMap_previous_product_strict": true,
+    "BDRS.TwoRow.Reciprocal.scalarMap_current_derivative": true,
+    "BDRS.TwoRow.Reciprocal.scalarMap_current_monotone": true,
+    "BDRS.TwoRow.Quadratic.meanGap_upper": true,
+    "BDRS.TwoRow.Quadratic.current_gap_identity": true,
+    "BDRS.TwoRow.Quadratic.lag_gap_identity": true,
+    "BDRS.TwoRow.Quadratic.coefficient_rectangle": true,
+    "BDRS.TwoRow.Quadratic.logMap_current_derivative": true,
+    "BDRS.TwoRow.Quadratic.logMap_lag_derivative": true,
+    "BDRS.TwoRow.Quadratic.rectangle_energy_contraction": true,
+    "BDRS.TwoRow.Quadratic.secant_coefficient": true,
+    "BDRS.TwoRow.Quadratic.pair_energy_contraction": true,
+    "BDRS.TwoRow.scalarMap_diagonal_squeeze": true,
+    "BDRS.TwoRow.Quadratic.scalar_log_energy_bound": true,
+    "BDRS.TwoRow.Quadratic.scalar_converges_under_contrast": true,
+    "BDRS.OneSided.eventually_one_sided_converges": true,
+    "BDRS.TwoRow.OneSided.scalarMap_uniform_bounds": true,
+    "BDRS.TwoRow.OneSided.scalar_converges_of_eventually_one_sided": true,
+    "BDRS.TwoRow.original_has_two_row_scalar_recurrence": true,
+    "BDRS.TwoRow.scalar_recurrence_of_column_recurrence": true,
+    "BDRS.TwoRow.OneSided.original_scalar_spec": true,
+    "BDRS.TwoRow.OneSided.original_converges_of_actual_scalar_limit": true,
+    "BDRS.TwoRow.OneSided.original_converges_of_eventually_one_sided": true,
+    "BDRS.TwoRow.OneSided.original_has_one_sided_convergence_threshold": true,
+    "BDRS.TwoRow.OneSided.nonconvergence_forces_both_sides": true,
+    "BDRS.TwoRow.Quadratic.ratio_spread_of_cleared_cross": true,
+    "BDRS.TwoRow.Quadratic.original_converges_under_crossratio_cap": true,
+    "BDRS.TwoRow.Quadratic.original_converges_under_crossratio_twenty_seven": true
+  },
+  "top_theorem_checks": {
+    "BDRS.TwoRow.Quadratic.tilted_logistic_upper": true,
+    "BDRS.TwoRow.Quadratic.coefficient_rectangle": true,
+    "BDRS.TwoRow.Quadratic.logMap_current_derivative": true,
+    "BDRS.TwoRow.Quadratic.logMap_lag_derivative": true,
+    "BDRS.TwoRow.Quadratic.rectangle_energy_contraction": true,
+    "BDRS.TwoRow.Quadratic.pair_energy_contraction": true,
+    "BDRS.TwoRow.Quadratic.scalar_log_energy_bound": true,
+    "BDRS.TwoRow.Quadratic.scalar_converges_under_contrast": true,
+    "BDRS.TwoRow.Quadratic.original_converges_under_crossratio_cap": true,
+    "BDRS.TwoRow.Quadratic.original_converges_under_crossratio_twenty_seven": true
+  },
+  "log": ".work/agent3-quadratic-contrast-cold.log",
+  "private_cache": ".work/agent3-quadratic-contrast-cold-isolated",
+  "scope": "Complete global convergence of every positive original two-row matrix/start with arbitrary positive equal-total marginals when all cleared row cross-ratios are <=676/25 (including cap27). All finite nonempty column counts, constant/repeated ratios and unnormalized positive column masses are included. The same physical map log partials are kernel-bound to a global independent coefficient rectangle; one fixed positive quadratic form gives actual pair contraction, explicit scalar log-energy factor(99/100)^n, a positive scalar equilibrium limit and SAME-original convergence to positive scaling factors with both prescribed marginals. No asymptotic-regularity, vanishing forcing, eventual-small-velocity or unresolved universal scalar-convergence premise. This is a sufficient contrast class, not unrestricted two-row or three-row/column convergence; no solver verdict, production cut, runtime source/input change or README claim."
+}

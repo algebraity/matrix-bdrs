@@ -1,0 +1,180 @@
+{
+  "status": "PASS",
+  "author": "agent2",
+  "started_utc": "2026-11-16T19:04:57.633266+00:00",
+  "finished_utc": "2026-11-16T19:04:57.635947+00:00",
+  "manifest_sha256": "cae40bdca2f52b911457dc55955d8c52e4ed9c5a390110dc2d94ddae0304e4fa",
+  "files_checked": 31,
+  "ordered_modules": 24,
+  "new_sources_semantically_read": [
+    "lean/2xn/quadratic_crossratio_convergence/LogisticTilt.lean",
+    "lean/2xn/quadratic_crossratio_convergence/PhysicalWeights.lean",
+    "lean/2xn/quadratic_crossratio_convergence/PhysicalRectangle.lean",
+    "lean/2xn/quadratic_crossratio_convergence/QuadraticRectangle.lean",
+    "lean/2xn/quadratic_crossratio_convergence/PairContraction.lean",
+    "lean/2xn/quadratic_crossratio_convergence/ScalarQuadraticConvergence.lean",
+    "lean/2xn/quadratic_crossratio_convergence/OriginalQuadraticConvergence.lean"
+  ],
+  "all_new_sources_semantically_read": true,
+  "top_theorems": [
+    "BDRS.TwoRow.Quadratic.tilted_logistic_upper",
+    "BDRS.TwoRow.Quadratic.coefficient_rectangle",
+    "BDRS.TwoRow.Quadratic.logMap_current_derivative",
+    "BDRS.TwoRow.Quadratic.logMap_lag_derivative",
+    "BDRS.TwoRow.Quadratic.rectangle_energy_contraction",
+    "BDRS.TwoRow.Quadratic.pair_energy_contraction",
+    "BDRS.TwoRow.Quadratic.scalar_log_energy_bound",
+    "BDRS.TwoRow.Quadratic.scalar_converges_under_contrast",
+    "BDRS.TwoRow.Quadratic.original_converges_under_crossratio_cap",
+    "BDRS.TwoRow.Quadratic.original_converges_under_crossratio_twenty_seven"
+  ],
+  "files": [
+    {
+      "path": "code/2xn/quadratic_crossratio_convergence/check.py",
+      "sha256": "8e4726683b3e03498b6db1af9ba54752450c55b110c42a9c7334e53cabf08b4f"
+    },
+    {
+      "path": "code/2xn/quadratic_crossratio_convergence/check_lean.sh",
+      "sha256": "91eba7444266fd12fcacbb4ef80c441c5556f9937aebd15fdf76a302ed2a355d"
+    },
+    {
+      "path": "code/2xn/quadratic_crossratio_convergence/independent_agent4_check.py",
+      "sha256": "5663aa1f64495eeeebed9c637a34b84d153a02f549f5a3d45632fd29ac98f7c6"
+    },
+    {
+      "path": "code/general/lean/check.sh",
+      "sha256": "130172884add6046fbc2183a354c23bca6c0520d85d2d5b73d5e824f501446ff"
+    },
+    {
+      "path": "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+      "sha256": "955493351a6f89eb2a462336a6e566fb86e0416a164a3117021b84a0c3e2d3df"
+    },
+    {
+      "path": "lean/2x2/implicit_energy/ScalarBridge.lean",
+      "sha256": "df3c13c90e41e7b8ea1ac691a5fe4e6df20b8719cd31ae93518ff090d0ab410b"
+    },
+    {
+      "path": "lean/2xn/no_period_four/TwoRowDiagonal.lean",
+      "sha256": "aaae90fca81c6609b45ba2cae86813d83d46e9125c52ab98dde87251867f0f79"
+    },
+    {
+      "path": "lean/2xn/no_period_four/TwoRowProperties.lean",
+      "sha256": "295169b1b4828aee094285ab4913c599252a673b06268e3350f21276beede445"
+    },
+    {
+      "path": "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean",
+      "sha256": "19224f555f01120daa8681d85161690be4515c7d56e9227f91ed10310df5541d"
+    },
+    {
+      "path": "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean",
+      "sha256": "2d238f2091a28c0160509e591660956e0f7927b4978b2039bb4eed461bcf31af"
+    },
+    {
+      "path": "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean",
+      "sha256": "8981f62843e44b6b768e732d6cf16992d4ff8197dc6848b26ad1aa3303fbd008"
+    },
+    {
+      "path": "lean/2xn/quadratic_crossratio_convergence/LogisticTilt.lean",
+      "sha256": "f1c44c5bafeb3905600aa0a9178257a21eb9b4359ec48d9b77bf2af499df478c"
+    },
+    {
+      "path": "lean/2xn/quadratic_crossratio_convergence/OriginalQuadraticConvergence.lean",
+      "sha256": "459b1c41a1c8ff7b56dfecda63eb859dae287ecbbfce2cd386c334dcbba69e66"
+    },
+    {
+      "path": "lean/2xn/quadratic_crossratio_convergence/PairContraction.lean",
+      "sha256": "e16c07a4bc31c5e668463ea6d421011b3fb29d467a5b03106f4a5140651c7c47"
+    },
+    {
+      "path": "lean/2xn/quadratic_crossratio_convergence/PhysicalRectangle.lean",
+      "sha256": "5ae174ce81a954a5c6e97707f6a031152bfd759ea07049cb19fd5cf8af548c27"
+    },
+    {
+      "path": "lean/2xn/quadratic_crossratio_convergence/PhysicalWeights.lean",
+      "sha256": "2ecdd1d1967ccaf5e0ecb26a99b3af56266c4033c8c1facf5b54e66552ef6cff"
+    },
+    {
+      "path": "lean/2xn/quadratic_crossratio_convergence/QuadraticRectangle.lean",
+      "sha256": "9ad04c2e7d8f0800252f962207521134acf3e519b9ff2d61ae865253e4a09968"
+    },
+    {
+      "path": "lean/2xn/quadratic_crossratio_convergence/ScalarQuadraticConvergence.lean",
+      "sha256": "b6e7c3ea824f0a6dde5df0727da133496a426c18eec44ce0fc5798f02b290194"
+    },
+    {
+      "path": "lean/2xn/reciprocal_symmetric_no_six/CurrentMonotonicity.lean",
+      "sha256": "1203c1e7416a140c4d5b8f187088a671cf5036914b5920da25ce2066c97338c5"
+    },
+    {
+      "path": "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+      "sha256": "b40d6dd469ee6258e08fdb4827d63a14be9f72242f601a2c03eadf2fe3042e0c"
+    },
+    {
+      "path": "lean/2xn/row_ratio_reduction/RowRatio.lean",
+      "sha256": "344fe151fa37a2011ca77ae1a87bf6752d767006929fca8f16d0a2257f20968a"
+    },
+    {
+      "path": "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean",
+      "sha256": "71ab7e2a9daeef0466a8027c2c6ef3ce28c89334a63e2b0f9ca7ba88bcc61b91"
+    },
+    {
+      "path": "lean/general/dynamics/Cycle.lean",
+      "sha256": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f"
+    },
+    {
+      "path": "lean/general/dynamics/Dynamics.lean",
+      "sha256": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2"
+    },
+    {
+      "path": "lean/general/hybrid_overlap_convergence/SharpStochastic.lean",
+      "sha256": "b5420f5b0b3de9a8264c9a5831f6cbc31af526fd390d8be90325a891c87e221d"
+    },
+    {
+      "path": "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean",
+      "sha256": "09c9634b80c26624e773315fba1256b6feda376ecbcc98d27ab31b225f9d2170"
+    },
+    {
+      "path": "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "sha256": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8"
+    },
+    {
+      "path": "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+      "sha256": "121ab3dbec004fd5d0a01ee8d644cfd2b8154b5f95d2eab15ba893b4beb5fa33"
+    },
+    {
+      "path": "proofs/2xn/quadratic_crossratio_convergence/FORMAL_ROUTE.md",
+      "sha256": "09fb353ff8fe4cbbfe67e581aa956bd657476d0cb15e7e403683dfb3dc0e5c4a"
+    },
+    {
+      "path": "proofs/2xn/quadratic_crossratio_convergence/PROOF.md",
+      "sha256": "d23dcb2d47c03902b9c27487222ba844e1830ce5526ce1a8c1f177729056525e"
+    },
+    {
+      "path": "results/2xn/quadratic_crossratio_convergence/SOURCE_MANIFEST.json",
+      "sha256": "ca49e5f9fa4ae133e082205ad94fe20a3fa001cbf93ada220fda2116cfcdac51"
+    }
+  ],
+  "prior_closure_comparisons": [
+    {
+      "path": "results/2xn/one_sided_orbit_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "262eff83b58b7035e95495ab446625e1be379e32374d9f63e22fdecb83b80478",
+      "shared_file_count": 15,
+      "all_shared_hashes_unchanged": true
+    },
+    {
+      "path": "results/general/hybrid_overlap_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "cac034cffcd5329b7a52452b4ee82a424822278f1b6e33cd5e2238cf2ccd0745",
+      "shared_file_count": 6,
+      "all_shared_hashes_unchanged": true
+    },
+    {
+      "path": "results/2xn/no_period_six/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "3112a3007abd93ede428f2df2ffbe702c45efde7921590da10617ea3a5f479f4",
+      "shared_file_count": 16,
+      "all_shared_hashes_unchanged": true
+    }
+  ],
+  "compiler_calls": 0,
+  "solver_calls": 0,
+  "scope": "Complete7source semantic and31file hash audit. Canonical cold compiler replays are separately authored. Global all-start convergence is proved only under the stated two-row contrast bound; unrestricted2xn remainsopen."
+}

@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-16T19:22:03.491596+00:00",
+  "manifest_sha256": "538f5d2ca1e0e4c48780fe4bd55075f2546bd30034f9c8fc05776a294d067d54",
+  "files": {
+    "proofs/2xn/conditional_kappa_sign/ALL_CLASS_MONOTONICITY.md": true,
+    "proofs/2xn/conditional_kappa_sign/DETERMINANT_DERIVATIVE.md": true,
+    "proofs/2xn/conditional_kappa_sign/CURRENT_ORIENTATION_CAUTION.md": true,
+    "code/2xn/conditional_kappa_sign/independent_root_moment_check.py": true,
+    "code/2xn/conditional_kappa_sign/check_current_orientation.py": true,
+    "results/2xn/conditional_kappa_sign/ROOT_DETERMINANT_REPLAY.json": true,
+    "results/2xn/conditional_kappa_sign/AGENT4_CURRENT_ORIENTATION_REPLAY.json": true,
+    "results/2xn/conditional_kappa_sign/EXTENDED_REPORT.md": true,
+    "results/2xn/conditional_kappa_sign/AGENT4_ROOT_CHECKER_AUDIT.md": true,
+    "results/2xn/conditional_kappa_sign/SOURCE_MANIFEST.json": true
+  },
+  "method": "Full all-class/direct-determinant proof read already recorded separately; this receipt binds the final extended frozen packet. Current-orientation counterexample proof and checker are not relabeled as read or executed in this receipt.",
+  "source_files_matched": 10,
+  "no_compiler_or_solver_call": true
+}

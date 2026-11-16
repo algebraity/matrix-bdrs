@@ -1,0 +1,20 @@
+{
+  "recorded_utc": "2026-11-16T19:09:26.083582+00:00",
+  "author": "agent4",
+  "scope": "All finite positive physical two-row supports: strict reduced output-defect sign ordering in the lag at fixed current (d>=3), exact Hankel quotient/current derivatives, rational endpoint classification, and exact opposite current-zero orientations across models. No universal current orientation, work budget, higher-period exclusion, global convergence or production query change. Specialized Lean binding pending.",
+  "initial_four_file_packet_unchanged": true,
+  "files": {
+    "proofs/2xn/conditional_kappa_sign/ALL_CLASS_MONOTONICITY.md": "ff2edc3099ba1789152d9d2630e35079b6ed1a2781219efa8aac29fdb5f0b1c0",
+    "proofs/2xn/conditional_kappa_sign/DETERMINANT_DERIVATIVE.md": "b3e8ef06ca4e9c406d5a6b2ddb1517287ad5a58ba66f9291dffead9837885161",
+    "proofs/2xn/conditional_kappa_sign/CURRENT_ORIENTATION_CAUTION.md": "a52c1b914764e4b31d8342a4ae45bfaf8537a06e01b26b24440ade98f5ffc98b",
+    "code/2xn/conditional_kappa_sign/independent_root_moment_check.py": "82b7461fa6ed77819d1666486e393c8e7852b3ab17a25226e40975e2f9d1f133",
+    "code/2xn/conditional_kappa_sign/check_current_orientation.py": "95952d41b4ce5a8ca8cdb03a55a523f70b85e168f415a984c72b8e9587eb1004",
+    "results/2xn/conditional_kappa_sign/ROOT_DETERMINANT_REPLAY.json": "f60ee916c2d40df1611cba600c5acc675da98b41158e6b89878dc78793cf9b2c",
+    "results/2xn/conditional_kappa_sign/AGENT4_CURRENT_ORIENTATION_REPLAY.json": "151a50a5d0145b731e9af0cc03417455878d9d516d6dbd6b9b0daacb51b50904",
+    "results/2xn/conditional_kappa_sign/EXTENDED_REPORT.md": "5fb89069569f14de956d05f4a416066cb505ecffac917af5c6e4b237dc102724",
+    "results/2xn/conditional_kappa_sign/AGENT4_ROOT_CHECKER_AUDIT.md": "16471f2182678617e2e66fd8b926b73d2e8dae9b7ca5d8ed70295308a08ab31c",
+    "results/2xn/conditional_kappa_sign/SOURCE_MANIFEST.json": "7dd189c26201f6c40871b75b6c99bf3777ccefa3e90499dc59dd730931aa7874"
+  },
+  "compiler_calls": 0,
+  "solver_calls": 0
+}

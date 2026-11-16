@@ -1,0 +1,119 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-16T19:08:15.550939+00:00",
+  "manifest_sha256": "cae40bdca2f52b911457dc55955d8c52e4ed9c5a390110dc2d94ddae0304e4fa",
+  "frozen_hash_checks": {
+    "code/2xn/quadratic_crossratio_convergence/check.py": true,
+    "code/2xn/quadratic_crossratio_convergence/check_lean.sh": true,
+    "code/2xn/quadratic_crossratio_convergence/independent_agent4_check.py": true,
+    "code/general/lean/check.sh": true,
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean": true,
+    "lean/2x2/implicit_energy/ScalarBridge.lean": true,
+    "lean/2xn/no_period_four/TwoRowDiagonal.lean": true,
+    "lean/2xn/no_period_four/TwoRowProperties.lean": true,
+    "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean": true,
+    "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean": true,
+    "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean": true,
+    "lean/2xn/quadratic_crossratio_convergence/LogisticTilt.lean": true,
+    "lean/2xn/quadratic_crossratio_convergence/OriginalQuadraticConvergence.lean": true,
+    "lean/2xn/quadratic_crossratio_convergence/PairContraction.lean": true,
+    "lean/2xn/quadratic_crossratio_convergence/PhysicalRectangle.lean": true,
+    "lean/2xn/quadratic_crossratio_convergence/PhysicalWeights.lean": true,
+    "lean/2xn/quadratic_crossratio_convergence/QuadraticRectangle.lean": true,
+    "lean/2xn/quadratic_crossratio_convergence/ScalarQuadraticConvergence.lean": true,
+    "lean/2xn/reciprocal_symmetric_no_six/CurrentMonotonicity.lean": true,
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean": true,
+    "lean/2xn/row_ratio_reduction/RowRatio.lean": true,
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean": true,
+    "lean/general/dynamics/Cycle.lean": true,
+    "lean/general/dynamics/Dynamics.lean": true,
+    "lean/general/hybrid_overlap_convergence/SharpStochastic.lean": true,
+    "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean": true,
+    "lean/general/projective_reduction/ProjectiveReduction.lean": true,
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean": true,
+    "proofs/2xn/quadratic_crossratio_convergence/FORMAL_ROUTE.md": true,
+    "proofs/2xn/quadratic_crossratio_convergence/PROOF.md": true,
+    "results/2xn/quadratic_crossratio_convergence/SOURCE_MANIFEST.json": true
+  },
+  "documentation_links": [
+    {
+      "from": "proofs/2xn/quadratic_crossratio_convergence/VERIFICATION.md",
+      "target": "PROOF.md",
+      "exists": true
+    },
+    {
+      "from": "proofs/2xn/quadratic_crossratio_convergence/VERIFICATION.md",
+      "target": "FORMAL_ROUTE.md",
+      "exists": true
+    },
+    {
+      "from": "proofs/2xn/quadratic_crossratio_convergence/VERIFICATION.md",
+      "target": "../../../results/2xn/quadratic_crossratio_convergence/LEAN_SOURCE_MANIFEST.json",
+      "exists": true
+    },
+    {
+      "from": "proofs/2xn/quadratic_crossratio_convergence/VERIFICATION.md",
+      "target": "../../../code/2xn/quadratic_crossratio_convergence/check_lean.sh",
+      "exists": true
+    },
+    {
+      "from": "proofs/2xn/quadratic_crossratio_convergence/VERIFICATION.md",
+      "target": "../../../results/2xn/quadratic_crossratio_convergence/AGENT3_REBUILD.json",
+      "exists": true
+    },
+    {
+      "from": "proofs/2xn/quadratic_crossratio_convergence/VERIFICATION.md",
+      "target": "../../../results/2xn/quadratic_crossratio_convergence/LEAN_AUDIT.md",
+      "exists": true
+    },
+    {
+      "from": "results/2xn/quadratic_crossratio_convergence/LEAN_AUDIT.md",
+      "target": "../../../proofs/2xn/quadratic_crossratio_convergence/VERIFICATION.md",
+      "exists": true
+    },
+    {
+      "from": "results/2xn/quadratic_crossratio_convergence/LEAN_AUDIT.md",
+      "target": "../../../proofs/2xn/quadratic_crossratio_convergence/PROOF.md",
+      "exists": true
+    },
+    {
+      "from": "results/2xn/quadratic_crossratio_convergence/LEAN_AUDIT.md",
+      "target": "../../../proofs/2xn/quadratic_crossratio_convergence/FORMAL_ROUTE.md",
+      "exists": true
+    },
+    {
+      "from": "results/2xn/quadratic_crossratio_convergence/LEAN_AUDIT.md",
+      "target": "LEAN_SOURCE_MANIFEST.json",
+      "exists": true
+    },
+    {
+      "from": "results/2xn/quadratic_crossratio_convergence/LEAN_AUDIT.md",
+      "target": "AGENT3_REBUILD.json",
+      "exists": true
+    },
+    {
+      "from": "results/2xn/quadratic_crossratio_convergence/LEAN_AUDIT.md",
+      "target": "AGENT2_LEAN_AUDIT.md",
+      "exists": true
+    },
+    {
+      "from": "results/2xn/quadratic_crossratio_convergence/LEAN_AUDIT.md",
+      "target": "AGENT2_FROZEN_CHECK.json",
+      "exists": true
+    },
+    {
+      "from": "results/2xn/quadratic_crossratio_convergence/LEAN_AUDIT.md",
+      "target": "AGENT4_LEAN_AUDIT.md",
+      "exists": true
+    },
+    {
+      "from": "results/2xn/quadratic_crossratio_convergence/LEAN_AUDIT.md",
+      "target": "AGENT4_FROZEN_CHECK.json",
+      "exists": true
+    }
+  ],
+  "all_ten_final_top_axioms_exact_standard_three": true,
+  "owned_cold_process_consumed_exit": 0,
+  "coordinator_replay": "PASS separate canonical whole24 empty-cache19:05:10.504151\u201319:07:57.406347 UTC",
+  "updated_utc": "2026-11-16T19:08:53.739801+00:00"
+}

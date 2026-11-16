@@ -1,0 +1,22 @@
+{
+  "status": "FULL_ANALYTIC_READ_PASS",
+  "utc": "2026-11-16T19:07:50.857324+00:00",
+  "proof_hashes": {
+    "proofs/2xn/conditional_kappa_sign/PROOF.md": "eec74d48613d669ad5f3399319148dc2978d04b8730e315d1067850c8bf7a966",
+    "proofs/2xn/conditional_kappa_sign/ALL_CLASS_MONOTONICITY.md": "ff2edc3099ba1789152d9d2630e35079b6ed1a2781219efa8aac29fdb5f0b1c0",
+    "proofs/2xn/conditional_kappa_sign/DETERMINANT_DERIVATIVE.md": "b3e8ef06ca4e9c406d5a6b2ddb1517287ad5a58ba66f9291dffead9837885161"
+  },
+  "method": "Full read of the exact same-kernel factorization, seven-section all-support pencil argument and five-section determinant derivative companion. Independently expanded m derivatives, quotient numerator and three Hankel minor identities by hand; checked both p=1 lag and p=2 current substitutions, and the original kappa normalization. No author checker execution, compiler or solver is attributed to this receipt.",
+  "checks": [
+    "positive finite grouping and physical output-defect sign",
+    "positive/simple 2x2 generalized nodes and polynomial orthogonality",
+    "negative-square derivative and strictness at >=3 distinct support values",
+    "D0 and D1 moment/derivative expansions",
+    "g1*h0-g0*h1=n1*H; h0*h2-h1^2=n2*H; h2*g0-h1*g1=n3*H",
+    "-(D1_prime*D0-D1*D0_prime)=p*H*(n1+2*t*n2+t^2*n3)",
+    "positive bracket for p>=1 and triple Vandermonde Gram expansion",
+    "same-kernel lag/current derivative formulas and low-support guards",
+    "endpoint sign classification and simple reduced roots"
+  ],
+  "scope": "Analytic exact conditional-moment ratio monotonicity with fixed current/lag and finite positive supports. Actual defect sign shares the reduced sign; its derivative is not being identified with reduced-sign derivative. No inter-current work budget, velocity decay, new period exclusion, global convergence, specialized Lean or production query conclusion."
+}

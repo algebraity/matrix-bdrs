@@ -2593,3 +2593,78 @@ identity is transferred.
 Universal all-start two-row convergence remains open. The current global
 gap is control of repeated crossing/threshold energy injection, not
 one-sided convergence or a missing actual-start realization.
+
+## Continued convergence work through 18:47 UTC
+
+The full actual one-sided closure262eff83 passed Agent2's complete
+three-body/18-file semantic and hash audit, followed by independent
+coordinator and Agent3 cold14 rebuilds. It uses the deterministic SAME
+original scalar history and proves actual matrix convergence for
+eventually one-sided tails, including axes and constant column ratios.
+It has no unresolved universal scalar-convergence premise. The actual
+output-gap component4b2b0ce6 separately passed the full two-body/29-file
+gate at18:23:05, and the coordinator's inherited-object union check
+passed18:21:23. It bounds the actual output defect and conditionally
+deduces its vanishing from vanishing scalar log velocity; neither
+vanishing is asserted unconditionally.
+
+Agent2 wrote the complete inverse-free output-energy route d83506dc
+and conditional-information balance294c1832 before implementation.
+Both received full coordinator and Agent3/4 analytic reviews. The
+zero-slope case is retained without dividing by variance. The exact
+ISS contraction proves convergence under vanishing actual output
+forcing and gives a rational fixed-data attracting square, but the
+forcing is not proved to vanish for every orbit. Agent3 owns the new
+four-source formal energy development; Agent2 has read all current
+bodies and awaits its final frozen closure before making a formal
+scope promotion.
+
+The new human direction relayed18:18:45 assigns smaller general-shape
+counterexamples to Claude's team and directs this team toward2xn,
+3x3,3xn and mx3. Agent2 started no new search or compiler and made no
+README edit. The coordinator's proposed6x5 worker was canceled before
+production launch; existing37small-shape SMT children were preserved.
+
+The full turn-work decomposition182e94ee shows that every velocity
+reversal or rest pays its signed injection by the kinetic loss. The
+remaining charges are on same-sign monotone branches. The independent
+positive-work companion64e02029 constructs a convergent2x2 model whose
+complete upper/lower excursion has strictly positive cubic signed
+work, with exact coefficient1040907/209715200. Agent2's exact jet
+checker and Agent4's separately authored replay match. This rules
+out only the shortcut that total injection is always nonpositive;
+quadratic local dissipation still dominates. It is not energy growth
+or divergence. Both five-section proofs have full Agent4 analytic
+reviews and pinned receipts.
+
+The coordinator discovered the explicit weighted two-phase separator
+for every ordered six-word. Agent2 independently expanded all five
+quartic coefficients, verified both affine endpoint arguments and
+the positive decompositions, and reread the complete generic temporal
+reduction and actual original/projective bridge. The resulting full
+six-section no_period_six proofd8413b77 received Agent2's analytic
+gate18:33:27, recorded in AGENT2_ANALYTIC_AUDIT.md. It excludes every
+nonconstant positive exact two-row six-periodic scalar word at every
+positive row ratio and finite column count. General formal binding
+is separate: the new dual temporal layer must use two different
+row-exchanged physical maps rather than the older symmetric same-map
+reciprocity premise. All358 current lines of that new layer have
+been semantically read, with final frozen closure still pending.
+
+Agent2 also wrote the complete period-independent opposed-transition
+tradeoff2b4cc4be. The same separator stays positive on the CLOSED
+product cone: two same-model transitions F(b,a)=c,F(e,d)=f with
+a<=f<b<e<c<=d force ae<bf or ce<bd. All three middle coefficients
+remain strict if an outer coefficient vanishes. Full Agent4 analytic
+review passed. The opposite-crossing velocity disjunction is exact,
+but it neither compares each crossing with its own incoming speed
+nor supplies a full excursion return contraction. No live query
+was changed.
+
+Agent2 completed full analytic peer reviews of Agent4's two reversible
+row-metric proofd2036558 and explicit row-basin/4D-cover companion
+ddef3509, plus the minimal-set reductionbec48229. Persisted audits
+retain their conditional scope: there is no actual finite cover or
+universal three-row/three-column theorem. No planar index statement
+is applied in four dimensions. Universal2xn convergence remains open;
+higher-period and infinite recurrent alternatives are still present.

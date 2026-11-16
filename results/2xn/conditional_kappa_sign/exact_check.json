@@ -1,0 +1,29 @@
+{
+  "status": "PASS exact conditional-sign calibration",
+  "author": "agent4",
+  "started_utc": "2026-11-16T18:53:00.221809+00:00",
+  "finished_utc": "2026-11-16T18:53:00.298771+00:00",
+  "counts": {
+    "models": 7,
+    "current_models": 28,
+    "raw_grouping": 224,
+    "raw_pair_polynomial": 112,
+    "derivative_identities": 28,
+    "three_class_covariances": 12,
+    "three_class_sign_cases": 12,
+    "three_class_increasing_pairs": 36,
+    "identically_zero_controls": 5
+  },
+  "observed_three_class_sign_cases": [
+    "all negative",
+    "all positive",
+    "negative-to-positive root"
+  ],
+  "proof_sha256": "eec74d48613d669ad5f3399319148dc2978d04b8730e315d1067850c8bf7a966",
+  "checker_sha256": "4d2d38f1d7961b530fb578fb36018ead8a3879448be3fd03eff046b37037b923",
+  "arithmetic": "Unbounded Fraction probabilities and polynomial convolution; no logarithms/floats",
+  "solver_checks": 0,
+  "worker_launches": 0,
+  "compiler_calls": 0,
+  "scope": "Finite implementation controls after universal analytic derivation; no branch-work, energy, crossing-return, higher-period or global convergence conclusion."
+}

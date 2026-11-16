@@ -1,0 +1,56 @@
+{
+  "status": "PASS independent exact identities and four rational corners",
+  "author": "agent4",
+  "started_utc": "2026-11-16T18:51:54.114698+00:00",
+  "finished_utc": "2026-11-16T18:51:54.496107+00:00",
+  "universal_identity_count": 14,
+  "universal_identities": [
+    "positive-part chord high branch",
+    "tilt TV exact square gap",
+    "logistic span exact square gap",
+    "Q lower coercivity",
+    "Q upper norm bound",
+    "raw matrix entry00",
+    "raw matrix entry01",
+    "raw matrix entry10",
+    "raw matrix entry11",
+    "product-corner interpolation00",
+    "product-corner interpolation01",
+    "product-corner interpolation10",
+    "product-corner interpolation11",
+    "weights sum"
+  ],
+  "rational_corners": [
+    {
+      "alpha": "0",
+      "beta": "0",
+      "leading": "59/20",
+      "determinant": "48609/10000"
+    },
+    {
+      "alpha": "23/25",
+      "beta": "0",
+      "leading": "279/500",
+      "determinant": "6237/50000"
+    },
+    {
+      "alpha": "0",
+      "beta": "23/50",
+      "leading": "59/20",
+      "determinant": "3087/5000"
+    },
+    {
+      "alpha": "23/25",
+      "beta": "23/50",
+      "leading": "279/500",
+      "determinant": "1773/25000"
+    }
+  ],
+  "proof_sha256": "d23dcb2d47c03902b9c27487222ba844e1830ce5526ce1a8c1f177729056525e",
+  "checker_sha256": "5663aa1f64495eeeebed9c637a34b84d153a02f549f5a3d45632fd29ac98f7c6",
+  "sampled_physical_models": 0,
+  "solver_checks": 0,
+  "compiler_calls": 0,
+  "worker_launches": 0,
+  "scope": "Exact algebra calibration after complete analytic review; no specialized Lean or solver/global-beyond-contrast claim."
+}

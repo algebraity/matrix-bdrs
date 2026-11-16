@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-16T18:53:13.322030+00:00",
+  "proof_sha256": "d23dcb2d47c03902b9c27487222ba844e1830ce5526ce1a8c1f177729056525e",
+  "method": "Independent full eight-section mathematical read plus exact Fraction multiplication of the four 2x2 quadratic corner matrices, contrast fractions and strict rectangle margin. No production imports, solver calls or trajectory sampling. Universal probability and interpolation steps assessed from their exact derivations, not inferred from finite controls.",
+  "corner_checks": [
+    {
+      "alpha": "0",
+      "beta": "0",
+      "leading": "59/20",
+      "determinant": "48609/10000",
+      "positive": true
+    },
+    {
+      "alpha": "23/25",
+      "beta": "0",
+      "leading": "279/500",
+      "determinant": "6237/50000",
+      "positive": true
+    },
+    {
+      "alpha": "0",
+      "beta": "23/50",
+      "leading": "59/20",
+      "determinant": "3087/5000",
+      "positive": true
+    },
+    {
+      "alpha": "23/25",
+      "beta": "23/50",
+      "leading": "279/500",
+      "determinant": "1773/25000",
+      "positive": true
+    }
+  ],
+  "chi": "21/31",
+  "chi_square": "441/961",
+  "rectangle_beta_margin": "53/48050",
+  "crossratio_cap": "676/25",
+  "scope": "Analytic all-positive-start two-row convergence with positive equal-total marginals under Gamma<=676/25. No unrestricted two-row or general-shape convergence, production cut or specialized Lean conclusion."
+}

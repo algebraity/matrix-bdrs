@@ -1,0 +1,55 @@
+{
+  "status": "PASS exact quadratic/probability identities and finite physical controls",
+  "started_utc": "2026-11-16T18:54:02.609780+00:00",
+  "stopped_utc": "2026-11-16T18:54:02.881977+00:00",
+  "symbolic_identities": [
+    "tilted total variation gap",
+    "logistic range gap",
+    "quadratic matrix entry 00",
+    "quadratic matrix entry 01",
+    "quadratic matrix entry 11",
+    "corner interpolation entry 00",
+    "corner interpolation entry 01",
+    "corner interpolation entry 11",
+    "energy lower bound gap",
+    "energy upper bound gap"
+  ],
+  "identity_count": 10,
+  "corner_positive_definite_checks": [
+    {
+      "alpha": "0",
+      "beta": "0",
+      "leading_entry": "59/20",
+      "determinant": "48609/10000"
+    },
+    {
+      "alpha": "23/25",
+      "beta": "0",
+      "leading_entry": "279/500",
+      "determinant": "6237/50000"
+    },
+    {
+      "alpha": "0",
+      "beta": "23/50",
+      "leading_entry": "59/20",
+      "determinant": "3087/5000"
+    },
+    {
+      "alpha": "23/25",
+      "beta": "23/50",
+      "leading_entry": "279/500",
+      "determinant": "1773/25000"
+    }
+  ],
+  "physical_fixtures": 20,
+  "contrast_bound": "676/25",
+  "energy_contraction_factor": "99/100",
+  "arithmetic": "Exact Sympy rational identities and unbounded Fraction sums",
+  "sympy_version": "1.14.0",
+  "solver_calls": 0,
+  "source_hashes": {
+    "/hdd/math/matrix-bdrs/code/2xn/quadratic_crossratio_convergence/check.py": "8e4726683b3e03498b6db1af9ba54752450c55b110c42a9c7334e53cabf08b4f",
+    "/hdd/math/matrix-bdrs/proofs/2xn/quadratic_crossratio_convergence/PROOF.md": "d23dcb2d47c03902b9c27487222ba844e1830ce5526ce1a8c1f177729056525e"
+  },
+  "scope": "Algebra and finite code controls; universal convergence follows from the complete analytic argument. Specialized Lean still separate."
+}

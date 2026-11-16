@@ -1,0 +1,12 @@
+{
+  "recorded_utc": "2026-11-16T19:15:56.992601+00:00",
+  "author": "agent2",
+  "status": "analytic proof and exact calibration PASS; peer reviews pending",
+  "files": {
+    "proofs/2xn/threshold_jump_energy/OUTPUT_ENERGY_OBSTRUCTION.md": "cdcb7ced332ffa3526ecc856e521e69e3a471184d2e8274beaabe77a208d7d25",
+    "code/2xn/threshold_jump_energy/check_output_energy_obstruction.py": "40002f01c89e7c74629c8bb65ed8254795878cf6d8f0e93494bce032d688b83c",
+    "results/2xn/threshold_jump_energy/OUTPUT_ENERGY_OBSTRUCTION_EXACT_CHECK.json": "3be452f7619dc3e34a915b9e7eff6b78ea2b16fdd8fa4a836b252ee700c71ae8",
+    "results/2xn/threshold_jump_energy/OUTPUT_ENERGY_OBSTRUCTION_REPORT.md": "f94c478bc66c1d8a0e3d672a71b6098e82a8a945464350038d10df3360249e6c"
+  },
+  "scope": "Same physical OUTPUT energy increase at a valid original initial update, outside the first positive pair image; no global convergence or divergence conclusion."
+}
