@@ -1,0 +1,112 @@
+{
+  "status": "PASS source-contract and worker-path audit",
+  "started_utc": "2026-11-16T16:15:20.684410+00:00",
+  "stopped_utc": "2026-11-16T16:15:20.771659+00:00",
+  "z3_version": "5.4.1.0",
+  "official_ref": "z3-5.4.1",
+  "official_commit": "145c0c51570a357cc558ce898ce77573ba9d4fbf",
+  "installed_python_byte_identical_to_official_tag": true,
+  "installed_binding_sha256": "3c660d753a41ac5dbae8f6009fdab33c0f39a50212140294ddd5a7d62fe638e8",
+  "installed_library_path": "/hdd/math/matrix-bdrs-verification/.work/deps/z3/lib/libz3.so.5.4",
+  "installed_library_sha256": "529c335663f5f3e9143fd98a963266090348052f0f9fd7bf5fe891aad6ca5b35",
+  "installed_api_header_sha256": "d00554cb1d449f8bfee43bf0890f584d3d85e28f9dab45475d3b3cbb2d838a59",
+  "source_snapshots": [
+    {
+      "path": "references/general/z3_5_4_1_solver_resume/source/src/solver/tactic2solver.cpp",
+      "git_blob_sha": "1ed4d995e27d8c0edff42615e35d9c4b80c4c537",
+      "sha256": "f67aa3ce0a3014d358ce53bd9e2774b63a0ca9ed6cabcf51297be3728fd15b2d",
+      "url": "https://github.com/Z3Prover/z3/blob/z3-5.4.1/src/solver/tactic2solver.cpp"
+    },
+    {
+      "path": "references/general/z3_5_4_1_solver_resume/source/src/tactic/portfolio/smt_strategic_solver.cpp",
+      "git_blob_sha": "a5d25b9fb548c6bcfa4e4d9fecd3991d245941e2",
+      "sha256": "794d62eefcdc479f78d855ec052cf51f8461ebbfe2803d290f3c281c055e1724",
+      "url": "https://github.com/Z3Prover/z3/blob/z3-5.4.1/src/tactic/portfolio/smt_strategic_solver.cpp"
+    },
+    {
+      "path": "references/general/z3_5_4_1_solver_resume/source/src/solver/combined_solver.cpp",
+      "git_blob_sha": "2230e2e890c86bafe68c4df4453a4508015d5b69",
+      "sha256": "a5fee6b1528a7e750c7d8f90d1a8434ff738b9e6550a43808192831017017284",
+      "url": "https://github.com/Z3Prover/z3/blob/z3-5.4.1/src/solver/combined_solver.cpp"
+    },
+    {
+      "path": "references/general/z3_5_4_1_solver_resume/source/LICENSE.txt",
+      "git_blob_sha": "cc90bed7477d0809f4309b718e920d411e1f3da8",
+      "sha256": "e617cad2ab9347e3129c2b171e87909332174e17961c5c3412d0799469111337",
+      "url": "https://github.com/Z3Prover/z3/blob/z3-5.4.1/LICENSE.txt"
+    },
+    {
+      "path": "references/general/z3_5_4_1_solver_resume/source/src/tactic/smtlogics/qfnra_tactic.cpp",
+      "git_blob_sha": "6a040f986626edb9072b1fe29a68e991191bcc94",
+      "sha256": "0acd796a623e5400079fa835bb080f9d4552aba48cc43fb942227b7b586193bf",
+      "url": "https://github.com/Z3Prover/z3/blob/z3-5.4.1/src/tactic/smtlogics/qfnra_tactic.cpp"
+    },
+    {
+      "path": "references/general/z3_5_4_1_solver_resume/source/src/nlsat/tactic/nlsat_tactic.cpp",
+      "git_blob_sha": "703d63c2606dff4678a68f93ee48f8b34d4d3af1",
+      "sha256": "fe35bf0d21df2a50798e1b2f803f4b8e65b95d2878401ed70930f03aa139d9cf",
+      "url": "https://github.com/Z3Prover/z3/blob/z3-5.4.1/src/nlsat/tactic/nlsat_tactic.cpp"
+    },
+    {
+      "path": "references/general/z3_5_4_1_solver_resume/source/src/api/api_solver.cpp",
+      "git_blob_sha": "a40f082287e83f151e0eb89f1f04604f6c86b18c",
+      "sha256": "9eda05cdf104da706e5709510a1bd5f9d98cee3568634458b2bf507700dddeb5",
+      "url": "https://github.com/Z3Prover/z3/blob/z3-5.4.1/src/api/api_solver.cpp"
+    }
+  ],
+  "actual_combined_solver_default_help": [
+    "ignore_solver1 (bool) if true, solver 2 is always used (default: false)",
+    "solver2_timeout (unsigned int) fallback to solver 1 after timeout even when in incremental model (default: 4294967295)",
+    "solver2_unknown (unsigned int) what should be done when solver 2 returns unknown: 0 - just return unknown, 1 - execute solver 1 if quantifier free problem, 2 - execute solver 1 (default: 1)"
+  ],
+  "production_loop_sources": [
+    {
+      "path": "code/3x3/periodic_smt_campaign/worker.py",
+      "sha256": "78b0f17a9f5dccae35d6d551d37b9e82ffbd5fcd263877329d0e53896fa709f0",
+      "bare_check_line": 45,
+      "loop_start": 44,
+      "loop_end": 64,
+      "no_solver_assert_push_pop_reset_param_change_in_retry_loop": true
+    },
+    {
+      "path": "code/3x3/periodic_smt_campaign/comparison.py",
+      "sha256": "8049294ecdc6bfa85022ad8ed1328e5bb2f80f6599eb5268201bee565c706195",
+      "bare_check_line": 60,
+      "loop_start": 59,
+      "loop_end": 85,
+      "no_solver_assert_push_pop_reset_param_change_in_retry_loop": true
+    },
+    {
+      "path": "code/2xn/stieltjes_periodic_search/search.py",
+      "sha256": "a1915d4ca64f65caae39904f708995709c463d76f67c0d84c55dce0052cebf88",
+      "bare_check_line": 98,
+      "loop_start": 97,
+      "loop_end": 122,
+      "no_solver_assert_push_pop_reset_param_change_in_retry_loop": true
+    },
+    {
+      "path": "code/general/solver_backend_compare.py",
+      "sha256": "1bfe174113fa389f4822197ed22f1a667110f0d450a87d59f4e795c229077d0d",
+      "bare_check_line": 79,
+      "loop_start": 78,
+      "loop_end": 105,
+      "no_solver_assert_push_pop_reset_param_change_in_retry_loop": true
+    },
+    {
+      "path": "code/general/solver_backend_compare_cnf.py",
+      "sha256": "8988b584c388b97e2ab5efc7c53042341458054a27328be43d0b2ce344d6b881",
+      "bare_check_line": 80,
+      "loop_start": 79,
+      "loop_end": 106,
+      "no_solver_assert_push_pop_reset_param_change_in_retry_loop": true
+    }
+  ],
+  "auditor_sha256": "3c1fc4a44cdf657bca35b42fa5fa2dafe071e071c43b7ddac29487cb56a700ab",
+  "native_tactic_checks_resume_NLSAT_state": false,
+  "current_bare_SolverFor_QF_NRA_checks_resume_tactic_state": false,
+  "assertion_object_context_persistence_distinct_from_search_state": true,
+  "repeated_traces_proven_bit_identical": false,
+  "solver_checks_run": 0,
+  "binary_reproducible_build_verified": false,
+  "scope": "Installed binding/API contract plus exact official version source and current driver paths. No live job changed, no empirical search run, no solver result or universal claim about every incremental backend."
+}

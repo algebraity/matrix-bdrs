@@ -1,0 +1,309 @@
+{
+  "status": "ROOT_SNAPSHOT_PASS",
+  "recorded_utc": "2026-11-16T16:27:00.308555+00:00",
+  "manifest": ".work/uninterrupted-replacement-20261116-1627/manifest.json",
+  "manifest_sha256": "d147747fe11bcbc0262ddff028208f91bcf0b807f9ffcf42f4177bbaa954a8d5",
+  "jobs": 36,
+  "requested_3x3_shards": 20,
+  "all_current_generated_query_hashes_match_old_records": true,
+  "all_smt2_input_bytes_preserved": true,
+  "all_assertion_and_variable_counts_checked": true,
+  "snapshots": [
+    {
+      "job": "matrix_shard_00",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/matrix_shard_00.json",
+      "old_status_sha256": "fe8e22c4d08c0d766eab0389b97c530fa9f3f2c41dc9b788bfc2102a91c68b51",
+      "query_bytes_sha256": "648d116cadbf660186f99995d0966914646e5ec02825ecd651f5cf1ddede7e0c",
+      "source_query_sha256": "648d116cadbf660186f99995d0966914646e5ec02825ecd651f5cf1ddede7e0c"
+    },
+    {
+      "job": "matrix_shard_01",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/matrix_shard_01.json",
+      "old_status_sha256": "ce7cb3e7acca86860575235c4659abcdcd889d8a41bca5e997b3cd514d1e3775",
+      "query_bytes_sha256": "54e86bf367a7e2b08e923140bffb1f1a22cfae09f63644960273fde619a565e6",
+      "source_query_sha256": "54e86bf367a7e2b08e923140bffb1f1a22cfae09f63644960273fde619a565e6"
+    },
+    {
+      "job": "matrix_shard_02",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/matrix_shard_02.json",
+      "old_status_sha256": "7113934e98ddfa3400596206db4752267ba5d0e6390555182c9e004c03f0042d",
+      "query_bytes_sha256": "1b3e9a0267cbd5778ec7f2eb5502c3a467657455488efcc39435d2b94fc0d9c9",
+      "source_query_sha256": "1b3e9a0267cbd5778ec7f2eb5502c3a467657455488efcc39435d2b94fc0d9c9"
+    },
+    {
+      "job": "matrix_shard_03",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/matrix_shard_03.json",
+      "old_status_sha256": "f20c3ac9c9b931875b8b2a1e0de98e0dbabdd7c3e42e938a116e02c80c6d22f7",
+      "query_bytes_sha256": "f91ceb40cba34470ec7e9ba9a6c90333aef9d73a414f440faa8aa626f6e1a2c0",
+      "source_query_sha256": "f91ceb40cba34470ec7e9ba9a6c90333aef9d73a414f440faa8aa626f6e1a2c0"
+    },
+    {
+      "job": "matrix_shard_04",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/matrix_shard_04.json",
+      "old_status_sha256": "efebc40a12802b593a989ac90680f20b9820f349d84947d507e06e81424cbc32",
+      "query_bytes_sha256": "4e3a38dde80918ca3b843116e0c92749cc7d9ce5570fc0d9805b28cdfae19481",
+      "source_query_sha256": "4e3a38dde80918ca3b843116e0c92749cc7d9ce5570fc0d9805b28cdfae19481"
+    },
+    {
+      "job": "matrix_shard_05",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/matrix_shard_05.json",
+      "old_status_sha256": "295d56c7a426c064a065959743e992320977dd716404fbacff458a34bbf24765",
+      "query_bytes_sha256": "13052695f87ec142f4488f49e587ee836762a65bacc094b680a304fbaa5d21bb",
+      "source_query_sha256": "13052695f87ec142f4488f49e587ee836762a65bacc094b680a304fbaa5d21bb"
+    },
+    {
+      "job": "matrix_shard_06",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/matrix_shard_06.json",
+      "old_status_sha256": "7ebeb598e5f680f2cbbcd960202cfc98c2485f8c70f9e07cb7d7e88ebbbe5e82",
+      "query_bytes_sha256": "0e00dfd33da8e16683ca64b7817bb4579f5e3cd7dcd41751b3e99b30581ddac5",
+      "source_query_sha256": "0e00dfd33da8e16683ca64b7817bb4579f5e3cd7dcd41751b3e99b30581ddac5"
+    },
+    {
+      "job": "matrix_shard_07",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/matrix_shard_07.json",
+      "old_status_sha256": "bb2449b93eedbe659aea4c0eb7306b6025fe6ab39227cff05a1dc72942dc2693",
+      "query_bytes_sha256": "d82c20edff36377def6802716afada75046a6871ba00bff61377b395f07389b3",
+      "source_query_sha256": "d82c20edff36377def6802716afada75046a6871ba00bff61377b395f07389b3"
+    },
+    {
+      "job": "matrix_shard_08",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/matrix_shard_08.json",
+      "old_status_sha256": "bb87b8e9e6ca6debb40736846fa12c74b985676ae85fcbcbfa72972924ae0ffa",
+      "query_bytes_sha256": "7cc62302bd32d8c7b85844fad5a96fbd7ae58dd4cb9af615fe9d327a4396ed10",
+      "source_query_sha256": "7cc62302bd32d8c7b85844fad5a96fbd7ae58dd4cb9af615fe9d327a4396ed10"
+    },
+    {
+      "job": "matrix_shard_09",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/matrix_shard_09.json",
+      "old_status_sha256": "5d2a8a804ab9829ed26a755d11ce7d34c0c040a4ccb30957a47f96b90e08fee1",
+      "query_bytes_sha256": "fd4085541e63ea3f50312a637f29b144b422d62c754807ba22867a34b78e2dc4",
+      "source_query_sha256": "fd4085541e63ea3f50312a637f29b144b422d62c754807ba22867a34b78e2dc4"
+    },
+    {
+      "job": "matrix_shard_10",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/matrix_shard_10.json",
+      "old_status_sha256": "f3bd45d824b81fb06889c1d3c29c83e4f7fd746f6de0dda61d018c712aa0dc2c",
+      "query_bytes_sha256": "1b13e531a0a5784e14f7fedb6a5332247a912704679ef4b86c5eac7aec7e6292",
+      "source_query_sha256": "1b13e531a0a5784e14f7fedb6a5332247a912704679ef4b86c5eac7aec7e6292"
+    },
+    {
+      "job": "matrix_shard_11",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/matrix_shard_11.json",
+      "old_status_sha256": "c70bd2a082a5695fb76e2917ce83eea01af38a51a3948358e36baa887421a7a6",
+      "query_bytes_sha256": "b765c6ebb6234d7fefb66756bc335b0ccd79266031f882915a920694ea9a4359",
+      "source_query_sha256": "b765c6ebb6234d7fefb66756bc335b0ccd79266031f882915a920694ea9a4359"
+    },
+    {
+      "job": "matrix_shard_12",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/matrix_shard_12.json",
+      "old_status_sha256": "ddf7307a0e992bed58d393a550a54740b7fe581cec16f7647e56aaedcc404992",
+      "query_bytes_sha256": "bd435629104506379304787c59c8de7bd40fb8d86e8732b0d8e091d9b14a7e5f",
+      "source_query_sha256": "bd435629104506379304787c59c8de7bd40fb8d86e8732b0d8e091d9b14a7e5f"
+    },
+    {
+      "job": "matrix_shard_13",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/matrix_shard_13.json",
+      "old_status_sha256": "182ce542d8e481d524188993762297db2e41397f14bc96890c44d46b783a1e8c",
+      "query_bytes_sha256": "d50511ff821bf7994f1a32d07d42f19d8fdf63b30434d39ecd5faaea8020e01c",
+      "source_query_sha256": "d50511ff821bf7994f1a32d07d42f19d8fdf63b30434d39ecd5faaea8020e01c"
+    },
+    {
+      "job": "matrix_shard_14",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/matrix_shard_14.json",
+      "old_status_sha256": "ba928a6d378cf6eedaee6bee02434a93dbd3993b67166b297c3d5e5cb8c3a109",
+      "query_bytes_sha256": "f32b40b2a1d23f27dea42b50caba5e4f13c98f99bfebb9d8512ce26c0851f85c",
+      "source_query_sha256": "f32b40b2a1d23f27dea42b50caba5e4f13c98f99bfebb9d8512ce26c0851f85c"
+    },
+    {
+      "job": "matrix_shard_15",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/matrix_shard_15.json",
+      "old_status_sha256": "8ed79f0ab3285b05eec14f85d3884e5dc729ebed9ef03947f27b93968bed5c44",
+      "query_bytes_sha256": "f38935c6496887dbe5442b2156329295b468c502de52a50880f44e88497056e9",
+      "source_query_sha256": "f38935c6496887dbe5442b2156329295b468c502de52a50880f44e88497056e9"
+    },
+    {
+      "job": "matrix_shard_16",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/matrix_shard_16.json",
+      "old_status_sha256": "4296572b363c8840564496bfbcf7b8ee7814ea4bd0f351fb62c75c2bf7318fab",
+      "query_bytes_sha256": "28907c1048e0a095b26dd19cd0f0870fb247b2e8decfefaed7529c8a906028a3",
+      "source_query_sha256": "28907c1048e0a095b26dd19cd0f0870fb247b2e8decfefaed7529c8a906028a3"
+    },
+    {
+      "job": "matrix_shard_17",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/matrix_shard_17.json",
+      "old_status_sha256": "e456564fe2ae79b8148a2115392d63aa7af21dba17c6eb05ce11e005b40eb102",
+      "query_bytes_sha256": "6a39616b7ce510c4773ba5a2e81738beb36f3a4728bf7cd9e25aefa663ed5267",
+      "source_query_sha256": "6a39616b7ce510c4773ba5a2e81738beb36f3a4728bf7cd9e25aefa663ed5267"
+    },
+    {
+      "job": "matrix_shard_18",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/matrix_shard_18.json",
+      "old_status_sha256": "7c770e5702ca63edb623a1bf7e7d9483984c0fafbfde7ded5013980b534dbb01",
+      "query_bytes_sha256": "1201d8a0e35f33b63b44c820c73c622ec8e9e1101b1bd2cfc3af44d7b765282f",
+      "source_query_sha256": "1201d8a0e35f33b63b44c820c73c622ec8e9e1101b1bd2cfc3af44d7b765282f"
+    },
+    {
+      "job": "matrix_shard_19",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/matrix_shard_19.json",
+      "old_status_sha256": "d495b023cfe7aab8462eb41cefd286d7d4688b8d7d704421fcdd053c5f262144",
+      "query_bytes_sha256": "c6e701d303099f3a0cac6952be0b37a31f703eec07f65f206461e48db73e64e2",
+      "source_query_sha256": "c6e701d303099f3a0cac6952be0b37a31f703eec07f65f206461e48db73e64e2"
+    },
+    {
+      "job": "matrix_recurrence_control_0",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/matrix_recurrence_control_0.json",
+      "old_status_sha256": "e5c6ca52114e036c8178a3b2bf6c0c7460e9c5f30b441488b4fdbb4670c588d1",
+      "query_bytes_sha256": "0608a7fce44f313ad09a8b5579a66673a3ca0924845acb401552dc92d2890cab",
+      "source_query_sha256": "0608a7fce44f313ad09a8b5579a66673a3ca0924845acb401552dc92d2890cab"
+    },
+    {
+      "job": "matrix_recurrence_control_2",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/matrix_recurrence_control_2.json",
+      "old_status_sha256": "521dc714e448a3c0965a81ef67ba4a391db435a72a1900dae765f7f800a8aad0",
+      "query_bytes_sha256": "f14fdbb8ed85e10779ae55f04270965ca3870b4a05e189f4fe130032292b6eab",
+      "source_query_sha256": "f14fdbb8ed85e10779ae55f04270965ca3870b4a05e189f4fe130032292b6eab"
+    },
+    {
+      "job": "saved_query_67434",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/saved_query_67434.json",
+      "old_status_sha256": "1167eccc147d2be8f344a30f0fea6a4f77de6e987327b656b36a5a3423559921",
+      "query_bytes_sha256": "f120101e28f1320988eb3467fccbec5130f201de58cc4d83ae407a8c58a869fb",
+      "source_query_sha256": null
+    },
+    {
+      "job": "saved_query_24492",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/saved_query_24492.json",
+      "old_status_sha256": "4431378628f449f5e715e3db2fd5514ec4bf4cf3cb312acf58590339eb63ff33",
+      "query_bytes_sha256": "f120101e28f1320988eb3467fccbec5130f201de58cc4d83ae407a8c58a869fb",
+      "source_query_sha256": null
+    },
+    {
+      "job": "saved_query_53391",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/saved_query_53391.json",
+      "old_status_sha256": "dbe99d8a857be1b2205ca451c2cd54ecd0a446ac9efba55f3cba069918fc1b73",
+      "query_bytes_sha256": "2e709aca1aebbdddd09cea6b271a0240e6c6ea1096ff04513531e778144afa2d",
+      "source_query_sha256": null
+    },
+    {
+      "job": "saved_query_11084",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/saved_query_11084.json",
+      "old_status_sha256": "cb09e811ed34e580db58ef4125eb607043d04994c69dcfaf8779637cc38dc1ab",
+      "query_bytes_sha256": "849cda0e830a5d0df841854d79187c8469d22cbf4dae9e2b0172aebd703661ca",
+      "source_query_sha256": null
+    },
+    {
+      "job": "saved_query_69718",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/saved_query_69718.json",
+      "old_status_sha256": "b9d4d7f2477e32a5b95cd323a1444993a5b3fbfe294392de49832c8fcf7a93aa",
+      "query_bytes_sha256": "57287a8240147e2103864c7b818b3dc3ce1a8cb178cb616ef8105c7f7241924e",
+      "source_query_sha256": null
+    },
+    {
+      "job": "saved_query_7742",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/saved_query_7742.json",
+      "old_status_sha256": "0ed67b67ff876f4b12e44f7ae1dc221b219284f338f4cc2699837abbeb2a63f9",
+      "query_bytes_sha256": "57287a8240147e2103864c7b818b3dc3ce1a8cb178cb616ef8105c7f7241924e",
+      "source_query_sha256": null
+    },
+    {
+      "job": "saved_query_99938",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/saved_query_99938.json",
+      "old_status_sha256": "7104edbe15e245c58cd6b3220560df39149876b0e6f7c146b5063d89b066ee71",
+      "query_bytes_sha256": "648d116cadbf660186f99995d0966914646e5ec02825ecd651f5cf1ddede7e0c",
+      "source_query_sha256": null
+    },
+    {
+      "job": "saved_query_35934",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/saved_query_35934.json",
+      "old_status_sha256": "52f316f2f0ef58f0eaf70be21227be770a54c607f77c62cb3fd770f65a605566",
+      "query_bytes_sha256": "fd4085541e63ea3f50312a637f29b144b422d62c754807ba22867a34b78e2dc4",
+      "source_query_sha256": null
+    },
+    {
+      "job": "saved_query_95847",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/saved_query_95847.json",
+      "old_status_sha256": "fc87891d3f84d11f2f42bc8f52ed626677b6bc84d33d5224074277cd0dae1303",
+      "query_bytes_sha256": "1b2f770589a1f2660cc451474a15d8ef20168143f16183867d6e56c5a324b566",
+      "source_query_sha256": null
+    },
+    {
+      "job": "saved_query_73952",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/saved_query_73952.json",
+      "old_status_sha256": "8b7368a5e5e430e9016df30bd74f6fbd9865d1bf0e144eb12b8212682bd61b75",
+      "query_bytes_sha256": "096ef588f9cccacdc31f245ccc9c06b0408632d813170fa1725464343e73a527",
+      "source_query_sha256": null
+    },
+    {
+      "job": "saved_query_27678",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/saved_query_27678.json",
+      "old_status_sha256": "4a7c213598c2edc57ff327ba5ef07345d9f1419f5720fba171ce8534b34fb5db",
+      "query_bytes_sha256": "de7abc4e87a5ccfbd79be6d56df8b2d43590218680817b87d6937fc31fae2dab",
+      "source_query_sha256": null
+    },
+    {
+      "job": "saved_query_29532",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/saved_query_29532.json",
+      "old_status_sha256": "037a641c906335fda3ec7b1307b078f268c34cfc950a82717c4ecef3ad7531bf",
+      "query_bytes_sha256": "80bd8a418dbd2c13094ad5f669d33af0328d019ca5f17b8de00af17a3ec8f4ef",
+      "source_query_sha256": null
+    },
+    {
+      "job": "saved_query_70470",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/saved_query_70470.json",
+      "old_status_sha256": "08d92b910426c643818bd99799d4ea286d89194e51a3065e094a5817ef8b0d9e",
+      "query_bytes_sha256": "80bd8a418dbd2c13094ad5f669d33af0328d019ca5f17b8de00af17a3ec8f4ef",
+      "source_query_sha256": null
+    },
+    {
+      "job": "saved_query_65321",
+      "old_status": ".work/uninterrupted-replacement-20261116-1627/old_statuses/saved_query_65321.json",
+      "old_status_sha256": "2d1155d971f49130307c20fbf581d1527894c06cc6b7ae7c277e6cb5b01f182d",
+      "query_bytes_sha256": "35da684dd434065e9ee7af48438c9c6b019960de577ac431c438d144fa751167",
+      "source_query_sha256": null
+    }
+  ],
+  "source_hashes": {
+    "/hdd/math/matrix-bdrs/code/general/uninterrupted_smt_campaign.py": "30dc003f17c1f85b51e51c1d3ae69724c83e09bbdc79a3b6a201441fe86c8249",
+    "/hdd/math/matrix-bdrs/code/general/solver_backend_compare.py": "1bfe174113fa389f4822197ed22f1a667110f0d450a87d59f4e795c229077d0d",
+    "/hdd/math/matrix-bdrs/code/general/solver_backend_compare_cnf.py": "8988b584c388b97e2ab5efc7c53042341458054a27328be43d0b2ce344d6b881",
+    "/hdd/math/matrix-bdrs/code/3x3/periodic_smt_campaign/query.py": "6d4128e2d2e1406d1ad82fb1a74180983a9b01509fffb7e42cf2df11bfa34019",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/matrix_shard_00.smt2": "648d116cadbf660186f99995d0966914646e5ec02825ecd651f5cf1ddede7e0c",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/matrix_shard_01.smt2": "54e86bf367a7e2b08e923140bffb1f1a22cfae09f63644960273fde619a565e6",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/matrix_shard_02.smt2": "1b3e9a0267cbd5778ec7f2eb5502c3a467657455488efcc39435d2b94fc0d9c9",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/matrix_shard_03.smt2": "f91ceb40cba34470ec7e9ba9a6c90333aef9d73a414f440faa8aa626f6e1a2c0",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/matrix_shard_04.smt2": "4e3a38dde80918ca3b843116e0c92749cc7d9ce5570fc0d9805b28cdfae19481",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/matrix_shard_05.smt2": "13052695f87ec142f4488f49e587ee836762a65bacc094b680a304fbaa5d21bb",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/matrix_shard_06.smt2": "0e00dfd33da8e16683ca64b7817bb4579f5e3cd7dcd41751b3e99b30581ddac5",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/matrix_shard_07.smt2": "d82c20edff36377def6802716afada75046a6871ba00bff61377b395f07389b3",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/matrix_shard_08.smt2": "7cc62302bd32d8c7b85844fad5a96fbd7ae58dd4cb9af615fe9d327a4396ed10",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/matrix_shard_09.smt2": "fd4085541e63ea3f50312a637f29b144b422d62c754807ba22867a34b78e2dc4",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/matrix_shard_10.smt2": "1b13e531a0a5784e14f7fedb6a5332247a912704679ef4b86c5eac7aec7e6292",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/matrix_shard_11.smt2": "b765c6ebb6234d7fefb66756bc335b0ccd79266031f882915a920694ea9a4359",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/matrix_shard_12.smt2": "bd435629104506379304787c59c8de7bd40fb8d86e8732b0d8e091d9b14a7e5f",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/matrix_shard_13.smt2": "d50511ff821bf7994f1a32d07d42f19d8fdf63b30434d39ecd5faaea8020e01c",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/matrix_shard_14.smt2": "f32b40b2a1d23f27dea42b50caba5e4f13c98f99bfebb9d8512ce26c0851f85c",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/matrix_shard_15.smt2": "f38935c6496887dbe5442b2156329295b468c502de52a50880f44e88497056e9",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/matrix_shard_16.smt2": "28907c1048e0a095b26dd19cd0f0870fb247b2e8decfefaed7529c8a906028a3",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/matrix_shard_17.smt2": "6a39616b7ce510c4773ba5a2e81738beb36f3a4728bf7cd9e25aefa663ed5267",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/matrix_shard_18.smt2": "1201d8a0e35f33b63b44c820c73c622ec8e9e1101b1bd2cfc3af44d7b765282f",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/matrix_shard_19.smt2": "c6e701d303099f3a0cac6952be0b37a31f703eec07f65f206461e48db73e64e2",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/matrix_recurrence_control_0.smt2": "0608a7fce44f313ad09a8b5579a66673a3ca0924845acb401552dc92d2890cab",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/matrix_recurrence_control_2.smt2": "f14fdbb8ed85e10779ae55f04270965ca3870b4a05e189f4fe130032292b6eab",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/saved_query_67434.smt2": "f120101e28f1320988eb3467fccbec5130f201de58cc4d83ae407a8c58a869fb",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/saved_query_24492.smt2": "f120101e28f1320988eb3467fccbec5130f201de58cc4d83ae407a8c58a869fb",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/saved_query_53391.smt2": "2e709aca1aebbdddd09cea6b271a0240e6c6ea1096ff04513531e778144afa2d",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/saved_query_11084.smt2": "849cda0e830a5d0df841854d79187c8469d22cbf4dae9e2b0172aebd703661ca",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/saved_query_69718.smt2": "57287a8240147e2103864c7b818b3dc3ce1a8cb178cb616ef8105c7f7241924e",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/saved_query_7742.smt2": "57287a8240147e2103864c7b818b3dc3ce1a8cb178cb616ef8105c7f7241924e",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/saved_query_99938.smt2": "648d116cadbf660186f99995d0966914646e5ec02825ecd651f5cf1ddede7e0c",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/saved_query_35934.smt2": "fd4085541e63ea3f50312a637f29b144b422d62c754807ba22867a34b78e2dc4",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/saved_query_95847.smt2": "1b2f770589a1f2660cc451474a15d8ef20168143f16183867d6e56c5a324b566",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/saved_query_73952.smt2": "096ef588f9cccacdc31f245ccc9c06b0408632d813170fa1725464343e73a527",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/saved_query_27678.smt2": "de7abc4e87a5ccfbd79be6d56df8b2d43590218680817b87d6937fc31fae2dab",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/saved_query_29532.smt2": "80bd8a418dbd2c13094ad5f669d33af0328d019ca5f17b8de00af17a3ec8f4ef",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/saved_query_70470.smt2": "80bd8a418dbd2c13094ad5f669d33af0328d019ca5f17b8de00af17a3ec8f4ef",
+    "/hdd/math/matrix-bdrs/.work/uninterrupted-replacement-20261116-1627/inputs/saved_query_65321.smt2": "35da684dd434065e9ee7af48438c9c6b019960de577ac431c438d144fa751167"
+  },
+  "supervisor_runtime": ".work/uninterrupted-smt-20261116-1625",
+  "initial_solver_checks_run": 0
+}

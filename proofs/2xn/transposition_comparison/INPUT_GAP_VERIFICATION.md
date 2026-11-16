@@ -88,3 +88,11 @@ not prove vanishing velocity, error summability, an energy decrease,
 a periodic exclusion, convergence of actual two-row trajectories,
 or the missing scalar hypothesis of the separate conditional
 convergence-transfer theorem. No solver or numerical search was run.
+
+
+The coordinator independently reran the COMPLETE 15-module driver in
+an EMPTY isolated cache from 2026-11-16T14:53:36.353497+00:00 through
+2026-11-16T14:54:54.813329+00:00, exit0. All 19 frozen hashes matched;
+its postcheck verified the ordered compiler exits, all 15 objects and
+12 named new top axiom lists. [ROOT_INPUT_GAP_REBUILD.json](../../../results/2xn/transposition_comparison/ROOT_INPUT_GAP_REBUILD.json)
+records this separate whole-driver check and its unique log/cache.

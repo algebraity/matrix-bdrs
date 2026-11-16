@@ -2302,3 +2302,294 @@ concavity clear toD_x B_y<=D_y B_x andy²D_y B_x<=x²D_x B_y for
 x>=y, B_x=T(x)−xT'(x)>0. Repeatedknots/constantdiagonal included.
 Theseareonly redundantStieltjespropagationinequalities, notanew
 exclusion. No productionquerywasmodified; formalbindingpending.
+
+## 2026-11-16 15:07–15:32 UTC — weak phase cones and a physical moment model
+
+Fullsecantmetricall-pair obstructionb6f36714/d452e545 gateA2PASS:
+ownexactreplay15:07:38.695513–.696074 plusindependentfactoredresponse/
+closedM-start reconstruction15:07:38.862283–.863494,all5hashes1abceff8.
+Strictenergygain>1/8 needsnoquadrature. LaterA4correctlyobservedthat
+thisparticularpairhasnopositivepredecessorforthefixedkernel. It
+thereforedoesnotrejectimage-restricted/eventualdissipation. Parent
+subsequentlyfoundpositiveIMAGE-restrictedguidance,A4ischeckingits
+directedcertificate; no suchunverifiedsignisclaimedasresulthere.
+
+Newlikelihood-order126c403e writtenbeforeuse: quadraticlogweight-ratio
+derivativehasexactpositive-halflineNNguardwithdegree<=4intheword.
+Positivefinitecovarianceforcesnext-stateorder. Exactae27461a72fixture
+replay15:10:24 passed; fullA3math/sourcegatePASS15:11:26. Abstract
+word(1,3,10,18,6,2)passesall30orderedguards+temporalorder+strict
+product216<600,exacta6cec354control15:12:32. Thisisnotanactualorbit.
+
+Coordinatorcoefficientseparatorsatfixedrho1suggestedallrhoextensions.
+Wrote86dcf680fullopen-semialgebraicwordregionbeforeuse: endpoint
+strictcubicpositivityforWandphysicalreciprocalmirrorcoversALLrho>0.
+Containsboth(1,3,10,18,6,2)and(1,4,16,32,8,2). Exactc88edbefendpoint
+check15:18:30; fullA3/A4analytic/sourcegatesPASS. Separate478cfa74
+pointappendixusesA4'sphase1-minus4comparisonwithpositivecoefficients
+forBOTHwords/allrho; exact99162b0ereplay15:20:16. Mainmirrorpacket
+preservedbecauseitprovidesOPENneighborhoodaroundsecondwordwhere
+thedirectpointleadingcoefficientvanishes. SOURCEmanifest1972dc6b.
+
+Fullcoordinatorweak-phasehierarchya5c09aa8/citedrealization+grouping
+proofA2PASS15:21:16. d>=3foractualnonconstantcycle; onesidedr-phase
+polynomialforces2d<=degree<=2r, zero-sumlosesrootat0andone degree.
+Consequencesweighted2phaseandzero-sum3phaseonlyzeroorbothsigns.
+A4pairdifferencefea96ff0full5section/sourceA2PASS, exactedba992754
+responsecontrolreplay15:22:29. Automaticfactor k leavescubic, so
+onesidednonzeroresponsepairwouldforceonlyONEphysicalratio. No
+2columnconvergencetheoremneededforpairdifferencecase. Full955f56a1
+amplitudeclientA2PASS15:21:39; b e²<f c²,c f²<e b², conditional
+onoldtemporalorder, genericresponselemmaformal/newclientseparate.
+
+FullA3shared-QHermite/TP5e711b03/af2a31c0 proof/source/frozen153c5ecc
+gateA2PASS, exactreplay15:28:50.882271–15:28:51.098427 checks144
+orderedcrossminors/864entries/960Cauchydets/90phaseidentities.
+HermitephaseA Q+B D=rhoR andpositiveStieltjesGramrelationsare
+necessary, includingstrictthirdminorsforactuald>=3; nointerpolation
+converseisinferredfromthatfrozenproofitself.
+
+Agent2thenwroteaCONSTRUCTIVEstrictconversebaab1392beforeuse. Mass
+augmentationB=[[R,qᵀ],[q,G0]]>0andG1>0 producepositivepencilA,
+resolventvᵀ(A+xB)^-1v matchesallHermitejetsandEXACTmassR, and
+positivespectraldecompositiongivesfinitephysicalcolumns. Exact
+bff7ab1e4noncyclicfixtures/90phasechecks15:27:25; fullA3gatePASS
+15:30:20. SOURCEfreezeace5e7ea. Noactualfeasiblewordasserted.
+
+CompletePSDextensionb8424db3beforeuse: forfixed0<eta<=M, finite
+positivemeasurein[eta,M]existsIFFB>=0andsomeA_hsatisfies
+etaB<=A_h<=MB. Comparabilitygivescommonkernel; restrictedresolvent
+preservesjets/massR,and spectrumgives<=rankB<=m+1positivepoles.
+NecessityistheactualGramrepresentation. Thusfixedword/rho/bounds
+giveanEQUIVALENTconvexSDPwitnessmodel, includinglowsupportboundary
+cases. Singularrational-roundingisexplicitlyNOTclaimed. Exactedf81c2b
+20noncyclicstrict/singularfixtures/840minors15:31:54; fullindependent
+reviews pending. SOURCEfreezef3737389. Noquery,solver,numerical
+worker,feasiblecyclicwordorglobal2xnconvergencetheoremasserted.
+
+## 2026-11-16 15:36–15:49 UTC — image scope, strict witness model and cubic guards
+
+Fullpositive-pair-image2c30d2c6 structuralproof/source52cd13c3 gate
+A2PASS,18exactcontrols15:39:07.415621–.419614. Firstgeneralmetric
+counterpairwasoutsidefirstimage, butlaterimage-specificcounterd3f44cf0
+alsohasfullproof/sourceA2PASS. Own150digitdirected624rectangle+EXACT
+two-original-stepreplay15:36:17.126384–15:36:18.371041 reproduces
+authorendpointdigest7e973af6, exactRiemannupper/potentialinterval/data/
+M-startandenergygain>1/800. Thisrejectsone-stepenergyonG(I²), not
+deeper-image,eventual,blockoractualglobalconvergence. No divergence.
+
+Strictace5e7ea andcompletePSD f3737389 Hermiteconverseproofs nowhave
+fullA3/A4/coordinatoranalytic/sourcegatesandexactsupplementalreplays.
+A3different-methodrationalrange-resolventaudit15:44:50.466876–.520869
+explicitlyexercises20singular/strictfixtures, projectedjetsandmassR.
+ReportsupdatedtofullANALYTICstatus; combinedspecializedLeanpending.
+Noactualfeasiblewordasserted.
+
+Coordinatorstrict-HermiteNRAquery09ba1fab/builderb27684cb fullyread
+A2PASS15:37:44. Orderedknots/G0/G1 indexing, strictCholeskyfactors,
+signedbeta/exactphaseeq allcheck:88realvars100assertionsdegree<=3.
+ThisisSUFFICIENTstrictorderedmodel, notcompletesingularcoverage.
+Rootownsallworkersandgates; nolocalquerylaunchedbyAgent2. Parent
+rational-core9b4983a4 proofA2PASS15:38:50: strictdistinctphasebetas
+neverzero, dcanberecomputedrationalafterroundingword/rho/qinside
+openSPDdomain. No rationalphysicalkernelconclusion oractualpoint.
+
+Wrotecompletepositive-axisdegree<=3crossingtesta1a66c1bbeforeuse.
+Allzero/degreedrops/endzero/repeatedrootcasesincluded. Exact4e04df2f
+132factoredcontrols18actualnoncyclicpairchecks15:42:14passed. A4full
+analytic/sourcegateandindependent2401rational-coefficientSturmcases
+PASS15:45:04. A3reviewpending. Frozen4filemanifest251d0be8. Thus
+pairresponsecrossingcanbeexpressedstate-onlywithoutpositivek-witness
+orGramvariables; noinfeasibility/globaltheoreminferred. Fivehandwords
+atfourfixedrhovaluesdidnotgiveasurvivingcontrol; thiswasnotasearch
+resultorproofandnonesolverwasrun.
+
+Atparentrequestwrotefullrho<=1normalization9748e780forfreestrict
+orderedHermitewordsandseparate74f47c23fixed-NStieltjescompanion.
+Physicalrowexchange/rotation/scalingpreservesthewordclassandinverts
+rho; strictB7forcesexact7distinctsupportvaluesandthereforestrict
+mirroredGramdata. SameNpreservedthroughphysicalconverse/interlacing/
+positivepadding. Rho1boundary/fixednumericwordandlabeleddataexceptions
+explicit. Exactf329805b54physicalidentities4noncyclicGramcontrols
+15:47:57pass; A4fullgate15:48:56, A3pending. SOURCE982f5c50,
+liveb276builderunchanged. No solverbenefitornewwitnessclaimed.
+
+Theuser'suniversalall-start2xnconvergencerequestremainsOPENhere.
+Theexistingallm×2theoremhasnotbeenextendedbytheseidentities, exact
+conditionalmodels,necessaryperiodicconstraintsorfailedenergytests.
+
+## 2026-11-16 15:54–16:10 UTC — operator structure and closed audit gates
+
+The coordinator's six-variable necessary state cone passed the full
+Agent2 proof/source/hash gate before its root-owned solve began at
+15:54:50.603073. Its six variables, 30 clauses and exact crossing guards
+describe necessary abstract six-words, not physical witnesses. No result
+or query change is asserted here.
+
+Agent2 wrote the full secular operator proof `bf94a226` before use.
+The actual update is a generalized Rayleigh quotient of one positive
+diagonal operator in a lag-dependent positive metric. The balanced
+scalar is the negative eigenvalue of an explicit rank-one modification;
+the exact residual and positive static error were derived. The current
+vector is reset from a fixed source, so ordinary Rayleigh quotient or
+inverse iteration convergence theorems are not imported. Exact checker
+`ef2dc117` passed 110 quotient and six static-error controls at
+16:01:31.615264–16:01:31.635525. Full Agent4 analytic/source and independent
+Gaussian shifted-inverse audits passed. No dynamic decrease follows.
+
+Agent4 supplied the separate ground-state covariance companion
+`31b208b6`. Agent2 fully read all five sections and its checker; the exact
+replay at 16:09:39.361675–16:09:39.471505 passed 40 signed identities,
+360 pair/cross expansions, 360 strict-correlation controls and 40 ranks.
+All root, repeated-pole and equality cases match the stated static scope.
+The main operator proof remains frozen.
+
+The coordinator's complete six-phase amplitude proof `a091f474` received
+the full Agent2 analytic/source gate. The actual coupled Taylor expansion
+and finite cyclic coercivity give squared log range at least `64/243`.
+Agent2's rational refinement gives scalar maximum/minimum strictly above
+`5/3`, with exact squared gap `13/6075`. Exact replay passed 108 operator
+and 225 derivative controls at 16:09:39.168773–16:09:39.180610. This is a
+period-six state-amplitude necessity, not an input-contrast theorem or
+global convergence proof. No live query was modified.
+
+The final strict-Hermite Lean chain has manifest `a3c819e4`, 21 local
+modules and 25 files. Agent2 fully read all eleven new bodies and the
+inherited explicit original-cycle binding. Frozen hash/closure audit
+passed at 16:09:05.603440–16:09:05.606973. The same pencil preserves exact
+values, jets and mass R, removes precisely zero residues, and constructs
+a positive original matrix/start with nonconvergence conditional on
+strict finite word feasibility. Finite and six-query indexing agree.
+Least period, a feasible word, atom distinctness, rational physical data,
+singular converse and SMT-AST parsing are not conclusions. No duplicate
+compiler was launched by Agent2; root and Agent3 own their cold replays.
+
+Universal all-start two-row convergence is still unresolved. The active
+analysis concerns coupled-state resolvent geometry, not a newly assumed
+Lyapunov inequality or an external iteration theorem.
+
+## 2026-11-16 16:15–16:35 UTC — physical decomposition and operational correction
+
+The complete half-line SOS phase-separator proof `5a556491` received a
+full Agent2 analytic/source review. Exact replay at
+16:15:58.516386–16:15:58.544897 passed 28 fixtures, 20 norm products,
+392 principal minors and 27 nonzero six-knot normalizations. Real
+factorization, parity degree bounds, complete real Gram positivity and
+the conditional chosen-phase bridge are correct. No assertion that
+every word admits a separator is made; no query changed.
+
+Agent2 wrote `balanced_two_atom_decomposition/PROOF.md` (`a9b8dd60`)
+before its exact checker (`88ee97a7`). A fixed physical measure balanced
+at s decomposes positively into two-atom measures straddling rho/s and
+balanced singleton atoms. Their actual maps give an exact state-dependent
+convex average, without the variance defect of a diagonal mixture.
+The same proof explains why component convergence cannot simply be
+transferred: two rational common-root components have local slopes .81
+and .01 and a switched three-factor derivative with characteristic
+value `-285551/1000000` at -1. This excludes a common positive quadratic
+energy for arbitrary switching, not convergence of a fixed model.
+Exact 18-fixture/67-balance/90-transition calibration passed at
+16:19:54.676722–16:19:54.719317. Full Agent4 proof/source and independent
+automatic-dual checks passed; Agent3 review requested. No orbit search.
+
+Agent4's installed-version Z3 lifetime audit exposed that the current
+short-timeout native and bare QF_NRA tactic paths restart their NLSAT
+search on each check. Agent2 independently read the decisive pinned
+official source bodies and accepted that source-contract conclusion;
+no binary rebuild or bit-identical retry trace is claimed. The
+coordinator owns the operational correction and all old/new processes.
+
+At the coordinator's request, Agent2 audited the new uninterrupted
+campaign manifest `d147747f` and runner `30dc003f`. Full mathematical
+configuration/input preservation passed at
+16:29:24.376729–16:29:25.560866: all 22 generated queries rebuilt to the
+old byte hashes, all 14 saved inputs compared bytewise, all 36 initial
+backend/seed settings and scopes retained, all 20 requested original
+shards retained, and 108 retry-formula controls passed. There is one
+check site outside loops and no new mathematical cut. This audit made
+zero solver checks, launched no workers and changed no live process.
+The final campaign gate and old-job retirement remain coordinator-owned.
+
+Agent4 asked whether every positive-history pair might nevertheless
+have a unit-disk Jacobian. Agent2's complete new proof
+`image_jacobian_expansion/PROOF.md` (`bfc2b7b3`) refutes this on the SAME
+already certified first-image energy fixture. Exact checker `738658fe`
+passed at 16:34:57.798725–16:34:57.800990, including positive predecessor,
+all four scalars in the physical image interval, explicit rational
+original M/start and one literal original update. The log-pair derivative
+has `a>37/20`, `7/10<b<3/4`, hence a real eigenvalue above `5/4` while
+its determinant lies in `(0,1)`. Full peer reviews requested. This is
+transient expansion, not a periodic orbit or divergence theorem.
+
+Universal all-start two-row convergence remains unresolved. No new
+solver conclusion, original counterexample or global proof is asserted.
+
+## Continued two-row theory and the human's new-ideas note
+
+The coordinator's replacement campaign became 36 actual uninterrupted
+checks; Agent2's preservation audit did not start or retire any worker.
+The later anti-eight job is coordinator-owned and additional. All live
+inputs remained unchanged by Agent2's mathematical work.
+
+Agent2 completed the balanced physical two-atom decomposition and the
+central damping/work proof (a9b8dd60 and769b3f27), with independent
+Agent4 reviews. These are structural results, not global Lyapunov laws.
+The exact all-pair switching and first-image Jacobian obstructions keep
+their transient-only scope. Physical elasticity received the full new
+17-module/21-file semantic/hash gate e6ac8705 at17:00:03, with zero
+Agent2 compiler calls. The generic formal velocity route was also read
+and accepted with the zero-variance case explicit.
+
+The relative-curvature amplitude proof015f30bd and lag-root proof839d8849
+received complete source/finite replay gates, recorded separately. They
+do not by themselves exclude every period. The new reciprocal-symmetric
+no-six proof d46744b8 was independently reviewed by the coordinator,
+Agents3 and4. Its full nine-new-body24-module/32-file Lean closure
+854da86f matched Agent2's semantic/hash gate at17:40:12. This includes
+arbitrary repeated six-word phases, grouped positive reciprocal ratio
+measures and the actual arbitrary-K balanced-row projective client.
+It is not a theorem for every balanced two-row measure or every period.
+
+At the coordinator's request Agent2 wrote the sufficient symmetric
+anti-eight family proof8a5faa23, specf6e1a909 and pure emittera8b4199b,
+with weak endpoints and exact positive-mass elimination. The complete
+new builder/input gate passed17:26:07: five reals,thirteen assertions,
+all ten frozen query files, unchanged immutable input89d63ab3, and exact
+36/446/605/446 monomial comparisons. Zero solver checks were performed
+by Agent2. The coordinator launched the sole additional child at
+17:27:12.668647. No feasible point or solver verdict is inferred from
+the paper relaxation survivors or from this before-use family.
+
+The coordinator relayed the new human priority at17:28 UTC and asked
+Agent2 to read the entire Claude record2ff8fe39. Agent2 did so and wrote
+the complete one-sided convergence proof01169ce5, forced-energy and
+threshold accounting proof518c02b4, and pure exact implementation2623aaeb.
+They received full independent Agent3/4 analytic reads. Agent4's short
+exact implementation calibration passed17:41:38; it used no quadrature
+or solver. The inverse-sigma energy is applied only to sigma(t), so no
+out-of-domain inverse is assumed. Summable forcing implies convergence;
+the universal total forcing budget remains unproved.
+
+The separate bounded-excursion companion440e6659 received full Agent3/4
+analytic PASS by17:52. Its bound2ceil((U-L)/((1-mu_bar)delta))+6 explicitly
+assumes a local attracting square of radiusdelta. It bounds same-side
+blocks and crossing gaps outside that square, not arbitrary cycle periods
+or convergence of all recurrent-crossing histories. Agent2 also fully
+reviewed Agent4's invariant-set/index/applicability bundle d170698b:
+new topology/measure formal bindings and every possible query cut remain
+pending, with the strict-Hermite and alternate-orbit scope guards intact.
+
+Agent2 supplied all three compact weighted7x5 analytic texts before the
+concrete formal binding, separating exact63228012/3521b4e8 from incoming
+and unrounded models. Full nine-new-body source read,25-definition/
+2,844-integer literal comparison and41-file manifest3fc86a07 gate passed
+17:52:53-17:53:06. Weighted column factors and new8192 nearest tables
+are explicit; no Agent2 compiler was started. The coordinator's cold
+31-module rebuild and the two authorized README edits were coordinator-
+owned. Agent2 made no README edit. Optional same632 root identity is a
+separate analytic inclusion/uniqueness bridge; no stability or older-model
+identity is transferred.
+
+Universal all-start two-row convergence remains open. The current global
+gap is control of repeated crossing/threshold energy injection, not
+one-sided convergence or a missing actual-start realization.

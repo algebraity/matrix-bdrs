@@ -1,0 +1,62 @@
+{
+  "status": "PASS root complete polynomial roundtrip/input/backend prelaunch gate",
+  "recorded_utc": "2026-11-16T17:27:12.270506+00:00",
+  "manifest_sha256": "b036cb8a1493fd9666255ed80d475b9242b7b5cf4b697deef8b31977aee1c6fa",
+  "source_hashes": {
+    "/hdd/math/matrix-bdrs/code/general/uninterrupted_smt_campaign.py": "30dc003f17c1f85b51e51c1d3ae69724c83e09bbdc79a3b6a201441fe86c8249",
+    "/hdd/math/matrix-bdrs/code/general/solver_backend_compare.py": "1bfe174113fa389f4822197ed22f1a667110f0d450a87d59f4e795c229077d0d",
+    "/hdd/math/matrix-bdrs/code/general/solver_backend_compare_cnf.py": "8988b584c388b97e2ab5efc7c53042341458054a27328be43d0b2ce344d6b881",
+    "/hdd/math/matrix-bdrs/code/3x3/periodic_smt_campaign/query.py": "6d4128e2d2e1406d1ad82fb1a74180983a9b01509fffb7e42cf2df11bfa34019",
+    "/hdd/math/matrix-bdrs/proofs/2x3/symmetric_antiperiodic_eight/PROOF.md": "8a5faa23e453d0f7b15bf05da331dd3b38268b76fbb19ddacdcb42fe14681bfc",
+    "/hdd/math/matrix-bdrs/proofs/2x3/symmetric_antiperiodic_eight/EMITTER_SPEC.md": "f6e1a9098621262d1ca491d8e006fb090771f497c0355185e555fddbdea3c1a9",
+    "/hdd/math/matrix-bdrs/code/2x3/symmetric_antiperiodic_eight/polynomials.py": "a8b4199be98734001b7cf84c1250215817e037b869e6800a02ec9ac34e006111",
+    "/hdd/math/matrix-bdrs/code/2x3/symmetric_antiperiodic_eight/build.py": "8f57b2890993b4a2cb8f79f4b1a21bf68d51803c835ef7222b1e642d137d0edb",
+    "/hdd/math/matrix-bdrs/code/2x3/symmetric_antiperiodic_eight/check.py": "a83c092bfead3051cc478b59bbccac349d390bfab79976b4141c9bbfd80d0fc2",
+    "/hdd/math/matrix-bdrs/.work/symmetric-eight-p8-20261116-1722/input.smt2": "89d63ab334fd97e11b9d5d4f341a2513ed5a88a628d8b1fdfe9937941237cdc8"
+  },
+  "all10hashes_preserved": true,
+  "variables": [
+    "T",
+    "d",
+    "a",
+    "q",
+    "p"
+  ],
+  "assertions": 13,
+  "exact_expanded_coefficient_roundtrip_identical": true,
+  "expanded_term_counts": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    36,
+    446,
+    605,
+    446
+  ],
+  "associative_AST_shape_differences": [
+    9,
+    10,
+    11,
+    12
+  ],
+  "roundtrip_note": "Raw builder serialization and every parsed assertion sexpr match exactly; parser may regroup associative arithmetic nodes. Independent unbounded Fraction coefficient normalization proves full polynomial equality. No formula changed.",
+  "all13guard_and_equation_sexprs_expected": true,
+  "all_backend_forwarded_ASTs_identical": true,
+  "backend": "native_nlsat_cnf",
+  "seed": 17,
+  "solver_checks": 0,
+  "workers_launched_before_gate": 0,
+  "peer_gate_receipts": [
+    "results/2x3/symmetric_antiperiodic_eight/AGENT2_PRELAUNCH.json",
+    "results/2x3/symmetric_antiperiodic_eight/AGENT3_PRELAUNCH.json",
+    "results/2x3/symmetric_antiperiodic_eight/AGENT4_PRELAUNCH.json"
+  ],
+  "owner_session": 11256,
+  "scope": "Sufficient balanced reciprocal-symmetric2x3 anti-period8 physical-witness family only. SAT requires independent exact/interval actual-phase and original-start certification. UNSAT remains unverified without checked proof and does not classify general2row/3x3 or aperiodic behavior."
+}

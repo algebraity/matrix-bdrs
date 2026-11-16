@@ -1,0 +1,18 @@
+{
+  "status": "PASS full analytic and source review",
+  "recorded_utc": "2026-11-16T17:53:16.580550+00:00",
+  "manifest_sha256": "374172ec90296370cac09f80e4b8bf5c2adc3927d54e9052fd70d90e764b2442",
+  "frozen_source_hash_checks": {
+    "proofs/2xn/threshold_jump_energy/PROOF.md": true,
+    "code/2xn/threshold_jump_energy/expressions.py": true
+  },
+  "additional_sources_read": {
+    "code/2xn/threshold_jump_energy/independent_audit.py": "0dfbcf59dc1e59e8ac4f752638cb8ef55b69cd0812fd35b3dac5ce516302908e"
+  },
+  "own_solver_checks": 0,
+  "own_worker_launches": 0,
+  "own_compiler_runs": 0,
+  "own_quadrature_calls": 0,
+  "own_execution_replay": false,
+  "scope": "Universal analytic proof and complete supplied pure-source read; prior independent finite calibration remains separate. No global two-row convergence or production-query change."
+}

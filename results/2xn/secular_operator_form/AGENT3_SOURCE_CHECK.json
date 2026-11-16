@@ -1,0 +1,36 @@
+{
+  "status": "PASS all five frozen covariance files plus main checker snapshot",
+  "checked_utc": "2026-11-16T16:18:54.051074+00:00",
+  "manifest_sha256": "9b9f08314550aeb54ec9dbe8f71dc392823261f627483975ec8dc35305980506",
+  "files": {
+    "proofs/2xn/secular_operator_form/GROUND_STATE_COVARIANCE.md": {
+      "expected": "31b208b64da9c20b426b2ebb042180ec788fe57916f8ac827b25b4cc81f2a49a",
+      "actual": "31b208b64da9c20b426b2ebb042180ec788fe57916f8ac827b25b4cc81f2a49a"
+    },
+    "code/2xn/secular_operator_form/check_covariance.py": {
+      "expected": "b4be4cbf66fe739c19a4eebb4f4cb10c4557f4385bb3711f584f5e957d1b8dbd",
+      "actual": "b4be4cbf66fe739c19a4eebb4f4cb10c4557f4385bb3711f584f5e957d1b8dbd"
+    },
+    "results/2xn/secular_operator_form/ground_state_exact_check.json": {
+      "expected": "b3b60a8648d511a74b9ec6f50f82091c508cabd4c18d0e3fad93085388421cf0",
+      "actual": "b3b60a8648d511a74b9ec6f50f82091c508cabd4c18d0e3fad93085388421cf0"
+    },
+    "results/2xn/secular_operator_form/GROUND_STATE_COVARIANCE.md": {
+      "expected": "d9a2bcb1eda4947904639199b7d8cd0b4ba57559bec6565a66da2f0fec4ad7f4",
+      "actual": "d9a2bcb1eda4947904639199b7d8cd0b4ba57559bec6565a66da2f0fec4ad7f4"
+    },
+    "proofs/2xn/secular_operator_form/PROOF.md": {
+      "expected": "bf94a226a042544d187b6d1306d9cf94f57cb6a122d05be7170da8fd083e7d1d",
+      "actual": "bf94a226a042544d187b6d1306d9cf94f57cb6a122d05be7170da8fd083e7d1d"
+    },
+    "code/2xn/secular_operator_form/check.py": {
+      "actual": "ef2dc1179e932af929e6220e19ef5eed1a2239e42677b7c544377fea1130590d",
+      "scope": "Additional source snapshot; not part of the five-file covariance manifest."
+    },
+    "results/2xn/secular_operator_form/exact_check.json": {
+      "actual": "f8874b0da238e2ee9ed84de7d46fdaaf050913e2c86e56988690a9a559a10fa2",
+      "scope": "Additional source snapshot; not part of the five-file covariance manifest."
+    }
+  },
+  "solver": null
+}

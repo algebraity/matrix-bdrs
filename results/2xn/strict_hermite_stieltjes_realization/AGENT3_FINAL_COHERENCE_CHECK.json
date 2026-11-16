@@ -1,0 +1,14 @@
+{
+  "status": "PASS frozen strict closure and new local document links",
+  "checked_utc": "2026-11-16T16:19:18.915127+00:00",
+  "manifest_sha256": "a3c819e42e7f403a4677de21e34c988a93c1949fe4d7e31f7b6f7fd86304bd15",
+  "frozen_files": 25,
+  "documents": 7,
+  "local_links": 35,
+  "broken": [],
+  "root_rebuild_receipt_observed": false,
+  "subsequent_root_receipt_observed_utc": "2026-11-16T16:31:34.506736+00:00",
+  "subsequent_root_receipt": "ROOT_LEAN_REBUILD.json",
+  "subsequent_root_status": "PASS",
+  "note": "Earlier root_rebuild_receipt_observed checked only the conventional ROOT_REBUILD.json filename; actual completed root evidence is ROOT_LEAN_REBUILD.json and is now linked in both verification documents."
+}

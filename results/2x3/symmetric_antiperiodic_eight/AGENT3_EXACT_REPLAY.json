@@ -1,0 +1,20 @@
+{
+  "status": "PASS exact physical symmetric anti-eight calibration",
+  "started_utc": "2026-11-16T17:25:41.249244+00:00",
+  "stopped_utc": "2026-11-16T17:25:41.273061+00:00",
+  "arithmetic": "Unbounded Fraction physical response and original-update algebra",
+  "cleared_phase_controls": 144,
+  "positive_eta_elimination_controls": 9,
+  "reciprocal_response_controls": 144,
+  "weak_endpoint_fixtures": 9,
+  "least_period_eight_word_controls": 12,
+  "literal_original_updates": 18,
+  "solver_checks": 0,
+  "source_hashes": {
+    "proofs/2x3/symmetric_antiperiodic_eight/PROOF.md": "8a5faa23e453d0f7b15bf05da331dd3b38268b76fbb19ddacdcb42fe14681bfc",
+    "proofs/2x3/symmetric_antiperiodic_eight/EMITTER_SPEC.md": "f6e1a9098621262d1ca491d8e006fb090771f497c0355185e555fddbdea3c1a9",
+    "code/2x3/symmetric_antiperiodic_eight/polynomials.py": "a8b4199be98734001b7cf84c1250215817e037b869e6800a02ec9ac34e006111",
+    "code/2x3/symmetric_antiperiodic_eight/check.py": "a83c092bfead3051cc478b59bbccac349d390bfab79976b4141c9bbfd80d0fc2"
+  },
+  "scope": "Finite calibration of sufficient physical family only. No cyclic feasible tuple, counterexample, global convergence, rational-density claim or solver verdict."
+}

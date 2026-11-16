@@ -1,0 +1,59 @@
+{
+  "status": "PASS full semantic source read and frozen closure hash audit",
+  "started_utc": "2026-11-16T16:09:05.603440+00:00",
+  "stopped_utc": "2026-11-16T16:09:05.606973+00:00",
+  "reviewer": "Agent2",
+  "manifest_sha256": "a3c819e42e7f403a4677de21e34c988a93c1949fe4d7e31f7b6f7fd86304bd15",
+  "matched_files": 25,
+  "Lean_modules": 21,
+  "new_modules_fully_read": [
+    "lean/2xn/strict_hermite_stieltjes_realization/PencilAlgebra.lean",
+    "lean/2xn/strict_hermite_stieltjes_realization/HermitePencilData.lean",
+    "lean/2xn/strict_hermite_stieltjes_realization/SchurPositive.lean",
+    "lean/2xn/strict_hermite_stieltjes_realization/PencilWhitening.lean",
+    "lean/2xn/strict_hermite_stieltjes_realization/SpectralMoments.lean",
+    "lean/2xn/strict_hermite_stieltjes_realization/StrictInterpolation.lean",
+    "lean/2xn/strict_hermite_stieltjes_realization/HermiteResponse.lean",
+    "lean/2xn/strict_hermite_stieltjes_realization/HermitePeriodicWitness.lean",
+    "lean/2xn/strict_hermite_stieltjes_realization/FiniteHermiteWitness.lean",
+    "lean/2xn/strict_hermite_stieltjes_realization/CholeskyPositive.lean",
+    "lean/2xn/strict_hermite_stieltjes_realization/SixHermiteWitness.lean"
+  ],
+  "all_hashes_match": true,
+  "all_new_imports_resolved": true,
+  "no_new_sorry_admit_axiom": true,
+  "compiler_replayed_by_this_audit": false,
+  "semantic_checks": [
+    "one source v=B e_none preserves exact value/jet/mass",
+    "SPD G1 implies SPD completed A with unit Schur remainder",
+    "symmetric square-root congruence preserves same resolvent and B-quadratic jet",
+    "spectral positive poles and one nonnegative residue vector for all positive x",
+    "explicit positive-residue support removes all and only zero masses; exact total R and size <=card(I)+1",
+    "partial-fraction phase identity uses k=1/s and exact cyclic predecessor/current/successor",
+    "finite modulo-p equations lift to all natural times; nonconstancy supplied by injective phase knots",
+    "same positive original M=matrix(k,1)*profile(x1), v=profile(x1)/profile(x0), equal-total positive marginals and actual matrix nonconvergence",
+    "six-query client rotates its predecessor/current/successor equations to finite transition orientation"
+  ],
+  "not_claimed": [
+    "existence of feasible strict data",
+    "singular PSD converse",
+    "least matrix-tail period",
+    "exact number of distinct poles",
+    "rational physical kernel or start",
+    "SMT AST parsing or solver verification",
+    "global two-row convergence"
+  ],
+  "source_hashes": {
+    "lean/2xn/strict_hermite_stieltjes_realization/PencilAlgebra.lean": "71f0312f28a28e7da23ada7f771a57d512d412b8952afadf6f0ff932af7da428",
+    "lean/2xn/strict_hermite_stieltjes_realization/HermitePencilData.lean": "6b2fef82af585e8a304bb980fe27430d861454f36e34224730de2f811ed63215",
+    "lean/2xn/strict_hermite_stieltjes_realization/SchurPositive.lean": "e6c559020420265b1b0986e893fbdf11184756721dad679f49b4eccd1f4a6661",
+    "lean/2xn/strict_hermite_stieltjes_realization/PencilWhitening.lean": "94ea8487e7eab1f7a26829f1073520da84e871a1bb06949284d06c49e9da65db",
+    "lean/2xn/strict_hermite_stieltjes_realization/SpectralMoments.lean": "add6e595428323ef46ea4965b3a5e4c1d25b4788941bf6b8ec3aea5454acb1fa",
+    "lean/2xn/strict_hermite_stieltjes_realization/StrictInterpolation.lean": "454e01147c2b8e8d17621fd5f40fed938cb0d35994404651015677d9d8a71c51",
+    "lean/2xn/strict_hermite_stieltjes_realization/HermiteResponse.lean": "53e71396d8367110a464d9111377c8a09c898dc633793a0ef852b33c63a7a652",
+    "lean/2xn/strict_hermite_stieltjes_realization/HermitePeriodicWitness.lean": "432d638d894e6e9f971cd5d164b050ba9852ca6ccd508b957cd583c00275466b",
+    "lean/2xn/strict_hermite_stieltjes_realization/FiniteHermiteWitness.lean": "7964776aa62da38bf9bf39ccd3a8b83250ea995f13cb45dceed644cd5780476d",
+    "lean/2xn/strict_hermite_stieltjes_realization/CholeskyPositive.lean": "588fefbae04b25207a764d0b61d7f40045df8026c3a3f47de1fe17f16459f7ab",
+    "lean/2xn/strict_hermite_stieltjes_realization/SixHermiteWitness.lean": "c97ef34a973512ecc4c13efe31538457d892f96eb93a23b1433341ec58a87283"
+  }
+}

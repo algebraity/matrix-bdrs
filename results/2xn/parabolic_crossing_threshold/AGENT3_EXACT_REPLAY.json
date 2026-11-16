@@ -1,0 +1,122 @@
+{
+  "status": "PASS exact crossing-threshold calibration",
+  "started_utc": "2026-11-16T17:28:11.631344+00:00",
+  "stopped_utc": "2026-11-16T17:28:11.788544+00:00",
+  "arithmetic": "Exact symbolic polynomial identities and Fraction finite sums",
+  "universal_identities": 6,
+  "normalized_physical_models": 6,
+  "endpoint_sign_controls": 12,
+  "parabolic_factor_controls": 54,
+  "strict_ratio_derivative_controls": 54,
+  "strict_upcross_controls": 40,
+  "strict_downcross_controls": 72,
+  "models": [
+    {
+      "ratios": [
+        "1/9",
+        "2/3",
+        "4"
+      ],
+      "masses": [
+        "1/7",
+        "1/2",
+        "5/14"
+      ],
+      "rho": "1",
+      "J0": "7/9",
+      "J_infinite_scaled": "-9/8",
+      "J1": "0"
+    },
+    {
+      "ratios": [
+        "1/2",
+        "100"
+      ],
+      "masses": [
+        "297/398",
+        "101/398"
+      ],
+      "rho": "1",
+      "J0": "99/4",
+      "J_infinite_scaled": "-99/200",
+      "J1": "-539/10201"
+    },
+    {
+      "ratios": [
+        "1/16",
+        "1",
+        "16"
+      ],
+      "masses": [
+        "3/7",
+        "1/7",
+        "3/7"
+      ],
+      "rho": "1",
+      "J0": "675/112",
+      "J_infinite_scaled": "-675/112",
+      "J1": "0"
+    },
+    {
+      "ratios": [
+        "1/4",
+        "4",
+        "1/2",
+        "2"
+      ],
+      "masses": [
+        "1/6",
+        "1/3",
+        "1/10",
+        "2/5"
+      ],
+      "rho": "3/2",
+      "J0": "29/40",
+      "J_infinite_scaled": "-29/40",
+      "J1": "0"
+    },
+    {
+      "ratios": [
+        "1/4",
+        "1/4",
+        "2",
+        "9"
+      ],
+      "masses": [
+        "1/10",
+        "1/5",
+        "2/5",
+        "3/10"
+      ],
+      "rho": "179/121",
+      "J0": "10143/4840",
+      "J_infinite_scaled": "-4067/3630",
+      "J1": "-833/72600"
+    },
+    {
+      "ratios": [
+        "1/8",
+        "1/2",
+        "3",
+        "32"
+      ],
+      "masses": [
+        "5/17",
+        "3/17",
+        "2/17",
+        "7/17"
+      ],
+      "rho": "1949/1417",
+      "J0": "2366305/192712",
+      "J_infinite_scaled": "-6459905/2312544",
+      "J1": "-14685155/419726736"
+    }
+  ],
+  "solver_checks": 0,
+  "worker_launches": 0,
+  "source_hashes": {
+    "proofs/2xn/parabolic_crossing_threshold/PROOF.md": "9621bb34486545797273574cb887df8a2f10486ca63e75e623c8a3388f5661ab",
+    "code/2xn/parabolic_crossing_threshold/check.py": "2e1bf2a1f85c58219ff2d75ecfd77f7373f70a03222a3a8befe4d4cb05546f8d"
+  },
+  "scope": "Finite same-model identities and conditional six-word exclusion. No actual cyclic tuple or global convergence conclusion."
+}

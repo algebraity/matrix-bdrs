@@ -1,0 +1,26 @@
+{
+  "status": "PASS exact reciprocal-symmetric no-six controls",
+  "started_utc": "2026-11-16T17:09:51.685854+00:00",
+  "stopped_utc": "2026-11-16T17:09:51.724748+00:00",
+  "arithmetic": "Unbounded Fraction and sparse polynomial coefficient identities",
+  "universal_polynomial_identities": 4,
+  "paired_response_controls": 80,
+  "exact_moment_endpoint_controls": 25,
+  "exact_concave_quadratic_controls": 60,
+  "upward_crossing_controls": 45,
+  "downward_crossing_controls": 45,
+  "reciprocal_transition_controls": 125,
+  "includes_repeated_poles": true,
+  "includes_constant_measure": true,
+  "solver_checks": 0,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "source_hashes": {
+    "proofs/2xn/reciprocal_symmetric_no_six/PROOF.md": "d46744b8bf533a76ff45ca847f064fa1653a236e43ca88fbf0d799fa9fb01ca3",
+    "code/2xn/reciprocal_symmetric_no_six/check.py": "ed0198c94e7ec25e9ed399d88d4dbf83f9346a5787dc53f81e7cf31d9e68c228",
+    "proofs/2xn/lag_root_product_constraints/PROOF.md": "839d8849d91eaf2b405014092ed7c39cf4db282781b5df057dd103284e1031a6",
+    "proofs/2xn/six_cycle_ordering/PROOF.md": "2c6f918910057020edc7157bd12c1fee838e7da79125aa620632d00ab46dd0b4",
+    "proofs/2x3/symmetric_antiperiodic_family/PROOF.md": "a64386b6c871a56ddbf9143ebcc0cd5d41ac3cd46892f600cf5308688c3ccacb"
+  },
+  "scope": "Exact identities supplement the universal analytic no-period-six theorem for balanced reciprocal-symmetric finite measures. No checked solver UNSAT, general balanced-row result, all-period exclusion, global convergence or new physical counterexample."
+}

@@ -1,0 +1,18 @@
+{
+  "status": "PASS full semantic/source/frozen closure audit",
+  "recorded_utc": "2026-11-16T16:09:14.835060+00:00",
+  "manifest_sha256": "a3c819e42e7f403a4677de21e34c988a93c1949fe4d7e31f7b6f7fd86304bd15",
+  "new_sources": 11,
+  "Lean_modules": 21,
+  "frozen_files": 25,
+  "all_file_hashes_match": true,
+  "local_dependency_order_complete": true,
+  "no_new_sorry_admit_axiom": true,
+  "axiom_claim": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Strict Hermite positive-pencil construction, exact finite positive-pole/mass/jet interpolation, response-to-actual-scalar binding, arbitrary finite positive cyclic word and six-query-orientation clients constructing positive equal-total original BDRS nonconvergence witnesses conditional on their exact strict feasibility premises. No feasible word, query AST theorem, singular converse, rational physical kernel, exact pole distinctness, least matrix-tail period, global convergence or solver result is asserted.",
+  "compiler_run_by_agent4": false
+}

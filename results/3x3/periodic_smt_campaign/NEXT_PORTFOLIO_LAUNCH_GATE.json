@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T15:05:55.413329+00:00",
+  "manifest_sha256": "010401b2b19b36d51c621f117d1ba34008e590657cfd8781086c6158afb244fb",
+  "independent_audit_sha256": "594b53b0acbfce740a87bcca7a2f785108568aec264e9ff38a68a88d980eeb54",
+  "gates": [
+    {
+      "name": "matrix-p4-free-cubic",
+      "runtime": ".work/matrix-p4-free-cubic-20261116-1503",
+      "opened_utc": "2026-11-16T15:05:55.411944+00:00"
+    },
+    {
+      "name": "matrix-p5-free-cubic",
+      "runtime": ".work/matrix-p5-free-cubic-20261116-1503",
+      "opened_utc": "2026-11-16T15:05:55.412285+00:00"
+    },
+    {
+      "name": "matrix-p6-free-cubic",
+      "runtime": ".work/matrix-p6-free-cubic-20261116-1503",
+      "opened_utc": "2026-11-16T15:05:55.412548+00:00"
+    },
+    {
+      "name": "matrix-p6-family-complement-cubic",
+      "runtime": ".work/matrix-p6-family-complement-cubic-20261116-1503",
+      "opened_utc": "2026-11-16T15:05:55.412769+00:00"
+    },
+    {
+      "name": "two-row-p7-complete-native",
+      "runtime": ".work/two-row-p7-complete-native-20261116-1503",
+      "opened_utc": "2026-11-16T15:05:55.413004+00:00"
+    },
+    {
+      "name": "two-row-p8-complete-native",
+      "runtime": ".work/two-row-p8-complete-native-20261116-1503",
+      "opened_utc": "2026-11-16T15:05:55.413232+00:00"
+    }
+  ],
+  "scope": "Production checks authorized only after complete exact source/config/input audits; no result inferred."
+}

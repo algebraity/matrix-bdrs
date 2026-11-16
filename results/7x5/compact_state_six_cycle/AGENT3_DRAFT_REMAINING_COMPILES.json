@@ -1,0 +1,44 @@
+[
+  {
+    "module": "CompactSevenFiveRounding",
+    "started_utc": "2026-11-16T17:45:18.584818+00:00",
+    "stopped_utc": "2026-11-16T17:45:25.488232+00:00",
+    "exit_code": 0,
+    "log": ".work/agent3-seven-five-rounding-draft.log"
+  },
+  {
+    "module": "CompactSevenFiveSelectorCheck",
+    "started_utc": "2026-11-16T17:45:25.488531+00:00",
+    "stopped_utc": "2026-11-16T17:45:45.002076+00:00",
+    "exit_code": 0,
+    "log": ".work/agent3-seven-five-selectorcheck-draft.log"
+  },
+  {
+    "module": "CompactSevenFiveCenterBounds",
+    "started_utc": "2026-11-16T17:45:45.002265+00:00",
+    "stopped_utc": "2026-11-16T17:45:50.865359+00:00",
+    "exit_code": 0,
+    "log": ".work/agent3-seven-five-centerbounds-draft.log"
+  },
+  {
+    "module": "CompactSevenFiveRoot",
+    "started_utc": "2026-11-16T17:45:50.865584+00:00",
+    "stopped_utc": "2026-11-16T17:45:55.735850+00:00",
+    "exit_code": 0,
+    "log": ".work/agent3-seven-five-root-draft.log"
+  },
+  {
+    "module": "CompactSevenFivePhysical",
+    "started_utc": "2026-11-16T17:45:55.736068+00:00",
+    "stopped_utc": "2026-11-16T17:46:01.555048+00:00",
+    "exit_code": 0,
+    "log": ".work/agent3-seven-five-physical-draft.log"
+  },
+  {
+    "module": "CompactSevenFiveCounterexample",
+    "started_utc": "2026-11-16T17:46:01.555267+00:00",
+    "stopped_utc": "2026-11-16T17:46:08.212534+00:00",
+    "exit_code": 0,
+    "log": ".work/agent3-seven-five-counterexample-draft.log"
+  }
+]

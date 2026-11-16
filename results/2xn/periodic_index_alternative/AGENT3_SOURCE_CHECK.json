@@ -1,0 +1,31 @@
+{
+  "status": "PASS full analytic proof/applicability and supporting source read",
+  "recorded_utc": "2026-11-16T18:09:40.494312+00:00",
+  "manifest_sha256": "d170698b9659c4311a94e9d17182d77b081cc797113185f9a556025b5e4e903a",
+  "frozen_hash_checks": {
+    "proofs/2xn/planar_invariant_set_obstruction/PROOF.md": true,
+    "proofs/2xn/periodic_index_alternative/PROOF.md": true,
+    "proofs/2xn/periodic_index_alternative/QUERY_APPLICABILITY.md": true,
+    "code/2xn/periodic_index_alternative/check_algebra.py": true,
+    "results/2xn/periodic_index_alternative/exact_algebra_check.json": true,
+    "results/2xn/planar_invariant_set_obstruction/REPORT.md": true,
+    "results/2xn/periodic_index_alternative/REPORT.md": true,
+    "references/2xn/furi_pera_spadini_2004_index/metadata.md": true,
+    "references/2xn/ortega_yu_analytic_area/metadata.md": true,
+    "results/general/provenance/CLAUDE_NEW_IDEAS_20261116.md": true
+  },
+  "full_analytic_sources_read": [
+    "proofs/2xn/planar_invariant_set_obstruction/PROOF.md",
+    "proofs/2xn/periodic_index_alternative/PROOF.md",
+    "proofs/2xn/periodic_index_alternative/QUERY_APPLICABILITY.md"
+  ],
+  "complete_checker_read": "code/2xn/periodic_index_alternative/check_algebra.py",
+  "own_execution_replay": false,
+  "topology_formalized": false,
+  "finite_algebra_verifies_topology": false,
+  "production_cut_authorized": false,
+  "own_solver_checks": 0,
+  "own_worker_launches": 0,
+  "own_compiler_calls": 0,
+  "scope": "Classical analytic area/index/applicability review only; new topology/measure/monodromy/emitter Lean clients remain separate. No universal convergence or solver claim."
+}

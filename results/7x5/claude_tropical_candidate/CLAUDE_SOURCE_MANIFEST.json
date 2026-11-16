@@ -1,0 +1,15 @@
+{
+  "recorded_utc": "2026-11-16T17:32:33.201394+00:00",
+  "files": {
+    "results/general/provenance/CLAUDE_NEW_IDEAS_20261116.md": "2ff8fe393d8bb148dae91c94bd35319465b5b63558f03b0207c552fe10dc2ae4",
+    ".work/claude-ideas-20261116/realcand_7x5_seed4_1.json": "f69480b7f7079ac16ae1da71068756761a7a9d1d3c792d32bdc3fe543776c510",
+    ".work/claude-ideas-20261116/realcand_7x5_seed4_2.json": "d6cb159eeddab040e98d14a83319744e29eb3df0b96b0d0b1f2f136b3e08d02b",
+    ".work/claude-ideas-20261116/realcand_7x5_seed5_1.json": "1dd7c697d671a5330f46ee6a4eb461b20d9faef74d40b7d3c4b47c9fac69a8ca",
+    ".work/claude-ideas-20261116/realcand_7x5_seed5_2.json": "84927c2752b2e21472aecb28acfded1cbd8ca516c822df585750c05f3e11d5a7",
+    ".work/claude-ideas-20261116/realcand_7x5_seed6_1.json": "d45c31352d91714c359ba8e3d62630b62ebcc5d609fab96764fde27212688f02",
+    ".work/claude-ideas-20261116/realcand_7x5_seed6_2.json": "14c746de27b252f3d4a7efd774e3938e7e18872743af8499c8dc66b91dcf3968",
+    ".work/claude-ideas-20261116/lift_multistart.py": "046b73888ac14296b19224ad21d9d882d4da21d59332151f1076cf229c28c84d",
+    ".work/claude-ideas-20261116/merged_8x5_1_4.json": "b7d7790644b477a958190d3da775029e95bb8cfcb4b320fe77cdfcb0cefdf9a8"
+  },
+  "scope": "Read-only provenance freeze of external numerical guidance; no certification inferred"
+}

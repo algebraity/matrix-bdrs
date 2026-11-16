@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T16:08:07.822060+00:00",
+  "stopped_utc": "2026-11-16T16:09:33.060433+00:00",
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-strict-hermite-cold-isolated/.work/lean",
+  "all_frozen_hashes_match": true,
+  "files_checked": 25,
+  "manifest_sha256": "a3c819e42e7f403a4677de21e34c988a93c1949fe4d7e31f7b6f7fd86304bd15",
+  "entrypoint": "code/2xn/strict_hermite_stieltjes_realization/check_lean.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/root-strict-hermite-cold.log",
+  "scope": "Independent whole21-module empty-cache rebuild of constructive strict Hermite realization and finite-period positive physical/original nonconvergence bridge under explicit feasibility premises. No feasibleword, general2rowconvergence, query-ASTbinding, singularconverse or rationalphysicalkernel claim.",
+  "ordered_module_exits_zero": true,
+  "module_objects_checked": 21,
+  "all_main_and_copied_hashes_match": true,
+  "top_axiom_lists": {
+    "BDRS.StrictHermite.strict_hermite_positive_masses": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.StrictHermite.positive_finite_interpolation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.StrictHermite.scalar_transition_of_jets": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.StrictHermite.strict_hermite_periodic_word_realization": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.StrictHermite.finite_strict_hermite_witness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.StrictHermite.cholesky_posDef": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.StrictHermite.six_strict_hermite_witness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

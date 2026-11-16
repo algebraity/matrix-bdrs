@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T15:12:44.346444+00:00",
+  "source_hashes": {
+    "/hdd/math/matrix-bdrs/.work/two-row-admissible-separator-search.py": "fdf7182e18bef7ba1278de24f096678627bd0025f41c94e19c92087cf1cfe102",
+    "/hdd/math/matrix-bdrs/code/general/two_row_polynomial_separator.py": "b566848db3b599d89d2100dc5ef4a9ebed7c811c4a670cefd1ce20fc6fbd0008",
+    "/hdd/math/matrix-bdrs/code/general/two_row_cycle_search.py": "46c32383a9f06d8e1909e69509fdd3f912230b25c5e72f7b4a6ac05272e59fff",
+    "/hdd/math/matrix-bdrs/code/general/rotating_search.py": "77abde6a556e79551e96390f79f1f131dd241cf2fe524738fe6015ba90c761e4"
+  },
+  "independent_audit": "results/2xn/coefficient_cycle_exclusions/ADMISSIBLE_AGENT4_PRELAUNCH.json",
+  "independent_audit_sha256": "dadfa072179d986f11d6ebdfd1e0cf34f80498addfa17ea812b68c69da4beb55",
+  "scope": "Exact coefficient separator sampling on fixed words only; SATseparator is not a BDRS SAT result."
+}

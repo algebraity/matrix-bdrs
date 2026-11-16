@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T17:21:48.702430+00:00",
+  "stopped_utc": "2026-11-16T17:21:48.858786+00:00",
+  "arithmetic": "Exact symbolic rational identities and raw Fraction original updates",
+  "universal_identities": 7,
+  "raw_phase_controls": 16,
+  "reciprocal_controls": 16,
+  "least_eight_words": 4,
+  "literal_original_prefix_updates": 8,
+  "source_manifest_sha256": "7e2b28b22f72980d82c8086431b2f46411754a5ad487e96af3272cc414d676d2",
+  "source_hashes": {
+    "proofs/2x3/symmetric_antiperiodic_eight/PROOF.md": "8a5faa23e453d0f7b15bf05da331dd3b38268b76fbb19ddacdcb42fe14681bfc",
+    "proofs/2x3/symmetric_antiperiodic_eight/EMITTER_SPEC.md": "f6e1a9098621262d1ca491d8e006fb090771f497c0355185e555fddbdea3c1a9",
+    "code/2x3/symmetric_antiperiodic_eight/polynomials.py": "a8b4199be98734001b7cf84c1250215817e037b869e6800a02ec9ac34e006111"
+  },
+  "sympy_version": "1.14.0",
+  "auditor_sha256": "8e6c837f109b1d3573dbff143e6b49cb33af0220985384bcbf64c0270879a35d",
+  "solver_checks": 0,
+  "worker_launches": 0,
+  "scope": "Conditional emitter/physical/original binding; no feasible tuple or search outcome"
+}

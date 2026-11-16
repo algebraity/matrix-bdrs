@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T15:43:37.426597+00:00",
+  "full_proof_sections_read": 5,
+  "full_checker_read": true,
+  "proof_sha256": "d3f44cf07f9e1b24df49b63bfe8f50ada375fb85e943af0291bbd5ee1d438af5",
+  "checker_sha256": "dc97f404b8eb4114e5f8fc3ab92e1d89234205da167a56f525db6bb7dbe3665e",
+  "author_certificate_all_nontiming_fields_identical": true,
+  "directed_digits": 150,
+  "exact_rational_rectangles": 624,
+  "full_rectangle_digest": "7e973af693a1d82ed857366fd2dbc6188551f007accf1d485243d7d3cbf30ddb",
+  "scope": "Candidate-energy increase>1/800 onG(I\u00b2), withtwoexactoriginalupdates anddirectedRiemannoldlength bound. No periodiccounterexample/deeperimage/eventualfailure/global2rowtheorem."
+}

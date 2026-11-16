@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T16:17:21.825463+00:00",
+  "manifest_sha256": "eff03e74a1aa1bcc1afb23b9ac2da13992b5541026926ecc62b6e75abd335f1a",
+  "all_four_frozen_files_match": true,
+  "files": {
+    "proofs/2xn/halfline_sos_phase_separator/PROOF.md": "5a556491ee753806bc6e3f1736cdcd6569303f41a501279338dfdcdced9ac363",
+    "proofs/2xn/weak_phase_separator/PROOF.md": "a5c09aa8155ce420b5e2e15bc2452465887145252fc63aaec04d9a0ec17bbea9",
+    "code/2xn/halfline_sos_phase_separator/check.py": "6de9d96af316fe453cc81f6b52b00ab768885062d8257566a27f49bb36104410",
+    "results/2xn/halfline_sos_phase_separator/exact_check.json": "56c265738bfedf249e616e96253a0580b7ab552398731c80275fa82410d7fcb7"
+  },
+  "compiler_run": false,
+  "solver_run": false
+}

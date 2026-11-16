@@ -1,0 +1,16 @@
+{
+  "created_utc": "2026-11-16T18:01:06.033809+00:00",
+  "status": "complete analytic certificate theorem before implementation; independent gates requested",
+  "files": {
+    "proofs/2xn/finite_crossing_return_cover/PROOF.md": "7dcad967df0cca65dd484505f82775a19f8951618a16d06926bbe7ed6484154a",
+    "results/2xn/finite_crossing_return_cover/REPORT.md": "81666745fe8b2f290112906561f9aa3646abcd05ea6e120fe00b65b491f86fb8",
+    "proofs/2xn/one_sided_orbit_convergence/PROOF.md": "01169ce5e3a3da137631bb6cf0d1ac024213e3316efb5061893bc76057e22dc4",
+    "proofs/2xn/one_sided_orbit_convergence/UNIFORM_EXCURSION_BOUND.md": "440e6659a5f81b35bb6b5b7beb77ae54c0e7c1a0bd5e471d5d25fb57a932d4f5"
+  },
+  "cover_computed": false,
+  "branch_inclusions_verified": false,
+  "new_lean_client": false,
+  "solver_checks": 0,
+  "worker_launches": 0,
+  "scope": "Conditional fixed-model finite return-cover convergence criterion, not universal positive2xn convergence or a periodic orbit"
+}

@@ -1,0 +1,22 @@
+{
+  "status": "PASS full six-section analytic and checker source audit",
+  "recorded_utc": "2026-11-16T16:53:35.391672+00:00",
+  "manifest_sha256": "e31bfb5963ed85a7f845f6f5f57e5846f8bc6356486e9b885ca61ffcb89ac32b",
+  "all_three_frozen_hashes_match": true,
+  "files": [
+    {
+      "path": "proofs/2xn/lag_root_product_constraints/PROOF.md",
+      "sha256": "839d8849d91eaf2b405014092ed7c39cf4db282781b5df057dd103284e1031a6"
+    },
+    {
+      "path": "code/2xn/lag_root_product_constraints/check.py",
+      "sha256": "e129437bf6671c91567004b69000e5b8147ce49403bcda20cf2421e461e28391"
+    },
+    {
+      "path": "proofs/2xn/six_cycle_ordering/PROOF.md",
+      "sha256": "2c6f918910057020edc7157bd12c1fee838e7da79125aa620632d00ab46dd0b4"
+    }
+  ],
+  "solver_checks": 0,
+  "compiler_launched": false
+}

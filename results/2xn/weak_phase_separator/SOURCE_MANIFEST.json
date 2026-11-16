@@ -1,0 +1,19 @@
+{
+  "recorded_utc": "2026-11-16T15:20:28.814286+00:00",
+  "status": "Complete analytic proof; independent full reviews pending",
+  "scope": "For actual finite positive2row nonconstantcyclicwords, all weighted2phase combinations andzero-sum3phase combinations are identicallyzero orchange signonpositivecolumnratioaxis. Generalrootcount hierarchy r<d, orr<=d withzero-sumcoefficients. No globalconvergence/periodexclusion/querymutation.",
+  "new_proof": "proofs/2xn/weak_phase_separator/PROOF.md",
+  "files": {
+    "proofs/2xn/weak_phase_separator/PROOF.md": "a5c09aa8155ce420b5e2e15bc2452465887145252fc63aaec04d9a0ec17bbea9",
+    "proofs/2xn/row_ratio_reduction/PROOF.md": "3d40435e8831fdf60af2c9190975a9cda34b8d249f7cbe2c6afc1d6f0ced18a5",
+    "proofs/2xn/scalar_cycle_realization/PROOF.md": "425aaac6577997d67507328d046b7e3b1c438bf69866d48e58cf99d43f0d1a5e",
+    "proofs/mxn/two_column_directions/PROOF.md": "b9fc2aa4e42df5b307db7bde10e3662f2b3ca16eb006faf4f6528cddcd079700"
+  },
+  "matrix_shape": "2xn, arbitraryfinitepositivecolumns",
+  "period": "anypositiveinteger",
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "arithmetic": "Exact real finite sums and elementary polynomial multiplicity; no numerical calculation",
+  "lean_binding": "pending"
+}

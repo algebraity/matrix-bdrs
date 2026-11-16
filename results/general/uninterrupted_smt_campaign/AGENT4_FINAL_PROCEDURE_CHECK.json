@@ -1,0 +1,141 @@
+{
+  "status": "PASS finite procedural control-flow audit",
+  "started_utc": "2026-11-16T16:27:46.604805+00:00",
+  "stopped_utc": "2026-11-16T16:27:46.660770+00:00",
+  "source": "/hdd/math/matrix-bdrs/code/general/uninterrupted_smt_campaign.py",
+  "source_sha256": "30dc003f17c1f85b51e51c1d3ae69724c83e09bbdc79a3b6a201441fe86c8249",
+  "auditor_sha256": "a65c7f1da5495b033dfdefbbdc4b954663f376cfce0850a144c02873c4e098c7",
+  "worker_controls": [
+    {
+      "kind": "smt2",
+      "answer": "sat",
+      "reason": "",
+      "stage": "SAT_CANDIDATE_UNVERIFIED",
+      "check_calls": 1
+    },
+    {
+      "kind": "smt2",
+      "answer": "unsat",
+      "reason": "",
+      "stage": "UNSAT_UNVERIFIED",
+      "check_calls": 1
+    },
+    {
+      "kind": "smt2",
+      "answer": "unknown",
+      "reason": "timeout",
+      "stage": "BUDGET_FINISHED_UNKNOWN",
+      "check_calls": 1
+    },
+    {
+      "kind": "smt2",
+      "answer": "unknown",
+      "reason": "max. memory exceeded",
+      "stage": "UNKNOWN",
+      "check_calls": 1
+    },
+    {
+      "kind": "smt2",
+      "answer": "unknown",
+      "reason": "resource limit",
+      "stage": "UNKNOWN",
+      "check_calls": 1
+    },
+    {
+      "kind": "smt2",
+      "answer": "unknown",
+      "reason": "incomplete",
+      "stage": "UNKNOWN",
+      "check_calls": 1
+    },
+    {
+      "kind": "matrix",
+      "answer": "sat",
+      "reason": "",
+      "stage": "SAT_CANDIDATE_UNVERIFIED",
+      "check_calls": 1
+    },
+    {
+      "kind": "matrix",
+      "answer": "unsat",
+      "reason": "",
+      "stage": "UNSAT_UNVERIFIED",
+      "check_calls": 1
+    },
+    {
+      "kind": "matrix",
+      "answer": "unknown",
+      "reason": "timeout",
+      "stage": "BUDGET_FINISHED_UNKNOWN",
+      "check_calls": 1
+    },
+    {
+      "kind": "matrix",
+      "answer": "unknown",
+      "reason": "max. memory exceeded",
+      "stage": "UNKNOWN",
+      "check_calls": 1
+    },
+    {
+      "kind": "matrix",
+      "answer": "unknown",
+      "reason": "resource limit",
+      "stage": "UNKNOWN",
+      "check_calls": 1
+    },
+    {
+      "kind": "matrix",
+      "answer": "unknown",
+      "reason": "incomplete",
+      "stage": "UNKNOWN",
+      "check_calls": 1
+    }
+  ],
+  "supervisor_controls": [
+    {
+      "jobs": 3,
+      "mode": "resource_retry",
+      "fake_children": 4,
+      "maximum_live": 3,
+      "all_owned_children_reaped": true,
+      "gate_before_first_launch": true
+    },
+    {
+      "jobs": 36,
+      "mode": "terminal",
+      "fake_children": 36,
+      "maximum_live": 36,
+      "all_owned_children_reaped": true,
+      "gate_before_first_launch": true
+    },
+    {
+      "jobs": 2,
+      "mode": "budget",
+      "fake_children": 2,
+      "maximum_live": 2,
+      "all_owned_children_reaped": true,
+      "gate_before_first_launch": true
+    },
+    {
+      "jobs": 2,
+      "mode": "interrupt",
+      "fake_children": 2,
+      "maximum_live": 2,
+      "all_owned_children_reaped": true,
+      "gate_before_first_launch": true
+    },
+    {
+      "jobs": 2,
+      "mode": "launch_interrupt",
+      "fake_children": 1,
+      "maximum_live": 1,
+      "all_owned_children_reaped": true,
+      "gate_before_first_launch": true
+    }
+  ],
+  "original_retry_formula_checked": true,
+  "generic_retry_changes_seed_only": true,
+  "real_solver_checks": 0,
+  "real_child_process_launches": 0,
+  "scope": "Mock procedural branches only. Full immutable query/manifest binding is a separate receipt."
+}

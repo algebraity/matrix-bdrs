@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T15:20:51.188332+00:00",
+  "stopped_utc": "2026-11-16T15:20:51.192467+00:00",
+  "checker_sha256": "edba9927ff6a40c6184d010baf068519987aa22ef11a2257c6a7851da2986163",
+  "proof_sha256": "ae3c9b716544e177a7526d539f9fdd71fc3eb8de4d3595456bff4ddceba8007c",
+  "arithmetic": "Exact unbounded Fraction coefficient convolution and rational response identities",
+  "response_checks": 54,
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "scope": "Finite algebra calibration of complete all-period pair-crossing proof; no periodic search, universal exclusion or convergence claim."
+}

@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T15:12:00.959855+00:00",
+  "stopped_utc": "2026-11-16T15:12:01.429505+00:00",
+  "source_hashes": {
+    "/hdd/math/matrix-bdrs/.work/two-row-admissible-separator-search.py": "fdf7182e18bef7ba1278de24f096678627bd0025f41c94e19c92087cf1cfe102",
+    "/hdd/math/matrix-bdrs/code/general/two_row_polynomial_separator.py": "b566848db3b599d89d2100dc5ef4a9ebed7c811c4a670cefd1ce20fc6fbd0008",
+    "/hdd/math/matrix-bdrs/code/general/two_row_cycle_search.py": "46c32383a9f06d8e1909e69509fdd3f912230b25c5e72f7b4a6ac05272e59fff",
+    "/hdd/math/matrix-bdrs/code/general/rotating_search.py": "77abde6a556e79551e96390f79f1f131dd241cf2fe524738fe6015ba90c761e4"
+  },
+  "full_driver_and_three_helpers_read": true,
+  "exact_generated_words": 2000,
+  "exact_distinct_parameter_sets": 2000,
+  "rejected_order_samples": 546,
+  "independent_polynomial_feature_convolutions": 14,
+  "word_domain": "Distinct power-of-two levels0..128, final6order and strict b*d*f\u00b2<a*e*c\u00b2; rho2^[-32,32]",
+  "solver_checks_run": 0,
+  "scope": "Source/generator/algebra prelaunch audit only. SAT denotes exact all-positive-k separator, not BDRS SAT. Non-SAT is coefficient-cone failure/unknown, never a physical-cycle existence claim. No global theorem."
+}

@@ -1,0 +1,13 @@
+{
+  "status": "PASS full five-section analytic and checker source audit",
+  "recorded_utc": "2026-11-16T16:52:40.377174+00:00",
+  "source_manifest_sha256": "d1074f77204241941777056945f0252f5782225878b213503434307dfbb5fa8a",
+  "all_three_files_match": true,
+  "source_hashes": {
+    "proofs/2xn/central_damping_form/PROOF.md": "769b3f274ccde970587593e0a5f4ba01c571187deb34d489f509d6b5d672a559",
+    "code/2xn/central_damping_form/check.py": "4c68a54fec537344fb91b0b77d364386dd84f1b497afd7e4088b9c92975364b2",
+    "results/2xn/central_damping_form/exact_check.json": "bb8a030b76caf6a13b50ee408601370334bdd4b283ea95baab57f177068c1092"
+  },
+  "solver_checks": 0,
+  "compiler_launched": false
+}

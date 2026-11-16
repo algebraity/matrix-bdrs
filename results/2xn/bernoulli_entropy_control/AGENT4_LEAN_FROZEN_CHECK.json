@@ -1,0 +1,98 @@
+{
+  "status": "PASS full new3-source semantic and17-module closure audit",
+  "recorded_utc": "2026-11-16T16:58:06.509412+00:00",
+  "manifest_sha256": "e6ac870542b0a9bdfb72d24748a3e1ec6b663ed10caf378b7ebb488701b92ea0",
+  "all21_frozen_files_match": true,
+  "lean_modules": 17,
+  "new_sources": [
+    {
+      "path": "lean/2xn/bernoulli_entropy_control/ElasticityMoments.lean",
+      "lines": 132,
+      "sha256": "f8d8cfed0b0ba26bf4228c309ab3a1c95a88d273c1338360b73cb3f222bcdab0"
+    },
+    {
+      "path": "lean/2xn/bernoulli_entropy_control/ActualElasticity.lean",
+      "lines": 115,
+      "sha256": "f1e365e2cfa5792ba41a5a1c5a09a4ad5fb34a5c85d27bba9042d8d60a22b273"
+    },
+    {
+      "path": "lean/2xn/bernoulli_entropy_control/ElasticityCurvature.lean",
+      "lines": 111,
+      "sha256": "dcc39188808b9f12a06b32774886add27b9bb79cf8cc87db9d9a4dcb466f1fbb"
+    }
+  ],
+  "local_imports_topologically_closed": true,
+  "local_import_edges": [
+    [
+      "lean/general/dynamics/Cycle.lean",
+      "lean/general/dynamics/Dynamics.lean"
+    ],
+    [
+      "lean/general/dynamics/Dynamics.lean",
+      "lean/general/projective_reduction/ProjectiveReduction.lean"
+    ],
+    [
+      "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "lean/2xn/row_ratio_reduction/RowRatio.lean"
+    ],
+    [
+      "lean/2xn/row_ratio_reduction/RowRatio.lean",
+      "lean/2xn/row_ratio_reduction/ColumnEquations.lean"
+    ],
+    [
+      "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+      "lean/2x2/implicit_energy/ScalarBridge.lean"
+    ],
+    [
+      "lean/2x2/implicit_energy/ScalarBridge.lean",
+      "lean/mx2/implicit_energy_extension/TwoColumn.lean"
+    ],
+    [
+      "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+      "lean/2xn/no_period_four/TwoRowProperties.lean"
+    ],
+    [
+      "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+      "lean/2xn/no_period_four/TwoRowProperties.lean"
+    ],
+    [
+      "lean/2xn/no_period_four/TwoRowProperties.lean",
+      "lean/2xn/bernoulli_momentum/BernoulliMoments.lean"
+    ],
+    [
+      "lean/2xn/bernoulli_momentum/BernoulliMoments.lean",
+      "lean/2xn/bernoulli_momentum/BernoulliMixture.lean"
+    ],
+    [
+      "lean/2xn/bernoulli_momentum/BernoulliMoments.lean",
+      "lean/2xn/bernoulli_momentum/BernoulliDegenerate.lean"
+    ],
+    [
+      "lean/2xn/bernoulli_momentum/BernoulliMixture.lean",
+      "lean/2xn/bernoulli_momentum/BernoulliLogMomentum.lean"
+    ],
+    [
+      "lean/2xn/bernoulli_momentum/BernoulliDegenerate.lean",
+      "lean/2xn/bernoulli_momentum/BernoulliLogMomentum.lean"
+    ],
+    [
+      "lean/2xn/bernoulli_momentum/BernoulliLogMomentum.lean",
+      "lean/2xn/bernoulli_momentum/BernoulliResponse.lean"
+    ],
+    [
+      "lean/2xn/bernoulli_momentum/BernoulliResponse.lean",
+      "lean/2xn/bernoulli_entropy_control/ElasticityMoments.lean"
+    ],
+    [
+      "lean/2xn/bernoulli_entropy_control/ElasticityMoments.lean",
+      "lean/2xn/bernoulli_entropy_control/ActualElasticity.lean"
+    ],
+    [
+      "lean/2xn/bernoulli_entropy_control/ActualElasticity.lean",
+      "lean/2xn/bernoulli_entropy_control/ElasticityCurvature.lean"
+    ]
+  ],
+  "compiler_launched": false,
+  "solver_checks": 0,
+  "formal_scope": "Same actual finite physical damping derivative, sharp/quarter bounds, actual sigma second derivative and eta exponential transport including zero; no velocity/amplitude/global convergence client."
+}

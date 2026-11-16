@@ -1,0 +1,192 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T15:53:50.370711+00:00",
+  "stopped_utc": "2026-11-16T15:54:04.938344+00:00",
+  "source_hashes": {
+    "/hdd/math/matrix-bdrs/code/general/solver_backend_compare_cnf.py": "8988b584c388b97e2ab5efc7c53042341458054a27328be43d0b2ce344d6b881",
+    "/hdd/math/matrix-bdrs/.work/backend-queries-20261116-1553/cubic-state-p6.smt2": "35da684dd434065e9ee7af48438c9c6b019960de577ac431c438d144fa751167"
+  },
+  "builder_sha256": "ebe5a8072b9ae5edb7448007a2be8d12c6760884022204320b7dea56bcb1ce6e",
+  "auditor_sha256": "9a3a902019a18094f06d2ef5417b527e25d023ce5752268a683b932297f8ea85",
+  "before_use_proof_sha256": "3beae72f02372ef1dc3ae46b0a8d4e6a1fc90f9bc329fb6a1ab7c82186268aba",
+  "variables": 6,
+  "assertions": 30,
+  "polynomial_degree_upper_bound": 14,
+  "exact_input_builder_bytes": true,
+  "exact_polynomial_roundtrip": true,
+  "exact_AST_forwarding": true,
+  "symbolic_pair_clearing_identities": 15,
+  "independent_Sturm_boolean_controls": 2401,
+  "fixtures": [
+    {
+      "word": [
+        1,
+        5,
+        27,
+        81,
+        9,
+        2
+      ],
+      "rho": "1/512",
+      "permitted_endpoint_repeats": false,
+      "positivity_and_weak_endpoint_order_pass": true,
+      "rejected_phase_pairs": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "scope": "Abstract nonphysical controls only"
+    },
+    {
+      "word": [
+        1,
+        5,
+        27,
+        81,
+        9,
+        2
+      ],
+      "rho": "1",
+      "permitted_endpoint_repeats": false,
+      "positivity_and_weak_endpoint_order_pass": true,
+      "rejected_phase_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "scope": "Abstract nonphysical controls only"
+    },
+    {
+      "word": [
+        1,
+        7,
+        31,
+        90,
+        12,
+        3
+      ],
+      "rho": "1/512",
+      "permitted_endpoint_repeats": false,
+      "positivity_and_weak_endpoint_order_pass": true,
+      "rejected_phase_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "scope": "Abstract nonphysical controls only"
+    },
+    {
+      "word": [
+        1,
+        7,
+        31,
+        90,
+        12,
+        3
+      ],
+      "rho": "1",
+      "permitted_endpoint_repeats": false,
+      "positivity_and_weak_endpoint_order_pass": true,
+      "rejected_phase_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "scope": "Abstract nonphysical controls only"
+    },
+    {
+      "word": [
+        1,
+        2,
+        6,
+        6,
+        3,
+        1
+      ],
+      "rho": "1/512",
+      "permitted_endpoint_repeats": true,
+      "positivity_and_weak_endpoint_order_pass": true,
+      "rejected_phase_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "scope": "Abstract nonphysical controls only"
+    },
+    {
+      "word": [
+        1,
+        2,
+        6,
+        6,
+        3,
+        1
+      ],
+      "rho": "1",
+      "permitted_endpoint_repeats": true,
+      "positivity_and_weak_endpoint_order_pass": true,
+      "rejected_phase_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "scope": "Abstract nonphysical controls only"
+    }
+  ],
+  "solver_checks_run": 0,
+  "scope": "Necessary normalized physical-six-word cone only; SAT is an abstract survivor, not a physical cycle. UNSAT remains unverified without checked proof and formal query binding."
+}

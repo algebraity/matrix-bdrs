@@ -1,0 +1,26 @@
+{
+  "recorded_utc": "2026-11-16T15:24:05.987643+00:00",
+  "status": "Complete analytic proof and exact finite calibration; independent audits and combined specialized Lean binding separate",
+  "scope": "Shared-Q Hermite phase equations, both ordered Cauchy cross-minor hierarchies, strict through distinct physical support count. Actual nonconstant scalar cyclic words have>=3column classes, hence strict3rd-order cross-minors at distinct knots. No interpolation converse, period6/all-period exclusion or global2xn convergence.",
+  "files": {
+    "proofs/2xn/stieltjes_hermite_total_positivity/PROOF.md": "5e711b034dcbad26d3363223d9e2c951657ce8488bb4c5f3b46d9855cd9c2aff",
+    "code/2xn/stieltjes_hermite_total_positivity/check.py": "af2a31c03e5bcadb630980c44969db81b6a79bbfbe7b71cccfa64b9f64e55c28",
+    "results/2xn/stieltjes_hermite_total_positivity/exact_check.json": "c4c918caee5994a0dc03dc124ed80fd448fef239627bd203a65495852e5d49e6",
+    "results/mxn/two_column_directions/lean_source_fingerprints.json": "34f4c54a6c6dddd065429a90b95f576561ff6776b35c998efcbc940ffbfabc64",
+    "proofs/2xn/row_ratio_reduction/PROOF.md": "3d40435e8831fdf60af2c9190975a9cda34b8d249f7cbe2c6afc1d6f0ced18a5",
+    "proofs/mxn/two_column_directions/PROOF.md": "b9fc2aa4e42df5b307db7bde10e3662f2b3ca16eb006faf4f6528cddcd079700"
+  },
+  "prior_formal_dependency_manifest": "results/mxn/two_column_directions/lean_source_fingerprints.json",
+  "all_prior_formal_dependency_hashes_match": true,
+  "matrix_shape": "2xn arbitraryfinitepositivecolumns",
+  "period": "arbitrary",
+  "positive_rho": "arbitrary",
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "arithmetic": "Exact real finite determinant identities; exact unbounded rational controls",
+  "lean_binding": "combined specialized hierarchy pending",
+  "new_proof": "proofs/2xn/stieltjes_hermite_total_positivity/PROOF.md",
+  "checker": "code/2xn/stieltjes_hermite_total_positivity/check.py",
+  "exact_check": "results/2xn/stieltjes_hermite_total_positivity/exact_check.json"
+}

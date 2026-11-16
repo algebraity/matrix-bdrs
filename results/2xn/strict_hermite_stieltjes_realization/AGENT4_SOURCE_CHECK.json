@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T15:43:16.703705+00:00",
+  "manifest_sha256": "ace5e7ea95444bb2b9d6272ba1621906ed23926f192f275376a57c26f95892b0",
+  "all_frozen_files_match": true,
+  "files": {
+    "proofs/2xn/strict_hermite_stieltjes_realization/PROOF.md": "baab13928a65fd50c1f9357d709fbf4feaa055e13c452d28f69c1ffa6577e4f6",
+    "code/2xn/strict_hermite_stieltjes_realization/check.py": "bff7ab1eea5217ca327726fa1077801e41f5dd56594bc6577bea9188efc3e827",
+    "results/2xn/strict_hermite_stieltjes_realization/exact_check.json": "3f7f6d5445f3a56ace5b5d0f7b34a7cb62b4bffd9c1aa9a152e8970ff5f3cdd2",
+    "proofs/2xn/stieltjes_hermite_total_positivity/PROOF.md": "5e711b034dcbad26d3363223d9e2c951657ce8488bb4c5f3b46d9855cd9c2aff",
+    "proofs/2xn/scalar_cycle_realization/PROOF.md": "425aaac6577997d67507328d046b7e3b1c438bf69866d48e58cf99d43f0d1a5e"
+  },
+  "scope": "Full analytic/source audit and exact noncyclic fixture replay; no Lean formalization or periodic feasibility verdict."
+}

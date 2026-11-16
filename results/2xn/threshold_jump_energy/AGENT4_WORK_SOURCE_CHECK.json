@@ -1,0 +1,20 @@
+{
+  "status": "FULL_ANALYTIC_SOURCE_PASS",
+  "author": "agent4",
+  "checked_utc": "2026-11-16T18:25:53.695632+00:00",
+  "sections_read": [
+    5,
+    5
+  ],
+  "files": {
+    "proofs/2xn/threshold_jump_energy/TURN_WORK_COMPENSATION.md": "182e94eeea766212e2f5af7a8e8ffdffebc313dc8f42251f6072cb67c877d405",
+    "proofs/2xn/threshold_jump_energy/POSITIVE_EXCURSION_WORK.md": "64e0202958da2ce5c7b6511bfe9378c33eb12b39131e10c4f189449e253ae58b",
+    "code/2xn/threshold_jump_energy/check_excursion_work.py": "f6b4fa7868894be4e78132de6225b0d73c48bda1a586afe88e14afb2edb74458",
+    "results/2xn/threshold_jump_energy/AGENT4_POSITIVE_EXCURSION_REPLAY.json": "9b63114219f4f8cd91e592cdaf81175314fa97e7d225b3430e0695833643a733",
+    "results/2xn/threshold_jump_energy/AGENT4_WORK_AUDIT.md": "f0a5d741146cdb5e27cb272868f03bda2cb4935469ae0305d3166b5c894ab83d"
+  },
+  "replay_author": "Agent4 replay of Agent2 checker; no independent second implementation claimed",
+  "formalized": false,
+  "solver_calls": 0,
+  "worker_launches": 0
+}

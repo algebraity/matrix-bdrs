@@ -1,0 +1,385 @@
+{
+  "status": "PASS abstract word survives all stated necessary tests",
+  "started_utc": "2026-11-16T15:12:32.350265+00:00",
+  "stopped_utc": "2026-11-16T15:12:32.351030+00:00",
+  "arithmetic": "Exact unbounded Fraction comparisons",
+  "word": [
+    "1",
+    "3",
+    "10",
+    "18",
+    "6",
+    "2"
+  ],
+  "product_left": "216",
+  "product_right": "600",
+  "ordered_phase_pairs": 30,
+  "pair_records": [
+    {
+      "phase_A": 0,
+      "phase_B": 1,
+      "A": [
+        "5",
+        "16",
+        "11"
+      ],
+      "guard": false,
+      "next_A": "3",
+      "next_B": "10"
+    },
+    {
+      "phase_A": 0,
+      "phase_B": 2,
+      "A": [
+        "17",
+        "79",
+        "98"
+      ],
+      "guard": false,
+      "next_A": "3",
+      "next_B": "18"
+    },
+    {
+      "phase_A": 0,
+      "phase_B": 3,
+      "A": [
+        "26",
+        "256",
+        "536"
+      ],
+      "guard": false,
+      "next_A": "3",
+      "next_B": "6"
+    },
+    {
+      "phase_A": 0,
+      "phase_B": 4,
+      "A": [
+        "-6",
+        "88",
+        "264"
+      ],
+      "guard": false,
+      "next_A": "3",
+      "next_B": "2"
+    },
+    {
+      "phase_A": 0,
+      "phase_B": 5,
+      "A": [
+        "-2",
+        "4",
+        "16"
+      ],
+      "guard": false,
+      "next_A": "3",
+      "next_B": "1"
+    },
+    {
+      "phase_A": 1,
+      "phase_B": 0,
+      "A": [
+        "-5",
+        "-16",
+        "-11"
+      ],
+      "guard": true,
+      "next_A": "10",
+      "next_B": "3"
+    },
+    {
+      "phase_A": 1,
+      "phase_B": 2,
+      "A": [
+        "12",
+        "30",
+        "-18"
+      ],
+      "guard": false,
+      "next_A": "10",
+      "next_B": "18"
+    },
+    {
+      "phase_A": 1,
+      "phase_B": 3,
+      "A": [
+        "21",
+        "141",
+        "-186"
+      ],
+      "guard": false,
+      "next_A": "10",
+      "next_B": "6"
+    },
+    {
+      "phase_A": 1,
+      "phase_B": 4,
+      "A": [
+        "-11",
+        "-39",
+        "-198"
+      ],
+      "guard": true,
+      "next_A": "10",
+      "next_B": "2"
+    },
+    {
+      "phase_A": 1,
+      "phase_B": 5,
+      "A": [
+        "-7",
+        "-39",
+        "-42"
+      ],
+      "guard": true,
+      "next_A": "10",
+      "next_B": "1"
+    },
+    {
+      "phase_A": 2,
+      "phase_B": 0,
+      "A": [
+        "-17",
+        "-79",
+        "-98"
+      ],
+      "guard": true,
+      "next_A": "18",
+      "next_B": "3"
+    },
+    {
+      "phase_A": 2,
+      "phase_B": 1,
+      "A": [
+        "-12",
+        "-30",
+        "18"
+      ],
+      "guard": false,
+      "next_A": "18",
+      "next_B": "10"
+    },
+    {
+      "phase_A": 2,
+      "phase_B": 3,
+      "A": [
+        "9",
+        "12",
+        "-780"
+      ],
+      "guard": false,
+      "next_A": "18",
+      "next_B": "6"
+    },
+    {
+      "phase_A": 2,
+      "phase_B": 4,
+      "A": [
+        "-23",
+        "-408",
+        "-1332"
+      ],
+      "guard": true,
+      "next_A": "18",
+      "next_B": "2"
+    },
+    {
+      "phase_A": 2,
+      "phase_B": 5,
+      "A": [
+        "-19",
+        "-180",
+        "-348"
+      ],
+      "guard": true,
+      "next_A": "18",
+      "next_B": "1"
+    },
+    {
+      "phase_A": 3,
+      "phase_B": 0,
+      "A": [
+        "-26",
+        "-256",
+        "-536"
+      ],
+      "guard": true,
+      "next_A": "6",
+      "next_B": "3"
+    },
+    {
+      "phase_A": 3,
+      "phase_B": 1,
+      "A": [
+        "-21",
+        "-141",
+        "186"
+      ],
+      "guard": false,
+      "next_A": "6",
+      "next_B": "10"
+    },
+    {
+      "phase_A": 3,
+      "phase_B": 2,
+      "A": [
+        "-9",
+        "-12",
+        "780"
+      ],
+      "guard": false,
+      "next_A": "6",
+      "next_B": "18"
+    },
+    {
+      "phase_A": 3,
+      "phase_B": 4,
+      "A": [
+        "-32",
+        "-864",
+        "-5184"
+      ],
+      "guard": true,
+      "next_A": "6",
+      "next_B": "2"
+    },
+    {
+      "phase_A": 3,
+      "phase_B": 5,
+      "A": [
+        "-28",
+        "-432",
+        "-1776"
+      ],
+      "guard": true,
+      "next_A": "6",
+      "next_B": "1"
+    },
+    {
+      "phase_A": 4,
+      "phase_B": 0,
+      "A": [
+        "6",
+        "-88",
+        "-264"
+      ],
+      "guard": false,
+      "next_A": "2",
+      "next_B": "3"
+    },
+    {
+      "phase_A": 4,
+      "phase_B": 1,
+      "A": [
+        "11",
+        "39",
+        "198"
+      ],
+      "guard": false,
+      "next_A": "2",
+      "next_B": "10"
+    },
+    {
+      "phase_A": 4,
+      "phase_B": 2,
+      "A": [
+        "23",
+        "408",
+        "1332"
+      ],
+      "guard": false,
+      "next_A": "2",
+      "next_B": "18"
+    },
+    {
+      "phase_A": 4,
+      "phase_B": 3,
+      "A": [
+        "32",
+        "864",
+        "5184"
+      ],
+      "guard": false,
+      "next_A": "2",
+      "next_B": "6"
+    },
+    {
+      "phase_A": 4,
+      "phase_B": 5,
+      "A": [
+        "4",
+        "-96",
+        "-720"
+      ],
+      "guard": false,
+      "next_A": "2",
+      "next_B": "1"
+    },
+    {
+      "phase_A": 5,
+      "phase_B": 0,
+      "A": [
+        "2",
+        "-4",
+        "-16"
+      ],
+      "guard": false,
+      "next_A": "1",
+      "next_B": "3"
+    },
+    {
+      "phase_A": 5,
+      "phase_B": 1,
+      "A": [
+        "7",
+        "39",
+        "42"
+      ],
+      "guard": false,
+      "next_A": "1",
+      "next_B": "10"
+    },
+    {
+      "phase_A": 5,
+      "phase_B": 2,
+      "A": [
+        "19",
+        "180",
+        "348"
+      ],
+      "guard": false,
+      "next_A": "1",
+      "next_B": "18"
+    },
+    {
+      "phase_A": 5,
+      "phase_B": 3,
+      "A": [
+        "28",
+        "432",
+        "1776"
+      ],
+      "guard": false,
+      "next_A": "1",
+      "next_B": "6"
+    },
+    {
+      "phase_A": 5,
+      "phase_B": 4,
+      "A": [
+        "-4",
+        "96",
+        "720"
+      ],
+      "guard": false,
+      "next_A": "1",
+      "next_B": "2"
+    }
+  ],
+  "checker_sha256": "a6cec3543ce79a046993283062b79ddf7b0d972a71627a4d95d6fb1d7f0884e6",
+  "original_main_checker_sha256": "ae27461a2571708c210cd94602fcc9791b22aa0bcf851e1624dc630ea40f61bb",
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "scope": "The temporal order, strict opposite-product and all30 likelihood-order implications do not exclude every abstract six-word. No positive kernel/masses/T or BDRS orbit is supplied or asserted."
+}

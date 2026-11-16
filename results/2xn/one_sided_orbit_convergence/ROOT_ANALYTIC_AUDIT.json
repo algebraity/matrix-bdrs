@@ -1,0 +1,23 @@
+{
+  "status": "PASS analytic source review; new full physical formal bindings separately pending",
+  "recorded_utc": "2026-11-16T17:58:43.902406+00:00",
+  "files": {
+    "proofs/2xn/one_sided_orbit_convergence/PROOF.md": "01169ce5e3a3da137631bb6cf0d1ac024213e3316efb5061893bc76057e22dc4",
+    "proofs/2xn/one_sided_orbit_convergence/UNIFORM_EXCURSION_BOUND.md": "440e6659a5f81b35bb6b5b7beb77ae54c0e7c1a0bd5e471d5d25fb57a932d4f5",
+    "proofs/2xn/threshold_jump_energy/PROOF.md": "518c02b47e59157a571f8995c78f441777b2df7fb28243826904aec23a2df5e7",
+    "proofs/2xn/periodic_index_alternative/PROOF.md": "7677848b1e2f13010eb0968b32690ec2c5b97e32266630cef2a54bbc35156b9f",
+    "proofs/2xn/periodic_index_alternative/QUERY_APPLICABILITY.md": "11cb3109e3d100c456f330e16cc78fe8003adb1d8bd107de9080f0197f35dbd1"
+  },
+  "full_proofs_read": true,
+  "reviewer": "root",
+  "findings": [
+    "Actual previous-antitonicity and strict diagonal restoration establish eventualone-sided convergence, including fixed-axis/constant-ratio cases and original matrix transfer.",
+    "Excursion bound is conditional on a certified closed local-basin square; countB=2ceil(W/h)+6 permits edge/flat/axis cases and doesnotbound leastperiod.",
+    "Inverse-sigma energy evaluates onlyy=sigma(t) in its inverse domain; exactoutputforcing, strongconvexity and Young inequalities yield conditional convergence and recurrentlargejumps.",
+    "Threshold window includes previous and bare-extrapolated states; repeatedvisits and total signedinjection remainuncontrolled.",
+    "Index alternative is existential over anotherorbit of SAMEphysicalmap, not signrestriction on each suppliedorbit. Compression precedesindex; strictHermite closureunproved.",
+    "Anti8 adaptedreturnH=R\u2218G4 retainsanti4 symmetry; determinantcut stillrequires fulltopologicalLeanandnewemittergates."
+  ],
+  "solver_calls": 0,
+  "scope": "No universal2xnconvergence, productioncut, checkedUNSATorperiodicwitness; READMEunchangedafterauthorized7x5edit."
+}

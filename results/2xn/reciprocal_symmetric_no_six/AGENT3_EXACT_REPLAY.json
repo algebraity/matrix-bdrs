@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "universal_polynomial_identities": 2,
+  "physical_supports": 4,
+  "strict_bare_extrapolation_controls": 16,
+  "reciprocal_controls": 64,
+  "conditional_up_and_down_crossings": 20,
+  "solver_checks": 0,
+  "source_imports": "standard library only; no production or other checker imports",
+  "started_utc": "2026-11-16T17:08:01.601060+00:00",
+  "stopped_utc": "2026-11-16T17:08:01.613421+00:00",
+  "proof_sha256": "d46744b8bf533a76ff45ca847f064fa1653a236e43ca88fbf0d799fa9fb01ca3",
+  "checker_sha256": "132f91bc65c794d96cfce2f657cccc279d0e43aaa08414f2fcd9947dd4915c80"
+}

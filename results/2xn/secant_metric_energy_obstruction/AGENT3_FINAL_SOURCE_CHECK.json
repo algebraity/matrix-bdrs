@@ -1,0 +1,10 @@
+{
+  "recorded_utc": "2026-11-16T15:09:51.722003+00:00",
+  "status": "PASS",
+  "manifest_sha256": "1abceff8126f07f3adf2bf21f63ace7e708be443ab342b723aa4fc175a4d305b",
+  "energy_frozen_files_checked": 5,
+  "input_gap_frozen_files_checked": 19,
+  "docs_checked": 8,
+  "local_links_checked": 34,
+  "no_active_own_worker": true
+}

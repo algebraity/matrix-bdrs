@@ -1,0 +1,8 @@
+{
+  "scope": "Before-use polynomial derivative/monodromy algebra; no query launched, no topological Lean premise supplied",
+  "files": {
+    "proofs/2x3/symmetric_antiperiodic_eight_monodromy/PROOF.md": "093d044880c962bba6d3b38b436763cbc0415b582380921a5835815c91637c89",
+    "code/2x3/symmetric_antiperiodic_eight_monodromy/polynomials.py": "da18fee01e36a1aacba9d4e846b31365fc665bcb548cd0baefe086b022da92ca",
+    "code/2x3/symmetric_antiperiodic_eight_monodromy/check.py": "198eb28c6cffb7e5b62009733b15fabdbefc6825c45931ff214da3a07a3885cc"
+  }
+}

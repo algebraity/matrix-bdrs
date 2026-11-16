@@ -1,0 +1,161 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T18:05:07.654055+00:00",
+  "stopped_utc": "2026-11-16T18:06:33.253495+00:00",
+  "manifest_sha256": "262eff83b58b7035e95495ab446625e1be379e32374d9f63e22fdecb83b80478",
+  "files_checked": 18,
+  "all_main_and_copied_hashes_match": true,
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-one-sided-cold-isolated/.work/lean",
+  "entrypoint": "code/2xn/one_sided_orbit_convergence/check_lean.sh",
+  "canonical_whole_driver_run": true,
+  "ordered_modules": [
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean",
+    "lean/2xn/row_ratio_reduction/RowRatio.lean",
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean",
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+    "lean/2x2/implicit_energy/ScalarBridge.lean",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+    "lean/2xn/no_period_four/TwoRowProperties.lean",
+    "lean/2xn/no_period_four/TwoRowDiagonal.lean",
+    "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean",
+    "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean",
+    "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean"
+  ],
+  "ordered_module_exit_codes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "module_objects": [
+    {
+      "source": "lean/general/dynamics/Cycle.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-one-sided-cold-isolated/.work/lean/Cycle.olean",
+      "bytes": 257632
+    },
+    {
+      "source": "lean/general/dynamics/Dynamics.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-one-sided-cold-isolated/.work/lean/Dynamics.olean",
+      "bytes": 249920
+    },
+    {
+      "source": "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-one-sided-cold-isolated/.work/lean/ProjectiveReduction.olean",
+      "bytes": 859224
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/RowRatio.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-one-sided-cold-isolated/.work/lean/RowRatio.olean",
+      "bytes": 461688
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-one-sided-cold-isolated/.work/lean/ColumnEquations.olean",
+      "bytes": 474712
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-one-sided-cold-isolated/.work/lean/TwoRowOriginal.olean",
+      "bytes": 167096
+    },
+    {
+      "source": "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-one-sided-cold-isolated/.work/lean/ImplicitEnergy.olean",
+      "bytes": 879488
+    },
+    {
+      "source": "lean/2x2/implicit_energy/ScalarBridge.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-one-sided-cold-isolated/.work/lean/ScalarBridge.olean",
+      "bytes": 375496
+    },
+    {
+      "source": "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-one-sided-cold-isolated/.work/lean/TwoColumn.olean",
+      "bytes": 886768
+    },
+    {
+      "source": "lean/2xn/no_period_four/TwoRowProperties.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-one-sided-cold-isolated/.work/lean/TwoRowProperties.olean",
+      "bytes": 336224
+    },
+    {
+      "source": "lean/2xn/no_period_four/TwoRowDiagonal.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-one-sided-cold-isolated/.work/lean/TwoRowDiagonal.olean",
+      "bytes": 470784
+    },
+    {
+      "source": "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-one-sided-cold-isolated/.work/lean/OneSidedOrder.olean",
+      "bytes": 191344
+    },
+    {
+      "source": "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-one-sided-cold-isolated/.work/lean/PhysicalOneSided.olean",
+      "bytes": 336032
+    },
+    {
+      "source": "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-one-sided-cold-isolated/.work/lean/OriginalOneSided.olean",
+      "bytes": 328848
+    }
+  ],
+  "top_axiom_lists": {
+    "BDRS.OneSided.eventually_one_sided_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.OneSided.scalarMap_uniform_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.OneSided.scalar_converges_of_eventually_one_sided": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.OneSided.original_scalar_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.OneSided.original_converges_of_actual_scalar_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.OneSided.original_converges_of_eventually_one_sided": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.OneSided.original_has_one_sided_convergence_threshold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.OneSided.nonconvergence_forces_both_sides": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "all_reported_axiom_lists_checked": 23,
+  "errors": [],
+  "log": "/hdd/math/matrix-bdrs/.work/root-one-sided-cold.log",
+  "scope": "Physical Lemma A for arbitrary finite positive two-row data. Any positive exact scalar recurrence eventually on one weak side of its unique positive diagonal fixed point converges. Canonical deterministic cumulative Q0=1/v,Q1=1 binds the SAME original matrix/auxiliary start; its eventual one-sided scalar history implies actual original matrix convergence to positive scaling factors with both equal-total prescribed marginals. Positive equilibrium existence and nonconvergence forcing arbitrarily late strict visits to both sides are proved. No unresolved universal scalar convergence premise, distinct-ratio assumption, strict lag hypothesis, local-basin, uniform-excursion, energy, topology/index, all-period or global two-row convergence theorem."
+}

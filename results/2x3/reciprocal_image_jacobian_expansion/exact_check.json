@@ -1,0 +1,50 @@
+{
+  "status": "PASS exact reachable reciprocal-symmetric2x3 local expansion",
+  "started_utc": "2026-11-16T17:13:02.010677+00:00",
+  "stopped_utc": "2026-11-16T17:13:02.011584+00:00",
+  "arithmetic": "Unbounded Fraction finite sums/derivatives/original update; no eigensolver",
+  "matrix_shape": "2x3",
+  "period_searched": null,
+  "physical_data": {
+    "ratios": [
+      "1/256",
+      "1",
+      "256"
+    ],
+    "column_masses": [
+      "256/513",
+      "1/513",
+      "256/513"
+    ],
+    "row_masses": [
+      "1/2",
+      "1/2"
+    ]
+  },
+  "incoming": {
+    "older": "1/128",
+    "previous": "1/16",
+    "current": "241927193/636163993"
+  },
+  "a_bounds": [
+    "1045997707/536870912",
+    "2091995415/1073741824"
+  ],
+  "b_bounds": [
+    "124406223/134217728",
+    "995249785/1073741824"
+  ],
+  "jury_failure_bounds": [
+    "11501903/536870912",
+    "23003807/1073741824"
+  ],
+  "expanding_eigenvalue_strict_lower": "11/10",
+  "one_literal_original_update_checked": true,
+  "all_four_states_in_physical_image": true,
+  "solver_checks": 0,
+  "source_hashes": {
+    "proofs/2x3/reciprocal_image_jacobian_expansion/PROOF.md": "771fd192b9225c107394d63f5de0955c811a9eb4918eb1330878e4b71f12d8ed",
+    "code/2x3/reciprocal_image_jacobian_expansion/check.py": "b089870d26d7fd0f5a2c6ff80511ff4c7f2c6880df8d5da07b40f32391beb1d1"
+  },
+  "scope": "Transient derivative obstruction only, even in a class with no-six analytic theorem. No actual periodic orbit, nonconvergence, full-state eigenvalue or global theorem."
+}

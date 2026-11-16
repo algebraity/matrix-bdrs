@@ -1,0 +1,28 @@
+{
+  "status": "PASS all frozen source hashes",
+  "checked_utc": "2026-11-16T16:47:03.213312+00:00",
+  "manifest_sha256": "be50be8f930b988a040a4f0a756d624ef5ec4274dd6276ad281692d23ff98e5e",
+  "files": {
+    "proofs/2xn/fixed_period_amplitude_gap/PROOF.md": {
+      "expected": "950c83c1c5c1fe4236c80ba3c2aacceb750b823261d4bd0c11170567079e2faf",
+      "actual": "950c83c1c5c1fe4236c80ba3c2aacceb750b823261d4bd0c11170567079e2faf"
+    },
+    "code/2xn/fixed_period_amplitude_gap/check.py": {
+      "expected": "ea8110267cbf0b7f96ff23a25ba762f471e3c092ae836b346445fd6a9c3d8ac3",
+      "actual": "ea8110267cbf0b7f96ff23a25ba762f471e3c092ae836b346445fd6a9c3d8ac3"
+    },
+    "proofs/2xn/six_cycle_amplitude_gap/PROOF.md": {
+      "expected": "a091f4742d0cbd6c381db750115626ece3fd84b723226a908303545d1a4b4d0b",
+      "actual": "a091f4742d0cbd6c381db750115626ece3fd84b723226a908303545d1a4b4d0b"
+    },
+    "proofs/2xn/bernoulli_momentum/PROOF.md": {
+      "expected": "b03c695f4576e0f6d49fd28c8fedcabeacb282eec5cc12faecb62cf9c6796716",
+      "actual": "b03c695f4576e0f6d49fd28c8fedcabeacb282eec5cc12faecb62cf9c6796716"
+    },
+    "proofs/2xn/bernoulli_entropy_control/PROOF.md": {
+      "expected": "25f202ecfab34b61d469abb6df937e0db0e5103d60709672b4ee00b2e83a4ddd",
+      "actual": "25f202ecfab34b61d469abb6df937e0db0e5103d60709672b4ee00b2e83a4ddd"
+    }
+  },
+  "solver": null
+}

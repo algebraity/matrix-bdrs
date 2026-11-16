@@ -1,0 +1,514 @@
+{
+  "status": "PASS fresh empty-cache whole-driver Lean replay",
+  "started_utc": "2026-11-16T16:07:29.030027+00:00",
+  "stopped_utc": "2026-11-16T16:08:53.479064+00:00",
+  "exit_code": 0,
+  "manifest_sha256": "a3c819e42e7f403a4677de21e34c988a93c1949fe4d7e31f7b6f7fd86304bd15",
+  "canonical_whole_driver_run": true,
+  "module_count": 21,
+  "file_count": 25,
+  "source_hash_checks": {
+    "code/2xn/row_ratio_reduction/check_lean.sh": true,
+    "code/2xn/scalar_cycle_realization/check_lean.sh": true,
+    "code/2xn/strict_hermite_stieltjes_realization/check_lean.sh": true,
+    "code/general/lean/check.sh": true,
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean": true,
+    "lean/2xn/row_ratio_reduction/RowRatio.lean": true,
+    "lean/2xn/row_ratio_reduction/TwoRowCycles.lean": true,
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean": true,
+    "lean/2xn/scalar_cycle_realization/TwoRowProblemRealization.lean": true,
+    "lean/2xn/scalar_cycle_realization/TwoRowProfileInjectivity.lean": true,
+    "lean/2xn/scalar_cycle_realization/TwoRowRealization.lean": true,
+    "lean/2xn/strict_hermite_stieltjes_realization/CholeskyPositive.lean": true,
+    "lean/2xn/strict_hermite_stieltjes_realization/FiniteHermiteWitness.lean": true,
+    "lean/2xn/strict_hermite_stieltjes_realization/HermitePencilData.lean": true,
+    "lean/2xn/strict_hermite_stieltjes_realization/HermitePeriodicWitness.lean": true,
+    "lean/2xn/strict_hermite_stieltjes_realization/HermiteResponse.lean": true,
+    "lean/2xn/strict_hermite_stieltjes_realization/PencilAlgebra.lean": true,
+    "lean/2xn/strict_hermite_stieltjes_realization/PencilWhitening.lean": true,
+    "lean/2xn/strict_hermite_stieltjes_realization/SchurPositive.lean": true,
+    "lean/2xn/strict_hermite_stieltjes_realization/SixHermiteWitness.lean": true,
+    "lean/2xn/strict_hermite_stieltjes_realization/SpectralMoments.lean": true,
+    "lean/2xn/strict_hermite_stieltjes_realization/StrictInterpolation.lean": true,
+    "lean/general/dynamics/Cycle.lean": true,
+    "lean/general/dynamics/Dynamics.lean": true,
+    "lean/general/projective_reduction/ProjectiveReduction.lean": true
+  },
+  "objects": [
+    {
+      "source": "lean/general/dynamics/Cycle.lean",
+      "object": ".work/agent3-strict-hermite-isolated/.work/lean/Cycle.olean",
+      "sha256": "61d873b90cbbec8d3e206db89355d2b291ad1bfb5651e662802c7eb227faef1a",
+      "bytes": 257632
+    },
+    {
+      "source": "lean/general/dynamics/Dynamics.lean",
+      "object": ".work/agent3-strict-hermite-isolated/.work/lean/Dynamics.olean",
+      "sha256": "dab06c5e1f452590b3d5ae900276239e5ede618c8e587c6d78b9baf9e732f0a9",
+      "bytes": 249920
+    },
+    {
+      "source": "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "object": ".work/agent3-strict-hermite-isolated/.work/lean/ProjectiveReduction.olean",
+      "sha256": "cecaa73ee626b1f59674e46e74f443b621b86b86a54766d58badc2ed0b872b15",
+      "bytes": 859224
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/RowRatio.lean",
+      "object": ".work/agent3-strict-hermite-isolated/.work/lean/RowRatio.olean",
+      "sha256": "169936452e6ff04d714819124cf5300ecf51a89919525956d830bcec993ff252",
+      "bytes": 461688
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean",
+      "object": ".work/agent3-strict-hermite-isolated/.work/lean/TwoRowOriginal.olean",
+      "sha256": "640090f4fce2c90b5ba4c78559fbac0be08ac2b6500bdf71e67819da702d6f4f",
+      "bytes": 167096
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+      "object": ".work/agent3-strict-hermite-isolated/.work/lean/ColumnEquations.olean",
+      "sha256": "83a38e3a37e22ca86b417495143467aebf38bce70bbd6b867da6edb021df0203",
+      "bytes": 474712
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/TwoRowCycles.lean",
+      "object": ".work/agent3-strict-hermite-isolated/.work/lean/TwoRowCycles.olean",
+      "sha256": "1fe9a5da802c5f6bba9f5c7fa5e21a040c8bb76355ef0bdbeebe264e9e070186",
+      "bytes": 163760
+    },
+    {
+      "source": "lean/2xn/scalar_cycle_realization/TwoRowProfileInjectivity.lean",
+      "object": ".work/agent3-strict-hermite-isolated/.work/lean/TwoRowProfileInjectivity.olean",
+      "sha256": "de318030535a93294a3ed69aea8043e828451ef57e2d061d01592ea20cc03a69",
+      "bytes": 229448
+    },
+    {
+      "source": "lean/2xn/scalar_cycle_realization/TwoRowRealization.lean",
+      "object": ".work/agent3-strict-hermite-isolated/.work/lean/TwoRowRealization.olean",
+      "sha256": "9dafba1edbbc854405a30cbc88353c5b00df74f9fd68526f89ecee6338068299",
+      "bytes": 203496
+    },
+    {
+      "source": "lean/2xn/scalar_cycle_realization/TwoRowProblemRealization.lean",
+      "object": ".work/agent3-strict-hermite-isolated/.work/lean/TwoRowProblemRealization.olean",
+      "sha256": "287e2315973ee33084fa5e791a78e7bca37b828da9596e1f769a90b90cedf8a3",
+      "bytes": 289584
+    },
+    {
+      "source": "lean/2xn/strict_hermite_stieltjes_realization/PencilAlgebra.lean",
+      "object": ".work/agent3-strict-hermite-isolated/.work/lean/PencilAlgebra.olean",
+      "sha256": "8ae5921ad9dc00cddcdbccf2b644c6e2defd1a0b9b3aa7876e093672fe343ecb",
+      "bytes": 90016
+    },
+    {
+      "source": "lean/2xn/strict_hermite_stieltjes_realization/HermitePencilData.lean",
+      "object": ".work/agent3-strict-hermite-isolated/.work/lean/HermitePencilData.olean",
+      "sha256": "4c233d80a5792190f87ba1378b844645874af08b60d2d314241390fcdc95207d",
+      "bytes": 301976
+    },
+    {
+      "source": "lean/2xn/strict_hermite_stieltjes_realization/SchurPositive.lean",
+      "object": ".work/agent3-strict-hermite-isolated/.work/lean/SchurPositive.olean",
+      "sha256": "77cf324feba8b49ac5b1bd58e75fb71a8fa0f560c1646643ba740b2cf8960d6f",
+      "bytes": 257104
+    },
+    {
+      "source": "lean/2xn/strict_hermite_stieltjes_realization/PencilWhitening.lean",
+      "object": ".work/agent3-strict-hermite-isolated/.work/lean/PencilWhitening.olean",
+      "sha256": "f8d2e9874b731073f64a7b36b7b9d6b0ca862bf50afd25834601b294a26bcef1",
+      "bytes": 176720
+    },
+    {
+      "source": "lean/2xn/strict_hermite_stieltjes_realization/SpectralMoments.lean",
+      "object": ".work/agent3-strict-hermite-isolated/.work/lean/SpectralMoments.olean",
+      "sha256": "46e27a25491a15284bf4017c08bf0146d7a44c44ec5f5a56d681449559904bd4",
+      "bytes": 263488
+    },
+    {
+      "source": "lean/2xn/strict_hermite_stieltjes_realization/StrictInterpolation.lean",
+      "object": ".work/agent3-strict-hermite-isolated/.work/lean/StrictInterpolation.olean",
+      "sha256": "a580836ceddfe270f01df871e6f92ee5722c85b47c211a239bb9aece0ac49b44",
+      "bytes": 258320
+    },
+    {
+      "source": "lean/2xn/strict_hermite_stieltjes_realization/HermiteResponse.lean",
+      "object": ".work/agent3-strict-hermite-isolated/.work/lean/HermiteResponse.olean",
+      "sha256": "98e5d7dda42a49a4fda20fa84e1010def9dc7a98a770c69d1453fe4680942276",
+      "bytes": 437312
+    },
+    {
+      "source": "lean/2xn/strict_hermite_stieltjes_realization/HermitePeriodicWitness.lean",
+      "object": ".work/agent3-strict-hermite-isolated/.work/lean/HermitePeriodicWitness.olean",
+      "sha256": "8623499595b6228b98c1871aed013881d1bb450781b90aaeeecf7e0c5a7f5c36",
+      "bytes": 234648
+    },
+    {
+      "source": "lean/2xn/strict_hermite_stieltjes_realization/FiniteHermiteWitness.lean",
+      "object": ".work/agent3-strict-hermite-isolated/.work/lean/FiniteHermiteWitness.olean",
+      "sha256": "6a6c4d17a54511d9e6719ee738d88803a656bd0a0e737b0354d3cd6ce00da7f3",
+      "bytes": 82688
+    },
+    {
+      "source": "lean/2xn/strict_hermite_stieltjes_realization/CholeskyPositive.lean",
+      "object": ".work/agent3-strict-hermite-isolated/.work/lean/CholeskyPositive.olean",
+      "sha256": "e077df006cb2a09e6fae2d9b839cf5d08ee06d36c8cd0c6adc9e56d57f465c52",
+      "bytes": 34384
+    },
+    {
+      "source": "lean/2xn/strict_hermite_stieltjes_realization/SixHermiteWitness.lean",
+      "object": ".work/agent3-strict-hermite-isolated/.work/lean/SixHermiteWitness.olean",
+      "sha256": "f379c8d64ecdf3ea92ef4bc705a4259904eca26f0fcfb1c67c3e316df5be256e",
+      "bytes": 215856
+    }
+  ],
+  "axioms": [
+    {
+      "theorem": "BDRS.ProjectiveReduction.R1_original",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.ProjectiveReduction.R2_original",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.ProjectiveReduction.R3_orbit",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.ProjectiveReduction.R3_start",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.ProjectiveReduction.original_has_recurrence",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.original_has_two_row_scalar_recurrence",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.scalar_recurrence_of_column_recurrence",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.scalarMap_eq_iff_column_equation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.scalarMap_eq_iff_cleared_equation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.no_positive_column_mixture_of_coefficients",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.scalar_cycle_of_arbitrary_positive_two_row_matrix",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.normalized_profile_injective",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.sinkhorn_profile_pair",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.scalar_recurrence_profiles",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.scalar_periodic_cycle_realization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.scalar_cycle_implies_original_problem_failure",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.StrictHermite.pencilValue_at_column",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.StrictHermite.pencilJet_at_column",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.StrictHermite.source_mass",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.StrictHermite.pencilValue_pos",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.StrictHermite.hermite_pencil_column",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.StrictHermite.hermite_value_interpolation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.StrictHermite.hermite_jet_interpolation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.StrictHermite.hermite_source_mass",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.StrictHermite.schur_augment_posDef",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.StrictHermite.hermiteA_posDef",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.StrictHermite.positive_square_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.StrictHermite.whitening_matrices",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.StrictHermite.whitened_pencil",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.StrictHermite.congruence_inverse",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.StrictHermite.whitened_value",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.StrictHermite.whitened_jet",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.StrictHermite.whitened_mass",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.StrictHermite.spectral_moments",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.StrictHermite.pencil_moments",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.StrictHermite.strict_hermite_spectral_masses",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.StrictHermite.strict_hermite_positive_masses",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.StrictHermite.positive_finite_interpolation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.StrictHermite.scalar_transition_of_jets",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.StrictHermite.strict_hermite_periodic_word_realization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.StrictHermite.finite_strict_hermite_witness",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.StrictHermite.cholesky_posDef",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.StrictHermite.six_strict_hermite_witness",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "log": ".work/agent3-strict-hermite-cold.log",
+  "private_cache": ".work/agent3-strict-hermite-isolated",
+  "scope": "Strict Hermite positive-pencil construction, exact finite positive-pole/mass/jet interpolation, response-to-actual-scalar binding, arbitrary finite positive cyclic word and six-query-orientation clients constructing positive equal-total original BDRS nonconvergence witnesses conditional on their exact strict feasibility premises. No feasible word, query AST theorem, singular converse, rational physical kernel, exact pole distinctness, least matrix-tail period, global convergence or solver result is asserted."
+}

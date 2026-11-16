@@ -11,6 +11,40 @@ The original background below is retained; the current certified changes are:
   BDRS theorem, including positive diagonal scaling factors and both limiting
   marginals, now has an independently rebuilt
   [Lean proof](lean/mx2/implicit_energy_extension/VERIFICATION.md).
+* **Universal two-row convergence remains open.** The direct transpose of
+  the two-column proof has a different scalar history dependence. The
+  [requested-extension report](results/2xn/two_column_extension_request/REPORT.md)
+  records the exact obstruction and current analytic progress. New
+  [Hermite realization criteria](results/2xn/semidefinite_hermite_stieltjes_realization/REPORT.md)
+  turn fixed-word feasibility into exact finite matrix positivity,
+  including singular measures; their specialized Lean binding is pending.
+  The separate [strict constructive criterion](results/2xn/strict_hermite_stieltjes_realization/REPORT.md)
+  now has a complete independently rebuilt21-module Lean proof under explicit
+  feasibility premises. No feasible word is known. Two audited
+  [strict period-six witness queries](results/2xn/strict_hermite_periodic_search/REPORT.md)
+  continue in the [corrected36-worker campaign](results/general/uninterrupted_smt_campaign/REPORT.md),
+  begun16:32UTC after correcting the old timeout-resume interpretation.
+  No witness or checked UNSAT is known. A fully reviewed analytic
+  [state-amplitude gap](results/2xn/six_cycle_amplitude_gap/REPORT.md)
+  forces max/min>5/3 in every nonconstant two-row six-cycle. A separate
+  [2,000-case exact sweep](results/2xn/coefficient_cycle_exclusions/ADMISSIBLE_REPORT.md)
+  excludes only its sampled six-words, not every period-six profile.
+  A complete independently rebuilt [reciprocal-symmetric theorem](results/2xn/reciprocal_symmetric_no_six/REPORT.md)
+  now excludes all nonconstant period-six scalar/projective cycles for
+  balanced rows and finite positive reciprocal-invariant column data,
+  including repeated phases. Its 24-module cold rebuild passed
+  **17:58:50 UTC**. Other periods and universal two-row convergence
+  remain open.
+
+  Claude's [eventually one-sided convergence lemma](results/2xn/one_sided_orbit_convergence/REPORT.md)
+  now has a complete independently rebuilt fourteen-module Lean proof,
+  passed **18:06:33 UTC**. It applies to the same actual original
+  matrix and start, yields positive scaling factors and both prescribed
+  marginals, and proves that any nonconvergent orbit visits both strict
+  sides of its scalar fixed point arbitrarily late. Persistent crossing
+  orbits remain the unresolved case; this is not universal two-row
+  convergence.
+
 * **A positive 24×6 counterexample is certified**, reducing the known row
   upper bound from 36. Its exact rational SAT/Krawczyk check and independently
   rebuilt all-time original-algorithm Lean theorem are in
@@ -91,7 +125,16 @@ The original background below is retained; the current certified changes are:
   at least three for full period six remain analytic. None requires
   row covariance or establishes a universal row minimum.
 * **Five-column failure now has a complete independently rebuilt Lean proof
-  at8×5**. The [eight-row theorem](results/8x5/compact_state_six_cycle/REPORT.md)
+  at 7×5**. The new [seven-row theorem](results/7x5/compact_state_six_cycle/REPORT.md)
+  proves a positive actual matrix and valid positive start at fixed rational
+  positive probability marginals, with weighted column masses, six distinct
+  actual phases, least tail period six and nonconvergence. Its independent
+  complete 31-module empty-cache rebuild passed **17:52:05 UTC**, matching
+  all 41 frozen files. Separate exact checks establish rank five and seven
+  pairwise nonproportional actual rows; these structure claims are outside
+  the base formal top. Claude's supplied tropical candidate led to this
+  new compact rational model; older models retain their separate identities.
+  The earlier uniform-column [eight-row theorem](results/8x5/compact_state_six_cycle/REPORT.md)
   passed its independent cold compilation **12:48:32 UTC** (report check
   finalized12:50:55), with same-root rank-five/eight-row distinctions and
   every-m≥8,n≥5 copy extensions passed by **12:52:47 UTC**.

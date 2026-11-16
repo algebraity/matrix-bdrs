@@ -1,0 +1,23 @@
+{
+  "created_utc": "2026-11-16T17:43:09.469808+00:00",
+  "status": "complete before-use analytic B/C/applicability derivations and supporting exact algebra; independent reviews requested",
+  "files": {
+    "proofs/2xn/planar_invariant_set_obstruction/PROOF.md": "d314e22d89b6ce64235e37fda10f11b2af6e3cd5e32f813645b089cbca17e2a5",
+    "proofs/2xn/periodic_index_alternative/PROOF.md": "7677848b1e2f13010eb0968b32690ec2c5b97e32266630cef2a54bbc35156b9f",
+    "proofs/2xn/periodic_index_alternative/QUERY_APPLICABILITY.md": "11cb3109e3d100c456f330e16cc78fe8003adb1d8bd107de9080f0197f35dbd1",
+    "code/2xn/periodic_index_alternative/check_algebra.py": "85455490ef5cfccbe3394100c1488384818bee400be45403f2ffdf6772cce00f",
+    "results/2xn/periodic_index_alternative/exact_algebra_check.json": "f341be3460be28d9485a07d76a3a23a9cf5055dfd0dfd5a9345b1ad343e909c0",
+    "results/2xn/planar_invariant_set_obstruction/REPORT.md": "26984c00c7f6da81e895edb421260b87a6908ab6725854d7458dc0eb9dbf1810",
+    "results/2xn/periodic_index_alternative/REPORT.md": "769a6ba3569e17b1afbb120a599af4ce271ccd34f419e79490857d328444fe46",
+    "references/2xn/furi_pera_spadini_2004_index/metadata.md": "8eff5eae259151f00b1f041ce69e8673463ccd3239641527ba748a6eadea19ac",
+    "references/2xn/ortega_yu_analytic_area/metadata.md": "95c08dabc7d9d8f80a577ddd009abfb1e715535bf56e987d60c1bd8d43dbc254",
+    "results/general/provenance/CLAUDE_NEW_IDEAS_20261116.md": "2ff8fe393d8bb148dae91c94bd35319465b5b63558f03b0207c552fe10dc2ae4"
+  },
+  "topology_formalized": false,
+  "finite_algebra_verifies_topology": false,
+  "production_cut_authorized": false,
+  "solver_checks": 0,
+  "worker_launches": 0,
+  "compiler_calls": 0,
+  "scope": "Area/invariant-set obstruction plus existential index alternative and exact applicability; no global convergence or actual cyclic tuple"
+}

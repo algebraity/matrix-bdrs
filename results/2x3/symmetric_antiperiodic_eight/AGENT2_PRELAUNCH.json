@@ -1,0 +1,89 @@
+{
+  "status": "PASS full mathematical/source/input prelaunch audit",
+  "started_utc": "2026-11-16T17:26:07.513758+00:00",
+  "stopped_utc": "2026-11-16T17:26:07.678581+00:00",
+  "reviewer": "Agent2: proof author; independent coordinator builder/checker/immutable-input review",
+  "query_source_manifest_sha256": "427e0d922c5d13028cb369fcee316ac7da3f9013f7890cf47473ca8a3c4f1fb1",
+  "runner_manifest_sha256": "b036cb8a1493fd9666255ed80d475b9242b7b5cf4b697deef8b31977aee1c6fa",
+  "checked_files": [
+    {
+      "path": "/hdd/math/matrix-bdrs/code/general/uninterrupted_smt_campaign.py",
+      "sha256": "30dc003f17c1f85b51e51c1d3ae69724c83e09bbdc79a3b6a201441fe86c8249"
+    },
+    {
+      "path": "/hdd/math/matrix-bdrs/code/general/solver_backend_compare.py",
+      "sha256": "1bfe174113fa389f4822197ed22f1a667110f0d450a87d59f4e795c229077d0d"
+    },
+    {
+      "path": "/hdd/math/matrix-bdrs/code/general/solver_backend_compare_cnf.py",
+      "sha256": "8988b584c388b97e2ab5efc7c53042341458054a27328be43d0b2ce344d6b881"
+    },
+    {
+      "path": "/hdd/math/matrix-bdrs/code/3x3/periodic_smt_campaign/query.py",
+      "sha256": "6d4128e2d2e1406d1ad82fb1a74180983a9b01509fffb7e42cf2df11bfa34019"
+    },
+    {
+      "path": "/hdd/math/matrix-bdrs/proofs/2x3/symmetric_antiperiodic_eight/PROOF.md",
+      "sha256": "8a5faa23e453d0f7b15bf05da331dd3b38268b76fbb19ddacdcb42fe14681bfc"
+    },
+    {
+      "path": "/hdd/math/matrix-bdrs/proofs/2x3/symmetric_antiperiodic_eight/EMITTER_SPEC.md",
+      "sha256": "f6e1a9098621262d1ca491d8e006fb090771f497c0355185e555fddbdea3c1a9"
+    },
+    {
+      "path": "/hdd/math/matrix-bdrs/code/2x3/symmetric_antiperiodic_eight/polynomials.py",
+      "sha256": "a8b4199be98734001b7cf84c1250215817e037b869e6800a02ec9ac34e006111"
+    },
+    {
+      "path": "/hdd/math/matrix-bdrs/code/2x3/symmetric_antiperiodic_eight/build.py",
+      "sha256": "8f57b2890993b4a2cb8f79f4b1a21bf68d51803c835ef7222b1e642d137d0edb"
+    },
+    {
+      "path": "/hdd/math/matrix-bdrs/code/2x3/symmetric_antiperiodic_eight/check.py",
+      "sha256": "a83c092bfead3051cc478b59bbccac349d390bfab79976b4141c9bbfd80d0fc2"
+    },
+    {
+      "path": "/hdd/math/matrix-bdrs/.work/symmetric-eight-p8-20261116-1722/input.smt2",
+      "sha256": "89d63ab334fd97e11b9d5d4f341a2513ed5a88a628d8b1fdfe9937941237cdc8"
+    }
+  ],
+  "variables": [
+    "T",
+    "a",
+    "d",
+    "p",
+    "q"
+  ],
+  "assertions": 13,
+  "assertion_degree_upper_bounds": [
+    1,
+    2,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    2,
+    7,
+    13,
+    13,
+    13
+  ],
+  "input_rebuilt_byte_identically": true,
+  "nine_literal_domain_guards_matched": true,
+  "strict_p0_guard_and_three_eliminants_compared_by_unbounded_Fraction_monomial_expansion": true,
+  "polynomial_nonzero_monomial_counts": [
+    36,
+    446,
+    605,
+    446
+  ],
+  "finite_calibration_replay": "results/2x3/symmetric_antiperiodic_eight/AGENT2_QUERY_CALIBRATION.json",
+  "backend": "native_nlsat_cnf",
+  "seed": 17,
+  "solver_version": "5.4.1",
+  "solver_checks": 0,
+  "search_processes_started": 0,
+  "scope": "Sufficient reciprocal-symmetric balanced-row physical period-eight family only; endpoint repetitions retained. No feasible tuple, SAT/UNSAT, global convergence, rational physical data or completeness claim."
+}

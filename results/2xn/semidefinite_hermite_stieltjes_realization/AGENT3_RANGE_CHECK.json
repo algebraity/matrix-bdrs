@@ -1,0 +1,157 @@
+{
+  "status": "PASS independent rational range-resolvent computation",
+  "started_utc": "2026-11-16T15:44:50.466876+00:00",
+  "stopped_utc": "2026-11-16T15:44:50.520869+00:00",
+  "manifest_sha256": "f37373899ef462e25d1527fb35635ca8929c37edaee0488173f96ecb4d378b9b",
+  "all_frozen_hashes_match": true,
+  "fixtures": 20,
+  "projected_jet_checks": 50,
+  "records": [
+    {
+      "knots": 1,
+      "ambient_dimension": 2,
+      "range_dimension": 1,
+      "singular": true,
+      "exact_projected_jet_and_mass_identities": true
+    },
+    {
+      "knots": 2,
+      "ambient_dimension": 3,
+      "range_dimension": 1,
+      "singular": true,
+      "exact_projected_jet_and_mass_identities": true
+    },
+    {
+      "knots": 3,
+      "ambient_dimension": 4,
+      "range_dimension": 1,
+      "singular": true,
+      "exact_projected_jet_and_mass_identities": true
+    },
+    {
+      "knots": 4,
+      "ambient_dimension": 5,
+      "range_dimension": 1,
+      "singular": true,
+      "exact_projected_jet_and_mass_identities": true
+    },
+    {
+      "knots": 1,
+      "ambient_dimension": 2,
+      "range_dimension": 2,
+      "singular": false,
+      "exact_projected_jet_and_mass_identities": true
+    },
+    {
+      "knots": 2,
+      "ambient_dimension": 3,
+      "range_dimension": 2,
+      "singular": true,
+      "exact_projected_jet_and_mass_identities": true
+    },
+    {
+      "knots": 3,
+      "ambient_dimension": 4,
+      "range_dimension": 2,
+      "singular": true,
+      "exact_projected_jet_and_mass_identities": true
+    },
+    {
+      "knots": 4,
+      "ambient_dimension": 5,
+      "range_dimension": 2,
+      "singular": true,
+      "exact_projected_jet_and_mass_identities": true
+    },
+    {
+      "knots": 1,
+      "ambient_dimension": 2,
+      "range_dimension": 2,
+      "singular": false,
+      "exact_projected_jet_and_mass_identities": true
+    },
+    {
+      "knots": 2,
+      "ambient_dimension": 3,
+      "range_dimension": 2,
+      "singular": true,
+      "exact_projected_jet_and_mass_identities": true
+    },
+    {
+      "knots": 3,
+      "ambient_dimension": 4,
+      "range_dimension": 2,
+      "singular": true,
+      "exact_projected_jet_and_mass_identities": true
+    },
+    {
+      "knots": 4,
+      "ambient_dimension": 5,
+      "range_dimension": 2,
+      "singular": true,
+      "exact_projected_jet_and_mass_identities": true
+    },
+    {
+      "knots": 1,
+      "ambient_dimension": 2,
+      "range_dimension": 2,
+      "singular": false,
+      "exact_projected_jet_and_mass_identities": true
+    },
+    {
+      "knots": 2,
+      "ambient_dimension": 3,
+      "range_dimension": 3,
+      "singular": false,
+      "exact_projected_jet_and_mass_identities": true
+    },
+    {
+      "knots": 3,
+      "ambient_dimension": 4,
+      "range_dimension": 3,
+      "singular": true,
+      "exact_projected_jet_and_mass_identities": true
+    },
+    {
+      "knots": 4,
+      "ambient_dimension": 5,
+      "range_dimension": 3,
+      "singular": true,
+      "exact_projected_jet_and_mass_identities": true
+    },
+    {
+      "knots": 1,
+      "ambient_dimension": 2,
+      "range_dimension": 2,
+      "singular": false,
+      "exact_projected_jet_and_mass_identities": true
+    },
+    {
+      "knots": 2,
+      "ambient_dimension": 3,
+      "range_dimension": 3,
+      "singular": false,
+      "exact_projected_jet_and_mass_identities": true
+    },
+    {
+      "knots": 3,
+      "ambient_dimension": 4,
+      "range_dimension": 4,
+      "singular": false,
+      "exact_projected_jet_and_mass_identities": true
+    },
+    {
+      "knots": 4,
+      "ambient_dimension": 5,
+      "range_dimension": 5,
+      "singular": false,
+      "exact_projected_jet_and_mass_identities": true
+    }
+  ],
+  "verifier_sha256": "58e9f55077d56aeaf45e80374e509ee31ffd83f17f886540a73307f7da877987",
+  "method": "Independent rational column basis Z of RanB, Galerkin matrices ZtAZ/ZtBZ, exact projection coordinates and restricted inverse. No orthogonal eigenvectors or production checker imports.",
+  "solver": null,
+  "compiler": null,
+  "floating_point": false,
+  "scope": "Finite controls of the singular sufficiency step on noncyclic measure fixtures; no periodic feasibility, actual counterexample or global convergence."
+}

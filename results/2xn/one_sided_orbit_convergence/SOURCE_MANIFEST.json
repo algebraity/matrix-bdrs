@@ -1,0 +1,9 @@
+{
+  "recorded_utc": "2026-11-16T17:40:12.229401+00:00",
+  "status": "Frozen before-use proof/implementation; independent semantic reviews and execution receipts separate",
+  "solver_checks": 0,
+  "finite_implementation_calibration_performed": false,
+  "files": {
+    "proofs/2xn/one_sided_orbit_convergence/PROOF.md": "01169ce5e3a3da137631bb6cf0d1ac024213e3316efb5061893bc76057e22dc4"
+  }
+}

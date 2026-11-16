@@ -1,0 +1,27 @@
+{
+  "status": "PASS full six-section and whole-checker independent coordinator audit",
+  "recorded_utc": "2026-11-16T16:55:00.020406+00:00",
+  "manifest_sha256": "8ec5dc8e688918da088972f626e1dbec119f30bda9b2f0e6c88e11bfa0805533",
+  "frozen_files_checked": 6,
+  "hash_mismatches": [],
+  "author_and_root_nontiming_fields_identical": true,
+  "root_replay_started_utc": "2026-11-16T16:52:02.322932+00:00",
+  "root_replay_stopped_utc": "2026-11-16T16:52:04.324048+00:00",
+  "full_proof_sections_checked": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "verified": [
+    "Constant-measure/positive eta safety",
+    "Physical beta relative curvature and current/velocity transport",
+    "Midpoint Taylor coefficient9/8 with same physical eta",
+    "Exact real operator SOS, no Fourier premise",
+    "Two arcs attain gradient range4D\u00b2/p",
+    "Implicit256/(81p\u00b2), explicit32/(81p\u00b2), ratio1+5/(8p)"
+  ],
+  "scope": "Analytic theorem with exact finite controls only. Combined Lean binding pending; no all-period convergence, solver verdict or physical periodic witness."
+}

@@ -1,0 +1,19 @@
+{
+  "status": "PASS full applications/preparation/original-start binding plus independent dual330digit replays",
+  "checked_utc": "2026-11-16T17:37:14.496557+00:00",
+  "files": {
+    "proofs/7x5/claude_tropical_candidate/PROOF.md": "2ff6e26bcba6b92076a67aff363e0b896ad1d745a7c98f0a65f70720a33cda31",
+    "proofs/7x5/claude_tropical_candidate/LOW_CONTRAST.md": "9c7f44947c71ffec876d46329afe4fa6be115cba77e01b36c2adf3da82919cb2",
+    "code/7x5/claude_tropical_candidate/prepare.py": "f42f00a6bcda172f89063462aa95c4cbf6c14a51481bc0eb866be24ad47a3830",
+    "results/7x5/claude_tropical_candidate/interval_certificate.json": "48e8046e62b411849e1292269cf1a923280c95259fdcfa50ede1c9d756ba2fda",
+    "results/7x5/claude_tropical_candidate/low_contrast_interval_certificate.json": "96599514a17a326b26ed7be20b3911932d3c724b101ce2da27c3db18180a1106",
+    "results/7x5/claude_tropical_candidate/PREPARATION.json": "15e6c68352de630c498d8778d48ab8e053c02af86712fc67d61359d4b8b543d4",
+    "results/7x5/claude_tropical_candidate/PREPARATION_LOW_CONTRAST.json": "9c4eead8b1bc653ba6d3f2576558fe11a3f3cd64f6bc5e251f7583139d7f1afe",
+    "code/general/periodic_state_interval/check.py": "7a4f18a5c23231a733214594f2383e917b54506d5ac9469c79f2edfa4417a511",
+    "code/general/periodic_state_interval/check_posterior.py": "23cb8d263fac2934a84527fc334ad6f410fea0c5308a4c7ae1d00b5e3f1cbf57"
+  },
+  "solver_checks": 0,
+  "search_launches": 0,
+  "compiler_launches": 0,
+  "scope": "Two separate analytic certified positive7x5 period-six failures; concrete Lean existence/literals, rank/row/contrast/stability/root identities separate."
+}

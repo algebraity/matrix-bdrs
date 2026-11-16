@@ -1,0 +1,16 @@
+{
+  "recorded_utc": "2026-11-16T15:49:12.389969+00:00",
+  "status": "Complete analytic proof and exact finite calibration; independent audit receipts separate",
+  "scope": "Complete positive-axis cubic crossing test and necessary physical phase-pair application; no all-period or global convergence theorem.",
+  "files": {
+    "proofs/2xn/cubic_crossing_test/PROOF.md": "a1a66c1bd2f0485dd47c6bdbe2d22ae61e2de9bd5c8049050a0a900d2de67350",
+    "code/2xn/cubic_crossing_test/check.py": "4e04df2f9b28b9d91e85edaa500f1b50756636d8b5e01ee81a91679322306530",
+    "results/2xn/cubic_crossing_test/exact_check.json": "30d829fc19fe1ff4b636f5d54bfc1a78873685fe32790b296ed5428f60ccec7b",
+    "proofs/2xn/pair_response_crossing/PROOF.md": "fea96ff03320faa12a9e1ed54627830c0f72f65db04e3742f2025cfa4b281648"
+  },
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "production_queries_unchanged": true,
+  "specialized_lean_binding": "pending"
+}

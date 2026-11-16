@@ -1,0 +1,7 @@
+| 17:43:51 | Session start; read 7x5 candidate/pattern data. | — |
+| 17:45 approx. | LP: delete row 0 or row 2 of the 7x5 tropical pattern (`merged_8x5_1_4.json`), reassigning its single column dominance to any other row (6 patterns each, other entries fixed). `delete_search.py` | 0 feasible of 12. |
+| 17:45–18:1x | LP: delete rows 4, 5 (1296 reassignments each) and all 21 row merges with all 5^6 merged-row sequences (`merge_search2.py`, log `log_lp_7x5.txt`), 4 processes. | see log; rows 4,5: 0 feasible of 1296 each. |
+| 17:46 approx. | Wrote float64 multiple-shooting model `ms.py` (24 unknowns, analytic Jacobian); validated on the six real 7x5 candidates: residual ≤1.2e-10, cond(J) 38–109. | tool works |
+| 17:47 approx. | `b1.py`: delete a row of a real 7x5 cycle and refit by damped min-norm Gauss–Newton over (state, K, r, c): 6 candidates × 7 rows × 6 settings = 252 runs. | 0 converged (max-norm residual stalls at 20–500 nats; nonsmooth). Excludes nothing. |
+| 17:48 approx. | `c2.py` v1: projected-gradient descent on the cycle manifold of soft-max *share* of row i. | Saturated objective (gradient 0); useless. Replaced by log-odds of share. |
+| 17:49:43 | `c2.py` v2 on seed6_1, row 0: log-odds of row 0's share driven to −126 nats at every phase/column in 57 steps (35 s) with phase separation 384 nats; row deleted (`del_finish.py`): float64 6x5 residual 1.5e-12. | **float64 6x5 six-cycle candidate** `f64_6x5_from_6_1_row0.npz` (needs mpmath replay). |

@@ -1,0 +1,18 @@
+{
+  "status": "PASS revised complete math/source/independent exact audit",
+  "recorded_utc": "2026-11-16T18:05:14.487461+00:00",
+  "manifest_sha256": "ba4c62cc735499abe16a9736d29a95c9dbeaf574779a4a35a87331aea3cf8617",
+  "source_hashes": {
+    "proofs/2x3/symmetric_antiperiodic_eight_monodromy/PROOF.md": "4e9241fe159b2fce8db671c7294371e16c19cf47aa642ebc5cc47ef9ca3d6fbd",
+    "code/2x3/symmetric_antiperiodic_eight_monodromy/polynomials.py": "da18fee01e36a1aacba9d4e846b31365fc665bcb548cd0baefe086b022da92ca",
+    "code/2x3/symmetric_antiperiodic_eight_monodromy/check.py": "f6a0ef802293dbd5c6b6c667c88d143dc53805ec0f884e739033ffac5f3e63fe"
+  },
+  "initial_manifest_preserved": true,
+  "initial_manifest_sha256": "e855c3d7c4c9e87e384c15bd09cdb8cb9522985f1fcc9df9fd8f63e04607d34b",
+  "independent_universal_and_actual_jet_receipt_sha256": "bb2084bfb13c2553240eb3c45f884869d3cebdce448b7100b111e8db338718ee",
+  "corrected_author_checker_replay_sha256": "076471d645fdf16b6dc80e02211e2ede3bec72de71542d86bc214a7ff1665bae",
+  "solver_checks": 0,
+  "worker_launches": 0,
+  "topological_binding_pending": true,
+  "production_cut_authorized": false
+}

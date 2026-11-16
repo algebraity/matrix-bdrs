@@ -1,0 +1,482 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T17:23:34.018909+00:00",
+  "stopped_utc": "2026-11-16T17:25:34.078572+00:00",
+  "exit_code": 0,
+  "manifest_sha256": "854da86f4e6516080300c58a8ed38727a5b17827793f3c63311fbaaaaedf0761",
+  "canonical_whole_driver_run": true,
+  "method": "Fresh empty private cache; complete canonical 24-module driver. All main/copy hashes and ordered compiler exits/objects/axioms checked.",
+  "module_count": 24,
+  "file_count": 32,
+  "source_hash_checks": {
+    "code/2xn/no_period_four/check_lean.sh": true,
+    "code/2xn/reciprocal_symmetric_no_six/check_lean.sh": true,
+    "code/2xn/row_ratio_reduction/check_lean.sh": true,
+    "code/general/lean/check.sh": true,
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean": true,
+    "lean/2x2/implicit_energy/ScalarBridge.lean": true,
+    "lean/2xn/no_period_five/TwoRowReciprocal.lean": true,
+    "lean/2xn/no_period_four/FourCycleOrder.lean": true,
+    "lean/2xn/no_period_four/TwoRowDiagonal.lean": true,
+    "lean/2xn/no_period_four/TwoRowNoPeriodFour.lean": true,
+    "lean/2xn/no_period_four/TwoRowProperties.lean": true,
+    "lean/2xn/reciprocal_symmetric_no_six/CurrentMonotonicity.lean": true,
+    "lean/2xn/reciprocal_symmetric_no_six/ReciprocalResponse.lean": true,
+    "lean/2xn/reciprocal_symmetric_no_six/SixTemporalOrder.lean": true,
+    "lean/2xn/reciprocal_symmetric_no_six/SymmetricCrossing.lean": true,
+    "lean/2xn/reciprocal_symmetric_no_six/SymmetricDiagonal.lean": true,
+    "lean/2xn/reciprocal_symmetric_no_six/SymmetricNoSix.lean": true,
+    "lean/2xn/reciprocal_symmetric_no_six/SymmetricOrderedSix.lean": true,
+    "lean/2xn/reciprocal_symmetric_no_six/SymmetricProjectiveSix.lean": true,
+    "lean/2xn/reciprocal_symmetric_no_six/SymmetricThreeFamily.lean": true,
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean": true,
+    "lean/2xn/row_ratio_reduction/RowRatio.lean": true,
+    "lean/2xn/row_ratio_reduction/TwoRowCycles.lean": true,
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean": true,
+    "lean/general/dynamics/Cycle.lean": true,
+    "lean/general/dynamics/Dynamics.lean": true,
+    "lean/general/projective_reduction/ProjectiveReduction.lean": true,
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean": true,
+    "proofs/2x3/symmetric_antiperiodic_family/PROOF.md": true,
+    "proofs/2xn/reciprocal_symmetric_no_six/FORMAL_ROUTE.md": true,
+    "proofs/2xn/reciprocal_symmetric_no_six/PROOF.md": true,
+    "proofs/2xn/six_cycle_ordering/PROOF.md": true
+  },
+  "copied_hash_checks": {
+    "code/2xn/no_period_four/check_lean.sh": true,
+    "code/2xn/reciprocal_symmetric_no_six/check_lean.sh": true,
+    "code/2xn/row_ratio_reduction/check_lean.sh": true,
+    "code/general/lean/check.sh": true,
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean": true,
+    "lean/2x2/implicit_energy/ScalarBridge.lean": true,
+    "lean/2xn/no_period_five/TwoRowReciprocal.lean": true,
+    "lean/2xn/no_period_four/FourCycleOrder.lean": true,
+    "lean/2xn/no_period_four/TwoRowDiagonal.lean": true,
+    "lean/2xn/no_period_four/TwoRowNoPeriodFour.lean": true,
+    "lean/2xn/no_period_four/TwoRowProperties.lean": true,
+    "lean/2xn/reciprocal_symmetric_no_six/CurrentMonotonicity.lean": true,
+    "lean/2xn/reciprocal_symmetric_no_six/ReciprocalResponse.lean": true,
+    "lean/2xn/reciprocal_symmetric_no_six/SixTemporalOrder.lean": true,
+    "lean/2xn/reciprocal_symmetric_no_six/SymmetricCrossing.lean": true,
+    "lean/2xn/reciprocal_symmetric_no_six/SymmetricDiagonal.lean": true,
+    "lean/2xn/reciprocal_symmetric_no_six/SymmetricNoSix.lean": true,
+    "lean/2xn/reciprocal_symmetric_no_six/SymmetricOrderedSix.lean": true,
+    "lean/2xn/reciprocal_symmetric_no_six/SymmetricProjectiveSix.lean": true,
+    "lean/2xn/reciprocal_symmetric_no_six/SymmetricThreeFamily.lean": true,
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean": true,
+    "lean/2xn/row_ratio_reduction/RowRatio.lean": true,
+    "lean/2xn/row_ratio_reduction/TwoRowCycles.lean": true,
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean": true,
+    "lean/general/dynamics/Cycle.lean": true,
+    "lean/general/dynamics/Dynamics.lean": true,
+    "lean/general/projective_reduction/ProjectiveReduction.lean": true,
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean": true,
+    "proofs/2x3/symmetric_antiperiodic_family/PROOF.md": true,
+    "proofs/2xn/reciprocal_symmetric_no_six/FORMAL_ROUTE.md": true,
+    "proofs/2xn/reciprocal_symmetric_no_six/PROOF.md": true,
+    "proofs/2xn/six_cycle_ordering/PROOF.md": true
+  },
+  "ordered_modules": [
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean",
+    "lean/2xn/row_ratio_reduction/RowRatio.lean",
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean",
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+    "lean/2xn/row_ratio_reduction/TwoRowCycles.lean",
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+    "lean/2x2/implicit_energy/ScalarBridge.lean",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+    "lean/2xn/no_period_four/TwoRowProperties.lean",
+    "lean/2xn/no_period_four/TwoRowDiagonal.lean",
+    "lean/2xn/no_period_four/FourCycleOrder.lean",
+    "lean/2xn/no_period_four/TwoRowNoPeriodFour.lean",
+    "lean/2xn/no_period_five/TwoRowReciprocal.lean",
+    "lean/2xn/reciprocal_symmetric_no_six/ReciprocalResponse.lean",
+    "lean/2xn/reciprocal_symmetric_no_six/CurrentMonotonicity.lean",
+    "lean/2xn/reciprocal_symmetric_no_six/SymmetricCrossing.lean",
+    "lean/2xn/reciprocal_symmetric_no_six/SymmetricOrderedSix.lean",
+    "lean/2xn/reciprocal_symmetric_no_six/SymmetricThreeFamily.lean",
+    "lean/2xn/reciprocal_symmetric_no_six/SymmetricDiagonal.lean",
+    "lean/2xn/reciprocal_symmetric_no_six/SixTemporalOrder.lean",
+    "lean/2xn/reciprocal_symmetric_no_six/SymmetricNoSix.lean",
+    "lean/2xn/reciprocal_symmetric_no_six/SymmetricProjectiveSix.lean"
+  ],
+  "ordered_compiler_exits": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "objects": [
+    {
+      "source": "lean/general/dynamics/Cycle.lean",
+      "object": ".work/agent3-reciprocal-no-six-cold-isolated/.work/lean/Cycle.olean",
+      "bytes": 257632,
+      "sha256": "61d873b90cbbec8d3e206db89355d2b291ad1bfb5651e662802c7eb227faef1a"
+    },
+    {
+      "source": "lean/general/dynamics/Dynamics.lean",
+      "object": ".work/agent3-reciprocal-no-six-cold-isolated/.work/lean/Dynamics.olean",
+      "bytes": 249920,
+      "sha256": "dab06c5e1f452590b3d5ae900276239e5ede618c8e587c6d78b9baf9e732f0a9"
+    },
+    {
+      "source": "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "object": ".work/agent3-reciprocal-no-six-cold-isolated/.work/lean/ProjectiveReduction.olean",
+      "bytes": 859224,
+      "sha256": "cecaa73ee626b1f59674e46e74f443b621b86b86a54766d58badc2ed0b872b15"
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/RowRatio.lean",
+      "object": ".work/agent3-reciprocal-no-six-cold-isolated/.work/lean/RowRatio.olean",
+      "bytes": 461688,
+      "sha256": "169936452e6ff04d714819124cf5300ecf51a89919525956d830bcec993ff252"
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean",
+      "object": ".work/agent3-reciprocal-no-six-cold-isolated/.work/lean/TwoRowOriginal.olean",
+      "bytes": 167096,
+      "sha256": "640090f4fce2c90b5ba4c78559fbac0be08ac2b6500bdf71e67819da702d6f4f"
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+      "object": ".work/agent3-reciprocal-no-six-cold-isolated/.work/lean/ColumnEquations.olean",
+      "bytes": 474712,
+      "sha256": "83a38e3a37e22ca86b417495143467aebf38bce70bbd6b867da6edb021df0203"
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/TwoRowCycles.lean",
+      "object": ".work/agent3-reciprocal-no-six-cold-isolated/.work/lean/TwoRowCycles.olean",
+      "bytes": 163760,
+      "sha256": "1fe9a5da802c5f6bba9f5c7fa5e21a040c8bb76355ef0bdbeebe264e9e070186"
+    },
+    {
+      "source": "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+      "object": ".work/agent3-reciprocal-no-six-cold-isolated/.work/lean/ImplicitEnergy.olean",
+      "bytes": 879488,
+      "sha256": "70ebb673ed1ffc13c49866eff8ebf811d1fff10ba3b4cfc393cdaa3cafb6088f"
+    },
+    {
+      "source": "lean/2x2/implicit_energy/ScalarBridge.lean",
+      "object": ".work/agent3-reciprocal-no-six-cold-isolated/.work/lean/ScalarBridge.olean",
+      "bytes": 375496,
+      "sha256": "adce24b3655529a3847048b6e6ec7db63401c91001c28b9d690d5c5bbde0099d"
+    },
+    {
+      "source": "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+      "object": ".work/agent3-reciprocal-no-six-cold-isolated/.work/lean/TwoColumn.olean",
+      "bytes": 886768,
+      "sha256": "4cca85d9a5ee35478344cfbc8bef842dc9290b11254240ad4042e4f1636cb2f1"
+    },
+    {
+      "source": "lean/2xn/no_period_four/TwoRowProperties.lean",
+      "object": ".work/agent3-reciprocal-no-six-cold-isolated/.work/lean/TwoRowProperties.olean",
+      "bytes": 336224,
+      "sha256": "bafb03b3ed9cd7a51d475145b47e70cf6a162e19e1eef16ca1746ec09ac683c6"
+    },
+    {
+      "source": "lean/2xn/no_period_four/TwoRowDiagonal.lean",
+      "object": ".work/agent3-reciprocal-no-six-cold-isolated/.work/lean/TwoRowDiagonal.olean",
+      "bytes": 470784,
+      "sha256": "933a83cf12144d02152817c62c5d3b3d5772751933dd71b8c03c6fa8d8bde4d3"
+    },
+    {
+      "source": "lean/2xn/no_period_four/FourCycleOrder.lean",
+      "object": ".work/agent3-reciprocal-no-six-cold-isolated/.work/lean/FourCycleOrder.olean",
+      "bytes": 247208,
+      "sha256": "f1e4ed4ef8e161dd88a74d3ccb264c5971074b7da1e613ddd030444d8ed796b4"
+    },
+    {
+      "source": "lean/2xn/no_period_four/TwoRowNoPeriodFour.lean",
+      "object": ".work/agent3-reciprocal-no-six-cold-isolated/.work/lean/TwoRowNoPeriodFour.olean",
+      "bytes": 232888,
+      "sha256": "fc55396f7c3b7a16425f24c4d40c629c1b22b6286ac5d44af78b83eb7fa4c8af"
+    },
+    {
+      "source": "lean/2xn/no_period_five/TwoRowReciprocal.lean",
+      "object": ".work/agent3-reciprocal-no-six-cold-isolated/.work/lean/TwoRowReciprocal.olean",
+      "bytes": 597336,
+      "sha256": "a93be1b12326509e59b81cf81596124ffa8b1a034870ff8bbad76adbc27b8e61"
+    },
+    {
+      "source": "lean/2xn/reciprocal_symmetric_no_six/ReciprocalResponse.lean",
+      "object": ".work/agent3-reciprocal-no-six-cold-isolated/.work/lean/ReciprocalResponse.olean",
+      "bytes": 501208,
+      "sha256": "f0494e8c329a54ef2e6f5deeef8ddb64b19c5f74389970b045844f6293890bbc"
+    },
+    {
+      "source": "lean/2xn/reciprocal_symmetric_no_six/CurrentMonotonicity.lean",
+      "object": ".work/agent3-reciprocal-no-six-cold-isolated/.work/lean/CurrentMonotonicity.olean",
+      "bytes": 574904,
+      "sha256": "97c598d6d6f3ff722049db5f77e803911484a61435a99254a080357900893cd1"
+    },
+    {
+      "source": "lean/2xn/reciprocal_symmetric_no_six/SymmetricCrossing.lean",
+      "object": ".work/agent3-reciprocal-no-six-cold-isolated/.work/lean/SymmetricCrossing.olean",
+      "bytes": 242376,
+      "sha256": "d686683d4985c1fb172b2bac93c2456bdf6f1d567b0753db8950582231b614b1"
+    },
+    {
+      "source": "lean/2xn/reciprocal_symmetric_no_six/SymmetricOrderedSix.lean",
+      "object": ".work/agent3-reciprocal-no-six-cold-isolated/.work/lean/SymmetricOrderedSix.olean",
+      "bytes": 306360,
+      "sha256": "da8b2e408c085b7b10571d7d5ff8e18233acf4b00c9dbda7a7ca0c1bc9612a66"
+    },
+    {
+      "source": "lean/2xn/reciprocal_symmetric_no_six/SymmetricThreeFamily.lean",
+      "object": ".work/agent3-reciprocal-no-six-cold-isolated/.work/lean/SymmetricThreeFamily.olean",
+      "bytes": 216800,
+      "sha256": "1cc36335733731daae2190ebe6d1301253b7a4803088c59e40b016898ac2588c"
+    },
+    {
+      "source": "lean/2xn/reciprocal_symmetric_no_six/SymmetricDiagonal.lean",
+      "object": ".work/agent3-reciprocal-no-six-cold-isolated/.work/lean/SymmetricDiagonal.olean",
+      "bytes": 146992,
+      "sha256": "d3964f94f352c846650b2fdb9b487e18d56f92fd13a61e871a65f05374abaf91"
+    },
+    {
+      "source": "lean/2xn/reciprocal_symmetric_no_six/SixTemporalOrder.lean",
+      "object": ".work/agent3-reciprocal-no-six-cold-isolated/.work/lean/SixTemporalOrder.olean",
+      "bytes": 996800,
+      "sha256": "d173c9ac2ed37b983a7948b24f771607a6155eeea12def5ab1d17dd6012490e2"
+    },
+    {
+      "source": "lean/2xn/reciprocal_symmetric_no_six/SymmetricNoSix.lean",
+      "object": ".work/agent3-reciprocal-no-six-cold-isolated/.work/lean/SymmetricNoSix.olean",
+      "bytes": 203992,
+      "sha256": "c0c4c355cf23e383f9ebc40da3c22a201e8700c0559bae558aa4c30cbcce94f1"
+    },
+    {
+      "source": "lean/2xn/reciprocal_symmetric_no_six/SymmetricProjectiveSix.lean",
+      "object": ".work/agent3-reciprocal-no-six-cold-isolated/.work/lean/SymmetricProjectiveSix.olean",
+      "bytes": 214352,
+      "sha256": "4a6470cfe85dfe9e6aa3571c94ea84ed7d5ba198d93abeb63a6d0b0cf10c426f"
+    }
+  ],
+  "axioms": {
+    "BDRS.ProjectiveReduction.R1_original": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveReduction.R2_original": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveReduction.R3_orbit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveReduction.R3_start": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveReduction.original_has_recurrence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.original_has_two_row_scalar_recurrence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.scalar_recurrence_of_column_recurrence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.scalarMap_eq_iff_column_equation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.scalarMap_eq_iff_cleared_equation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.no_positive_column_mixture_of_coefficients": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.scalar_cycle_of_arbitrary_positive_two_row_matrix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.scalar_orbit_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoColumn.sigma_orbit_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.scalarMap_previous_antitone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.scalarMap_previous_product_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.scalarMap_diagonal_squeeze": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.FourCycleOrder.four_cycle_constant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.scalar_four_cycle_constant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.no_projective_four_cycle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.scalarMap_diagonal_monotone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.scalarMap_reciprocal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Reciprocal.scalarMap_square_below_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Reciprocal.reciprocal_update": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Reciprocal.scalarMap_current_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Reciprocal.scalarMap_current_monotone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Reciprocal.upward_crossing_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Reciprocal.downward_crossing_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Reciprocal.left_lag_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Reciprocal.right_lag_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Reciprocal.no_ordered_six_profile": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Reciprocal.no_strict_antiperiodic_word": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Reciprocal.symmetric_three_family_infeasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Reciprocal.symmetric_fixed_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Reciprocal.symmetric_strict_diagonal_squeeze": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.SixTemporalOrder.no_maximum_four": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.SixTemporalOrder.opposite_predecessor_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.SixTemporalOrder.six_cycle_constant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Reciprocal.scalar_six_cycle_constant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Reciprocal.positive_six_word_constant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Reciprocal.no_projective_six_cycle_of_reciprocal_symmetry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "log": ".work/agent3-reciprocal-no-six-cold.log",
+  "private_cache": ".work/agent3-reciprocal-no-six-cold-isolated",
+  "scope": "Complete exact period-six scalar and actual projective-profile exclusion for positive finite balanced-row reciprocal-invariant physical ratio measures. Full finite min/max temporal reduction is discharged; repeated ratio/phase values and all-ratios-one branch included. Literal symmetric Fin3 physical-family client included. No all-period/global convergence, arbitrary balanced-row claim, emitter/query-parser equivalence or solver result."
+}

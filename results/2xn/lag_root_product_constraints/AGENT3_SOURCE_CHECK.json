@@ -1,0 +1,20 @@
+{
+  "status": "PASS all frozen source hashes",
+  "checked_utc": "2026-11-16T16:55:48.117848+00:00",
+  "manifest_sha256": "e31bfb5963ed85a7f845f6f5f57e5846f8bc6356486e9b885ca61ffcb89ac32b",
+  "files": {
+    "proofs/2xn/lag_root_product_constraints/PROOF.md": {
+      "expected": "839d8849d91eaf2b405014092ed7c39cf4db282781b5df057dd103284e1031a6",
+      "actual": "839d8849d91eaf2b405014092ed7c39cf4db282781b5df057dd103284e1031a6"
+    },
+    "code/2xn/lag_root_product_constraints/check.py": {
+      "expected": "e129437bf6671c91567004b69000e5b8147ce49403bcda20cf2421e461e28391",
+      "actual": "e129437bf6671c91567004b69000e5b8147ce49403bcda20cf2421e461e28391"
+    },
+    "proofs/2xn/six_cycle_ordering/PROOF.md": {
+      "expected": "2c6f918910057020edc7157bd12c1fee838e7da79125aa620632d00ab46dd0b4",
+      "actual": "2c6f918910057020edc7157bd12c1fee838e7da79125aa620632d00ab46dd0b4"
+    }
+  },
+  "solver": null
+}

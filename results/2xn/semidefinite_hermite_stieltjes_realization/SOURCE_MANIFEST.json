@@ -1,0 +1,18 @@
+{
+  "recorded_utc": "2026-11-16T15:33:23.862567+00:00",
+  "status": "Complete analytic proof and exact finite calibration; independent review receipts separate",
+  "scope": "Complete bounded-pole finite-measure Hermite equivalence including singular cases; exact mass and conditional cyclic realization, no feasible word or global convergence asserted.",
+  "files": {
+    "proofs/2xn/semidefinite_hermite_stieltjes_realization/PROOF.md": "b8424db38222b0d5de92f8770f9749f5a4b0689ce3b1610a0720b1bca85f3da4",
+    "code/2xn/semidefinite_hermite_stieltjes_realization/check.py": "edf81c2b117bb0ec2daeaf9fd77201e631511b4e0f54566227b0f73fc1ba0c33",
+    "results/2xn/semidefinite_hermite_stieltjes_realization/exact_check.json": "7d53b619a813b6a017fcf54055a5630e63f4ec01a22e928245f79c8afc7728d2",
+    "proofs/2xn/strict_hermite_stieltjes_realization/PROOF.md": "baab13928a65fd50c1f9357d709fbf4feaa055e13c452d28f69c1ffa6577e4f6",
+    "proofs/2xn/stieltjes_hermite_total_positivity/PROOF.md": "5e711b034dcbad26d3363223d9e2c951657ce8488bb4c5f3b46d9855cd9c2aff",
+    "proofs/2xn/scalar_cycle_realization/PROOF.md": "425aaac6577997d67507328d046b7e3b1c438bf69866d48e58cf99d43f0d1a5e"
+  },
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "lean_binding": "specialized combined result pending",
+  "production_queries_unchanged": true
+}

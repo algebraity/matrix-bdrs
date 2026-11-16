@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T16:08:06.141084+00:00",
+  "stopped_utc": "2026-11-16T16:08:06.250803+00:00",
+  "full_six_by_six_characteristic_polynomial_exact": true,
+  "method": "Exact symbolic characteristic polynomial; direct Fraction first/second derivatives of mixed Bernoulli probability",
+  "direct_mixture_curvature_controls": 294,
+  "squared_log_amplitude": "64/243",
+  "rational_log_upper": "23/45",
+  "positive_squared_gap": "13/6075",
+  "sympy_version": "1.14.0",
+  "proof_sha256": "a091f4742d0cbd6c381db750115626ece3fd84b723226a908303545d1a4b4d0b",
+  "auditor_sha256": "ba52fee43b1d725926c71cb0cd66eb23594cc27ef4fa86d23b6db7514c95035b",
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "scope": "Independent finite calibration of the complete uniform six-cycle amplitude proof; no physical periodic witness or global convergence theorem."
+}

@@ -1,0 +1,9 @@
+# Independent full weak-separator audit
+
+Agent4, 2026-11-16T15:21:33.052721+00:00. All four proof sections PASS; proof `a5c09aa8155ce420b5e2e15bc2452465887145252fc63aaec04d9a0ec17bbea9`. No solver, compiler or numerical calibration is needed for this elementary reduction.
+
+The actual positive response equations are exact scalar updates. The d>=3 assertion uses the full scalar-to-original realization and the existing all-start two-column-class theorem, rather than an unproved original-slice premise. Its equal-total marginal hypothesis is satisfied by taking R=sum c, r=(R*rho/(1+rho),R/(1+rho)); total scaling does not alter the scalar map. Positive column recentering preserves proportional classes and a nonconstant scalar word gives a nonconstant matrix tail.
+
+The degree bound2r and the zero coefficient−rho*sum lambda are correct even for repeated indices/current states, because the unreduced common product retains multiplicities. Positive masses force all distinct physical k values to be zeros of any one-sided numerator. Interior positive roots of a nonzero one-sided real polynomial have even multiplicity, so degree>=2d. Removing the automatic k factor in the zero-sum case preserves all positive roots and lowers the bound to2r−1. The strict integer comparisons give r<d and r<=d respectively. Identically zero combinations remain excluded from the conclusion.
+
+Thus the weighted-pair and zero-sum-triple corollaries hold for every nonconstant finite positive cyclic word of every period, with no distinct-current premise. This is separate from the stronger pair-difference cubic proof which needs only nonconstant column support and no two-column convergence theorem. These are necessary compatibility statements, not feasibility, universal exclusion, global convergence or solver-verdict claims. Specialized formal/source binding remains separate and no production query was changed.

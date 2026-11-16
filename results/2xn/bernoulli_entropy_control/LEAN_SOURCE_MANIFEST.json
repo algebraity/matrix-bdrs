@@ -1,0 +1,83 @@
+{
+  "recorded_utc": "2026-11-16T16:56:19.502017+00:00",
+  "scope": "Exact finite weighted-Cauchy physical Bernoulli elasticity: same actual mu derivative |mu_prime|<=mu*(1-mu)<=1/4, global quarter-Lipschitz control, actual diagonal log second-derivative bound, eta derivative bound and eta exponential transport including zero variance. Positive probability column masses explicit. No full entropy inequality, velocity-curvature/cyclic-amplitude theorem, energy, velocity summability, global convergence, periodic witness or solver result.",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "new_sources": [
+    "lean/2xn/bernoulli_entropy_control/ElasticityMoments.lean",
+    "lean/2xn/bernoulli_entropy_control/ActualElasticity.lean",
+    "lean/2xn/bernoulli_entropy_control/ElasticityCurvature.lean"
+  ],
+  "dependency_order": [
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean",
+    "lean/2xn/row_ratio_reduction/RowRatio.lean",
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+    "lean/2x2/implicit_energy/ScalarBridge.lean",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+    "lean/2xn/no_period_four/TwoRowProperties.lean",
+    "lean/2xn/bernoulli_momentum/BernoulliMoments.lean",
+    "lean/2xn/bernoulli_momentum/BernoulliMixture.lean",
+    "lean/2xn/bernoulli_momentum/BernoulliDegenerate.lean",
+    "lean/2xn/bernoulli_momentum/BernoulliLogMomentum.lean",
+    "lean/2xn/bernoulli_momentum/BernoulliResponse.lean",
+    "lean/2xn/bernoulli_entropy_control/ElasticityMoments.lean",
+    "lean/2xn/bernoulli_entropy_control/ActualElasticity.lean",
+    "lean/2xn/bernoulli_entropy_control/ElasticityCurvature.lean"
+  ],
+  "local_import_closure": [
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+    "lean/2x2/implicit_energy/ScalarBridge.lean",
+    "lean/2xn/bernoulli_entropy_control/ActualElasticity.lean",
+    "lean/2xn/bernoulli_entropy_control/ElasticityCurvature.lean",
+    "lean/2xn/bernoulli_entropy_control/ElasticityMoments.lean",
+    "lean/2xn/bernoulli_momentum/BernoulliDegenerate.lean",
+    "lean/2xn/bernoulli_momentum/BernoulliLogMomentum.lean",
+    "lean/2xn/bernoulli_momentum/BernoulliMixture.lean",
+    "lean/2xn/bernoulli_momentum/BernoulliMoments.lean",
+    "lean/2xn/bernoulli_momentum/BernoulliResponse.lean",
+    "lean/2xn/no_period_four/TwoRowProperties.lean",
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+    "lean/2xn/row_ratio_reduction/RowRatio.lean",
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean"
+  ],
+  "top_theorems": [
+    "BDRS.TwoRow.Elasticity.cauchy_moment_bounds",
+    "BDRS.TwoRow.Elasticity.actual_damping_derivative_bound",
+    "BDRS.TwoRow.Elasticity.actual_damping_derivative_quarter",
+    "BDRS.TwoRow.Elasticity.actual_damping_lipschitz",
+    "BDRS.TwoRow.Elasticity.actual_diagonal_curvature",
+    "BDRS.TwoRow.Elasticity.actual_eta_transport"
+  ],
+  "files": {
+    "code/2xn/bernoulli_entropy_control/check_lean.sh": "d43a54cc499114cebe7d604ced65e44498911844676b5a11544bb1d7170c8e1f",
+    "code/2xn/bernoulli_momentum/check_lean.sh": "e53cedaf1b484a6d63408586c758c9f730cad96f1b0fc5cfdb38444bce6f6aeb",
+    "code/general/lean/check.sh": "130172884add6046fbc2183a354c23bca6c0520d85d2d5b73d5e824f501446ff",
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean": "955493351a6f89eb2a462336a6e566fb86e0416a164a3117021b84a0c3e2d3df",
+    "lean/2x2/implicit_energy/ScalarBridge.lean": "df3c13c90e41e7b8ea1ac691a5fe4e6df20b8719cd31ae93518ff090d0ab410b",
+    "lean/2xn/bernoulli_entropy_control/ActualElasticity.lean": "f1e365e2cfa5792ba41a5a1c5a09a4ad5fb34a5c85d27bba9042d8d60a22b273",
+    "lean/2xn/bernoulli_entropy_control/ElasticityCurvature.lean": "dcc39188808b9f12a06b32774886add27b9bb79cf8cc87db9d9a4dcb466f1fbb",
+    "lean/2xn/bernoulli_entropy_control/ElasticityMoments.lean": "f8d8cfed0b0ba26bf4228c309ab3a1c95a88d273c1338360b73cb3f222bcdab0",
+    "lean/2xn/bernoulli_momentum/BernoulliDegenerate.lean": "456c376ab169d09383000eafd52c6cff377dbabe4408eed337cf448f1e927dd5",
+    "lean/2xn/bernoulli_momentum/BernoulliLogMomentum.lean": "14929988d1f9d012c24cb798e77a64284642964aa6d8f1d298b2d57dc6e545e7",
+    "lean/2xn/bernoulli_momentum/BernoulliMixture.lean": "767d36c2deb1ab064757ec61e6332d513a1ab47b5ca30acb92c9ae07a9130e79",
+    "lean/2xn/bernoulli_momentum/BernoulliMoments.lean": "51084e31176edd6bc2ad0acfd5e84a3cdaf9f93cdc78d1e9156a6362189ebe91",
+    "lean/2xn/bernoulli_momentum/BernoulliResponse.lean": "f7d4cbbf9bf111af0c56360d744639a5ce6bc1965a7fdc1b488ae5f5a07569ff",
+    "lean/2xn/no_period_four/TwoRowProperties.lean": "295169b1b4828aee094285ab4913c599252a673b06268e3350f21276beede445",
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean": "b40d6dd469ee6258e08fdb4827d63a14be9f72242f601a2c03eadf2fe3042e0c",
+    "lean/2xn/row_ratio_reduction/RowRatio.lean": "344fe151fa37a2011ca77ae1a87bf6752d767006929fca8f16d0a2257f20968a",
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean": "121ab3dbec004fd5d0a01ee8d644cfd2b8154b5f95d2eab15ba893b4beb5fa33",
+    "proofs/2xn/bernoulli_entropy_control/FORMAL_ELASTICITY_ROUTE.md": "2b35b81967fa0a17a3d18a789a252fb2fa41bb93ffbd1388c19a8a0ad534454a"
+  }
+}

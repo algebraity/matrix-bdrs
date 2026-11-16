@@ -1,0 +1,305 @@
+{
+  "recorded_utc": "2026-11-16T16:40:05.925968+00:00",
+  "owned_tool_session": 92804,
+  "tool_session_verified_live_utc": "2026-11-16T16:37:30+00:00",
+  "controller_status": {
+    "stage": "running",
+    "started_utc": "2026-11-16T16:32:16.911101+00:00",
+    "updated_utc": "2026-11-16T16:40:05.876077+00:00",
+    "requested_jobs": 36,
+    "actual_live_workers": 36,
+    "jobs": [
+      {
+        "job": "matrix_shard_00",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 3,
+        "updated_utc": "2026-11-16T16:32:17.082816+00:00"
+      },
+      {
+        "job": "matrix_shard_01",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 4,
+        "updated_utc": "2026-11-16T16:32:17.115562+00:00"
+      },
+      {
+        "job": "matrix_shard_02",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 5,
+        "updated_utc": "2026-11-16T16:32:17.079820+00:00"
+      },
+      {
+        "job": "matrix_shard_03",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 6,
+        "updated_utc": "2026-11-16T16:32:17.070075+00:00"
+      },
+      {
+        "job": "matrix_shard_04",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 7,
+        "updated_utc": "2026-11-16T16:32:17.129547+00:00"
+      },
+      {
+        "job": "matrix_shard_05",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 8,
+        "updated_utc": "2026-11-16T16:32:17.109501+00:00"
+      },
+      {
+        "job": "matrix_shard_06",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 9,
+        "updated_utc": "2026-11-16T16:32:17.116923+00:00"
+      },
+      {
+        "job": "matrix_shard_07",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 10,
+        "updated_utc": "2026-11-16T16:32:17.075779+00:00"
+      },
+      {
+        "job": "matrix_shard_08",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 11,
+        "updated_utc": "2026-11-16T16:32:17.133431+00:00"
+      },
+      {
+        "job": "matrix_shard_09",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 12,
+        "updated_utc": "2026-11-16T16:32:17.106699+00:00"
+      },
+      {
+        "job": "matrix_shard_10",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 13,
+        "updated_utc": "2026-11-16T16:32:17.098018+00:00"
+      },
+      {
+        "job": "matrix_shard_11",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 14,
+        "updated_utc": "2026-11-16T16:32:17.110908+00:00"
+      },
+      {
+        "job": "matrix_shard_12",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 15,
+        "updated_utc": "2026-11-16T16:32:17.114294+00:00"
+      },
+      {
+        "job": "matrix_shard_13",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 16,
+        "updated_utc": "2026-11-16T16:32:17.171632+00:00"
+      },
+      {
+        "job": "matrix_shard_14",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 17,
+        "updated_utc": "2026-11-16T16:32:17.088813+00:00"
+      },
+      {
+        "job": "matrix_shard_15",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 18,
+        "updated_utc": "2026-11-16T16:32:17.082049+00:00"
+      },
+      {
+        "job": "matrix_shard_16",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 19,
+        "updated_utc": "2026-11-16T16:32:17.089067+00:00"
+      },
+      {
+        "job": "matrix_shard_17",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 20,
+        "updated_utc": "2026-11-16T16:32:17.093859+00:00"
+      },
+      {
+        "job": "matrix_shard_18",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 21,
+        "updated_utc": "2026-11-16T16:32:17.128037+00:00"
+      },
+      {
+        "job": "matrix_shard_19",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 22,
+        "updated_utc": "2026-11-16T16:32:17.135837+00:00"
+      },
+      {
+        "job": "matrix_recurrence_control_0",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 23,
+        "updated_utc": "2026-11-16T16:32:17.077171+00:00"
+      },
+      {
+        "job": "matrix_recurrence_control_2",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 24,
+        "updated_utc": "2026-11-16T16:32:17.087544+00:00"
+      },
+      {
+        "job": "saved_query_67434",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 25,
+        "updated_utc": "2026-11-16T16:32:17.068380+00:00"
+      },
+      {
+        "job": "saved_query_24492",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 26,
+        "updated_utc": "2026-11-16T16:32:17.063292+00:00"
+      },
+      {
+        "job": "saved_query_53391",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 27,
+        "updated_utc": "2026-11-16T16:32:17.071815+00:00"
+      },
+      {
+        "job": "saved_query_11084",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 28,
+        "updated_utc": "2026-11-16T16:32:17.076281+00:00"
+      },
+      {
+        "job": "saved_query_69718",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 29,
+        "updated_utc": "2026-11-16T16:32:17.075989+00:00"
+      },
+      {
+        "job": "saved_query_7742",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 30,
+        "updated_utc": "2026-11-16T16:32:17.076048+00:00"
+      },
+      {
+        "job": "saved_query_99938",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 31,
+        "updated_utc": "2026-11-16T16:32:17.078821+00:00"
+      },
+      {
+        "job": "saved_query_35934",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 32,
+        "updated_utc": "2026-11-16T16:32:17.079891+00:00"
+      },
+      {
+        "job": "saved_query_95847",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 33,
+        "updated_utc": "2026-11-16T16:32:17.077477+00:00"
+      },
+      {
+        "job": "saved_query_73952",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 34,
+        "updated_utc": "2026-11-16T16:32:17.082898+00:00"
+      },
+      {
+        "job": "saved_query_27678",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 35,
+        "updated_utc": "2026-11-16T16:32:17.086622+00:00"
+      },
+      {
+        "job": "saved_query_29532",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 36,
+        "updated_utc": "2026-11-16T16:32:17.084407+00:00"
+      },
+      {
+        "job": "saved_query_70470",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 37,
+        "updated_utc": "2026-11-16T16:32:17.098452+00:00"
+      },
+      {
+        "job": "saved_query_65321",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 38,
+        "updated_utc": "2026-11-16T16:32:17.079392+00:00"
+      }
+    ],
+    "uninterrupted_budget_seconds": 14400
+  },
+  "manifest_sha256": "d147747fe11bcbc0262ddff028208f91bcf0b807f9ffcf42f4177bbaa954a8d5",
+  "scope": "Actual controller-owned Popen state; no SAT/UNSAT or mathematical conclusion"
+}

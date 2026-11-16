@@ -1,0 +1,13 @@
+{
+  "recorded_utc": "2026-11-16T16:06:18.516713+00:00",
+  "files": {
+    "proofs/2xn/six_cycle_amplitude_gap/PROOF.md": "a091f4742d0cbd6c381db750115626ece3fd84b723226a908303545d1a4b4d0b",
+    "proofs/2xn/bernoulli_momentum/PROOF.md": "b03c695f4576e0f6d49fd28c8fedcabeacb282eec5cc12faecb62cf9c6796716",
+    "proofs/2xn/bernoulli_entropy_control/PROOF.md": "25f202ecfab34b61d469abb6df937e0db0e5103d60709672b4ee00b2e83a4ddd",
+    "code/2xn/six_cycle_amplitude_gap/check.py": "374e2ec53f1f23d4d957caa997a19bc10b012db55d9363767301cc50ad6ad5a8",
+    "results/2xn/six_cycle_amplitude_gap/exact_check.json": "e894878ca54b66240e7233d41fe81e3fcfcb0c84c25acb1ab98b4142df577163"
+  },
+  "proof": "proofs/2xn/six_cycle_amplitude_gap/PROOF.md",
+  "status": "Complete analytic proof and exact finite identities; final independent reviews pending",
+  "scope": "Every actual positive2row nonconstant6word has squaredlogamplitude>=64/243, hence max/min>5/3. Repeatedstatesallowed, allfinitecolumncounts/marginals. No globalconvergence/allperiod6exclusion or livequerymutation."
+}

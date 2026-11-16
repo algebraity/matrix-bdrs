@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T15:40:32.412354+00:00",
+  "proof_read_in_full_sections": 6,
+  "all_manifest_source_hashes_match": true,
+  "manifest_sha256": "f37373899ef462e25d1527fb35635ca8929c37edaee0488173f96ecb4d378b9b",
+  "exact_replay": "ROOT_EXACT_REPLAY.json",
+  "scope": "Complete analytic Hermite realization proof read in full and exact noncyclic calibration replayed. Strict case is sufficient; bounded PSD case is iff, singular range restriction preserves mass/jets. No feasible periodic word or global2rowconvergence claim; specializedLeanbinding pending."
+}

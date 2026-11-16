@@ -1,0 +1,14 @@
+{
+  "status": "PASS exact positive-operator/secular identities",
+  "started_utc": "2026-11-16T16:01:31.615264+00:00",
+  "stopped_utc": "2026-11-16T16:01:31.635525+00:00",
+  "actual_quotient_checks": 110,
+  "static_error_not_Lyapunov_controls": 6,
+  "arithmetic": "Exact unbounded Fraction weighted matrix/resolvent identities; no eigensolver, logs or floating point",
+  "checker_sha256": "ef2dc1179e932af929e6220e19ef5eed1a2239e42677b7c544377fea1130590d",
+  "proof_sha256": "bf94a226a042544d187b6d1306d9cf94f57cb6a122d05be7170da8fd083e7d1d",
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "scope": "Exact structural generalized-Rayleigh/rank-one-secular framework only; no multistep energy, global trapping, periodic or convergence claim."
+}

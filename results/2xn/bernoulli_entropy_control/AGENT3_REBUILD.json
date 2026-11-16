@@ -1,0 +1,414 @@
+{
+  "status": "PASS fresh empty-cache whole-driver Lean replay",
+  "started_utc": "2026-11-16T16:56:27.857874+00:00",
+  "stopped_utc": "2026-11-16T16:57:55.278693+00:00",
+  "exit_code": 0,
+  "manifest_sha256": "e6ac870542b0a9bdfb72d24748a3e1ec6b663ed10caf378b7ebb488701b92ea0",
+  "canonical_whole_driver_run": true,
+  "module_count": 17,
+  "file_count": 21,
+  "source_hash_checks": {
+    "code/2xn/bernoulli_entropy_control/check_lean.sh": true,
+    "code/2xn/bernoulli_momentum/check_lean.sh": true,
+    "code/general/lean/check.sh": true,
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean": true,
+    "lean/2x2/implicit_energy/ScalarBridge.lean": true,
+    "lean/2xn/bernoulli_entropy_control/ActualElasticity.lean": true,
+    "lean/2xn/bernoulli_entropy_control/ElasticityCurvature.lean": true,
+    "lean/2xn/bernoulli_entropy_control/ElasticityMoments.lean": true,
+    "lean/2xn/bernoulli_momentum/BernoulliDegenerate.lean": true,
+    "lean/2xn/bernoulli_momentum/BernoulliLogMomentum.lean": true,
+    "lean/2xn/bernoulli_momentum/BernoulliMixture.lean": true,
+    "lean/2xn/bernoulli_momentum/BernoulliMoments.lean": true,
+    "lean/2xn/bernoulli_momentum/BernoulliResponse.lean": true,
+    "lean/2xn/no_period_four/TwoRowProperties.lean": true,
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean": true,
+    "lean/2xn/row_ratio_reduction/RowRatio.lean": true,
+    "lean/general/dynamics/Cycle.lean": true,
+    "lean/general/dynamics/Dynamics.lean": true,
+    "lean/general/projective_reduction/ProjectiveReduction.lean": true,
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean": true,
+    "proofs/2xn/bernoulli_entropy_control/FORMAL_ELASTICITY_ROUTE.md": true
+  },
+  "objects": [
+    {
+      "source": "lean/general/dynamics/Cycle.lean",
+      "object": ".work/agent3-elasticity-isolated/.work/lean/Cycle.olean",
+      "sha256": "61d873b90cbbec8d3e206db89355d2b291ad1bfb5651e662802c7eb227faef1a",
+      "bytes": 257632
+    },
+    {
+      "source": "lean/general/dynamics/Dynamics.lean",
+      "object": ".work/agent3-elasticity-isolated/.work/lean/Dynamics.olean",
+      "sha256": "dab06c5e1f452590b3d5ae900276239e5ede618c8e587c6d78b9baf9e732f0a9",
+      "bytes": 249920
+    },
+    {
+      "source": "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "object": ".work/agent3-elasticity-isolated/.work/lean/ProjectiveReduction.olean",
+      "sha256": "cecaa73ee626b1f59674e46e74f443b621b86b86a54766d58badc2ed0b872b15",
+      "bytes": 859224
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/RowRatio.lean",
+      "object": ".work/agent3-elasticity-isolated/.work/lean/RowRatio.olean",
+      "sha256": "169936452e6ff04d714819124cf5300ecf51a89919525956d830bcec993ff252",
+      "bytes": 461688
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+      "object": ".work/agent3-elasticity-isolated/.work/lean/ColumnEquations.olean",
+      "sha256": "83a38e3a37e22ca86b417495143467aebf38bce70bbd6b867da6edb021df0203",
+      "bytes": 474712
+    },
+    {
+      "source": "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+      "object": ".work/agent3-elasticity-isolated/.work/lean/ImplicitEnergy.olean",
+      "sha256": "70ebb673ed1ffc13c49866eff8ebf811d1fff10ba3b4cfc393cdaa3cafb6088f",
+      "bytes": 879488
+    },
+    {
+      "source": "lean/2x2/implicit_energy/ScalarBridge.lean",
+      "object": ".work/agent3-elasticity-isolated/.work/lean/ScalarBridge.olean",
+      "sha256": "adce24b3655529a3847048b6e6ec7db63401c91001c28b9d690d5c5bbde0099d",
+      "bytes": 375496
+    },
+    {
+      "source": "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+      "object": ".work/agent3-elasticity-isolated/.work/lean/TwoColumn.olean",
+      "sha256": "4cca85d9a5ee35478344cfbc8bef842dc9290b11254240ad4042e4f1636cb2f1",
+      "bytes": 886768
+    },
+    {
+      "source": "lean/2xn/no_period_four/TwoRowProperties.lean",
+      "object": ".work/agent3-elasticity-isolated/.work/lean/TwoRowProperties.olean",
+      "sha256": "bafb03b3ed9cd7a51d475145b47e70cf6a162e19e1eef16ca1746ec09ac683c6",
+      "bytes": 336224
+    },
+    {
+      "source": "lean/2xn/bernoulli_momentum/BernoulliMoments.lean",
+      "object": ".work/agent3-elasticity-isolated/.work/lean/BernoulliMoments.olean",
+      "sha256": "5d63fa432eaf0f3bb753e2ce79f7d722027ae2dea3ca43c5c3dc05270b3fa68c",
+      "bytes": 381552
+    },
+    {
+      "source": "lean/2xn/bernoulli_momentum/BernoulliMixture.lean",
+      "object": ".work/agent3-elasticity-isolated/.work/lean/BernoulliMixture.olean",
+      "sha256": "a7360feaf823fdc0e8ae3b39ef25f8a8382f43c491eb8f722f0176c77fd841e3",
+      "bytes": 590304
+    },
+    {
+      "source": "lean/2xn/bernoulli_momentum/BernoulliDegenerate.lean",
+      "object": ".work/agent3-elasticity-isolated/.work/lean/BernoulliDegenerate.olean",
+      "sha256": "a641f760ea4eb25d14748b34f501766583a7f218d5467d1b8fb918146f2e62ec",
+      "bytes": 255624
+    },
+    {
+      "source": "lean/2xn/bernoulli_momentum/BernoulliLogMomentum.lean",
+      "object": ".work/agent3-elasticity-isolated/.work/lean/BernoulliLogMomentum.olean",
+      "sha256": "52edc591cdcdd96f970d3230f3901b559321f83fa1fb04a06b61b2342c23747d",
+      "bytes": 405696
+    },
+    {
+      "source": "lean/2xn/bernoulli_momentum/BernoulliResponse.lean",
+      "object": ".work/agent3-elasticity-isolated/.work/lean/BernoulliResponse.olean",
+      "sha256": "80c0262f655aff68cfeb47778e0007fa507740592b4cb5ed58c4e7d5810184b0",
+      "bytes": 499600
+    },
+    {
+      "source": "lean/2xn/bernoulli_entropy_control/ElasticityMoments.lean",
+      "object": ".work/agent3-elasticity-isolated/.work/lean/ElasticityMoments.olean",
+      "sha256": "60cb3a3b6128ac76844817e88cdbdd04558a16bc29552f8dd68f7b2a04e6a366",
+      "bytes": 576224
+    },
+    {
+      "source": "lean/2xn/bernoulli_entropy_control/ActualElasticity.lean",
+      "object": ".work/agent3-elasticity-isolated/.work/lean/ActualElasticity.olean",
+      "sha256": "cb117e5643300fb3a84f147b42632286e1372ce79125cf9706175e878193d71f",
+      "bytes": 545760
+    },
+    {
+      "source": "lean/2xn/bernoulli_entropy_control/ElasticityCurvature.lean",
+      "object": ".work/agent3-elasticity-isolated/.work/lean/ElasticityCurvature.olean",
+      "sha256": "7941328d9a55f38cc6cc18e5ff41f3bd9f8049343977e0c66bc6b4a542f1a129",
+      "bytes": 287248
+    }
+  ],
+  "axioms": [
+    {
+      "theorem": "BDRS.ProjectiveReduction.R1_original",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.ProjectiveReduction.R2_original",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.ProjectiveReduction.R3_orbit",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.ProjectiveReduction.R3_start",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.ProjectiveReduction.original_has_recurrence",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.scalarMap_eq_iff_column_equation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.scalarMap_eq_iff_cleared_equation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.no_positive_column_mixture_of_coefficients",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.scalar_orbit_converges",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoColumn.sigma_orbit_converges",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.scalarMap_previous_antitone",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.scalarMap_previous_product_strict",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.Bernoulli.probability_bounds",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.Bernoulli.fraction_bounds",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.Bernoulli.probability_mixture",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.Bernoulli.rational_momentum",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.Bernoulli.variance_zero_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.Bernoulli.fraction_zero_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.Bernoulli.scalarMap_constant_ratios",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.Bernoulli.velocity_derivative",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.Bernoulli.logarithmic_momentum",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.Bernoulli.probability_log_derivative",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.Bernoulli.logit_derivative",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.Bernoulli.diagonalLog_derivative",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.Elasticity.cauchy_moment_bounds",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.Elasticity.slope_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.Elasticity.slope_quarter_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.Elasticity.actual_damping",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.Elasticity.actual_damping_derivative",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.Elasticity.actual_damping_derivative_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.Elasticity.actual_damping_derivative_quarter",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.Elasticity.actual_damping_lipschitz",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.Elasticity.actual_diagonal_curvature",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "BDRS.TwoRow.Elasticity.actual_eta_transport",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "log": ".work/agent3-elasticity-cold.log",
+  "private_cache": ".work/agent3-elasticity-isolated",
+  "scope": "Exact finite weighted-Cauchy physical Bernoulli elasticity: same actual mu derivative |mu_prime|<=mu*(1-mu)<=1/4, global quarter-Lipschitz control, actual diagonal log second-derivative bound, eta derivative bound and eta exponential transport including zero variance. Positive probability column masses explicit. No full entropy inequality, velocity-curvature/cyclic-amplitude theorem, energy, velocity summability, global convergence, periodic witness or solver result."
+}

@@ -1,0 +1,9 @@
+{
+  "agent": "Agent2",
+  "status": "PASS full five-section analytic proof, exact checker source and all frozen hashes; no compiler",
+  "started_utc": "2026-11-16T15:28:51.250685+00:00",
+  "stopped_utc": "2026-11-16T15:28:51.265058+00:00",
+  "manifest_sha256": "153c5ecc36d876b312eaffeae8e590fc60a8621c646e699c7a37d494adb8e404",
+  "files_checked": 6,
+  "scope": "Shared-Q Hermite phase equations, both ordered Cauchy cross-minor hierarchies, strict through distinct physical support count. Actual nonconstant scalar cyclic words have>=3column classes, hence strict3rd-order cross-minors at distinct knots. No interpolation converse, period6/all-period exclusion or global2xn convergence."
+}

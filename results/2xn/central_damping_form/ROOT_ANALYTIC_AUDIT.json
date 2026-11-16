@@ -1,0 +1,24 @@
+{
+  "status": "PASS full five-section analytic and whole-checker coordinator audit",
+  "recorded_utc": "2026-11-16T16:47:57.618430+00:00",
+  "source_hashes": {
+    "proofs/2xn/central_damping_form/PROOF.md": "769b3f274ccde970587593e0a5f4ba01c571187deb34d489f509d6b5d672a559",
+    "code/2xn/central_damping_form/check.py": "4c68a54fec537344fb91b0b77d364386dd84f1b497afd7e4088b9c92975364b2"
+  },
+  "full_analytic_sections": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "exact_replay": "ROOT_EXACT_REPLAY.json",
+  "verified": [
+    "Quadratic-to-asinh transition with general rho shift",
+    "Increasing lag-root and restoring sign using monotone F and decreasing T/x",
+    "Uniform gamma bound and centered damping work",
+    "Balanced force derivative and common-measure ODE coupling",
+    "Cyclic work is conditional, central quadrature remains uncontrolled"
+  ],
+  "scope": "No Lyapunov, universal convergence, physical witness or solver result. Fully analytic plus finite algebra replay; specialized formal binding separate."
+}

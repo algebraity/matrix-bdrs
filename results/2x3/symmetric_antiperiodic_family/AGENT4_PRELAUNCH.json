@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T17:05:23.434479+00:00",
+  "stopped_utc": "2026-11-16T17:05:23.524582+00:00",
+  "manifest": "/hdd/math/matrix-bdrs/.work/symmetric-family-p6-20261116-1703/manifest.json",
+  "manifest_sha256": "9e97d767eb12589ad3817c821a7890a5cd9d02ebd7056e9839b3982cb21c8f7b",
+  "source_hashes": {
+    "/hdd/math/matrix-bdrs/code/general/uninterrupted_smt_campaign.py": "30dc003f17c1f85b51e51c1d3ae69724c83e09bbdc79a3b6a201441fe86c8249",
+    "/hdd/math/matrix-bdrs/code/general/solver_backend_compare.py": "1bfe174113fa389f4822197ed22f1a667110f0d450a87d59f4e795c229077d0d",
+    "/hdd/math/matrix-bdrs/code/general/solver_backend_compare_cnf.py": "8988b584c388b97e2ab5efc7c53042341458054a27328be43d0b2ce344d6b881",
+    "/hdd/math/matrix-bdrs/code/3x3/periodic_smt_campaign/query.py": "6d4128e2d2e1406d1ad82fb1a74180983a9b01509fffb7e42cf2df11bfa34019",
+    "/hdd/math/matrix-bdrs/proofs/2x3/symmetric_antiperiodic_family/PROOF.md": "a64386b6c871a56ddbf9143ebcc0cd5d41ac3cd46892f600cf5308688c3ccacb",
+    "/hdd/math/matrix-bdrs/proofs/2x3/symmetric_antiperiodic_family/EMITTER_SPEC.md": "a80bc4ab62e8caea7a9cd91c3ec00b51dc51394517b70c337476bd521fb34b70",
+    "/hdd/math/matrix-bdrs/code/2x3/symmetric_antiperiodic_family/polynomials.py": "f6d1f9e553d8fa7730affbbab7c1e9e15e1f85cce99f9ce910ceb75bd0af7fad",
+    "/hdd/math/matrix-bdrs/code/2x3/symmetric_antiperiodic_family/build.py": "eb1554b52943f6c01fbcd1386a5b69648c0006e6897ffa77124aa1c00eae352b",
+    "/hdd/math/matrix-bdrs/code/2x3/symmetric_antiperiodic_family/check.py": "10768efabb074acd414f5ae654ef4a38d1e8beabe7e59c1174e6bf122ccc593a",
+    "/hdd/math/matrix-bdrs/.work/symmetric-family-p6-20261116-1703/input.smt2": "fabc95509b4c60f2d6eb64393c188770c61fb72d4d56f758053421015570f3aa"
+  },
+  "input_sha256": "fabc95509b4c60f2d6eb64393c188770c61fb72d4d56f758053421015570f3aa",
+  "metadata_sha256": "925ad4d9a15d14ade6053ddea6b830b212aed3787e25a347fa6443ee3d9ab819",
+  "waiting_status_sha256": "bacdbeb381b4a4ebfa5ba5b6c1e3390bdc5977da2dbdd5b7662493bfbb8b7cc4",
+  "variables": [
+    "T",
+    "b",
+    "c",
+    "d"
+  ],
+  "assertions": 9,
+  "backend": "native_nlsat_cnf",
+  "seed": 17,
+  "encoding": "compressed_T_eta_eliminated",
+  "all_nine_expected_assertions_identical": true,
+  "all_assertions_forwarded_AST_identically": true,
+  "strict_positive_eta_sign_present": true,
+  "collapsed_word_rejected": true,
+  "budget_seconds": 14400,
+  "one_check_per_fresh_attempt_source_unchanged": true,
+  "solver_checks": 0,
+  "worker_launches": 0,
+  "auditor_sha256": "229a9595b61f63bf79c159a282480a8282210a625b6ca91c711cd7a1ba8f64fd",
+  "scope": "Prelaunch source/input/backend gate for one sufficient balanced symmetric physical family. No feasible tuple, verified SAT/UNSAT or universal two-row result."
+}

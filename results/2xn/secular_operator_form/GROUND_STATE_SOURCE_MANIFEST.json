@@ -1,0 +1,15 @@
+{
+  "recorded_utc": "2026-11-16T16:06:08.304217+00:00",
+  "status": "Complete analytic proof and exact noncyclic calibration; independent review pending",
+  "files": {
+    "proofs/2xn/secular_operator_form/GROUND_STATE_COVARIANCE.md": "31b208b64da9c20b426b2ebb042180ec788fe57916f8ac827b25b4cc81f2a49a",
+    "code/2xn/secular_operator_form/check_covariance.py": "b4be4cbf66fe739c19a4eebb4f4cb10c4557f4385bb3711f584f5e957d1b8dbd",
+    "results/2xn/secular_operator_form/ground_state_exact_check.json": "b3b60a8648d511a74b9ec6f50f82091c508cabd4c18d0e3fad93085388421cf0",
+    "results/2xn/secular_operator_form/GROUND_STATE_COVARIANCE.md": "d9a2bcb1eda4947904639199b7d8cd0b4ba57559bec6565a66da2f0fec4ad7f4",
+    "proofs/2xn/secular_operator_form/PROOF.md": "bf94a226a042544d187b6d1306d9cf94f57cb6a122d05be7170da8fd083e7d1d"
+  },
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "scope": "Static ground-state covariance, cross-sign, correlation and rank identities only; no energy decrease or dynamics theorem."
+}

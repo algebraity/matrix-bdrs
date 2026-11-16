@@ -1,0 +1,16 @@
+{
+  "recorded_utc": "2026-11-16T17:39:34.805371+00:00",
+  "source_candidate": "/hdd/math/matrix-bdrs/.work/seven-five-claude-certification-20261116-1730/compact40_rowmax_candidate.json",
+  "source_candidate_sha256": "72a8cad93b56618fec3990165e29a5f1d440926b8c2ada6c9c77a283f58292b2",
+  "output_sha256": "28070f8cc88a1cdf6dbe09169924008fec73bb3e3a26452dc454e2923015e215",
+  "row_gauge_sha256": "db21431150bf34bfd44318bde3cb09a0ac17322f0dc77a895ae46a237cb9967d",
+  "shape": [
+    7,
+    5
+  ],
+  "period": 6,
+  "all_kernel_rows_sum_exactly_one": true,
+  "all_entries_and_marginals_positive": true,
+  "exact_row_gauge_identity_checked": true,
+  "scope": "Separate compact positive rational model with exact row sums1; fresh interval root certificate required. Exact row gauge preserves S and fixed coefficients r,c."
+}

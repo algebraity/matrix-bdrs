@@ -1,0 +1,76 @@
+# Shrinking the 7×5 candidate (Claude Code), 2026-11-16
+
+This file records one human prompt and what was done in response. It sits beside the
+[main research ledger](RESEARCH_LOG.md), the [prompt archive](USER_PROMPTS.md) and the earlier
+[new-ideas session record](CLAUDE_NEW_IDEAS_20261116.md). None of the four-agent team's files
+was edited. All times are UTC and come from clock calls unless marked "approx.".
+
+**Status: in progress (last updated 18:20).** The three search agents were launched at 17:42
+and run until 19:50. Section 4 is an interim table; the final summary is written when they
+finish. "Point certificate" below means: an exact rational model with a directed-interval
+period-six root and phase-separation certificate that passes the team's `certify.py`,
+`check.py` and `check_posterior.py` at 330 digits. That is the evidence level of the team's own
+7×5 point certificates. None has a Lean binding or a review by Agents 2–4.
+
+## 1. Prompt
+
+Received at session start; first clock reading **17:40:16**.
+
+> Read this repository and understand the structure of the project and the team of agents
+> working on it. I want you to try to take the recent 7x5 counterexample and squish it down to
+> 6x5 or even 7x4 or 6x4 and then even smaller if you can. You can run one subagent for each of
+> these for now, and summarize the results in the end in the way that the last Claude agent did.
+
+## 2. Timeline
+
+| UTC | Action |
+| --- | --- |
+| 17:40:16 | Session start. Read README, PROBLEM.md, PROCESS.md, the earlier session record, the tail of RESEARCH_LOG.md and USER_PROMPTS.md. |
+| 17:40–17:41 | Read the team's 7×5 work: `proofs/7x5/claude_tropical_candidate/` (certification plan, lower-contrast model, compact model), `results/7x5/claude_tropical_candidate/AGENT3_AUDIT.md` (two exact rational 7×5 models with directed-interval root certificates replayed at 330 digits; specialised Lean binding pending), and the earlier scripts in `.work/claude-ideas-20261116/`. Host load: 37 team solver processes on 80 cores. |
+| 17:41:38 | Created scratch directories `.work/claude-shrink-20261116/{6x5,7x4,6x4}/`. |
+| 17:42 approx. | Launched three background search agents, one per target shape, each limited to 6 concurrent processes and about 75 minutes. |
+| 18:13:11 | Human asked "Are there any results so far?". Read the agents' `NOTES.md` files and answered: interval point certificates reported at 6×5, 7×4, 6×4, 5×5 and 5×4 (agents' own notes, not yet checked by the coordinator). |
+| 18:16:40 | Human: "Keep working to push the highest known counterexamples down in rows, cols, and diagonal." Extended all three agents to 19:50 with separate directions: rows (4×5, 4×4, 3×n), columns (m×3 at any m), diagonal (4×4, 4×3, 3×3). |
+| 18:18:17–18:18:24 | Coordinator's own check of 13 certificates (`.work/claude-shrink-20261116/verify/`): the team's `check.py` at 330 digits re-run on each (13 of 13 exit 0, status PASS), and a separately written 140-digit script (`verify.py`: exact rank and row-proportionality with rationals, Newton residual, literal BDRS replay for four periods). Results in section 4. |
+| 18:22:40 | Human: "New division of labor: you are exclusively responsible for the counterexample search and the Codex team works on proofs of convergence for small shapes." (The matching instruction to the team is in USER_PROMPTS.md at 18:18:45.) Searches continue unchanged. |
+
+## 3. Agent briefs
+
+Each agent works only in its own scratch directory, keeps a timestamped `NOTES.md` there, may
+read but not modify the team's code, and must replay any candidate at 80 or more digits before
+calling it a candidate and then attempt the team's interval certifier
+(`code/general/periodic_state_interval/certify.py` and `check.py`).
+
+| Agent | Target | Main approaches assigned |
+| --- | --- | --- |
+| 6×5 | Remove a row from the 7×5 cycle; then 5×5, 4×5 | Tropical row merges and deletions by LP; real continuation of one row marginal to zero with steering; a faster multiple-shooting solver |
+| 7×4 | Remove a column from the 7×5 cycle; then 7×3 | Tropical column merges and deletions by LP (also from the 8×5 and 9×5 patterns); real continuation of one column marginal to zero; faster solver |
+| 6×4 | Both at once; then smaller | Simultaneous row and column merges; from-scratch multi-start and tropical pattern search at 6×4 and below; fixed-point stability and index checks; picks up any sibling candidate |
+
+## 4. Interim results (18:18 UTC)
+
+Coordinator's re-check of the agents' point certificates. All paths are under
+`.work/claude-shrink-20261116/`. "Rank" and "rows distinct" are exact rational checks on the
+certified kernel. "Cycle row error" is the largest L1 row-marginal error over the six phases in
+a 140-digit literal replay; the column marginals are exact after every update. Period six
+throughout; the return error after one period was below 1e-135 in every replay.
+
+| Shape | Certificate | sha256 (first 12) | Largest cross-ratio | Rank | Rows distinct | Cycle row error | min r | min c |
+| :-- | :-- | :-- | --: | :-: | :-: | --: | --: | --: |
+| 6×5 | `6x5/interval_certificate_6x5_B.json` | 35fd6177ccee | 2^5390 | 5 | yes | 1.98 | 6.0e-336 | 7.0e-225 |
+| 6×5 | `6x5/interval_certificate_6x5_B_scaled.json` | 119399f9de20 | 2^414 | 5 | yes | 1.29 | 5.8e-39 | 3.1e-22 |
+| 6×5 | `6x5/interval_certificate_A.json` | 83eb05e79f3e | 2^5750 | 5 | yes | 1.19 | 1.9e-456 | 2.4e-272 |
+| 7×4 | `7x4/interval_certificate_7x4_seed6_1_kill4_d40.json` | 97fb1edabc12 | 2^5683 | 4 | yes | 2.0 | 1.9e-426 | 1.2e-213 |
+| 7×4 | `7x4/interval_certificate_7x4_seed6_1_kill3_d40.json` | afc6f06b79d4 | 2^6119 | 4 | yes | 2.0 | 1.4e-442 | 9.6e-200 |
+| 7×4 | `7x4/interval_certificate_7x4_lowcontrast_sep20_d40.json` | 56270d017fb1 | 2^275 | 4 | yes | 1.65 | 6.3e-25 | 2.1e-14 |
+| 6×4 | `6x4/rk/interval_certificate_6x4_B.json` | 3aea0fb21e79 | 2^5659 | 4 | yes | 2.0 | 1.0e-461 | 2.4e-231 |
+| 6×4 | `6x4/rk/interval_certificate_6x4_A.json` | 93ef14ebad6b | 2^5336 | 4 | yes | 8.0e-29 | 3.8e-424 | 2.6e-229 |
+| 5×5 | `6x5/interval_certificate_5x5_A.json` | 5bf47c6b7f7a | 2^4988 | 5 | yes | 2.0e-83 | 1.6e-468 | 6.0e-267 |
+| 5×5 | `6x5/interval_certificate_5x5_C_scaled.json` | 62f6280c359c | 2^3052 | 5 | yes | 4.3e-16 | 6.8e-104 | 1.2e-58 |
+| 5×4 | `6x4/cert/interval_certificate_5x4_A0.json` | fa3cfe73d377 | 2^5141 | 4 | yes | 8.7e-80 | 1.9e-459 | 8.1e-252 |
+| 5×4 | `6x4/cert/interval_certificate_5x4_n22.json` | 070da4521d95 | 2^5125 | 4 | yes | 8.2e-88 | 1.0e-463 | 3.2e-257 |
+| 5×4 | `6x5/interval_certificate_5x4_C_scaled.json` | baa78f50f676 | 2^3052 | 4 | yes | 4.3e-16 | 6.8e-104 | 1.2e-58 |
+
+The 5×5 and 5×4 cycles, and 6×4 A, are microscopic: they are exact period-six cycles of the
+certified model, so the iterates do not converge, but at every phase the row marginals are
+already within the stated error of r. The 6×5, 7×4 and 6×4 B cycles are macroscopic.

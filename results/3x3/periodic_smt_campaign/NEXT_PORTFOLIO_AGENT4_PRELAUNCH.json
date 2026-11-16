@@ -1,0 +1,97 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T15:05:24.954739+00:00",
+  "stopped_utc": "2026-11-16T15:05:28.261405+00:00",
+  "source_hashes": {
+    "/hdd/math/matrix-bdrs/code/general/solver_backend_compare_cnf.py": "8988b584c388b97e2ab5efc7c53042341458054a27328be43d0b2ce344d6b881",
+    "/hdd/math/matrix-bdrs/.work/backend-queries-20261116-1503/matrix-p4-free-cubic.smt2": "648d116cadbf660186f99995d0966914646e5ec02825ecd651f5cf1ddede7e0c",
+    "/hdd/math/matrix-bdrs/.work/backend-queries-20261116-1503/matrix-p5-free-cubic.smt2": "ef082443ccf63a5a91e393ac9658c4b4c5260994a82fd22fc251dddf3c2fce4e",
+    "/hdd/math/matrix-bdrs/.work/backend-queries-20261116-1503/matrix-p6-free-cubic.smt2": "fd4085541e63ea3f50312a637f29b144b422d62c754807ba22867a34b78e2dc4",
+    "/hdd/math/matrix-bdrs/.work/backend-queries-20261116-1503/matrix-p6-family-complement-cubic.smt2": "1b2f770589a1f2660cc451474a15d8ef20168143f16183867d6e56c5a324b566",
+    "/hdd/math/matrix-bdrs/.work/backend-queries-20261116-1503/two-row-p7-complete-native.smt2": "096ef588f9cccacdc31f245ccc9c06b0408632d813170fa1725464343e73a527",
+    "/hdd/math/matrix-bdrs/.work/backend-queries-20261116-1503/two-row-p8-complete-native.smt2": "de7abc4e87a5ccfbd79be6d56df8b2d43590218680817b87d6937fc31fae2dab"
+  },
+  "builder_sources": {
+    "code/3x3/periodic_smt_campaign/query.py": "6d4128e2d2e1406d1ad82fb1a74180983a9b01509fffb7e42cf2df11bfa34019",
+    "code/2xn/stieltjes_periodic_search/search.py": "a1915d4ca64f65caae39904f708995709c463d76f67c0d84c55dce0052cebf88"
+  },
+  "manifest_sha256": "010401b2b19b36d51c621f117d1ba34008e590657cfd8781086c6158afb244fb",
+  "auditor_sha256": "95edc2e5fa37c11b1b2f048bc5c86fe7be11b64d08571321c464042db2356479",
+  "normalizer_source_sha256": "ef092ff59ad845ee929b56eb6b5c8a75bd59af12d0f213e550e46cffc7fcd9c7",
+  "records": [
+    {
+      "name": "matrix-p4-free-cubic",
+      "kind": "matrix",
+      "variables": 63,
+      "assertions": 178,
+      "derived_cuts": 85,
+      "exact_builder_input_bytes": true,
+      "exact_polynomial_roundtrip": true,
+      "exact_AST_forwarding": true,
+      "constant_fixture_only_false_clause": 92,
+      "waiting_source_hashes_match": true
+    },
+    {
+      "name": "matrix-p5-free-cubic",
+      "kind": "matrix",
+      "variables": 73,
+      "assertions": 198,
+      "derived_cuts": 85,
+      "exact_builder_input_bytes": true,
+      "exact_polynomial_roundtrip": true,
+      "exact_AST_forwarding": true,
+      "constant_fixture_only_false_clause": 112,
+      "waiting_source_hashes_match": true
+    },
+    {
+      "name": "matrix-p6-free-cubic",
+      "kind": "matrix",
+      "variables": 83,
+      "assertions": 215,
+      "derived_cuts": 82,
+      "exact_builder_input_bytes": true,
+      "exact_polynomial_roundtrip": true,
+      "exact_AST_forwarding": true,
+      "constant_fixture_only_false_clause": 132,
+      "waiting_source_hashes_match": true
+    },
+    {
+      "name": "matrix-p6-family-complement-cubic",
+      "kind": "matrix",
+      "variables": 74,
+      "assertions": 157,
+      "derived_cuts": 21,
+      "exact_builder_input_bytes": true,
+      "exact_polynomial_roundtrip": true,
+      "exact_AST_forwarding": true,
+      "constant_fixture_only_false_clause": 135,
+      "waiting_source_hashes_match": true
+    },
+    {
+      "name": "two-row-p7-complete-native",
+      "kind": "two_row",
+      "variables": 106,
+      "assertions": 210,
+      "derived_cuts": 0,
+      "exact_builder_input_bytes": true,
+      "exact_polynomial_roundtrip": true,
+      "exact_AST_forwarding": true,
+      "constant_fixture_only_false_clause": 209,
+      "waiting_source_hashes_match": true
+    },
+    {
+      "name": "two-row-p8-complete-native",
+      "kind": "two_row",
+      "variables": 129,
+      "assertions": 256,
+      "derived_cuts": 0,
+      "exact_builder_input_bytes": true,
+      "exact_polynomial_roundtrip": true,
+      "exact_AST_forwarding": true,
+      "constant_fixture_only_false_clause": 255,
+      "waiting_source_hashes_match": true
+    }
+  ],
+  "solver_checks_run": 0,
+  "scope": "Six immutable inputs from accepted builders and previously reviewed nativeCNF backend; no production query checked, solver verdict, physical orbit or convergence claim."
+}

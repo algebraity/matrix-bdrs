@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T17:53:27.440968+00:00",
+  "readme_before_sha256": "a49394beabf50bbd3e215c595c49da8a9749fc0e7a91291b3f5d2c35f2cf3f14",
+  "readme_after_sha256": "7bd4b7c4c927143fd10558c4f73e0d8a5b28e820c3aeac0af098a88e36c1c7f1",
+  "baseline": ".work/README_before_7X5_update_20261116.md",
+  "edits": [
+    "Insert one7x5 counterexample subsection in existing format",
+    "Change exactly row7,column5 shape-map cell from open to counterexample"
+  ],
+  "all_other_readme_bytes_unchanged": true,
+  "root_rebuild_receipt": "results/7x5/compact_state_six_cycle/ROOT_REBUILD.json",
+  "new_section_links_exist": true,
+  "two_row_readme_result_added": false
+}

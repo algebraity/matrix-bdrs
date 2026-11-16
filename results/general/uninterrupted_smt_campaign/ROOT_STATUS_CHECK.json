@@ -1,0 +1,17 @@
+{
+  "recorded_utc": "2026-11-16T16:40:30.666478+00:00",
+  "files": 9,
+  "local_links_checked": 275,
+  "missing_links": [],
+  "frozen_source_inputs_checked": 40,
+  "hash_mismatches": [],
+  "manifest_sha256": "d147747fe11bcbc0262ddff028208f91bcf0b807f9ffcf42f4177bbaa954a8d5",
+  "actual_workers": 36,
+  "stages": {
+    "solving": 36
+  },
+  "retries": {
+    "0": 36
+  },
+  "status_observed_utc": "2026-11-16T16:40:30.010962+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T15:45:04.198656+00:00",
+  "stopped_utc": "2026-11-16T15:45:04.576378+00:00",
+  "coefficient_box": [
+    -3,
+    3
+  ],
+  "polynomials": 2401,
+  "positive_odd_root_count_distribution": {
+    "0": 1083,
+    "1": 1188,
+    "2": 130
+  },
+  "method": "Exact Fraction Euclidean square-free multiplicities and Sturm variations at 0+ and infinity",
+  "checker_sha256": "4e04df2f9b28b9d91e85edaa500f1b50756636d8b5e01ee81a91679322306530",
+  "auditor_sha256": "b03dc370df20ab67d1a2365993fb13cad5aa3132bbb20a2f6fe63998cb856bc6",
+  "solver_checks_run": 0,
+  "scope": "Independent finite calibration of the analytic cubic crossing classification; no periodic witness or universal convergence claim."
+}

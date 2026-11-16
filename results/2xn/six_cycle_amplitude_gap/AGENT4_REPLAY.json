@@ -1,0 +1,24 @@
+{
+  "status": "PASS exact finite amplitude-gap identities",
+  "started_utc": "2026-11-16T16:07:56.216881+00:00",
+  "stopped_utc": "2026-11-16T16:07:56.228608+00:00",
+  "matrix_shape": "2xn, arbitrary finite positive columns",
+  "period": 6,
+  "arithmetic": "Exact unbounded Fraction/integer matrix-polynomial identities",
+  "operator_component_identities": 108,
+  "softplus_derivative_controls": 225,
+  "squared_log_amplitude_lower": "64/243",
+  "rational_log_upper": "23/45",
+  "exact_gap": "13/6075",
+  "strict_max_min_state_ratio": "5/3",
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "source_hashes": {
+    "proofs/2xn/six_cycle_amplitude_gap/PROOF.md": "a091f4742d0cbd6c381db750115626ece3fd84b723226a908303545d1a4b4d0b",
+    "proofs/2xn/bernoulli_momentum/PROOF.md": "b03c695f4576e0f6d49fd28c8fedcabeacb282eec5cc12faecb62cf9c6796716",
+    "proofs/2xn/bernoulli_entropy_control/PROOF.md": "25f202ecfab34b61d469abb6df937e0db0e5103d60709672b4ee00b2e83a4ddd",
+    "code/2xn/six_cycle_amplitude_gap/check.py": "374e2ec53f1f23d4d957caa997a19bc10b012db55d9363767301cc50ad6ad5a8"
+  },
+  "scope": "Supports the complete universal Taylor/operator proof. No periodic witness, all-six-word exclusion or global convergence theorem. Specialized Lean binding pending."
+}

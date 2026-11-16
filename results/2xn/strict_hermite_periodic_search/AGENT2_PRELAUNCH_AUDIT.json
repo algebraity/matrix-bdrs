@@ -1,0 +1,16 @@
+{
+  "agent": "Agent2",
+  "status": "PASS full query/pre-use proof semantic audit; no solver check or compiler",
+  "started_utc": "2026-11-16T15:37:44.056051+00:00",
+  "stopped_utc": "2026-11-16T15:37:44.056069+00:00",
+  "files": {
+    "proofs/2xn/strict_hermite_periodic_search/PROOF.md": "09ba1fab5e26e70e7e679797d96c06f1caeb007f00c9f2964e2e7fadbfdcd888",
+    "code/2xn/strict_hermite_periodic_search/build.py": "b27684cb9937946b155e0ea588b14f0531bc3af53fe8a6746711bf05161e843d",
+    "proofs/2xn/strict_hermite_stieltjes_realization/PROOF.md": "baab13928a65fd50c1f9357d709fbf4feaa055e13c452d28f69c1ffa6577e4f6"
+  },
+  "real_variables": 88,
+  "assertions": 100,
+  "maximum_polynomial_degree": 3,
+  "strict_model_only": true,
+  "scope": "Exact feasible strict ordered Hermite query point implies positive finite physical scalar six-word via reviewed pencil realization; no completeness for singular/repeated extrema, no SAT or UNSAT result claimed."
+}

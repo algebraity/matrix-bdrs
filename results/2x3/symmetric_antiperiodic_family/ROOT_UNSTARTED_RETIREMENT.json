@@ -1,0 +1,14 @@
+{
+  "recorded_utc": "2026-11-16T17:10:22.846260+00:00",
+  "status": "RETIRED_BEFORE_ANY_SOLVER_CHECK",
+  "owned_session": 87926,
+  "actual_exit_code": 130,
+  "runtime": ".work/symmetric-family-smt-20261116-1704",
+  "manifest_sha256": "9e97d767eb12589ad3817c821a7890a5cd9d02ebd7056e9839b3982cb21c8f7b",
+  "actual_solver_children_started": 0,
+  "gate_ever_opened": false,
+  "reason": "New complete independently reviewed reciprocal-symmetric no-six analytic proof excludes this entire family. Frozen derivation/emitter/query remain preserved; no SAT or solver UNSAT answer is asserted.",
+  "proof": "proofs/2xn/reciprocal_symmetric_no_six/PROOF.md",
+  "proof_sha256": "d46744b8bf533a76ff45ca847f064fa1653a236e43ca88fbf0d799fa9fb01ca3",
+  "scope": "Only the unstarted staged family controller retired; existing36 searches are untouched."
+}

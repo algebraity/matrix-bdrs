@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "author": "agent4",
+  "started_utc": "2026-11-16T18:24:39.628623+00:00",
+  "finished_utc": "2026-11-16T18:24:39.786160+00:00",
+  "counts": {
+    "fixtures": 19,
+    "raw_derivative_entries": 398,
+    "reversibility_entries": 398,
+    "loewner_principal_minors": 756,
+    "entry_metric_comparisons": 199,
+    "rank_checks": 38,
+    "gauge_checks": 19
+  },
+  "source_hashes": {
+    "proofs/general/two_reversible_row_metrics/PROOF.md": "d2036558b3787c616e795e58a611c4a157cb961ca2e1e90be3ae25846063f151",
+    "code/general/two_reversible_row_metrics/check.py": "abce56fbe4c0f5fe0daa140bb730370bc17a1a1eaf00e6a21cb9f286395ad1d6"
+  },
+  "arithmetic": "Fractions only; independent quotient-sum first-order jets",
+  "scope": "Finite implementation calibration of identities; no global convergence, physical cycle, solver, search, spectral numerical test or formal certification."
+}

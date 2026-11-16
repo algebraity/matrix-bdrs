@@ -1,0 +1,18 @@
+{
+  "status": "PASS exact row-ratio normalization controls",
+  "started_utc": "2026-11-16T15:48:56.812195+00:00",
+  "stopped_utc": "2026-11-16T15:48:56.831563+00:00",
+  "physical_identity_checks": 54,
+  "strict_noncyclic_Gram_controls": 4,
+  "source_hashes": {
+    "proofs/2xn/strict_hermite_periodic_search/RHO_NORMALIZATION.md": "9748e7805b024e089c1c02fb5508722387026aec90c78e0498e16d1d2936854e",
+    "proofs/2xn/stieltjes_periodic_search/RHO_NORMALIZATION.md": "74f47c2351794253395a900093c512a716d44c0fe1f697922a059811bc0a4c91",
+    "code/2xn/strict_hermite_periodic_search/check_rho_normalization.py": "f329805bf4613978a40718f88c95f7eb344171371d16289beb59d1ef36d79357",
+    "code/2xn/strict_hermite_periodic_search/build.py": "b27684cb9937946b155e0ea588b14f0531bc3af53fe8a6746711bf05161e843d"
+  },
+  "arithmetic": "Exact unbounded Fraction identities and positive LDL pivots; no solver or floating point",
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "scope": "Coverage-preserving rho<=1 symmetry for free physical/Stieltjes words and strict Hermite words; no actual feasible cyclic point or convergence theorem."
+}

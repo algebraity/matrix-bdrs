@@ -1,0 +1,32 @@
+{
+  "status": "PASS all frozen source hashes",
+  "checked_utc": "2026-11-16T16:55:48.117407+00:00",
+  "manifest_sha256": "8ec5dc8e688918da088972f626e1dbec119f30bda9b2f0e6c88e11bfa0805533",
+  "files": {
+    "proofs/2xn/relative_curvature_amplitude_gap/PROOF.md": {
+      "expected": "015f30bd3186cb6ccc75a86c67edc97c2298012b5a68575ac6d3e115a6520392",
+      "actual": "015f30bd3186cb6ccc75a86c67edc97c2298012b5a68575ac6d3e115a6520392"
+    },
+    "code/2xn/relative_curvature_amplitude_gap/check.py": {
+      "expected": "19f73d8891c13b1cbeea08ef262289488e920a367680c38b91412c5311a81603",
+      "actual": "19f73d8891c13b1cbeea08ef262289488e920a367680c38b91412c5311a81603"
+    },
+    "results/2xn/relative_curvature_amplitude_gap/exact_check.json": {
+      "expected": "a0fded883fba574d3ff6cc6588b4ed99283b7b4d363beb5ba37c2cf228bc442e",
+      "actual": "a0fded883fba574d3ff6cc6588b4ed99283b7b4d363beb5ba37c2cf228bc442e"
+    },
+    "proofs/2xn/bernoulli_momentum/PROOF.md": {
+      "expected": "b03c695f4576e0f6d49fd28c8fedcabeacb282eec5cc12faecb62cf9c6796716",
+      "actual": "b03c695f4576e0f6d49fd28c8fedcabeacb282eec5cc12faecb62cf9c6796716"
+    },
+    "proofs/2xn/bernoulli_entropy_control/PROOF.md": {
+      "expected": "25f202ecfab34b61d469abb6df937e0db0e5103d60709672b4ee00b2e83a4ddd",
+      "actual": "25f202ecfab34b61d469abb6df937e0db0e5103d60709672b4ee00b2e83a4ddd"
+    },
+    "proofs/2xn/six_cycle_amplitude_gap/PROOF.md": {
+      "expected": "a091f4742d0cbd6c381db750115626ece3fd84b723226a908303545d1a4b4d0b",
+      "actual": "a091f4742d0cbd6c381db750115626ece3fd84b723226a908303545d1a4b4d0b"
+    }
+  },
+  "solver": null
+}

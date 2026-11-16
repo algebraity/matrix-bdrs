@@ -1,0 +1,8 @@
+{
+  "recorded_utc": "2026-11-16T17:13:07.717393+00:00",
+  "files": {
+    "proofs/2x3/reciprocal_image_jacobian_expansion/PROOF.md": "771fd192b9225c107394d63f5de0955c811a9eb4918eb1330878e4b71f12d8ed",
+    "code/2x3/reciprocal_image_jacobian_expansion/check.py": "b089870d26d7fd0f5a2c6ff80511ff4c7f2c6880df8d5da07b40f32391beb1d1"
+  },
+  "scope": "Transient derivative obstruction only, even in a class with no-six analytic theorem. No actual periodic orbit, nonconvergence, full-state eigenvalue or global theorem."
+}

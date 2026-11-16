@@ -1,0 +1,76 @@
+{
+  "recorded_utc": "2026-11-16T18:04:23.562428+00:00",
+  "scope": "Physical Lemma A for arbitrary finite positive two-row data. Any positive exact scalar recurrence eventually on one weak side of its unique positive diagonal fixed point converges. Canonical deterministic cumulative Q0=1/v,Q1=1 binds the SAME original matrix/auxiliary start; its eventual one-sided scalar history implies actual original matrix convergence to positive scaling factors with both equal-total prescribed marginals. Positive equilibrium existence and nonconvergence forcing arbitrarily late strict visits to both sides are proved. No unresolved universal scalar convergence premise, distinct-ratio assumption, strict lag hypothesis, local-basin, uniform-excursion, energy, topology/index, all-period or global two-row convergence theorem.",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "new_sources": [
+    "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean",
+    "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean",
+    "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean"
+  ],
+  "dependency_order": [
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean",
+    "lean/2xn/row_ratio_reduction/RowRatio.lean",
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean",
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+    "lean/2x2/implicit_energy/ScalarBridge.lean",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+    "lean/2xn/no_period_four/TwoRowProperties.lean",
+    "lean/2xn/no_period_four/TwoRowDiagonal.lean",
+    "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean",
+    "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean",
+    "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean"
+  ],
+  "local_import_closure": [
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+    "lean/2x2/implicit_energy/ScalarBridge.lean",
+    "lean/2xn/no_period_four/TwoRowDiagonal.lean",
+    "lean/2xn/no_period_four/TwoRowProperties.lean",
+    "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean",
+    "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean",
+    "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean",
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+    "lean/2xn/row_ratio_reduction/RowRatio.lean",
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean",
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean"
+  ],
+  "top_theorems": [
+    "BDRS.OneSided.eventually_one_sided_converges",
+    "BDRS.TwoRow.OneSided.scalarMap_uniform_bounds",
+    "BDRS.TwoRow.OneSided.scalar_converges_of_eventually_one_sided",
+    "BDRS.TwoRow.OneSided.original_scalar_spec",
+    "BDRS.TwoRow.OneSided.original_converges_of_actual_scalar_limit",
+    "BDRS.TwoRow.OneSided.original_converges_of_eventually_one_sided",
+    "BDRS.TwoRow.OneSided.original_has_one_sided_convergence_threshold",
+    "BDRS.TwoRow.OneSided.nonconvergence_forces_both_sides"
+  ],
+  "files": {
+    "code/2xn/one_sided_orbit_convergence/check_lean.sh": "a04f8efa22674599ae310fcdf058ee2b04e7819255c7009888bafaf39e76cc54",
+    "code/general/lean/check.sh": "130172884add6046fbc2183a354c23bca6c0520d85d2d5b73d5e824f501446ff",
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean": "955493351a6f89eb2a462336a6e566fb86e0416a164a3117021b84a0c3e2d3df",
+    "lean/2x2/implicit_energy/ScalarBridge.lean": "df3c13c90e41e7b8ea1ac691a5fe4e6df20b8719cd31ae93518ff090d0ab410b",
+    "lean/2xn/no_period_four/TwoRowDiagonal.lean": "aaae90fca81c6609b45ba2cae86813d83d46e9125c52ab98dde87251867f0f79",
+    "lean/2xn/no_period_four/TwoRowProperties.lean": "295169b1b4828aee094285ab4913c599252a673b06268e3350f21276beede445",
+    "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean": "19224f555f01120daa8681d85161690be4515c7d56e9227f91ed10310df5541d",
+    "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean": "2d238f2091a28c0160509e591660956e0f7927b4978b2039bb4eed461bcf31af",
+    "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean": "8981f62843e44b6b768e732d6cf16992d4ff8197dc6848b26ad1aa3303fbd008",
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean": "b40d6dd469ee6258e08fdb4827d63a14be9f72242f601a2c03eadf2fe3042e0c",
+    "lean/2xn/row_ratio_reduction/RowRatio.lean": "344fe151fa37a2011ca77ae1a87bf6752d767006929fca8f16d0a2257f20968a",
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean": "71ab7e2a9daeef0466a8027c2c6ef3ce28c89334a63e2b0f9ca7ba88bcc61b91",
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean": "121ab3dbec004fd5d0a01ee8d644cfd2b8154b5f95d2eab15ba893b4beb5fa33",
+    "proofs/2xn/one_sided_orbit_convergence/FORMAL_ROUTE.md": "cc62b5641cf42465835fcce0c3d0397b0d1775b0e0581069bbf839a50b097bb4",
+    "proofs/2xn/one_sided_orbit_convergence/PROOF.md": "01169ce5e3a3da137631bb6cf0d1ac024213e3316efb5061893bc76057e22dc4"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "recorded_utc": "2026-11-16T17:40:12.229601+00:00",
+  "status": "Frozen before-use proof/implementation; independent semantic reviews and execution receipts separate",
+  "solver_checks": 0,
+  "finite_implementation_calibration_performed": false,
+  "files": {
+    "proofs/2xn/threshold_jump_energy/PROOF.md": "518c02b47e59157a571f8995c78f441777b2df7fb28243826904aec23a2df5e7",
+    "code/2xn/threshold_jump_energy/expressions.py": "2623aaeb6e984485a407c50468518d5e61ad36e2becfa045f94366cc662c97a7"
+  }
+}

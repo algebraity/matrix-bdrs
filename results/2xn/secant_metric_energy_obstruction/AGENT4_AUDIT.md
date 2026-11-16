@@ -1,0 +1,9 @@
+# Independent complete corrected-energy obstruction audit
+
+Agent4, 2026-11-16T15:14:59.459193+00:00. PASS. All five proof sections and the full rational checker were read; every file in manifest `1abceff8126f07f3adf2bf21f63ace7e708be443ab342b723aa4fc175a4d305b` matches. The exact finite replay is [recorded separately](AGENT4_REPLAY.json). No quadrature, approximate logarithm/square root, solver or compiler was used.
+
+The variance estimate uses p>=(1−w)P1 and1−p>=1−P1 with the correct positive denominator direction, yielding mu<=w exp(r). The late logit lower bound follows by monotonicity from the lower probability(1−w)X/(1+X). The integrated-series constants are correct: log2<25/36<7/10, log9<3 and log(1−w)>−1. All integration intervals are finite; the late g>16 avoids a zero denominator while the early continuous secant definition handles any fixed-point crossing.
+
+The split metric integral gives D<3/4 without numerical integration. Positive potential contribution from the low-ratio column may be dropped safely. The exact ratio z/x>5/2 and the elementary log lower bound yield Vgain>3/7−55w/56. New kinetic is nonnegative, so dropping it is a valid lower bound on the energy increase. The exact remaining constant is>1/8 for w<1/44.
+
+The finite positive input/start has equal row/column probability totals and reproduces the exact scalar ratio in the actual first row update. The column-gauge translation of p,mu,g,m,H and additive potential constant proves the same sign in the input's own canonical coordinates. This state need not have arisen from a preceding actual scalar iterate; that is not asserted. The theorem rejects global one-step monotonicity on all positive pairs and explicitly leaves eventual/multistep dissipation open. It is consistent with the already proved two-column convergence and unchanged equal-state lemma.

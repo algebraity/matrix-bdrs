@@ -1,0 +1,66 @@
+{
+  "status": "PASS: exact rational premises for the complete analytic energy increase >1/8",
+  "started_utc": "2026-11-16T15:07:38.695513+00:00",
+  "stopped_utc": "2026-11-16T15:07:38.696074+00:00",
+  "matrix_shape": [
+    2,
+    2
+  ],
+  "arithmetic": "Exact unbounded integer/Fraction arithmetic; no logarithm, square-root or quadrature approximation",
+  "period_searched": null,
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "fixed_parameters": {
+    "w": "1/1208925819614629174706176",
+    "k": [
+      "1/1461501637330902918203684832716283019655932542976",
+      "1"
+    ],
+    "c": [
+      "1/1208925819614629174706176",
+      "1208925819614629174706175/1208925819614629174706176"
+    ],
+    "r": [
+      "1/2",
+      "1/2"
+    ],
+    "rho": "1",
+    "current": "9671406556917033397649408",
+    "previous": "2"
+  },
+  "next": "1233283377902614214866804146725372390241811633292556070718900592807225858812039067525702947295792867293981313017750059075333455043010308304011264/47819442186794603512148088509851549396222829852693447839734637389803748452140195198208038632459980505725410128409741489",
+  "next_to_current_ratio": "127518512498118942699057768203662378437031432289189933203644919092079372382587979507778354192907615435911649383843627008/47819442186794603512148088509851549396222829852693447839734637389803748452140195198208038632459980505725410128409741489",
+  "positive_original_input": [
+    [
+      "1/182687704666362864775461813015354992086166274048",
+      "3223802185639011132549800/3223802185639011132549803"
+    ],
+    [
+      "1/1208925819614629174706184",
+      "402975273204876391568725/3897337699549074448543159956885361257292211683328"
+    ]
+  ],
+  "positive_original_start": [
+    "243583606221817153033947472119380503275988757163/243583606221817153033949084020473322781555032064",
+    "1/3223802185639011132549803"
+  ],
+  "original_update_relative_row_ratio_verified": true,
+  "all_three_states_strictly_inside_image_interval": true,
+  "rational_constants": {
+    "old_metric_length_strict_upper": "3/4",
+    "old_kinetic_strict_upper": "9/32",
+    "potential_gain_strict_lower": "29014219670751100192948169/67699845898419233783545856",
+    "energy_gain_strict_lower": "9973638011820690691325897/67699845898419233783545856",
+    "asserted_energy_gain_strict_lower": "1/8"
+  },
+  "source_hashes": {
+    "proofs/2xn/secant_metric_energy_obstruction/PROOF.md": "b6f367143867d1c334c474332aef7f756d1eb7ede9e4e4c85d061d836bc4631b",
+    "proofs/2xn/secant_metric_diagonal_dissipation/PROOF.md": "57340d802ff0d9d44901da74d987134070a2fef5c779a49fd9dce8e0c7255dfc",
+    "proofs/2xn/bernoulli_momentum/PROOF.md": "b03c695f4576e0f6d49fd28c8fedcabeacb282eec5cc12faecb62cf9c6796716",
+    "code/2xn/secant_metric_energy_obstruction/check.py": "d452e545fdf397c3115b6cb0952671a576334eddbaba5d90ef6977baecbe90f6"
+  },
+  "analytic_dependency": "Sections 2--4 of the complete proof bound the finite metric integral and potential analytically. This checker verifies their rational premises, not a separate numerical integration.",
+  "verification": "Complete analytic proof plus exact finite premise/original-step checker; independent reviews and specialized Lean binding separate.",
+  "scope": "Rejects one-step monotonicity of the corrected secant-metric geodesic energy on a valid positive original 2x2 update. The 2-column class converges; no periodic orbit, nonconvergence or global2xn theorem is claimed."
+}

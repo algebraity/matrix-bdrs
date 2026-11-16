@@ -1,0 +1,66 @@
+{
+  "repository": "Z3Prover/z3",
+  "ref": "z3-5.4.1",
+  "commit": "145c0c51570a357cc558ce898ce77573ba9d4fbf",
+  "license": "MIT",
+  "source": [
+    {
+      "source_path": "src/solver/tactic2solver.cpp",
+      "local_path": "references/general/z3_5_4_1_solver_resume/source/src/solver/tactic2solver.cpp",
+      "git_blob_sha": "1ed4d995e27d8c0edff42615e35d9c4b80c4c537",
+      "url": "https://github.com/Z3Prover/z3/blob/z3-5.4.1/src/solver/tactic2solver.cpp",
+      "characters": 14164
+    },
+    {
+      "source_path": "src/tactic/portfolio/smt_strategic_solver.cpp",
+      "local_path": "references/general/z3_5_4_1_solver_resume/source/src/tactic/portfolio/smt_strategic_solver.cpp",
+      "git_blob_sha": "a5d25b9fb548c6bcfa4e4d9fecd3991d245941e2",
+      "url": "https://github.com/Z3Prover/z3/blob/z3-5.4.1/src/tactic/portfolio/smt_strategic_solver.cpp",
+      "characters": 8340
+    },
+    {
+      "source_path": "src/solver/combined_solver.cpp",
+      "local_path": "references/general/z3_5_4_1_solver_resume/source/src/solver/combined_solver.cpp",
+      "git_blob_sha": "2230e2e890c86bafe68c4df4453a4508015d5b69",
+      "url": "https://github.com/Z3Prover/z3/blob/z3-5.4.1/src/solver/combined_solver.cpp",
+      "characters": 15085
+    },
+    {
+      "source_path": "LICENSE.txt",
+      "local_path": "references/general/z3_5_4_1_solver_resume/source/LICENSE.txt",
+      "git_blob_sha": "cc90bed7477d0809f4309b718e920d411e1f3da8",
+      "url": "https://github.com/Z3Prover/z3/blob/z3-5.4.1/LICENSE.txt",
+      "characters": 1096
+    },
+    {
+      "source_path": "src/tactic/smtlogics/qfnra_tactic.cpp",
+      "local_path": "references/general/z3_5_4_1_solver_resume/source/src/tactic/smtlogics/qfnra_tactic.cpp",
+      "git_blob_sha": "6a040f986626edb9072b1fe29a68e991191bcc94",
+      "url": "https://github.com/Z3Prover/z3/blob/z3-5.4.1/src/tactic/smtlogics/qfnra_tactic.cpp",
+      "characters": 12211
+    },
+    {
+      "source_path": "src/nlsat/tactic/nlsat_tactic.cpp",
+      "local_path": "references/general/z3_5_4_1_solver_resume/source/src/nlsat/tactic/nlsat_tactic.cpp",
+      "git_blob_sha": "703d63c2606dff4678a68f93ee48f8b34d4d3af1",
+      "url": "https://github.com/Z3Prover/z3/blob/z3-5.4.1/src/nlsat/tactic/nlsat_tactic.cpp",
+      "characters": 11910
+    },
+    {
+      "source_path": "src/api/api_solver.cpp",
+      "local_path": "references/general/z3_5_4_1_solver_resume/source/src/api/api_solver.cpp",
+      "git_blob_sha": "a40f082287e83f151e0eb89f1f04604f6c86b18c",
+      "url": "https://github.com/Z3Prover/z3/blob/z3-5.4.1/src/api/api_solver.cpp",
+      "characters": 47336
+    }
+  ],
+  "python_binding": {
+    "source_path": "src/api/python/z3/z3.py",
+    "git_blob_sha": "9fcc3b53a07e032e69e7888d92cf090dd9d873a4",
+    "installed_path": "/hdd/math/matrix-bdrs-verification/.work/deps/z3/z3.py",
+    "sha256": "3c660d753a41ac5dbae8f6009fdab33c0f39a50212140294ddd5a7d62fe638e8",
+    "byte_identical_to_tag": true
+  },
+  "scope": "Primary official source snapshot for timeout/search-state audit; no compiled-binary reproducible-build claim."
+}
+

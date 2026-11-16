@@ -1,0 +1,18 @@
+{
+  "status": "PASS independent symbolic raw-family identities",
+  "started_utc": "2026-11-16T17:01:18.274714+00:00",
+  "stopped_utc": "2026-11-16T17:01:35.291243+00:00",
+  "arithmetic": "Exact symbolic rational cancellation; no numerical values or floating-point signs",
+  "symbolic_identities": 25,
+  "sympy_version": "1.14.0",
+  "source_manifest_sha256": "cfa0d74eb326bd2cbc2bd8f3352727b1cb3589457c3f20aee202c3e9805c133b",
+  "source_hashes": {
+    "proofs/2x3/symmetric_antiperiodic_family/PROOF.md": "a64386b6c871a56ddbf9143ebcc0cd5d41ac3cd46892f600cf5308688c3ccacb",
+    "proofs/2x3/symmetric_antiperiodic_family/EMITTER_SPEC.md": "a80bc4ab62e8caea7a9cd91c3ec00b51dc51394517b70c337476bd521fb34b70",
+    "code/2x3/symmetric_antiperiodic_family/polynomials.py": "f6d1f9e553d8fa7730affbbab7c1e9e15e1f85cce99f9ce910ceb75bd0af7fad"
+  },
+  "auditor_sha256": "69b3160b6091362f6ab1aaf2c1a816a971ff124f2730dc65cb624618ff8c1497",
+  "solver_checks": 0,
+  "worker_launches": 0,
+  "scope": "Emitter/physical-response identities only; no feasible tuple, phase word or solver result supplied."
+}

@@ -1,0 +1,26 @@
+{
+  "recorded_utc": "2026-11-16T16:44:02.217457+00:00",
+  "files": [
+    {
+      "path": "proofs/2xn/fixed_period_amplitude_gap/PROOF.md",
+      "sha256": "950c83c1c5c1fe4236c80ba3c2aacceb750b823261d4bd0c11170567079e2faf"
+    },
+    {
+      "path": "code/2xn/fixed_period_amplitude_gap/check.py",
+      "sha256": "ea8110267cbf0b7f96ff23a25ba762f471e3c092ae836b346445fd6a9c3d8ac3"
+    },
+    {
+      "path": "proofs/2xn/six_cycle_amplitude_gap/PROOF.md",
+      "sha256": "a091f4742d0cbd6c381db750115626ece3fd84b723226a908303545d1a4b4d0b"
+    },
+    {
+      "path": "proofs/2xn/bernoulli_momentum/PROOF.md",
+      "sha256": "b03c695f4576e0f6d49fd28c8fedcabeacb282eec5cc12faecb62cf9c6796716"
+    },
+    {
+      "path": "proofs/2xn/bernoulli_entropy_control/PROOF.md",
+      "sha256": "25f202ecfab34b61d469abb6df937e0db0e5103d60709672b4ee00b2e83a4ddd"
+    }
+  ],
+  "scope": "Before-use all-period state-amplitude proof and exact supporting checker; no production assertion or physical witness"
+}

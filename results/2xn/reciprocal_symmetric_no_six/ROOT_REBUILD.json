@@ -1,0 +1,241 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T17:56:23.888762+00:00",
+  "stopped_utc": "2026-11-16T17:58:50.673615+00:00",
+  "manifest_sha256": "854da86f4e6516080300c58a8ed38727a5b17827793f3c63311fbaaaaedf0761",
+  "files_checked": 32,
+  "all_main_and_copied_hashes_match": true,
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-reciprocal-no-six-cold-isolated/.work/lean",
+  "entrypoint": "code/2xn/reciprocal_symmetric_no_six/check_lean.sh",
+  "canonical_whole_driver_run": true,
+  "ordered_modules": [
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean",
+    "lean/2xn/row_ratio_reduction/RowRatio.lean",
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean",
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+    "lean/2xn/row_ratio_reduction/TwoRowCycles.lean",
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+    "lean/2x2/implicit_energy/ScalarBridge.lean",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+    "lean/2xn/no_period_four/TwoRowProperties.lean",
+    "lean/2xn/no_period_four/TwoRowDiagonal.lean",
+    "lean/2xn/no_period_four/FourCycleOrder.lean",
+    "lean/2xn/no_period_four/TwoRowNoPeriodFour.lean",
+    "lean/2xn/no_period_five/TwoRowReciprocal.lean",
+    "lean/2xn/reciprocal_symmetric_no_six/ReciprocalResponse.lean",
+    "lean/2xn/reciprocal_symmetric_no_six/CurrentMonotonicity.lean",
+    "lean/2xn/reciprocal_symmetric_no_six/SymmetricCrossing.lean",
+    "lean/2xn/reciprocal_symmetric_no_six/SymmetricOrderedSix.lean",
+    "lean/2xn/reciprocal_symmetric_no_six/SymmetricThreeFamily.lean",
+    "lean/2xn/reciprocal_symmetric_no_six/SymmetricDiagonal.lean",
+    "lean/2xn/reciprocal_symmetric_no_six/SixTemporalOrder.lean",
+    "lean/2xn/reciprocal_symmetric_no_six/SymmetricNoSix.lean",
+    "lean/2xn/reciprocal_symmetric_no_six/SymmetricProjectiveSix.lean"
+  ],
+  "ordered_module_exit_codes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "module_objects": [
+    {
+      "source": "lean/general/dynamics/Cycle.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-reciprocal-no-six-cold-isolated/.work/lean/Cycle.olean",
+      "bytes": 257632
+    },
+    {
+      "source": "lean/general/dynamics/Dynamics.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-reciprocal-no-six-cold-isolated/.work/lean/Dynamics.olean",
+      "bytes": 249920
+    },
+    {
+      "source": "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-reciprocal-no-six-cold-isolated/.work/lean/ProjectiveReduction.olean",
+      "bytes": 859224
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/RowRatio.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-reciprocal-no-six-cold-isolated/.work/lean/RowRatio.olean",
+      "bytes": 461688
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-reciprocal-no-six-cold-isolated/.work/lean/TwoRowOriginal.olean",
+      "bytes": 167096
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-reciprocal-no-six-cold-isolated/.work/lean/ColumnEquations.olean",
+      "bytes": 474712
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/TwoRowCycles.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-reciprocal-no-six-cold-isolated/.work/lean/TwoRowCycles.olean",
+      "bytes": 163760
+    },
+    {
+      "source": "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-reciprocal-no-six-cold-isolated/.work/lean/ImplicitEnergy.olean",
+      "bytes": 879488
+    },
+    {
+      "source": "lean/2x2/implicit_energy/ScalarBridge.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-reciprocal-no-six-cold-isolated/.work/lean/ScalarBridge.olean",
+      "bytes": 375496
+    },
+    {
+      "source": "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-reciprocal-no-six-cold-isolated/.work/lean/TwoColumn.olean",
+      "bytes": 886768
+    },
+    {
+      "source": "lean/2xn/no_period_four/TwoRowProperties.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-reciprocal-no-six-cold-isolated/.work/lean/TwoRowProperties.olean",
+      "bytes": 336224
+    },
+    {
+      "source": "lean/2xn/no_period_four/TwoRowDiagonal.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-reciprocal-no-six-cold-isolated/.work/lean/TwoRowDiagonal.olean",
+      "bytes": 470784
+    },
+    {
+      "source": "lean/2xn/no_period_four/FourCycleOrder.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-reciprocal-no-six-cold-isolated/.work/lean/FourCycleOrder.olean",
+      "bytes": 247208
+    },
+    {
+      "source": "lean/2xn/no_period_four/TwoRowNoPeriodFour.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-reciprocal-no-six-cold-isolated/.work/lean/TwoRowNoPeriodFour.olean",
+      "bytes": 232888
+    },
+    {
+      "source": "lean/2xn/no_period_five/TwoRowReciprocal.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-reciprocal-no-six-cold-isolated/.work/lean/TwoRowReciprocal.olean",
+      "bytes": 597336
+    },
+    {
+      "source": "lean/2xn/reciprocal_symmetric_no_six/ReciprocalResponse.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-reciprocal-no-six-cold-isolated/.work/lean/ReciprocalResponse.olean",
+      "bytes": 501208
+    },
+    {
+      "source": "lean/2xn/reciprocal_symmetric_no_six/CurrentMonotonicity.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-reciprocal-no-six-cold-isolated/.work/lean/CurrentMonotonicity.olean",
+      "bytes": 574904
+    },
+    {
+      "source": "lean/2xn/reciprocal_symmetric_no_six/SymmetricCrossing.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-reciprocal-no-six-cold-isolated/.work/lean/SymmetricCrossing.olean",
+      "bytes": 242376
+    },
+    {
+      "source": "lean/2xn/reciprocal_symmetric_no_six/SymmetricOrderedSix.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-reciprocal-no-six-cold-isolated/.work/lean/SymmetricOrderedSix.olean",
+      "bytes": 306360
+    },
+    {
+      "source": "lean/2xn/reciprocal_symmetric_no_six/SymmetricThreeFamily.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-reciprocal-no-six-cold-isolated/.work/lean/SymmetricThreeFamily.olean",
+      "bytes": 216800
+    },
+    {
+      "source": "lean/2xn/reciprocal_symmetric_no_six/SymmetricDiagonal.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-reciprocal-no-six-cold-isolated/.work/lean/SymmetricDiagonal.olean",
+      "bytes": 146992
+    },
+    {
+      "source": "lean/2xn/reciprocal_symmetric_no_six/SixTemporalOrder.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-reciprocal-no-six-cold-isolated/.work/lean/SixTemporalOrder.olean",
+      "bytes": 996800
+    },
+    {
+      "source": "lean/2xn/reciprocal_symmetric_no_six/SymmetricNoSix.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-reciprocal-no-six-cold-isolated/.work/lean/SymmetricNoSix.olean",
+      "bytes": 203992
+    },
+    {
+      "source": "lean/2xn/reciprocal_symmetric_no_six/SymmetricProjectiveSix.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-reciprocal-no-six-cold-isolated/.work/lean/SymmetricProjectiveSix.olean",
+      "bytes": 214352
+    }
+  ],
+  "top_axiom_lists": {
+    "BDRS.TwoRow.Reciprocal.scalarMap_square_below_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Reciprocal.scalarMap_current_monotone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Reciprocal.upward_crossing_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Reciprocal.downward_crossing_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Reciprocal.no_ordered_six_profile": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Reciprocal.symmetric_three_family_infeasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.SixTemporalOrder.six_cycle_constant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Reciprocal.scalar_six_cycle_constant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Reciprocal.positive_six_word_constant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Reciprocal.no_projective_six_cycle_of_reciprocal_symmetry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "all_reported_axiom_lists_checked": 40,
+  "errors": [],
+  "log": "/hdd/math/matrix-bdrs/.work/root-reciprocal-no-six-cold.log",
+  "scope": "Complete exact period-six scalar and actual projective-profile exclusion for positive finite balanced-row reciprocal-invariant physical ratio measures. Full finite min/max temporal reduction is discharged; repeated ratio/phase values and all-ratios-one branch included. Literal symmetric Fin3 physical-family client included. No all-period/global convergence, arbitrary balanced-row claim, emitter/query-parser equivalence or solver result."
+}

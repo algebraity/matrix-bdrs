@@ -1,5 +1,7 @@
 # Requested extension from two columns to two rows
 
+**Update, 2026-11-16 16:38UTC:** universal2×n convergence remains open. The [strict Hermite physical-witness criterion](../strict_hermite_stieltjes_realization/REPORT.md) now has a complete independently rebuilt21-module Lean proof under explicit feasibility premises; no feasible word is asserted. The complete singular bounded-pole converse remains analytic. A fully peer-reviewed analytic [six-cycle amplitude theorem](../six_cycle_amplitude_gap/REPORT.md) forces max/min state>5/3. The [corrected campaign](../../general/uninterrupted_smt_campaign/REPORT.md) owns36 actual solving workers, including the twenty requested3×3 shards and nine physical two-row queries. No two-row or3×3 counterexample or checked general UNSAT is known. Earlier runtime counts below are historical.
+
 Coordinator, 2026-11-16 UTC. User direction observed at 13:36:25 UTC;
 verbatim prompt archived at 13:36:34 UTC in
 [USER_PROMPTS.md](../../general/provenance/USER_PROMPTS.md).
@@ -63,7 +65,7 @@ The exact [Bernoulli-mixture momentum reformulation](../../../proofs/2xn/bernoul
 has passed 75 rational fixtures and full Agent3/Agent4 analytic
 reviews. It exposes strict probability mixing and a state-dependent
 momentum coefficient in [0,1); these facts alone do not prove
-global convergence. Its specialized Lean binding remains separate.
+global convergence. The core identities and their binding to the SAME original input/start now have complete independently rebuilt Lean proofs: [Bernoulli verification](../bernoulli_momentum/REPORT.md).
 
 A new fixed-row Bernoulli kinetic energy and its reverse orientation
 have both been ruled out as globally decreasing candidates. The
@@ -77,3 +79,19 @@ at every shape and periods four and five for all two-row matrices.
 A periodic two-row failure, if one exists, therefore has least period
 at least six. Ruling out these short periods is not a substitute for
 the requested all-start convergence theorem.
+
+The new [input-transposition comparison](../transposition_comparison/REPORT.md) has a complete independent15-module Lean rebuild, passed14:54:54UTC. Its actual scalar logarithmic error is bounded by2logcosh(v/2)<=v²/4. Decay or summability of v remains unproved. A separate [conditional scalar-to-original transfer](../scalar_convergence_transfer/LEAN_AUDIT.md) also has an independent Lean proof, with the unresolved global scalar convergence premise explicit.
+
+The corrected force-matched metric has a reviewed analytic [equal-state dissipation lemma](../../../proofs/2xn/secant_metric_diagonal_dissipation/PROOF.md). Its proposed general unequal-state energy is nevertheless false: an exact positive, already convergent2×2 example has energy increase greater than1/8. The [finite analytic obstruction](../secant_metric_energy_obstruction/REPORT.md), exact original-step checks and independent root/A2 audits preserve that distinction; specialized Lean binding is separate.
+
+Exact-real searches now cover complete finite-column periodic words at periods6,7,8 through the [Stieltjes formulations](../stieltjes_periodic_search/REPORT.md), alongside the running3×3 campaign. No certified counterexample or checked UNSAT answer has resulted.
+
+The requested extension remains open at15:43UTC. New independently reviewed analytic results include [weak two/three-phase separators](../weak_phase_separator/REPORT.md), [open six-word exclusion regions for all row-mass ratios](../all_rho_six_word_exclusion/REPORT.md), and an [exact bounded-pole Hermite realization criterion](../semidefinite_hermite_stieltjes_realization/REPORT.md), including singular measures. Specialized Lean bindings remain separate from the already formal scalar/original interfaces.
+
+The [targeted2,000-word separator sweep](../coefficient_cycle_exclusions/ADMISSIBLE_REPORT.md) finished with all2,000 fixed data sets excluded, each independently replayed by exact polynomial convolution. Two [strict Hermite witness searches](../strict_hermite_periodic_search/REPORT.md) are now live, alongside the original twenty3×3 processes. No physical two-row periodic witness or checked general UNSAT result has been found.
+
+A [directed finite certificate](../secant_metric_image_energy_obstruction/REPORT.md) now also shows the proposed corrected energy increases by more than1/800 on an actual pair in the first positive image, after two literal original updates. It leaves deeper-image, eventual and several-step approaches open. This is an energy obstruction, not an example of BDRS divergence.
+
+## Further analytic restrictions, 2026-11-16 16:56 UTC
+
+The [relative-curvature amplitude theorem](../relative_curvature_amplitude_gap/REPORT.md) now gives D²exp(3D)>=256/(81p²) and D²>=32/(81p²) for every fixed nonconstant physical period p>=2. A real operator square identity and two arcs joining extreme states yield the improved inverse-period amplitude bound. Five [monotone lag-root product cuts](../lag_root_product_constraints/REPORT.md) further restrict ordered six-words at every positive row-mass ratio. Both have full independent analytic/source reviews and exact replays; their combined Lean bindings remain separate. They are periodic-state restrictions and do not establish global convergence. All live solver inputs are preserved.

@@ -1,5 +1,8 @@
 # Two-row entropy and elasticity controls
 
+The physical elasticity/curvature part now has a complete independently rebuilt **17-module Lean chain**, manifest e6ac8705. The [independent root rebuild](ROOT_LEAN_REBUILD.json) compiled all17 modules from an empty cache16:57:20–16:58:55UTC, with21 main/copied source hashes,17 objects and six standard-axiom top theorems checked. The initial report-only source-token parsing mismatch was corrected against the same successful run and its failed reporter record is preserved. Full [Agent2](AGENT2_LEAN_AUDIT.md) and [Agent4](AGENT4_LEAN_AUDIT.md) semantic/source gates pass. The [verification note](../../../proofs/2xn/bernoulli_entropy_control/VERIFICATION.md) distinguishes actual damping derivative, Lipschitz, diagonal curvature and zero-safe eta transport from the separate entropy inequality, velocity curvature and full amplitude theorem.
+
+
 Complete analytic proof written before use; full Agent3/4 proof and
 checker reviews pass. Specialized Lean binding remains pending. This is not a global two-row
 convergence or energy-dissipation result.

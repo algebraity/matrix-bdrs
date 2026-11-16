@@ -1,0 +1,42 @@
+{
+  "status": "PASS full three-source semantic and frozen audit",
+  "recorded_utc": "2026-11-16T18:06:37.731929+00:00",
+  "manifest_sha256": "262eff83b58b7035e95495ab446625e1be379e32374d9f63e22fdecb83b80478",
+  "all18_hashes_match": true,
+  "new_sources_fully_read": [
+    "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean",
+    "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean",
+    "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean"
+  ],
+  "new_source_lines": 499,
+  "findings": [
+    "Generic bounded sequence/order argument uses only weak lag-antitonicity, restoring diagonal, recurrence and continuity; flat/axis/constant cases included.",
+    "Actual positive finite map discharges compact log-tail, continuity, antitonicity and restoring at an existing positive equilibrium; no abstract map substituted.",
+    "Deterministic Q0=1/v,Q1=1 reconstructs the SAME input/start; seed equality is proved.",
+    "Actual scalar limit gives normalized-Q limit and R1_original yields positive scaling factors and both equal-total prescribed marginals for SAME original iteration.",
+    "Eventualone-sided is a stated orbit premise, not proved universal; existence of positive equilibrium and arbitrarily-late strict-both-side necessary condition are also proved."
+  ],
+  "independent_root_cold": {
+    "status": "PASS",
+    "stopped_utc": "2026-11-16T18:06:33.253495+00:00",
+    "session": 79976,
+    "compiler_exit_codes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "receipt": "ROOT_REBUILD.json"
+  },
+  "scope": "Physical Lemma A for arbitrary finite positive two-row data. Any positive exact scalar recurrence eventually on one weak side of its unique positive diagonal fixed point converges. Canonical deterministic cumulative Q0=1/v,Q1=1 binds the SAME original matrix/auxiliary start; its eventual one-sided scalar history implies actual original matrix convergence to positive scaling factors with both equal-total prescribed marginals. Positive equilibrium existence and nonconvergence forcing arbitrarily late strict visits to both sides are proved. No unresolved universal scalar convergence premise, distinct-ratio assumption, strict lag hypothesis, local-basin, uniform-excursion, energy, topology/index, all-period or global two-row convergence theorem."
+}

@@ -1,0 +1,21 @@
+{
+  "created_utc": "2026-11-16T18:13:51.847886+00:00",
+  "author": "agent4",
+  "kind": "analytic companion source snapshot; no executable calibration",
+  "formalized": false,
+  "external_theorem_imported": false,
+  "files": [
+    {
+      "path": "proofs/2xn/finite_crossing_return_cover/MINIMAL_SET_REDUCTION.md",
+      "sha256": "bec48229b609dbe750e0971c1d4a67c3746a071980b78b26093bb62c1718b07f"
+    },
+    {
+      "path": "results/2xn/finite_crossing_return_cover/MINIMAL_SET_REPORT.md",
+      "sha256": "68fa4494267f53c30248aa17064d1d11da2167fb34189eeb372c3fb9640af5c9"
+    },
+    {
+      "path": "references/2xn/ortega_ruiz_herrera_attractor_topology/metadata.md",
+      "sha256": "317899d4451e1cf81a186ec1c0cf58d8817d4928d75e71b65e62746b92e7e4d9"
+    }
+  ]
+}

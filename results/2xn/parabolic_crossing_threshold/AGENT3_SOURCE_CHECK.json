@@ -1,0 +1,19 @@
+{
+  "status": "PASS full five-section proof/row-exchange/two-checker review and frozen8 hashes",
+  "checked_utc": "2026-11-16T17:28:12.774386+00:00",
+  "complete_manifest_sha256": "53450d6884f6ef963e3fc9d74a19a20d5ddc557d18623f82a5286990f0f335bf",
+  "source_checks": {
+    "proofs/2xn/parabolic_crossing_threshold/PROOF.md": true,
+    "code/2xn/parabolic_crossing_threshold/check.py": true,
+    "results/2xn/parabolic_crossing_threshold/exact_check.json": true,
+    "results/2xn/parabolic_crossing_threshold/REPORT.md": true,
+    "results/2xn/parabolic_crossing_threshold/SOURCE_MANIFEST.json": true,
+    "proofs/2xn/parabolic_crossing_threshold/ROW_EXCHANGE.md": true,
+    "code/2xn/parabolic_crossing_threshold/check_row_exchange.py": true,
+    "results/2xn/parabolic_crossing_threshold/row_exchange_check.json": true
+  },
+  "solver_checks": 0,
+  "worker_launches": 0,
+  "compiler_launches": 0,
+  "scope": "Conditional same-model all-rho period-six zero-moment exclusion; no full Lean binding, global convergence, feasible tuple or production change."
+}

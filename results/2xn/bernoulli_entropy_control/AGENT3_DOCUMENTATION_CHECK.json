@@ -1,0 +1,35 @@
+{
+  "status": "PASS documentation-only additions and all frozen sources unchanged",
+  "checked_utc": "2026-11-16T17:03:52.221731+00:00",
+  "manifest_sha256": "e6ac870542b0a9bdfb72d24748a3e1ec6b663ed10caf378b7ebb488701b92ea0",
+  "files_checked": 21,
+  "source_checks": {
+    "code/2xn/bernoulli_entropy_control/check_lean.sh": true,
+    "code/2xn/bernoulli_momentum/check_lean.sh": true,
+    "code/general/lean/check.sh": true,
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean": true,
+    "lean/2x2/implicit_energy/ScalarBridge.lean": true,
+    "lean/2xn/bernoulli_entropy_control/ActualElasticity.lean": true,
+    "lean/2xn/bernoulli_entropy_control/ElasticityCurvature.lean": true,
+    "lean/2xn/bernoulli_entropy_control/ElasticityMoments.lean": true,
+    "lean/2xn/bernoulli_momentum/BernoulliDegenerate.lean": true,
+    "lean/2xn/bernoulli_momentum/BernoulliLogMomentum.lean": true,
+    "lean/2xn/bernoulli_momentum/BernoulliMixture.lean": true,
+    "lean/2xn/bernoulli_momentum/BernoulliMoments.lean": true,
+    "lean/2xn/bernoulli_momentum/BernoulliResponse.lean": true,
+    "lean/2xn/no_period_four/TwoRowProperties.lean": true,
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean": true,
+    "lean/2xn/row_ratio_reduction/RowRatio.lean": true,
+    "lean/general/dynamics/Cycle.lean": true,
+    "lean/general/dynamics/Dynamics.lean": true,
+    "lean/general/projective_reduction/ProjectiveReduction.lean": true,
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean": true,
+    "proofs/2xn/bernoulli_entropy_control/FORMAL_ELASTICITY_ROUTE.md": true
+  },
+  "new_docs": [
+    "proofs/2xn/bernoulli_entropy_control/VERIFICATION.md",
+    "results/2xn/bernoulli_entropy_control/LEAN_AUDIT.md"
+  ],
+  "solver_checks": 0,
+  "compiler_launches": 0
+}

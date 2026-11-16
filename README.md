@@ -11,7 +11,7 @@ The Bregman Douglas-Rachford splitting method (BDRS), used as a matrix scaling a
 | 1 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | 2 | ✅ | ❔ | ❔ | ❔ | ❔ | ❔ |
 | 3–6 | ✅ | ❔ | ❔ | ❔ | ❔ | ❔ |
-| 7 | ✅ | ❔ | ❔ | ❔ | ❌ | ❌ |
+| 7 | ✅ | ❔ | ❔ | ❌ | ❌ | ❌ |
 | 8+ | ✅ | ❔ | ❔ | ❌ | ❌ | ❌ |
 
 ### Six columns, seven rows
@@ -27,6 +27,20 @@ The [7×6 example](results/7x6/compact_state_six_cycle/REPORT.md) has uniform co
 | 5 | 2.12e-23 | 4.94e-28 | 3.00e-9 | 9.53e-9 | 6.93e-26 | 7.53e-25 | 8.97e-17 |
 | 6 | 1.21e-8 | 3.24e-17 | 1.72e-22 | 2.40e-29 | 0.995 | 0.995 | 0.0746 |
 | 7 | 6.34e-6 | 21.1 | 1.82e-29 | 1.09e-44 | 9.33e-23 | 8.77e-17 | 0.632 |
+
+### Five columns, seven rows
+
+The [7×5 example](results/7x5/compact_state_six_cycle/REPORT.md) has column marginals c ≈ (4.81e-253, 2.37e-175, 1.49e-234, 1.00, 4.78e-57), rank five and seven pairwise nonproportional rows. Its theorem is `BDRS.CompactSevenFive.seven_by_five_counterexample` in [CompactSevenFiveCounterexample.lean](lean/7x5/compact_state_six_cycle/CompactSevenFiveCounterexample.lean), and its exact data are in the [state certificate](results/7x5/compact_state_six_cycle/interval_certificate.json). The start is v ≈ (770, 6.48e107, 5.72e483, 4.39e84, 1).
+
+| Row | Column 1 | Column 2 | Column 3 | Column 4 | Column 5 | r |
+| :-: | --: | --: | --: | --: | --: | --: |
+| 1 | 8.27e-199 | 2.11e-169 | 2.65e-844 | 1.17e-103 | 1.00 | 1.78e-152 |
+| 2 | 1.00 | 2.22e-376 | 1.01e-588 | 6.86e-593 | 2.24e-430 | 6.87e-208 |
+| 3 | 7.26e-812 | 1.98e-318 | 1.00 | 2.90e-546 | 7.26e-812 | 5.66e-381 |
+| 4 | 9.44e-336 | 8.88e-1048 | 1.49e-234 | 1.00 | 1.46e-171 | 8.16e-3 |
+| 5 | 6.54e-219 | 1.00 | 2.49e-664 | 2.50e-664 | 4.47e-663 | 4.65e-212 |
+| 6 | 1.77e-294 | 6.02e-114 | 1.00 | 1.18e-305 | 2.09e-474 | 1.72e-176 |
+| 7 | 1.54e-245 | 7.60e-168 | 2.19e-230 | 1.00 | 1.53e-49 | 0.992 |
 
 ### Five columns, eight rows
 

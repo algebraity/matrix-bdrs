@@ -1,0 +1,11 @@
+{
+  "recorded_utc": "2026-11-16T15:22:09.542846+00:00",
+  "status": "PASS full four-section analytic proof and all frozen dependency hashes",
+  "manifest_sha256": "e8742a7224675b301a7b5fc9b8e56bb24038efdd045f612a30f1935d9d56b442",
+  "proof_sha256": "a5c09aa8155ce420b5e2e15bc2452465887145252fc63aaec04d9a0ec17bbea9",
+  "files_checked": 4,
+  "solver": null,
+  "compiler": null,
+  "numerical_experiment": null,
+  "scope": "For actual finite positive2row nonconstantcyclicwords, all weighted2phase combinations andzero-sum3phase combinations are identicallyzero orchange signonpositivecolumnratioaxis. Generalrootcount hierarchy r<d, orr<=d withzero-sumcoefficients. No globalconvergence/periodexclusion/querymutation."
+}

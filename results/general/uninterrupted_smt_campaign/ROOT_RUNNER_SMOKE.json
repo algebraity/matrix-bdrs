@@ -1,0 +1,36 @@
+{
+  "status": "PASS three finite real-worker end-to-end controls",
+  "started_utc": "2026-11-16T16:29:26.287106+00:00",
+  "stopped_utc": "2026-11-16T16:29:28.675627+00:00",
+  "runner_sha256": "30dc003f17c1f85b51e51c1d3ae69724c83e09bbdc79a3b6a201441fe86c8249",
+  "records": [
+    {
+      "case": "sat",
+      "stage": "SAT_CANDIDATE_UNVERIFIED",
+      "check_calls": 1,
+      "timeout_ms": 14865,
+      "elapsed_seconds": 0.169406371016521,
+      "exact_model_assertions_checked": true,
+      "exit_code": 0
+    },
+    {
+      "case": "unsat",
+      "stage": "UNSAT_UNVERIFIED",
+      "check_calls": 1,
+      "timeout_ms": 14867,
+      "elapsed_seconds": 0.16943739601993002,
+      "exact_model_assertions_checked": false,
+      "exit_code": 0
+    },
+    {
+      "case": "timeout",
+      "stage": "BUDGET_FINISHED_UNKNOWN",
+      "check_calls": 1,
+      "timeout_ms": 1861,
+      "elapsed_seconds": 2.045130716986023,
+      "exact_model_assertions_checked": false,
+      "exit_code": 0
+    }
+  ],
+  "scope": "Actual fresh subprocesses on SAT/UNSAT/short-timeout controls prove single-check/timeout override/export paths; no new physical orbit or production check ran."
+}

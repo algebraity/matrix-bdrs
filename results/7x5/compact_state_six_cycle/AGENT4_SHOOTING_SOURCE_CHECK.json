@@ -1,0 +1,26 @@
+{
+  "recorded_utc": "2026-11-16T17:46:07.938734+00:00",
+  "status": "PASS full source/analytic/data/independent exact and directed replay",
+  "files": {
+    "code/7x5/compact_state_six_cycle/export_binding8192.py": "7f2969c8d2cae9251d20fb96c067c5eda06ef5ec7a8dc8a8efa343d56702371e",
+    "code/7x5/compact_state_six_cycle/independent_verify8192.py": "a277265b8914418f1bfd66ffec8c2d0519112266393b281b92923bb4e486d887",
+    "proofs/7x5/compact_state_six_cycle/PROOF.md": "130186665bac529bc9cd6f8b13fcedb2b6cf494aebf82b2edf7e5095007cb170",
+    "proofs/7x5/compact_state_six_cycle/MODEL_IDENTITY.md": "826c63ff249c987d6dcd879f6e7d200404d393662597309c77df37913f64a04e",
+    "proofs/7x5/compact_state_six_cycle/ROOT_IDENTITY.md": "ccf983af94234f9e1a1b702d74c0b9d761229e49fdc434cb941d7ddac7e357d7",
+    "results/7x5/compact_state_six_cycle/interval_certificate.json": "632280120e6c4fb5d2d1224155fe1c8ad1842b0de4554240d6f205458ee24246",
+    "results/7x5/compact_state_six_cycle/shooting_packet.json": "3521b4e883816bacd5fe025e06ea2db22815459d1187cb0910701072220a23bd",
+    "results/7x5/compact_state_six_cycle/AGENT4_DYADIC_CENTER_PACKET.json": "b4aed5d1a96f8806048352f688a8e559e0dfa906383f6d233603f9f6dd6c2aaa",
+    "results/7x5/compact_state_six_cycle/AGENT4_ROUNDING512_PACKET.json": "91022fba97be812c06245dafc640a6aafb1c9ef31c45cf68392fd3928f3a7422",
+    "results/7x5/compact_state_six_cycle/AGENT4_INDEPENDENT_8192_AUDIT.json": "5d7951739750fe4489dc1b8c5db92c5eb8867dd01c4229c6ebb97e53503a6a4b",
+    "results/7x5/compact_state_six_cycle/AGENT4_COMPACT_RAW_REPLAY.json": "7c55c942921f04de46dd4cd4f43f21e897c3eec947168c8113a6e9b80837dca1",
+    "results/7x5/compact_state_six_cycle/AGENT4_COMPACT_POSTERIOR_REPLAY.json": "872b5b0b69ef997ab685419e5a5b3bb906d3e98e7222d65c4a6de703ab012508",
+    "results/7x5/compact_state_six_cycle/AGENT4_FIXED_MATRIX_CHECK.json": "7d65519456bb07cbbb95d7354d6a68f466131da8d4d76b96a25386ab5ac07aa5"
+  },
+  "rounding_packet_producer": "Agent3; AGENT4 compatibility prefixes preserved",
+  "independent_audit_producer": "Agent4",
+  "old_sources_or_packets_mutated": false,
+  "solver_checks": 0,
+  "worker_launches": 0,
+  "compiler_calls": 0,
+  "scope": "Same632/3521 weighted compact model only; literal Lean binding separate"
+}

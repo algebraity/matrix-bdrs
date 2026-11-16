@@ -1,0 +1,13 @@
+{
+  "status": "PASS full analytic/specification/pure-emitter read",
+  "checked_utc": "2026-11-16T17:21:53.795370+00:00",
+  "files": {
+    "proofs/2x3/symmetric_antiperiodic_eight/PROOF.md": "8a5faa23e453d0f7b15bf05da331dd3b38268b76fbb19ddacdcb42fe14681bfc",
+    "proofs/2x3/symmetric_antiperiodic_eight/EMITTER_SPEC.md": "f6e1a9098621262d1ca491d8e006fb090771f497c0355185e555fddbdea3c1a9",
+    "code/2x3/symmetric_antiperiodic_eight/polynomials.py": "a8b4199be98734001b7cf84c1250215817e037b869e6800a02ec9ac34e006111"
+  },
+  "solver_checks": 0,
+  "worker_launches": 0,
+  "compiler_launches": 0,
+  "scope": "Conditional sufficient real physical family; weak endpoints/repeated phase values retained; no feasibility, solver, actual builder/input or global convergence claim."
+}

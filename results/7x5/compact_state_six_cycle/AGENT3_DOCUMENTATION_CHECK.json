@@ -1,0 +1,153 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T17:55:42.300554+00:00",
+  "manifest_sha256": "3fc86a077e27220659f110b1ef0d3a2ba6cfc288beb151e4b60bfa455fdf13b6",
+  "frozen_hash_checks": {
+    "code/7x5/compact_state_six_cycle/audit_lean_literals.py": true,
+    "code/7x5/compact_state_six_cycle/check_lean.sh": true,
+    "code/7x5/compact_state_six_cycle/export_binding8192.py": true,
+    "code/7x5/compact_state_six_cycle/generate_shooting_lean.py": true,
+    "code/general/lean/check.sh": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveCenterBounds.lean": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveCounterexample.lean": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveData.lean": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveIntegerChecks.lean": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFivePhysical.lean": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveProbabilities.lean": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveRoot.lean": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveRounding.lean": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveSelectorCheck.lean": true,
+    "lean/general/dynamics/Cycle.lean": true,
+    "lean/general/dynamics/Dynamics.lean": true,
+    "lean/general/finite_newton/FiniteNewtonBounds.lean": true,
+    "lean/general/finite_newton/FiniteNewtonRoot.lean": true,
+    "lean/general/periodic_state_multiple_shooting/PosteriorIntervalBounds.lean": true,
+    "lean/general/periodic_state_multiple_shooting/ShootingCenterApprox.lean": true,
+    "lean/general/periodic_state_multiple_shooting/ShootingDerivative.lean": true,
+    "lean/general/periodic_state_multiple_shooting/ShootingIntegerCenter.lean": true,
+    "lean/general/periodic_state_multiple_shooting/ShootingModel.lean": true,
+    "lean/general/periodic_state_multiple_shooting/ShootingRoot.lean": true,
+    "lean/general/periodic_state_multiple_shooting/ShootingScalarBounds.lean": true,
+    "lean/general/periodic_state_multiple_shooting/ShootingVariation.lean": true,
+    "lean/general/projective_cycle_realization/PositiveStateOrbit.lean": true,
+    "lean/general/projective_cycle_realization/PositiveStateRealization.lean": true,
+    "lean/general/projective_cycle_realization/ProjectiveLift.lean": true,
+    "lean/general/projective_cycle_realization/ProjectivePeriod.lean": true,
+    "lean/general/projective_reduction/ProjectiveReduction.lean": true,
+    "lean/mx6/rational_seed_parameter_certificate/AffinePosterior.lean": true,
+    "lean/mx6/rational_seed_parameter_certificate/ClosedBallRoot.lean": true,
+    "lean/mx6/rational_seed_parameter_certificate/ModelBounds.lean": true,
+    "lean/mx6/rational_seed_parameter_certificate/ModelDerivative.lean": true,
+    "lean/mx6/rational_seed_parameter_certificate/QuotientBounds.lean": true,
+    "proofs/7x5/compact_state_six_cycle/FORMAL_WEIGHTED_ROUTE.md": true,
+    "results/7x5/compact_state_six_cycle/AGENT4_DYADIC_CENTER_PACKET.json": true,
+    "results/7x5/compact_state_six_cycle/AGENT4_ROUNDING512_PACKET.json": true,
+    "results/7x5/compact_state_six_cycle/interval_certificate.json": true,
+    "results/7x5/compact_state_six_cycle/shooting_packet.json": true
+  },
+  "documentation_hashes": {
+    "proofs/7x5/compact_state_six_cycle/VERIFICATION.md": "3533fbe38f204da8056b014c17344a12ce0b39add1809dcb6e6c449f56c94a68",
+    "results/7x5/compact_state_six_cycle/LEAN_AUDIT.md": "4a8d6e900fddced7e80c7fbbf7d3d32e258fba8dc32c325a2ea6c05826b52311"
+  },
+  "links": [
+    {
+      "source": "proofs/7x5/compact_state_six_cycle/VERIFICATION.md",
+      "target": "../../../lean/7x5/compact_state_six_cycle/CompactSevenFiveCounterexample.lean",
+      "exists": true
+    },
+    {
+      "source": "proofs/7x5/compact_state_six_cycle/VERIFICATION.md",
+      "target": "FORMAL_WEIGHTED_ROUTE.md",
+      "exists": true
+    },
+    {
+      "source": "proofs/7x5/compact_state_six_cycle/VERIFICATION.md",
+      "target": "../../../code/7x5/compact_state_six_cycle/check_lean.sh",
+      "exists": true
+    },
+    {
+      "source": "proofs/7x5/compact_state_six_cycle/VERIFICATION.md",
+      "target": "../../../results/7x5/compact_state_six_cycle/LEAN_SOURCE_MANIFEST.json",
+      "exists": true
+    },
+    {
+      "source": "proofs/7x5/compact_state_six_cycle/VERIFICATION.md",
+      "target": "../../../results/7x5/compact_state_six_cycle/AGENT3_REBUILD.json",
+      "exists": true
+    },
+    {
+      "source": "proofs/7x5/compact_state_six_cycle/VERIFICATION.md",
+      "target": "../../../results/7x5/compact_state_six_cycle/ROOT_REBUILD.json",
+      "exists": true
+    },
+    {
+      "source": "proofs/7x5/compact_state_six_cycle/VERIFICATION.md",
+      "target": "ROOT_IDENTITY.md",
+      "exists": true
+    },
+    {
+      "source": "results/7x5/compact_state_six_cycle/LEAN_AUDIT.md",
+      "target": "../../../proofs/7x5/compact_state_six_cycle/VERIFICATION.md",
+      "exists": true
+    },
+    {
+      "source": "results/7x5/compact_state_six_cycle/LEAN_AUDIT.md",
+      "target": "../../../proofs/7x5/compact_state_six_cycle/PROOF.md",
+      "exists": true
+    },
+    {
+      "source": "results/7x5/compact_state_six_cycle/LEAN_AUDIT.md",
+      "target": "../../../proofs/7x5/compact_state_six_cycle/MODEL_IDENTITY.md",
+      "exists": true
+    },
+    {
+      "source": "results/7x5/compact_state_six_cycle/LEAN_AUDIT.md",
+      "target": "../../../proofs/7x5/compact_state_six_cycle/ROOT_IDENTITY.md",
+      "exists": true
+    },
+    {
+      "source": "results/7x5/compact_state_six_cycle/LEAN_AUDIT.md",
+      "target": "LEAN_SOURCE_MANIFEST.json",
+      "exists": true
+    },
+    {
+      "source": "results/7x5/compact_state_six_cycle/LEAN_AUDIT.md",
+      "target": "AGENT4_INDEPENDENT_8192_AUDIT.json",
+      "exists": true
+    },
+    {
+      "source": "results/7x5/compact_state_six_cycle/LEAN_AUDIT.md",
+      "target": "AGENT3_LEAN_LITERAL_CHECK.json",
+      "exists": true
+    },
+    {
+      "source": "results/7x5/compact_state_six_cycle/LEAN_AUDIT.md",
+      "target": "AGENT4_LEAN_AUDIT.md",
+      "exists": true
+    },
+    {
+      "source": "results/7x5/compact_state_six_cycle/LEAN_AUDIT.md",
+      "target": "AGENT4_LEAN_LITERAL_AUDIT.json",
+      "exists": true
+    },
+    {
+      "source": "results/7x5/compact_state_six_cycle/LEAN_AUDIT.md",
+      "target": "AGENT2_LEAN_AUDIT.md",
+      "exists": true
+    },
+    {
+      "source": "results/7x5/compact_state_six_cycle/LEAN_AUDIT.md",
+      "target": "AGENT3_REBUILD.json",
+      "exists": true
+    },
+    {
+      "source": "results/7x5/compact_state_six_cycle/LEAN_AUDIT.md",
+      "target": "ROOT_REBUILD.json",
+      "exists": true
+    }
+  ],
+  "own_rebuild_status": "PASS",
+  "final_top_exact_standard_three_axioms": true,
+  "root_rebuild_status": "PASS",
+  "own_compiler_jobs_remaining": 0
+}

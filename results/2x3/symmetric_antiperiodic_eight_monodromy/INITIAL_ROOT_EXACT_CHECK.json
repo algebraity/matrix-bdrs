@@ -1,0 +1,18 @@
+{
+  "status": "PASS exact raw finite-column calibration",
+  "started_utc": "2026-11-16T18:02:24.614923+00:00",
+  "stopped_utc": "2026-11-16T18:02:24.861027+00:00",
+  "arithmetic": "unbounded exact Fraction",
+  "physical_log_jacobians": 180,
+  "reciprocity_derivative_checks": 180,
+  "four_step_temporal_products": 45,
+  "cleared_determinant_checks": 90,
+  "files": {
+    "/hdd/math/matrix-bdrs/code/2x3/symmetric_antiperiodic_eight_monodromy/polynomials.py": "da18fee01e36a1aacba9d4e846b31365fc665bcb548cd0baefe086b022da92ca",
+    "/hdd/math/matrix-bdrs/code/2x3/symmetric_antiperiodic_eight_monodromy/check.py": "198eb28c6cffb7e5b62009733b15fabdbefc6825c45931ff214da3a07a3885cc",
+    "proofs/2x3/symmetric_antiperiodic_eight_monodromy/PROOF.md": "093d044880c962bba6d3b38b436763cbc0415b582380921a5835815c91637c89"
+  },
+  "solver_calls": 0,
+  "phase_feasibility_asserted": false,
+  "scope": "Finite implementation calibration only; universal algebra in proof. No periodic orbit, index theorem formalization or production cut asserted."
+}

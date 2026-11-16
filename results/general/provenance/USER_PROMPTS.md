@@ -46,3 +46,33 @@ Archive time: 2026-11-16T13:21:17.107322+00:00. Original receipt time: unavailab
 Observed and archived UTC: 2026-11-16T13:36:34.707189+00:00.
 
 > Also, one more thing I forgot to mention: is there a clear reason why mx2 can't be extended to 2xn for all n? If you think it could work by a similar argument, try to extend it and thus prove convergence for all matrices with either rows or columns <= 2.
+
+## Prompt observed 2026-11-16T16:22:37.999968+00:00
+
+Verbatim human prompt; observation/archive time recorded during active work.
+
+> What is the current status of the program?
+
+## Prompt observed 2026-11-16T17:25:28.900285+00:00
+
+Verbatim human prompt; observation/archive time recorded during active work.
+
+> What has been accomplished in the last 1-2 hours?
+
+## Prompt observed 2026-11-16T17:28:05.850234+00:00
+
+Verbatim human prompt.
+
+> Read Claude's new ideas at results/general/provenance/CLAUDE_NEW_IDEAS_20261116.md and start working on the new 7x5 counterexample candidate and implementing the ideas for proving convergence for all positive matrices of shape 2xn.
+
+## Prompt observed 2026-11-16T17:37:31.801996+00:00
+
+Verbatim human prompt.
+
+> Once the 7x5 counterexample is certified, add it to the README in the same style and format as the previous counterexamples there and update the graphic. Once you finish the 2xn proof using the ideas Claude provided if they work out, update the README with that as well. Do not change the README otherwise but for these two things yet.
+
+## Prompt observed 2026-11-16T18:18:45.476372+00:00
+
+Verbatim human prompt.
+
+> News: Claude has found down to 5x4 counterexamples. I want you to focus on proving 2xn and 3x3 or 3xn, mx3 from now on ot finding counterexamples there. Claude focuses on finding smaller counterexanples, your team focuses on proving convergence for small sizes.

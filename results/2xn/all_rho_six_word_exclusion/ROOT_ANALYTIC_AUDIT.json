@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T15:23:19.368773+00:00",
+  "proof_read_in_full_sections": 5,
+  "point_appendix_read_in_full": true,
+  "source_hashes": {
+    "proofs/2xn/all_rho_six_word_exclusion/PROOF.md": "86dcf6803b1651e375b2f3eb4a0f55ed6e561e08eea96e469101b36dcb2ac202",
+    "proofs/2xn/all_rho_six_word_exclusion/SIMPLER_POINT_CERTIFICATES.md": "478cfa74db6d1565e4cd3871ca04d36c89e4ca2bbcc7e71234fa788dfa9a34e9",
+    "code/2xn/all_rho_six_word_exclusion/check.py": "c88edbef439e4f77d5350f1fab1c6754e1a7b42a1f760ad70a1a882f782fa3aa",
+    "code/2xn/all_rho_six_word_exclusion/check_direct.py": "99162b0ef6b87ac0213441c84d28661523d5fda03e75f922ca8e80e0aad52868"
+  },
+  "reviewed_items": [
+    "Positive minimal numerator/affine rho formula",
+    "Strict semialgebraic coefficient condition and openness at middle coefficient0",
+    "Actual row exchange, normalized mirror involution and positive physical columnratio scaling",
+    "All mirror denominators cleared by positive b^2*c*e",
+    "All four strict endpointtests and exactdiscriminants at both rational words",
+    "Separate direct phase1-phase4 polynomial identities at allrho",
+    "Open region concerns scalarwords, no actualmatrix-openness inference"
+  ],
+  "replays": [
+    "ROOT_REGION_REPLAY.json",
+    "ROOT_DIRECT_REPLAY.json"
+  ],
+  "scope": "Complete analytic allrho six-word exclusion regions and separate directliteralcertificates. Specialized Lean binding pending; notglobal2rowconvergence, no completeperiod6exclusion or actualbadmatrix."
+}

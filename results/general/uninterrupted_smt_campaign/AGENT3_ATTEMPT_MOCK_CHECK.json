@@ -1,0 +1,65 @@
+{
+  "status": "PASS static and mock-only attempt controls",
+  "started_utc": "2026-11-16T16:26:57.641561+00:00",
+  "stopped_utc": "2026-11-16T16:26:57.666055+00:00",
+  "runner_sha256": "11c6824e0ab8d4e752a4698a0d064f782b8fbd378d8cc36d89576b34c2d74ddf",
+  "source_hashes": {
+    "/hdd/math/matrix-bdrs/code/general/uninterrupted_smt_campaign.py": "11c6824e0ab8d4e752a4698a0d064f782b8fbd378d8cc36d89576b34c2d74ddf",
+    "/hdd/math/matrix-bdrs/code/general/solver_backend_compare.py": "1bfe174113fa389f4822197ed22f1a667110f0d450a87d59f4e795c229077d0d",
+    "/hdd/math/matrix-bdrs/code/general/solver_backend_compare_cnf.py": "8988b584c388b97e2ab5efc7c53042341458054a27328be43d0b2ce344d6b881"
+  },
+  "static_check_locations": [
+    [
+      "attempt",
+      124
+    ]
+  ],
+  "controls": [
+    {
+      "backend": "native_nlsat",
+      "fake_answer": "unknown",
+      "fake_checks": 1,
+      "stage": "BUDGET_FINISHED_UNKNOWN",
+      "remaining_timeout_overrode_factory": true
+    },
+    {
+      "backend": "native_nlsat_cnf",
+      "fake_answer": "unknown",
+      "fake_checks": 1,
+      "stage": "UNKNOWN",
+      "remaining_timeout_overrode_factory": true
+    },
+    {
+      "backend": "smt_no_elimination",
+      "fake_answer": "unknown",
+      "fake_checks": 1,
+      "stage": "UNKNOWN",
+      "remaining_timeout_overrode_factory": true
+    },
+    {
+      "backend": "default_smt",
+      "fake_answer": "sat",
+      "fake_checks": 1,
+      "stage": "SAT_CANDIDATE_UNVERIFIED",
+      "remaining_timeout_overrode_factory": true
+    },
+    {
+      "backend": "native_nlsat_cnf",
+      "fake_answer": "unsat",
+      "fake_checks": 1,
+      "stage": "UNSAT_UNVERIFIED",
+      "remaining_timeout_overrode_factory": true
+    },
+    {
+      "backend": "default_smt",
+      "fake_answer": "unknown",
+      "fake_checks": 0,
+      "stage": "BUDGET_FINISHED_UNKNOWN",
+      "remaining_timeout_overrode_factory": false
+    }
+  ],
+  "real_solver_checks": 0,
+  "worker_subprocesses_launched": 0,
+  "live_handles_touched": 0,
+  "scope": "One-check/remaining-timeout/forwarded-assertion/model-status attempt logic only. No supervisor signal or live-worker test; full procedural review and final immutable manifest gate separate."
+}

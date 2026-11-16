@@ -1,0 +1,27 @@
+{
+  "status": "PASS_COMPLETE",
+  "started_utc": "2026-11-16T15:22:09.262046+00:00",
+  "updated_utc": "2026-11-16T15:36:21.660851+00:00",
+  "certificates_independently_verified": 2000,
+  "non_sat_queries_not_promoted": 0,
+  "completed_trace_prefix_bytes": 60497646,
+  "completed_trace_prefix_sha256": "86deffc7143d6958304358d4100634f5d34fae307cff70c80fdbd35966180074",
+  "last_certificate": {
+    "trial": 1999,
+    "stopped": "2026-11-16T15:36:21.360950+00:00"
+  },
+  "producer_stage": "finite_search_finished",
+  "producer_completed_queries": 2000,
+  "arithmetic": "Exact unbounded Fraction convolution, no Sympy/Z3 or producer helper imports",
+  "scope": "Every complete SAT separator in consumed prefix independently reconstructed and all13 polynomial coefficients matched/nonnegative/nonzero. Excludes only sampled fixedword/rho choices for every positivefinitecolumn mixture. No universal2row result, literalLeaninstantiation or BDRS SAT.",
+  "checker_sha256": "8ba5c31058ce4976c5565e7ae2dab8852e4190b50979f8f7761df5814bd06148",
+  "recorded_utc": "2026-11-16T15:40:32.410282+00:00",
+  "producer_stopped_utc": "2026-11-16T15:36:21.372748+00:00",
+  "producer_session_exit_code": 0,
+  "auditor_session_exit_code": 0,
+  "all2000_distinct_parameter_sets": true,
+  "overlap_with_prior200_p6": 0,
+  "archived_driver": "code/2xn/coefficient_cycle_exclusions/admissible_sweep_20261116.py",
+  "archived_auditor": "code/2xn/coefficient_cycle_exclusions/verify_admissible_20261116.py",
+  "archived_sources_byte_identical": true
+}

@@ -1,0 +1,86 @@
+{
+  "recorded_utc": "2026-11-16T17:22:35.351970+00:00",
+  "manifest": "/hdd/math/matrix-bdrs/.work/symmetric-eight-p8-20261116-1722/manifest.json",
+  "manifest_sha256": "b036cb8a1493fd9666255ed80d475b9242b7b5cf4b697deef8b31977aee1c6fa",
+  "files": {
+    "/hdd/math/matrix-bdrs/code/general/uninterrupted_smt_campaign.py": "30dc003f17c1f85b51e51c1d3ae69724c83e09bbdc79a3b6a201441fe86c8249",
+    "/hdd/math/matrix-bdrs/code/general/solver_backend_compare.py": "1bfe174113fa389f4822197ed22f1a667110f0d450a87d59f4e795c229077d0d",
+    "/hdd/math/matrix-bdrs/code/general/solver_backend_compare_cnf.py": "8988b584c388b97e2ab5efc7c53042341458054a27328be43d0b2ce344d6b881",
+    "/hdd/math/matrix-bdrs/code/3x3/periodic_smt_campaign/query.py": "6d4128e2d2e1406d1ad82fb1a74180983a9b01509fffb7e42cf2df11bfa34019",
+    "/hdd/math/matrix-bdrs/proofs/2x3/symmetric_antiperiodic_eight/PROOF.md": "8a5faa23e453d0f7b15bf05da331dd3b38268b76fbb19ddacdcb42fe14681bfc",
+    "/hdd/math/matrix-bdrs/proofs/2x3/symmetric_antiperiodic_eight/EMITTER_SPEC.md": "f6e1a9098621262d1ca491d8e006fb090771f497c0355185e555fddbdea3c1a9",
+    "/hdd/math/matrix-bdrs/code/2x3/symmetric_antiperiodic_eight/polynomials.py": "a8b4199be98734001b7cf84c1250215817e037b869e6800a02ec9ac34e006111",
+    "/hdd/math/matrix-bdrs/code/2x3/symmetric_antiperiodic_eight/build.py": "8f57b2890993b4a2cb8f79f4b1a21bf68d51803c835ef7222b1e642d137d0edb",
+    "/hdd/math/matrix-bdrs/code/2x3/symmetric_antiperiodic_eight/check.py": "a83c092bfead3051cc478b59bbccac349d390bfab79976b4141c9bbfd80d0fc2",
+    "/hdd/math/matrix-bdrs/.work/symmetric-eight-p8-20261116-1722/input.smt2": "89d63ab334fd97e11b9d5d4f341a2513ed5a88a628d8b1fdfe9937941237cdc8"
+  },
+  "query_metadata": {
+    "recorded_utc": "2026-11-16T17:21:49.717306+00:00",
+    "matrix_shape": "2x3",
+    "period": 8,
+    "encoding": "compressed_T_eta_eliminated",
+    "variables": [
+      "T",
+      "d",
+      "a",
+      "q",
+      "p"
+    ],
+    "assertions": 13,
+    "assertion_degree_upper_bounds": [
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      1,
+      2,
+      7,
+      13,
+      13,
+      13
+    ],
+    "max_degree_upper_bound": 13,
+    "seed": 17,
+    "input": "/hdd/math/matrix-bdrs/.work/symmetric-eight-p8-20261116-1722/input.smt2",
+    "input_sha256": "89d63ab334fd97e11b9d5d4f341a2513ed5a88a628d8b1fdfe9937941237cdc8",
+    "strict_domains": [
+      "d>1",
+      "a<1",
+      "T>2",
+      "T*d>d*d+1",
+      "p0>0"
+    ],
+    "weak_domains": [
+      "d*a>=1",
+      "d*q>=1",
+      "q<=d",
+      "d*p>=1",
+      "p<=d"
+    ],
+    "equations": [
+      "g1*p0-g0*p1=0",
+      "g2*p0-g0*p2=0",
+      "g3*p0-g0*p3=0"
+    ],
+    "eta_reconstruction": "-g0/p0",
+    "M_reconstruction": "Unique M>1 solving M*M-T*M+1=0",
+    "physical_ratios": "(1/M,1,M)",
+    "column_masses": "(eta,1,eta)/(1+2eta)",
+    "row_masses": "(1/2,1/2)",
+    "temporal_word": "(1/d,a,q,p,d,1/a,1/q,1/p)",
+    "first_original_output": "B(q)",
+    "source_hashes": {
+      "proofs/2x3/symmetric_antiperiodic_eight/PROOF.md": "8a5faa23e453d0f7b15bf05da331dd3b38268b76fbb19ddacdcb42fe14681bfc",
+      "proofs/2x3/symmetric_antiperiodic_eight/EMITTER_SPEC.md": "f6e1a9098621262d1ca491d8e006fb090771f497c0355185e555fddbdea3c1a9",
+      "code/2x3/symmetric_antiperiodic_eight/polynomials.py": "a8b4199be98734001b7cf84c1250215817e037b869e6800a02ec9ac34e006111",
+      "code/2x3/symmetric_antiperiodic_eight/build.py": "8f57b2890993b4a2cb8f79f4b1a21bf68d51803c835ef7222b1e642d137d0edb"
+    },
+    "solver_checks": 0,
+    "scope": "Sufficient balanced reciprocal-symmetric2x3 anti-period8 physical-witness family only. SAT requires independent exact/interval actual-phase and original-start certification. UNSAT remains unverified without checked proof and does not classify general2row/3x3 or aperiodic behavior."
+  },
+  "runtime": "/hdd/math/matrix-bdrs/.work/symmetric-eight-smt-20261116-1723",
+  "stage": "PRELAUNCH_AUDIT_PENDING_ZERO_SOLVER_CHECKS"
+}

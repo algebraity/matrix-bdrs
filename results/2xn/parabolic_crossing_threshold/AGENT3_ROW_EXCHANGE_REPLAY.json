@@ -1,0 +1,16 @@
+{
+  "status": "PASS exact row-exchange bridge",
+  "started_utc": "2026-11-16T17:28:12.402230+00:00",
+  "stopped_utc": "2026-11-16T17:28:12.456065+00:00",
+  "universal_identities": 1,
+  "raw_physical_reciprocal_controls": 45,
+  "threshold_sum_controls": 15,
+  "fixed_point_controls": 3,
+  "solver_checks": 0,
+  "worker_launches": 0,
+  "source_hashes": {
+    "proofs/2xn/parabolic_crossing_threshold/ROW_EXCHANGE.md": "c7f0d97ba65782541465b5dc6ccdd8af0d53132fba114bc9d2bb3cc43cfd35ce",
+    "code/2xn/parabolic_crossing_threshold/check_row_exchange.py": "2dcc0e4606af86574862ee4c864c7d69714726ea73d389054dc7b841e316e34c"
+  },
+  "scope": "Normalization invariance for the existing threshold proof, not a new cycle or global convergence theorem"
+}

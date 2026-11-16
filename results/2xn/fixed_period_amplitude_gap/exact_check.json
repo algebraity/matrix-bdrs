@@ -1,0 +1,26 @@
+{
+  "status": "PASS exact fixed-period amplitude controls",
+  "started_utc": "2026-11-16T16:43:46.849033+00:00",
+  "stopped_utc": "2026-11-16T16:43:47.436886+00:00",
+  "arithmetic": "Unbounded exact Fraction/Laurent-polynomial algebra; no floating point",
+  "universal_polynomial_identities": 3,
+  "identity_coefficient_terms": 12,
+  "finite_cyclic_reductions": 63,
+  "rational_symbol_controls": 264,
+  "direct_zero_mean_cyclic_norm_controls": 2016,
+  "rational_period_constant_controls": 999,
+  "periods": "All integer p>=2 in the analytic theorem; finite controls p2..64 and constants p2..1000",
+  "squared_log_amplitude_lower": "32768/(81*p^7)",
+  "strict_state_ratio_lower": "1+20/p^4",
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "source_hashes": {
+    "proofs/2xn/fixed_period_amplitude_gap/PROOF.md": "950c83c1c5c1fe4236c80ba3c2aacceb750b823261d4bd0c11170567079e2faf",
+    "code/2xn/fixed_period_amplitude_gap/check.py": "ea8110267cbf0b7f96ff23a25ba762f471e3c092ae836b346445fd6a9c3d8ac3",
+    "proofs/2xn/six_cycle_amplitude_gap/PROOF.md": "a091f4742d0cbd6c381db750115626ece3fd84b723226a908303545d1a4b4d0b",
+    "proofs/2xn/bernoulli_momentum/PROOF.md": "b03c695f4576e0f6d49fd28c8fedcabeacb282eec5cc12faecb62cf9c6796716",
+    "proofs/2xn/bernoulli_entropy_control/PROOF.md": "25f202ecfab34b61d469abb6df937e0db0e5103d60709672b4ee00b2e83a4ddd"
+  },
+  "scope": "Finite controls support the full universal analytic Taylor/Fourier proof. No physical periodic witness, all-period exclusion, global convergence or specialized Lean binding."
+}

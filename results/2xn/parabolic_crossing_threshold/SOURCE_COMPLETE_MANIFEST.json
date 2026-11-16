@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-11-16T17:27:39.163027+00:00",
+  "status": "complete analytic/calibration closure including explicit row-exchange bridge; independent gates requested",
+  "initial_manifest_sha256": "715a183ed67cfee94a3700a46d9fc8191343265c0b70dafd600d8f3fc6534131",
+  "files": {
+    "proofs/2xn/parabolic_crossing_threshold/PROOF.md": "9621bb34486545797273574cb887df8a2f10486ca63e75e623c8a3388f5661ab",
+    "code/2xn/parabolic_crossing_threshold/check.py": "2e1bf2a1f85c58219ff2d75ecfd77f7373f70a03222a3a8befe4d4cb05546f8d",
+    "results/2xn/parabolic_crossing_threshold/exact_check.json": "aa238845e784a96e6379f46d7360e9479c3f8ce6ec88da7ae858532e4cbc1596",
+    "results/2xn/parabolic_crossing_threshold/REPORT.md": "0c02de11e0e2b2c91538fa13b39ab44e9e2dc258b656212ccaf89205ccfb8bdc",
+    "results/2xn/parabolic_crossing_threshold/SOURCE_MANIFEST.json": "715a183ed67cfee94a3700a46d9fc8191343265c0b70dafd600d8f3fc6534131",
+    "proofs/2xn/parabolic_crossing_threshold/ROW_EXCHANGE.md": "c7f0d97ba65782541465b5dc6ccdd8af0d53132fba114bc9d2bb3cc43cfd35ce",
+    "code/2xn/parabolic_crossing_threshold/check_row_exchange.py": "2dcc0e4606af86574862ee4c864c7d69714726ea73d389054dc7b841e316e34c",
+    "results/2xn/parabolic_crossing_threshold/row_exchange_check.json": "ef797211c15523b1ad6bd3deaaa160ed8aab359ba1af8fca36e95a7ff03b810a"
+  },
+  "original_four_file_packet_unchanged": true,
+  "solver_checks": 0,
+  "worker_launches": 0,
+  "scope": "Conditional physical no-six class at arbitrary rho; no global convergence or production query change"
+}

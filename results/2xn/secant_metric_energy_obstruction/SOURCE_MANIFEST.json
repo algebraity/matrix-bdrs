@@ -1,0 +1,19 @@
+{
+  "recorded_utc": "2026-11-16T15:07:04.692028+00:00",
+  "status": "Complete analytic proof with exact finite premise/original-step certificate; independent audits separate",
+  "scope": "General unequal-state corrected secant-metric energy gains >1/8 on a valid positive original2x2 step; no BDRS periodic orbit/nonconvergence/global2xn theorem. No compiler or solver run.",
+  "started_utc": "2026-11-16T15:06:34.067622+00:00",
+  "stopped_utc": "2026-11-16T15:06:34.068223+00:00",
+  "files": {
+    "proofs/2xn/secant_metric_energy_obstruction/PROOF.md": "b6f367143867d1c334c474332aef7f756d1eb7ede9e4e4c85d061d836bc4631b",
+    "proofs/2xn/secant_metric_diagonal_dissipation/PROOF.md": "57340d802ff0d9d44901da74d987134070a2fef5c779a49fd9dce8e0c7255dfc",
+    "proofs/2xn/bernoulli_momentum/PROOF.md": "b03c695f4576e0f6d49fd28c8fedcabeacb282eec5cc12faecb62cf9c6796716",
+    "code/2xn/secant_metric_energy_obstruction/check.py": "d452e545fdf397c3115b6cb0952671a576334eddbaba5d90ef6977baecbe90f6",
+    "results/2xn/secant_metric_energy_obstruction/certificate.json": "6b66c961c528075956dc84df47dcc4ef55b416b2d5243325aec991ee0c0837b8"
+  },
+  "new_proof": "proofs/2xn/secant_metric_energy_obstruction/PROOF.md",
+  "checker": "code/2xn/secant_metric_energy_obstruction/check.py",
+  "certificate": "results/2xn/secant_metric_energy_obstruction/certificate.json",
+  "old_from_rest_proof_unchanged": true,
+  "lean_binding": "pending; not prioritized for a failed energy candidate"
+}

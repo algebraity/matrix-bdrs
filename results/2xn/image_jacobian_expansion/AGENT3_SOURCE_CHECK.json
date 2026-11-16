@@ -1,0 +1,20 @@
+{
+  "status": "PASS all frozen source hashes",
+  "checked_utc": "2026-11-16T16:47:03.212949+00:00",
+  "manifest_sha256": "3d7306694388911c449764d0a0703c835df44eb7bb9ee6b1abd5aa9acf5dede9",
+  "files": {
+    "proofs/2xn/image_jacobian_expansion/PROOF.md": {
+      "expected": "bfc2b7b3b69d18a5c8a98e9f1a1e63509cf48ff917aadd55411188289a55c932",
+      "actual": "bfc2b7b3b69d18a5c8a98e9f1a1e63509cf48ff917aadd55411188289a55c932"
+    },
+    "code/2xn/image_jacobian_expansion/check.py": {
+      "expected": "738658fec321377f4759543b689440863d74e3c383358b1e0ce78825b8922ea8",
+      "actual": "738658fec321377f4759543b689440863d74e3c383358b1e0ce78825b8922ea8"
+    },
+    "results/2xn/image_jacobian_expansion/exact_check.json": {
+      "expected": "42c2893a5281e71a535e5e0852d67a80565ae9bb858bfb2f1738dda4d36fb650",
+      "actual": "42c2893a5281e71a535e5e0852d67a80565ae9bb858bfb2f1738dda4d36fb650"
+    }
+  },
+  "solver": null
+}

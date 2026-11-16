@@ -1,0 +1,28 @@
+{
+  "status": "PASS exact finite half-line Gram calibration",
+  "started_utc": "2026-11-16T16:17:21.652300+00:00",
+  "stopped_utc": "2026-11-16T16:17:21.686110+00:00",
+  "arithmetic": "Unbounded exact Fraction polynomial convolution, Leibniz determinants and rational normalization",
+  "fixtures": 28,
+  "norm_products": 20,
+  "original_principal_minors": 392,
+  "nonzero_normalized_fixtures": 27,
+  "two_positive_root_control_coefficients": [
+    "4",
+    "-8",
+    "1",
+    "7",
+    "-5",
+    "1"
+  ],
+  "leading_minors_only_failure_checked": true,
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "source_hashes": {
+    "proofs/2xn/halfline_sos_phase_separator/PROOF.md": "5a556491ee753806bc6e3f1736cdcd6569303f41a501279338dfdcdced9ac363",
+    "proofs/2xn/weak_phase_separator/PROOF.md": "a5c09aa8155ce420b5e2e15bc2452465887145252fc63aaec04d9a0ec17bbea9",
+    "code/2xn/halfline_sos_phase_separator/check.py": "6de9d96af316fe453cc81f6b52b00ab768885062d8257566a27f49bb36104410"
+  },
+  "scope": "Finite identities supporting the universal real half-line positivity proof and conditional chosen-phase separator model. No actual response separator, word exclusion, query mutation or global convergence theorem."
+}

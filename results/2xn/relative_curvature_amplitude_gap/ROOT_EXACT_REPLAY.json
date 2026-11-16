@@ -1,0 +1,28 @@
+{
+  "status": "PASS exact relative-curvature amplitude controls",
+  "started_utc": "2026-11-16T16:52:02.322932+00:00",
+  "stopped_utc": "2026-11-16T16:52:04.324048+00:00",
+  "arithmetic": "Unbounded Fraction and sparse coefficient dictionaries only",
+  "universal_polynomial_identities": 11,
+  "rational_velocity_controls": 200,
+  "physical_relative_elasticity_controls": 24,
+  "exact_operator_SOS_norm_controls": 1316,
+  "cyclic_range_controls": 188,
+  "mean_projection_controls": 188,
+  "two_arc_constant_controls": 19900,
+  "rational_period_constant_controls": 999,
+  "implicit_log_amplitude_lower": "D^2*exp(3D)>=256/(81*p^2)",
+  "squared_log_amplitude_lower": "32/(81*p^2)",
+  "strict_state_ratio_lower": "1+5/(8*p)",
+  "source_hashes": {
+    "proofs/2xn/relative_curvature_amplitude_gap/PROOF.md": "015f30bd3186cb6ccc75a86c67edc97c2298012b5a68575ac6d3e115a6520392",
+    "code/2xn/relative_curvature_amplitude_gap/check.py": "19f73d8891c13b1cbeea08ef262289488e920a367680c38b91412c5311a81603",
+    "proofs/2xn/bernoulli_momentum/PROOF.md": "b03c695f4576e0f6d49fd28c8fedcabeacb282eec5cc12faecb62cf9c6796716",
+    "proofs/2xn/bernoulli_entropy_control/PROOF.md": "25f202ecfab34b61d469abb6df937e0db0e5103d60709672b4ee00b2e83a4ddd",
+    "proofs/2xn/six_cycle_amplitude_gap/PROOF.md": "a091f4742d0cbd6c381db750115626ece3fd84b723226a908303545d1a4b4d0b"
+  },
+  "solver_checks": 0,
+  "worker_launches": 0,
+  "compiler_launches": 0,
+  "scope": "Finite exact controls support the all-real physical relative-curvature and cyclic operator proof. No global convergence, physical periodic witness, all-period exclusion or production-query change."
+}

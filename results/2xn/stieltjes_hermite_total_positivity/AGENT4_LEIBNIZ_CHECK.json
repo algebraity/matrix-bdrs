@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T15:25:21.190280+00:00",
+  "manifest_sha256": "153c5ecc36d876b312eaffeae8e590fc60a8621c646e699c7a37d494adb8e404",
+  "all_file_hashes": {
+    "proofs/2xn/stieltjes_hermite_total_positivity/PROOF.md": true,
+    "code/2xn/stieltjes_hermite_total_positivity/check.py": true,
+    "results/2xn/stieltjes_hermite_total_positivity/exact_check.json": true,
+    "results/mxn/two_column_directions/lean_source_fingerprints.json": true,
+    "proofs/2xn/row_ratio_reduction/PROOF.md": true,
+    "proofs/mxn/two_column_directions/PROOF.md": true
+  },
+  "independent_arithmetic": "Exact Leibniz determinant permutation expansion; no Gaussian pivoting/checker imports",
+  "independent_cross_minor_cases": 32,
+  "full_proof_and_checker_read": true,
+  "scope": "Universal shared-measure necessary Hermite/total-positivity identities; no converse/global convergence/periodic exclusion/query claim."
+}

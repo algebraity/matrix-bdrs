@@ -1,0 +1,12 @@
+{
+  "agent": "Agent2",
+  "status": "PASS full rational-core certificate companion; no solver/compiler/numerical test",
+  "started_utc": "2026-11-16T15:38:50.104896+00:00",
+  "stopped_utc": "2026-11-16T15:38:50.104915+00:00",
+  "files": {
+    "proofs/2xn/strict_hermite_periodic_search/RATIONAL_WITNESS.md": "9b4983a4a3dae541a5205de8f792439a12f184313d1509f8b799e6b126d8b525",
+    "proofs/2xn/strict_hermite_periodic_search/PROOF.md": "09ba1fab5e26e70e7e679797d96c06f1caeb007f00c9f2964e2e7fadbfdcd888",
+    "code/2xn/strict_hermite_periodic_search/build.py": "b27684cb9937946b155e0ea588b14f0531bc3af53fe8a6746711bf05161e843d"
+  },
+  "scope": "Conditional real strict ordered feasibility implies a nearby rational word/rho/q/d core satisfying exact phase equations and SPD. No feasible point, uniform tolerance or rational physical-kernel claim."
+}

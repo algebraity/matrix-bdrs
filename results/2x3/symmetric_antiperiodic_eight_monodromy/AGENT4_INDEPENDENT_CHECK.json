@@ -1,0 +1,20 @@
+{
+  "status": "PASS independent universal symbolic and actual-composition jet audit",
+  "started_utc": "2026-11-16T18:04:11.497629+00:00",
+  "stopped_utc": "2026-11-16T18:04:14.776397+00:00",
+  "universal_identities": 10,
+  "actual_four_step_raw_jet_products": 9,
+  "raw_original_physical_quotient_jet_steps": 36,
+  "correct_raw_unnormalized_positive_clearing_factor": "f*R*(U+V)^2*P^2/V^2",
+  "physical_parameters_held_fixed_during_differentiation": true,
+  "source_hashes": {
+    "proofs/2x3/symmetric_antiperiodic_eight_monodromy/PROOF.md": "4e9241fe159b2fce8db671c7294371e16c19cf47aa642ebc5cc47ef9ca3d6fbd",
+    "code/2x3/symmetric_antiperiodic_eight_monodromy/polynomials.py": "da18fee01e36a1aacba9d4e846b31365fc665bcb548cd0baefe086b022da92ca",
+    "code/2x3/symmetric_antiperiodic_eight_monodromy/independent_audit.py": "a5e92596f465db2e6e5b6fc221a7a9f1905a98b7dff5e00fe265010e01fa4e2e"
+  },
+  "solver_checks": 0,
+  "worker_launches": 0,
+  "phase_feasibility_asserted": false,
+  "topology_formalized": false,
+  "scope": "Exact derivatives/products/positive clearing only; no actual anti-eight tuple or authorized index cut"
+}

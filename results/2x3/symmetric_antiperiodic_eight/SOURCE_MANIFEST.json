@@ -1,0 +1,34 @@
+{
+  "created_utc": "2026-11-16T17:20:18.655575+00:00",
+  "status": "frozen before-use physical-family derivation; independent reviews pending",
+  "shape": "2x3",
+  "prescribed_scalar_period": 8,
+  "variables": [
+    "T",
+    "d",
+    "a",
+    "q",
+    "p"
+  ],
+  "solver_called": false,
+  "finite_calibration_performed": false,
+  "feasibility_asserted": false,
+  "syntax_parse_only": true,
+  "files": [
+    {
+      "path": "proofs/2x3/symmetric_antiperiodic_eight/PROOF.md",
+      "sha256": "8a5faa23e453d0f7b15bf05da331dd3b38268b76fbb19ddacdcb42fe14681bfc",
+      "bytes": 11080
+    },
+    {
+      "path": "proofs/2x3/symmetric_antiperiodic_eight/EMITTER_SPEC.md",
+      "sha256": "f6e1a9098621262d1ca491d8e006fb090771f497c0355185e555fddbdea3c1a9",
+      "bytes": 2224
+    },
+    {
+      "path": "code/2x3/symmetric_antiperiodic_eight/polynomials.py",
+      "sha256": "a8b4199be98734001b7cf84c1250215817e037b869e6800a02ec9ac34e006111",
+      "bytes": 1344
+    }
+  ]
+}

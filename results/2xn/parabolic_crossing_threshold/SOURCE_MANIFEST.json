@@ -1,0 +1,13 @@
+{
+  "created_utc": "2026-11-16T17:26:37.543947+00:00",
+  "status": "complete before-use analytic proof and author exact calibration; independent gates requested",
+  "files": {
+    "proofs/2xn/parabolic_crossing_threshold/PROOF.md": "9621bb34486545797273574cb887df8a2f10486ca63e75e623c8a3388f5661ab",
+    "code/2xn/parabolic_crossing_threshold/check.py": "2e1bf2a1f85c58219ff2d75ecfd77f7373f70a03222a3a8befe4d4cb05546f8d",
+    "results/2xn/parabolic_crossing_threshold/exact_check.json": "aa238845e784a96e6379f46d7360e9479c3f8ce6ec88da7ae858532e4cbc1596",
+    "results/2xn/parabolic_crossing_threshold/REPORT.md": "0c02de11e0e2b2c91538fa13b39ab44e9e2dc258b656212ccaf89205ccfb8bdc"
+  },
+  "solver_checks": 0,
+  "worker_launches": 0,
+  "scope": "Unique threshold and conditional no-six class only; no global convergence or live query mutation"
+}

@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T15:14:59.459193+00:00",
+  "manifest_sha256": "1abceff8126f07f3adf2bf21f63ace7e708be443ab342b723aa4fc175a4d305b",
+  "all_file_hashes": {
+    "proofs/2xn/secant_metric_energy_obstruction/PROOF.md": true,
+    "proofs/2xn/secant_metric_diagonal_dissipation/PROOF.md": true,
+    "proofs/2xn/bernoulli_momentum/PROOF.md": true,
+    "code/2xn/secant_metric_energy_obstruction/check.py": true,
+    "results/2xn/secant_metric_energy_obstruction/certificate.json": true
+  },
+  "full_five_section_proof_and_checker_read": true,
+  "exact_replay": "AGENT4_REPLAY.json",
+  "scope": "Candidate energy increases>1/8 on a valid positive original2x2 step. No nonconvergence/global2xn theorem; unchanged from-rest proof remains valid."
+}

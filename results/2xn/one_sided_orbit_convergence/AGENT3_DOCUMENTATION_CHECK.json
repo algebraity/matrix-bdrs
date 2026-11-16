@@ -1,0 +1,105 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T18:07:48.352717+00:00",
+  "manifest_sha256": "262eff83b58b7035e95495ab446625e1be379e32374d9f63e22fdecb83b80478",
+  "frozen_hash_checks": {
+    "code/2xn/one_sided_orbit_convergence/check_lean.sh": true,
+    "code/general/lean/check.sh": true,
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean": true,
+    "lean/2x2/implicit_energy/ScalarBridge.lean": true,
+    "lean/2xn/no_period_four/TwoRowDiagonal.lean": true,
+    "lean/2xn/no_period_four/TwoRowProperties.lean": true,
+    "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean": true,
+    "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean": true,
+    "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean": true,
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean": true,
+    "lean/2xn/row_ratio_reduction/RowRatio.lean": true,
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean": true,
+    "lean/general/dynamics/Cycle.lean": true,
+    "lean/general/dynamics/Dynamics.lean": true,
+    "lean/general/projective_reduction/ProjectiveReduction.lean": true,
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean": true,
+    "proofs/2xn/one_sided_orbit_convergence/FORMAL_ROUTE.md": true,
+    "proofs/2xn/one_sided_orbit_convergence/PROOF.md": true
+  },
+  "documentation_hashes": {
+    "proofs/2xn/one_sided_orbit_convergence/VERIFICATION.md": "f7894f3811bcdc611d407635e62e1af37ebed6abbab2b40084dca5effe7fbc84",
+    "results/2xn/one_sided_orbit_convergence/LEAN_AUDIT.md": "7ea5cf763045b5b2d5ac909d675d692d2ad627e2335ae4bfa50d50777030e73f"
+  },
+  "links": [
+    {
+      "source": "proofs/2xn/one_sided_orbit_convergence/VERIFICATION.md",
+      "target": "../../../lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean",
+      "exists": true
+    },
+    {
+      "source": "proofs/2xn/one_sided_orbit_convergence/VERIFICATION.md",
+      "target": "../../../code/2xn/one_sided_orbit_convergence/check_lean.sh",
+      "exists": true
+    },
+    {
+      "source": "proofs/2xn/one_sided_orbit_convergence/VERIFICATION.md",
+      "target": "../../../results/2xn/one_sided_orbit_convergence/LEAN_SOURCE_MANIFEST.json",
+      "exists": true
+    },
+    {
+      "source": "proofs/2xn/one_sided_orbit_convergence/VERIFICATION.md",
+      "target": "FORMAL_ROUTE.md",
+      "exists": true
+    },
+    {
+      "source": "proofs/2xn/one_sided_orbit_convergence/VERIFICATION.md",
+      "target": "../../../results/2xn/one_sided_orbit_convergence/AGENT3_REBUILD.json",
+      "exists": true
+    },
+    {
+      "source": "proofs/2xn/one_sided_orbit_convergence/VERIFICATION.md",
+      "target": "../../../results/2xn/one_sided_orbit_convergence/ROOT_REBUILD.json",
+      "exists": true
+    },
+    {
+      "source": "results/2xn/one_sided_orbit_convergence/LEAN_AUDIT.md",
+      "target": "../../../proofs/2xn/one_sided_orbit_convergence/VERIFICATION.md",
+      "exists": true
+    },
+    {
+      "source": "results/2xn/one_sided_orbit_convergence/LEAN_AUDIT.md",
+      "target": "../../../proofs/2xn/one_sided_orbit_convergence/PROOF.md",
+      "exists": true
+    },
+    {
+      "source": "results/2xn/one_sided_orbit_convergence/LEAN_AUDIT.md",
+      "target": "../../../proofs/2xn/one_sided_orbit_convergence/FORMAL_ROUTE.md",
+      "exists": true
+    },
+    {
+      "source": "results/2xn/one_sided_orbit_convergence/LEAN_AUDIT.md",
+      "target": "LEAN_SOURCE_MANIFEST.json",
+      "exists": true
+    },
+    {
+      "source": "results/2xn/one_sided_orbit_convergence/LEAN_AUDIT.md",
+      "target": "AGENT3_REBUILD.json",
+      "exists": true
+    },
+    {
+      "source": "results/2xn/one_sided_orbit_convergence/LEAN_AUDIT.md",
+      "target": "ROOT_REBUILD.json",
+      "exists": true
+    },
+    {
+      "source": "results/2xn/one_sided_orbit_convergence/LEAN_AUDIT.md",
+      "target": "AGENT2_LEAN_AUDIT.md",
+      "exists": true
+    },
+    {
+      "source": "results/2xn/one_sided_orbit_convergence/LEAN_AUDIT.md",
+      "target": "AGENT4_LEAN_AUDIT.md",
+      "exists": true
+    }
+  ],
+  "own_rebuild_status": "PASS",
+  "all_eight_tops_exact_standard_three": true,
+  "root_rebuild_status": "PASS",
+  "own_compiler_jobs_remaining": 0
+}

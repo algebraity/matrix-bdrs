@@ -1,0 +1,176 @@
+{
+  "status": "PASS frozen OUTPUT closure after full two-source semantic read",
+  "author": "agent4",
+  "started_utc": "2026-11-16T18:19:47.470311+00:00",
+  "finished_utc": "2026-11-16T18:19:47.478999+00:00",
+  "manifest_sha256": "4b2b0ce633104963628640374ada82c715d1444e4594a0104bd7b540a741d50c",
+  "source_hashes": {
+    "code/2xn/threshold_jump_energy/check_output_lean.sh": "0aca7559bd565adc52c239b3acd77a44c6b2d16e9e9e9f8e5a60212833a167d0",
+    "code/general/lean/check.sh": "130172884add6046fbc2183a354c23bca6c0520d85d2d5b73d5e824f501446ff",
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean": "955493351a6f89eb2a462336a6e566fb86e0416a164a3117021b84a0c3e2d3df",
+    "lean/2x2/implicit_energy/ScalarBridge.lean": "df3c13c90e41e7b8ea1ac691a5fe4e6df20b8719cd31ae93518ff090d0ab410b",
+    "lean/2xn/no_period_four/TwoRowDiagonal.lean": "aaae90fca81c6609b45ba2cae86813d83d46e9125c52ab98dde87251867f0f79",
+    "lean/2xn/no_period_four/TwoRowProperties.lean": "295169b1b4828aee094285ab4913c599252a673b06268e3350f21276beede445",
+    "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean": "19224f555f01120daa8681d85161690be4515c7d56e9227f91ed10310df5541d",
+    "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean": "2d238f2091a28c0160509e591660956e0f7927b4978b2039bb4eed461bcf31af",
+    "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean": "8981f62843e44b6b768e732d6cf16992d4ff8197dc6848b26ad1aa3303fbd008",
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean": "b40d6dd469ee6258e08fdb4827d63a14be9f72242f601a2c03eadf2fe3042e0c",
+    "lean/2xn/row_ratio_reduction/RowRatio.lean": "344fe151fa37a2011ca77ae1a87bf6752d767006929fca8f16d0a2257f20968a",
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean": "71ab7e2a9daeef0466a8027c2c6ef3ce28c89334a63e2b0f9ca7ba88bcc61b91",
+    "lean/2xn/threshold_jump_energy/OriginalOutputGap.lean": "7810e32dbd903ec50e7f7399836cda75db70af266eb00473179eca89ad2099f8",
+    "lean/2xn/threshold_jump_energy/OutputScalarGap.lean": "770d33e805b4a4e62c0bac2a7b37aaadde7f6417574448ac37f1c5815dc11399",
+    "lean/2xn/transposition_comparison/InputGapBounds.lean": "61d656a570792da21262d62f5be800b632e76d98c00e5685f0b6acfaf0519f42",
+    "lean/2xn/transposition_comparison/InputHilbertGap.lean": "6f7bb501545f161e0a358f3ed34480294f1cb0d2bfe3c7d830b045d687bcc138",
+    "lean/2xn/transposition_comparison/InputLogCosh.lean": "7e9cf1828c7d16666df9424f99ec84f343bd095824db2fee7b667a0003569aaf",
+    "lean/2xn/transposition_comparison/RowTransposeComparison.lean": "93e794c5a08ed583c93851470496c6376fce8115a8257b89060726edba8e7034",
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "lean/general/marginal_overlap_convergence/Oscillation.lean": "45be416513c57ef00931e0c0bd24d453775fd1b5b66f95fa9276f11506d70a93",
+    "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean": "09c9634b80c26624e773315fba1256b6feda376ecbcc98d27ab31b225f9d2170",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean": "121ab3dbec004fd5d0a01ee8d644cfd2b8154b5f95d2eab15ba893b4beb5fa33",
+    "lean/mxn/differential_sinkhorn_comparison/BoundedMoments.lean": "2298059988c2f605312f7c417d2f3394430cf40be66e5fe09a204219593a84cf",
+    "proofs/2xn/threshold_jump_energy/FORMAL_OUTPUT_ROUTE.md": "fd4c6aebca37bdedcd37b2d042f7f014c89137c960807e028236f4bc2c744dc8",
+    "proofs/2xn/threshold_jump_energy/PROOF.md": "518c02b47e59157a571f8995c78f441777b2df7fb28243826904aec23a2df5e7",
+    "results/2xn/one_sided_orbit_convergence/LEAN_SOURCE_MANIFEST.json": "262eff83b58b7035e95495ab446625e1be379e32374d9f63e22fdecb83b80478",
+    "results/2xn/transposition_comparison/LEAN_INPUT_GAP_SOURCE_MANIFEST.json": "40edd50eb8bebfab7459194dc3fec47e856b23e1b025b3d4e6948d391bdd4e18"
+  },
+  "lean_modules": 23,
+  "frozen_files": 29,
+  "new_modules": 2,
+  "new_source_lines": 240,
+  "unchanged_inherited_lean_sources": 21,
+  "all_local_imports_closed_and_topological": true,
+  "local_import_edges": [
+    [
+      "lean/2x2/implicit_energy/ScalarBridge.lean",
+      "lean/2x2/implicit_energy/ImplicitEnergy.lean"
+    ],
+    [
+      "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+      "lean/2x2/implicit_energy/ScalarBridge.lean"
+    ],
+    [
+      "lean/general/dynamics/Dynamics.lean",
+      "lean/general/dynamics/Cycle.lean"
+    ],
+    [
+      "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "lean/general/dynamics/Dynamics.lean"
+    ],
+    [
+      "lean/2xn/transposition_comparison/RowTransposeComparison.lean",
+      "lean/mx2/implicit_energy_extension/TwoColumn.lean"
+    ],
+    [
+      "lean/2xn/transposition_comparison/RowTransposeComparison.lean",
+      "lean/general/projective_reduction/ProjectiveReduction.lean"
+    ],
+    [
+      "lean/mxn/differential_sinkhorn_comparison/BoundedMoments.lean",
+      "lean/mx2/implicit_energy_extension/TwoColumn.lean"
+    ],
+    [
+      "lean/2xn/transposition_comparison/InputGapBounds.lean",
+      "lean/2xn/transposition_comparison/RowTransposeComparison.lean"
+    ],
+    [
+      "lean/2xn/transposition_comparison/InputGapBounds.lean",
+      "lean/mxn/differential_sinkhorn_comparison/BoundedMoments.lean"
+    ],
+    [
+      "lean/general/marginal_overlap_convergence/Oscillation.lean",
+      "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean"
+    ],
+    [
+      "lean/2xn/transposition_comparison/InputHilbertGap.lean",
+      "lean/2xn/transposition_comparison/InputGapBounds.lean"
+    ],
+    [
+      "lean/2xn/transposition_comparison/InputHilbertGap.lean",
+      "lean/general/marginal_overlap_convergence/Oscillation.lean"
+    ],
+    [
+      "lean/2xn/transposition_comparison/InputLogCosh.lean",
+      "lean/2xn/transposition_comparison/InputHilbertGap.lean"
+    ],
+    [
+      "lean/2xn/row_ratio_reduction/RowRatio.lean",
+      "lean/general/projective_reduction/ProjectiveReduction.lean"
+    ],
+    [
+      "lean/2xn/threshold_jump_energy/OutputScalarGap.lean",
+      "lean/2xn/transposition_comparison/InputLogCosh.lean"
+    ],
+    [
+      "lean/2xn/threshold_jump_energy/OutputScalarGap.lean",
+      "lean/2xn/row_ratio_reduction/RowRatio.lean"
+    ],
+    [
+      "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean",
+      "lean/general/dynamics/Cycle.lean"
+    ],
+    [
+      "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+      "lean/2xn/row_ratio_reduction/RowRatio.lean"
+    ],
+    [
+      "lean/2xn/no_period_four/TwoRowProperties.lean",
+      "lean/2xn/row_ratio_reduction/ColumnEquations.lean"
+    ],
+    [
+      "lean/2xn/no_period_four/TwoRowProperties.lean",
+      "lean/mx2/implicit_energy_extension/TwoColumn.lean"
+    ],
+    [
+      "lean/2xn/no_period_four/TwoRowDiagonal.lean",
+      "lean/2xn/no_period_four/TwoRowProperties.lean"
+    ],
+    [
+      "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean",
+      "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean"
+    ],
+    [
+      "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean",
+      "lean/2xn/no_period_four/TwoRowDiagonal.lean"
+    ],
+    [
+      "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean",
+      "lean/2xn/row_ratio_reduction/RowRatio.lean"
+    ],
+    [
+      "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean",
+      "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean"
+    ],
+    [
+      "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean",
+      "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean"
+    ],
+    [
+      "lean/2xn/threshold_jump_energy/OriginalOutputGap.lean",
+      "lean/2xn/threshold_jump_energy/OutputScalarGap.lean"
+    ],
+    [
+      "lean/2xn/threshold_jump_energy/OriginalOutputGap.lean",
+      "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean"
+    ]
+  ],
+  "canonical_driver_order_matches": true,
+  "all_named_tops_declared": true,
+  "top_theorems": [
+    "BDRS.TwoRow.OutputGap.momentRatio_bounds",
+    "BDRS.TwoRow.OutputGap.actual_output_ratio",
+    "BDRS.TwoRow.OutputGap.scalarMap_output_log_error_le",
+    "BDRS.TwoRow.OutputGap.scalarMap_output_log_error_log_cosh",
+    "BDRS.TwoRow.OutputGap.scalarMap_output_log_error_quadratic",
+    "BDRS.TwoRow.OutputGap.original_output_log_error_log_cosh",
+    "BDRS.TwoRow.OutputGap.original_output_log_error_quadratic",
+    "BDRS.TwoRow.OutputGap.original_output_defect_tendsto_zero_of_log_velocity"
+  ],
+  "no_admitted_or_new_axiomatic_declarations": true,
+  "compiler_calls": 0,
+  "solver_checks": 0,
+  "worker_launches": 0,
+  "auditor_sha256": "5251610cd0365cc0705f802f6eb66067799860cd951d22fdf3105255689666bd",
+  "scope": "Exact SAME physical OUTPUT ratio and one-cap/logcosh/quadratic errors, with deterministic original-history binding and only conditional velocity-to-defect decay. No energy, global convergence, unconditional defect decay, topology or production cut."
+}

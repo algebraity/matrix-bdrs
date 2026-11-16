@@ -1,0 +1,18 @@
+{
+  "status": "PASS full analytic review",
+  "recorded_utc": "2026-11-16T18:11:41.402994+00:00",
+  "manifest_sha256": "13f946d1d759bbba351990edc2467c69875339556845b8c56a66d198282bde9a",
+  "frozen_hash_checks": {
+    "proofs/2xn/finite_crossing_return_cover/PROOF.md": true,
+    "results/2xn/finite_crossing_return_cover/REPORT.md": true,
+    "proofs/2xn/one_sided_orbit_convergence/PROOF.md": true,
+    "proofs/2xn/one_sided_orbit_convergence/UNIFORM_EXCURSION_BOUND.md": true
+  },
+  "cover_computed": false,
+  "branch_inclusions_verified": false,
+  "new_lean_client": false,
+  "own_solver_checks": 0,
+  "own_worker_launches": 0,
+  "own_compiler_calls": 0,
+  "scope": "Conditional fixed-model cover/rank certificate theorem only; no actual finite cover, periodic obstruction or universal two-row convergence."
+}

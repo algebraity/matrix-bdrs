@@ -1,0 +1,20 @@
+{
+  "status": "PASS all frozen source hashes",
+  "checked_utc": "2026-11-16T16:47:03.212571+00:00",
+  "manifest_sha256": "e0b33d435daee8ec0d60ddde61485421ad2dd3dc1cf6e0a8e85a39ec32aad005",
+  "files": {
+    "proofs/2xn/balanced_two_atom_decomposition/PROOF.md": {
+      "expected": "a9b8dd6012048cebe4facff65f696922b3f4b10a24cfcb077332e9644cf515d8",
+      "actual": "a9b8dd6012048cebe4facff65f696922b3f4b10a24cfcb077332e9644cf515d8"
+    },
+    "code/2xn/balanced_two_atom_decomposition/check.py": {
+      "expected": "88ee97a71d8f63d3f751cf217fb991b09f46c5a4bd7135f1035dd22d5422eb6e",
+      "actual": "88ee97a71d8f63d3f751cf217fb991b09f46c5a4bd7135f1035dd22d5422eb6e"
+    },
+    "results/2xn/balanced_two_atom_decomposition/exact_check.json": {
+      "expected": "34c2fcd07b29192c6039e4a10c66b6b0a2dc41f87c3be82a6be523f63a66f045",
+      "actual": "34c2fcd07b29192c6039e4a10c66b6b0a2dc41f87c3be82a6be523f63a66f045"
+    }
+  },
+  "solver": null
+}

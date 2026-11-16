@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T16:03:10.600325+00:00",
+  "stopped_utc": "2026-11-16T16:03:10.601130+00:00",
+  "poles": [
+    "1/5",
+    "2",
+    "31"
+  ],
+  "masses": [
+    "1/5",
+    "3/10",
+    "1/2"
+  ],
+  "target": "1",
+  "rho": "271/689",
+  "records": [
+    {
+      "shift": "1/7",
+      "secular_sign": -1,
+      "all_shifted_inverse_coordinates_exact": true
+    },
+    {
+      "shift": "3",
+      "secular_sign": 1,
+      "all_shifted_inverse_coordinates_exact": true
+    },
+    {
+      "shift": "20",
+      "secular_sign": 1,
+      "all_shifted_inverse_coordinates_exact": true
+    }
+  ],
+  "proof_sha256": "bf94a226a042544d187b6d1306d9cf94f57cb6a122d05be7170da8fd083e7d1d",
+  "auditor_sha256": "4078f0c930f65ecb21963a7b0b6d87468850e5b24d42489af6e57f900a18ce00",
+  "arithmetic": "Exact Fraction direct full-space Gaussian solves; no production imports or eigensolver",
+  "solver_checks_run": 0,
+  "scope": "Noncyclic shifted-inverse calibration, no global dynamics claim."
+}

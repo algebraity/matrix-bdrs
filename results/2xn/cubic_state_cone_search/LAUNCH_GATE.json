@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T15:54:50.420806+00:00",
+  "source_hashes": {
+    "/hdd/math/matrix-bdrs/code/general/solver_backend_compare_cnf.py": "8988b584c388b97e2ab5efc7c53042341458054a27328be43d0b2ce344d6b881",
+    "/hdd/math/matrix-bdrs/.work/backend-queries-20261116-1553/cubic-state-p6.smt2": "35da684dd434065e9ee7af48438c9c6b019960de577ac431c438d144fa751167"
+  },
+  "root_receipt": "results/2xn/cubic_state_cone_search/ROOT_PRELAUNCH.json",
+  "independent_audits": {
+    "results/2xn/cubic_state_cone_search/AGENT2_PRELAUNCH_AUDIT.json": "4995fcdbc4e428cb9572ad068507e366d5c2d19697771aacafbc9a342b9b9de3",
+    "results/2xn/cubic_state_cone_search/AGENT4_PRELAUNCH.json": "a0bf7c9d7fc5e42a2da9082b4d3b0e789c9e90c3dac6cd4f7d9f65cd37f200f3"
+  },
+  "scope": "Necessarynormalizedsix-wordconeONLY. SATabstractwordnotphysicalcycle. UNSATunverifieduntilcheckedproof/formalbinding, no globalconvergenceclaim."
+}

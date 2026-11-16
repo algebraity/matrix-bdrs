@@ -1,0 +1,13 @@
+{
+  "status": "PASS full semantic read and three current source hashes",
+  "checked_utc": "2026-11-16T17:01:09.592082+00:00",
+  "files": {
+    "proofs/2x3/symmetric_antiperiodic_family/PROOF.md": "a64386b6c871a56ddbf9143ebcc0cd5d41ac3cd46892f600cf5308688c3ccacb",
+    "proofs/2x3/symmetric_antiperiodic_family/EMITTER_SPEC.md": "a80bc4ab62e8caea7a9cd91c3ec00b51dc51394517b70c337476bd521fb34b70",
+    "code/2x3/symmetric_antiperiodic_family/polynomials.py": "f6d1f9e553d8fa7730affbbab7c1e9e15e1f85cce99f9ce910ceb75bd0af7fad"
+  },
+  "solver_checks": 0,
+  "worker_launches": 0,
+  "compiler_launches": 0,
+  "scope": "Sufficient conditional physical family and pure polynomial emission. Query builder/input/source gate and finite calibration separate; no feasible point or global theorem."
+}

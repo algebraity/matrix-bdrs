@@ -1,0 +1,11 @@
+# Necessary six-word state-cone search
+
+The original query entered solving **2026-11-16T15:54:50.603073+00:00** after independent prelaunch reviews. Its old controller was retired during the audited timeout correction. The identical input now runs as `saved_query_65321` under the [corrected campaign](../../general/uninterrupted_smt_campaign/REPORT.md), starting16:32:16UTC. No SAT or UNSAT answer has been found.
+
+This is a necessary-condition model for a nonconstant positive two-row six-cycle, allowing every finite column count, arbitrary positive marginals and repeated extrema. Rotation, row exchange and scaling give phase word `(1,b,c,d,e,f)` with `1<=f<b<e<c<=d` and `0<rho<=1`. Three exact word-product inequalities and fifteen pairwise cubic crossing-or-zero guards are imposed. The all-zero coefficient case is retained. There are six real variables, thirty assertions and maximum syntactic polynomial degree14.
+
+The [before-use proof](../../../proofs/2xn/cubic_state_cone_search/PROOF.md), [builder](../../../code/2xn/cubic_state_cone_search/build.py), [source manifest](SOURCE_MANIFEST.json), [root controls](ROOT_PRELAUNCH.json), and full [Agent2](AGENT2_AUDIT.md) and [Agent4](AGENT4_AUDIT.md) reviews record the derivation and exact input forwarding. Root checks covered2401 constant-coefficient Boolean cases and ninety minimal polynomial convolutions. Agent4 independently checked all fifteen symbolic numerators and2401 Sturm controls. These finite implementation checks supplement the analytic necessity argument.
+
+The frozen input SHA256 is `35da684dd434065e9ee7af48438c9c6b019960de577ac431c438d144fa751167`. Z3 5.4.1.0 uses CNF-preprocessed native NLSAT with exact rational coefficients, one uninterrupted remaining-budget check per process, and resource-failure retries as documented in the campaign report. No interval arithmetic is used in this search.
+
+**SAT means only that an abstract word survives these necessary guards. It does not give a positive physical matrix or a BDRS counterexample.** UNSAT needs independent proof verification and the complete model-binding argument before use as a period exclusion; that combined formal binding remains pending. Neither answer would by itself prove universal two-row convergence. The later state-amplitude theorem has not been added to this frozen input.

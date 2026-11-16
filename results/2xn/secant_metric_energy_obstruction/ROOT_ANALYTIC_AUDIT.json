@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T15:08:35.626513+00:00",
+  "manifest_sha256": "1abceff8126f07f3adf2bf21f63ace7e708be443ab342b723aa4fc175a4d305b",
+  "all_five_source_hashes_match": true,
+  "proof_read_in_full_sections": 5,
+  "analytic_checks": [
+    "Universal mu<=w*exp(r) and ell<=1/4",
+    "late-segment logit lower>16",
+    "old metric length<1/56+41/56=3/4",
+    "potential gain>3/7-55w/56",
+    "net gain>33/224-55w/56>1/8",
+    "actual positive input/start translation preserves energy change"
+  ],
+  "independent_arithmetic": "Fraction A/B/C and literal original row update, no imported checker functions",
+  "exact_replay": ".work/root-secant-energy-obstruction-replay.json",
+  "scope": "Complete analytic finite obstruction to one unequal-state energy only; known convergent2x2 input. No numerical integration, new cycle, divergence, or global2xn theorem."
+}

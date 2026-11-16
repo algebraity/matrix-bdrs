@@ -2515,3 +2515,540 @@ Both reciprocal lower-envelope4995a0f6 and static single endpoint-reference7ca14
 Parent source-gate requests were completed serially without starting new search workers: recurrence-only3x3 comparison8049294e; generic Stieltjes searcha1915d4c for(p,N)=(6,6),(6,2),(6,3),(7,2),(7,3); backend comparison1bfe1741 with exact polynomial/AST roundtrip checks; immutable uniform3x3 factored input849cda0e; and CNF-native clone8988b584. The final source delta only adds tseitin-cnf and metadata. Tiny Boolean fixtures calibrate model preservation; zero production-query checks were run by Agent4. Parent consumes terminal handles and controls all replacements, currently35 expensive workers plus5 audit/compiler slots under the user-authorized40 cap. UNKNOWN/OOM/CNF errors are not exclusions.
 
 No commit, push, subagent, duplicate compiler or numerical campaign. One Agent4 finite CPU audit at a time. Central ledger remains parent-owned. Global2xn convergence remains the active theoretical task.
+
+## 2026-11-16 14:38–15:44 UTC — finite completeness, response constraints and Hermite witness gates
+
+The finite-completeness companion964b21ab proves that the existing positive
+Stieltjes family with N=p terms covers every finite-column scalar p-word:
+exact mass-preserving support elimination leaves at most p+1 original column
+ratios, the Stieltjes representation has at most p poles, and positive
+repeated-pole splitting pads to exactly p terms. Agents2/3 fully reviewed
+the proof. This is finite-word coverage, not a global convergence theorem
+or a verified solver exclusion. Frozen a1915d4c/ee921ee5 search sources
+were not changed.
+
+Input-gap formal closure40edd50e received complete four-source and19-file
+semantic/hash review at14:53:41, followed by the parent's fresh replay.
+The true force-matched secant metric from-rest lemma57340d80 received
+full peer review. Its general unequal-state energy fails: the analytic
+two-column obstruction b6f36714, fully reviewed with exact replay15:12:35,
+has energy increase>1/8 on a valid original first update, but that pair
+lies outside the positive-predecessor image. The separate positive-pair
+image proof2c30d2c6 gives the exact strip/inverse, nested images and
+Bernoulli velocity caps. Its full source and18-case exact replay received
+Agent2's review at15:39:07. This distinction did not restore the proposed
+energy: our new five-column image obstruction d3f44cf0/dc97f404 proves
+increase>1/800 on G(I²), through624 directed150-digit interval rectangles
+with an exact rational upper Riemann sum. Potential gain>1/400 and old
+metric length<1/20 suffice without computing the new kinetic term.
+Both literal original updates are checked. Agents2/3 independently replayed
+all rectangles and accepted the full proof. No quadrature sign, deeper-image
+failure or algorithm divergence is claimed. The from-rest lemma remains true.
+
+The surviving exact structural work is independent of those failed energies.
+Our all-period pair-response crossing proof fea96ff0 reduces each pair
+difference to k times a cubic. A one-sided nonzero cubic has at most one
+positive zero, so a positive measure on at least two distinct column ratios
+cannot give zero means for both different responses. Identically equal
+responses are precisely equal input/output triples. The proof also gives
+a weaker exact coefficient-sign guard without root counting. Agent2 fully
+reviewed it and replayed54 rational checks at15:22:29. The ordered-six-word
+amplitude corollary955f56a1 gives b e²<f c² and c f²<e b², including the
+allowed repeated extrema; Agent2's full review passed15:21:39. Neither
+result excludes all periods. No production query was mutated.
+
+Complete independent reviews closed the likelihood-order proof126c403e,
+the all-rho open-word exclusion86dcf680, the parent's general weighted
+weak-phase separator a5c09aa8, and the shared Hermite/total-positivity
+proof5e711b03. Exact rational replays and a separate Leibniz determinant
+calculation verify their finite calibrations. The genuine open regions
+concern fixed scalar words for all rho and all positive finite measures,
+not open sets of actual matrices. General response separators have an
+explicit identically-zero exception. All remain within their separately
+documented analytic/formal scopes.
+
+The constructive strict Hermite converse baab1392 and complete bounded-pole
+PSD converse b8424db3 received full six-section/source/hash audits. Exact
+replays at15:42:11 and15:42:45 checked90 single-step identities and840
+principal minors. Positive pencils preserve both jets and exact total mass;
+in the singular case, all inverses are restricted to the common positive
+range. No feasible nonconstant word is inferred. All5/6 frozen files match.
+
+Root's new strict-Hermite cubic witness input80bd8a41 and builder b27684cb
+passed independent prelaunch at15:42:01:88 real variables,100 assertions,
+degree at most3; exact builder bytes, rational polynomial roundtrip and
+backend AST forwarding. Two new unequal-mass seven-pole fixtures at rho1/3
+and17 pass every nonphase clause through exact symbolic radical reduction.
+The six beta variables and both Cholesky offdiagonals are unrestricted in
+sign. Native and no-elimination workers use the same input and seed17;
+the latter gate passed15:42:28. Parent opened both gates15:43:04.965.
+The frozen8988 driver has a display-only unconditional native pipeline
+string; the explicit backend/source and actual branch correctly identify
+solve_eqs=False for the no-elimination worker. Parent recorded the caveat;
+no running source was edited. This strict sufficient model is incomplete
+for singular/repeated-state data; SAT and UNSAT require separate verification.
+
+Other parent-owned source gates closed serially with zero production solve
+calls: the two exact-complete p6N6 backend replacements at14:46:57; the
+six immutable matrix/two-row native portfolio inputs at15:05:24–28; and
+the exact2000-word admissible coefficient-separator sweep at15:12:00–01.
+The sweep's SAT means a fixed-word all-column separator, never a periodic
+orbit. Every non-SAT remains only coefficient-cone failure or UNKNOWN.
+Parent owns all processes, gates and central records. No Agent4 search
+worker, compiler, subagent, commit or push was started. One finite CPU
+audit at a time is retained. Global positive2xn convergence remains open.
+
+## 2026-11-16 15:44–16:01 UTC — complete crossing guard and necessary state cone
+
+The full cubic-crossing classification a1a66c1b and complete checker
+4e04df2f passed our full analytic/source gate. Exact replay15:45:04
+checked132 factored controls and18 actual noncyclic pairs. A new independent
+Euclidean square-free/Sturm implementation b03dc370 tested all2401 integer
+coefficient quadruples in[-3,3]^4 and matched every crossing branch,
+including repeated roots, zero endpoints and the zero polynomial. This
+is a finite calibration of the proved classification, not a search or
+periodic infeasibility result.
+
+Both rho-normalization companions9748e780/74f47c23 passed full review;
+54 exact physical transformations and four strict Gram fixtures replayed
+at15:48:56. The strict model retains exactly seven distinct supports
+after inversion, and the free fixed-N Stieltjes model retains its term
+count by interlacing and positive repeated-pole padding. The rho=1 boundary
+and fixed numeric-word exceptions are preserved. No live input was changed.
+
+Root's new six-variable necessary state-cone builder ebe5a807 and proof
+3beae72f received full independent prelaunch review. Receipt15:53:50–15:54:04
+checks exact immutable input35da684d, all30 polynomial clauses, degree
+at most14, all15 raw response-clearing identities SYMBOLICALLY, all2401
+guard booleans against the independent Sturm method, weak endpoint
+repetitions and exact backend AST forwarding. Parent started its solve
+at15:54:50.603073. SAT means only an abstract surviving temporal word;
+shared positive column realization is not inferred. Any UNSAT still
+requires checked proof and complete formal query binding. No Agent4
+production solver check or process was started.
+
+The bounded primary resolvent-iteration review is saved separately with
+dedicated source/licensing metadata. Li's1993/94 secular interpolation
+schemes and Huang–Bai–Su2010 nonlinear rank-one eigenvalue algorithms
+have not been identified with the reset-vector, lag-weighted BDRS update.
+No convergence theorem is transferred. A continuous-time cyclic-feedback
+PB source and an orientation-reversing twist-map source likewise supply
+no discrete convergence bridge here. No paper was copied without an
+identified redistribution permission. Agent2 owns the new commuting-
+operator/global-trapping analysis; Agent4 handles primary-source matching.
+The target fixedpoint's rank-one secular eigenvalue identity was sent as
+an exact algebraic lead, with no new iteration-equivalence claim.
+
+Our positive-image report now links the certified G(I²) energy failure
+and records Agent2's full exact review. The image-energy report records
+both complete peer reviews and directed624-rectangle replays; the frozen
+proof/checker bytes remain unchanged. Deeper-image/eventual arguments,
+all-period exclusion and global two-row convergence remain open.
+
+## 2026-11-16 16:02–16:18 UTC — operator primitives and timeout semantics
+
+Agent2's full secular-operator proof bf94a226/checkeref2dc117 received
+complete analytic/source review. Exact110 quotient and six static-error
+controls replayed16:02:39; an independent direct linear solver checked
+three shifted inverses at16:03:10. The unique fixedpoint is the unique
+negative eigenvalue of a weighted self-adjoint rank-one perturbation.
+The reset-vector and lag-metric update is not ordinary inverse iteration.
+Our separate ground-state covariance companion31b208b6/checkerb4be4cbf
+proves the cross-state sign, strict correlation/equality cases and exact
+static Gram rank. Its finite40/360/360/40 checks passed16:05:28; Agent2's
+full review/replay passed16:09:39. No decrease or global dynamics theorem
+is inferred. Main operator sources remain unchanged.
+
+The coordinator's uniform six-cycle amplitude proof a091f474 received
+full six-section analytic/source review. Exact replay108 operator and225
+softplus controls passed16:07:56. An independent whole-characteristic-
+polynomial and294 direct Bernoulli-curvature check passed16:08:06;
+all five frozen files match ca30cad8. Every actual nonconstant two-row
+six-word has squared log amplitude at least64/243, hence max/min>5/3.
+This is state amplitude, not an input-contrast convergence theorem.
+
+All eleven new strict-Hermite Lean bodies (781 lines), drivers, actual
+original client and verification document received complete semantic/hash
+review at16:09:14. All25 frozen files/21 modules match a3c819e4 and the
+local import order closes. The same pencil, jet and mass are preserved
+through whitening and finite spectral decomposition; zero residues are
+removed exactly. The periodic clients bind finite phase equations to
+positive actual input/start and nonconvergence, CONDITIONAL on strict
+feasibility. No feasible word, singular converse, exact distinct-pole
+count, rational physical matrix, least matrix period or parser theorem
+is supplied. No duplicate compiler was started by Agent4.
+
+The deferred half-line SOS proof5a556491/checker6de9d96a received final
+full source/four-file hash review and exact28/20/392/27 replay16:17:21.
+It describes the complete REAL positivity cone for a chosen phase
+combination with a nonzero linear normalization. It gives no separator
+existence for every word or new periodic exclusion.
+
+Root then requested an urgent implementation audit of repeated timed Z3
+checks. The installed5.4.1.0 Tactic.solver documentation and local API
+header explicitly say each tactic check is solved from scratch. Exact
+official z3-5.4.1 sources at commit145c0c51570a357cc558ce898ce77573ba9d4fbf
+were retrieved through the read-only GitHub connector after shell DNS
+failed, copied under the project's reference tree with the MIT license,
+and checked against their upstream Git blob IDs. Installed z3.py is
+byte-identical to that tag; the native library/header are separately
+hashed, without claiming a reproducible binary build.
+
+The implementation confirms fresh goals in tactic2solver and a stack-local
+NLSAT imp containing the solver on every invocation. Learned branch/cell
+search state does not survive the timeout. The current bare SolverFor
+QF_NRA loops also stay on the combined solver's tactic-backed solver1:
+another bare check does not switch incremental mode, and no inspected
+retry loop adds assertions, push/pop or assumptions. solve_eqs=False
+does not change that mode. The source/path auditor passed16:15:20 with
+ZERO solver checks. Object/assertion/context persistence is distinct
+from search continuation. Repeated same-seed traces are not proved
+bit-identical because timing, AST caches and portfolio memory probes
+can vary. Hours of process elapsed time cannot be advertised as hours
+advancing one retained NLSAT search tree. Full findings are in
+results/general/z3_timeout_resume_audit/REPORT.md. Parent received the
+decisive evidence and owns every scheduling/report correction; no live
+source, worker, query, timeout or process was altered by Agent4.
+
+## 2026-11-16 16:23 UTC — balanced physical two-atom decomposition
+
+Agent2 independently passed the Z3 timeout source-contract audit and saved
+AGENT2_AUDIT.md; the coordinator received that peer closure. No live job
+was changed by Agent4.
+
+The full five-section common-root physical-mass decomposition a9b8dd60
+and complete checker88ee97a7 received independent analytic/source PASS.
+The exact positive transport restores every original mass and gives a
+pointwise convex average of actual transitions with the same fixed point
+and row ratio. The source correctly prevents transfer of component
+convergence through arbitrary switching. Its explicit switched local
+product excludes a common positive quadratic energy, without asserting
+one fixed-model bad orbit. Original18/67/90 controls replayed16:22:13;
+our separate no-production-import marginal-product/automatic-dual
+auditor9c73eda6 passed6/14/30 controls16:22:57. All three frozen hashes
+match; no source packet, worker, solver or compiler was modified.
+
+## 2026-11-16 16:29 UTC — uninterrupted replacement procedural gate
+
+Root prepared a new, separately frozen runner after the confirmed Z3
+timeout issue. All original search/query sources remain unchanged.
+Agent4 read the complete runner and factories, then checked finite
+worker/supervisor mocks without actual Z3 or child processes. Initial
+12 outcome branches and cap/cleanup controls passed16:25:44. The final
+30dc003f lifecycle delta, including owner signal deferral during
+Popen/registration, log closure and stale-exit normalization, passed
+full read and expanded mocks16:27:46. A fake Popen returncode omission
+was fixed in our mock only; no production failure occurred.
+
+The final 36-job manifestd147747f contains40 pinned code/input files.
+Our independent manifest auditor rebuilt22 matrix queries and matched14
+immutable SMT copies against preserved old receipts, checking all initial
+bytes/configurations/seeds/backends and every parsed variable/assertion
+count plus exact factory AST forwarding. It passed16:28:46–49 with ZERO
+solver checks or child launches. The first auditor run assumed a variable
+field absent from older generic receipts; the corrected auditor counts
+all variables independently and compares older counts wherever present.
+No query changed. Final AGENT4_PRELAUNCH and full audit prose were sent
+to root, which alone stops old owned handles and opens the new gate.
+The new source calls check once per fresh worker with the common budget's
+remaining timeout; resource UNKNOWN can start a diversified fresh attempt,
+while timeout ends its slot. No retained search-state claim remains.
+
+A bounded primary read of Rommes–Sleijpen2008 DPA checked fixed-right-
+hand-side resolvents and its fixed-pencil update. No equality with the
+actual lag-dependent metric update was found; no theorem was imported.
+Dedicated primary metadata/read-scope notes were saved, with no PDF copy.
+
+## 2026-11-16 16:36 UTC — reachable transient expansion
+
+Our proposal to check the image-restricted pointwise Jury inequality was
+resolved negatively by Agent2 on the already frozen first-image fixture.
+The full three-section proofbfc2b7b3 and checker738658fe received complete
+analytic/source PASS. Original exact replay16:36:02 and separate automatic
+dual derivative/predecessor replay16:36:27 confirm a>37/20 and .7<b<.75,
+hence a transient eigenvalue>5/4 despite determinant in(0,1). The pair has
+an explicit positive predecessor, all four scalars in I, and one literal
+valid original update. No divergence or cycle follows. All three frozen
+source hashes match3d730669; no solver, compiler or worker was launched.
+
+## 2026-11-16 16:45–16:53 UTC — relative curvature and cyclic amplitudes
+
+The coordinator's complete all-fixed-period Fourier proof950c83c1 and
+checker ea811026 passed full source review and exact replay16:45:17;
+all five frozen hashes matchbe50be8f. Its amplitude p^-7 bound is sound,
+including the alternating mode and all nonleast/repeated words.
+
+Our separate full proof015f30bd strengthens the squared amplitude bound
+to32/(81p²), with state ratio>1+5/(8p). The current and velocity curvature
+both retain eta=mu0(1-mu0); an exact real operator SOS retains the same
+factor in gradient coercivity, without Fourier. Agent2 supplied the
+two-arc cyclic range estimate; root/A2 checked all improved constants.
+The proof was written in full before code, handed to both peers, and
+Agent2's full six-section analytic PASS was received. Standalone checker
+19f73d88 passed16:50:54–55 with11 coefficient identities and exact
+200/24/1316/188/188/19900/999 controls. Six-file manifest8ec5dc8e is frozen
+for final peer checker/source reviews. Earlier proofs/queries unchanged.
+No global convergence or all-period exclusion follows from this bound.
+
+Agent2's central damping proof769b3f27/checker4c68a54f received full
+five-section analytic/source PASS and exact30/30/270/20/9 replay16:52:40;
+all3frozen entries matchd1074f77. General-rho force has only a restoring
+sign, balanced force/damping obey the same physical coupling, and the
+central work identity leaves a genuine quadrature circulation unresolved.
+
+The coordinator's lag-root product proof839d8849/checkere129437b received
+complete six-section/source PASS and exact36/72/108/72 replay16:53:35,
+three frozen entries matchinge31bfb59. Positive lag root monotonicity and
+geometric brackets give five homogeneous necessary products. Endpoint
+repetitions, both prescribed exclusions and the open excluded neighborhood
+are correctly scoped. No physical word, global exclusion or convergence
+claim was inferred; no live solver input was modified.
+
+## 2026-11-16 16:58 UTC — closed amplitude peer gates and elasticity sources
+
+Our strong amplitude8ec5dc8e packet now has complete A2/A3 analytic,
+checker/source and exact replay PASS, with all six frozen hashes intact.
+The coordinator independently read the full proof/checker and replayed
+it as well. The matching report records these complete analytic gates;
+the specialized amplitude Lean theorem remains separate.
+
+A3's new ElasticityMoments/ActualElasticity/ElasticityCurvature bodies
+(358 lines) and full formal route received complete semantic/source PASS.
+The same actual physical fraction is differentiated using two finite
+weighted Cauchy bounds; sharp eta curvature, quarter regularity and
+same-function diagonal curvature follow. Nonnegative eta transport uses
+a proved scalar Gronwall comparison without dividing eta, including
+zero variance and both interval orientations. All21 frozen entries and
+17-module import closure match e6ac8705 at16:58:06. No duplicate compiler
+was started. Velocity curvature, cyclic amplitude and global convergence
+are explicitly outside the new formal tops.
+
+## 2026-11-16 17:05 UTC — small physical symmetric-family source gate
+
+Agent2's complete seven-section symmetric2x3 family proofa64386b6,
+speca80bc4ab and pureemitterf6d1f9e received full analytic/source PASS.
+The reciprocal three-phase reduction, every table factor, strict eta
+elimination, M/T domain, optional product cut and actual B(c)-first
+six-tail binding were independently checked. Our separate symbolic
+auditor69b3160b passed25 universal raw-response identities17:01:18–35.
+
+Root's builder eb1554b5/checker10768efa and the actual four-variable,
+nine-clause compressed input then received complete source/input/backend
+review. The exact Fraction calibration replay54/18/8/90/12/24/12 passed
+17:05:23. Exact input fabc9550 and all10manifest9e97d767 entries match;
+every expected clause and forwarded AST is preserved. Owner status was
+waiting/zerochildren, nativeCNF8988seed17, single-check runner30dc003f.
+AGENT4_PRELAUNCH was sent to root, which alone owns the37th launch.
+No feasible tuple, solver verdict or global two-row result is inferred.
+No actual solver check, worker or compiler was launched by Agent4.
+
+## 2026-11-16 17:10 UTC — analytic reciprocal-symmetric no-six exclusion
+
+Before the37th family gate opened, Agent2 supplied a stronger complete
+six-section proofd46744b8 for EVERY balanced reciprocal-symmetric finite
+physical measure. Full analytic/source A4 PASS confirms the paired
+response factor, endpoint F(x,x²)<1 below1, strict up/down crossing
+products and the lag-root contradiction. Repeated support, repeated
+phase endpoints and the shorter strict-family proof are all covered.
+The precise symmetry hypothesis remains essential, not automatic for
+two rows or balanced rows.
+
+Root checker ed0198c9 replayed17:09:51; all five frozen entries match
+28c4b9e. Our different-arithmetic auditor10d7e7b2 passed five universal
+symbolic identities plus independent raw4/16/80/27/27 controls17:09:44.
+It also checks the nonsymmetric balanced fixed-point-one negative
+control k=(1/2,100), masses(297,101), with F(.5,.25)=70204/67927>1.
+The entire staged symmetric2x3 witness family is thereby analytically
+infeasible, but no solver UNSAT or global two-row convergence is claimed.
+Root holds the family parent at zero children and owns its eventual
+retirement; Agent4 touched no gate, worker or production input.
+
+## 2026-11-16 17:14 UTC — reciprocal first-image expansion control
+
+The coordinator's new reciprocal-symmetric2x3 transient control771fd192
+and checkerb089870d received full four-section/source PASS. The exact
+physical data k=(1/256,1,256),c=(256,1,256)/513 have a valid positive
+original prefix and a first-image pair with a>389/200,.9<b<13/14. Its
+transient log-pair eigenvalue exceeds11/10 while determinant remains
+in(0,1). Original exact replay17:14:02 and independent raw automatic-dual
+replay17:14:03 passed; both frozen hashes matchb5be4be2. This gives no
+cycle or divergence and is compatible with the new no-six theorem.
+Root reports the excluded-family waiting parent was retired17:10:22
+with zero children. The original36search campaign remains untouched.
+
+## 2026-11-16 17:22 UTC — anti-eight conditional-family full gate
+
+Agent2's complete anti-eight proof8a5faa23/specificationf6e1a909 and
+pure emittera8b4199b receive full A4 semantic/source PASS. Endpoint
+repetitions are retained; anti-four reciprocity still forces least period
+eight if feasible. Positive clearing, essential P0>0, three lossless
+eliminants, exact M>d domain and first original output B(q) all check.
+Own auditor8e6c837f passed seven universal raw identities,16phase and
+16reciprocal controls,four least-eight words and8literal original-prefix
+updates17:21:48. All3frozen entries match7e2b28b2. The local auditor's
+first attempted matrix output used M*v incorrectly; it was corrected to
+the original recurrence before the successful receipt, without editing
+any author/production file. No feasible tuple, solver or worker launched.
+
+## 2026-11-16 17:24 UTC — actual anti-eight input gate
+
+Read all builder8f57b289/checkera83c092b bodies and replayed all144/9/
+144/9/12/18 exact finite controls17:23:23. Own prelaunch auditor0a30d865
+passed17:23:30, matching all10frozen hashes, b036manifest,89d63input,
+390bmetadata and zero-child waiting status. All13expected assertions,
+five variables, degreeupper13 and nativeCNF8988 AST forwarding/seed17
+match; runner30dc unchanged. Final receipt sent root for its gate.
+Agent4 made zero solver checks or process launches and did not edit
+production source, input or runtime. Sufficient family feasibility remains
+open; the period-six symmetry exclusion supplies no period-eight result.
+
+## 2026-11-16 17:29 UTC — complete reciprocal no-six formal gate
+
+Read all9new Lean bodies/1021lines plusformalroute/driver/verification,
+and checked all32frozen hashes/24module import closure of854da86f.
+Full A4semantic gate PASS17:28:45, saved AGENT4_LEAN_AUDIT and
+AGENT4_FROZEN_CHECK. The actual weighted-current Cauchy derivative,
+paired strict crossing, two lag products, four-positive-term identity,
+all-ratios-one branch, and complete six-position temporal min/max proof
+are bound to the SAME physical model. The final projective client uses
+actual K/r/c, balanced row ratio and literal reciprocal-measure symmetry.
+No ordering axiom or distinct-phase premise remains in its final scalar
+top. No global/allperiod or eight-family/query-parser claim is inferred.
+No owncompiler, solvercheck, worker or production mutation occurred.
+
+## 2026-11-16 17:43 UTC — new human B/C priority and threshold gates
+
+Read the ENTIRE human-supplied Claude record2ff8fe39, not only its
+three proposed lemmas. Universal2xn remains open. Full before-use
+proofs written: planar_invariant_set_obstruction d314e22d and
+periodic_index_alternative7677848b plus QUERY_APPLICABILITY11cb3109.
+B repairs the non-onto/compact-hole step and separates zero-area
+attractor from singleton/convergence claims. C supplies an explicit
+Green/angular-form regular index sum, then a weak existential alternative
+without an isolation/hyperbolicity assumption. Complete Stieltjes uses
+compression BEFORE index; strict Hermite subset closure remains unproved;
+anti8 gets a separate symmetry map H=-G4 keeping weak endpoints.
+All new topology Lean bindings pending, no production cuts authorized.
+Supporting exact algebra13/36/4/160/5/1passed17:42:49; its receipt
+explicitly says finite controls do not verify topology. Full manuscripts
+were sentA2/A3 before calibration. Primary author references inspected
+for scope only, no unaudited theorem imported or unlicensed PDF stored.
+
+A2's new one-sided01169ce5 all5sections and threshold-energy518c02b4
+all8sections/pureexpressions received full A4analytic/source PASS.
+Own exact32raw/104factor/64moment/104window/36constant calibration
+passed17:41:38 with no quadrature, solver, worker or global-budget claim.
+Full peer audits saved under each matchingresultdir.
+
+Our threshold proof9621bb34, row-exchange companion and eight-file
+complete53450d68 closure received full A3source/replay PASS17:28:12;
+A2fullanalytic PASS also received, independent replay pending there.
+The original715a four-file packet remains byte unchanged. The wider
+J1zero no-six class is analytic only; no global conclusion follows.
+Root reportsanti8owner11256 opened17:27:12 for one real worker, so
+37searches nowlive; no source/input edits by Agent4. Nextpriority is
+independent weighted8192 roundingtables for the new compact7x5packet.
+
+## 2026-11-16 17:49 UTC — compact weighted7x5 full data and Lean gates
+
+New model63228012/shooting3521b4e8 is kept separate from every other
+7x5 candidate. A3generated freshnearest8192 packetsb4aed5d1/91022fba;
+theirAGENT4prefixes are compatibility names, not Agent4authorship.
+Full exporter7f2969c8 read and independent Fraction interval/dense-selector
+replaya277265b passed17:44:27–31, all420P/W,24weightedA,cNum/Den,
+weightedprefactorcrosses,576C/J/E,15whole-cubegaps and8same-statecenter
+ratios/rootinclusion. No duplicateexport or packetrewrite. Full3analytic
+texts13018666/826c63ff/ccf983af alsoA4PASS. Serial330digit raw/posterior
+replays17:45:16–20 certify same632uniqueroot/all15pairs; rank5/all21row
+rays exact17:45:26. No identity/stability transferred to anothermodel.
+
+All9new Lean bodies and remainingData model definitions fullyread.
+Complete25defs/2844integer literals,576dense selectors/defects and
+all41hashes/31moduleclosure match3fc86a07 at17:48:35. All22generic
+sources unchangedEightFive. Weightedcolumnprobabilities,prefactorcross,
+normalizedactualoutput,8192intervals,N64/card24finiteNewton andthe
+alltimeactualcurrent-firstsixmatrixtail are correctly bound. Baseclaims
+positiveM/start/probabilityr/WEIGHTEDc,6distincttailphases/least6/nonconv;
+rank/rows/rootidentity/stability/copies remain separate. Fullauditfiles
+savedandrootsentgates. No compiler, solvercheck or worker byAgent4.
+
+A2fullB/C/applicabilityanalyticPASS received; explicittopology/measure
+Leanbindingsstillpending andno liveindexcuts authorized. Our exactB/C
+packetd170698b preserves all source/manuscript/contexthashes. The human
+requestedglobal2xnconvergence remainsOPEN despite these partiallemmas.
+
+## 2026-11-16 17:52 UTC — finite excursion horizon peer gate
+
+At root's request, read all4sections of A2's new companion440e6659.
+Full analyticPASS confirms fixed-data local-square premise, actual
+beta<=1 outward velocity loss, inward state loss, positive/negative
+reflected order arguments, one flat maximum and edge-small-state
+allowances. B=2ceil(W/((1-mu_bar)delta))+6 safely bounds one-sided
+avoiding blocks; same-direction entry gaps are at most2B+2. No least
+period bound, global convergence or new query cut follows. Full peer
+record saved; zero numerical runs, searches or compilers.
+
+## 2026-11-16 18:06 UTC — finite return cover and new formal Lemma A
+
+Wrote full finite_crossing_return_cover proof7dcad967 before any
+implementation. Closed crossing section includes axes/excludes the
+fixed point; local target square needs certified convergence after
+entry, not invariance. With the proved event horizon and ALL branch
+inclusions, finite acyclic return graph gives safe scalar hitting
+bound2+(M+1)R and excludes periodic/Cantor avoiding itineraries alike.
+No actual cover/search or structure-alone periodic theorem claimed.
+Four-file manifest13f946d1, full A2analyticPASS received; A3pending.
+
+At root's request, fully audited new anti8 monodromy algebra. Found
+initial proof093d's raw clearing-factor prose error; owner preserved
+initial source and revised proof4e9241fe/checkerf6a0ef80, pureproducer
+da18unchanged. Revised manifestba4c62cc gatePASS. Own universal symbolic
+ten identities plus9 genuine raw four-step forward-jet compositions/
+36steps passed18:04:11–14. Corrected authorchecker180/360/180/45/90
+replay18:04:32PASS. Fixed physical parameters are differentiated BEFORE
+eta elimination, temporal matrix order and positive clearing correct.
+No actual anti8tuple, formal index premise, cut or query change.
+
+New formal LemmaA262eff83 received full three-body/499line review and
+18hash/14module closure PASS18:06:13. Actual Q0=1/v,Q1=1 seed is SAME
+(K,v); actual scalar history/profile and normalized-Q limit discharge
+R1_original without unresolved universal hscalar. Original positive
+scaling limit, equal-total margins, equilibrium and both-strict-sides
+contrapositive are correctly proved. No global/horizon/energy/topology
+claim. Parent/A3notified; zero duplicatecompiler byAgent4.
+
+## 2026-11-16 18:17 UTC — topology closure scope and new finite gates
+
+A3full B/C/applicability plus supporting-source read PASS18:09:40;
+all10d170 hashes match. Both independent analytic peer gates nowclosed,
+while measure/Green/indexLean clients remain pending. A3also full
+finite-return-cover read/4hash13f946 gatePASS18:11:41, matching A2.
+No actual cover/return branch certificate, periodic classification or
+new index cut is claimed. Primary planar literature was checked for
+scope only; its larger topological examples are not physical examples.
+
+New separate minimal-set reductionbec48229/three-file eae5dbc4 written
+before use: every nonconvergent compact absorbed orbit contains a
+minimal invariant set disjoint from the sink. Finite implies a genuine
+cycle; infinite has no isolated points. EVERY compact minimal system
+already has uniformly bounded visits to each relative open set, so
+bounded crossing gaps do not eliminate aperiodicity by themselves.
+This analytic compactness/Zorn companion is not a universal theorem,
+implementation or formal client. Peer review requested before use.
+
+Full A2/A3output-energy routed83506dc(all6sections) and conditional-
+information294c1832(all5sections) received A4analyticPASS. Zero-mu-safe
+primitive and exact1/m ISS coefficient, local rational square/horizon,
+same-history transfer, conditional binary identity/column projection
+and finite-block boundary indices allcheck. No actual forcing-decay or
+signed mean-to-work inference is supplied. Peerrecords/sourcecheck saved.
+
+Rootnewwide row-deletion proof4bd4746d/wrapper99fd5b96/driver9ad04588
+fullyread with unchanged physical helper16729/fixedc315/QR30a32712.
+Six short wrapper controlsPASS; continued AND fixed-endpoint correction
+both usewide8192QR, so the old1024 guard is absent throughout. Exact
+weightedc, prescribed actual removed probabilities and fixed retained
+total are preserved, rational endpoint recorrected as a new model.
+Saved full source/scope audit and receipt, parentinformed. No production
+driver/physical initial correction/raw-Jacobian run byAgent4. Rootowns
+possibleoneCPU numerical launch and independent raw/initial checks.

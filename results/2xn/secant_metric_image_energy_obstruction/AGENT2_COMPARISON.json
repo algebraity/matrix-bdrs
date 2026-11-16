@@ -1,0 +1,12 @@
+{
+  "agent": "Agent2",
+  "status": "PASS full proof/checker and exact match of all directed rectangles/data/bounds",
+  "started_utc": "2026-11-16T15:36:32.863134+00:00",
+  "stopped_utc": "2026-11-16T15:36:32.863161+00:00",
+  "author_certificate_sha256": "2bcf306167a693b1da870037da3aef10a330ed7fe88cad9a810431a744c5b86c",
+  "own_replay_sha256": "1f343214c89fd5df83e90907d1ed904b214ff69e6dd5f9c41790bea7b77b76fa",
+  "rectangle_count": 624,
+  "endpoint_bound_sha256": "7e973af693a1d82ed857366fd2dbc6188551f007accf1d485243d7d3cbf30ddb",
+  "all_selected_exact_fields_match": true,
+  "scope": "One image-restricted candidate-energy obstruction after two exact original updates; no periodic or nonconvergence claim."
+}

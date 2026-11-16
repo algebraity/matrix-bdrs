@@ -1,0 +1,18 @@
+{
+  "started_utc": "2026-11-16T17:34:51.470806+00:00",
+  "stopped_utc": "2026-11-16T17:34:51.479651+00:00",
+  "source": "/hdd/math/matrix-bdrs/.work/seven-five-claude-certification-20261116-1730/realcand_7x5_seed6_1.json",
+  "source_sha256": "d45c31352d91714c359ba8e3d62630b62ebcc5d609fab96764fde27212688f02",
+  "output_sha256": "3ce5f4c8703765b86948d0112eb1b3264a1156640db06ddd0e64f7c7bd186e79",
+  "preparation_sha256": "f42f00a6bcda172f89063462aa95c4cbf6c14a51481bc0eb866be24ad47a3830",
+  "digits": 300,
+  "shape": [
+    7,
+    5
+  ],
+  "period": 6,
+  "positive_rational_model": true,
+  "exact_probability_marginals": true,
+  "kernel_row_maxima_exactly_one": true,
+  "scope": "Exact rationalized model and approximate state only; independent interval certification required."
+}

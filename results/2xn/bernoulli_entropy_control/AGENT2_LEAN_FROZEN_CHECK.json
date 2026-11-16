@@ -1,0 +1,16 @@
+{
+  "status": "PASS full three-source semantic read and frozen hash audit",
+  "reviewer": "Agent2",
+  "recorded_utc": "2026-11-16T17:00:03.448345+00:00",
+  "manifest_sha256": "e6ac870542b0a9bdfb72d24748a3e1ec6b663ed10caf378b7ebb488701b92ea0",
+  "matched_files": 21,
+  "all_hashes_match": true,
+  "new_sources_fully_read": [
+    "lean/2xn/bernoulli_entropy_control/ActualElasticity.lean",
+    "lean/2xn/bernoulli_entropy_control/ElasticityCurvature.lean",
+    "lean/2xn/bernoulli_entropy_control/ElasticityMoments.lean"
+  ],
+  "compiler_runs_by_this_audit": 0,
+  "solver_checks": 0,
+  "scope": "Actual finite Bernoulli sharp elasticity/quarter curvature and zero-safe exponential transport only. No velocity curvature, full entropy theorem, amplitude theorem or global convergence client."
+}

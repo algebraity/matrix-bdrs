@@ -1,0 +1,173 @@
+{
+  "status": "FAIL",
+  "started_utc": "2026-11-16T16:57:20.639331+00:00",
+  "stopped_utc": "2026-11-16T16:58:55.501697+00:00",
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-physical-elasticity-cold-isolated/.work/lean",
+  "manifest_sha256": "e6ac870542b0a9bdfb72d24748a3e1ec6b663ed10caf378b7ebb488701b92ea0",
+  "files_checked": 21,
+  "all_main_and_copied_hashes_match": true,
+  "entrypoint": "code/2xn/bernoulli_entropy_control/check_lean.sh",
+  "canonical_whole_driver_run": true,
+  "ordered_modules": [
+    "lean/general/dynamics -o .work/lean/Cycle.olean lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics -o .work/lean/Dynamics.olean lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction -o .work/lean/ProjectiveReduction.olean lean/general/projective_reduction/ProjectiveReduction.lean",
+    "lean/2xn/row_ratio_reduction -o .work/lean/RowRatio.olean lean/2xn/row_ratio_reduction/RowRatio.lean",
+    "lean/2xn/row_ratio_reduction -o .work/lean/ColumnEquations.olean lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+    "lean/2x2/implicit_energy -o .work/lean/ImplicitEnergy.olean lean/2x2/implicit_energy/ImplicitEnergy.lean",
+    "lean/2x2/implicit_energy -o .work/lean/ScalarBridge.olean lean/2x2/implicit_energy/ScalarBridge.lean",
+    "lean/mx2/implicit_energy_extension -o .work/lean/TwoColumn.olean lean/mx2/implicit_energy_extension/TwoColumn.lean",
+    "lean/2xn/no_period_four -o .work/lean/TwoRowProperties.olean lean/2xn/no_period_four/TwoRowProperties.lean",
+    "lean/2xn/bernoulli_momentum -o .work/lean/BernoulliMoments.olean lean/2xn/bernoulli_momentum/BernoulliMoments.lean",
+    "lean/2xn/bernoulli_momentum -o .work/lean/BernoulliMixture.olean lean/2xn/bernoulli_momentum/BernoulliMixture.lean",
+    "lean/2xn/bernoulli_momentum -o .work/lean/BernoulliDegenerate.olean lean/2xn/bernoulli_momentum/BernoulliDegenerate.lean",
+    "lean/2xn/bernoulli_momentum -o .work/lean/BernoulliLogMomentum.olean lean/2xn/bernoulli_momentum/BernoulliLogMomentum.lean",
+    "lean/2xn/bernoulli_momentum -o .work/lean/BernoulliResponse.olean lean/2xn/bernoulli_momentum/BernoulliResponse.lean",
+    "lean/2xn/bernoulli_entropy_control -o .work/lean/ElasticityMoments.olean lean/2xn/bernoulli_entropy_control/ElasticityMoments.lean",
+    "lean/2xn/bernoulli_entropy_control -o .work/lean/ActualElasticity.olean lean/2xn/bernoulli_entropy_control/ActualElasticity.lean",
+    "lean/2xn/bernoulli_entropy_control -o .work/lean/ElasticityCurvature.olean lean/2xn/bernoulli_entropy_control/ElasticityCurvature.lean"
+  ],
+  "ordered_module_exit_codes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "module_objects": [
+    {
+      "source": "lean/general/dynamics/Cycle.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-physical-elasticity-cold-isolated/.work/lean/Cycle.olean",
+      "bytes": 257632
+    },
+    {
+      "source": "lean/general/dynamics/Dynamics.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-physical-elasticity-cold-isolated/.work/lean/Dynamics.olean",
+      "bytes": 249920
+    },
+    {
+      "source": "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-physical-elasticity-cold-isolated/.work/lean/ProjectiveReduction.olean",
+      "bytes": 859224
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/RowRatio.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-physical-elasticity-cold-isolated/.work/lean/RowRatio.olean",
+      "bytes": 461688
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-physical-elasticity-cold-isolated/.work/lean/ColumnEquations.olean",
+      "bytes": 474712
+    },
+    {
+      "source": "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-physical-elasticity-cold-isolated/.work/lean/ImplicitEnergy.olean",
+      "bytes": 879488
+    },
+    {
+      "source": "lean/2x2/implicit_energy/ScalarBridge.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-physical-elasticity-cold-isolated/.work/lean/ScalarBridge.olean",
+      "bytes": 375496
+    },
+    {
+      "source": "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-physical-elasticity-cold-isolated/.work/lean/TwoColumn.olean",
+      "bytes": 886768
+    },
+    {
+      "source": "lean/2xn/no_period_four/TwoRowProperties.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-physical-elasticity-cold-isolated/.work/lean/TwoRowProperties.olean",
+      "bytes": 336224
+    },
+    {
+      "source": "lean/2xn/bernoulli_momentum/BernoulliMoments.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-physical-elasticity-cold-isolated/.work/lean/BernoulliMoments.olean",
+      "bytes": 381552
+    },
+    {
+      "source": "lean/2xn/bernoulli_momentum/BernoulliMixture.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-physical-elasticity-cold-isolated/.work/lean/BernoulliMixture.olean",
+      "bytes": 590304
+    },
+    {
+      "source": "lean/2xn/bernoulli_momentum/BernoulliDegenerate.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-physical-elasticity-cold-isolated/.work/lean/BernoulliDegenerate.olean",
+      "bytes": 255624
+    },
+    {
+      "source": "lean/2xn/bernoulli_momentum/BernoulliLogMomentum.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-physical-elasticity-cold-isolated/.work/lean/BernoulliLogMomentum.olean",
+      "bytes": 405696
+    },
+    {
+      "source": "lean/2xn/bernoulli_momentum/BernoulliResponse.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-physical-elasticity-cold-isolated/.work/lean/BernoulliResponse.olean",
+      "bytes": 499600
+    },
+    {
+      "source": "lean/2xn/bernoulli_entropy_control/ElasticityMoments.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-physical-elasticity-cold-isolated/.work/lean/ElasticityMoments.olean",
+      "bytes": 576224
+    },
+    {
+      "source": "lean/2xn/bernoulli_entropy_control/ActualElasticity.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-physical-elasticity-cold-isolated/.work/lean/ActualElasticity.olean",
+      "bytes": 545760
+    },
+    {
+      "source": "lean/2xn/bernoulli_entropy_control/ElasticityCurvature.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-physical-elasticity-cold-isolated/.work/lean/ElasticityCurvature.olean",
+      "bytes": 287248
+    }
+  ],
+  "top_axiom_lists": {
+    "BDRS.TwoRow.Elasticity.cauchy_moment_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Elasticity.actual_damping_derivative_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Elasticity.actual_damping_derivative_quarter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Elasticity.actual_damping_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Elasticity.actual_diagonal_curvature": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Elasticity.actual_eta_transport": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": [
+    "module order"
+  ],
+  "log": "/hdd/math/matrix-bdrs/.work/root-physical-elasticity-cold.log",
+  "scope": "Exact finite weighted-Cauchy physical Bernoulli elasticity: same actual mu derivative |mu_prime|<=mu*(1-mu)<=1/4, global quarter-Lipschitz control, actual diagonal log second-derivative bound, eta derivative bound and eta exponential transport including zero variance. Positive probability column masses explicit. No full entropy inequality, velocity-curvature/cyclic-amplitude theorem, energy, velocity summability, global convergence, periodic witness or solver result."
+}

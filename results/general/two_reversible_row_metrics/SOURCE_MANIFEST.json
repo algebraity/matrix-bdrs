@@ -1,0 +1,10 @@
+{
+  "recorded_utc": "2026-11-16T18:24:46.916051+00:00",
+  "scope": "Full analytic two-reversible-metric derivation and independent finite Fraction calibration; specialized Lean/global convergence/periodic exclusions pending.",
+  "files": {
+    "proofs/general/two_reversible_row_metrics/PROOF.md": "d2036558b3787c616e795e58a611c4a157cb961ca2e1e90be3ae25846063f151",
+    "code/general/two_reversible_row_metrics/check.py": "abce56fbe4c0f5fe0daa140bb730370bc17a1a1eaf00e6a21cb9f286395ad1d6",
+    "results/general/two_reversible_row_metrics/exact_check.json": "297e37b1c0d1456f8b2ed20fb4ebd0f22bcd1ef08a26268575d1071d181cce3b",
+    "results/general/two_reversible_row_metrics/REPORT.md": "10122ed2179bbc8fdf9ed5f51dfc367a84d1258a85ade5c0b3c4db7371e09236"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "status": "PASS exact ground-state covariance geometry",
+  "started_utc": "2026-11-16T16:09:39.361675+00:00",
+  "stopped_utc": "2026-11-16T16:09:39.471505+00:00",
+  "fixtures": 10,
+  "arbitrary_signed_bilinear_identities": 40,
+  "cross_sign_and_pair_expansions": 360,
+  "strict_correlation_controls": 360,
+  "exact_Gram_rank_controls": 40,
+  "records": [
+    {
+      "distinct_poles": 1,
+      "support_entries": 1,
+      "target": "1",
+      "total_mass": "7/5",
+      "rho": "1/3",
+      "all_identities_exact": true
+    },
+    {
+      "distinct_poles": 1,
+      "support_entries": 1,
+      "target": "1/3",
+      "total_mass": "7/5",
+      "rho": "1/9",
+      "all_identities_exact": true
+    },
+    {
+      "distinct_poles": 2,
+      "support_entries": 2,
+      "target": "1",
+      "total_mass": "7/5",
+      "rho": "7/13",
+      "all_identities_exact": true
+    },
+    {
+      "distinct_poles": 2,
+      "support_entries": 2,
+      "target": "1/3",
+      "total_mass": "7/5",
+      "rho": "17/60",
+      "all_identities_exact": true
+    },
+    {
+      "distinct_poles": 2,
+      "support_entries": 3,
+      "target": "1",
+      "total_mass": "7/5",
+      "rho": "37/43",
+      "all_identities_exact": true
+    },
+    {
+      "distinct_poles": 2,
+      "support_entries": 3,
+      "target": "1/3",
+      "total_mass": "7/5",
+      "rho": "95/213",
+      "all_identities_exact": true
+    },
+    {
+      "distinct_poles": 3,
+      "support_entries": 3,
+      "target": "1",
+      "total_mass": "7/5",
+      "rho": "401/1029",
+      "all_identities_exact": true
+    },
+    {
+      "distinct_poles": 3,
+      "support_entries": 3,
+      "target": "1/3",
+      "total_mass": "7/5",
+      "rho": "391/1539",
+      "all_identities_exact": true
+    },
+    {
+      "distinct_poles": 4,
+      "support_entries": 4,
+      "target": "1",
+      "total_mass": "7/5",
+      "rho": "1042/2783",
+      "all_identities_exact": true
+    },
+    {
+      "distinct_poles": 4,
+      "support_entries": 4,
+      "target": "1/3",
+      "total_mass": "7/5",
+      "rho": "21577/118563",
+      "all_identities_exact": true
+    }
+  ],
+  "checker_sha256": "b4be4cbf66fe739c19a4eebb4f4cb10c4557f4385bb3711f584f5e957d1b8dbd",
+  "proof_sha256": "31b208b64da9c20b426b2ebb042180ec788fe57916f8ac827b25b4cc81f2a49a",
+  "arithmetic": "Exact unbounded Fraction bilinear forms, pair expansions and Gaussian ranks",
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "scope": "Static covariance/cross-state geometry only; no energy decrease, orbit, period exclusion or convergence theorem."
+}

@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T15:42:28.040670+00:00",
+  "stopped_utc": "2026-11-16T15:42:28.123501+00:00",
+  "source_hashes": {
+    "/hdd/math/matrix-bdrs/code/general/solver_backend_compare_cnf.py": "8988b584c388b97e2ab5efc7c53042341458054a27328be43d0b2ce344d6b881",
+    "/hdd/math/matrix-bdrs/.work/backend-queries-20261116-1535/strict-hermite-p6.smt2": "80bd8a418dbd2c13094ad5f669d33af0328d019ca5f17b8de00af17a3ec8f4ef"
+  },
+  "runtime": ".work/two-row-strict-hermite-p6-noelim-20261116-1542",
+  "backend": "smt_no_elimination",
+  "seed": 17,
+  "variables": 88,
+  "assertions": 100,
+  "exact_AST_forwarding": true,
+  "prior_full_query_audit": "AGENT4_PRELAUNCH.json",
+  "prior_full_query_audit_sha256": "c062378728540ce1d069aee78d1e1e4a9be1795c18b38dce855e02d1d6f26aeb",
+  "solver_checks_run": 0,
+  "scope": "Same strict sufficient Hermite input with previously reviewed solve_eqs=False backend. No solver result or physical periodic witness."
+}

@@ -1,0 +1,19 @@
+{
+  "recorded_utc": "2026-11-16T15:33:23.862907+00:00",
+  "status": "Complete analytic proof and exact finite calibration; independent review receipts separate",
+  "scope": "Two literal six-words and open semialgebraic word families excluded for every positive rho/finite positive column measure; not all-period or convergence theorem.",
+  "files": {
+    "proofs/2xn/all_rho_six_word_exclusion/PROOF.md": "86dcf6803b1651e375b2f3eb4a0f55ed6e561e08eea96e469101b36dcb2ac202",
+    "proofs/2xn/all_rho_six_word_exclusion/SIMPLER_POINT_CERTIFICATES.md": "478cfa74db6d1565e4cd3871ca04d36c89e4ca2bbcc7e71234fa788dfa9a34e9",
+    "code/2xn/all_rho_six_word_exclusion/check.py": "c88edbef439e4f77d5350f1fab1c6754e1a7b42a1f760ad70a1a882f782fa3aa",
+    "code/2xn/all_rho_six_word_exclusion/check_direct.py": "99162b0ef6b87ac0213441c84d28661523d5fda03e75f922ca8e80e0aad52868",
+    "results/2xn/all_rho_six_word_exclusion/exact_check.json": "2a1dbdac8aede1af610e189abc4c543d6e748a80a439900ae3b43d3cf19c32fe",
+    "results/2xn/all_rho_six_word_exclusion/direct_exact_check.json": "bb9280696f7bd326ce0b9371d4933f13ad45711df148dec16bccdf4b4c2908d9",
+    "proofs/2xn/row_ratio_reduction/PROOF.md": "3d40435e8831fdf60af2c9190975a9cda34b8d249f7cbe2c6afc1d6f0ced18a5"
+  },
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "lean_binding": "specialized combined result pending",
+  "production_queries_unchanged": true
+}

@@ -1,0 +1,22 @@
+{
+  "status": "PASS exact symmetric family physical calibration",
+  "started_utc": "2026-11-16T17:05:23.153588+00:00",
+  "stopped_utc": "2026-11-16T17:05:23.169842+00:00",
+  "arithmetic": "Exact unbounded Fractions; no numerical root",
+  "cleared_phase_response_controls": 54,
+  "compressed_phase_controls": 18,
+  "positive_eta_elimination_controls": 8,
+  "reciprocal_transition_response_controls": 90,
+  "exact_fixed_point_controls": 12,
+  "literal_original_matrix_updates": 24,
+  "distinct_output_injectivity_controls": 12,
+  "solver_checks": 0,
+  "worker_launches": 0,
+  "source_hashes": {
+    "proofs/2x3/symmetric_antiperiodic_family/PROOF.md": "a64386b6c871a56ddbf9143ebcc0cd5d41ac3cd46892f600cf5308688c3ccacb",
+    "proofs/2x3/symmetric_antiperiodic_family/EMITTER_SPEC.md": "a80bc4ab62e8caea7a9cd91c3ec00b51dc51394517b70c337476bd521fb34b70",
+    "code/2x3/symmetric_antiperiodic_family/polynomials.py": "f6d1f9e553d8fa7730affbbab7c1e9e15e1f85cce99f9ce910ceb75bd0af7fad",
+    "code/2x3/symmetric_antiperiodic_family/check.py": "10768efabb074acd414f5ae654ef4a38d1e8beabe7e59c1174e6bf122ccc593a"
+  },
+  "scope": "Finite algebra and literal positive original-prefix controls only. No nonconstant cyclic feasible tuple, physical counterexample, general two-row convergence or solver verdict."
+}

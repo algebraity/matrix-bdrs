@@ -1,0 +1,12 @@
+{
+  "status": "PASS full six-section analytic/source review and exact independent range computation",
+  "recorded_utc": "2026-11-16T15:45:14.053393+00:00",
+  "manifest_sha256": "f37373899ef462e25d1527fb35635ca8929c37edaee0488173f96ecb4d378b9b",
+  "files_checked": 6,
+  "all_frozen_hashes_match": true,
+  "fresh_main_replay": "AGENT3_EXACT_REPLAY.json",
+  "independent_restricted_range_check": "AGENT3_RANGE_CHECK.json",
+  "solver": null,
+  "compiler": null,
+  "scope": "Complete bounded-positive-pole Hermite realization iff; no feasible cyclic word or global two-row convergence claim."
+}

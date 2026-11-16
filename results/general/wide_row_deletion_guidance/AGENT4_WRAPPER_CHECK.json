@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "author": "agent4",
+  "started_utc": "2026-11-16T18:16:32.959929+00:00",
+  "finished_utc": "2026-11-16T18:16:32.962653+00:00",
+  "source_hashes": {
+    "proofs/general/wide_row_deletion_guidance/PROOF.md": "4bd4746d04bec069556a2357bcac2ec80762c1d625c5d3df766838c095548622",
+    "code/general/wide_row_deletion_guidance/wide_model.py": "99fd5b9600a39f4c2a5df7e9892600eece05271f858edc3b1b57619a1411ba65",
+    "code/general/wide_row_deletion_guidance/run.py": "9ad04588fc125896b7f460be68de4cfaab2f622596f2490b091bfff9c6fc780c",
+    "code/general/periodic_row_kernel_controls_generic.py": "16729d3879af86fabc74e5014f03621b46cc86c77b1244dc6bd687b873572353",
+    "code/general/merge_six_columns.py": "c315427fb9f7b9a590a15c52623bfe7ed716541409c0b77b8bd283b3d1b18833",
+    "code/general/minimum_norm_qr.py": "30a32712c718fbe805778d3da33273b530ef1f9084b5e2b7ff5618d2fe3b08f2",
+    ".work/agent4-wide/audit_wrapper.py": "c85c154f2d3ec2f45fd09071be69398a6663661c3093c88e5484bb98597f252e"
+  },
+  "controls": [
+    "successful QR correction above the legacy1024 guard",
+    "explicit smaller coordinate bound is enforced",
+    "nonfinite initial coordinate is rejected",
+    "a vanishing residual does not bypass the phase guard",
+    "zero numerical rank fails finitely without a certificate claim",
+    "continuation and fixed endpoint both delegate the unchanged residual with wide correction"
+  ],
+  "unchanged_legacy_physical_sources": true,
+  "scope": "Finite wrapper-policy and delegate controls; full source semantics separately read. No production driver, raw derivative replay, initial physical correction or interval certification was executed by this audit."
+}

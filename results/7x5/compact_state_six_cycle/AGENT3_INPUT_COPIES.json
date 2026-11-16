@@ -1,0 +1,18 @@
+{
+  "status": "PASS exact byte copies, same fixed models",
+  "recorded_utc": "2026-11-16T17:41:33.625853+00:00",
+  "files": [
+    {
+      "original": "results/7x5/claude_tropical_candidate/compact_interval_certificate.json",
+      "copy": "results/7x5/compact_state_six_cycle/interval_certificate.json",
+      "sha256": "632280120e6c4fb5d2d1224155fe1c8ad1842b0de4554240d6f205458ee24246",
+      "byte_identical": true
+    },
+    {
+      "original": ".work/seven-five-claude-certification-20261116-1730/compact_shooting_packet.json",
+      "copy": "results/7x5/compact_state_six_cycle/shooting_packet.json",
+      "sha256": "3521b4e883816bacd5fe025e06ea2db22815459d1187cb0910701072220a23bd",
+      "byte_identical": true
+    }
+  ]
+}

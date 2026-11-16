@@ -1,0 +1,22 @@
+{
+  "status": "PASS independent exact threshold expressions",
+  "started_utc": "2026-11-16T17:41:38.371572+00:00",
+  "stopped_utc": "2026-11-16T17:41:38.430343+00:00",
+  "arithmetic": "Unbounded Fraction raw physical formulas/probabilities",
+  "raw_step_controls": 32,
+  "column_factor_controls": 104,
+  "moment_product_controls": 64,
+  "full_window_controls": 104,
+  "absorbing_interval_constant_controls": 36,
+  "constant_ratio_controls": 1,
+  "rejected_float_controls": 3,
+  "solver_checks": 0,
+  "worker_launches": 0,
+  "quadrature_calls": 0,
+  "source_hashes": {
+    "proofs/2xn/threshold_jump_energy/PROOF.md": "518c02b47e59157a571f8995c78f441777b2df7fb28243826904aec23a2df5e7",
+    "code/2xn/threshold_jump_energy/expressions.py": "2623aaeb6e984485a407c50468518d5e61ad36e2becfa045f94366cc662c97a7",
+    "code/2xn/threshold_jump_energy/independent_audit.py": "0dfbcf59dc1e59e8ac4f752638cb8ef55b69cd0812fd35b3dac5ce516302908e"
+  },
+  "scope": "Finite rational implementation/constant calibration only; not verification of a potential integral or universal convergence"
+}

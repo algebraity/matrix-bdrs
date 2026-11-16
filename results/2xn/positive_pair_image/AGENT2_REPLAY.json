@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T15:39:07.415621+00:00",
+  "stopped_utc": "2026-11-16T15:39:07.419614+00:00",
+  "checker_sha256": "52cd13c31c7bb1ab45923c861a70c6caab7a564153f7d60a4267f61c9161957f",
+  "proof_sha256": "2c30d2c66eeee1faeee1c48fcb9e3366a696aded1296e6d0f6519a30004a8107",
+  "arithmetic": "Exact unbounded Fraction image/inverse/Bernoulli identities",
+  "nonconstant_image_cases": 18,
+  "corrected_counterexample_pair_outside_first_image": true,
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "scope": "Exact pair image and backward-positive-history distinction; no energy inequality, periodic exclusion or convergence theorem."
+}

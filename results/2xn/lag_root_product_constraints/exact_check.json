@@ -1,0 +1,28 @@
+{
+  "status": "PASS exact lag-root product-constraint controls",
+  "started_utc": "2026-11-16T16:50:49.386900+00:00",
+  "stopped_utc": "2026-11-16T16:50:49.415577+00:00",
+  "arithmetic": "Unbounded Fraction arithmetic; roots exactly calibrated, not approximated",
+  "rational_positive_roots": 36,
+  "transition_monotonicity_controls": 72,
+  "strict_geometric_root_brackets": 108,
+  "ordered_current_root_polynomial_controls": 72,
+  "excluded_ordered_control_words": 2,
+  "surviving_necessary_cut_control_words": 1,
+  "new_normalized_necessary_cuts": [
+    "b*f<e",
+    "b*d<c*e",
+    "c<d*f",
+    "c<e^2",
+    "b^2<d*f"
+  ],
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "source_hashes": {
+    "proofs/2xn/lag_root_product_constraints/PROOF.md": "839d8849d91eaf2b405014092ed7c39cf4db282781b5df057dd103284e1031a6",
+    "code/2xn/lag_root_product_constraints/check.py": "e129437bf6671c91567004b69000e5b8147ce49403bcda20cf2421e461e28391",
+    "proofs/2xn/six_cycle_ordering/PROOF.md": "2c6f918910057020edc7157bd12c1fee838e7da79125aa620632d00ab46dd0b4"
+  },
+  "scope": "Supports universal monotone lag-root proof. No physical cycle, exhaustive six-word exclusion, general UNSAT, combined formal binding or global convergence."
+}

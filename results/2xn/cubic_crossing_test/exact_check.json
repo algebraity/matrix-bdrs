@@ -1,0 +1,14 @@
+{
+  "status": "PASS exact cubic crossing controls",
+  "started_utc": "2026-11-16T15:42:14.664885+00:00",
+  "stopped_utc": "2026-11-16T15:42:14.670711+00:00",
+  "factored_polynomial_controls": 132,
+  "actual_noncyclic_response_pairs": 18,
+  "arithmetic": "Exact unbounded Fraction sign/discriminant/factor identities; no root approximation or solver",
+  "checker_sha256": "4e04df2f9b28b9d91e85edaa500f1b50756636d8b5e01ee81a91679322306530",
+  "proof_sha256": "a1a66c1bd2f0485dd47c6bdbe2d22ae61e2de9bd5c8049050a0a900d2de67350",
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "scope": "Complete positive-axis cubic sign-change test and necessary actual phase-pair application; no global convergence or all-period exclusion."
+}

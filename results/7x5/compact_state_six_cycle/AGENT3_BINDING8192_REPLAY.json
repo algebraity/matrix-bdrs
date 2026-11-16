@@ -1,0 +1,32 @@
+{
+  "shape": [
+    7,
+    5
+  ],
+  "period": 6,
+  "shooting_packet_sha256": "3521b4e883816bacd5fe025e06ea2db22815459d1187cb0910701072220a23bd",
+  "state_packet_sha256": "632280120e6c4fb5d2d1224155fe1c8ad1842b0de4554240d6f205458ee24246",
+  "status": "PASS",
+  "started_utc": "2026-11-16T17:41:33.802983+00:00",
+  "stopped_utc": "2026-11-16T17:41:35.398749+00:00",
+  "checker_sha256": "7f2969c8d2cae9251d20fb96c067c5eda06ef5ec7a8dc8a8efa343d56702371e",
+  "unknowns": 24,
+  "probability_entries_checked": 420,
+  "exact_center_ratios_checked": 24,
+  "center_matrix_entries_checked": 576,
+  "preconditioner_infinity_norm_below": "64",
+  "actual_preconditioner_infinity_norm": "780448920745569408065/18446744073709551616",
+  "approximate_jacobian_error_below": "1/1000000",
+  "coarse_entry_error_below": "1/10000000000",
+  "strict_self_map": true,
+  "contraction_upper_from_loose_bounds": "56328131/48828125000000",
+  "phase_pairs_separated": 15,
+  "rounding_packet_sha256": "91022fba97be812c06245dafc640a6aafb1c9ef31c45cf68392fd3928f3a7422",
+  "center_packet_sha256": "b4aed5d1a96f8806048352f688a8e559e0dfa906383f6d233603f9f6dd6c2aaa",
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "arithmetic": "Unbounded exact integers and Fractions; no production/exporter imports",
+  "producer": "Agent3; AGENT4-prefixed compatibility filenames do not attribute the generation to Agent4",
+  "legacy_packet_names_retained_for_template_compatibility": true
+}

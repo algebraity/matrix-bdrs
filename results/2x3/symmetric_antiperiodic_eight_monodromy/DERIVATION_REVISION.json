@@ -1,0 +1,13 @@
+{
+  "status": "Corrected during pre-use peer review",
+  "discovered_by": "Agent4",
+  "initial_proof_sha256": "093d044880c962bba6d3b38b436763cbc0415b582380921a5835815c91637c89",
+  "revised_proof_sha256": "4e9241fe159b2fce8db671c7294371e16c19cf47aa642ebc5cc47ef9ca3d6fbd",
+  "producer_sha256_unchanged": "da18fee01e36a1aacba9d4e846b31365fc665bcb548cd0baefe086b022da92ca",
+  "correction": "fRV^4 clears the already-common-denominator Np/Dp, not the raw physical moment response. Actual raw clearing factor is fR(U+V)^2P^2/V^2; normalized masses multiply this by1+2eta.",
+  "new_exact_checks": 360,
+  "initial_receipt": "INITIAL_ROOT_EXACT_CHECK.json",
+  "current_receipt": "ROOT_EXACT_CHECK.json",
+  "source_revision_used_by_solver": false,
+  "initial_sources_preserved": ".work/anti8-monodromy-initial-20261116-1802"
+}

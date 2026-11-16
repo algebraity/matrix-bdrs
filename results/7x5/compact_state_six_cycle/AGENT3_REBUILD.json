@@ -1,0 +1,720 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T17:50:06.199856+00:00",
+  "stopped_utc": "2026-11-16T17:54:14.662618+00:00",
+  "exit_code": 0,
+  "manifest_sha256": "3fc86a077e27220659f110b1ef0d3a2ba6cfc288beb151e4b60bfa455fdf13b6",
+  "manifest_hash_checks": {
+    "main": true,
+    "copy": true
+  },
+  "canonical_whole_driver_run": true,
+  "private_cache_empty_before": true,
+  "method": "Fresh private copy, empty project olean cache, complete unchanged canonical 31-module driver. Shared installed Mathlib dependencies are read-only. Every main/copied frozen source/packet hash, compiler order/exit, nonempty object and named top axiom report checked.",
+  "module_count": 31,
+  "file_count": 41,
+  "pre_source_hash_checks": {
+    "code/7x5/compact_state_six_cycle/audit_lean_literals.py": true,
+    "code/7x5/compact_state_six_cycle/check_lean.sh": true,
+    "code/7x5/compact_state_six_cycle/export_binding8192.py": true,
+    "code/7x5/compact_state_six_cycle/generate_shooting_lean.py": true,
+    "code/general/lean/check.sh": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveCenterBounds.lean": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveCounterexample.lean": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveData.lean": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveIntegerChecks.lean": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFivePhysical.lean": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveProbabilities.lean": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveRoot.lean": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveRounding.lean": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveSelectorCheck.lean": true,
+    "lean/general/dynamics/Cycle.lean": true,
+    "lean/general/dynamics/Dynamics.lean": true,
+    "lean/general/finite_newton/FiniteNewtonBounds.lean": true,
+    "lean/general/finite_newton/FiniteNewtonRoot.lean": true,
+    "lean/general/periodic_state_multiple_shooting/PosteriorIntervalBounds.lean": true,
+    "lean/general/periodic_state_multiple_shooting/ShootingCenterApprox.lean": true,
+    "lean/general/periodic_state_multiple_shooting/ShootingDerivative.lean": true,
+    "lean/general/periodic_state_multiple_shooting/ShootingIntegerCenter.lean": true,
+    "lean/general/periodic_state_multiple_shooting/ShootingModel.lean": true,
+    "lean/general/periodic_state_multiple_shooting/ShootingRoot.lean": true,
+    "lean/general/periodic_state_multiple_shooting/ShootingScalarBounds.lean": true,
+    "lean/general/periodic_state_multiple_shooting/ShootingVariation.lean": true,
+    "lean/general/projective_cycle_realization/PositiveStateOrbit.lean": true,
+    "lean/general/projective_cycle_realization/PositiveStateRealization.lean": true,
+    "lean/general/projective_cycle_realization/ProjectiveLift.lean": true,
+    "lean/general/projective_cycle_realization/ProjectivePeriod.lean": true,
+    "lean/general/projective_reduction/ProjectiveReduction.lean": true,
+    "lean/mx6/rational_seed_parameter_certificate/AffinePosterior.lean": true,
+    "lean/mx6/rational_seed_parameter_certificate/ClosedBallRoot.lean": true,
+    "lean/mx6/rational_seed_parameter_certificate/ModelBounds.lean": true,
+    "lean/mx6/rational_seed_parameter_certificate/ModelDerivative.lean": true,
+    "lean/mx6/rational_seed_parameter_certificate/QuotientBounds.lean": true,
+    "proofs/7x5/compact_state_six_cycle/FORMAL_WEIGHTED_ROUTE.md": true,
+    "results/7x5/compact_state_six_cycle/AGENT4_DYADIC_CENTER_PACKET.json": true,
+    "results/7x5/compact_state_six_cycle/AGENT4_ROUNDING512_PACKET.json": true,
+    "results/7x5/compact_state_six_cycle/interval_certificate.json": true,
+    "results/7x5/compact_state_six_cycle/shooting_packet.json": true
+  },
+  "source_hash_checks": {
+    "code/7x5/compact_state_six_cycle/audit_lean_literals.py": true,
+    "code/7x5/compact_state_six_cycle/check_lean.sh": true,
+    "code/7x5/compact_state_six_cycle/export_binding8192.py": true,
+    "code/7x5/compact_state_six_cycle/generate_shooting_lean.py": true,
+    "code/general/lean/check.sh": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveCenterBounds.lean": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveCounterexample.lean": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveData.lean": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveIntegerChecks.lean": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFivePhysical.lean": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveProbabilities.lean": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveRoot.lean": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveRounding.lean": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveSelectorCheck.lean": true,
+    "lean/general/dynamics/Cycle.lean": true,
+    "lean/general/dynamics/Dynamics.lean": true,
+    "lean/general/finite_newton/FiniteNewtonBounds.lean": true,
+    "lean/general/finite_newton/FiniteNewtonRoot.lean": true,
+    "lean/general/periodic_state_multiple_shooting/PosteriorIntervalBounds.lean": true,
+    "lean/general/periodic_state_multiple_shooting/ShootingCenterApprox.lean": true,
+    "lean/general/periodic_state_multiple_shooting/ShootingDerivative.lean": true,
+    "lean/general/periodic_state_multiple_shooting/ShootingIntegerCenter.lean": true,
+    "lean/general/periodic_state_multiple_shooting/ShootingModel.lean": true,
+    "lean/general/periodic_state_multiple_shooting/ShootingRoot.lean": true,
+    "lean/general/periodic_state_multiple_shooting/ShootingScalarBounds.lean": true,
+    "lean/general/periodic_state_multiple_shooting/ShootingVariation.lean": true,
+    "lean/general/projective_cycle_realization/PositiveStateOrbit.lean": true,
+    "lean/general/projective_cycle_realization/PositiveStateRealization.lean": true,
+    "lean/general/projective_cycle_realization/ProjectiveLift.lean": true,
+    "lean/general/projective_cycle_realization/ProjectivePeriod.lean": true,
+    "lean/general/projective_reduction/ProjectiveReduction.lean": true,
+    "lean/mx6/rational_seed_parameter_certificate/AffinePosterior.lean": true,
+    "lean/mx6/rational_seed_parameter_certificate/ClosedBallRoot.lean": true,
+    "lean/mx6/rational_seed_parameter_certificate/ModelBounds.lean": true,
+    "lean/mx6/rational_seed_parameter_certificate/ModelDerivative.lean": true,
+    "lean/mx6/rational_seed_parameter_certificate/QuotientBounds.lean": true,
+    "proofs/7x5/compact_state_six_cycle/FORMAL_WEIGHTED_ROUTE.md": true,
+    "results/7x5/compact_state_six_cycle/AGENT4_DYADIC_CENTER_PACKET.json": true,
+    "results/7x5/compact_state_six_cycle/AGENT4_ROUNDING512_PACKET.json": true,
+    "results/7x5/compact_state_six_cycle/interval_certificate.json": true,
+    "results/7x5/compact_state_six_cycle/shooting_packet.json": true
+  },
+  "copied_hash_checks": {
+    "code/7x5/compact_state_six_cycle/audit_lean_literals.py": true,
+    "code/7x5/compact_state_six_cycle/check_lean.sh": true,
+    "code/7x5/compact_state_six_cycle/export_binding8192.py": true,
+    "code/7x5/compact_state_six_cycle/generate_shooting_lean.py": true,
+    "code/general/lean/check.sh": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveCenterBounds.lean": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveCounterexample.lean": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveData.lean": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveIntegerChecks.lean": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFivePhysical.lean": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveProbabilities.lean": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveRoot.lean": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveRounding.lean": true,
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveSelectorCheck.lean": true,
+    "lean/general/dynamics/Cycle.lean": true,
+    "lean/general/dynamics/Dynamics.lean": true,
+    "lean/general/finite_newton/FiniteNewtonBounds.lean": true,
+    "lean/general/finite_newton/FiniteNewtonRoot.lean": true,
+    "lean/general/periodic_state_multiple_shooting/PosteriorIntervalBounds.lean": true,
+    "lean/general/periodic_state_multiple_shooting/ShootingCenterApprox.lean": true,
+    "lean/general/periodic_state_multiple_shooting/ShootingDerivative.lean": true,
+    "lean/general/periodic_state_multiple_shooting/ShootingIntegerCenter.lean": true,
+    "lean/general/periodic_state_multiple_shooting/ShootingModel.lean": true,
+    "lean/general/periodic_state_multiple_shooting/ShootingRoot.lean": true,
+    "lean/general/periodic_state_multiple_shooting/ShootingScalarBounds.lean": true,
+    "lean/general/periodic_state_multiple_shooting/ShootingVariation.lean": true,
+    "lean/general/projective_cycle_realization/PositiveStateOrbit.lean": true,
+    "lean/general/projective_cycle_realization/PositiveStateRealization.lean": true,
+    "lean/general/projective_cycle_realization/ProjectiveLift.lean": true,
+    "lean/general/projective_cycle_realization/ProjectivePeriod.lean": true,
+    "lean/general/projective_reduction/ProjectiveReduction.lean": true,
+    "lean/mx6/rational_seed_parameter_certificate/AffinePosterior.lean": true,
+    "lean/mx6/rational_seed_parameter_certificate/ClosedBallRoot.lean": true,
+    "lean/mx6/rational_seed_parameter_certificate/ModelBounds.lean": true,
+    "lean/mx6/rational_seed_parameter_certificate/ModelDerivative.lean": true,
+    "lean/mx6/rational_seed_parameter_certificate/QuotientBounds.lean": true,
+    "proofs/7x5/compact_state_six_cycle/FORMAL_WEIGHTED_ROUTE.md": true,
+    "results/7x5/compact_state_six_cycle/AGENT4_DYADIC_CENTER_PACKET.json": true,
+    "results/7x5/compact_state_six_cycle/AGENT4_ROUNDING512_PACKET.json": true,
+    "results/7x5/compact_state_six_cycle/interval_certificate.json": true,
+    "results/7x5/compact_state_six_cycle/shooting_packet.json": true
+  },
+  "ordered_modules": [
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean",
+    "lean/general/projective_cycle_realization/ProjectiveLift.lean",
+    "lean/general/projective_cycle_realization/ProjectivePeriod.lean",
+    "lean/general/projective_cycle_realization/PositiveStateOrbit.lean",
+    "lean/general/projective_cycle_realization/PositiveStateRealization.lean",
+    "lean/mx6/rational_seed_parameter_certificate/ClosedBallRoot.lean",
+    "lean/mx6/rational_seed_parameter_certificate/QuotientBounds.lean",
+    "lean/mx6/rational_seed_parameter_certificate/AffinePosterior.lean",
+    "lean/mx6/rational_seed_parameter_certificate/ModelBounds.lean",
+    "lean/mx6/rational_seed_parameter_certificate/ModelDerivative.lean",
+    "lean/general/finite_newton/FiniteNewtonBounds.lean",
+    "lean/general/finite_newton/FiniteNewtonRoot.lean",
+    "lean/general/periodic_state_multiple_shooting/ShootingScalarBounds.lean",
+    "lean/general/periodic_state_multiple_shooting/ShootingModel.lean",
+    "lean/general/periodic_state_multiple_shooting/ShootingVariation.lean",
+    "lean/general/periodic_state_multiple_shooting/ShootingDerivative.lean",
+    "lean/general/periodic_state_multiple_shooting/ShootingRoot.lean",
+    "lean/general/periodic_state_multiple_shooting/PosteriorIntervalBounds.lean",
+    "lean/general/periodic_state_multiple_shooting/ShootingCenterApprox.lean",
+    "lean/general/periodic_state_multiple_shooting/ShootingIntegerCenter.lean",
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveData.lean",
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveIntegerChecks.lean",
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveProbabilities.lean",
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveRounding.lean",
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveSelectorCheck.lean",
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveCenterBounds.lean",
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveRoot.lean",
+    "lean/7x5/compact_state_six_cycle/CompactSevenFivePhysical.lean",
+    "lean/7x5/compact_state_six_cycle/CompactSevenFiveCounterexample.lean"
+  ],
+  "ordered_compiler_exits": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "objects": [
+    {
+      "source": "lean/general/dynamics/Cycle.lean",
+      "object": ".work/agent3-compact-seven-five-cold-isolated/.work/lean/Cycle.olean",
+      "bytes": 257632,
+      "sha256": "61d873b90cbbec8d3e206db89355d2b291ad1bfb5651e662802c7eb227faef1a"
+    },
+    {
+      "source": "lean/general/dynamics/Dynamics.lean",
+      "object": ".work/agent3-compact-seven-five-cold-isolated/.work/lean/Dynamics.olean",
+      "bytes": 249920,
+      "sha256": "dab06c5e1f452590b3d5ae900276239e5ede618c8e587c6d78b9baf9e732f0a9"
+    },
+    {
+      "source": "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "object": ".work/agent3-compact-seven-five-cold-isolated/.work/lean/ProjectiveReduction.olean",
+      "bytes": 859224,
+      "sha256": "cecaa73ee626b1f59674e46e74f443b621b86b86a54766d58badc2ed0b872b15"
+    },
+    {
+      "source": "lean/general/projective_cycle_realization/ProjectiveLift.lean",
+      "object": ".work/agent3-compact-seven-five-cold-isolated/.work/lean/ProjectiveLift.olean",
+      "bytes": 271256,
+      "sha256": "527dc5a79c3811f1b5baa904f800dd4ac804616db86abe37271115421cd91824"
+    },
+    {
+      "source": "lean/general/projective_cycle_realization/ProjectivePeriod.lean",
+      "object": ".work/agent3-compact-seven-five-cold-isolated/.work/lean/ProjectivePeriod.olean",
+      "bytes": 255728,
+      "sha256": "2f099b718c15855c35365ab1036489b3732326820c7c94eb2be397a73ab869eb"
+    },
+    {
+      "source": "lean/general/projective_cycle_realization/PositiveStateOrbit.lean",
+      "object": ".work/agent3-compact-seven-five-cold-isolated/.work/lean/PositiveStateOrbit.olean",
+      "bytes": 228008,
+      "sha256": "d51c262fe398c79e90556e6ef0da19eff60cb81b384b435f1b12579300d4e44d"
+    },
+    {
+      "source": "lean/general/projective_cycle_realization/PositiveStateRealization.lean",
+      "object": ".work/agent3-compact-seven-five-cold-isolated/.work/lean/PositiveStateRealization.olean",
+      "bytes": 226600,
+      "sha256": "c026e54794020edd1a3b91043a82cfc848df84f323c905fc36e2fec1bf00c558"
+    },
+    {
+      "source": "lean/mx6/rational_seed_parameter_certificate/ClosedBallRoot.lean",
+      "object": ".work/agent3-compact-seven-five-cold-isolated/.work/lean/ClosedBallRoot.olean",
+      "bytes": 123936,
+      "sha256": "fd151ad754cf77ea19991dbb047fb111ee371ddbb3f3caf4e959b1a848a5ae9b"
+    },
+    {
+      "source": "lean/mx6/rational_seed_parameter_certificate/QuotientBounds.lean",
+      "object": ".work/agent3-compact-seven-five-cold-isolated/.work/lean/QuotientBounds.olean",
+      "bytes": 585744,
+      "sha256": "13ad5b5e5cd48ac431bacd709b343dff8dc61d1a786359929ec1192e2a09c6a5"
+    },
+    {
+      "source": "lean/mx6/rational_seed_parameter_certificate/AffinePosterior.lean",
+      "object": ".work/agent3-compact-seven-five-cold-isolated/.work/lean/AffinePosterior.olean",
+      "bytes": 221232,
+      "sha256": "263f51626ea33b7d6c5900f262cf9f8c4e09ffb36ce62ca1af9571655f68c74a"
+    },
+    {
+      "source": "lean/mx6/rational_seed_parameter_certificate/ModelBounds.lean",
+      "object": ".work/agent3-compact-seven-five-cold-isolated/.work/lean/ModelBounds.olean",
+      "bytes": 296008,
+      "sha256": "37d7845cef4955632017c5502dcb44bc72866853cf55d4d05c981913fd720c99"
+    },
+    {
+      "source": "lean/mx6/rational_seed_parameter_certificate/ModelDerivative.lean",
+      "object": ".work/agent3-compact-seven-five-cold-isolated/.work/lean/ModelDerivative.olean",
+      "bytes": 413032,
+      "sha256": "a3b7debdb600f2908f1ef5cc9d64111e1a1c57e8cbce33cc783fa7a64ca43791"
+    },
+    {
+      "source": "lean/general/finite_newton/FiniteNewtonBounds.lean",
+      "object": ".work/agent3-compact-seven-five-cold-isolated/.work/lean/FiniteNewtonBounds.olean",
+      "bytes": 279272,
+      "sha256": "4a59500d25a11a5257f697f45895343b27a0c2a4eb879d55f7840c40f5d722c3"
+    },
+    {
+      "source": "lean/general/finite_newton/FiniteNewtonRoot.lean",
+      "object": ".work/agent3-compact-seven-five-cold-isolated/.work/lean/FiniteNewtonRoot.olean",
+      "bytes": 336600,
+      "sha256": "3d705040cf06e1584f2095e2abe1452390faf9ed7c5a4da3d860072d7620db0c"
+    },
+    {
+      "source": "lean/general/periodic_state_multiple_shooting/ShootingScalarBounds.lean",
+      "object": ".work/agent3-compact-seven-five-cold-isolated/.work/lean/ShootingScalarBounds.olean",
+      "bytes": 719728,
+      "sha256": "a211184448600c919caf8e39aae5d90aacb99b630fe24484c0910566e502daa0"
+    },
+    {
+      "source": "lean/general/periodic_state_multiple_shooting/ShootingModel.lean",
+      "object": ".work/agent3-compact-seven-five-cold-isolated/.work/lean/ShootingModel.olean",
+      "bytes": 316912,
+      "sha256": "e687151abe3e8f5e4411d509ac1e7cf4ef0ff03c6c58d9b783f2979184e9f006"
+    },
+    {
+      "source": "lean/general/periodic_state_multiple_shooting/ShootingVariation.lean",
+      "object": ".work/agent3-compact-seven-five-cold-isolated/.work/lean/ShootingVariation.olean",
+      "bytes": 397096,
+      "sha256": "1c0a616a75dc19ced168b29b5764a963567890a8a509075a2855395feb2d95e9"
+    },
+    {
+      "source": "lean/general/periodic_state_multiple_shooting/ShootingDerivative.lean",
+      "object": ".work/agent3-compact-seven-five-cold-isolated/.work/lean/ShootingDerivative.olean",
+      "bytes": 402320,
+      "sha256": "038955471ee6d9e0d0cc587b9688ace2638494a2f5c10c7fde5a436afb5ed7c9"
+    },
+    {
+      "source": "lean/general/periodic_state_multiple_shooting/ShootingRoot.lean",
+      "object": ".work/agent3-compact-seven-five-cold-isolated/.work/lean/ShootingRoot.olean",
+      "bytes": 250776,
+      "sha256": "7075910d32d0fb6d7612ea489cfa742c7e161874a4f7033f7c00ee0b89bc19e8"
+    },
+    {
+      "source": "lean/general/periodic_state_multiple_shooting/PosteriorIntervalBounds.lean",
+      "object": ".work/agent3-compact-seven-five-cold-isolated/.work/lean/PosteriorIntervalBounds.olean",
+      "bytes": 571264,
+      "sha256": "6390c002800bb6c8a9c9201666344bd1f040ab8bb19f91ef1b57eb8f9f604f7d"
+    },
+    {
+      "source": "lean/general/periodic_state_multiple_shooting/ShootingCenterApprox.lean",
+      "object": ".work/agent3-compact-seven-five-cold-isolated/.work/lean/ShootingCenterApprox.olean",
+      "bytes": 223576,
+      "sha256": "0e0e716037357f809a6fd44217a3eb75ec23be031394c87c42013c2b6a24af74"
+    },
+    {
+      "source": "lean/general/periodic_state_multiple_shooting/ShootingIntegerCenter.lean",
+      "object": ".work/agent3-compact-seven-five-cold-isolated/.work/lean/ShootingIntegerCenter.olean",
+      "bytes": 291808,
+      "sha256": "28c7218030b8d00e16ae2053fcf024e5555901d6b830a4c1a252fc27a7578ecf"
+    },
+    {
+      "source": "lean/7x5/compact_state_six_cycle/CompactSevenFiveData.lean",
+      "object": ".work/agent3-compact-seven-five-cold-isolated/.work/lean/CompactSevenFiveData.olean",
+      "bytes": 7503968,
+      "sha256": "85eb30117e05612b534f8ad60359f44900030059f8b723430fd27dbf35f251d9"
+    },
+    {
+      "source": "lean/7x5/compact_state_six_cycle/CompactSevenFiveIntegerChecks.lean",
+      "object": ".work/agent3-compact-seven-five-cold-isolated/.work/lean/CompactSevenFiveIntegerChecks.olean",
+      "bytes": 159040,
+      "sha256": "305a8c42af1231e7b989053d01064e35e94a3cfb612a91b9d00225fa781e88b6"
+    },
+    {
+      "source": "lean/7x5/compact_state_six_cycle/CompactSevenFiveProbabilities.lean",
+      "object": ".work/agent3-compact-seven-five-cold-isolated/.work/lean/CompactSevenFiveProbabilities.olean",
+      "bytes": 350672,
+      "sha256": "eac2a9bfe86852f8fc50266ab0e05b1d23b4198eb758a04997ea2ac25c8a3184"
+    },
+    {
+      "source": "lean/7x5/compact_state_six_cycle/CompactSevenFiveRounding.lean",
+      "object": ".work/agent3-compact-seven-five-cold-isolated/.work/lean/CompactSevenFiveRounding.olean",
+      "bytes": 302904,
+      "sha256": "3ba825aa59ac5beb7b36dd7f7aec78fbef7325bf68509d2eb4fd8b5ec388132f"
+    },
+    {
+      "source": "lean/7x5/compact_state_six_cycle/CompactSevenFiveSelectorCheck.lean",
+      "object": ".work/agent3-compact-seven-five-cold-isolated/.work/lean/CompactSevenFiveSelectorCheck.olean",
+      "bytes": 28448,
+      "sha256": "b2ff36f37c284fe5d42620841d8f900447cc79a21365bb5922c0c97143323240"
+    },
+    {
+      "source": "lean/7x5/compact_state_six_cycle/CompactSevenFiveCenterBounds.lean",
+      "object": ".work/agent3-compact-seven-five-cold-isolated/.work/lean/CompactSevenFiveCenterBounds.olean",
+      "bytes": 309152,
+      "sha256": "e35424a39a3c371b93cd24abf6add134aec83bb95be9c935789a904cf23ed160"
+    },
+    {
+      "source": "lean/7x5/compact_state_six_cycle/CompactSevenFiveRoot.lean",
+      "object": ".work/agent3-compact-seven-five-cold-isolated/.work/lean/CompactSevenFiveRoot.olean",
+      "bytes": 99096,
+      "sha256": "3d83f751c42d53d5ae529587c4b7fbbcf3fa377f9e1bbb3f3bc3a19d624102ba"
+    },
+    {
+      "source": "lean/7x5/compact_state_six_cycle/CompactSevenFivePhysical.lean",
+      "object": ".work/agent3-compact-seven-five-cold-isolated/.work/lean/CompactSevenFivePhysical.olean",
+      "bytes": 432960,
+      "sha256": "67f724d33ba027b2b547bcde134554feff7f73a373493e1f1cce1693c3cddea2"
+    },
+    {
+      "source": "lean/7x5/compact_state_six_cycle/CompactSevenFiveCounterexample.lean",
+      "object": ".work/agent3-compact-seven-five-cold-isolated/.work/lean/CompactSevenFiveCounterexample.olean",
+      "bytes": 387720,
+      "sha256": "639328bc957f71491e31bb69e95d1af1658cbc9cd3d5ec9746e619dfd084de32"
+    }
+  ],
+  "axioms": {
+    "BDRS.ProjectiveReduction.R1_original": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveReduction.R2_original": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveReduction.R3_orbit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveReduction.R3_start": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveReduction.original_has_recurrence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveCycle.recurrence_ray_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveCycle.projective_original_matrix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveCycle.projective_original_entries": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveCycle.projective_original_auxiliary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveCycle.original_tail_period_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveCycle.projective_periodic_realization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveCycle.original_phase_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveCycle.positiveStateStep_coordinate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveCycle.stateProfile_projective_recurrence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveCycle.stateProfile_periodic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveCycle.normalized_state_root_realization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveCycle.normalized_state_period_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveCycle.normalized_state_phase_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveCycle.distinct_normalized_state_root_realization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.RationalRoot.root_of_closed_ball_contraction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.RationalRoot.normalized_quotient_derivative_variation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.RationalRoot.posteriorPartial_variation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.RationalRoot.modelPartial_variation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.RationalRoot.model_line_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.FiniteNewton.defect_row_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.FiniteNewton.matVec_injective_of_defect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.FiniteNewton.root_of_finite_jacobian_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.Shooting.raw_partial_variation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.Shooting.quotient_partial_variation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.Shooting.equationPartial_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.Shooting.equationPartial_variation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.Shooting.equation_line_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.Shooting.shooting_root_of_finite_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.Shooting.equationCenter_approx": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.Shooting.equationCenter_integer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.CompactSevenFive.Jnum_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.CompactSevenFive.Enum_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.CompactSevenFive.E_integer_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.CompactSevenFive.phase_gaps": [
+      "propext"
+    ],
+    "BDRS.CompactSevenFive.P_actual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.CompactSevenFive.center_input_relation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.CompactSevenFive.prefactor_actual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.CompactSevenFive.P_rounding": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.CompactSevenFive.W_rounding": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.CompactSevenFive.A_rounding": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.CompactSevenFive.Jnum_selector_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.CompactSevenFive.E_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.CompactSevenFive.actual_center_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.CompactSevenFive.exists_shooting_root": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.CompactSevenFive.shooting_root_phase_equations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.CompactSevenFive.seven_by_five_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "axiom_subset_checks": {
+    "BDRS.ProjectiveReduction.R1_original": true,
+    "BDRS.ProjectiveReduction.R2_original": true,
+    "BDRS.ProjectiveReduction.R3_orbit": true,
+    "BDRS.ProjectiveReduction.R3_start": true,
+    "BDRS.ProjectiveReduction.original_has_recurrence": true,
+    "BDRS.ProjectiveCycle.recurrence_ray_lift": true,
+    "BDRS.ProjectiveCycle.projective_original_matrix": true,
+    "BDRS.ProjectiveCycle.projective_original_entries": true,
+    "BDRS.ProjectiveCycle.projective_original_auxiliary": true,
+    "BDRS.ProjectiveCycle.original_tail_period_iff": true,
+    "BDRS.ProjectiveCycle.projective_periodic_realization": true,
+    "BDRS.ProjectiveCycle.original_phase_injective": true,
+    "BDRS.ProjectiveCycle.positiveStateStep_coordinate": true,
+    "BDRS.ProjectiveCycle.stateProfile_projective_recurrence": true,
+    "BDRS.ProjectiveCycle.stateProfile_periodic": true,
+    "BDRS.ProjectiveCycle.normalized_state_root_realization": true,
+    "BDRS.ProjectiveCycle.normalized_state_period_iff": true,
+    "BDRS.ProjectiveCycle.normalized_state_phase_injective": true,
+    "BDRS.ProjectiveCycle.distinct_normalized_state_root_realization": true,
+    "BDRS.RationalRoot.root_of_closed_ball_contraction": true,
+    "BDRS.RationalRoot.normalized_quotient_derivative_variation": true,
+    "BDRS.RationalRoot.posteriorPartial_variation": true,
+    "BDRS.RationalRoot.modelPartial_variation": true,
+    "BDRS.RationalRoot.model_line_derivative": true,
+    "BDRS.FiniteNewton.defect_row_bound": true,
+    "BDRS.FiniteNewton.matVec_injective_of_defect": true,
+    "BDRS.FiniteNewton.root_of_finite_jacobian_bounds": true,
+    "BDRS.Shooting.raw_partial_variation": true,
+    "BDRS.Shooting.quotient_partial_variation": true,
+    "BDRS.Shooting.equationPartial_one": true,
+    "BDRS.Shooting.equationPartial_variation": true,
+    "BDRS.Shooting.equation_line_derivative": true,
+    "BDRS.Shooting.shooting_root_of_finite_bounds": true,
+    "BDRS.Shooting.equationCenter_approx": true,
+    "BDRS.Shooting.equationCenter_integer": true,
+    "BDRS.CompactSevenFive.Jnum_identity": true,
+    "BDRS.CompactSevenFive.Enum_identity": true,
+    "BDRS.CompactSevenFive.E_integer_bound": true,
+    "BDRS.CompactSevenFive.phase_gaps": true,
+    "BDRS.CompactSevenFive.P_actual": true,
+    "BDRS.CompactSevenFive.center_input_relation": true,
+    "BDRS.CompactSevenFive.prefactor_actual": true,
+    "BDRS.CompactSevenFive.P_rounding": true,
+    "BDRS.CompactSevenFive.W_rounding": true,
+    "BDRS.CompactSevenFive.A_rounding": true,
+    "BDRS.CompactSevenFive.Jnum_selector_identity": true,
+    "BDRS.CompactSevenFive.E_norm": true,
+    "BDRS.CompactSevenFive.actual_center_error": true,
+    "BDRS.CompactSevenFive.exists_shooting_root": true,
+    "BDRS.CompactSevenFive.shooting_root_phase_equations": true,
+    "BDRS.CompactSevenFive.seven_by_five_counterexample": true
+  },
+  "top_theorem_checks": {
+    "BDRS.CompactSevenFive.Jnum_identity": true,
+    "BDRS.CompactSevenFive.Enum_identity": true,
+    "BDRS.CompactSevenFive.E_integer_bound": true,
+    "BDRS.CompactSevenFive.P_actual": true,
+    "BDRS.CompactSevenFive.prefactor_actual": true,
+    "BDRS.CompactSevenFive.exists_shooting_root": true,
+    "BDRS.CompactSevenFive.shooting_root_phase_equations": true,
+    "BDRS.CompactSevenFive.seven_by_five_counterexample": true
+  },
+  "log": ".work/agent3-compact-seven-five-cold.log",
+  "private_cache": ".work/agent3-compact-seven-five-cold-isolated",
+  "scope": "Unconditional actual positive7x5 original matrix/auxiliary start at fixed rational positive probability r and WEIGHTED c; all-time six-periodic matrix tail, six distinct matrix phases, least tail period6, nonconvergence. Exact center existence bound from new weighted8192 posterior tables. No assumed root, uniform c, rational actual M/start, explicit rank/row distinctions, sharper root distance, old8state root identity, stability or openness."
+}

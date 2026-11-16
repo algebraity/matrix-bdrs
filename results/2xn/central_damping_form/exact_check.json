@@ -1,0 +1,19 @@
+{
+  "status": "PASS exact central damping finite controls",
+  "started_utc": "2026-11-16T16:42:36.399236+00:00",
+  "stopped_utc": "2026-11-16T16:42:36.440980+00:00",
+  "arithmetic": "Exact unbounded Fraction moment/covariance/polynomial arithmetic; no transcendental quadrature",
+  "moment_and_force_controls": 30,
+  "physical_coupling_controls": 30,
+  "actual_transition_quadratic_controls": 270,
+  "squared_damping_derivative_controls": 20,
+  "kinetic_polynomial_controls": 9,
+  "source_hashes": {
+    "proofs/2xn/central_damping_form/PROOF.md": "769b3f274ccde970587593e0a5f4ba01c571187deb34d489f509d6b5d672a559",
+    "code/2xn/central_damping_form/check.py": "4c68a54fec537344fb91b0b77d364386dd84f1b497afd7e4088b9c92975364b2"
+  },
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "scope": "Exact reformulation, restoring sign, damping work and cyclic identity only. No Lyapunov inequality, orbit, all-period exclusion or global convergence result."
+}

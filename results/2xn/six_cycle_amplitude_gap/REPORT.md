@@ -1,0 +1,9 @@
+# Uniform state-amplitude gap for two-row six-cycles
+
+A complete analytic proof was recorded **2026-11-16 16:04:46UTC**, before the exact finite checker passed **2026-11-16T16:05:48.347893+00:00**. Full independent [Agent2](AGENT2_AUDIT.md), [Agent3](AGENT3_AUDIT.md) and [Agent4](AGENT4_AUDIT.md) analytic reviews and exact replays have passed. A specialized Lean binding remains pending. [Proof](../../../proofs/2xn/six_cycle_amplitude_gap/PROOF.md), [exact checker](../../../code/2xn/six_cycle_amplitude_gap/check.py), [finite receipt](exact_check.json), [source manifest](SOURCE_MANIFEST.json).
+
+For EVERY positive finite-column two-row scalar six-cycle and every positive marginal ratio, let D=log(max state/min state). If the word is nonconstant, then **D²>=64/243**, and therefore **max state/min state>5/3**. Repeated phase values are allowed. A normalized word with minimum1 and maximumd must satisfy3*d>5. This is a state-amplitude restriction, not a new bound for convergence in terms of the physical matrix's input contrast.
+
+The proof uses uniform1/4 second-derivative bounds for the exact logarithmic map, a midpoint Taylor remainder9D²/32, and exact coercivity1/2 of the six-period linear operator on zero-mean states. Five explicit integer basis vectors give its spectral bound without an external Fourier theorem. The rational logarithm comparison is log(5/3)<23/45 and64/243−(23/45)²=13/6075>0.
+
+The standalone checker verifies108 exact integer matrix-polynomial component identities,225 rational softplus/probability derivative controls, orthogonality and all rational constants. These finite checks supplement the universal Taylor proof. No solver, numerical root, floating-point calculation, periodic witness or new production assertion is used. This does not exclude all six-words, other periods or aperiodic failure; universal two-row convergence remains open.

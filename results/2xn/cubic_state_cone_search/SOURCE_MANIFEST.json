@@ -1,0 +1,15 @@
+{
+  "recorded_utc": "2026-11-16T15:54:50.421162+00:00",
+  "files": {
+    "code/2xn/cubic_state_cone_search/build.py": "ebe5a8072b9ae5edb7448007a2be8d12c6760884022204320b7dea56bcb1ce6e",
+    "proofs/2xn/cubic_state_cone_search/PROOF.md": "3beae72f02372ef1dc3ae46b0a8d4e6a1fc90f9bc329fb6a1ab7c82186268aba",
+    "proofs/2xn/cubic_crossing_test/PROOF.md": "a1a66c1bd2f0485dd47c6bdbe2d22ae61e2de9bd5c8049050a0a900d2de67350",
+    "proofs/2xn/pair_response_crossing/PROOF.md": "fea96ff03320faa12a9e1ed54627830c0f72f65db04e3742f2025cfa4b281648",
+    "proofs/2xn/six_cycle_ordering/PROOF.md": "2c6f918910057020edc7157bd12c1fee838e7da79125aa620632d00ab46dd0b4",
+    "proofs/2xn/six_cycle_ordering/AMPLITUDE_RATIOS.md": "955f56a1d47e9b25f96ef5cbee363b4ed64c0f492d00abd7494405e6ee746096",
+    "code/general/solver_backend_compare_cnf.py": "8988b584c388b97e2ab5efc7c53042341458054a27328be43d0b2ce344d6b881"
+  },
+  "input": ".work/backend-queries-20261116-1553/cubic-state-p6.smt2",
+  "input_sha256": "35da684dd434065e9ee7af48438c9c6b019960de577ac431c438d144fa751167",
+  "scope": "Necessarynormalizedsix-wordconeONLY. SATabstractwordnotphysicalcycle. UNSATunverifieduntilcheckedproof/formalbinding, no globalconvergenceclaim."
+}

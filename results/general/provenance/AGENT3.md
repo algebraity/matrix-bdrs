@@ -5272,3 +5272,297 @@
 - 2026-11-16 14:51:38 UTC: Started Lean module: -R lean/2xn/transposition_comparison -o .work/lean/InputScalarGap.olean lean/2xn/transposition_comparison/InputScalarGap.lean
 
 - 2026-11-16 14:51:42 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 15:49:25 UTC: Started Lean module: -R lean/2xn/strict_hermite_stieltjes_realization -o .work/lean/PencilAlgebra.olean lean/2xn/strict_hermite_stieltjes_realization/PencilAlgebra.lean
+
+- 2026-11-16 15:49:30 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 15:49:48 UTC: Started Lean module: -R lean/2xn/strict_hermite_stieltjes_realization -o .work/lean/PencilAlgebra.olean lean/2xn/strict_hermite_stieltjes_realization/PencilAlgebra.lean
+
+- 2026-11-16 15:49:52 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 15:51:47 UTC: Started Lean module: -R lean/2xn/strict_hermite_stieltjes_realization -o .work/lean/HermitePencilData.olean lean/2xn/strict_hermite_stieltjes_realization/HermitePencilData.lean
+
+- 2026-11-16 15:51:51 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 15:52:11 UTC: Started Lean module: -R lean/2xn/strict_hermite_stieltjes_realization -o .work/lean/HermitePencilData.olean lean/2xn/strict_hermite_stieltjes_realization/HermitePencilData.lean
+
+- 2026-11-16 15:52:14 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 15:55:37 UTC: Started Lean module: .work/agent3-hermite-api.lean
+
+- 2026-11-16 15:55:43 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 15:56:20 UTC: Started Lean module: -R lean/2xn/strict_hermite_stieltjes_realization -o .work/lean/PencilWhitening.olean lean/2xn/strict_hermite_stieltjes_realization/PencilWhitening.lean
+
+- 2026-11-16 15:56:24 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 15:56:44 UTC: Started Lean module: -R lean/2xn/strict_hermite_stieltjes_realization -o .work/lean/PencilWhitening.olean lean/2xn/strict_hermite_stieltjes_realization/PencilWhitening.lean
+
+- 2026-11-16 15:56:48 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 15:57:07 UTC: Started Lean module: -R lean/2xn/strict_hermite_stieltjes_realization -o .work/lean/PencilWhitening.olean lean/2xn/strict_hermite_stieltjes_realization/PencilWhitening.lean
+
+- 2026-11-16 15:57:12 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 15:57:38 UTC: Started Lean module: -R lean/2xn/strict_hermite_stieltjes_realization -o .work/lean/SchurPositive.olean lean/2xn/strict_hermite_stieltjes_realization/SchurPositive.lean
+
+- 2026-11-16 15:57:43 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 15:58:05 UTC: Started Lean module: -R lean/2xn/strict_hermite_stieltjes_realization -o .work/lean/SchurPositive.olean lean/2xn/strict_hermite_stieltjes_realization/SchurPositive.lean
+
+- 2026-11-16 15:58:09 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 15:58:35 UTC: Started Lean module: -R lean/2xn/strict_hermite_stieltjes_realization -o .work/lean/PencilWhitening.olean lean/2xn/strict_hermite_stieltjes_realization/PencilWhitening.lean
+
+- 2026-11-16 15:58:39 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 15:59:23 UTC: Started Lean module: -R lean/2xn/strict_hermite_stieltjes_realization -o .work/lean/PencilWhitening.olean lean/2xn/strict_hermite_stieltjes_realization/PencilWhitening.lean
+
+- 2026-11-16 15:59:27 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 15:59:35 UTC: Started Lean module: -R lean/2xn/strict_hermite_stieltjes_realization -o .work/lean/PencilWhitening.olean lean/2xn/strict_hermite_stieltjes_realization/PencilWhitening.lean
+
+- 2026-11-16 15:59:39 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 15:59:44 UTC: Started Lean module: -R lean/2xn/strict_hermite_stieltjes_realization -o .work/lean/SpectralMoments.olean lean/2xn/strict_hermite_stieltjes_realization/SpectralMoments.lean
+
+- 2026-11-16 15:59:48 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 16:00:17 UTC: Started Lean module: -R lean/2xn/strict_hermite_stieltjes_realization -o .work/lean/SpectralMoments.olean lean/2xn/strict_hermite_stieltjes_realization/SpectralMoments.lean
+
+- 2026-11-16 16:00:21 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 16:01:02 UTC: Started Lean module: -R lean/2xn/strict_hermite_stieltjes_realization -o .work/lean/SpectralMoments.olean lean/2xn/strict_hermite_stieltjes_realization/SpectralMoments.lean
+
+- 2026-11-16 16:01:07 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 16:01:32 UTC: Started Lean module: -R lean/2xn/strict_hermite_stieltjes_realization -o .work/lean/SpectralMoments.olean lean/2xn/strict_hermite_stieltjes_realization/SpectralMoments.lean
+
+- 2026-11-16 16:01:37 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 16:01:45 UTC: Started Lean module: -R lean/2xn/strict_hermite_stieltjes_realization -o .work/lean/StrictInterpolation.olean lean/2xn/strict_hermite_stieltjes_realization/StrictInterpolation.lean
+
+- 2026-11-16 16:01:46 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 16:01:55 UTC: Started Lean module: -R lean/2xn/strict_hermite_stieltjes_realization -o .work/lean/SpectralMoments.olean lean/2xn/strict_hermite_stieltjes_realization/SpectralMoments.lean
+
+- 2026-11-16 16:01:58 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 16:02:24 UTC: Started Lean module: -R lean/2xn/strict_hermite_stieltjes_realization -o .work/lean/StrictInterpolation.olean lean/2xn/strict_hermite_stieltjes_realization/StrictInterpolation.lean
+
+- 2026-11-16 16:02:27 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 16:03:05 UTC: Started Lean module: -R lean/2xn/strict_hermite_stieltjes_realization -o .work/lean/StrictInterpolation.olean lean/2xn/strict_hermite_stieltjes_realization/StrictInterpolation.lean
+
+- 2026-11-16 16:03:08 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 16:03:33 UTC: Started Lean module: -R lean/2xn/strict_hermite_stieltjes_realization -o .work/lean/HermiteResponse.olean lean/2xn/strict_hermite_stieltjes_realization/HermiteResponse.lean
+
+- 2026-11-16 16:03:37 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 16:03:57 UTC: Started Lean module: -R lean/2xn/strict_hermite_stieltjes_realization -o .work/lean/HermiteResponse.olean lean/2xn/strict_hermite_stieltjes_realization/HermiteResponse.lean
+
+- 2026-11-16 16:04:01 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 16:04:27 UTC: Started Lean module: -R lean/2xn/strict_hermite_stieltjes_realization -o .work/lean/HermitePeriodicWitness.olean lean/2xn/strict_hermite_stieltjes_realization/HermitePeriodicWitness.lean
+
+- 2026-11-16 16:04:31 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 16:04:44 UTC: Started Lean module: -R lean/2xn/strict_hermite_stieltjes_realization -o .work/lean/FiniteHermiteWitness.olean lean/2xn/strict_hermite_stieltjes_realization/FiniteHermiteWitness.lean
+
+- 2026-11-16 16:04:47 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 16:05:07 UTC: Started Lean module: -R lean/2xn/strict_hermite_stieltjes_realization -o .work/lean/CholeskyPositive.olean lean/2xn/strict_hermite_stieltjes_realization/CholeskyPositive.lean
+
+- 2026-11-16 16:05:11 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 16:06:16 UTC: Started Lean module: -R lean/2xn/strict_hermite_stieltjes_realization -o .work/lean/SixHermiteWitness.olean lean/2xn/strict_hermite_stieltjes_realization/SixHermiteWitness.lean
+
+- 2026-11-16 16:06:20 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 16:49:26 UTC: Started Lean module: -R lean/2xn/bernoulli_entropy_control -o .work/lean/ElasticityMoments.olean lean/2xn/bernoulli_entropy_control/ElasticityMoments.lean
+
+- 2026-11-16 16:49:31 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 16:50:24 UTC: Started Lean module: -R lean/2xn/bernoulli_entropy_control -o .work/lean/ActualElasticity.olean lean/2xn/bernoulli_entropy_control/ActualElasticity.lean
+
+- 2026-11-16 16:50:29 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 16:50:50 UTC: Started Lean module: -R lean/2xn/bernoulli_entropy_control -o .work/lean/ActualElasticity.olean lean/2xn/bernoulli_entropy_control/ActualElasticity.lean
+
+- 2026-11-16 16:50:55 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 16:52:32 UTC: Started Lean module: -R lean/2xn/bernoulli_entropy_control -o .work/lean/ElasticityCurvature.olean lean/2xn/bernoulli_entropy_control/ElasticityCurvature.lean
+
+- 2026-11-16 16:52:37 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 16:53:16 UTC: Started Lean module: -R lean/2xn/bernoulli_entropy_control -o .work/lean/ElasticityCurvature.olean lean/2xn/bernoulli_entropy_control/ElasticityCurvature.lean
+
+- 2026-11-16 16:53:22 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 16:54:06 UTC: Started Lean module: -R lean/2xn/bernoulli_entropy_control -o .work/lean/ElasticityCurvature.olean lean/2xn/bernoulli_entropy_control/ElasticityCurvature.lean
+
+- 2026-11-16 16:54:13 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 16:55:20 UTC: Started Lean module: -R lean/2xn/bernoulli_entropy_control -o .work/lean/ElasticityCurvature.olean lean/2xn/bernoulli_entropy_control/ElasticityCurvature.lean
+
+- 2026-11-16 16:55:27 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 16:58:48 UTC: Started Lean module: -R lean/2xn/relative_curvature_amplitude_gap -o .work/lean/RelativeOperator.olean lean/2xn/relative_curvature_amplitude_gap/RelativeOperator.lean
+
+- 2026-11-16 16:58:54 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 17:05:24 UTC: Started Lean module: -R lean/2xn/relative_curvature_amplitude_gap -o .work/lean/VelocityCurvature.olean lean/2xn/relative_curvature_amplitude_gap/VelocityCurvature.lean
+
+- 2026-11-16 17:05:29 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 17:05:35 UTC: Started Lean module: -R lean/2xn/relative_curvature_amplitude_gap -o .work/lean/VelocityCurvature.olean lean/2xn/relative_curvature_amplitude_gap/VelocityCurvature.lean
+
+- 2026-11-16 17:05:42 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 17:06:45 UTC: Started Lean module: -R lean/2xn/relative_curvature_amplitude_gap -o .work/lean/PhysicalVelocityCurvature.olean lean/2xn/relative_curvature_amplitude_gap/PhysicalVelocityCurvature.lean
+
+- 2026-11-16 17:06:50 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 17:07:11 UTC: Started Lean module: -R lean/2xn/relative_curvature_amplitude_gap -o .work/lean/PhysicalVelocityCurvature.olean lean/2xn/relative_curvature_amplitude_gap/PhysicalVelocityCurvature.lean
+
+- 2026-11-16 17:07:17 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 17:09:56 UTC: Started Lean module: -R lean/2xn/reciprocal_symmetric_no_six -o .work/lean/ReciprocalResponse.olean lean/2xn/reciprocal_symmetric_no_six/ReciprocalResponse.lean
+
+- 2026-11-16 17:10:01 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 17:10:56 UTC: Started Lean module: -R lean/2xn/reciprocal_symmetric_no_six -o .work/lean/ReciprocalResponse.olean lean/2xn/reciprocal_symmetric_no_six/ReciprocalResponse.lean
+
+- 2026-11-16 17:11:00 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 17:11:46 UTC: Started Lean module: -R lean/2xn/reciprocal_symmetric_no_six -o .work/lean/CurrentMonotonicity.olean lean/2xn/reciprocal_symmetric_no_six/CurrentMonotonicity.lean
+
+- 2026-11-16 17:11:51 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 17:12:42 UTC: Started Lean module: -R lean/2xn/reciprocal_symmetric_no_six -o .work/lean/CurrentMonotonicity.olean lean/2xn/reciprocal_symmetric_no_six/CurrentMonotonicity.lean
+
+- 2026-11-16 17:12:48 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 17:13:41 UTC: Started Lean module: -R lean/2xn/reciprocal_symmetric_no_six -o .work/lean/SymmetricCrossing.olean lean/2xn/reciprocal_symmetric_no_six/SymmetricCrossing.lean
+
+- 2026-11-16 17:13:46 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 17:13:57 UTC: Started Lean module: -R lean/2xn/reciprocal_symmetric_no_six -o .work/lean/SymmetricOrderedSix.olean lean/2xn/reciprocal_symmetric_no_six/SymmetricOrderedSix.lean
+
+- 2026-11-16 17:14:01 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 17:14:58 UTC: Started Lean module: -R lean/2xn/reciprocal_symmetric_no_six -o .work/lean/SymmetricThreeFamily.olean lean/2xn/reciprocal_symmetric_no_six/SymmetricThreeFamily.lean
+
+- 2026-11-16 17:15:03 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 17:15:42 UTC: Started Lean module: -R lean/2xn/reciprocal_symmetric_no_six -o .work/lean/SymmetricThreeFamily.olean lean/2xn/reciprocal_symmetric_no_six/SymmetricThreeFamily.lean
+
+- 2026-11-16 17:15:47 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 17:16:46 UTC: Started Lean module: -R lean/2xn/reciprocal_symmetric_no_six -o .work/lean/SymmetricDiagonal.olean lean/2xn/reciprocal_symmetric_no_six/SymmetricDiagonal.lean
+
+- 2026-11-16 17:16:50 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 17:18:51 UTC: Started Lean module: -R lean/2xn/reciprocal_symmetric_no_six -o .work/lean/SixTemporalOrder.olean lean/2xn/reciprocal_symmetric_no_six/SixTemporalOrder.lean
+
+- 2026-11-16 17:18:56 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 17:20:04 UTC: Started Lean module: -R lean/2xn/reciprocal_symmetric_no_six -o .work/lean/SixTemporalOrder.olean lean/2xn/reciprocal_symmetric_no_six/SixTemporalOrder.lean
+
+- 2026-11-16 17:20:12 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 17:21:16 UTC: Started Lean module: -R lean/2xn/reciprocal_symmetric_no_six -o .work/lean/SymmetricNoSix.olean lean/2xn/reciprocal_symmetric_no_six/SymmetricNoSix.lean
+
+- 2026-11-16 17:21:21 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 17:21:53 UTC: Started Lean module: -R lean/2xn/reciprocal_symmetric_no_six -o .work/lean/SymmetricProjectiveSix.olean lean/2xn/reciprocal_symmetric_no_six/SymmetricProjectiveSix.lean
+
+- 2026-11-16 17:21:58 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 17:43:16 UTC: Started Lean module: -R lean/7x5/compact_state_six_cycle -o .work/lean/CompactSevenFiveData.olean lean/7x5/compact_state_six_cycle/CompactSevenFiveData.lean
+
+- 2026-11-16 17:43:24 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 17:43:50 UTC: Started Lean module: -R lean/7x5/compact_state_six_cycle -o .work/lean/CompactSevenFiveIntegerChecks.olean lean/7x5/compact_state_six_cycle/CompactSevenFiveIntegerChecks.lean
+
+- 2026-11-16 17:44:25 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 17:44:36 UTC: Started Lean module: -R lean/7x5/compact_state_six_cycle -o .work/lean/CompactSevenFiveProbabilities.olean lean/7x5/compact_state_six_cycle/CompactSevenFiveProbabilities.lean
+
+- 2026-11-16 17:44:45 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 17:45:18 UTC: Started Lean module: -R lean/7x5/compact_state_six_cycle -o .work/lean/CompactSevenFiveRounding.olean lean/7x5/compact_state_six_cycle/CompactSevenFiveRounding.lean
+
+- 2026-11-16 17:45:25 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 17:45:25 UTC: Started Lean module: -R lean/7x5/compact_state_six_cycle -o .work/lean/CompactSevenFiveSelectorCheck.olean lean/7x5/compact_state_six_cycle/CompactSevenFiveSelectorCheck.lean
+
+- 2026-11-16 17:45:45 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 17:45:45 UTC: Started Lean module: -R lean/7x5/compact_state_six_cycle -o .work/lean/CompactSevenFiveCenterBounds.olean lean/7x5/compact_state_six_cycle/CompactSevenFiveCenterBounds.lean
+
+- 2026-11-16 17:45:50 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 17:45:50 UTC: Started Lean module: -R lean/7x5/compact_state_six_cycle -o .work/lean/CompactSevenFiveRoot.olean lean/7x5/compact_state_six_cycle/CompactSevenFiveRoot.lean
+
+- 2026-11-16 17:45:55 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 17:45:55 UTC: Started Lean module: -R lean/7x5/compact_state_six_cycle -o .work/lean/CompactSevenFivePhysical.olean lean/7x5/compact_state_six_cycle/CompactSevenFivePhysical.lean
+
+- 2026-11-16 17:46:01 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 17:46:01 UTC: Started Lean module: -R lean/7x5/compact_state_six_cycle -o .work/lean/CompactSevenFiveCounterexample.olean lean/7x5/compact_state_six_cycle/CompactSevenFiveCounterexample.lean
+
+- 2026-11-16 17:46:08 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 17:59:45 UTC: Started Lean module: -R lean/2xn/one_sided_orbit_convergence -o .work/lean/OneSidedOrder.olean lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean
+
+- 2026-11-16 17:59:49 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 18:01:33 UTC: Started Lean module: -R lean/2xn/one_sided_orbit_convergence -o .work/lean/PhysicalOneSided.olean lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean
+
+- 2026-11-16 18:01:39 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 18:03:09 UTC: Started Lean module: -R lean/2xn/one_sided_orbit_convergence -o .work/lean/OriginalOneSided.olean lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean
+
+- 2026-11-16 18:03:15 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 18:03:28 UTC: Started Lean module: -R lean/2xn/one_sided_orbit_convergence -o .work/lean/OriginalOneSided.olean lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean
+
+- 2026-11-16 18:03:34 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 18:14:21 UTC: Started Lean module: -R lean/2xn/threshold_jump_energy -o .work/lean/OutputScalarGap.olean lean/2xn/threshold_jump_energy/OutputScalarGap.lean
+
+- 2026-11-16 18:14:29 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 18:15:09 UTC: Started Lean module: -R lean/2xn/threshold_jump_energy -o .work/lean/OutputScalarGap.olean lean/2xn/threshold_jump_energy/OutputScalarGap.lean
+
+- 2026-11-16 18:15:16 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 18:15:59 UTC: Started Lean module: -R lean/2xn/threshold_jump_energy -o .work/lean/OriginalOutputGap.olean lean/2xn/threshold_jump_energy/OriginalOutputGap.lean
+
+- 2026-11-16 18:16:03 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 18:20:32 UTC: Started Lean module: -R lean/2xn/threshold_jump_energy -o .work/lean/ForcedOutputEnergy.olean lean/2xn/threshold_jump_energy/ForcedOutputEnergy.lean
+
+- 2026-11-16 18:20:50 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 18:21:36 UTC: Started Lean module: -R lean/2xn/threshold_jump_energy -o .work/lean/ForcedOutputEnergy.olean lean/2xn/threshold_jump_energy/ForcedOutputEnergy.lean
+
+- 2026-11-16 18:21:53 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 18:22:27 UTC: Started Lean module: -R lean/2xn/threshold_jump_energy -o .work/lean/ForcedOutputEnergy.olean lean/2xn/threshold_jump_energy/ForcedOutputEnergy.lean
+
+- 2026-11-16 18:22:45 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 18:23:59 UTC: Started Lean module: -R lean/2xn/threshold_jump_energy -o .work/lean/PullbackOutputPotential.olean lean/2xn/threshold_jump_energy/PullbackOutputPotential.lean
+
+- 2026-11-16 18:24:06 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 18:24:54 UTC: Started Lean module: -R lean/2xn/threshold_jump_energy -o .work/lean/PullbackOutputPotential.olean lean/2xn/threshold_jump_energy/PullbackOutputPotential.lean
+
+- 2026-11-16 18:25:00 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 18:26:22 UTC: Started Lean module: -R lean/2xn/threshold_jump_energy -o .work/lean/PhysicalOutputEnergy.olean lean/2xn/threshold_jump_energy/PhysicalOutputEnergy.lean

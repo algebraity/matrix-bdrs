@@ -1,0 +1,17 @@
+{
+  "status": "PASS full analytic and source review",
+  "recorded_utc": "2026-11-16T17:53:16.580550+00:00",
+  "manifest_sha256": "e974e50e3d76631fab2114bcc7aa0439de11847d00ea8c7a308a5aedbe64aabf",
+  "frozen_source_hash_checks": {
+    "proofs/2xn/one_sided_orbit_convergence/PROOF.md": true
+  },
+  "additional_sources_read": {
+    "proofs/2xn/one_sided_orbit_convergence/UNIFORM_EXCURSION_BOUND.md": "440e6659a5f81b35bb6b5b7beb77ae54c0e7c1a0bd5e471d5d25fb57a932d4f5"
+  },
+  "own_solver_checks": 0,
+  "own_worker_launches": 0,
+  "own_compiler_runs": 0,
+  "own_quadrature_calls": 0,
+  "own_execution_replay": false,
+  "scope": "Universal analytic proof and complete supplied pure-source read; prior independent finite calibration remains separate. No global two-row convergence or production-query change."
+}

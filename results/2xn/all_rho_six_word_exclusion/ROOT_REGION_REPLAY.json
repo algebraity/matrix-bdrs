@@ -1,0 +1,120 @@
+{
+  "status": "PASS exact endpoint certificates for two all-rho open word families",
+  "started_utc": "2026-11-16T15:22:52.095160+00:00",
+  "stopped_utc": "2026-11-16T15:22:52.097592+00:00",
+  "arithmetic": "Exact unbounded Fractions; no solver, floating point or interval precision",
+  "records": [
+    {
+      "word_index": 1,
+      "orientation": "original",
+      "word": [
+        "1",
+        "3",
+        "10",
+        "18",
+        "6",
+        "2"
+      ],
+      "rho_zero_coefficients": [
+        "1",
+        "2",
+        "106",
+        "180"
+      ],
+      "rho_one_coefficients": [
+        "7",
+        "-21",
+        "52",
+        "180"
+      ],
+      "rho_one_quadratic_discriminant": "-1015",
+      "strict_open_region_guard": true
+    },
+    {
+      "word_index": 1,
+      "orientation": "mirror",
+      "word": [
+        "1",
+        "3",
+        "9",
+        "18",
+        "6",
+        "9/5"
+      ],
+      "rho_zero_coefficients": [
+        "6/5",
+        "27/5",
+        "531/5",
+        "162"
+      ],
+      "rho_one_coefficients": [
+        "37/5",
+        "-76/5",
+        "297/5",
+        "162"
+      ],
+      "rho_one_quadratic_discriminant": "-7636/5",
+      "strict_open_region_guard": true
+    },
+    {
+      "word_index": 2,
+      "orientation": "original",
+      "word": [
+        "1",
+        "4",
+        "16",
+        "32",
+        "8",
+        "2"
+      ],
+      "rho_zero_coefficients": [
+        "2",
+        "4",
+        "254",
+        "448"
+      ],
+      "rho_one_coefficients": [
+        "18",
+        "-27",
+        "158",
+        "448"
+      ],
+      "rho_one_quadratic_discriminant": "-10647",
+      "strict_open_region_guard": true
+    },
+    {
+      "word_index": 2,
+      "orientation": "mirror",
+      "word": [
+        "1",
+        "4",
+        "16",
+        "32",
+        "8",
+        "2"
+      ],
+      "rho_zero_coefficients": [
+        "2",
+        "4",
+        "254",
+        "448"
+      ],
+      "rho_one_coefficients": [
+        "18",
+        "-27",
+        "158",
+        "448"
+      ],
+      "rho_one_quadratic_discriminant": "-10647",
+      "strict_open_region_guard": true
+    }
+  ],
+  "checker_sha256": "c88edbef439e4f77d5350f1fab1c6754e1a7b42a1f760ad70a1a882f782fa3aa",
+  "proof_sha256": "86dcf6803b1651e375b2f3eb4a0f55ed6e561e08eea96e469101b36dcb2ac202",
+  "period": 6,
+  "rho_scope": "Every positive rho, by endpoint affinity and actual reciprocal row exchange",
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "scope": "Open families of excluded positive scalar six-words at any finite positive column support; not a global convergence or all-period theorem."
+}

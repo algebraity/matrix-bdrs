@@ -1,0 +1,17 @@
+{
+  "status": "ANALYTIC_PASS",
+  "author": "agent4",
+  "checked_utc": "2026-11-16T18:16:52.294207+00:00",
+  "full_sections_read": [
+    6,
+    5
+  ],
+  "independent_compilation": false,
+  "implementation_calibration": false,
+  "hashes": {
+    "proofs/2xn/threshold_jump_energy/FORMAL_OUTPUT_ENERGY_ROUTE.md": "d83506dcb5b41fc2215ec36c964109e286328dec327036244c8aa867a6749781",
+    "proofs/2xn/threshold_jump_energy/ROW_CONDITIONAL_INFORMATION.md": "294c183234f8a503322c7f72bb75cdd8680eeffdebd4306fea0ac10ceb600855",
+    "results/2xn/threshold_jump_energy/AGENT4_OUTPUT_ROUTE_AUDIT.md": "dd4f0ab9004807b5e2a39923bb864ad103ea3809aa2a5cf8c473fc05924ab84e",
+    "results/2xn/threshold_jump_energy/AGENT4_CONDITIONAL_INFORMATION_AUDIT.md": "1178c91f5dc6dc6a0d8e7d0868f8f873ec596f33bb3a8c08b25d1608cef86c8a"
+  }
+}

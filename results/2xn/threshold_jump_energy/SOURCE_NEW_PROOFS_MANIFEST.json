@@ -1,0 +1,13 @@
+{
+  "recorded_utc": "2026-11-16T18:23:05.669295+00:00",
+  "status": "Frozen new before-use analytic extensions; implementation and peer receipts separate",
+  "files": {
+    "proofs/2xn/threshold_jump_energy/FORMAL_OUTPUT_ENERGY_ROUTE.md": "d83506dcb5b41fc2215ec36c964109e286328dec327036244c8aa867a6749781",
+    "proofs/2xn/threshold_jump_energy/ROW_CONDITIONAL_INFORMATION.md": "294c183234f8a503322c7f72bb75cdd8680eeffdebd4306fea0ac10ceb600855",
+    "proofs/2xn/threshold_jump_energy/POSITIVE_EXCURSION_WORK.md": "64e0202958da2ce5c7b6511bfe9378c33eb12b39131e10c4f189449e253ae58b",
+    "proofs/2xn/threshold_jump_energy/TURN_WORK_COMPENSATION.md": "182e94eeea766212e2f5af7a8e8ffdffebc313dc8f42251f6072cb67c877d405"
+  },
+  "solver_checks": 0,
+  "global_convergence_asserted": false,
+  "scope": "Conditional actual forced-energy contraction, exact row-information accounting, positive-work shortcut obstruction, and quantitative turn compensation. No universal forcing decay, full-excursion dissipation or new query cut. Original proof518 and code262 remain unchanged."
+}

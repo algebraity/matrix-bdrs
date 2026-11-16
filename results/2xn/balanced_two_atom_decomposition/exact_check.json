@@ -1,0 +1,238 @@
+{
+  "status": "PASS exact balanced two-atom decomposition controls",
+  "started_utc": "2026-11-16T16:19:54.676722+00:00",
+  "stopped_utc": "2026-11-16T16:19:54.719317+00:00",
+  "arithmetic": "Exact unbounded Fraction arithmetic",
+  "fixtures": 18,
+  "balanced_component_controls": 67,
+  "actual_map_convex_identities": 90,
+  "switched_trace": "-80757/62500",
+  "switched_determinant": "6561/1000000",
+  "switched_characteristic_at_minus_one": "-285551/1000000",
+  "records": [
+    {
+      "ratios": [
+        "3",
+        "3",
+        "3"
+      ],
+      "mass_total": "1",
+      "chosen_fixed_point": "1",
+      "rho_recalibrated": "3",
+      "positive_components": 3
+    },
+    {
+      "ratios": [
+        "3",
+        "3",
+        "3"
+      ],
+      "mass_total": "1",
+      "chosen_fixed_point": "1/7",
+      "rho_recalibrated": "3/7",
+      "positive_components": 3
+    },
+    {
+      "ratios": [
+        "3",
+        "3",
+        "3"
+      ],
+      "mass_total": "1",
+      "chosen_fixed_point": "13/2",
+      "rho_recalibrated": "39/2",
+      "positive_components": 3
+    },
+    {
+      "ratios": [
+        "1/4",
+        "1",
+        "4"
+      ],
+      "mass_total": "1",
+      "chosen_fixed_point": "1",
+      "rho_recalibrated": "1",
+      "positive_components": 2
+    },
+    {
+      "ratios": [
+        "1/4",
+        "1",
+        "4"
+      ],
+      "mass_total": "1",
+      "chosen_fixed_point": "1/7",
+      "rho_recalibrated": "427/2125",
+      "positive_components": 2
+    },
+    {
+      "ratios": [
+        "1/4",
+        "1",
+        "4"
+      ],
+      "mass_total": "1",
+      "chosen_fixed_point": "13/2",
+      "rho_recalibrated": "5447/1168",
+      "positive_components": 2
+    },
+    {
+      "ratios": [
+        "1/8",
+        "1/2",
+        "2",
+        "8"
+      ],
+      "mass_total": "1",
+      "chosen_fixed_point": "1",
+      "rho_recalibrated": "19/11",
+      "positive_components": 4
+    },
+    {
+      "ratios": [
+        "1/8",
+        "1/2",
+        "2",
+        "8"
+      ],
+      "mass_total": "1",
+      "chosen_fixed_point": "1/7",
+      "rho_recalibrated": "841/2009",
+      "positive_components": 3
+    },
+    {
+      "ratios": [
+        "1/8",
+        "1/2",
+        "2",
+        "8"
+      ],
+      "mass_total": "1",
+      "chosen_fixed_point": "13/2",
+      "rho_recalibrated": "3178097/479963",
+      "positive_components": 4
+    },
+    {
+      "ratios": [
+        "1/4",
+        "1/4",
+        "2",
+        "8"
+      ],
+      "mass_total": "2",
+      "chosen_fixed_point": "1",
+      "rho_recalibrated": "277/173",
+      "positive_components": 4
+    },
+    {
+      "ratios": [
+        "1/4",
+        "1/4",
+        "2",
+        "8"
+      ],
+      "mass_total": "2",
+      "chosen_fixed_point": "1/7",
+      "rho_recalibrated": "421/1029",
+      "positive_components": 3
+    },
+    {
+      "ratios": [
+        "1/4",
+        "1/4",
+        "2",
+        "8"
+      ],
+      "mass_total": "2",
+      "chosen_fixed_point": "13/2",
+      "rho_recalibrated": "6357/1063",
+      "positive_components": 4
+    },
+    {
+      "ratios": [
+        "1/268435456",
+        "1/2147483648",
+        "8192",
+        "17179869184",
+        "33554432"
+      ],
+      "mass_total": "1",
+      "chosen_fixed_point": "1",
+      "rho_recalibrated": "319753780425744693226370872943539785958288/1268824364838660195439109103415876515496343897",
+      "positive_components": 6
+    },
+    {
+      "ratios": [
+        "1/268435456",
+        "1/2147483648",
+        "8192",
+        "17179869184",
+        "33554432"
+      ],
+      "mass_total": "1",
+      "chosen_fixed_point": "1/7",
+      "rho_recalibrated": "5226458784373253599598973657376499132356432/20739311899953900004812086635542434507035570709",
+      "positive_components": 6
+    },
+    {
+      "ratios": [
+        "1/268435456",
+        "1/2147483648",
+        "8192",
+        "17179869184",
+        "33554432"
+      ],
+      "mass_total": "1",
+      "chosen_fixed_point": "13/2",
+      "rho_recalibrated": "741485267079836173340212137361971515560688/2942279259638565580976363289057885004585910287",
+      "positive_components": 6
+    },
+    {
+      "ratios": [
+        "134217728",
+        "4194304",
+        "262144",
+        "9007199254740992",
+        "1/4"
+      ],
+      "mass_total": "1",
+      "chosen_fixed_point": "1",
+      "rho_recalibrated": "6091084763518807816709218636509471923093209088/25552953735469683178524772166396454891247",
+      "positive_components": 4
+    },
+    {
+      "ratios": [
+        "134217728",
+        "4194304",
+        "262144",
+        "9007199254740992",
+        "1/4"
+      ],
+      "mass_total": "1",
+      "chosen_fixed_point": "1/7",
+      "rho_recalibrated": "294402842964293063024376948171451951717781635072/7994989866912988048697086439988169119163733",
+      "positive_components": 4
+    },
+    {
+      "ratios": [
+        "134217728",
+        "4194304",
+        "262144",
+        "9007199254740992",
+        "1/4"
+      ],
+      "mass_total": "1",
+      "chosen_fixed_point": "13/2",
+      "rho_recalibrated": "54364834485546421981521343449157161145721589170176/41770696063494525722150392879356836756564651",
+      "positive_components": 4
+    }
+  ],
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "source_hashes": {
+    "proofs/2xn/balanced_two_atom_decomposition/PROOF.md": "a9b8dd6012048cebe4facff65f696922b3f4b10a24cfcb077332e9644cf515d8",
+    "code/2xn/balanced_two_atom_decomposition/check.py": "88ee97a71d8f63d3f751cf217fb991b09f46c5a4bd7135f1035dd22d5422eb6e"
+  },
+  "scope": "Exact pointwise decomposition and local common-quadratic obstruction only. No actual switched orbit, original failure, full-orbit comparison or global convergence claim."
+}

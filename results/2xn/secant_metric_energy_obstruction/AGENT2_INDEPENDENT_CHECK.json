@@ -1,0 +1,12 @@
+{
+  "agent": "Agent2",
+  "status": "PASS full analytic proof/checker/frozen manifest and independent factorized rational finite reconstruction",
+  "started_utc": "2026-11-16T15:07:38.862283+00:00",
+  "stopped_utc": "2026-11-16T15:07:38.863494+00:00",
+  "manifest_sha256": "1abceff8126f07f3adf2bf21f63ace7e708be443ab342b723aa4fc175a4d305b",
+  "files_checked": 5,
+  "independent_method": "Explicit two-column factored response sums and closed actual-M/start expressions, rather than production moment loops",
+  "all_frozen_hashes_match": true,
+  "energy_gain_lower": "9973638011820690691325897/67699845898419233783545856",
+  "scope": "General unequal-state corrected secant-metric energy gains >1/8 on a valid positive original2x2 step; no BDRS periodic orbit/nonconvergence/global2xn theorem. No compiler or solver run."
+}

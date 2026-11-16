@@ -13,3 +13,15 @@ bash code/mxn/differential_sinkhorn_comparison/check_bounded_lean.sh
 Agent3 EMPTY-cache whole4 replay passed 2026-11-16T14:36:08.432291+00:00 through 2026-11-16T14:36:32.985582+00:00, exit0, all6 hashes/4objects/4 permitted axiom lists. [AGENT3_BOUNDED_REBUILD.json](../../../results/mxn/differential_sinkhorn_comparison/AGENT3_BOUNDED_REBUILD.json). Agent2 and Agent4 fully read the new source and matched all6 hashes; their independent semantic receipts are adjacent. Any root independent replay retains its own status.
 
 This source proves ONLY the shared finite probability primitive. The actual matrix/Hilbert error client, differential/Hessian comparison, quadratic velocity-error implication, velocity decay, energy dissipation and global two-row convergence are NOT new tops here. Those scopes remain explicit in their separate analytic reports.
+
+
+The coordinator independently compiled all FOUR frozen sources from
+an empty cache as part of its whole15-module input-gap replay,
+2026-11-16T14:53:36.353497+00:00 through
+2026-11-16T14:54:54.813329+00:00. It checked all six main frozen file
+hashes and the two emitted bounded-moment top axiom lists; cap_ge_one
+was compiled without a separate axiom print. The separate four-module
+canonical driver was NOT rerun. [ROOT_BOUNDED_REBUILD.json](../../../results/mxn/differential_sinkhorn_comparison/ROOT_BOUNDED_REBUILD.json)
+records this exact subset coverage. The newly closed input matrix
+error client has its own [formal verification](../../2xn/transposition_comparison/INPUT_GAP_VERIFICATION.md);
+it does not change this primitive's top-level scope.

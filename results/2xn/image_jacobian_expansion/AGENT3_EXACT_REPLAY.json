@@ -1,0 +1,38 @@
+{
+  "status": "PASS exact transient image Jacobian expansion",
+  "started_utc": "2026-11-16T16:46:30.979992+00:00",
+  "stopped_utc": "2026-11-16T16:46:30.982114+00:00",
+  "arithmetic": "Exact unbounded Fraction sums, derivatives, original updates and comparisons",
+  "shape": "2x5",
+  "period_searched": null,
+  "positive_predecessor_exactly_reconstructed": true,
+  "all_four_scalar_states_in_physical_image_interval": true,
+  "one_literal_original_update_checked": true,
+  "a_interval": [
+    "1988546015/1073741824",
+    "62142063/33554432"
+  ],
+  "b_interval": [
+    "796972365/1073741824",
+    "398486183/536870912"
+  ],
+  "a_minus_one_minus_b_interval": [
+    "117831825/1073741824",
+    "58915913/536870912"
+  ],
+  "a_strict_lower": "37/20",
+  "b_strict_bounds": [
+    "7/10",
+    "3/4"
+  ],
+  "expanding_real_eigenvalue_strict_lower": "5/4",
+  "source_hashes": {
+    "proofs/2xn/image_jacobian_expansion/PROOF.md": "bfc2b7b3b69d18a5c8a98e9f1a1e63509cf48ff917aadd55411188289a55c932",
+    "code/2xn/image_jacobian_expansion/check.py": "738658fec321377f4759543b689440863d74e3c383358b1e0ce78825b8922ea8",
+    "proofs/2xn/secant_metric_image_energy_obstruction/PROOF.md": "d3f44cf07f9e1b24df49b63bfe8f50ada375fb85e943af0291bbd5ee1d438af5"
+  },
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "scope": "One reachable transient projective pair derivative only. No periodic orbit, nonconvergence, full original-state Jacobian claim or global two-row theorem."
+}

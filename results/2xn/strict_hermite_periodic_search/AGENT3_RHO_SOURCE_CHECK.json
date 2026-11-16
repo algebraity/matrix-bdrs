@@ -1,0 +1,36 @@
+{
+  "checked_utc": "2026-11-16T15:55:53.385139+00:00",
+  "status": "PASS all seven frozen rho-normalization files",
+  "files": {
+    "proofs/2xn/strict_hermite_periodic_search/RHO_NORMALIZATION.md": {
+      "expected": "9748e7805b024e089c1c02fb5508722387026aec90c78e0498e16d1d2936854e",
+      "actual": "9748e7805b024e089c1c02fb5508722387026aec90c78e0498e16d1d2936854e"
+    },
+    "proofs/2xn/stieltjes_periodic_search/RHO_NORMALIZATION.md": {
+      "expected": "74f47c2351794253395a900093c512a716d44c0fe1f697922a059811bc0a4c91",
+      "actual": "74f47c2351794253395a900093c512a716d44c0fe1f697922a059811bc0a4c91"
+    },
+    "code/2xn/strict_hermite_periodic_search/check_rho_normalization.py": {
+      "expected": "f329805bf4613978a40718f88c95f7eb344171371d16289beb59d1ef36d79357",
+      "actual": "f329805bf4613978a40718f88c95f7eb344171371d16289beb59d1ef36d79357"
+    },
+    "results/2xn/strict_hermite_periodic_search/rho_normalization_exact_check.json": {
+      "expected": "d5b917e0efeafcb010de5375c6e491394736dd0341987ab45b7c7003005e4a37",
+      "actual": "d5b917e0efeafcb010de5375c6e491394736dd0341987ab45b7c7003005e4a37"
+    },
+    "proofs/2xn/strict_hermite_stieltjes_realization/PROOF.md": {
+      "expected": "baab13928a65fd50c1f9357d709fbf4feaa055e13c452d28f69c1ffa6577e4f6",
+      "actual": "baab13928a65fd50c1f9357d709fbf4feaa055e13c452d28f69c1ffa6577e4f6"
+    },
+    "proofs/2xn/stieltjes_diagonal_structure/PROOF.md": {
+      "expected": "82313ec01213ed489012800d8a3de21346d54f072b13ccd5d39269134845e857",
+      "actual": "82313ec01213ed489012800d8a3de21346d54f072b13ccd5d39269134845e857"
+    },
+    "code/2xn/strict_hermite_periodic_search/build.py": {
+      "expected": "b27684cb9937946b155e0ea588b14f0531bc3af53fe8a6746711bf05161e843d",
+      "actual": "b27684cb9937946b155e0ea588b14f0531bc3af53fe8a6746711bf05161e843d"
+    }
+  },
+  "solver": null,
+  "scope": "Source identity only; full analytic review and exact finite replay recorded separately."
+}

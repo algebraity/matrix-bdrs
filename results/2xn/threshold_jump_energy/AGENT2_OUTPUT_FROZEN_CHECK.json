@@ -1,0 +1,128 @@
+{
+  "status": "PASS full two-body physical/actual-source read and frozen hash closure",
+  "recorded_utc": "2026-11-16T18:23:05.669295+00:00",
+  "manifest_sha256": "4b2b0ce633104963628640374ada82c715d1444e4594a0104bd7b540a741d50c",
+  "modules": 23,
+  "files": 29,
+  "checked_files": [
+    {
+      "path": "code/2xn/threshold_jump_energy/check_output_lean.sh",
+      "sha256": "0aca7559bd565adc52c239b3acd77a44c6b2d16e9e9e9f8e5a60212833a167d0"
+    },
+    {
+      "path": "code/general/lean/check.sh",
+      "sha256": "130172884add6046fbc2183a354c23bca6c0520d85d2d5b73d5e824f501446ff"
+    },
+    {
+      "path": "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+      "sha256": "955493351a6f89eb2a462336a6e566fb86e0416a164a3117021b84a0c3e2d3df"
+    },
+    {
+      "path": "lean/2x2/implicit_energy/ScalarBridge.lean",
+      "sha256": "df3c13c90e41e7b8ea1ac691a5fe4e6df20b8719cd31ae93518ff090d0ab410b"
+    },
+    {
+      "path": "lean/2xn/no_period_four/TwoRowDiagonal.lean",
+      "sha256": "aaae90fca81c6609b45ba2cae86813d83d46e9125c52ab98dde87251867f0f79"
+    },
+    {
+      "path": "lean/2xn/no_period_four/TwoRowProperties.lean",
+      "sha256": "295169b1b4828aee094285ab4913c599252a673b06268e3350f21276beede445"
+    },
+    {
+      "path": "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean",
+      "sha256": "19224f555f01120daa8681d85161690be4515c7d56e9227f91ed10310df5541d"
+    },
+    {
+      "path": "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean",
+      "sha256": "2d238f2091a28c0160509e591660956e0f7927b4978b2039bb4eed461bcf31af"
+    },
+    {
+      "path": "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean",
+      "sha256": "8981f62843e44b6b768e732d6cf16992d4ff8197dc6848b26ad1aa3303fbd008"
+    },
+    {
+      "path": "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+      "sha256": "b40d6dd469ee6258e08fdb4827d63a14be9f72242f601a2c03eadf2fe3042e0c"
+    },
+    {
+      "path": "lean/2xn/row_ratio_reduction/RowRatio.lean",
+      "sha256": "344fe151fa37a2011ca77ae1a87bf6752d767006929fca8f16d0a2257f20968a"
+    },
+    {
+      "path": "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean",
+      "sha256": "71ab7e2a9daeef0466a8027c2c6ef3ce28c89334a63e2b0f9ca7ba88bcc61b91"
+    },
+    {
+      "path": "lean/2xn/threshold_jump_energy/OriginalOutputGap.lean",
+      "sha256": "7810e32dbd903ec50e7f7399836cda75db70af266eb00473179eca89ad2099f8"
+    },
+    {
+      "path": "lean/2xn/threshold_jump_energy/OutputScalarGap.lean",
+      "sha256": "770d33e805b4a4e62c0bac2a7b37aaadde7f6417574448ac37f1c5815dc11399"
+    },
+    {
+      "path": "lean/2xn/transposition_comparison/InputGapBounds.lean",
+      "sha256": "61d656a570792da21262d62f5be800b632e76d98c00e5685f0b6acfaf0519f42"
+    },
+    {
+      "path": "lean/2xn/transposition_comparison/InputHilbertGap.lean",
+      "sha256": "6f7bb501545f161e0a358f3ed34480294f1cb0d2bfe3c7d830b045d687bcc138"
+    },
+    {
+      "path": "lean/2xn/transposition_comparison/InputLogCosh.lean",
+      "sha256": "7e9cf1828c7d16666df9424f99ec84f343bd095824db2fee7b667a0003569aaf"
+    },
+    {
+      "path": "lean/2xn/transposition_comparison/RowTransposeComparison.lean",
+      "sha256": "93e794c5a08ed583c93851470496c6376fce8115a8257b89060726edba8e7034"
+    },
+    {
+      "path": "lean/general/dynamics/Cycle.lean",
+      "sha256": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f"
+    },
+    {
+      "path": "lean/general/dynamics/Dynamics.lean",
+      "sha256": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2"
+    },
+    {
+      "path": "lean/general/marginal_overlap_convergence/Oscillation.lean",
+      "sha256": "45be416513c57ef00931e0c0bd24d453775fd1b5b66f95fa9276f11506d70a93"
+    },
+    {
+      "path": "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean",
+      "sha256": "09c9634b80c26624e773315fba1256b6feda376ecbcc98d27ab31b225f9d2170"
+    },
+    {
+      "path": "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "sha256": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8"
+    },
+    {
+      "path": "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+      "sha256": "121ab3dbec004fd5d0a01ee8d644cfd2b8154b5f95d2eab15ba893b4beb5fa33"
+    },
+    {
+      "path": "lean/mxn/differential_sinkhorn_comparison/BoundedMoments.lean",
+      "sha256": "2298059988c2f605312f7c417d2f3394430cf40be66e5fe09a204219593a84cf"
+    },
+    {
+      "path": "proofs/2xn/threshold_jump_energy/FORMAL_OUTPUT_ROUTE.md",
+      "sha256": "fd4c6aebca37bdedcd37b2d042f7f014c89137c960807e028236f4bc2c744dc8"
+    },
+    {
+      "path": "proofs/2xn/threshold_jump_energy/PROOF.md",
+      "sha256": "518c02b47e59157a571f8995c78f441777b2df7fb28243826904aec23a2df5e7"
+    },
+    {
+      "path": "results/2xn/one_sided_orbit_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "262eff83b58b7035e95495ab446625e1be379e32374d9f63e22fdecb83b80478"
+    },
+    {
+      "path": "results/2xn/transposition_comparison/LEAN_INPUT_GAP_SOURCE_MANIFEST.json",
+      "sha256": "40edd50eb8bebfab7459194dc3fec47e856b23e1b025b3d4e6948d391bdd4e18"
+    }
+  ],
+  "compiler_started_by_agent2": false,
+  "solver_checks": 0,
+  "scope": "Exact SAME physical two-row OUTPUT comparison, arbitrary positive finite k/c/rho. The physical row reciprocal-moment products lie in[1,cap], exact F(x,y)F(y,y)/F(x,x)^2=Eta_c/Eta_ck, and the signed log output defect is bounded by one logcap=2logcosh and by(logx-logy)^2/4. A deterministic SAME original input/start scalar-history wrapper proves those actual defects bounds and conditional vanishing actual log velocity implies vanishing actual output defect. No assertion that velocities/defects vanish, no energy/convergence/topology theorem, no equal-total condition for this one-step bound."
+}

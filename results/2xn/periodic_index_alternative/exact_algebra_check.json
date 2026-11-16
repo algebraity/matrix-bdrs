@@ -1,0 +1,23 @@
+{
+  "status": "PASS supporting exact algebra ONLY",
+  "started_utc": "2026-11-16T17:42:49.308641+00:00",
+  "stopped_utc": "2026-11-16T17:42:49.539313+00:00",
+  "universal_algebra_identities": 13,
+  "raw_physical_inverse_jacobian_controls": 36,
+  "actual_fixed_point_linearizations": 4,
+  "stable_linear_return_controls": 160,
+  "direct_flip_neutral_label_controls": 5,
+  "half_return_sign_controls": 1,
+  "green_index_theorem_formalized": false,
+  "finite_controls_verify_topology": false,
+  "solver_checks": 0,
+  "worker_launches": 0,
+  "compiler_calls": 0,
+  "source_hashes": {
+    "proofs/2xn/planar_invariant_set_obstruction/PROOF.md": "d314e22d89b6ce64235e37fda10f11b2af6e3cd5e32f813645b089cbca17e2a5",
+    "proofs/2xn/periodic_index_alternative/PROOF.md": "7677848b1e2f13010eb0968b32690ec2c5b97e32266630cef2a54bbc35156b9f",
+    "proofs/2xn/periodic_index_alternative/QUERY_APPLICABILITY.md": "11cb3109e3d100c456f330e16cc78fe8003adb1d8bd107de9080f0197f35dbd1",
+    "code/2xn/periodic_index_alternative/check_algebra.py": "85455490ef5cfccbe3394100c1488384818bee400be45403f2ffdf6772cce00f"
+  },
+  "scope": "Algebra calibration only; full analytic topology and query applicability need independent review/Lean binding before production cuts"
+}
