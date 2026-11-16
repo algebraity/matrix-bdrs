@@ -1,0 +1,17 @@
+{
+  "recorded_utc": "2026-11-16T01:43:44.286954+00:00",
+  "algorithm": "SHA256",
+  "files": {
+    "results/24x6/reduced_crossratio_six_cycle/witness.json": "9e4024812b74a5dfd2102105b3a8f5880f41030a3b7b4f501bc9461b34f87211",
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "code/general/lean/check.sh": "130172884add6046fbc2183a354c23bca6c0520d85d2d5b73d5e824f501446ff",
+    "lean/24x6/reduced_crossratio_six_cycle/Binding24Reduced.lean": "a896014c987d2b778ee25deb8b6be262c3548179f17b3666044863542f2dfda5",
+    "lean/24x6/reduced_crossratio_six_cycle/Counterexample24Reduced.lean": "37f98eecaf2420a9f65cb349ec49e775e63f7047fe1faaaf5a06d68e34263103",
+    "lean/24x6/reduced_crossratio_six_cycle/CrossRatio24Reduced.lean": "11e8425b797a9227b758c796567351b27605cfce13d41a720e43bdcdd403a374",
+    "lean/24x6/reduced_crossratio_six_cycle/Witness24Reduced.lean": "b2e22077cecb0b500ae4bda929090d4c044a7d05d2ad287641eaaf4075ec9027",
+    "code/24x6/reduced_crossratio_six_cycle/check_lean.sh": "52ad71b669d656a4f28fa36a0d571b0912cc031785356594ea01ed7a07851bce",
+    "code/24x6/reduced_crossratio_six_cycle/generate_crossratio.py": "39cdbc2c285193b808a340ffa4444c2d7ba19e67fac748d2a68d635284619a16",
+    "code/24x6/reduced_crossratio_six_cycle/generate_lean.py": "eac296ff585d44dc604bc4f7ae828dacd2285fbb23379b57b45a86ff57495b32"
+  }
+}

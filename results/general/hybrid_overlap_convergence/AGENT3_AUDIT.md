@@ -1,0 +1,11 @@
+# Agent3 complete hybrid convergence review
+
+Recorded 2026-11-16T12:38:57.695474+00:00. **PASS** after reading all six proof sections (SHA256 `c46fd527a929ab0cb3fe9841201fc54a3a6f14c4360e9c4a60687d9c20eb0dad`), the complete standalone exact checker and the existing combined-overlap source interfaces. Fresh exact [example/derivative replay](AGENT3_EXACT_CHECK.json) passed at12:37:49 UTC.
+
+The finite positive partition proves the sharp stochastic oscillation coefficient from cross-ratios without importing a contraction theorem. The factors Q, P^a and P^b are positive stochastic diagonal scalings of K or its transpose. Q has the claimed common column mass globally; P has the claimed row mass throughout the explicitly closed convex row-log ratio box. Convexity is asserted for that larger box, rather than the canonical manifold. Thus taking the minimum bound on each factor and multiplying is valid.
+
+The weighted pair norm handles the zero-kappa case by choosing a positive slightly larger rate. The self-map/complete-box contraction constructs a fixed pair. Equal marginal totals force its projective scalar eta to equal1, giving both prescribed marginals and a unique balanced matrix. Every positive original initialization enters the canonical row recurrence at the (a2,a1) pair, so no canonical initial a0 is needed. Normalized row directions converge geometrically and the smooth scale-invariant actual matrix map transfers this rate. No convergence of literal auxiliary scalars is claimed.
+
+The full-rank3x3 exact example has determinant16 and cross-ratio25, row overlap53/341, column overlap6389/11693 and hybrid3536/11693<1/3. Both previous sufficient constants exceed1/3. The fresh independent derivative sample replay confirms72 entries but is not used to prove universal inequalities. The criterion remains sufficient, establishes no row/dimension threshold and makes no literature-priority claim. New specialized Lean closure is pending.
+
+A shorter formal route through the already certified column Jacobian factorization was independently identified by Agent2 and Agent3: both factors have the same cross-ratio bound and the existing row/column common-mass bounds on the old input box. A full written alternative bridge is being supplied separately before formal implementation.

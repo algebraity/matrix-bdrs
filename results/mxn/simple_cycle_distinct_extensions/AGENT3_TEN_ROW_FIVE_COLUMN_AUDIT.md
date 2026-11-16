@@ -1,0 +1,11 @@
+# Agent3 full ten-row five-column family-source review
+
+Agent3, **2026-11-16 11:55:16 UTC**. Full read of [TEN_ROW_FIVE_COLUMN_SOURCE.md](../../../proofs/mxn/simple_cycle_distinct_extensions/TEN_ROW_FIVE_COLUMN_SOURCE.md), SHA256 `c7ffecabd29ddb696d35955f5acd1cf0d2ce15048db8bca38aedd08168723a95`: **PASS**. The complete corresponding generic theorem was fully independently reviewed separately.
+
+The exact compact8838 model, source norm256/whole-Q kappa78828149/48828125000000/eta1e-30/R1e-20 and full24 factor bind the same certified root. Actual original realization uses M=K diag(current) and start=current/previous, retaining six distinct actual phases, least6 and nonconvergence. Actual M/start can be real and irrational; no old4db/2f8f root identity, attraction or actual-M openness is inferred.
+
+The exact root derivative is invertible from the full norm defect<1, and the audited shooting-kernel argument gives I minus the six-return monodromy invertible. Copies preserve this: row maps agree exactly and extra column modes have zero six-return block. The elementary parameter contraction continues distinct cycles at fixed copied rational probability marginals for allm>=10,n>=5. A smaller physical-K neighborhood keeps contrast<2^152.
+
+The specified positive integer Vandermonde direction has nonzero maximal-rank minor and all chosen row/column pair minors. Their line polynomials have nonzero highest-degree coefficients, so a sufficiently small positive rational parameter avoids finitely many roots. This gives rankmin(m,n) and all row/column directions distinct, with contrast<2^152. Positive recentering preserves those properties. The physical parameter neighborhood does not imply actual-M openness. No explicit parameter/radius, uniform rows, arbitrary-width uniform columns or integer actual input is supplied. Specialized family Lean closure remains pending.
+
+Metadata: source10x5, period6,24controls/fullrelativeQ1e-20; expanded positive shapes as stated; exact real proofs plus linked unbounded-integer/Fraction calibration. No new endpoint or solver query, solver variables/assertions0. Full existing source point/copy formal statements remain separate from these all-distinct-family deductions; older151contrast sources remain unchanged.

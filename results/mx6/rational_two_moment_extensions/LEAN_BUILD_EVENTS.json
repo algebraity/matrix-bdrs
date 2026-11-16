@@ -1,0 +1,100 @@
+{
+  "recorded_utc": "2026-11-16T06:11:46.468170+00:00",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "modules": {
+    "AlternatingRows": {
+      "source_sha256": "941e72285816aa0e637c185185f98b4ad1d5b48d4214e8dfb72aa75b19bd0dd0",
+      "object_completed_utc": "2026-11-16T05:56:45.915367+00:00",
+      "log_sha256": "ddce3540f48d9fc5bdcc92092c188bcab652602e8d5de4f916d98e76a760ea99",
+      "axioms_report": "'BDRS.TwoMomentSix.alternating_separated' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BDRS.TwoMomentSix.nonperiodic_separated' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "DistinctMomentRows": {
+      "source_sha256": "d1f28cd01d622d2082d4ddf3bbbb9e3777a804ebeb5e9788901e7dec9f6d67c2",
+      "object_completed_utc": "2026-11-16T06:00:30.143358+00:00",
+      "log_sha256": "13d6425522df65909f39423ba9482acbe0a563564ae98bbc6b5221eb38137714",
+      "axioms_report": "'BDRS.TwoMomentSix.family_rows_separated' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "FamilyRationality": {
+      "source_sha256": "d4ce165aba3acac3e2dc9ff0e50baf9446fa3aa2b8b53fd29cea6383b6ad0367",
+      "object_completed_utc": "2026-11-16T05:57:05.000452+00:00",
+      "log_sha256": "970ae1bcb7a71fc065e5d69257b31364b375085a719d5d1dec359d3a228b37df",
+      "axioms_report": "'BDRS.TwoMomentSix.family_input_rational' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BDRS.TwoMomentSix.family_rowMass_rational' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "IntegerMomentFamily": {
+      "source_sha256": "6f203a4534821f341e268b7657da3c4f6097488df477b2f2fbc2a56fc440f3c4",
+      "object_completed_utc": "2026-11-16T06:09:30.245725+00:00",
+      "log_sha256": "d97289178110435c91c99b24ba83965413e214d0dc5983923c16fa5d43a8f5f4",
+      "axioms_report": "'BDRS.TwoMomentSix.integer_moment_family' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BDRS.TwoMomentSix.integer_counterexample_every_m_ge_twenty_four' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+    },
+    "IntegerOrbitModel": {
+      "source_sha256": "20b5e432c89e305a6b11e9f126cf7cf6a00c94e43029aa4e2f28153e85c7b7b7",
+      "object_completed_utc": "2026-11-16T06:07:01.600075+00:00",
+      "log_sha256": "71ecc9266d920c22660c883d50220bbc5cade41e0c026d0549da17ca78cbf07f",
+      "axioms_report": "'BDRS.TwoMomentSix.integer_counterexample_of_data' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "MomentCrossRatios": {
+      "source_sha256": "61cc40fa4ae414fa3569438c847e6b631e212340967b7aae22dc1f9b263c1f7c",
+      "object_completed_utc": "2026-11-16T06:06:24.557913+00:00",
+      "log_sha256": "cfcf16a203afc15b977c3c3b8399700652c5876a0873557480193cee264cbc49",
+      "axioms_report": "'BDRS.TwoMomentSix.family_kernel_crossratio_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BDRS.TwoMomentSix.family_kernel_crossratio_attained' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "MomentFamilySix": {
+      "source_sha256": "f698cf3e83fae12241ffedf3630101d04f5b2b05c55f030ccd2446600e52a15a",
+      "object_completed_utc": "2026-11-16T05:54:09.477672+00:00",
+      "log_sha256": "54e1102d618ee8c67295ce672841b6e0a2bed65e3b94db88e61bd9ee27e31593",
+      "axioms_report": "'BDRS.TwoMomentSix.family_actual_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BDRS.TwoMomentSix.family_card' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "PositiveMomentMasses": {
+      "source_sha256": "16172976c39249e2ebcb30198b1dd6c0721645707ef817a1f26d16b76ed3e8fe",
+      "object_completed_utc": "2026-11-16T05:44:09.606011+00:00",
+      "log_sha256": "3b3f07daee84e0d83ea7f4b6554e1e642ff7fd2affd5d547cebe612e883e9f85",
+      "axioms_report": "'BDRS.TwoMomentSix.high_low_mass_positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BDRS.TwoMomentSix.redistributed_moments' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "RationalInputScale": {
+      "source_sha256": "cc1221d3d97e9a3a35cfc205cbe8bb72175523787379ff16b86c9d787865b380",
+      "object_completed_utc": "2026-11-16T05:49:19.570382+00:00",
+      "log_sha256": "d53292dd379b21482bf646555300517c306917d8a6310281d8958b7d094c5b27",
+      "axioms_report": "'BDRS.TwoMomentSix.integer_common_scale' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "RetainedRowFacts": {
+      "source_sha256": "283934f4686a1c0e27073876b81d7ffed09a81ce42d9422272ffd68fd02b723c",
+      "object_completed_utc": "2026-11-16T05:55:00.545899+00:00",
+      "log_sha256": "c120ab0e67dcfc4f1f620ce1cb619d4d54e714d192795565e9899a8863c77df4",
+      "axioms_report": "'BDRS.TwoMomentSix.retained_rows_separated' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BDRS.TwoMomentSix.retained_nonperiod_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BDRS.TwoMomentSix.retained_ratio_enclosures' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "ScalarTransport": {
+      "source_sha256": "85c21fe0897e2f1b69131699a6ab800a07b9b4e91917904e53ca5b5df065987c",
+      "object_completed_utc": "2026-11-16T06:00:14.055287+00:00",
+      "log_sha256": "03b62cc7610671900a8198d25f28cab111866e2e42b7b492a58a4938d122f485",
+      "axioms_report": "'BDRS.TwoMomentSix.scalar_transport_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BDRS.TwoMomentSix.actual_failure_of_certified' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "SourceInteger24": {
+      "source_sha256": "2068f847aebccac6f8d85345c58207762c072aeca3c68d673dcdf3224d96f019",
+      "object_completed_utc": "2026-11-16T06:08:55.437573+00:00",
+      "log_sha256": "447feaaf3ca04a6c92713deaedfbfa3b59575e95a8f128717158fea7ce02b14e",
+      "axioms_report": "'BDRS.TwoMomentSix.source_integer_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "SourceMoments24": {
+      "source_sha256": "59a6e600f4393ed3ae79fcaff4283f96abe264f5b616a8d5c9fcd384b8a0880b",
+      "object_completed_utc": "2026-11-16T05:51:58.906088+00:00",
+      "log_sha256": "f2db9947e18251d9190a39e3c35ddabb146240e992a0624cc47c4d1eed932f7e",
+      "axioms_report": "'BDRS.TwoMomentSix.source_moment_balance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BDRS.TwoMomentSix.two_response_formula' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "SourceRationals24": {
+      "source_sha256": "80d4f88a267175dfc20dfbbe074a4bef2bbef515c2b1000d77bf68017e1f6d91",
+      "object_completed_utc": "2026-11-16T05:55:40.358077+00:00",
+      "log_sha256": "e5572fd2e60dd68ca5c73af115f425efc76da19a90d8d5bed2d89956930fadb6",
+      "axioms_report": "'BDRS.TwoMomentSix.source_weight_rational' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "TwoOrbitMoments": {
+      "source_sha256": "cc82c08b52045b71a1232112cb3ad3bb956b4bc80d3351ddde886466ddfd16cb",
+      "object_completed_utc": "2026-11-16T05:43:32.182844+00:00",
+      "log_sha256": "3e1ca61d36950a7368846d713fdd018b2cc7b942d5b2b2098cf71167343e215e",
+      "axioms_report": "'BDRS.TwoMomentSix.even_gradient_affine' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BDRS.TwoMomentSix.odd_gradient_affine' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BDRS.TwoMomentSix.moment_mixture_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  }
+}

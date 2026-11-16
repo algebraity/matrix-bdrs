@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "checked_utc": "2026-11-16T10:57:27.131904+00:00",
+  "scope": "Complete all-section read of analytic existence/model/same-compact-root bridge; formal concrete wrapper separately audited",
+  "files": {
+    "proofs/7x6/compact_state_six_cycle/PROOF.md": "8b056ec0762cc34282db6d88be8b8a3e8366e3fa2070a2184236be5673adffbc",
+    "proofs/7x6/compact_state_six_cycle/MODEL_IDENTITY.md": "7f653bf970888c813b2897090d05479330cc40470d6fae6b147b9ac225b8f980",
+    "proofs/7x6/compact_state_six_cycle/ROOT_IDENTITY.md": "cba986254265d83fc4fddc13ac6986e36e5a5592157f75ad7f85c6a8d741ddcb"
+  }
+}

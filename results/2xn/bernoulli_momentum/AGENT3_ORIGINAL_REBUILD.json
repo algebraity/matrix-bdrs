@@ -1,0 +1,96 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T14:08:19.094440+00:00",
+  "stopped_utc": "2026-11-16T14:08:22.621885+00:00",
+  "exit_code": 0,
+  "manifest_sha256": "0af8793cc155253d44165181aac4b4f71d846cff34e78e2473ccdddf3b292fcd",
+  "files_checked": 25,
+  "all_frozen_hashes_match": true,
+  "base_records": [
+    "results/2xn/bernoulli_momentum/AGENT3_REBUILD.json",
+    "results/2xn/scalar_convergence_transfer/AGENT3_REBUILD.json"
+  ],
+  "dependency_objects_reused": 16,
+  "dependency_objects": {
+    "lean/general/dynamics/Cycle.lean": {
+      "source_cache": "/hdd/math/matrix-bdrs/.work/agent3-bernoulli-momentum-isolated",
+      "sha256": "61d873b90cbbec8d3e206db89355d2b291ad1bfb5651e662802c7eb227faef1a"
+    },
+    "lean/general/dynamics/Dynamics.lean": {
+      "source_cache": "/hdd/math/matrix-bdrs/.work/agent3-bernoulli-momentum-isolated",
+      "sha256": "dab06c5e1f452590b3d5ae900276239e5ede618c8e587c6d78b9baf9e732f0a9"
+    },
+    "lean/general/projective_reduction/ProjectiveReduction.lean": {
+      "source_cache": "/hdd/math/matrix-bdrs/.work/agent3-bernoulli-momentum-isolated",
+      "sha256": "cecaa73ee626b1f59674e46e74f443b621b86b86a54766d58badc2ed0b872b15"
+    },
+    "lean/2xn/row_ratio_reduction/RowRatio.lean": {
+      "source_cache": "/hdd/math/matrix-bdrs/.work/agent3-bernoulli-momentum-isolated",
+      "sha256": "169936452e6ff04d714819124cf5300ecf51a89919525956d830bcec993ff252"
+    },
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean": {
+      "source_cache": "/hdd/math/matrix-bdrs/.work/agent3-bernoulli-momentum-isolated",
+      "sha256": "83a38e3a37e22ca86b417495143467aebf38bce70bbd6b867da6edb021df0203"
+    },
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean": {
+      "source_cache": "/hdd/math/matrix-bdrs/.work/agent3-bernoulli-momentum-isolated",
+      "sha256": "70ebb673ed1ffc13c49866eff8ebf811d1fff10ba3b4cfc393cdaa3cafb6088f"
+    },
+    "lean/2x2/implicit_energy/ScalarBridge.lean": {
+      "source_cache": "/hdd/math/matrix-bdrs/.work/agent3-bernoulli-momentum-isolated",
+      "sha256": "adce24b3655529a3847048b6e6ec7db63401c91001c28b9d690d5c5bbde0099d"
+    },
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean": {
+      "source_cache": "/hdd/math/matrix-bdrs/.work/agent3-bernoulli-momentum-isolated",
+      "sha256": "4cca85d9a5ee35478344cfbc8bef842dc9290b11254240ad4042e4f1636cb2f1"
+    },
+    "lean/2xn/no_period_four/TwoRowProperties.lean": {
+      "source_cache": "/hdd/math/matrix-bdrs/.work/agent3-bernoulli-momentum-isolated",
+      "sha256": "bafb03b3ed9cd7a51d475145b47e70cf6a162e19e1eef16ca1746ec09ac683c6"
+    },
+    "lean/2xn/bernoulli_momentum/BernoulliMoments.lean": {
+      "source_cache": "/hdd/math/matrix-bdrs/.work/agent3-bernoulli-momentum-isolated",
+      "sha256": "5d63fa432eaf0f3bb753e2ce79f7d722027ae2dea3ca43c5c3dc05270b3fa68c"
+    },
+    "lean/2xn/bernoulli_momentum/BernoulliMixture.lean": {
+      "source_cache": "/hdd/math/matrix-bdrs/.work/agent3-bernoulli-momentum-isolated",
+      "sha256": "a7360feaf823fdc0e8ae3b39ef25f8a8382f43c491eb8f722f0176c77fd841e3"
+    },
+    "lean/2xn/bernoulli_momentum/BernoulliDegenerate.lean": {
+      "source_cache": "/hdd/math/matrix-bdrs/.work/agent3-bernoulli-momentum-isolated",
+      "sha256": "a641f760ea4eb25d14748b34f501766583a7f218d5467d1b8fb918146f2e62ec"
+    },
+    "lean/2xn/bernoulli_momentum/BernoulliLogMomentum.lean": {
+      "source_cache": "/hdd/math/matrix-bdrs/.work/agent3-bernoulli-momentum-isolated",
+      "sha256": "52edc591cdcdd96f970d3230f3901b559321f83fa1fb04a06b61b2342c23747d"
+    },
+    "lean/2xn/bernoulli_momentum/BernoulliResponse.lean": {
+      "source_cache": "/hdd/math/matrix-bdrs/.work/agent3-bernoulli-momentum-isolated",
+      "sha256": "80c0262f655aff68cfeb47778e0007fa507740592b4cb5ed58c4e7d5810184b0"
+    },
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean": {
+      "source_cache": "/hdd/math/matrix-bdrs/.work/agent3-two-row-transfer-isolated",
+      "sha256": "640090f4fce2c90b5ba4c78559fbac0be08ac2b6500bdf71e67819da702d6f4f"
+    },
+    "lean/2xn/scalar_convergence_transfer/TwoRowConvergenceTransfer.lean": {
+      "source_cache": "/hdd/math/matrix-bdrs/.work/agent3-two-row-transfer-isolated",
+      "sha256": "8123be29b40c13625817c820f8493a2fdb8786804f3ffd2523a6780151861780"
+    }
+  },
+  "shared_modules": [
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean",
+    "lean/2xn/row_ratio_reduction/RowRatio.lean"
+  ],
+  "all_four_shared_objects_byte_identical": true,
+  "new_modules_compiled": [
+    "lean/2xn/bernoulli_momentum/OriginalBernoulli.lean"
+  ],
+  "canonical_whole_driver_run": false,
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/agent3-original-bernoulli-union-isolated/.work/lean",
+  "unique_stdout_log": "/hdd/math/matrix-bdrs/.work/agent3-original-bernoulli-union-independent-lean.log",
+  "axiom_lists_checked": 2,
+  "only_permitted_axioms": true,
+  "scope": "Unconditional exact Bernoulli identities along an actual scalar witness for EVERY positive original two-rowK/r/c/v. Positive original cumulativeQ and scalarx with EXACTseed(K,Q)=(K,v), original recurrence and actual profile-image formula; probability normalization cn=c/sumc leaves exact scalarMap unchanged. All scalarrecurrence indices, p/mu positivity, probability-mixture and logarithmic momentum identities bound to the SAME witness. No global convergence, energy inequality, auxiliary-limit or cycle-exclusion claim; the imported conditional file is used ONLY for its unconditional mass-scaling lemma, not its unresolved convergence premise."
+}

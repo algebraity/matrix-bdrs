@@ -1,0 +1,103 @@
+{
+  "shape": [
+    10,
+    5
+  ],
+  "period": 6,
+  "unknowns": 8,
+  "positive_kernel_and_probability_marginals": true,
+  "positive_state_box": true,
+  "exactly_nonsingular_rational_preconditioner": true,
+  "normalized_state_radius": "1/100000000000000000000",
+  "contraction_upper": "1018018111059804442921598161864372080856130248552603334287762755130965574027130955041190384004169867512824550264930722288533170849800175066833308891005192974369947749159253039080573021077124257410045302104546798641887989096777164717975323119/3665779701564795034165604343510379326812382614037843523768505561895816192685171732396196386025552432054958017180031964169522798176905392217656963333320266191425647911421339149090150561469309283359365121053663391676919110861662410702765924749628709797888",
+  "strict_self_map": true,
+  "phase_pairs_separated": 15,
+  "phase_separation_coordinates": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      0
+    ],
+    [
+      2,
+      1,
+      0
+    ],
+    [
+      3,
+      0,
+      0
+    ],
+    [
+      3,
+      1,
+      0
+    ],
+    [
+      3,
+      2,
+      0
+    ],
+    [
+      4,
+      0,
+      0
+    ],
+    [
+      4,
+      1,
+      0
+    ],
+    [
+      4,
+      2,
+      0
+    ],
+    [
+      4,
+      3,
+      0
+    ],
+    [
+      5,
+      0,
+      0
+    ],
+    [
+      5,
+      1,
+      0
+    ],
+    [
+      5,
+      2,
+      0
+    ],
+    [
+      5,
+      3,
+      0
+    ],
+    [
+      5,
+      4,
+      0
+    ]
+  ],
+  "actual_input_formula": "M_ij=kernel_ij*current_root_j; last current coordinate=1",
+  "actual_auxiliary_start_formula": "v_j=current_root_j/previous_root_j; last coordinates=1",
+  "realization": "General positive projective-cycle realization; specialized full Lean binding separate",
+  "status": "PASS",
+  "started_utc": "2026-11-16T11:34:41.631354+00:00",
+  "stopped_utc": "2026-11-16T11:34:41.849348+00:00",
+  "interval_decimal_digits": 250,
+  "mpmath_version": "1.4.1",
+  "certificate_sha256": "2f8f635f391e04dc9a91babacdced351134646c0ab6c3a7bcbee99336c3a7a10",
+  "checker_sha256": "7a4f18a5c23231a733214594f2383e917b54506d5ac9469c79f2edfa4417a511",
+  "scope": "Directed rational period-point/phase certificate; no claim that another model shares this root"
+}

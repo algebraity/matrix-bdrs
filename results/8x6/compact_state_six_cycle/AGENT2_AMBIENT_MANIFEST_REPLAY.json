@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T10:27:00.856316+00:00",
+  "stopped_utc": "2026-11-16T10:27:00.863488+00:00",
+  "manifest_sha256": "1ba8884dc4c7f1b9228a890ee57acb4716cdcfb3b3bba2291d295b9c10236504",
+  "files_checked": 63,
+  "lean_modules": 53,
+  "scope": "Unconditional original positive matrix six-cycle failures at everym>=8,n>=6 with suitable probability marginals; copied row/column directions allowed, expanded column marginal may be nonuniform",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "method": "Independent SHA256 match after complete prepared leaf/ambient source semantic review; no duplicate compilation"
+}

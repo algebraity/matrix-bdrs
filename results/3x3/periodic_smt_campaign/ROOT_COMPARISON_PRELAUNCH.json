@@ -1,0 +1,75 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T13:57:03.455519+00:00",
+  "stopped_utc": "2026-11-16T13:57:03.649892+00:00",
+  "source_hashes": {
+    "/hdd/math/matrix-bdrs/code/3x3/periodic_smt_campaign/comparison.py": "8049294ecdc6bfa85022ad8ed1328e5bb2f80f6599eb5268201bee565c706195",
+    "/hdd/math/matrix-bdrs/code/3x3/periodic_smt_campaign/query.py": "6d4128e2d2e1406d1ad82fb1a74180983a9b01509fffb7e42cf2df11bfa34019"
+  },
+  "records": [
+    {
+      "worker": 0,
+      "config": {
+        "worker": 0,
+        "period": 4,
+        "family": "general",
+        "encoding": "cleared",
+        "seed": 701,
+        "uniform_rows": false,
+        "uniform_columns": false,
+        "matrix_exponent": null,
+        "orbit_exponent": null,
+        "mass_floor_exponent": null,
+        "slice_ms": 900000
+      },
+      "variables": 18,
+      "assertions": 29,
+      "query_sha256": "0608a7fce44f313ad09a8b5579a66673a3ca0924845acb401552dc92d2890cab",
+      "constant_fixture": "sat",
+      "nonconstant_rankone_fixture": "unsat"
+    },
+    {
+      "worker": 1,
+      "config": {
+        "worker": 1,
+        "period": 5,
+        "family": "general",
+        "encoding": "cleared",
+        "seed": 802,
+        "uniform_rows": true,
+        "uniform_columns": false,
+        "matrix_exponent": null,
+        "orbit_exponent": null,
+        "mass_floor_exponent": null,
+        "slice_ms": 900000
+      },
+      "variables": 17,
+      "assertions": 29,
+      "query_sha256": "fc78532323ca40e6bbe8d18ef148176d8271f79243d7fb20e8235c4298118fd0",
+      "constant_fixture": "sat",
+      "nonconstant_rankone_fixture": "unsat"
+    },
+    {
+      "worker": 2,
+      "config": {
+        "worker": 2,
+        "period": 6,
+        "family": "general",
+        "encoding": "cleared",
+        "seed": 903,
+        "uniform_rows": true,
+        "uniform_columns": true,
+        "matrix_exponent": null,
+        "orbit_exponent": null,
+        "mass_floor_exponent": null,
+        "slice_ms": 900000
+      },
+      "variables": 16,
+      "assertions": 29,
+      "query_sha256": "f14fdbb8ed85e10779ae55f04270965ca3870b4a05e189f4fe130032292b6eab",
+      "constant_fixture": "sat",
+      "nonconstant_rankone_fixture": "unsat"
+    }
+  ],
+  "scope": "Finite prelaunch fixtures only. No solver answer about general queries."
+}

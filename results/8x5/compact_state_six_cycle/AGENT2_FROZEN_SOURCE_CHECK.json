@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T12:45:21.957052+00:00",
+  "stopped_utc": "2026-11-16T12:45:21.963490+00:00",
+  "manifest_sha256": "8da85ff0af225ce09d0b896b1e8c95b71f943a782e5d0026d63bd4485357f043",
+  "files_checked": 38,
+  "lean_modules": 31,
+  "all_frozen_hashes_match": true,
+  "unchanged_generic_lean_files": 22,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "literal_audit": "AGENT2_LEAN_LITERAL_CHECK.json",
+  "manual_comparison": "AGENT2_LEAN_COMPARISON.json",
+  "scope": "Full source/semantic/literal/hash audit, no Agent2 compiler; independent replay separate"
+}

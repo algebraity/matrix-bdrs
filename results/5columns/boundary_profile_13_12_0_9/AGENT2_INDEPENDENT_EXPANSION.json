@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T05:43:57.765235+00:00",
+  "stopped_utc": "2026-11-16T05:43:57.767378+00:00",
+  "method": "Independent sparse integer polynomial convolution; no search or checker imports",
+  "z": [
+    "16777216",
+    "1/512",
+    "32",
+    "16384",
+    "1"
+  ],
+  "integer_scale": 512,
+  "coefficients": 126,
+  "positive_boundary": 112,
+  "zero_boundary": 13,
+  "interior_monomial": [
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "negative_interior_coefficient": "-2160304922617719920695480898300507486471254739893528210194810240042591439846184623228620900492448168145933049717063680",
+  "target_dot": "-399411359649577583727390292109543823935617249418788536140963211235578017393986743828480/4433379329",
+  "fiber_slope_sign": "strictly negative",
+  "witness_sha256": "3daea3f845d7553ba490036675da484d2479b3561161d42d801f2e6699ce1b0c",
+  "arithmetic": "unbounded integer/Fraction",
+  "scope": "Exact arithmetic plus audited affine boundary/phase symmetrization bridge; specialized Lean pending"
+}

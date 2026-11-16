@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T14:23:58.368377+00:00",
+  "stopped_utc": "2026-11-16T14:23:58.371309+00:00",
+  "checker_sha256": "baeda541aa29faa3d12222f1e9a22863fcff4dfbc1181780c9ffbe01e2da2fca",
+  "proof_sha256": "1bf9e1b1b1245fe93848da8d07982612d88a7c7b525ab9b23f48b595f54d434b",
+  "arithmetic": "Exact unbounded Fractions and truncated polynomial dual numbers",
+  "fixtures": [
+    {
+      "shape": [
+        2,
+        3
+      ],
+      "row_components": 2,
+      "image_ratios_constant": false
+    },
+    {
+      "shape": [
+        3,
+        3
+      ],
+      "row_components": 3,
+      "image_ratios_constant": false
+    },
+    {
+      "shape": [
+        2,
+        2
+      ],
+      "row_components": 2,
+      "image_ratios_constant": true
+    },
+    {
+      "shape": [
+        2,
+        3
+      ],
+      "row_components": 2,
+      "image_ratios_constant": true
+    }
+  ],
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "scope": "Finite checks supplement the full analytic proof; no convergence, projective ordering or new trajectory."
+}

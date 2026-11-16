@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T11:04:26.430074+00:00",
+  "stopped_utc": "2026-11-16T11:07:21.747017+00:00",
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-compact-seven-isolated/.work/lean",
+  "all_frozen_hashes_match": true,
+  "files_checked": 38,
+  "manifest_sha256": "39971ae5d710b63168b2df013ae88119f4d73953435041b7c3dad78679d7435f",
+  "entrypoint": "code/7x6/compact_state_six_cycle/check_lean.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/compact-seven-independent-lean.log",
+  "scope": "Unconditional compact7x6 positive original input/start with fixed rational probability row marginals and uniform six column marginals, six distinct actual phases, least positive tail period6 and nonconvergence. All exact root/calibration/derivative/original-start premises discharged. Rank/row distinctions, root identity and stability are separate from this base top."
+}

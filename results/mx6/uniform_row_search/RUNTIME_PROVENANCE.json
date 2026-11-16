@@ -1,0 +1,40 @@
+{
+  "recorded_utc": "2026-11-16T05:19:42.922284+00:00",
+  "batches": [
+    {
+      "rows": 18,
+      "first_trace": ".work/orbits/direct-uniform-18x6-0.jsonl",
+      "first_trial_utc": "2026-11-16T05:14:21.699911+00:00",
+      "actual_imported_probe_sha256": "c2957f9eae66d388c4c8f37054a65efe8ec49d94227d5e10441db19c619dcc0a"
+    },
+    {
+      "rows": 30,
+      "first_trace": ".work/orbits/direct-uniform-30x6-0.jsonl",
+      "first_trial_utc": "2026-11-16T05:14:21.704308+00:00",
+      "actual_imported_probe_sha256": "c2957f9eae66d388c4c8f37054a65efe8ec49d94227d5e10441db19c619dcc0a"
+    },
+    {
+      "rows": 42,
+      "first_trace": ".work/orbits/direct-uniform-42x6-0.jsonl",
+      "first_trial_utc": "2026-11-16T05:14:21.704343+00:00",
+      "actual_imported_probe_sha256": "c2957f9eae66d388c4c8f37054a65efe8ec49d94227d5e10441db19c619dcc0a"
+    },
+    {
+      "rows": 44,
+      "first_trace": ".work/orbits/direct-uniform-44x6-0.jsonl",
+      "first_trial_utc": "2026-11-16T05:14:21.705593+00:00",
+      "actual_imported_probe_sha256": "c2957f9eae66d388c4c8f37054a65efe8ec49d94227d5e10441db19c619dcc0a"
+    },
+    {
+      "rows": 48,
+      "first_trace": ".work/orbits/direct-uniform-48x6-0.jsonl",
+      "first_trial_utc": "2026-11-16T05:14:21.698298+00:00",
+      "actual_imported_probe_sha256": "c2957f9eae66d388c4c8f37054a65efe8ec49d94227d5e10441db19c619dcc0a"
+    }
+  ],
+  "imported_probe_source_sha256": "c2957f9eae66d388c4c8f37054a65efe8ec49d94227d5e10441db19c619dcc0a",
+  "runtime_source_snapshot": ".work/runtime_sources/uniform-probe-c2957f9eae66d388c4c8f37054a65efe8ec49d94227d5e10441db19c619dcc0a.py",
+  "launcher_sha256": "67052fd2b4d77828366254568274d99e864a63883d3c8807cc0697cb8398d498",
+  "postfix_probe_source_sha256": "0a0a12eacfa528d589226b27fc10e8828d0e95f3e14913ec1a60a7d5cace1d49",
+  "correction": "Active batches imported the pre-fix probe once. A later CLI fix preserves their parameter1 endpoint equations, but the old per-trial checker_sha256 field reads the current disk file. For those batches use the imported probe hash pinned here, independently reconstructed and matched to every first trace. Future batches will capture hashes once at import. No certified numerical result depends on this guidance."
+}

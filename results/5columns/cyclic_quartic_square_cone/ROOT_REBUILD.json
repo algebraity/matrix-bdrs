@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T07:21:35.128817+00:00",
+  "stopped_utc": "2026-11-16T07:22:43.779842+00:00",
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-square-cone-isolated/.work/lean",
+  "all_frozen_hashes_match": true,
+  "files_checked": 17,
+  "manifest_sha256": "f63bb5eceab39ce5d71479f6ad28b4d83c96792d0627b051279fba800df10b11",
+  "entrypoint": "code/5columns/cyclic_quartic_square_cone/check_lean.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/root-square-cone-independent-lean.log",
+  "scope": "Generic nonnegative weighted-square/optional cyclic-center deficit cone and actual C4 phase exclusion; exact functional numerator identity remains certificate premise; catalogue39 enumeration separately checked"
+}

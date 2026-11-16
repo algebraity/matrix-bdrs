@@ -1,0 +1,11 @@
+# Agent3 complete original ten-by-five point review
+
+Agent3, **2026-11-16 11:48:42 UTC**. Full four-section read of [PROOF.md](../../../proofs/10x5/remove_row_five_from_uniform_eleven_six_cycle/PROOF.md), SHA256 `5fcbdfd5e3ec07f5579186b06c58931ff33a07456aa516e953b786d956c374d3`: **PASS**. Exact certificate SHA256 `4db089fa5d8ced5797430073f8481b6c2556cd4afc6411ee42fc527522261a44` matched.
+
+The fixed positive rational K/r/c, current-first anchor4 map and eight positive multiplicative state coordinates match the full generic interval proof. Strict self-map/contraction of the normalized return residual and exact preconditioner nonsingularity give a true root; no approximate inverse or saved numerical endpoint is accepted. Both independent250-digit/mpmath1.4.1 raw/posterior replays and exact rank/minor checks are linked in the proof. I did not launch a redundant third interval worker.
+
+All15 phase pairs are separated on the full cube. The actual equations use arbitrary positive phase multipliers; generic fully formal realization gives M=K diag(current), start=current/previous, all positive original updates and literal auxiliaries. Matrix-phase equality cancels positive K and forces proportional right factors, contradicting anchored distinct directions. Thus the tail has six distinct matrices, least6 and no limit; raw auxiliaries need not be periodic.
+
+The exact leading rank5 minor and all45 row distinctions transfer through positive column recentering. Actual M/start may be irrational. Uniformc5 is retained by row copies; no arbitrary-width uniform prescription follows. Positive copies give suitable-marginal larger shapes with possible repeated directions. Original uniform4db, weighted2f8, compactb060 and every older/stability source remain separate physical data. No root identity, dynamical attraction, actual-input openness, uniform rows or global row minimum follows.
+
+Metadata:10x5,period6,eight state controls/full relative radius10^-20; root evidence250 directed digits and exact rational nonsingularity. Analytic/source review, no new search/solver variables/assertions. Literal original-point interval-root Lean binding is separate from the unconditional compact8838 point and the fully formal generic realization. Exact input rank/row structure is separate from root existence.

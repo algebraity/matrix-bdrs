@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T12:47:27.177908+00:00",
+  "base_manifest_sha256": "8da85ff0af225ce09d0b896b1e8c95b71f943a782e5d0026d63bd4485357f043",
+  "full_eight_logic_bodies": [
+    {
+      "source": "lean/8x5/compact_state_six_cycle/CompactEightFiveIntegerChecks.lean",
+      "sha256": "8500c1bd9d7acba5a5743c07c42d7cfefdb1908f1d915ac30bdd8c469447498b",
+      "complete_body_matches_reviewed_NineFive_after_explicit_names_docs_and_cap512_to4096": true,
+      "norm_cap_tokens_changed": 1
+    },
+    {
+      "source": "lean/8x5/compact_state_six_cycle/CompactEightFiveProbabilities.lean",
+      "sha256": "3c624d4b7dfeb9287e8c24eab3c7dac6610a85ff041090c4c0d93f0ce3f65657",
+      "complete_body_matches_reviewed_NineFive_after_explicit_names_docs_and_cap512_to4096": true,
+      "norm_cap_tokens_changed": 0
+    },
+    {
+      "source": "lean/8x5/compact_state_six_cycle/CompactEightFiveRounding.lean",
+      "sha256": "40c78c2866af249795c3337599009e9168c6f338efc59904ff22dcb5afbe3032",
+      "complete_body_matches_reviewed_NineFive_after_explicit_names_docs_and_cap512_to4096": true,
+      "norm_cap_tokens_changed": 0
+    },
+    {
+      "source": "lean/8x5/compact_state_six_cycle/CompactEightFiveSelectorCheck.lean",
+      "sha256": "717b4aa6dfa0a5aa16919fe5018dc6213c1e3c80cdccdeaae13ca99593614fd8",
+      "complete_body_matches_reviewed_NineFive_after_explicit_names_docs_and_cap512_to4096": true,
+      "norm_cap_tokens_changed": 0
+    },
+    {
+      "source": "lean/8x5/compact_state_six_cycle/CompactEightFiveCenterBounds.lean",
+      "sha256": "0e34ced5084c1e68bb6308abd6668744b489484a7b894b424c065e585e10507b",
+      "complete_body_matches_reviewed_NineFive_after_explicit_names_docs_and_cap512_to4096": true,
+      "norm_cap_tokens_changed": 2
+    },
+    {
+      "source": "lean/8x5/compact_state_six_cycle/CompactEightFiveRoot.lean",
+      "sha256": "2ba0a6a931f963fe4dc3ba0b159ca56fae551a520eb0090db4e0ddb621c0e989",
+      "complete_body_matches_reviewed_NineFive_after_explicit_names_docs_and_cap512_to4096": true,
+      "norm_cap_tokens_changed": 1
+    },
+    {
+      "source": "lean/8x5/compact_state_six_cycle/CompactEightFivePhysical.lean",
+      "sha256": "dfb30ca89f85389cca3a498d6aacb8e8df18323022dfa72d68fed5ef77657b8d",
+      "complete_body_matches_reviewed_NineFive_after_explicit_names_docs_and_cap512_to4096": true,
+      "norm_cap_tokens_changed": 0
+    },
+    {
+      "source": "lean/8x5/compact_state_six_cycle/CompactEightFiveCounterexample.lean",
+      "sha256": "9150d1b6be19c08e112f3169d98415cac58a60ba3afabfff971717fafd4d02a7",
+      "complete_body_matches_reviewed_NineFive_after_explicit_names_docs_and_cap512_to4096": true,
+      "norm_cap_tokens_changed": 0
+    }
+  ],
+  "unchanged_inherited_file_count": 23,
+  "source_data_shape": "Fin8/Fin5/Fin6/Fin24,anchor4",
+  "scope": "Complete new concrete wrapper semantic composition; actual data/literal and compiler evidence separate"
+}

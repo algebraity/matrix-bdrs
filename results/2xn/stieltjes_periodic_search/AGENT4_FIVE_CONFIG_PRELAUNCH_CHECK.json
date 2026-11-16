@@ -1,0 +1,93 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T14:07:34.913944+00:00",
+  "stopped_utc": "2026-11-16T14:07:36.232228+00:00",
+  "source_hashes": {
+    "/hdd/math/matrix-bdrs/code/2xn/stieltjes_periodic_search/search.py": "a1915d4ca64f65caae39904f708995709c463d76f67c0d84c55dce0052cebf88"
+  },
+  "proof_sha256": "ee921ee552366f2052f1c0203d248b400bf36f368266e415fd27ca207a4a8d86",
+  "configurations_built": [
+    {
+      "period": 6,
+      "terms": 6,
+      "nonconstant": false,
+      "variables": 85,
+      "assertions": 167,
+      "constant_fixture_false_assertions": 0
+    },
+    {
+      "period": 6,
+      "terms": 6,
+      "nonconstant": true,
+      "variables": 85,
+      "assertions": 168,
+      "constant_fixture_false_assertions": 1
+    },
+    {
+      "period": 6,
+      "terms": 2,
+      "nonconstant": false,
+      "variables": 49,
+      "assertions": 99,
+      "constant_fixture_false_assertions": 0
+    },
+    {
+      "period": 6,
+      "terms": 2,
+      "nonconstant": true,
+      "variables": 49,
+      "assertions": 100,
+      "constant_fixture_false_assertions": 1
+    },
+    {
+      "period": 6,
+      "terms": 3,
+      "nonconstant": false,
+      "variables": 58,
+      "assertions": 116,
+      "constant_fixture_false_assertions": 0
+    },
+    {
+      "period": 6,
+      "terms": 3,
+      "nonconstant": true,
+      "variables": 58,
+      "assertions": 117,
+      "constant_fixture_false_assertions": 1
+    },
+    {
+      "period": 7,
+      "terms": 2,
+      "nonconstant": false,
+      "variables": 56,
+      "assertions": 114,
+      "constant_fixture_false_assertions": 0
+    },
+    {
+      "period": 7,
+      "terms": 2,
+      "nonconstant": true,
+      "variables": 56,
+      "assertions": 115,
+      "constant_fixture_false_assertions": 1
+    },
+    {
+      "period": 7,
+      "terms": 3,
+      "nonconstant": false,
+      "variables": 66,
+      "assertions": 133,
+      "constant_fixture_false_assertions": 0
+    },
+    {
+      "period": 7,
+      "terms": 3,
+      "nonconstant": true,
+      "variables": 66,
+      "assertions": 134,
+      "constant_fixture_false_assertions": 1
+    }
+  ],
+  "solver_checks_run": 0,
+  "scope": "Same full generic source/math gate covers all five period/term configurations. Ten exact repeated-pole fixtures; no solver search or physical-matrix/root certification."
+}

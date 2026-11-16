@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T13:33:50.066831+00:00",
+  "manifest_sha256": "9c352e410f98fc1e3da7c213a04d373c5dcd041a94c5a4e4a2d312a9f13d3f1d",
+  "files_checked": 26,
+  "lean_modules": 22,
+  "unchanged_dependency_lean_modules": 20,
+  "new_sources": [
+    "lean/3x3/polynomial_periodic_cuts/HybridProfiles.lean",
+    "lean/3x3/polynomial_periodic_cuts/HybridPolynomialCuts.lean"
+  ],
+  "scope": "Complete two-new-source semantic gate, full26hash closure and unchanged frozen dependencies. No duplicate compiler. Canonical gauge, exact-max attainment, raw emitter and structural literal clients remain outside this closure."
+}

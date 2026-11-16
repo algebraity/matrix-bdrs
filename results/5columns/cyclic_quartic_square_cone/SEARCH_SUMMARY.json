@@ -1,0 +1,39 @@
+{
+  "recorded_utc": "2026-11-16T07:14:50.109737+00:00",
+  "queries": [
+    {
+      "mode": "strict",
+      "queries": 20,
+      "counts": {
+        "sat": 6,
+        "unsat": 13,
+        "unknown": 1
+      },
+      "started_utc": "2026-11-16T07:04:59.654624+00:00",
+      "stopped_utc": "2026-11-16T07:05:57.145308+00:00",
+      "trace_sha256": "58677f53740d9ee122b148eb2d3c12c56196ccc1b3a8339d8c6e108af33ff4b8",
+      "source_sha256": "b19ff3819cf5c233fc4004cdea5cf514eb1a75379885ecc6dbb983be74a6515c",
+      "catalogue_sha256": "7ee54a2e3272fd34455d6763c02fd4c2c16b454edfe44dd8c65803d4d0e05e88",
+      "variables": 53,
+      "assertions": 69
+    },
+    {
+      "mode": "weak",
+      "queries": 20,
+      "counts": {
+        "sat": 6,
+        "unsat": 14,
+        "unknown": 0
+      },
+      "started_utc": "2026-11-16T07:04:59.654604+00:00",
+      "stopped_utc": "2026-11-16T07:05:03.598386+00:00",
+      "trace_sha256": "34a7ee38440ef497a85bc199b6a97704ac6154ec144b813645f4695d672ff24b",
+      "source_sha256": "b19ff3819cf5c233fc4004cdea5cf514eb1a75379885ecc6dbb983be74a6515c",
+      "catalogue_sha256": "7ee54a2e3272fd34455d6763c02fd4c2c16b454edfe44dd8c65803d4d0e05e88",
+      "variables": 53,
+      "assertions": 70
+    }
+  ],
+  "new_curated_profile": "q=(256,128,1,16,1), canonicalcfirst4=1/6; witness658671, integeralt19b35 separate",
+  "scope": "SolverSAT=polynomialseparator only; templateUNSATs unverified and no actualmatrixfeasibility inferred"
+}

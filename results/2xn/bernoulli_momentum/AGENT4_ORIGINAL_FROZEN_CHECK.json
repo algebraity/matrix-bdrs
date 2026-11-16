@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T14:17:54.608232+00:00",
+  "manifest_sha256": "0af8793cc155253d44165181aac4b4f71d846cff34e78e2473ccdddf3b292fcd",
+  "files_checked": 25,
+  "new_sources": [
+    "lean/2xn/bernoulli_momentum/OriginalBernoulli.lean"
+  ],
+  "scope": "Unconditional exact Bernoulli identities along an actual scalar witness for EVERY positive original two-rowK/r/c/v. Positive original cumulativeQ and scalarx with EXACTseed(K,Q)=(K,v), original recurrence and actual profile-image formula; probability normalization cn=c/sumc leaves exact scalarMap unchanged. All scalarrecurrence indices, p/mu positivity, probability-mixture and logarithmic momentum identities bound to the SAME witness. No global convergence, energy inequality, auxiliary-limit or cycle-exclusion claim; the imported conditional file is used ONLY for its unconditional mass-scaling lemma, not its unresolved convergence premise.",
+  "audit": "Full new-source and analytic route read; no duplicate compiler or unconditional convergence assertion."
+}

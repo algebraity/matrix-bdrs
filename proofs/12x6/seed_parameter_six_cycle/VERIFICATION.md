@@ -1,0 +1,37 @@
+# Compact twelve-row model: Lean verification
+
+Agent 3, recorded **2026-11-16 07:01 UTC**. Compilation started **2026-11-16 06:55:35 UTC**. All ten new concrete modules exited0. The final distinct-row object was written **07:00:16.921131 UTC**, and the all-row-count lift object **07:00:19.461921 UTC**. Both final theorem axiom lists contain only propext, Classical.choice and Quot.sound. Parent's independent clean rebuild is recorded separately.
+
+**Complete formal result:** an exact real root produces a positive actual12×6 original BDRS input, positive probability marginals, uniform column masses, a positive rational original auxiliary start, exactly six distinct matrix tail phases, nonconvergence, and twelve pairwise nonproportional actual input rows. No root or numerical premise remains. A separate full theorem gives actual failures for every literal Fin m with m≥12 by row subdivision; these larger lifts may repeat row directions.
+
+The fixed compact data are [rational_newton_certificate.json](../../../results/12x6/seed_parameter_six_cycle/rational_newton_certificate.json), SHA256 `93f6fc667070709fd09e3cefd1c8a0559b60a8c7d92bc5691014dd4dc53ffeee`. This is a different exact parameter model from the original 250-digit interval box. Its fixed q, seeds and weights are 40-significant-digit rational centers; neither center is claimed to solve its equations. Six real controls multiply the two block masses (block1, then block0) and block1 seed entries5,3,2,1. The declared closed cube is |t_h−1|≤10^−20. Both actual blocks have six rows, so the actual row type has exactly12 elements.
+
+The saved [center packet](../../../results/12x6/seed_parameter_six_cycle/rational_center_data.json) has SHA256 `718c98b98d153cd112d01fd037bef0a0497da5e12dbeb8ad7919522be20e610b`. Lean checks the exact inverse of its rational preconditioner C, its induced row-sum norm≤2^47, and center defect and displacement≤10^−30. The exact finite-sum center value and Jacobian are connected to the actual normalized posterior model by the compiled [CenterIdentity12](../../../lean/12x6/seed_parameter_six_cycle/CenterIdentity12.lean). The [generic normalized-posterior root theorem](../../mx6/rational_seed_parameter_certificate/VERIFICATION.md) supplies the uniform360r Jacobian variation, segment contraction and closed-ball root construction. The compiled final theorem discharges all its premises with these finite identities and scalar rational inequalities. No interval arithmetic, Hessian bound, numerical-root existence, derivative or contraction premise remains.
+
+The private normalized model uses block×Fin6. Both declared lengths are6, so all twelve private rows are actual positive-marginal rows. Positivity and the exact residual identity are proved in [NormalizedNewton12](../../../lean/12x6/seed_parameter_six_cycle/NormalizedNewton12.lean). Summing the six exact balances forces the block weights to sum to one. The generic real-orbit theorem uses the actual input M=K diag(R^−1q), uniform c=1/6 and the positive rational original start v=(R^−1q)/(R^−2q). It proves every original matrix iterate after the first update equals its explicit six-phase formula, rather than assuming reachability of a second-order state. The exact q inequalities rule out periods2 and3, hence all six actual matrix phases are distinct and the original matrix sequence cannot converge.
+
+All132 ordered distinct actual row pairs are checked by a finite rational relative-product predicate with `decide +kernel`. This is ordinary kernel evaluation, with no native-evaluation axiom. The proved real casts and generic product bounds give a nonzero two-coordinate minor throughout the entire root cube. Positive input column factors preserve these minors. The compiled final [DistinctModel12](../../../lean/12x6/seed_parameter_six_cycle/DistinctModel12.lean) uses the same root for the matrix failure and all66 unordered pair distinctions.
+
+This is a positive real matrix and real row-marginal construction. Rationality of the unknown root, the input entries or row masses is not asserted. The column masses are uniform; the row masses need not be. No attraction, open failure set, uniform row masses, cross-ratio bound or minimal row count follows from this statement. The compiled row-subdivision corollary [Lift12](../../../lean/12x6/seed_parameter_six_cycle/Lift12.lean) covers every literal Fin m with m≥12, with the same positive original auxiliary start, probability marginals, six distinct actual tail phases and nonconvergence. Its larger matrices may repeat row directions.
+
+Lean4.35.0 commit `eb6cafb7290e8bd5f2937522d8d804f58f02bafc`; mathlib `56a005855ea17e0b0958f73ec801ae140b0a1679`. Compilation uses one thread per module and stayed within the three-worker allocation. Final modules print only propext, Classical.choice and Quot.sound. The new sources contain no sorry, custom axiom or native_decide. Exact arithmetic uses unbounded integers/rationals; no floating-point precision is a proof premise. There is no SMT run: six control variables and six residual equalities are discharged by a Lean analytic root theorem and exact finite rational checks. Source-chain start/exit events are recorded in [Agent3 provenance](../../../results/general/provenance/AGENT3.md). The initial minor-module invocation ran before its new dependency was available and exited1; it was rerun after that dependency compiled and exited0. This was a scheduling error, not a failed mathematical obligation.
+
+Independent Agent2 and Agent4 exact reconstructions match all72 posterior values, six center residuals,36 Jacobian entries,36 preconditioner entries, their control tags and all66 row-pair gaps. Agent2 also parsed all concrete Lean literal data and read all nine module compositions. These audits supplement kernel verification; they are not premises of the final theorem.
+
+Canonical full root and distinct-row replay:
+
+```sh
+bash code/12x6/seed_parameter_six_cycle/check_lean.sh
+```
+
+Including every-row-count subdivision:
+
+```sh
+bash code/12x6/seed_parameter_six_cycle/check_lean_with_lifts.sh
+```
+
+The scripts rebuild the local import chain; objects and logs remain under .work. The [root manifest](../../../results/12x6/seed_parameter_six_cycle/LEAN_ROOT_SOURCE_MANIFEST.json) pins27 local Lean modules and35 total files, SHA256 `c1eff4ec5a83261e8674096b64b5ad33513b32f7d66ec1424363660409198fb9`. The [root-plus-lift manifest](../../../results/12x6/seed_parameter_six_cycle/LEAN_LIFT_SOURCE_MANIFEST.json) pins47 local Lean modules and56 total files, SHA256 `ee8aab0d498043dd8f9fd6b137119832755d5c9c2813f8e7522a9929e7976ed9`. The ten new mathematical sources and the replay scripts are frozen. Parent's fresh isolated full replay remains separate from this successful concrete module-chain build against already verified frozen dependencies.
+
+## Parent independent fresh rebuild
+
+Recorded **2026-11-16 07:10:14 UTC**. Parent rebuilt the entire root-plus-lift chain in a fresh isolated object cache, starting **2026-11-16 07:01:17 UTC** and observing successful script exit **07:07:32.724352 UTC**. All56 frozen file hashes matched. Its final distinct-row object was written **07:06:21.392203 UTC** and its lift object **07:07:32.573400 UTC**. The final theorem axiom lists remained exactly propext, Classical.choice and Quot.sound. [Independent rebuild record](../../../results/12x6/seed_parameter_six_cycle/ROOT_REBUILD.json). No frozen mathematical source or manifest changed.

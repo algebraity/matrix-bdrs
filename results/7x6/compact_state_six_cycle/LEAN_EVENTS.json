@@ -1,0 +1,19 @@
+{
+  "recorded_utc": "2026-11-16 11:04:26 UTC",
+  "final_single_object_utc": "2026-11-16 11:03:10.556536 UTC",
+  "manifest_sha256": "39971ae5d710b63168b2df013ae88119f4d73953435041b7c3dad78679d7435f",
+  "status": "PASS: Agent3 and independent root cold31 replays; both peer full source/literal/hash audits",
+  "fresh_cache": ".work/agent3-compact-seven-isolated/.work/lean",
+  "log": ".work/lean/CompactSevenCanonical.log",
+  "precision": "Exact rational integer/Lean proof, no interval-library premise",
+  "controls": 30,
+  "radius": "1e-20",
+  "period": 6,
+  "norm_bound": 1024,
+  "kappa": "39765649/9765625000000",
+  "solver": "Not used; no SMT variables/assertions",
+  "full_replay_final_object_utc": "2026-11-16 11:07:32.705529 UTC",
+  "root_replay_stopped_utc": "2026-11-16T11:07:21.747017+00:00",
+  "all38_frozen_hashes_match": true,
+  "updated_utc": "2026-11-16 11:11:12 UTC"
+}

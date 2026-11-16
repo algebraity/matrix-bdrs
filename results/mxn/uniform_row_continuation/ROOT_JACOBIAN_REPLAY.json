@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T10:10:59.562691+00:00",
+  "stopped_utc": "2026-11-16T10:11:01.263255+00:00",
+  "dps": 150,
+  "mpmath_version": "1.4.1",
+  "entries_checked": 1264,
+  "worst_absolute_derivative_error": "5.5294348179342844745140827017166480366188189604359112616474411757991378440097440284403615955455075631449440263753987455511253147043257539852205909367e-149",
+  "cases": [
+    {
+      "actual_shape": [
+        9,
+        6
+      ],
+      "computational_shape": [
+        9,
+        7
+      ],
+      "variables": 57,
+      "equations": 12
+    },
+    {
+      "actual_shape": [
+        12,
+        5
+      ],
+      "computational_shape": [
+        12,
+        6
+      ],
+      "variables": 58,
+      "equations": 10
+    }
+  ],
+  "driver_sha256": "8f869eb8ffb2a3cbc7a8fc536a8a15ea54b69c0f82a4165ba895d82823d1066c",
+  "model_sha256": "c9d18f7fac1175d42616b8adfd6b8bac7bb9ddc9fad7a4791578b1d35e607c9a",
+  "scope": "Independent raw quotient/log differentiation with fixed interpolated row log ratios; exact duplicate-pair compression/endpoint uniform probabilities; no new uniform-marginal cycle claimed"
+}

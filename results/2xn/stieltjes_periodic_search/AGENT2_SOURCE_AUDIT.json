@@ -1,0 +1,16 @@
+{
+  "agent": "Agent2",
+  "started": "2026-11-16T14:05:39.804207+00:00",
+  "stopped": "2026-11-16T14:05:39.806833+00:00",
+  "status": "PASS complete before-use proof/source audit; no solver",
+  "source_hashes": {
+    "/hdd/math/matrix-bdrs/code/2xn/stieltjes_periodic_search/search.py": "a1915d4ca64f65caae39904f708995709c463d76f67c0d84c55dce0052cebf88"
+  },
+  "proof_sha256": "ee921ee552366f2052f1c0203d248b400bf36f368266e415fd27ca207a4a8d86",
+  "period": 6,
+  "terms": 6,
+  "expected_variables": 85,
+  "expected_assertions": 168,
+  "arithmetic_scope": "Exact positive real polynomial query; no Agent2 invocation",
+  "scope": "Exact T/Tprime and positive transition denominator; phase-min scaling and repeated-pole sorting valid. Analytical converse/compression and physical-root/original-start certification separate; SAT and UNSAT exploratory."
+}

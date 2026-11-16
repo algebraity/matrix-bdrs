@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-16T07:39:33.810201+00:00",
+  "columns": 6,
+  "period": 6,
+  "arithmetic": "Exact unbounded Fraction",
+  "c": [
+    "1",
+    "2",
+    "3",
+    "1",
+    "2",
+    "3"
+  ],
+  "half_turn_equalities": 3,
+  "nonuniform": true,
+  "Euler_half_turn_normalizers_equal": true,
+  "normalizer": "245391/9800",
+  "weighted_strict_pairing": "20127/1225",
+  "scope": "Finite algebra control for general analytic half-turn-marginal theorem; no positive kernel or new cycle claim"
+}

@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T11:32:03.949016+00:00",
+  "stopped_utc": "2026-11-16T11:32:10.682438+00:00",
+  "manifest_sha256": "c5a989cea4406e583ec1a767e63648697856c0551d484b0551ad16cd40c351da",
+  "all_frozen_hashes_match": true,
+  "files_checked": 41,
+  "base_independent_rebuild": "results/11x5/compact_state_six_cycle/ROOT_REBUILD.json",
+  "base_manifest_sha256": "365554b9ddfe991715feb9f46b7b98198f3ec73010abd622f4a3cf33f1d353fe",
+  "base_modules_reused": 31,
+  "new_modules_compiled": [
+    "lean/11x5/compact_state_six_cycle/CompactElevenFiveStructure.lean",
+    "lean/11x5/compact_state_six_cycle/CompactElevenFiveStrongCounterexample.lean"
+  ],
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-compact-eleven-five-structure-isolated/.work/lean",
+  "canonical_whole_driver_run": false,
+  "compiler_wrapper": "code/general/lean/check.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/compact-eleven-five-structure-independent-lean.log",
+  "scope": "Same compact eleven-by-five root: rank5 and all eleven actual input row directions pairwise nonproportional.",
+  "method": "Unchanged cryptographically checked base sources and byte-identical freshly rebuilt root oleans copied; every additional extension module independently compiled in dependency order."
+}

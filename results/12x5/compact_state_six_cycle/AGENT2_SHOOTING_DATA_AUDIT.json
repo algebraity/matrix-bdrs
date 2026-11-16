@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T08:43:07.788556+00:00",
+  "stopped_utc": "2026-11-16T08:43:08.140388+00:00",
+  "shape": [
+    12,
+    5
+  ],
+  "period": 6,
+  "unknowns": 24,
+  "source_state_certificate_sha256": "a9829ab021a72d1dd700498fe79c0276e535ada54d2f61cb517996c88d270061",
+  "shooting_packet_sha256": "00013dacbd69627f06f1ab8dabdd221cded2c49c228fd7141ca691a4513fc50e",
+  "checker_sha256": "499a0a31630b74312fcf2462fc3c0b614800b5584d01d4f6f7dd6c04f5dce64b",
+  "row_probabilities_exactly_reconstructed": 360,
+  "column_probabilities_exactly_reconstructed": 360,
+  "calibration_factors_exactly_reconstructed": 24,
+  "calibration_factors_in_zero_two": true,
+  "calibration_center_defect_upper": "1/100000000000000000000000000000000000000",
+  "dyadic_probability_errors_at_most": "1/36893488147419103232",
+  "preconditioner_infinity_norm": "1526889133223302109463/18446744073709551616",
+  "preconditioner_infinity_norm_below_83": true,
+  "uniform_entrywise_jacobian_variation_bound": "400*r (analytic), 8000*r (coarse formal-reuse variant), r<=1/100",
+  "global_24_by_24_variation_bound": "9600*r (analytic), 192000*r (coarse variant)",
+  "arithmetic": "Exact unbounded Fraction posterior formulas; no floating-point or exporter import",
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "scope": "Exact model/calibration and generic derivative-bound hypotheses only. No preconditioner defect/root existence, literal Lean binding, old-root identity or stability transfer is asserted"
+}

@@ -1,0 +1,11 @@
+{
+  "beta": "99/100",
+  "temporal_log_states": [100, 54, -32, -94, -85, -12, 70],
+  "g_temporal_numerators_over_100": [2430, 1354, -886, -2362, -2091, -227, 1882],
+  "additional_knots": [["-1", "-99/100"], ["0", "0"], ["1", "99/100"]],
+  "exterior_slope": "1/4",
+  "sorted_slopes": ["271/900", "241/1060", "659/2000", "32/275", "99/100", "99/100", "251/1060", "33/100", "137/750"],
+  "saturation_identity_interval": [-100, 100],
+  "saturation_open_image": [-101, 101],
+  "scope": "Abstract scalar-map obstruction only; no actual Sinkhorn or BDRS matrix is asserted."
+}

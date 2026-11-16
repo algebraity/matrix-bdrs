@@ -1,0 +1,14 @@
+{
+  "recorded_utc": "2026-11-16 09:25:33 UTC",
+  "structure_final_object_utc": "2026-11-16 09:20:42.090966 UTC",
+  "lifts_final_object_utc": "2026-11-16 09:22:55.146456 UTC",
+  "structure_manifest_sha256": "79e7d5d0bb7a00541a3daf87489b98790aa507371e995aa428ea46708f65cdea",
+  "lifts_manifest_sha256": "a62111ff66faaf5082379f562bab6af96756f50cc04ee5eaa84b568220d35925",
+  "status": "PASS: source modules, complete fresh union replay, and independent parent incremental extension replays",
+  "fresh_cache": ".work/agent3-five-extensions-isolated/.work/lean",
+  "log": ".work/lean/CompactFiveExtensionsCanonical.log",
+  "scope": "Same-root rank5/all12 distinct rows, and every m>=12 positive uniform-five-column row-subdivision failure; base proof unchanged",
+  "root_structure_stopped_utc": "2026-11-16 09:27:23.253727 UTC",
+  "root_lifts_stopped_utc": "2026-11-16 09:28:29.029399 UTC",
+  "updated_utc": "2026-11-16 09:44:27 UTC"
+}

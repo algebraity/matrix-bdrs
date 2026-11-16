@@ -1,0 +1,151 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T04:21:17.857322+00:00",
+  "stopped_utc": "2026-11-16T04:21:17.906125+00:00",
+  "arithmetic": "Unbounded exact Fraction; direct source parsing and independent posterior normalization",
+  "shared_preconditioner_left_inverse": "PASS",
+  "cases": [
+    {
+      "shape": [
+        30,
+        6
+      ],
+      "blocks": 5,
+      "actual_rows": 30,
+      "private_rows": 30,
+      "posterior_table_entries": 180,
+      "all_model_and_center_literals": "PASS"
+    },
+    {
+      "shape": [
+        42,
+        6
+      ],
+      "blocks": 7,
+      "actual_rows": 42,
+      "private_rows": 42,
+      "posterior_table_entries": 252,
+      "all_model_and_center_literals": "PASS"
+    },
+    {
+      "shape": [
+        44,
+        6
+      ],
+      "blocks": 8,
+      "actual_rows": 44,
+      "private_rows": 48,
+      "posterior_table_entries": 288,
+      "all_model_and_center_literals": "PASS"
+    },
+    {
+      "shape": [
+        48,
+        6
+      ],
+      "blocks": 8,
+      "actual_rows": 48,
+      "private_rows": 48,
+      "posterior_table_entries": 288,
+      "all_model_and_center_literals": "PASS"
+    }
+  ],
+  "source_files": [
+    {
+      "path": "lean/30x6/seed_parameter_six_cycle/RationalNewton30.lean",
+      "sha256": "dac8e4b9e795e7aa7f6e59e69670992414c5c7dbe11dfabb83e9600f8e612808"
+    },
+    {
+      "path": "lean/30x6/seed_parameter_six_cycle/NormalizedNewton30.lean",
+      "sha256": "857f9090d8969ea1f442fae78b116dfe22c158cea1d349b01b59f8ddea9776e4"
+    },
+    {
+      "path": "lean/30x6/seed_parameter_six_cycle/PosteriorTable30.lean",
+      "sha256": "b3e48de00c4face55122ce0452b981f5e4551b3721cdcce347f5ea1d9d5500bf"
+    },
+    {
+      "path": "lean/30x6/seed_parameter_six_cycle/CenterIdentity30.lean",
+      "sha256": "9f683e6f41fdd7a4f865b52e1cbdecabdf8bf7355d4b3912c072426e79b34bb2"
+    },
+    {
+      "path": "lean/30x6/seed_parameter_six_cycle/CenterPacket30.lean",
+      "sha256": "addafa3ce92cb2bb189fdd7a69f52fb3dcc25585a83e55389e29f8d76717f588"
+    },
+    {
+      "path": "lean/30x6/seed_parameter_six_cycle/CertifiedRoot30.lean",
+      "sha256": "d7adfb49d02a5104f045b0cbf88919c8e30112c863ee812831833e0aeecb9475"
+    },
+    {
+      "path": "lean/42x6/seed_parameter_six_cycle/RationalNewton42.lean",
+      "sha256": "3a9a1c61a81d61e0ed12a594ade4e550c1168a57c151a65df33c2a6f0c770658"
+    },
+    {
+      "path": "lean/42x6/seed_parameter_six_cycle/NormalizedNewton42.lean",
+      "sha256": "ed5c1618ba2360da0284540ce7555c43ffda07badfda7d2355dc76be1dda2dd1"
+    },
+    {
+      "path": "lean/42x6/seed_parameter_six_cycle/PosteriorTable42.lean",
+      "sha256": "25b65a536ccdf043003727b8d94ab3be15642d0f2d18e12b0ee7fb1c3d0f574c"
+    },
+    {
+      "path": "lean/42x6/seed_parameter_six_cycle/CenterIdentity42.lean",
+      "sha256": "5abbfa4444ec3073bfd59f714ddf95cc7267a9bf24d0ad83240c619b902f0ccd"
+    },
+    {
+      "path": "lean/42x6/seed_parameter_six_cycle/CenterPacket42.lean",
+      "sha256": "4dc454fb499885f8fa9b69d84d2df267552df1867773ab6deab8cf9075da363a"
+    },
+    {
+      "path": "lean/42x6/seed_parameter_six_cycle/CertifiedRoot42.lean",
+      "sha256": "0bdda1fcfd9b2835e98220a1b5bc62f587809c311e02a1b63b63e8cbb3b91453"
+    },
+    {
+      "path": "lean/44x6/seed_parameter_six_cycle/RationalNewton44.lean",
+      "sha256": "db867ab3c2a70ca6abed5013a0c012008848b80af8dff13a559dde49fd6d94c3"
+    },
+    {
+      "path": "lean/44x6/seed_parameter_six_cycle/NormalizedNewton44.lean",
+      "sha256": "cd84c0614c4d5bbf34322e4fb503c250b1adf26bdf7ad1e0e6afd299ac1ebf98"
+    },
+    {
+      "path": "lean/44x6/seed_parameter_six_cycle/PosteriorTable44.lean",
+      "sha256": "61feb90ba76992edb0c53c2c739a895bc5a632fe56e629848813423e889d0f9f"
+    },
+    {
+      "path": "lean/44x6/seed_parameter_six_cycle/CenterIdentity44.lean",
+      "sha256": "5c50b2d43c34242050e4f4893f650dab304c7488489fecb89a395e1a42ba897a"
+    },
+    {
+      "path": "lean/44x6/seed_parameter_six_cycle/CenterPacket44.lean",
+      "sha256": "4289b0767d83be4b1daa194dee0aee37dab03c78094a1799ce2ecb4d10661450"
+    },
+    {
+      "path": "lean/44x6/seed_parameter_six_cycle/CertifiedRoot44.lean",
+      "sha256": "6669d2b92a022c8d0ba878a86f8ff5356b5454a84c60e7d33c1cadce7386ef7f"
+    },
+    {
+      "path": "lean/48x6/seed_parameter_six_cycle/RationalNewton48.lean",
+      "sha256": "dcba9bfc9a66bd9a9a48f3dbd76fcc809ebd9cc4202c8c2f3d8693645feb22c9"
+    },
+    {
+      "path": "lean/48x6/seed_parameter_six_cycle/NormalizedNewton48.lean",
+      "sha256": "081cdda5b372dd2f0f08f02510e3639188d38b2344aa14b891854d97cda2d3ec"
+    },
+    {
+      "path": "lean/48x6/seed_parameter_six_cycle/PosteriorTable48.lean",
+      "sha256": "e9182581e822fc75d0c8b48b47d802e8eaf73241aebd1f3396b361ff4461e8b5"
+    },
+    {
+      "path": "lean/48x6/seed_parameter_six_cycle/CenterIdentity48.lean",
+      "sha256": "a9816287a607234454aa5e51dd0f4cf4dd026a11454c4586765083a0a61e6a2c"
+    },
+    {
+      "path": "lean/48x6/seed_parameter_six_cycle/CenterPacket48.lean",
+      "sha256": "6f88fa67331617bd528fe954f8147fa04c3e019468b2bf71aa2aa2352d5ea099"
+    },
+    {
+      "path": "lean/48x6/seed_parameter_six_cycle/CertifiedRoot48.lean",
+      "sha256": "84ad22f23a80c13c99b0ba410680e184c30c48ea35adbedd37dc5697b972892a"
+    }
+  ]
+}

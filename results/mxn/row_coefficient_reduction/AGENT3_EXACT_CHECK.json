@@ -1,0 +1,205 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T12:08:29.625905+00:00",
+  "stopped_utc": "2026-11-16T12:08:29.658681+00:00",
+  "checker_sha256": "367df19ddca50a7612609737107673ce0b71b99a2633e30c758408124285f892",
+  "arithmetic": "Exact unbounded Fractions; no production evaluator imports",
+  "cases": [
+    {
+      "shape": [
+        2,
+        3
+      ],
+      "kernel": [
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          4
+        ]
+      ],
+      "r": [
+        "1",
+        "2"
+      ],
+      "c": [
+        "1/2",
+        "1",
+        "3/2"
+      ],
+      "rank_K_and_B": 2,
+      "original_updates": 4,
+      "row_recurrence_checks_after_two_images": 2,
+      "all_exact_checks": "PASS"
+    },
+    {
+      "shape": [
+        3,
+        2
+      ],
+      "kernel": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "r": [
+        "1",
+        "2",
+        "3"
+      ],
+      "c": [
+        "2",
+        "4"
+      ],
+      "rank_K_and_B": 2,
+      "original_updates": 4,
+      "row_recurrence_checks_after_two_images": 2,
+      "all_exact_checks": "PASS"
+    },
+    {
+      "shape": [
+        3,
+        3
+      ],
+      "kernel": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          3,
+          6,
+          9
+        ]
+      ],
+      "r": [
+        "1",
+        "2",
+        "3"
+      ],
+      "c": [
+        "1",
+        "2",
+        "3"
+      ],
+      "rank_K_and_B": 1,
+      "original_updates": 4,
+      "row_recurrence_checks_after_two_images": 2,
+      "all_exact_checks": "PASS"
+    },
+    {
+      "shape": [
+        3,
+        3
+      ],
+      "kernel": [
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          2,
+          5,
+          1
+        ]
+      ],
+      "r": [
+        "1",
+        "2",
+        "3"
+      ],
+      "c": [
+        "1",
+        "2",
+        "3"
+      ],
+      "rank_K_and_B": 3,
+      "original_updates": 4,
+      "row_recurrence_checks_after_two_images": 2,
+      "all_exact_checks": "PASS"
+    },
+    {
+      "shape": [
+        1,
+        3
+      ],
+      "kernel": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "r": [
+        "1"
+      ],
+      "c": [
+        "1/6",
+        "1/3",
+        "1/2"
+      ],
+      "rank_K_and_B": 1,
+      "original_updates": 4,
+      "row_recurrence_checks_after_two_images": 2,
+      "all_exact_checks": "PASS"
+    },
+    {
+      "shape": [
+        3,
+        1
+      ],
+      "kernel": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "r": [
+        "1",
+        "2",
+        "3"
+      ],
+      "c": [
+        "6"
+      ],
+      "rank_K_and_B": 1,
+      "original_updates": 4,
+      "row_recurrence_checks_after_two_images": 2,
+      "all_exact_checks": "PASS"
+    }
+  ],
+  "solver": null,
+  "variables": 0,
+  "assertions": 0,
+  "scope": "Finite independent orientation checks only; universal algebraic/Gram/dimension proof is separately reviewed and still requires its own Lean closure"
+}

@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16 10:22:49 UTC",
+  "started_utc": "2026-11-16 10:18:24 UTC",
+  "stopped_utc": "2026-11-16 10:21:12.756506 UTC",
+  "final_object_utc": "2026-11-16 10:21:12.756506 UTC",
+  "exit_code": 0,
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/agent3-compact-eight-isolated/.work/lean",
+  "all_frozen_hashes_match": true,
+  "files_checked": 38,
+  "modules_freshly_rebuilt": 31,
+  "manifest_sha256": "8b658afee7dd36fe4749a1819cf427c0c3d0a0e89798a770bdfb46d4c41d6e40",
+  "entrypoint": "code/8x6/compact_state_six_cycle/check_lean.sh",
+  "log": ".work/lean/CompactEightCanonical.log",
+  "scope": "Unconditional positive original8x6 uniform-column probability-marginal counterexample, six distinct actual matrix phases, least tail period6 and nonconvergence; rank/row distinctions/root identity/stability excluded from this base top"
+}

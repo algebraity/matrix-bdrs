@@ -1,0 +1,9 @@
+# Agent3 audit of the stronger opposite-order proof
+
+Recorded **2026-11-16 08:13:01 UTC**. Full analytic source read began07:52 UTC, before the specialized formalization. The [complete proof](../../../proofs/6columns/rotating_gradient_rank/OPPOSITE_ORDER.md) passes. Exact strict/boundary example replay **2026-11-16 07:59:48.620565–07:59:48.624299 UTC** independently checked both full720-term integer determinants, scalar pairing identities and the zero-pairing boundary; [record](AGENT3_ORDER_REPLAY.json). Original replay record was preserved.
+
+The three ratio comparisons are valid for either common weak sign of the oriented reciprocal contrasts. They give nonnegative paired gradient contributions. Strict coordinate positivity cannot be assumed at the single-nonzero-contrast boundary. Equality of the whole negative-square pairing instead forces equality of every positive-weight row denominator, hence equality of gradient vectors, even for a rank-deficient kernel. Actual phase outputs then give proportionality to the opposite h; summing its positive coordinates cancels the scalar gauges and forces half-turn equality.
+
+The two signed witnesses and their ordinary-q sign equivalents follow because all reciprocal denominators are strictly positive. The symmetric quadratic consequence is valid for every mixed-sign triple; it is weaker than the ordering condition, not equivalent. The explicit h=(8,3,4,5,5,3) and h=(2,1,1,1,1,1) examples are excluded by the actual-phase argument, while their reported matrix ranks are separate finite computations. The restriction is for this prescribed rotating mechanism and half-turn-invariant c, not arbitrary non-permutation six-cycles or arbitrary c.
+
+Full specialized formal source now compiles; see [formal coverage](LEAN_ORDER_AUDIT.md). The proof SHA256 is `1349ecca4dabe1d8adef6acf27085318e5a4a039cd969eaa4e702fa72ebe3bea`. No SMT, interval or numerical-rank assumption is used.

@@ -1,0 +1,9 @@
+# Agent3 full canonical-pair analytic review
+
+Recorded 2026-11-16T12:31:06.632179+00:00. **PASS** after reading all five sections of [the proof](../../../proofs/mxn/canonical_pair_structure/PROOF.md), rereading its reviewed row-coefficient identities, and reading the complete exact dual checker. Proof SHA256 `48f9449152c3ca55ca41af4a42527af4b424c8a4936abc6d20f3fa98b634df71`. The fresh [sector replay](AGENT3_SECTOR_REPLAY.json) passed at12:30:37 UTC.
+
+The relatively open range-K cone and coordinate reciprocity provide dimension rankK canonical charts. Gram-kernel transversality gives canonical C injectivity and invertible intrinsic lag derivatives even at deficient ambient rank. Homogeneity removes only radial variations, so global pair injection and the square local derivative inverse have the stated scope. No ambient inverse for singular B is assumed.
+
+In logarithmic row coordinates each positive stochastic lag map contracts oscillation. At a periodic profile the source and target tangent spaces may differ; grouping the lag factors along the phase permutation t to t+2 closes them into endomorphisms. Their norm bounds then bound determinant products and prove the strict nonzero intrinsic periodic-volume bound. The block determinant signs cancel. After two images the ambient pair tangent maps into the intrinsic tangent; invertibility there gives the direct-sum zero complement and exactly2(n-rankK) semisimple zero modes for returns of length at least2.
+
+The full-column-rank Gram similarity, projective injection and positive determinant claims are correct. The exact canonical two-row example has the independently replayed positive sector violation60417964279/152288428409; its two column classes keep it within an existing convergent subclass. Thus that example supplies neither a cycle nor divergence. No global convergence, excluded row threshold, simplicity, attraction, or specialized Lean status is inferred.

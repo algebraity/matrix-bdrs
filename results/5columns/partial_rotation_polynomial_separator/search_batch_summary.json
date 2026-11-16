@@ -1,0 +1,89 @@
+{
+  "recorded_utc": "2026-11-16T05:15:35.371955+00:00",
+  "checks": [
+    {
+      "name": "generic_17_feature",
+      "trace_sha256": "744b9aaaeddfd781987abb6b1806148de200357cae4eecd7a2e33eae8c57ec41",
+      "started_utc": "2026-11-16T04:51:31.758672+00:00",
+      "stopped_utc": "2026-11-16T04:52:27.109278+00:00",
+      "query_count": 4,
+      "status_counts": {
+        "unknown": 4
+      },
+      "separator_profiles": []
+    },
+    {
+      "name": "covariant_5_feature",
+      "trace_sha256": "3663dea30036c8a88a3f3021e8a95c0b924c6ad605c7ac93c201b33122e9c8e8",
+      "started_utc": "2026-11-16T04:54:16.311643+00:00",
+      "stopped_utc": "2026-11-16T04:56:48.660955+00:00",
+      "query_count": 26,
+      "status_counts": {
+        "unsat": 13,
+        "unknown": 12,
+        "sat": 1
+      },
+      "separator_profiles": [
+        {
+          "q_exponents": [
+            14,
+            13,
+            0,
+            10,
+            0
+          ],
+          "multiplier_degree": 1
+        }
+      ]
+    },
+    {
+      "name": "fixed_scale_zero_gauge",
+      "trace_sha256": "ce9ee9f1021962f6e9cace33edc4a284a3714368f7a856ecd2c3d9e7bd7c6386",
+      "started_utc": "2026-11-16T05:08:33.579915+00:00",
+      "stopped_utc": "2026-11-16T05:08:56.080893+00:00",
+      "query_count": 38,
+      "status_counts": {
+        "unsat": 35,
+        "unknown": 2,
+        "sat": 1
+      },
+      "separator_profiles": [
+        {
+          "q_exponents": [
+            14,
+            13,
+            0,
+            10,
+            0
+          ],
+          "multiplier_degree": 1
+        }
+      ]
+    },
+    {
+      "name": "fixed_scale_free_gauge",
+      "trace_sha256": "d8f8f593355a4e40a87c0bacd6565521c0e6f2281a8ae69e851787bd9f97af0b",
+      "started_utc": "2026-11-16T05:08:33.579418+00:00",
+      "stopped_utc": "2026-11-16T05:08:56.370745+00:00",
+      "query_count": 38,
+      "status_counts": {
+        "unsat": 32,
+        "unknown": 5,
+        "sat": 1
+      },
+      "separator_profiles": [
+        {
+          "q_exponents": [
+            14,
+            13,
+            0,
+            10,
+            0
+          ],
+          "multiplier_degree": 1
+        }
+      ]
+    }
+  ],
+  "scope": "SAT means an exact polynomial separator; UNSAT only means this coefficient family failed at this multiplier, and UNKNOWN means timeout. The one new excluded profile is bound to the independently replayed integer witness."
+}

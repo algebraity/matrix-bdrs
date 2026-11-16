@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T12:55:25.939172+00:00",
+  "stopped_utc": "2026-11-16T12:56:38.729021+00:00",
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-hybrid-overlap-isolated/.work/lean",
+  "all_frozen_hashes_match": true,
+  "files_checked": 22,
+  "manifest_sha256": "cac034cffcd5329b7a52452b4ee82a424822278f1b6e33cd5e2238cf2ccd0745",
+  "entrypoint": "code/general/hybrid_overlap_convergence/check_lean.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/root-hybrid-overlap-independent-lean.log",
+  "scope": "General certified-bound and exact-sqrt-Gamma hybrid marginal/cross-ratio sufficient criterion: every positive original auxiliary start yields actual matrix convergence to positive diagonal factors with both fixed equal-total marginals. Exact3x3 strict-improvement application and determinant16 included. No explicit geometric matrix rate, uniqueness, infinite parameter family, rank threshold or necessary condition is stated by these tops. Complete fresh19-module empty-cache replay,22 frozen files.",
+  "canonical_whole_driver_run": true,
+  "modules_checked": 19,
+  "final_theorem_axioms": {
+    "BDRS.HybridOverlap.hybrid_overlap_bdrs_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.HybridOverlap.hybrid_sqrt_overlap_bdrs_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.HybridOverlap.Example3.strict_improvement": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.HybridOverlap.Example3.every_original_start_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

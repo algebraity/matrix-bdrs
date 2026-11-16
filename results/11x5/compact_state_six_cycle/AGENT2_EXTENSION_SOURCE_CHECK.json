@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T11:31:58.372401+00:00",
+  "stopped_utc": "2026-11-16T11:31:58.398384+00:00",
+  "records": [
+    {
+      "kind": "STRUCTURE",
+      "manifest_sha256": "c5a989cea4406e583ec1a767e63648697856c0551d484b0551ad16cd40c351da",
+      "files_matched": 41,
+      "lean_modules": 33,
+      "scope": "Same-root positive11x5 actual input with full rank5/all11 row directions distinct and every base positivity/probability/six-distinct/least6/nonconvergence conclusion",
+      "axioms_reported": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "kind": "LIFTS",
+      "manifest_sha256": "30dd48a8aaa5870266105912d5034c4a8aeb09c930fe4b7f94edb97b06998560",
+      "files_matched": 58,
+      "lean_modules": 50,
+      "scope": "Every m>=11 positive originalmx5 six-cycle/nonconvergence with positive row probability and uniformc5; larger row directions may repeat",
+      "axioms_reported": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "kind": "AMBIENT_LIFTS",
+      "manifest_sha256": "54d7025655f24ee32d1264af033c902b4d9e8ef0b0cc549a9c1179f40397f75b",
+      "files_matched": 63,
+      "lean_modules": 53,
+      "scope": "Every m>=11,n>=5 suitable-positive-probability-marginal original failure with six distinct actual phases/leastperiod6/nonconvergence; copied directions allowed and expanded column marginals may be nonuniform",
+      "axioms_reported": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "method": "Full new leaf source read plus exact frozen-file SHA256 matching; no duplicate compilation",
+  "independent_rebuild": "Coordinator cold base and sequential extension compilation separately tracked"
+}

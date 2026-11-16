@@ -1,0 +1,33 @@
+{
+  "recorded_utc": "2026-11-16 11:41:58 UTC",
+  "final_single_object_utc": "2026-11-16 11:40:07.780078 UTC",
+  "manifest_sha256": "9b2c97f5d9f060777f76cfe326f7d0e0d41384692fea604b83921b3c9b51ef1e",
+  "status": "PASS: complete clean31-module replay with exact frozen hashes and standard axioms",
+  "fresh_cache": ".work/agent3-compact-ten-five-isolated/.work/lean",
+  "log": ".work/compact-ten-five-independent-lean.log",
+  "precision": "Exact rational integer/Lean proof, no interval-library premise",
+  "controls": 24,
+  "radius": "1e-20",
+  "period": 6,
+  "norm_bound": 256,
+  "kappa": "78828149/48828125000000",
+  "solver": "Not used; no SMT variables/assertions",
+  "agent3_rebuild": {
+    "status": "PASS",
+    "recorded_utc": "2026-11-16 11:45:42 UTC",
+    "final_top_object_utc": "2026-11-16 11:44:36.175152 UTC",
+    "exit_code": 0,
+    "method": "Complete31-module canonical driver from an empty isolated object cache",
+    "manifest_sha256": "9b2c97f5d9f060777f76cfe326f7d0e0d41384692fea604b83921b3c9b51ef1e",
+    "frozen_files_matched": 38,
+    "modules": 31,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "cache": "/hdd/math/matrix-bdrs/.work/agent3-compact-ten-five-isolated/.work/lean",
+    "log": ".work/compact-ten-five-independent-lean.log",
+    "stdout_log_provenance": "The inherited stdout name may also be used by the ROOT replay. Independent empty caches, process exit0 and exact object/source checks provide separate evidence; do not attribute a shared raw log to a single worker."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-16T07:45:27.492696+00:00",
+  "source_shape": [
+    12,
+    6
+  ],
+  "endpoint_shape": [
+    12,
+    5
+  ],
+  "period": 6,
+  "old_new_evaluator_ASTs_identical": [
+    "masses",
+    "system",
+    "correct"
+  ],
+  "column_total_affine_coefficients": [
+    "1",
+    "0"
+  ],
+  "positive_marginal_affine_endpoints": true,
+  "merged_uniform_endpoint": [
+    "1/5",
+    "1/5",
+    "1/5",
+    "1/5",
+    "1/5"
+  ],
+  "arithmetic": "Exact AST source comparison and Fraction affine identities; no numerical correction",
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "hashes": {
+    "code/general/merge_six_columns.py": "c315427fb9f7b9a590a15c52623bfe7ed716541409c0b77b8bd283b3d1b18833",
+    ".work/runtime_sources/merge_six_columns_free_weights-0f3074497cebfcc3fa4652c0fac8ba1ea94c2b3bb6f3a24984485e239d60d869.py": "0f3074497cebfcc3fa4652c0fac8ba1ea94c2b3bb6f3a24984485e239d60d869",
+    "code/general/merge_six_columns_free_weights.py": "336ea1f1c772152172025941267421dc1ff7b48dfcc85931dc4f9bd5b30ae36a",
+    ".work/runtime_sources/merge_six_columns_free_weights-336ea1f1c772152172025941267421dc1ff7b48dfcc85931dc4f9bd5b30ae36a.py": "336ea1f1c772152172025941267421dc1ff7b48dfcc85931dc4f9bd5b30ae36a"
+  },
+  "scope": "Source generations and endpoint model algebra only; no root existence or numerical Jacobian certificate"
+}

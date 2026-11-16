@@ -1,0 +1,43 @@
+{
+  "recorded_utc": "2026-11-16T05:38:45.561997+00:00",
+  "work_started_utc": "2026-11-16 05:30:38 UTC",
+  "final_object_utc": "2026-11-16 05:37:39.901253 UTC",
+  "scope": "Actual arbitrary-positive-kernel fixed-five-column four-profile exclusion; independent weak/strict certificates; concrete uniform-six-column fixed-two extension. Nearby boxes and boundary-only reduction separate.",
+  "local_import_closure": [
+    "lean/5columns/partial_rotation_polynomial_separator/FixedProfileExclusion5.lean",
+    "lean/5columns/partial_rotation_polynomial_separator/OrbitModel5.lean",
+    "lean/5columns/partial_rotation_polynomial_separator/PartialRotation5.lean",
+    "lean/5columns/partial_rotation_polynomial_separator/StrictPolynomial5.lean",
+    "lean/5columns/partial_rotation_polynomial_separator/StrictProfileExclusion5.lean",
+    "lean/5columns/partial_rotation_polynomial_separator/WeakPolynomial5.lean",
+    "lean/6columns/partial_rotation_polynomial_separator/FixedProfile6.lean",
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/gradient_order/GradientOrder.lean",
+    "lean/general/multiplicative_cycle_constraints/MultiplicativeCycle.lean",
+    "lean/general/no_period_three/NoPeriodThree.lean",
+    "lean/general/no_period_two/NoPeriodTwo.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean"
+  ],
+  "files": {
+    "code/5columns/partial_rotation_polynomial_separator/check_lean.sh": "81b4fd70f3fd4c884ac93a107ae810435ab264b7c6913d74e69bdbb49856a0f0",
+    "code/5columns/partial_rotation_polynomial_separator/generate_lean_coefficients.py": "db2b8dd1bafccb9334ffc29c15a8931786021c4212843228e92f7a65aa981555",
+    "code/general/lean/check.sh": "130172884add6046fbc2183a354c23bca6c0520d85d2d5b73d5e824f501446ff",
+    "lean/5columns/partial_rotation_polynomial_separator/FixedProfileExclusion5.lean": "1cea717b9b00e7e84b88459b8b20952cff40509c0e859de1200b0fbcbe86fb58",
+    "lean/5columns/partial_rotation_polynomial_separator/OrbitModel5.lean": "cdf122871c05649bf0c9295b2cdbbb4c79e6765678a80d0cecb6e8555805216b",
+    "lean/5columns/partial_rotation_polynomial_separator/PartialRotation5.lean": "88888f4b0188846e227a5fce6a2f0e6bc83cdb184a1d52c88dda0dc9f3f5802d",
+    "lean/5columns/partial_rotation_polynomial_separator/StrictPolynomial5.lean": "e8067853899ad70e05017f595641cbed5d456cbe7ccbeb7160a442cd57c217e6",
+    "lean/5columns/partial_rotation_polynomial_separator/StrictProfileExclusion5.lean": "df8239119baa42cf581273e96d623de6ed23c67ff3892bd463b74fd771b6820c",
+    "lean/5columns/partial_rotation_polynomial_separator/WeakPolynomial5.lean": "dcd4b529436104a59a321a40d13816399999e3121da0c374d765860cde3214b1",
+    "lean/6columns/partial_rotation_polynomial_separator/FixedProfile6.lean": "74dd60f1f975ba9214ce66a36dc2c28d0b8612a4e476e5251e478824c5dc4f3b",
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "lean/general/gradient_order/GradientOrder.lean": "782ac5eccd59a954843a589d7e290f94b257ea8390b15bec50f891fb53f8272c",
+    "lean/general/multiplicative_cycle_constraints/MultiplicativeCycle.lean": "c7261c34f065bba328f2057f5dfc4c18e51509bc1892b6d08e0f6fb76bd21285",
+    "lean/general/no_period_three/NoPeriodThree.lean": "0891080af903bb50abd8f6711b932620220bd5c9d5f941f40ca4bb22a89844b6",
+    "lean/general/no_period_two/NoPeriodTwo.lean": "60036ca1a5f73ba133ae2fafc8c7ee62b9eb2af58bd7b88f4a2300c6f5448426",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+    "results/5columns/partial_rotation_polynomial_separator/strict_witness.json": "ab24927d3efc4cc33065b02035e5cc231c9dfba4fefe1d85b4d317ce79bd3a98",
+    "results/5columns/partial_rotation_polynomial_separator/witness.json": "60189d9905e2b12c5252d3b14c51a209137fda790a544e578ea5a6d8dba002b9"
+  }
+}

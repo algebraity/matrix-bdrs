@@ -1,0 +1,30 @@
+{
+  "shape": [
+    8,
+    6
+  ],
+  "period": 6,
+  "shooting_packet_sha256": "a925d8c4eea2d9cc14e4d185a72880ae1b0f34020de88e57af1645f52d398bf9",
+  "state_packet_sha256": "c254b3dfad84efccec8aa817f4d9cb634dff663bed56e29e4a43ae2e5c8fa35a",
+  "status": "PASS",
+  "started_utc": "2026-11-16T10:13:05.987409+00:00",
+  "stopped_utc": "2026-11-16T10:13:06.206825+00:00",
+  "checker_sha256": "29e1e6cf44afa8484015ab66c4ccd1af28d67e5f47ef10cae7507954ba19e608",
+  "unknowns": 30,
+  "probability_entries_checked": 576,
+  "exact_center_ratios_checked": 30,
+  "center_matrix_entries_checked": 900,
+  "preconditioner_infinity_norm_below": "256",
+  "actual_preconditioner_infinity_norm": "3072499029771518965235/18446744073709551616",
+  "approximate_jacobian_error_below": "1/1000000",
+  "coarse_entry_error_below": "1/10000000000",
+  "strict_self_map": true,
+  "contraction_upper_from_loose_bounds": "17265631/9765625000000",
+  "phase_pairs_separated": 15,
+  "rounding_packet_sha256": "fe45c5717b9481baa1be5fe5a83bf39efe768f1e91e89dae896e94e260e9c1d5",
+  "center_packet_sha256": "3831ba5b6a340477f2afa8c35116c70b1f517308c4bb9e17339056e0db1e0945",
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "arithmetic": "Unbounded exact integers and Fractions; no production/exporter imports"
+}

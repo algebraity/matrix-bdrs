@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T12:06:58.561575+00:00",
+  "stopped_utc": "2026-11-16T12:06:58.582853+00:00",
+  "records": [
+    {
+      "kind": "STRUCTURE",
+      "manifest_sha256": "d298d7bc1069719c2b49a983ddec31eaeb55c389da59bd036b3a96d0705ab0eb",
+      "files_matched": 41,
+      "lean_modules": 33,
+      "scope": "Same-root actual9x5 full-rank5/allnine row directions distinct plus allbasepositiveprobability/sixdistinctleast6/nonconvergence conclusions",
+      "axioms_reported": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "kind": "LIFTS",
+      "manifest_sha256": "18a5e2bdfac8afd192664d94024ef9c7887fb0b07226e552f78937cb864a768a",
+      "files_matched": 58,
+      "lean_modules": 50,
+      "scope": "Every m>=9 actualmx5 positive-original sixcycle failure with uniformc5/probabilityrowmarginals; repeated row directions allowed",
+      "axioms_reported": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "kind": "AMBIENT_LIFTS",
+      "manifest_sha256": "f84110716bd2f69d57494a3502e091a26bf492e7ec185264b567659786ea9150",
+      "files_matched": 63,
+      "lean_modules": 53,
+      "scope": "Every m>=9,n>=5 suitable-positive-probability-marginal original failure with sixdistinct actualphases/least6/nonconvergence; copied row/column directions allowed, expandedcmaynonuniform",
+      "axioms_reported": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "method": "Full four-leaf semantic read and frozen-file hash matching; no duplicate compilation",
+  "independent_rebuild": "Coordinator cold base/sequential extension runs separately tracked"
+}

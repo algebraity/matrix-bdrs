@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T13:06:22.958217+00:00",
+  "stopped_utc": "2026-11-16T13:06:22.959630+00:00",
+  "manifest_sha256": "cb21172323a83f1599ac955f25c746b3b71c8390b6a5110531031af0f88819fb",
+  "lean_modules": 21,
+  "frozen_files": 24,
+  "complete_new_sources_read": 3,
+  "unchanged_shared_hybrid_files": 19,
+  "new_source_hashes": {
+    "lean/3x3/hybrid_column_dominant_family/ColumnDominantData.lean": "6c878f3dc7816419b84dbe9a2e52998f419695e256c6266c17f9e8be494a0b88",
+    "lean/3x3/hybrid_column_dominant_family/ColumnDominantRate.lean": "168856cb9a87cbacf4be58e5ca9fbb53ad25446c419c25d51634e99c7e4fab60",
+    "lean/3x3/hybrid_column_dominant_family/ColumnDominantConvergence.lean": "03939927527dde2dfffa5ba65b2689ed608dd3b3f76f36af3ef61b7c717883d3"
+  },
+  "compiler_run_by_agent4": false,
+  "scope": "AllrealL>=4,T>=4L\u00b2(L\u22122)/(L+1),allpositiveprobabilityr andpositiveoriginalstart ->Tendsto/positivefactors/bothmarginals; strict boundary retained",
+  "separate_scopes": [
+    "older-test separation",
+    "explicit geometric rate",
+    "uniqueness",
+    "rank/crossratio attainer clients"
+  ]
+}

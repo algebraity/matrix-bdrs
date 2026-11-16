@@ -1,0 +1,18 @@
+{
+  "recorded_utc": "2026-11-16 10:18:17 UTC",
+  "final_single_object_utc": "2026-11-16 10:17:16.984178 UTC",
+  "manifest_sha256": "8b658afee7dd36fe4749a1819cf427c0c3d0a0e89798a770bdfb46d4c41d6e40",
+  "status": "PASS: complete fresh31-module canonical replay and both peer full source/literal/hash audits",
+  "fresh_cache": ".work/agent3-compact-eight-isolated/.work/lean",
+  "log": ".work/lean/CompactEightCanonical.log",
+  "precision": "Exact rational integer/Lean proof, no interval-library premise",
+  "controls": 30,
+  "radius": "1e-20",
+  "period": 6,
+  "norm_bound": 256,
+  "kappa": "17265631/9765625000000",
+  "solver": "Not used; no SMT variables/assertions",
+  "full_replay_final_object_utc": "2026-11-16 10:21:12.756506 UTC",
+  "all38_frozen_hashes_match": true,
+  "updated_utc": "2026-11-16 10:22:49 UTC"
+}

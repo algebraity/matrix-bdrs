@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T12:04:58.159363+00:00",
+  "stopped_utc": "2026-11-16T12:04:58.166277+00:00",
+  "manifest_sha256": "45fce2921598ec143265831856cf75931faebbe62306c81f90b5951c3f758bf4",
+  "files_matched": 38,
+  "lean_modules": 31,
+  "final_object_utc": "2026-11-16 12:02:41.388597 UTC",
+  "axioms_reported": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Unconditional positive original9x5 uniform-column probability-marginal counterexample, six distinct actual matrix phases, least tail period6 and nonconvergence; rank/row distinctions/root identity/stability excluded from this base top",
+  "literal_check": "AGENT2_LEAN_LITERAL_CHECK.json",
+  "method": "Full source/literal semantic comparison and exact frozen-file matching; no duplicate compilation",
+  "independent_rebuild": "Coordinator cold replay separately tracked"
+}

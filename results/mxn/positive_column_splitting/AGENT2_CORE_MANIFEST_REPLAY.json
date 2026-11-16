@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T10:05:31.828972+00:00",
+  "stopped_utc": "2026-11-16T10:05:31.829271+00:00",
+  "manifest_sha256": "f26a64455befc2f4ada2378f89abad66facfcbc33a2a58c72da56580e7b124d3",
+  "files_checked": 5,
+  "lean_modules": 3,
+  "scope": "Exact original all-time matrix+auxiliary column-copy lift, phase equality and ordinary convergence equivalence for copied starts",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "method": "Independent frozen SHA256 match following complete3newsource semantic read; no duplicate compilation"
+}

@@ -1,0 +1,17 @@
+{
+  "status": "PASS: independently replayed strict Krawczyk inclusion and distinct row directions",
+  "shape": [
+    48,
+    6
+  ],
+  "period": 6,
+  "started_utc": "2026-11-16T03:08:41.648900+00:00",
+  "stopped_utc": "2026-11-16T03:08:41.812945+00:00",
+  "mpmath_version": "1.4.1",
+  "interval_decimal_digits": 200,
+  "unknowns": 6,
+  "row_pairs_separated": 1128,
+  "contraction_less_than_one_half": true,
+  "certificate_sha256": "ae2d9c80d7fc1f316d8be8355c443140b9e79fa644a2fd69d6830cdfaaa2fd77",
+  "scope": "Certified rotating-parameter root; analytic original-start binding and full Lean coverage separate"
+}

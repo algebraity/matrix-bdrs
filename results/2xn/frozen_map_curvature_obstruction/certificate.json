@@ -1,0 +1,14 @@
+{
+  "kernel": [[1, 16], [1, 1]],
+  "rho": "1",
+  "probability_marginals": ["1/2", "1/2"],
+  "previous": "1/2",
+  "current": "1/8",
+  "numerator_ascending": [7, 44, 262],
+  "denominator_ascending": [97, 224, 352],
+  "value": "59/464",
+  "first_derivative": "450/841",
+  "second_derivative": "18800/24389",
+  "schwarzian": "-800/27",
+  "scope": "Curvature/sign applicability obstruction only; this two-column kernel converges."
+}

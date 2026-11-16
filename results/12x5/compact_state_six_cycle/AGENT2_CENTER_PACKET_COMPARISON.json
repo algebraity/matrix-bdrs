@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T08:47:16.050087+00:00",
+  "stopped_utc": "2026-11-16T08:47:16.052824+00:00",
+  "shooting_packet_sha256": "00013dacbd69627f06f1ab8dabdd221cded2c49c228fd7141ca691a4513fc50e",
+  "agent4_center_packet_sha256": "64625b66e437515ab192e65f677b010d7cc1cc78f180fdd314f8cfdec96ef575",
+  "C_entries_equal": 576,
+  "Jhat_entries_equal": 576,
+  "E_entries_equal": 576,
+  "all_three_integer_denominator_scales_equal": true,
+  "center_error_and_Newton_constants_equal": true,
+  "scope": "Complete independent entrywise integer comparison; no reliance on matching norms alone"
+}

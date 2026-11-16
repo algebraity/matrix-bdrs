@@ -1,0 +1,12 @@
+{
+  "recorded_utc": "2026-11-16 09:46:29 UTC",
+  "final_object_utc": "2026-11-16 09:45:42.642501 UTC",
+  "manifest_sha256": "ab3e666ba9371b0c442a6d9e7cf386ec02a0366a7183a0d47ee976238fe4f9f4",
+  "status": "PASS: complete five-module canonical dependency replay; final tops standard axioms only",
+  "precision": "Exact symbolic Lean proof, no intervals",
+  "period": "Arbitrary finite phase type",
+  "solver": "Not used",
+  "variables_assertions": "Not applicable",
+  "full_replay_final_object_utc": "2026-11-16 09:47:04.272803 UTC",
+  "updated_utc": "2026-11-16 09:49:35 UTC"
+}

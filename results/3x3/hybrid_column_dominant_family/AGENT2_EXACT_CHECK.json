@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T12:46:39.056746+00:00",
+  "stopped_utc": "2026-11-16T12:46:39.060796+00:00",
+  "proof_sha256": "be5790709f913ddd83cc6fb1f1cf948d58bcf55f94a06fdbc732f7613a0fcf47",
+  "checker_sha256": "b558bd26bc118229d5454ac7deb3747073bd3b301a609fa7b9ee0c2de4d7c790",
+  "method": "Exact Newton forward interpolation/falling factorials; raw rational matrix spreads; no production imports",
+  "scope": "Full analytic review separate; finite exact polynomial identity/constant binding only",
+  "shifted_coefficients_by_interpolation": [
+    198813,
+    366940,
+    287210,
+    123835,
+    31821,
+    4880,
+    414,
+    15
+  ],
+  "exact_real_family_sample_records": [
+    {
+      "L": "4",
+      "T0": "128/5",
+      "hybrid_all_row_upper": "1105/3333",
+      "old_combined_uniform_rows": "276250/629937"
+    },
+    {
+      "L": "9/2",
+      "T0": "405/11",
+      "hybrid_all_row_upper": "28985/87243",
+      "old_combined_uniform_rows": "7715807/17972058"
+    },
+    {
+      "L": "5",
+      "T0": "50",
+      "hybrid_all_row_upper": "156/469",
+      "old_combined_uniform_rows": "67392/159929"
+    },
+    {
+      "L": "17/3",
+      "T0": "3179/45",
+      "hybrid_all_row_upper": "190720/572889",
+      "old_combined_uniform_rows": "3051520000/7397715657"
+    },
+    {
+      "L": "100",
+      "T0": "3920000/101",
+      "hybrid_all_row_upper": "497979793/1493939397",
+      "old_combined_uniform_rows": "1026138157415386/3033146651668497"
+    }
+  ],
+  "raw_spread_cases": 5,
+  "column_marginal_cases": 15
+}

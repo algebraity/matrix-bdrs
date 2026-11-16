@@ -1,0 +1,27 @@
+{
+  "started": "2026-11-16T01:36:20.722978+00:00",
+  "stopped": "2026-11-16T01:36:20.921421+00:00",
+  "matrix_size": [
+    24,
+    6
+  ],
+  "period": 6,
+  "solver": {
+    "name": "Z3",
+    "version": "5.4.1.0",
+    "logic": "QF_LRA",
+    "started": "2026-11-16T01:36:20.851611+00:00",
+    "stopped": "2026-11-16T01:36:20.921046+00:00",
+    "variables": 6,
+    "assertions": 18,
+    "status": "SAT",
+    "exact_model_equals_reconstructed_weights": true
+  },
+  "arithmetic": "exact unbounded rational",
+  "original_steps_checked": 8,
+  "phase_count": 6,
+  "finite_return_with_scalar_auxiliary": true,
+  "interval_krawczyk": "PASS",
+  "verification": "exact SAT/original-algorithm/Krawczyk PASS; Lean certification separately required",
+  "candidate_source_sha256": "f845d24794b3dcac2589c3e03269c76d929fa133dd2520bf691504e7703518cd"
+}

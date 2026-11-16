@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T13:24:00.560049+00:00",
+  "stopped_utc": "2026-11-16T13:24:00.564210+00:00",
+  "proof_sha256": "36d347f7e78ffdc58721e2d795900bfae2858549ca53a4a51f6df1317a3b508a",
+  "checker_sha256": "b074b7b8fe2132570ce54532a7f0384a4f7d7231bc99d8e2525aa32e0d1d820b",
+  "arithmetic": "Exact unbounded Fractions",
+  "finite_checks": 176,
+  "scope": "Finite exact algebra sanity checks supplement the full analytic audit. No solver, new cycle, universal sampled inference or formal client is asserted."
+}

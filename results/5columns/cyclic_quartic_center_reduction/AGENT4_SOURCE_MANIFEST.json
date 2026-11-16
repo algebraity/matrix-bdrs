@@ -1,0 +1,12 @@
+{
+  "recorded_utc": "2026-11-16T06:10:45.946899+00:00",
+  "status": "Full core analytic and all literal finite arithmetic audited; robustness/specialization handoffs made; new Lean pending",
+  "sha256": {
+    "proofs/5columns/cyclic_quartic_center_reduction/PROOF.md": "f5e1ef76c51a92799298ea64b465e5ef2ff8d549fda95ab88d9106e44cee0c57",
+    "proofs/5columns/cyclic_quartic_center_reduction/ROBUSTNESS.md": "c3b3109d0f348bcb2ae42ef279658a2e7f092b2a7d457dc7a4b5a315ffa21536",
+    "proofs/4columns/cyclic_quartic_center_reduction/PROOF.md": "8459a912c1b961a52f8d6415eb90573f9595178644524446a15e6cf0131e7a55",
+    "code/5columns/cyclic_quartic_center_reduction/check.py": "ba4e1ad400e9e434aba1b73a87e4be309e75741e2464230935672169f2bb452b",
+    "code/5columns/cyclic_quartic_center_reduction/check_profiles.py": "80be055c37ac55d8da9b9a41407461390d5e9aa05221e3432f2449447fe09e8a",
+    "results/5columns/cyclic_quartic_center_reduction/profiles.json": "03825001e2fc6dfb0d66a97ecbc32ef5606b8f88cbc95709f0614aa0777e5a2b"
+  }
+}

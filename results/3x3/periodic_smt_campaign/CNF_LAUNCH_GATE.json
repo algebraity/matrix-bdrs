@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "opened_utc": "2026-11-16T14:33:52.135732+00:00",
+  "source_hashes": {
+    "/hdd/math/matrix-bdrs/code/general/solver_backend_compare_cnf.py": "8988b584c388b97e2ab5efc7c53042341458054a27328be43d0b2ce344d6b881",
+    "/hdd/math/matrix-bdrs/.work/backend-queries-20261116-1416/matrix-p6-uniform-factored.smt2": "849cda0e830a5d0df841854d79187c8469d22cbf4dae9e2b0172aebd703661ca"
+  },
+  "receipts": [
+    "ROOT_CNF_PRELAUNCH.json",
+    "AGENT4_CNF_PRELAUNCH.json"
+  ],
+  "scope": "CNF backend/input forwarding gate only. No independently certified solver or orbit result."
+}

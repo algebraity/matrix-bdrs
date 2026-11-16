@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T13:57:31.505944+00:00",
+  "stopped_utc": "2026-11-16T13:57:31.506071+00:00",
+  "checker_sha256": "eacd38759f4fd35b84c726ab4adf0ec42826d147d6d853073408a3b21333ba7d",
+  "arithmetic": "Exact unbounded Fractions; no numerical logarithm",
+  "a": "3/4",
+  "rho": "3",
+  "k": "3",
+  "current": "2",
+  "previous": "2",
+  "next": "1",
+  "potential_exponential_factor": "2048/2401",
+  "kinetic_exponential_factor": "625/512",
+  "exp_four_energy_gap": "2500/2401",
+  "scope": "Reconstructs original rank-one update and reversed-energy expression; positive gap follows from monotonicity of exp. No divergence claim."
+}

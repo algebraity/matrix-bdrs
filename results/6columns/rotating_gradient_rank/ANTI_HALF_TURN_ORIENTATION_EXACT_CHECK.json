@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T08:24:02.732590+00:00",
+  "stopped_utc": "2026-11-16T08:24:02.754529+00:00",
+  "shape": "six positive coordinates with constant opposite sums",
+  "period": 6,
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "arithmetic": "Unbounded integer complete polynomial dictionaries",
+  "branches": 4,
+  "coefficients_per_branch": 294,
+  "minimum_normalized_coefficient": 1,
+  "strict_gap_square_anchors": true,
+  "full_actual_skew_identity": true,
+  "hashes": {
+    "code/6columns/rotating_gradient_rank/check_anti_half_turn_orientation.py": "009b458f1db665091bc4a4685f00eaf1d94871a06a8aacb70b9028905041f16d",
+    "results/6columns/rotating_gradient_rank/anti_half_turn_orientation_certificate.json": "7b255b8bff9f76b11287b94e55e17bd8202ec06794caf03f17ec263b1e870f61"
+  },
+  "scope": "Exact finite algebra for the universal analytic skew inequality; no periodic matrix witness or numerical search"
+}

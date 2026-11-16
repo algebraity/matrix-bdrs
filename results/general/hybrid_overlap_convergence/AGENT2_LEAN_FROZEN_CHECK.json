@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T12:54:04.687356+00:00",
+  "stopped_utc": "2026-11-16T12:54:04.688189+00:00",
+  "manifest_sha256": "cac034cffcd5329b7a52452b4ee82a424822278f1b6e33cd5e2238cf2ccd0745",
+  "files_checked": 22,
+  "lean_modules": 19,
+  "new_sources_fully_read": [
+    "lean/general/hybrid_overlap_convergence/HybridConvergence.lean",
+    "lean/general/hybrid_overlap_convergence/HybridExample3.lean",
+    "lean/general/hybrid_overlap_convergence/HybridJacobian.lean",
+    "lean/general/hybrid_overlap_convergence/HybridLogPath.lean",
+    "lean/general/hybrid_overlap_convergence/SharpFactors.lean",
+    "lean/general/hybrid_overlap_convergence/SharpStochastic.lean"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "all_frozen_hashes_match": true,
+  "compiler_started_by_agent2": false,
+  "scope": "Full six-source semantic review/final determinant fix/frozen hash coverage; compiler replay separately tracked"
+}

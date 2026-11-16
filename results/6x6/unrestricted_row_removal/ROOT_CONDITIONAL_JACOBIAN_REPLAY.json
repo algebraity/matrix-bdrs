@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T08:01:49.125159+00:00",
+  "stopped_utc": "2026-11-16T08:01:57.631678+00:00",
+  "precision": 150,
+  "jacobian_entries": 900,
+  "worst_scaled_error": "1.1535991979985104960994181657438183246391257408429307424708568302534401542527917193828715087352410381756742255931600625227486059227206948331401484591e-141",
+  "method": "Separate raw quotient recurrence plus conditional-softmax normalization; both retained groups, t0/1/3/1, perturbed conditional probabilities",
+  "retained_total_fixed": true,
+  "auxiliary_probabilities_fixed": true,
+  "scope": "Corrected guidance evaluator only; no six-row endpoint"
+}

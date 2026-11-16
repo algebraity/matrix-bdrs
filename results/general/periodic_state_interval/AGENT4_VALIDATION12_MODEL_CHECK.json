@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-16T08:23:01.795785+00:00",
+  "certificate_sha256": "6dbedb74f91691e3a97afefca854daabc709b8658b2366a9ad5717048bc8932d",
+  "guidance_input_sha256": "b6699b4a80e7aa5a79244dc53282e52ab275511b8ad249fe47e0423fec75a2a9",
+  "source_interval_model_sha256": "17e2828891ef312c52a25a758494bd435cbf22edd911def1488dc26932c9e35f",
+  "kernel_equals_rational_seed_center_rotations": true,
+  "r_equals_normalized_rational_weight_centers_divided_by_six": true,
+  "c_uniform_one_sixth": true,
+  "shape": [
+    12,
+    6
+  ],
+  "period": 6,
+  "scope": "Fixed rational center kernel/marginals, distinct from the unknown-root original interval model and compact formal model; no root identification.",
+  "fixed_center_does_not_solve_original_prescribed_q_relation": true,
+  "exact_relation_witness": "D_0(z)*q_0 != D_1(z)*q_1 for original fixed q",
+  "compact_frozen_first_seed_direction_differs_exactly": true,
+  "compact_first_seed_uncontrolled": true
+}

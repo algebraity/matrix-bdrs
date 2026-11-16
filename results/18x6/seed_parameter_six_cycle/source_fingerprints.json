@@ -1,0 +1,19 @@
+{
+  "recorded_utc": "2026-11-16 03:40:20 UTC",
+  "scope": "Exact source/data binding; residual-root implication only, root existence remains separate",
+  "files": {
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+    "lean/mx6/seed_parameter_six_cycle/OrbitBlocks.lean": "2e5cdcc1b474bb1043ecdb5ddba986aa438c9f209157978b06030e51f9dff7d5",
+    "lean/mx6/seed_parameter_six_cycle/RealCovariantSix.lean": "ae67c0446b9fc1fcc6670fca8afc9f14aa6b20ef449bf12c4caf27641644e786",
+    "lean/mx6/seed_parameter_six_cycle/RotatingData.lean": "e4f00bf6426e13f14b62568218cadfddc2b8e7f0f0334222e11ee58861c4b4c8",
+    "lean/mx6/seed_parameter_six_cycle/OrbitCounterexample.lean": "1d9080f4c9d2c28e388737ff8df9ccbdec9bf236d24d27fb6f4f5923aa465a53",
+    "code/mx6/seed_parameter_six_cycle/generate_lean_parameters.py": "d52394862ec64294bb1a2278dfadc6d888b6c8be3a0204f7bcc6d42ee0da26e2",
+    "code/mx6/seed_parameter_six_cycle/check_lean.sh": "b5bd776a8e4921ee2544a25ed270fc52edeea85d3c369164fa720e21dd454e5a",
+    "lean/18x6/seed_parameter_six_cycle/Certificate18.lean": "c0749af2b5f96ee2fd3ceade70af043a0f804cbc94ddf966ef0fb8cec34568ff",
+    "lean/18x6/seed_parameter_six_cycle/RationalNewton18.lean": "8db17f3541a72d2b22bc8f6ea815b2d900a99492a6ab788028932975a3568892",
+    "results/18x6/seed_parameter_six_cycle/interval_certificate.json": "e2d43433fad30f40a57bdb9ce21110374dfa71e4603540131a20e643d428a900",
+    "results/18x6/seed_parameter_six_cycle/rational_newton_certificate.json": "e2d7735a0aa13a018271361a81bba74497026edc6a279cbd280fcd38cdeb2807"
+  }
+}

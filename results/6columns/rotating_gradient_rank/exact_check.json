@@ -1,0 +1,38 @@
+{
+  "status": "PASS: exact rotation/rank examples",
+  "started_utc": "2026-11-16T07:19:49.374255+00:00",
+  "stopped_utc": "2026-11-16T07:19:49.375337+00:00",
+  "columns": 6,
+  "period": 6,
+  "arithmetic": "Exact Fraction Gaussian elimination, no numerical tolerance",
+  "rank_three_h": [
+    "5",
+    "4",
+    "2",
+    "1",
+    "2",
+    "4"
+  ],
+  "rank_three_q": [
+    "1/5",
+    "1/4",
+    "1/2",
+    "1",
+    "1/2",
+    "1/4"
+  ],
+  "rank_three_example_rank": 3,
+  "full_rank_h": [
+    "2",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+  ],
+  "full_rank_example_rank": 6,
+  "period_two_example_rank": 2,
+  "constant_example_rank": 1,
+  "checker_sha256": "f6a1becb9caa953e75e920dfac031c197720dbe70f944248f87a8204a072640e",
+  "scope": "Finite examples for analytic necessary rank theorem; no positive periodic kernel existence claim"
+}

@@ -1,0 +1,18 @@
+# Formally certified six-column row-splitting family
+
+- Recorded UTC: 2026-11-16 03:05 UTC.
+- Formalization/check interval: work began after the user steer at 2026-11-16 02:55 UTC; full all-`m≥24` family and concrete aliases first compiled 03:03:02–03:03:05 UTC, and concrete fiber counts compiled 03:03:12–03:03:16 UTC. Failed elaboration attempts are retained as provenance, not mathematical results.
+- Matrix sizes: every `m × 6` with `m≥24`; requested explicit data at30×6,42×6,44×6,48×6.18×6 remains outside this lift family.
+- Exact parameters: frozen original24×6 actual input and column multiplier, duplicated by `g(i)=i` for `i<24` and `g(i)=0` otherwise; each row marginal is split uniformly within its fiber; frozen `c=(1/6,...,1/6)` and positive original auxiliary start are unchanged. All row and column masses are probability marginals.
+- Period: exactly six in the actual matrix tail, certified by period-six identity and six-phase injectivity.
+- Verification engine/version: Lean 4.35.0, commit `eb6cafb7290e8bd5f2937522d8d804f58f02bafc`; exact independent Python3.14.8 `fractions.Fraction` replay. No new SAT/UNSAT query, solver variables or solver assertions.
+- Precision: exact integers/rationals for saved inputs and every update; exact real finite-sum and original-iteration theorems in Lean. No interval or floating-point tolerance. The original24 exact/interval certificate remains frozen and is reused through a proved algebraic lift.
+- Verification state: complete `BDRS.RowLift24.positive_probability_counterexample` for every `m≥24`, and concrete `counterexample30/42/44/48`, each with exactly `{propext, Classical.choice, Quot.sound}`. Positive original inputs/starts, unit marginals, actual matrix nonconvergence, period and six distinct phases all included.
+- Canonical complete local-source/dependency replay: PASS, family top module03:06:10–03:06:12 UTC and concrete fiber-count module03:06:12–03:06:16 UTC. Completed status independently checked at03:06:35 UTC. SHA256 source/data manifests frozen immediately afterward.
+- Independent semantic source audit: Agent 2, all four new sources, PASS at2026-11-16 03:04:00 UTC.
+- Literal input replay: all four requested shapes PASS at2026-11-16 03:02:33.418183–03:02:33.939204 UTC; eight original updates, exact lift, unchanged auxiliary sequence, positive states/marginals, six distinct phases. Each concrete directory retains its own exact start/stop metadata and SHA256 mathematical data binding.
+- Structural facts checked exactly outside the current printed Lean claims: crossratio `2^68`, exactly24 distinct proportional row directions, so these are inherited row splits rather than new primitive examples.
+
+See the [full proof](../../../proofs/mx6/row_splitting_lift/PROOF.md), [semantic verification](../../../proofs/mx6/row_splitting_lift/VERIFICATION.md), [general split-mass theorem](../../../lean/general/positive_row_splitting/PositiveRowSplit.lean), [base six-phase certificate](../../../lean/mx6/row_splitting_lift/Base24Phases.lean), [family theorem](../../../lean/mx6/row_splitting_lift/Lift24.lean), [concrete fiber identities](../../../lean/mx6/row_splitting_lift/ConcreteLiftRows.lean), [full source checker](../../../code/mx6/row_splitting_lift/check_lean.sh), and [literal-data checker](../../../code/mx6/row_splitting_lift/check.py). Full UTC provenance is in [AGENT3.md](../../general/provenance/AGENT3.md).
+
+The44×6 lift shows row divisibility by six is not necessary with arbitrary positive marginals. This family makes no claim about a primitive18×6 example or a general lower bound on rows or columns.

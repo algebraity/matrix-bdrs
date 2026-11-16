@@ -1,0 +1,11 @@
+{
+  "recorded_utc": "2026-11-16 07:08:43 UTC",
+  "status": "PASS: exact fixed-data/control identity and strict whole-cube inclusion",
+  "old_sha256": "17e2828891ef312c52a25a758494bd435cbf22edd911def1488dc26932c9e35f",
+  "refined_sha256": "242c6864df2317d28fd4e0e3c2e07e539c62a439636c681ebd4098b5e20f8236",
+  "old_radius": "1/1000000000000000000000000000000",
+  "refined_radius": "1/10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "same_physical_seed_mass_parameterization": true,
+  "fixed_q_z_target_start_data_unchanged": true,
+  "whole_new_cube_inside_old_unique_root_cube": true
+}

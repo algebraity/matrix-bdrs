@@ -1,0 +1,135 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T06:43:14.004950+00:00",
+  "stopped_utc": "2026-11-16T06:43:22.642507+00:00",
+  "shapes": [
+    [
+      6,
+      6
+    ],
+    [
+      12,
+      6
+    ]
+  ],
+  "period": 6,
+  "cases": 48,
+  "checked_residual_entries": 312,
+  "checked_jacobian_entries": 4692,
+  "precision_decimal_digits": 180,
+  "comparison_relative_plus_absolute_tolerance": "1e-130",
+  "maximum_relative_plus_absolute_error": "2.12262815106700184511770720749078961505244981473567981614480449917711535873381883007083997043486850181745030177043450427799407164214179887735918731268195499409449989919815144052896e-180",
+  "reference": "Exact Fraction raw row-quotient forward algebra with logarithmic variable seeds",
+  "parameters": [
+    "0",
+    "1/3",
+    "1"
+  ],
+  "actual_resume_mappings_checked": [
+    {
+      "trace": ".work/orbits/remove18-keep-0.jsonl",
+      "controls": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "parameter": "0.0075246157296429853240632442890625",
+      "trace_sha256": "6dd2cc311fe83bf4fbd413272531c1931968ac11549a175401511031404df738"
+    },
+    {
+      "trace": ".work/orbits/remove18-keep-0.jsonl",
+      "controls": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "parameter": "0.0075246157296429853240632442890625",
+      "trace_sha256": "6dd2cc311fe83bf4fbd413272531c1931968ac11549a175401511031404df738"
+    },
+    {
+      "trace": ".work/orbits/remove18-keep-0_1.jsonl",
+      "controls": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "parameter": "0.338400336823439812216239325183322255358155062073372596850932120163331349961769554345643926514956178161891810197201740327",
+      "trace_sha256": "d519551ef7632758d8b7add2aec3010c3a48eca852d8cb47fe90206eac00ddbc"
+    },
+    {
+      "trace": ".work/orbits/remove18-keep-0_1.jsonl",
+      "controls": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "parameter": "0.338400336823439812216239325183322255358155062073372596850932120163331349961769554345643926514956178161891810197201740327",
+      "trace_sha256": "d519551ef7632758d8b7add2aec3010c3a48eca852d8cb47fe90206eac00ddbc"
+    },
+    {
+      "trace": ".work/orbits/remove18-keep-0_2.jsonl",
+      "controls": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "parameter": "0.5218940253823129769495175904745307390998852203574678727867341094042773663913280774859674796163072",
+      "trace_sha256": "2f5dca229b4567a3b0faec4568c5e2feb76769f1fbe45c28b2654188090b3f47"
+    },
+    {
+      "trace": ".work/orbits/remove18-keep-0_2.jsonl",
+      "controls": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "parameter": "0.5218940253823129769495175904745307390998852203574678727867341094042773663913280774859674796163072",
+      "trace_sha256": "2f5dca229b4567a3b0faec4568c5e2feb76769f1fbe45c28b2654188090b3f47"
+    },
+    {
+      "trace": ".work/orbits/remove18-keep-1_2.jsonl",
+      "controls": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "parameter": "0.18837187330052345357512090606932211520661485215395285992471468863427394283645520614859709813196893254849443412100479917",
+      "trace_sha256": "5f019216e5c00ff9d98eb84d87668db7a5c543382ba661b8785d0525af0cb26b"
+    },
+    {
+      "trace": ".work/orbits/remove18-keep-1_2.jsonl",
+      "controls": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "parameter": "0.18837187330052345357512090606932211520661485215395285992471468863427394283645520614859709813196893254849443412100479917",
+      "trace_sha256": "5f019216e5c00ff9d98eb84d87668db7a5c543382ba661b8785d0525af0cb26b"
+    }
+  ],
+  "sha256": {
+    "code/general/remove_six_row_blocks_flexible.py": "7a4cd3e1fc6a09b8ad6d3693bbe0e09accbbdfca765ecbbf62a2391bf8f57eca",
+    "code/general/remove_six_row_blocks.py": "3b46555fe55934f11648b45af0b002039eaf94b4c5f44a9cdb51f870c9a5d918",
+    "code/general/six_column_uniform_row_search.py": "6beedc86f5fb87949dd721205cdabea050870c683ed2657d82384f0aef6d7dbd",
+    "code/general/six_column_shape_continuation.py": "40e5522d49c2eedbe5ba2f0abb8968c8c88ab6cf6df52c445a9df7eb5a61b120",
+    "results/18x6/seed_parameter_six_cycle/rational_newton_certificate.json": "e2d7735a0aa13a018271361a81bba74497026edc6a279cbd280fcd38cdeb2807"
+  },
+  "auditor_sha256": "146e53b6a2ae25976ae2e09a2fd71a65035c6dbdea6d9675b9ccbab9c1759bdc",
+  "solver": "none; read-only evaluator audit",
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "verification": "Residual/Jacobian and stopped-trace resume audit PASS; no corrector or continuation worker called",
+  "scope": "Numerical guidance code only; no endpoint, orbit, exclusion or convergence theorem"
+}

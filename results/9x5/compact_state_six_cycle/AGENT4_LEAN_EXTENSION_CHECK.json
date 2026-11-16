@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T12:09:54.917136+00:00",
+  "stopped_utc": "2026-11-16T12:09:54.937842+00:00",
+  "manifests": [
+    {
+      "manifest": "LEAN_STRUCTURE_SOURCE_MANIFEST.json",
+      "sha256": "d298d7bc1069719c2b49a983ddec31eaeb55c389da59bd036b3a96d0705ab0eb",
+      "files": 41,
+      "unchanged_shared_files": 23,
+      "status": "PASS"
+    },
+    {
+      "manifest": "LEAN_LIFTS_SOURCE_MANIFEST.json",
+      "sha256": "18a5e2bdfac8afd192664d94024ef9c7887fb0b07226e552f78937cb864a768a",
+      "files": 58,
+      "unchanged_shared_files": 41,
+      "status": "PASS"
+    },
+    {
+      "manifest": "LEAN_AMBIENT_LIFTS_SOURCE_MANIFEST.json",
+      "sha256": "f84110716bd2f69d57494a3502e091a26bf492e7ec185264b567659786ea9150",
+      "files": 63,
+      "unchanged_shared_files": 44,
+      "status": "PASS"
+    }
+  ],
+  "new_source_comparisons": [
+    {
+      "source": "lean/9x5/compact_state_six_cycle/CompactNineFiveStructure.lean",
+      "sha256": "8e1a3d06ad112f3cd9f39cfe1eccfae00d4b4ce47ee5233060050135a9067fc8",
+      "complete_body_exact_after_explicit_names_doc_and_row_threshold10_to9": true
+    },
+    {
+      "source": "lean/9x5/compact_state_six_cycle/CompactNineFiveStrongCounterexample.lean",
+      "sha256": "4d5832e6e916f7c8156a8c980871e38ceb187ead9d557c5dba06ff09cd362290",
+      "complete_body_exact_after_explicit_names_doc_and_row_threshold10_to9": true
+    },
+    {
+      "source": "lean/9x5/compact_state_six_cycle/CompactNineFiveRowLifts.lean",
+      "sha256": "cbedd4a119ea88dc7470158bdf1e0cdcd0e1bb24514bd02ff589254da3e228eb",
+      "complete_body_exact_after_explicit_names_doc_and_row_threshold10_to9": true
+    },
+    {
+      "source": "lean/9x5/compact_state_six_cycle/CompactNineFiveAmbientLifts.lean",
+      "sha256": "b96760d37f8b504e1b4c92da6bb70f650dc77bf334ee5f9547a27802b8d76e8c",
+      "complete_body_exact_after_explicit_names_doc_and_row_threshold10_to9": true
+    }
+  ],
+  "scope": "Complete optional semantic composition and exact frozen closures; no compiler or inferred root identity/stability"
+}

@@ -1,0 +1,38 @@
+{
+  "recorded_utc": "2026-11-16T14:35:02.256774+00:00",
+  "final_object_utc": "2026-11-16T14:33:36.956374+00:00",
+  "scope": "Elementary finite positive probability reciprocal-moment primitive ONLY:0<m<=s_j<=M implies1<=(sum omega*s)(sum omega/s)<=(m+M)^2/(4mM), with no division by M-m. Cap>=1 and equal positive endpoint masses attain it. No actual matrix/Hilbert error client, differential/Hessian comparison, velocity decay, energy inequality or global2xn convergence is asserted by this primitive.",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "new_sources": [
+    "lean/mxn/differential_sinkhorn_comparison/BoundedMoments.lean"
+  ],
+  "dependency_order": [
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+    "lean/2x2/implicit_energy/ScalarBridge.lean",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+    "lean/mxn/differential_sinkhorn_comparison/BoundedMoments.lean"
+  ],
+  "local_import_closure": [
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+    "lean/2x2/implicit_energy/ScalarBridge.lean",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+    "lean/mxn/differential_sinkhorn_comparison/BoundedMoments.lean"
+  ],
+  "top_theorems": [
+    "BDRS.BoundedMoments.cap_ge_one",
+    "BDRS.BoundedMoments.reciprocal_product_bounds",
+    "BDRS.BoundedMoments.two_endpoints_attain"
+  ],
+  "files": {
+    "code/general/lean/check.sh": "130172884add6046fbc2183a354c23bca6c0520d85d2d5b73d5e824f501446ff",
+    "code/mxn/differential_sinkhorn_comparison/check_bounded_lean.sh": "721c82c07313d6b50549b46168f2c96966674cbf5574d4f60e3fc773d6ffa8cc",
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean": "955493351a6f89eb2a462336a6e566fb86e0416a164a3117021b84a0c3e2d3df",
+    "lean/2x2/implicit_energy/ScalarBridge.lean": "df3c13c90e41e7b8ea1ac691a5fe4e6df20b8719cd31ae93518ff090d0ab410b",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean": "121ab3dbec004fd5d0a01ee8d644cfd2b8154b5f95d2eab15ba893b4beb5fa33",
+    "lean/mxn/differential_sinkhorn_comparison/BoundedMoments.lean": "2298059988c2f605312f7c417d2f3394430cf40be66e5fe09a204219593a84cf"
+  }
+}

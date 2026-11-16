@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T13:03:13.160899+00:00",
+  "stopped_utc": "2026-11-16T13:04:27.886334+00:00",
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/agent3-hybrid-column-family-isolated/.work/lean",
+  "all_frozen_hashes_match": true,
+  "files_checked": 24,
+  "manifest_sha256": "cb21172323a83f1599ac955f25c746b3b71c8390b6a5110531031af0f88819fb",
+  "entrypoint": "code/3x3/hybrid_column_dominant_family/check_lean.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/agent3-hybrid-column-family-independent-lean.log",
+  "scope": "All real L>=4,T>=threshold, allpositiveprobability row marginals/allpositive original starts, Tendsto/positive diagonal factors/both marginals; explicit geometric/uniqueness/comparison/rank clients separate"
+}

@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T09:24:39.289582+00:00",
+  "stopped_utc": "2026-11-16T09:24:39.321246+00:00",
+  "shape": "six positive coordinates with equal opposite sums",
+  "period": 6,
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "arithmetic": "Unbounded exact integer expansion of the six original fractions after gap substitution",
+  "checker_sha256": "667d699d8420cb74aa45abe0d813f8ad34dd0279c2863f00f310fab9c9960057",
+  "certificate_sha256": "7b255b8bff9f76b11287b94e55e17bd8202ec06794caf03f17ec263b1e870f61",
+  "branch_checks": {
+    "left_ge_right/increasing": {
+      "all_coefficients_match": true,
+      "coefficient_count": 294,
+      "minimum_coefficient": 1,
+      "strict_square_anchors": true
+    },
+    "left_ge_right/decreasing": {
+      "all_coefficients_match": true,
+      "coefficient_count": 294,
+      "minimum_coefficient": 1,
+      "strict_square_anchors": true
+    },
+    "right_ge_left/increasing": {
+      "all_coefficients_match": true,
+      "coefficient_count": 294,
+      "minimum_coefficient": 1,
+      "strict_square_anchors": true
+    },
+    "right_ge_left/decreasing": {
+      "all_coefficients_match": true,
+      "coefficient_count": 294,
+      "minimum_coefficient": 1,
+      "strict_square_anchors": true
+    }
+  },
+  "total_coefficients_checked": 1176,
+  "scope": "Independent coefficient audit for the universal analytic orientation inequality; no matrix cycle or generic four-row exclusion."
+}

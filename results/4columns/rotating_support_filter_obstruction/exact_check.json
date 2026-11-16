@@ -1,0 +1,17 @@
+{
+  "started_utc": "2026-11-16T03:33:09.944800+00:00",
+  "stopped_utc": "2026-11-16T03:33:09.947310+00:00",
+  "columns": 4,
+  "period": 4,
+  "solver": "none",
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "arithmetic": "unbounded exact rationals; symbolic positive log2 factor",
+  "python": "3.14.8",
+  "interval_precision": "not used",
+  "ordered_support_pairs": 12,
+  "strict_gradient_component_comparisons": 48,
+  "elementary_multiplicative_cycles": 20,
+  "all_permutations_checked": 24,
+  "status": "PASS: finite necessary-data obstruction only"
+}

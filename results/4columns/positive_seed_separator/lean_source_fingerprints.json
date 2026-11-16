@@ -1,0 +1,11 @@
+{
+  "recorded_utc": "2026-11-16T01:15:32.423362+00:00",
+  "algorithm": "SHA256",
+  "files": {
+    "lean/4columns/positive_seed_separator/Separator4.lean": "e0408d9279324049d7fed9893678e9ee114287f088756deeccad454d24aff486",
+    "code/4columns/positive_seed_separator/check_lean.sh": "bb965f17f67d4cfa84ca0d1b73fe3c977df2365bd0ebcda77996e4e6dc9ff81c",
+    "code/general/lean/check.sh": "130172884add6046fbc2183a354c23bca6c0520d85d2d5b73d5e824f501446ff",
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "results/4columns/positive_seed_separator/certificate.json": "528c6e2e49e30a82df87818a248a71aa939822a11e2c9720914fbe38e11a483f"
+  }
+}

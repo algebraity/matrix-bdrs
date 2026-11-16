@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T05:40:08.095703+00:00",
+  "stopped_utc": "2026-11-16T05:40:08.099920+00:00",
+  "columns": 5,
+  "period": 4,
+  "monomial_orbit_counts": [
+    {
+      "degree": 4,
+      "fixed_zero_orbits": 10,
+      "moving_zero_orbits": 19
+    },
+    {
+      "degree": 5,
+      "fixed_zero_orbits": 14,
+      "moving_zero_orbits": 32
+    },
+    {
+      "degree": 6,
+      "fixed_zero_orbits": 22,
+      "moving_zero_orbits": 51
+    },
+    {
+      "degree": 7,
+      "fixed_zero_orbits": 30,
+      "moving_zero_orbits": 76
+    }
+  ],
+  "exact_rational_slope_cases": 9,
+  "solver": "none; finite exact enumeration",
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "arithmetic": "unbounded exact Fraction/integer",
+  "interval_precision": "not used",
+  "checker_sha256": "1c01f38caf86e5da6edef3ca50ae53c2d374618fa0d9f6cbe656cf24cc4bdc48",
+  "scope": "Finite count/identity checks; general two-case proof and full Lean separate"
+}

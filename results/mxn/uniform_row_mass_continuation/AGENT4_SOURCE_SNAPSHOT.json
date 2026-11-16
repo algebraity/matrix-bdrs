@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T10:15:37.796660+00:00",
+  "shape": "finite m\u00d7n actual model embedded as m\u00d7(n+1)",
+  "period": 6,
+  "solver": null,
+  "solver_assertions": 0,
+  "scope": "Full source/endpoint audit of numerical guidance; no new root or uniform-marginal endpoint",
+  "hashes": {
+    "code/general/uniform_row_mass_continuation.py": "8f869eb8ffb2a3cbc7a8fc536a8a15ea54b69c0f82a4165ba895d82823d1066c",
+    "code/general/merge_periodic_cycle_columns.py": "c9d18f7fac1175d42616b8adfd6b8bac7bb9ddc9fad7a4791578b1d35e607c9a",
+    "code/general/merge_six_columns.py": "c315427fb9f7b9a590a15c52623bfe7ed716541409c0b77b8bd283b3d1b18833"
+  },
+  "control_count": "2n + m(n-1)",
+  "equation_count": "2n",
+  "source_probabilities": "softmax(theta0)=source r",
+  "endpoint_probabilities": "r=1/m, c=1/n frozen exactly after compression",
+  "mass_path": "theta(t)=(1-t)*theta0; mass columns omitted from unknown Jacobian"
+}

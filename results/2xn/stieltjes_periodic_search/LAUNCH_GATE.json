@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "opened_utc": "2026-11-16T14:08:19.873666+00:00",
+  "source_hashes": {
+    "/hdd/math/matrix-bdrs/code/2xn/stieltjes_periodic_search/search.py": "a1915d4ca64f65caae39904f708995709c463d76f67c0d84c55dce0052cebf88"
+  },
+  "receipts": [
+    "ROOT_PRELAUNCH_CHECK.json",
+    "AGENT2_SOURCE_AUDIT.json",
+    "AGENT4_FIVE_CONFIG_PRELAUNCH_CHECK.json"
+  ],
+  "scope": "Before-use analytic/source audit only; physical-matrix/root/start certification and checked solver proof remain separate."
+}

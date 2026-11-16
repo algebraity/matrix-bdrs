@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T10:40:45.733907+00:00",
+  "stopped_utc": "2026-11-16T10:40:45.734632+00:00",
+  "source_refinement_physical_data_and_centers_C_identical": true,
+  "nested_radii": true,
+  "graph_binds_refined_source": true,
+  "stable": 6,
+  "unstable": 2,
+  "current_projection_onto": true,
+  "explicit_count": "1000000000000000000000000000000000000000021331197957",
+  "hashes": {
+    "results/12x5/compact_state_six_cycle/interval_certificate.json": "a9829ab021a72d1dd700498fe79c0276e535ada54d2f61cb517996c88d270061",
+    "results/12x5/nondegenerate_cycle/state_refinement_certificate.json": "3a5e4800b3b67637078d298909359bb53fbbf33cf002c408e7b9aebfcc65076c",
+    "results/12x5/nondegenerate_cycle/stable_graph_certificate.json": "f965b9af345d02031ca0e0cc3bcb831c9a339a10646d1baa6e63761132c780c7",
+    "results/mxn/compact_uniform_replication/witness.json": "90792251135d0e2abaef8ae349706b250ab778c3bae7359c22139cca1ce2bb34",
+    "proofs/mx5/uniform_marginal_eventual_failure/PROOF.md": "04785876c2b231b8bc23628e82d5e21cdb17eab71c86912d0d451e769b34ea65"
+  },
+  "scope": "Independent exact premise/count binding; source graph and full nonlinear proof already independently checked; no graph recomputation, effective threshold or new root"
+}

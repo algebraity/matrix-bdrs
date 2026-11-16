@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T10:27:32.733461+00:00",
+  "stopped_utc": "2026-11-16T10:27:51.912683+00:00",
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-periodic-gradient-rank-isolated/.work/lean",
+  "all_frozen_hashes_match": true,
+  "files_checked": 7,
+  "manifest_sha256": "ab3e666ba9371b0c442a6d9e7cf386ec02a0366a7183a0d47ee976238fe4f9f4",
+  "entrypoint": "code/mxn/periodic_gradient_rank/check_lean.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/periodic-gradient-rank-independent-lean.log",
+  "scope": "Arbitrary positive phase image families: reciprocal phase rank at most kernel rank at most row count, exact factorization and oversized minor vanishing. No permutation or covariance assumption."
+}

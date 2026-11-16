@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T12:51:20.891639+00:00",
+  "stopped_utc": "2026-11-16T12:51:27.565611+00:00",
+  "manifest_sha256": "641d5d32c716a7adb199dd313cc41b0334f8b1d796d16db280f960b027cf37c6",
+  "all_frozen_hashes_match": true,
+  "files_checked": 41,
+  "base_independent_rebuild": "results/8x5/compact_state_six_cycle/ROOT_REBUILD.json",
+  "base_manifest_sha256": "8da85ff0af225ce09d0b896b1e8c95b71f943a782e5d0026d63bd4485357f043",
+  "base_modules_reused": 31,
+  "new_modules_compiled": [
+    "lean/8x5/compact_state_six_cycle/CompactEightFiveStructure.lean",
+    "lean/8x5/compact_state_six_cycle/CompactEightFiveStrongCounterexample.lean"
+  ],
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-compact-eight-five-structure-isolated/.work/lean",
+  "canonical_whole_driver_run": false,
+  "compiler_wrapper": "code/general/lean/check.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/root-compact-eight-five-structure-independent-lean.log",
+  "scope": "Same proved compact8x5 root, exactrank5 and all8 actualinputrow directions pairwise nonproportional. Two added modules over independent fresh31-module base; all41 sources checked.",
+  "method": "Unchanged cryptographically checked base sources and byte-identical freshly rebuilt root oleans copied; every additional extension module independently compiled in dependency order."
+}

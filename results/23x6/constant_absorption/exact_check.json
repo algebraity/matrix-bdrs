@@ -1,0 +1,27 @@
+{
+  "started_utc": "2026-11-16T03:17:08.388466+00:00",
+  "stopped_utc": "2026-11-16T03:17:08.639221+00:00",
+  "matrix_size": [
+    23,
+    6
+  ],
+  "period": 6,
+  "source": "original",
+  "solver": "none; direct exact algebraic reconstruction",
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "algebraic_parameters": 1,
+  "arithmetic": "unbounded rational pairs a+b*sqrt(t_star); exact signs by squaring",
+  "python": "3.14.8",
+  "interval_precision": "not used",
+  "all_phase_interpolation": "PASS",
+  "original_steps_checked": 8,
+  "finite_return_and_auxiliary_scalar": "PASS",
+  "six_distinct_phases": "PASS",
+  "distinct_row_pairs_checked": 253,
+  "positive_convex_row_replacement": "PASS",
+  "crossratio_exact_upper_bound_and_attainment": "PASS",
+  "source_sha256": "22d639197b45ac2eb0febae0856dad40719c92b8333b004ef823a1d84011bd12",
+  "checker_sha256": "554484c22920228eb2170c63d46a3a79523e4683f1cc4507fd2f10e74f0fcde5",
+  "verification": "exact algebraic checks PASS; full concrete Lean theorem pending"
+}

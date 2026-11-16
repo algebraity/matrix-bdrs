@@ -1,0 +1,128 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T07:02:54.490447+00:00",
+  "stopped_utc": "2026-11-16T07:03:07.134718+00:00",
+  "shape_at_endpoint": [
+    6,
+    6
+  ],
+  "source_shape": [
+    12,
+    6
+  ],
+  "period": 6,
+  "cases": [
+    {
+      "keep": 0,
+      "mode": "source",
+      "parameter": "0"
+    },
+    {
+      "keep": 0,
+      "mode": "source",
+      "parameter": "1/3"
+    },
+    {
+      "keep": 0,
+      "mode": "source",
+      "parameter": "1"
+    },
+    {
+      "keep": 0,
+      "mode": "perturbed",
+      "parameter": "0"
+    },
+    {
+      "keep": 0,
+      "mode": "perturbed",
+      "parameter": "1/3"
+    },
+    {
+      "keep": 0,
+      "mode": "perturbed",
+      "parameter": "1"
+    },
+    {
+      "keep": 0,
+      "mode": "guard-near-floor-and-q5-below-one",
+      "parameter": "0"
+    },
+    {
+      "keep": 0,
+      "mode": "guard-near-floor-and-q5-below-one",
+      "parameter": "1/3"
+    },
+    {
+      "keep": 0,
+      "mode": "guard-near-floor-and-q5-below-one",
+      "parameter": "1"
+    },
+    {
+      "keep": 1,
+      "mode": "source",
+      "parameter": "0"
+    },
+    {
+      "keep": 1,
+      "mode": "source",
+      "parameter": "1/3"
+    },
+    {
+      "keep": 1,
+      "mode": "source",
+      "parameter": "1"
+    },
+    {
+      "keep": 1,
+      "mode": "perturbed",
+      "parameter": "0"
+    },
+    {
+      "keep": 1,
+      "mode": "perturbed",
+      "parameter": "1/3"
+    },
+    {
+      "keep": 1,
+      "mode": "perturbed",
+      "parameter": "1"
+    },
+    {
+      "keep": 1,
+      "mode": "guard-near-floor-and-q5-below-one",
+      "parameter": "0"
+    },
+    {
+      "keep": 1,
+      "mode": "guard-near-floor-and-q5-below-one",
+      "parameter": "1/3"
+    },
+    {
+      "keep": 1,
+      "mode": "guard-near-floor-and-q5-below-one",
+      "parameter": "1"
+    }
+  ],
+  "residual_entries": 108,
+  "jacobian_entries": 1188,
+  "variables": 11,
+  "equations": 6,
+  "precision_decimal_digits": 180,
+  "comparison_tolerance": "1e-130 relative plus absolute",
+  "maximum_error": "5.42231969648148926491668757810314510696976114764727043661817494860730866893558733432028359481468392753430233773982815303018641071623448980838918344920334521950088223446705251589645e-180",
+  "reference": "Exact Fraction raw quotient forward derivatives; guarded physical q2 derivative q2-floor",
+  "old_and_new_decoder_profile_evaluator_asts_identical": true,
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "hashes": {
+    "results/12x6/seed_parameter_six_cycle/interval_certificate.json": "17e2828891ef312c52a25a758494bd435cbf22edd911def1488dc26932c9e35f",
+    "code/general/remove_six_row_blocks_from_twelve.py": "b70c8d79434a46663728153e69fbc575ac3bfeb7ee30888a5f953e2630d095b2",
+    "code/general/remove_six_row_blocks_unanchored.py": "709f78568afd3bb2c285cd5c0b19af847b0eb80ac5f5f619c8bfd1fd4561820b",
+    "code/general/remove_six_row_blocks_flexible.py": "7a4cd3e1fc6a09b8ad6d3693bbe0e09accbbdfca765ecbbf62a2391bf8f57eca",
+    ".work/runtime_sources/remove_six_row_blocks_unanchored-994b8ee8975bca9bb95c7bd3f3fc7c6151e60694561447ff94fff2fae9955f0a.py": "994b8ee8975bca9bb95c7bd3f3fc7c6151e60694561447ff94fff2fae9955f0a",
+    "code/mx6/row_block_removal/audit_twelve_unanchored.py": "518622de16f45dc94e33c199eb743d1b659e352d9f82e781b9215ed2c2d401d5",
+    "code/mx6/row_block_removal/audit_flexible.py": "146e53b6a2ae25976ae2e09a2fd71a65035c6dbdea6d9675b9ccbab9c1759bdc"
+  },
+  "scope": "Read-only finite numerical evaluator audit. No corrector/continuation was called; no six-row existence or nonexistence follows."
+}

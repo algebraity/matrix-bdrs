@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T10:27:32.783477+00:00",
+  "stopped_utc": "2026-11-16T10:33:03.623966+00:00",
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-positive-column-all-shapes-isolated/.work/lean",
+  "all_frozen_hashes_match": true,
+  "files_checked": 79,
+  "manifest_sha256": "572df8054054e5bc4e077345cd721a9d1b2b75a8e64a5dbe1aaa18256e09bea8",
+  "entrypoint": "code/mxn/positive_column_splitting/check_all_shapes_lean.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/positive-column-all-shapes-independent-lean.log",
+  "scope": "Full cold independently rebuilt generic original row/column copy intertwinings and concrete counterexample regions m at least12,n at least5 and m at least9,n at least6; suitable positive probability marginals and valid starts, six distinct phases and least tail period6/nonconvergence. Copies may repeat row/column directions."
+}

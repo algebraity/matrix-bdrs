@@ -1,0 +1,35 @@
+{
+  "started_utc": "2026-11-16T05:19:58.873316+00:00",
+  "stopped_utc": "2026-11-16T05:19:58.880365+00:00",
+  "columns": 5,
+  "period": 4,
+  "multiplier_degree": 2,
+  "solver": "none; exact625-term integer expansion",
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "arithmetic": "unbounded exact integer/Fraction",
+  "python": "3.14.8",
+  "quartic_denominator_terms": 70,
+  "positive_degree6_coefficients": 210,
+  "zero_degree6_coefficients": 0,
+  "target_dot": "-181112131261249559406155130639351353396613434427194044850564895584966471123473350935852531212676027645952",
+  "epsilon_max": "724794158883273236124368559019713710152273325479589470463919876223113951051164313104618892313936791601152/784955038247465509070963532336586878515520940399398913",
+  "epsilon": "362397079441636618062184279509856855076136662739794735231959938111556975525582156552309446156968395800576/784955038247465509070963532336586878515520940399398913",
+  "binding_monomials": [
+    [
+      1,
+      1,
+      1,
+      1,
+      2
+    ]
+  ],
+  "negative_perturbation_coefficients": 205,
+  "strict_positivity_on_nonnegative_seed_simplex": "PASS",
+  "minimum_integer_polynomial_coefficient": "796539577012148315897697758411388552695596255251495849655432636070999841517410734281746038207757065607737043748651008",
+  "weak_witness_sha256": "60189d9905e2b12c5252d3b14c51a209137fda790a544e578ea5a6d8dba002b9",
+  "strict_witness_sha256": "ab24927d3efc4cc33065b02035e5cc231c9dfba4fefe1d85b4d317ce79bd3a98",
+  "checker_sha256": "11121e7b32de8631ba0b665a818adbc26af6f6eb8b62726ed6060332b70dca55",
+  "verification": "Exact strict coefficient/target PASS; full semantic proof/Lean separate",
+  "scope": "Fixed profile and qualitative nearby direction/invariant-marginal data; no generalC4 or matrix-convergence claim"
+}

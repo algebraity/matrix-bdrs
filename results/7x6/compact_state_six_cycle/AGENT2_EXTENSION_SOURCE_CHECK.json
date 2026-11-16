@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T11:08:10.388280+00:00",
+  "stopped_utc": "2026-11-16T11:08:10.408128+00:00",
+  "records": [
+    {
+      "kind": "STRUCTURE",
+      "manifest_sha256": "eae8c58f1a5d621e119f1ab8cfc79190e38c6f35e080ff6a8506efbc03f0d876",
+      "files_matched": 41,
+      "lean_modules": 33,
+      "scope": "Same-root positive7x6 input with rank6 and seven distinct row directions, plus every frozen six-phase original point conclusion",
+      "axioms_reported": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "kind": "LIFTS",
+      "manifest_sha256": "fda971940c83a15d1209c09a4a9455d15185c0e4499d7d1dff1d13dc0e03ddf7",
+      "files_matched": 58,
+      "lean_modules": 50,
+      "scope": "Every m>=7 has positive m-by-six original failure with uniform column probabilities, positive row probabilities, six distinct phases and least tail period6; row directions may repeat",
+      "axioms_reported": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "kind": "AMBIENT_LIFTS",
+      "manifest_sha256": "4e4f3de1d89d3cc611f7f1f3527a45f1ebeff84fa01dc489a14d17a0ce9fb3c2",
+      "files_matched": 63,
+      "lean_modules": 53,
+      "scope": "Unconditional original positive matrix six-cycle failures at everym>=7,n>=6 with suitable probability marginals; copied row/column directions allowed, expanded column marginal may be nonuniform",
+      "axioms_reported": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "method": "Complete new leaf source read, full literal match already established, and exact frozen-file SHA256 verification; no duplicate compilation",
+  "independent_rebuild": "Coordinator sequential cold-base/leaf replay separately tracked"
+}

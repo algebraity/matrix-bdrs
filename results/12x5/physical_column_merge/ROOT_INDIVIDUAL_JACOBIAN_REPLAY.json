@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T08:16:01.936271+00:00",
+  "stopped_utc": "2026-11-16T08:16:02.728968+00:00",
+  "dps": 150,
+  "mpmath_version": "1.4.1",
+  "entries_checked": 630,
+  "worst_absolute_derivative_error": "4.06306536345447422712913259297411154071990564496119446297850649934411786327787820874347012269366025358164395308247532131657274505897969767974772704189e-149",
+  "source_sha256": "17e2828891ef312c52a25a758494bd435cbf22edd911def1488dc26932c9e35f",
+  "driver_sha256": "6aa6e2c628c0e50dd3cae57d99d121898a40605c86edec778dd5a027f9154415",
+  "model_sha256": "435733b2e90a9d4afd720e2fe79816cba82bf1f713ef7b5e478e8abb2d783120",
+  "scope": "Independent quotient/log differentiation at t=0,1/3,1 with all eleven row ratios perturbed and fixed last raw weight; both column mass paths. Numerical derivative audit, not an orbit certificate."
+}

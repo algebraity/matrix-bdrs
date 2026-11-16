@@ -1,0 +1,15 @@
+{
+  "status": "PASS: every integer-profile literal and closed marginal threshold matches exact packet",
+  "started_utc": "2026-11-16T07:21:25.387529+00:00",
+  "stopped_utc": "2026-11-16T07:21:25.390252+00:00",
+  "arithmetic": "Restricted AST exact Fraction parser and explicit exponent-orbit matching",
+  "monomial_weights": 20,
+  "raw_square_weights": 7,
+  "threshold": "12288/181825",
+  "source_sha256": {
+    "lean/5columns/square_profile_8_7_0_4/IntegerMarginals5.lean": "7d714bc19a0ce9ce48e1fcf3e7ad16d45b1142df1fa5a5fc64e43b3d2d9cf2f7",
+    "lean/5columns/square_profile_8_7_0_4/IntegerProfile5.lean": "915511b9954ec61306ce1773e1352511625e61193ed8254bcc65c47a73f51e18"
+  },
+  "witness_sha256": "19b35ab3ae89f672b3792cd577e4ab90efa79e7bec74f2153c74ae56e696300d",
+  "scope": "Source-data/semantic audit; compilation and full import manifests reported separately"
+}

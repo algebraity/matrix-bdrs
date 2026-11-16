@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T05:34:47.028691+00:00",
+  "stopped_utc": "2026-11-16T05:34:47.087426+00:00",
+  "source_sha256": "6beedc86f5fb87949dd721205cdabea050870c683ed2657d82384f0aef6d7dbd",
+  "batch_sha256": "6947cd4547d369ee445b12c28df3c57a3810d4973e9e27afeda9bf7134bf8176",
+  "checker_sha256": "4d8187dfa57772d6d1f991b6276de75b291cba6aa01195ed6cb73bd8930eb915",
+  "free_q_coordinates": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "jacobian_entries_checked": 95,
+  "residual_entries_checked": 5,
+  "initializations_checked": 20,
+  "implementation_decimal_digits": 160,
+  "reference_arithmetic": "exact Fraction raw quotient derivatives",
+  "maximum_absolute_error": "1.42256559967e-160",
+  "solver": "none; function and initialization evaluations only",
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "scope": "Four-control uniform guidance encoding; nonconstancy only, full period certified separately"
+}

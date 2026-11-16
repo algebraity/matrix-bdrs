@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T12:22:47.770019+00:00",
+  "stopped_utc": "2026-11-16T12:22:59.620947+00:00",
+  "dps": 150,
+  "mpmath_version": "1.4.1",
+  "entries_checked": 1304,
+  "worst_absolute_derivative_error": "7.08745236331908286236059219225559306351141435812779786023318426953259657353735146186830878545059532955595035424912988380033741995250593880978550882495e-149",
+  "cases": [
+    {
+      "source_shape": [
+        7,
+        6
+      ],
+      "target_shape": [
+        6,
+        6
+      ],
+      "removed_row": 0,
+      "target_row": 1,
+      "parameter": "3/8",
+      "variables": 46,
+      "equations": 10,
+      "source_sha256": "151658b1238a094e3912e76965af421492ec3af60e4de2c0503806e88c352bdb",
+      "entries_checked": 460,
+      "endpoint_compression_checked": false
+    },
+    {
+      "source_shape": [
+        7,
+        6
+      ],
+      "target_shape": [
+        6,
+        6
+      ],
+      "removed_row": 0,
+      "target_row": 1,
+      "parameter": "1",
+      "variables": 46,
+      "equations": 10,
+      "source_sha256": "151658b1238a094e3912e76965af421492ec3af60e4de2c0503806e88c352bdb",
+      "entries_checked": 460,
+      "endpoint_compression_checked": true
+    },
+    {
+      "source_shape": [
+        9,
+        5
+      ],
+      "target_shape": [
+        8,
+        5
+      ],
+      "removed_row": 7,
+      "target_row": 0,
+      "parameter": "1",
+      "variables": 48,
+      "equations": 8,
+      "source_sha256": "d90b448ed82c9b6d93fad8dab30a32e331636c7c73359242cf3e92e1e0ea98fb",
+      "entries_checked": 384,
+      "endpoint_compression_checked": true
+    }
+  ],
+  "hashes": {
+    "code/general/periodic_row_merge_guidance/check_jacobian.py": "2f5a60ddf5af2fce3167cbad79b872eb27966fcb76fc0213fb7c0c401e6ca1ca",
+    "code/general/periodic_row_merge_controls.py": "2d4a488c712c779cdc6ce0c71b65a1ae0315d7375384c223ac3f48eb4985ceb6",
+    "code/general/merge_rows_generic.py": "b63a3b343da885d75c821471de8fe6aaaef5779fd099f4fc518b7e2cafec0326",
+    "code/general/periodic_row_kernel_controls_generic.py": "16729d3879af86fabc74e5014f03621b46cc86c77b1244dc6bd687b873572353",
+    "code/general/merge_six_columns.py": "c315427fb9f7b9a590a15c52623bfe7ed716541409c0b77b8bd283b3d1b18833"
+  },
+  "scope": "Finite raw Jacobian and endpoint row-compression guidance audit; no periodic root, universal row reduction or UNSAT claim"
+}

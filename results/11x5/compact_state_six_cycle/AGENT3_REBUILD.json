@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16 11:32:24 UTC",
+  "method": "Full31-module canonical driver in empty isolated object cache",
+  "first_module_completed_utc": "2026-11-16 11:29:21.171519 UTC",
+  "final_top_object_utc": "2026-11-16 11:31:52.910251 UTC",
+  "exit_code": 0,
+  "manifest_sha256": "365554b9ddfe991715feb9f46b7b98198f3ec73010abd622f4a3cf33f1d353fe",
+  "frozen_files_matched": 38,
+  "modules": 31,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "cache": "/hdd/math/matrix-bdrs/.work/agent3-compact-eleven-five-isolated/.work/lean",
+  "log": ".work/compact-eleven-five-independent-lean.log",
+  "stdout_log_provenance": "Raw stdout filename was also used by the independent root replay and may contain mixed output. Independent initially empty object caches, actual process exit statuses, module objects and frozen source checks provide the separate rebuild evidence."
+}

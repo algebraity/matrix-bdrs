@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T14:20:53.179164+00:00",
+  "stopped_utc": "2026-11-16T14:21:31.221977+00:00",
+  "exit_code": 0,
+  "manifest_sha256": "1be8b3e0a61748dbf0a50059229a2517c3100502a938283d6189697542e2e049",
+  "files_checked": 9,
+  "all_frozen_hashes_match": true,
+  "modules_compiled": 7,
+  "dependency_order": [
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+    "lean/2x2/implicit_energy/ScalarBridge.lean",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean",
+    "lean/2xn/transposition_comparison/RowTransposeComparison.lean"
+  ],
+  "object_sha256": {
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean": "70ebb673ed1ffc13c49866eff8ebf811d1fff10ba3b4cfc393cdaa3cafb6088f",
+    "lean/2x2/implicit_energy/ScalarBridge.lean": "adce24b3655529a3847048b6e6ec7db63401c91001c28b9d690d5c5bbde0099d",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean": "4cca85d9a5ee35478344cfbc8bef842dc9290b11254240ad4042e4f1636cb2f1",
+    "lean/general/dynamics/Cycle.lean": "61d873b90cbbec8d3e206db89355d2b291ad1bfb5651e662802c7eb227faef1a",
+    "lean/general/dynamics/Dynamics.lean": "dab06c5e1f452590b3d5ae900276239e5ede618c8e587c6d78b9baf9e732f0a9",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "cecaa73ee626b1f59674e46e74f443b621b86b86a54766d58badc2ed0b872b15",
+    "lean/2xn/transposition_comparison/RowTransposeComparison.lean": "6303ca1ac8f2f5a317a7c1ee04c51caaf70bfa951e7d0a38b58bcef2eb6639e4"
+  },
+  "canonical_whole_driver_run": true,
+  "empty_initial_cache": true,
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/agent3-row-transpose-comparison-isolated/.work/lean",
+  "unique_stdout_log": "/hdd/math/matrix-bdrs/.work/agent3-row-transpose-comparison-independent-lean.log",
+  "log_sha256": "1dff5d58d05e4178fef3823bad054aea4e94940ea1e45f0a19039a6781d57ea2",
+  "axiom_lists_checked": 12,
+  "only_permitted_axioms": true,
+  "scope": "Generic all-positive finite-shape Cauchy comparison of exact row coefficient update H(a,b) with ordinary transposed INPUT-inertial S_(K^T)(a^2/b), componentwise weak bound, strict at every row for nonproportional a,b, equality for positive proportional representatives. Exact actual ORIGINAL one-step relative row-factor binding. Literal positive2x3 input/auxiliary fixture has normalized actual direction133/274 versus transposed83/171. No normalized projective ordering, convergence/divergence, energy, OUTPUT-extrapolation/differential bound or velocity-gap theorem is claimed by these tops."
+}

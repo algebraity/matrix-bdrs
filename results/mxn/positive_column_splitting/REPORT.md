@@ -1,0 +1,28 @@
+# Column splitting preserves the actual original algorithm
+
+Root update, **2026-11-16T10:36:04.456655+00:00**. The generic column-copy original-algorithm theorem and full concrete family compositions have complete Lean proofs and independent rebuilds. Positive refinements M'_(i,ja)=beta_ja M_ij, c'_ja=beta_ja c_j, with each old column's positive beta values summing to one, preserve every original matrix and auxiliary update for copied starts. Aggregation is a continuous left inverse, preserving convergence, phase distinction and every tail period. The generic arbitrary-start reduction also relates an expanded start to its positive weighted average.
+
+The [full proof](../../../proofs/mxn/positive_column_splitting/PROOF.md), [generic semantic verification](../../../proofs/mxn/positive_column_splitting/VERIFICATION.md) and [family verification](../../../proofs/mxn/positive_column_splitting/ALL_SHAPES_VERIFICATION.md) distinguish the generic identity from the concrete source roots.
+
+The [all-shapes frozen manifest](LEAN_ALL_SHAPES_SOURCE_MANIFEST.json), SHA256 `572df8054054e5bc4e077345cd721a9d1b2b75a8e64a5dbe1aaa18256e09bea8`, pins sixty-three Lean modules and seventy-nine source/code/data files. The [independent empty-cache rebuild](ROOT_ALL_SHAPES_REBUILD.json) passed **2026-11-16T10:27:32.783477+00:00–2026-11-16T10:33:03.623966+00:00**, with all hashes matching. It proves valid-start least-six failures for every m≥12,n≥5 and, using a separate source, every m≥9,n≥6.
+
+A newer [seven-row source](../../7x6/compact_state_six_cycle/REPORT.md) strengthens the second region to **every m≥7,n≥6**. Its separate [fifty-three-module ambient closure](../../7x6/compact_state_six_cycle/LEAN_AMBIENT_LIFTS_SOURCE_MANIFEST.json) is fully covered by the fresh root point/lift chain and independent three-module ambient extension, passed **11:08:58.388689 UTC**. The underlying seven-row cold point rebuild passed **11:07:21.747017 UTC**. Suitable positive probability marginals are chosen; arbitrary prescribed marginals are not asserted. Larger row/column copies may repeat directions. At six columns the row-copy family retains uniform column masses; at arbitrary widths columns need not be uniform.
+
+The stronger analytic [conic distinct-row families](../conic_distinct_row_extensions/REPORT.md) keep every row direction distinct and have their own source/cube checks. They are not the duplicate-row formal copy theorem. Nonlinear openness likewise has [a separate analytic proof](../open_failure_from_twelve_by_five/REPORT.md).
+
+There is no solver, solver variable count or assertion count: this is exact symbolic positive-real algebra and induction over original updates. Lean 4.35 and exact rational/integer source data are used. The original analytic deduction and Agent4 audit were recorded at **2026-11-16 04:06–04:07:45 UTC**; newer theorem/rebuild times are linked above.
+
+Stronger source families give the same shape extension with cross-ratio
+less than 2^66 for every m≥18,n≥6, and exactly 2^64 for every m≥23,n≥6.
+For every m≥24,n≥6 a positive integer input and positive rational
+marginals/start can be supplied explicitly by the rational two-moment
+construction, splitting, and scalar denominator clearing. Extra columns
+remain proportional copies. These consequences keep their respective
+source formal/analytic verification statuses and do not transfer the
+separate nonlinear robustness certificates.
+
+The new [ten-row five-column source](../../10x5/compact_state_six_cycle/REPORT.md) strengthens the five-column ambient region to **every m≥10,n≥5**. Its separate cold point rebuild passed11:44:47.591266 UTC; row-lift and ambient extensions passed11:49:16.134965 and11:49:24.791312. The ambient closure has53 Lean modules/63 pinned files and is covered by the fresh root point/lift objects plus all added modules. Every marginal is a suitable positive probability vector; copies may repeat directions. The earlier cold63-module family and all older point models remain separately preserved.
+
+The latest [nine-row five-column source](../../9x5/compact_state_six_cycle/REPORT.md) strengthens the five-column ambient region to **every m≥9,n≥5**. Its independent empty-cache point rebuild passed **12:07:01.438248 UTC**; same-root structure, row lifts and ambient checks passed **12:07:09.512371**, **12:08:21.354056** and **12:08:29.943486 UTC**. The [ambient manifest](../../9x5/compact_state_six_cycle/LEAN_AMBIENT_LIFTS_SOURCE_MANIFEST.json) pins 53 Lean modules and 63 files, and [root's added-module replay](../../9x5/compact_state_six_cycle/ROOT_AMBIENT_REBUILD.json) covers all dependencies through the independently rebuilt point/lift chain. Together with the seven-row source, the current fully formal regions are m≥9,n≥5 and m≥7,n≥6. Suitable positive probability marginals and valid starts are supplied; copies may repeat directions. Updated **2026-11-16T12:16:07.668098+00:00**.
+
+The latest [eight-row five-column source](../../8x5/compact_state_six_cycle/REPORT.md) strengthens the complete formal region to **every m≥8,n≥5**, alongside m≥7,n≥6. Its cold31-module compilation completed12:48:32 UTC with the reporting-only axiom-list correction finalized12:50:55; same-root structure, row lifts and ambient checks passed12:51:27.565611,12:52:38.731466 and12:52:47.326086. Every38/41/58/63 hash matches. Copies may repeat row/column directions; marginals are suitable positive probability vectors. [The ambient root record](../../8x5/compact_state_six_cycle/ROOT_AMBIENT_REBUILD.json) distinguishes full base cold coverage from independently compiled additions. Specialized all-distinct/full-rank families have separate complete analytic reviews.

@@ -1,0 +1,615 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T14:53:23.500226+00:00",
+  "stopped_utc": "2026-11-16T14:53:23.595398+00:00",
+  "method": "Exact Fraction finite identities and rational inequalities; no logs, solver or floating point",
+  "cases": 75,
+  "records": [
+    {
+      "columns": 1,
+      "constant_ratio": true,
+      "equal_states": true,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 1,
+      "constant_ratio": true,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 1,
+      "constant_ratio": true,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 1,
+      "constant_ratio": true,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 1,
+      "constant_ratio": true,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 1,
+      "constant_ratio": true,
+      "equal_states": true,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 1,
+      "constant_ratio": true,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 1,
+      "constant_ratio": true,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 1,
+      "constant_ratio": true,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 1,
+      "constant_ratio": true,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 1,
+      "constant_ratio": true,
+      "equal_states": true,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 1,
+      "constant_ratio": true,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 1,
+      "constant_ratio": true,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 1,
+      "constant_ratio": true,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 1,
+      "constant_ratio": true,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "constant_ratio": true,
+      "equal_states": true,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "constant_ratio": true,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "constant_ratio": true,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "constant_ratio": true,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "constant_ratio": true,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "constant_ratio": true,
+      "equal_states": true,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "constant_ratio": true,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "constant_ratio": true,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "constant_ratio": true,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "constant_ratio": true,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "constant_ratio": true,
+      "equal_states": true,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "constant_ratio": true,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "constant_ratio": true,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "constant_ratio": true,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "constant_ratio": true,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 2,
+      "constant_ratio": false,
+      "equal_states": true,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 2,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 2,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 2,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 2,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 2,
+      "constant_ratio": false,
+      "equal_states": true,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 2,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 2,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 2,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 2,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 2,
+      "constant_ratio": false,
+      "equal_states": true,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 2,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 2,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 2,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 2,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "constant_ratio": false,
+      "equal_states": true,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "constant_ratio": false,
+      "equal_states": true,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "constant_ratio": false,
+      "equal_states": true,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 5,
+      "constant_ratio": false,
+      "equal_states": true,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 5,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 5,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 5,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 5,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 5,
+      "constant_ratio": false,
+      "equal_states": true,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 5,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 5,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 5,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 5,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 5,
+      "constant_ratio": false,
+      "equal_states": true,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 5,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 5,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 5,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    },
+    {
+      "columns": 5,
+      "constant_ratio": false,
+      "equal_states": false,
+      "exact_elasticity_bound": true,
+      "exact_reciprocal_identity": true,
+      "exact_probability_mixing": true
+    }
+  ],
+  "checker_sha256": "d6689cba0ae5938edae06a43dc2dd9fb88300a9300ef5d4e6649fe9bfc23ea04",
+  "proof_sha256": "25f202ecfab34b61d469abb6df937e0db0e5103d60709672b4ee00b2e83a4ddd",
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "scope": "Finite implementation checks of the complete analytic entropy/elasticity proof; no energy dissipation or convergence claim"
+}

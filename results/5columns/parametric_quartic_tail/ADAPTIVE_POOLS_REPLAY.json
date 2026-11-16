@@ -1,0 +1,93 @@
+{
+  "recorded_utc": "2026-11-16T06:57:49.717930+00:00",
+  "status": "PASS: all recorded finite pools independently replayed",
+  "queries": 96,
+  "finite_dual_row_inequalities_checked": 17672,
+  "exact_negative_new_rows_checked": 262,
+  "interpolation_candidates": 0,
+  "reports": [
+    {
+      "status": "PASS",
+      "started_utc": "2026-11-16T06:55:00.664404+00:00",
+      "stopped_utc": "2026-11-16T06:55:03.106489+00:00",
+      "columns": 5,
+      "period": 4,
+      "moving_mass": "1/6",
+      "profiles": [
+        {
+          "t": "2048",
+          "queries": 16,
+          "initial_pool": 156,
+          "final_pool": 218
+        },
+        {
+          "t": "512",
+          "queries": 16,
+          "initial_pool": 156,
+          "final_pool": 190
+        },
+        {
+          "t": "128",
+          "queries": 16,
+          "initial_pool": 156,
+          "final_pool": 191
+        }
+      ],
+      "queries": 48,
+      "finite_dual_row_inequalities_checked": 8863,
+      "exact_negative_new_rows_checked": 136,
+      "interpolation_candidates": 0,
+      "arithmetic": "Unbounded exact Fraction; no solver or numerical imports",
+      "trace_sha256": "bca87d630ba9fdd7e6c815153a703a34b26ac05ccaf05ba237a7d833ebeaf9e2",
+      "checker_sha256": "d2ab7f8bc9e9da71b55c53033403f8781f2881bdd434b88569fdba1e1ad4c396",
+      "old_trace_matched_sha256": "fd8ef35dc6b6530f613009ffb2a19272f016730c93d5f2f6ff4aec457635b39d",
+      "search_started_utc": "2026-11-16T06:49:39.075942+00:00",
+      "search_stopped_utc": "2026-11-16T06:50:58.241745+00:00",
+      "scope": "Complete recorded finite-pool replay only; no exclusion of unrecorded seeds or convergence theorem"
+    },
+    {
+      "status": "PASS",
+      "started_utc": "2026-11-16T06:55:00.682212+00:00",
+      "stopped_utc": "2026-11-16T06:55:03.155488+00:00",
+      "columns": 5,
+      "period": 4,
+      "moving_mass": "1/5",
+      "profiles": [
+        {
+          "t": "2048",
+          "queries": 16,
+          "initial_pool": 156,
+          "final_pool": 208
+        },
+        {
+          "t": "512",
+          "queries": 16,
+          "initial_pool": 156,
+          "final_pool": 194
+        },
+        {
+          "t": "128",
+          "queries": 16,
+          "initial_pool": 156,
+          "final_pool": 188
+        }
+      ],
+      "queries": 48,
+      "finite_dual_row_inequalities_checked": 8809,
+      "exact_negative_new_rows_checked": 126,
+      "interpolation_candidates": 0,
+      "arithmetic": "Unbounded exact Fraction; no solver or numerical imports",
+      "trace_sha256": "1d524c95dd361e0d4b097afa5352d07b41c8e86a700daabdf74757ff2b1ab388",
+      "checker_sha256": "d2ab7f8bc9e9da71b55c53033403f8781f2881bdd434b88569fdba1e1ad4c396",
+      "old_trace_matched_sha256": "38aa3342434ab71b9ada0c417a3bdc15c5861e5201866512517fc098115d3ead",
+      "search_started_utc": "2026-11-16T06:49:39.077126+00:00",
+      "search_stopped_utc": "2026-11-16T06:51:00.732202+00:00",
+      "scope": "Complete recorded finite-pool replay only; no exclusion of unrecorded seeds or convergence theorem"
+    }
+  ],
+  "runtime_sources": {
+    "initial": "ef3035900e17c0530fcaf94fc5bfca451aad90a008dc283653fc3771f646ee48",
+    "replayable": "51027cf125658a35a21d34acfc0ad4daee08af26d5eefad0ba0f8f16049a4f3f"
+  },
+  "scope": "Finite adaptive pools only, no exclusion of unrecorded positive seeds or universal convergence"
+}

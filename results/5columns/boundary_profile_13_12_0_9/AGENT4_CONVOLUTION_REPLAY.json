@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T05:43:50.577733+00:00",
+  "stopped_utc": "2026-11-16T05:43:50.585440+00:00",
+  "witness_sha256": "3daea3f845d7553ba490036675da484d2479b3561161d42d801f2e6699ce1b0c",
+  "arithmetic": "independent exact Fraction convolution of four linear forms",
+  "columns": 5,
+  "period": 4,
+  "positive_boundary_coefficients": 112,
+  "zero_boundary_coefficients": 13,
+  "negative_interior_coefficient": "-2160304922617719920695480898300507486471254739893528210194810240042591439846184623228620900492448168145933049717063680",
+  "target_dot": "-399411359649577583727390292109543823935617249418788536140963211235578017393986743828480/4433379329",
+  "fiber_slope": "-510420320688529877488304944253799146178934442496041009848733298747023692757537537392640/1719667917",
+  "fiber_slope_sign": "negative",
+  "scope": "Independent finite coefficient reconstruction; global exclusion uses full audited boundary theorem, specialized Lean pending"
+}

@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T13:20:31.227372+00:00",
+  "stopped_utc": "2026-11-16T13:20:43.663777+00:00",
+  "exit_code": 0,
+  "manifest_sha256": "c27216570cc822976c9e70849936295c218cd4d2a50bd2eae0bc0193bcb43522",
+  "files_checked": 27,
+  "all_frozen_hashes_match": true,
+  "base_independent_rebuild": "results/3x3/hybrid_column_dominant_family/AGENT3_REBUILD.json",
+  "base_modules_reused": 21,
+  "base_object_hashes": {
+    "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean": "43f3013ab86c5eb10986ca837f3d936dd94db5ea8ba258b6b83aac77fde4f060",
+    "lean/general/hybrid_overlap_convergence/SharpStochastic.lean": "868cc99815417e7f09acca9ba124a9df619c49c1bca9101a6bdf7d3d27dead45",
+    "lean/general/dynamics/Cycle.lean": "61d873b90cbbec8d3e206db89355d2b291ad1bfb5651e662802c7eb227faef1a",
+    "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean": "fce96f82591b9c5058e2d54d0564768256e05cb5d7054d1cf927741fd374c59d",
+    "lean/general/column_overlap_convergence/DoubleOverlap.lean": "e75dc1aef534736d1cff1a951ee13d3f795ca47403813928e71eef9c9eafa4ae",
+    "lean/general/marginal_overlap_convergence/Oscillation.lean": "fddbed53ad4b184528dbfacc986d52a47706af93fe98b9e2460a2c6b17b8c1d7",
+    "lean/general/hybrid_overlap_convergence/SharpFactors.lean": "218b7af3d44ba834c89381b6a65ec07f2c5ec293caec12e73906369004a8dceb",
+    "lean/general/marginal_overlap_convergence/LogPath.lean": "66ac2a99415214890d3aed5f85d1c8be07c8369146a1fb98a0e9bf5739798e2c",
+    "lean/general/dynamics/Dynamics.lean": "dab06c5e1f452590b3d5ae900276239e5ede618c8e587c6d78b9baf9e732f0a9",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "cecaa73ee626b1f59674e46e74f443b621b86b86a54766d58badc2ed0b872b15",
+    "lean/general/marginal_overlap_convergence/GlobalConvergence.lean": "17f598c1edcf9e936578f532bf207fc10514b689bfd9de27f6e50c6363ea17f0",
+    "lean/general/column_overlap_convergence/InputBoxes.lean": "17e9b0cb4ca6618505cee82f02e8637c1c3de93c09cc583a07b809e59a2d7501",
+    "lean/general/column_overlap_convergence/ColumnWeights.lean": "9fecb473ae15cb8cf3a89f6a7ac128079f14e9fa473a5cd27b1039c223c9ed62",
+    "lean/general/column_overlap_convergence/CombinedLogPath.lean": "5d915039c645f14b41991043b40225549ceb4d471f284ff423727c98085ac680",
+    "lean/general/hybrid_overlap_convergence/HybridJacobian.lean": "18c452118152eafec28bc7e8fc86ed3497a5762bbcb1e560f4e2cff5743419fe",
+    "lean/general/hybrid_overlap_convergence/HybridLogPath.lean": "18b6d8704e50a436811624fcfea2c67bffb57b38d397666e8d034dca37fbd613",
+    "lean/general/column_overlap_convergence/LocalizedOscillation.lean": "6848d4902af1dcd62c64fa9b84efe60c6cecb66fa544f7262033fa5cfca05e0b",
+    "lean/general/hybrid_overlap_convergence/HybridConvergence.lean": "75d4d0b7a9a60668279857d8a934f819cf2453a221620854738f0b2418a99a8f",
+    "lean/3x3/hybrid_column_dominant_family/ColumnDominantData.lean": "0ef0c3929ee35197fd8dfaa99860bb571f3940aec915d783ffad2fa2d2cb786c",
+    "lean/3x3/hybrid_column_dominant_family/ColumnDominantRate.lean": "4b0ac2a9dfd4a2bbb5027a09440875c27e2810ebc3e0117781f2ad58a6751846",
+    "lean/3x3/hybrid_column_dominant_family/ColumnDominantConvergence.lean": "4ec41e4a3044308672b0d75b9c70496ba7af6fa420671cf56bcdb7db61572d19"
+  },
+  "base_objects_byte_identical": true,
+  "new_modules_compiled": [
+    "lean/3x3/hybrid_column_dominant_family/ColumnDominantComparison.lean"
+  ],
+  "canonical_whole_driver_run": false,
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/agent3-hybrid-column-comparison-isolated/.work/lean",
+  "unique_stdout_log": "/hdd/math/matrix-bdrs/.work/agent3-hybrid-column-comparison-independent-lean.log",
+  "scope": "One new all-real boundary strict comparison module over byte-verified independently rebuilt21-module family; no old source recompiled or changed"
+}

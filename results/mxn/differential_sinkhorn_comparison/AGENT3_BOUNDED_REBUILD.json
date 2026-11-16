@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T14:36:08.432291+00:00",
+  "stopped_utc": "2026-11-16T14:36:32.985582+00:00",
+  "exit_code": 0,
+  "manifest_sha256": "102c966dd5012d8187ecce6035acbc5967659813acf64d34e930cc687dd4932d",
+  "files_checked": 6,
+  "all_frozen_hashes_match": true,
+  "modules_compiled": 4,
+  "dependency_order": [
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+    "lean/2x2/implicit_energy/ScalarBridge.lean",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+    "lean/mxn/differential_sinkhorn_comparison/BoundedMoments.lean"
+  ],
+  "object_sha256": {
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean": "70ebb673ed1ffc13c49866eff8ebf811d1fff10ba3b4cfc393cdaa3cafb6088f",
+    "lean/2x2/implicit_energy/ScalarBridge.lean": "adce24b3655529a3847048b6e6ec7db63401c91001c28b9d690d5c5bbde0099d",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean": "4cca85d9a5ee35478344cfbc8bef842dc9290b11254240ad4042e4f1636cb2f1",
+    "lean/mxn/differential_sinkhorn_comparison/BoundedMoments.lean": "c21a3b2e4b23dd7f9a0016dd1eaffd893909993215259ef86bee106d94fa20f7"
+  },
+  "canonical_whole_driver_run": true,
+  "empty_initial_cache": true,
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/agent3-bounded-moments-isolated/.work/lean",
+  "unique_stdout_log": "/hdd/math/matrix-bdrs/.work/agent3-bounded-moments-independent-lean.log",
+  "log_sha256": "ab679e9d130e06742a112d27fdd081d8036ef0609ec30da4735a030a04282ebd",
+  "axiom_lists_checked": 4,
+  "only_permitted_axioms": true,
+  "scope": "Elementary finite positive probability reciprocal-moment primitive ONLY:0<m<=s_j<=M implies1<=(sum omega*s)(sum omega/s)<=(m+M)^2/(4mM), with no division by M-m. Cap>=1 and equal positive endpoint masses attain it. No actual matrix/Hilbert error client, differential/Hessian comparison, velocity decay, energy inequality or global2xn convergence is asserted by this primitive."
+}

@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T14:53:36.353497+00:00",
+  "stopped_utc": "2026-11-16T14:54:54.813329+00:00",
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-input-gap-cold-isolated/.work/lean",
+  "all_frozen_hashes_match": true,
+  "files_checked": 19,
+  "manifest_sha256": "40edd50eb8bebfab7459194dc3fec47e856b23e1b025b3d4e6948d391bdd4e18",
+  "entrypoint": "code/2xn/transposition_comparison/check_input_gap_lean.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/root-input-gap-cold.log",
+  "scope": "Independent whole15-module empty-cache rebuild: actual/dual component ratio in[1/cap,1], log interval/Hilbert gap, exact logcosh and quadratic logspread bounds, explicit actual scalarMap F(x,y) versus ordinary diagonal F(x^2/y,x^2/y). Arbitrary positive finite columns/marginals, equalspread included. No velocity decay, error summability, global two-row convergence or solver verdict."
+}

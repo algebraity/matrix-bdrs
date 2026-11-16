@@ -1,0 +1,15 @@
+{
+  "recorded_utc": "2026-11-16 02:50:32 UTC",
+  "algorithm": "SHA256",
+  "files": {
+    "proofs/mxn/row_direction_reduction/PROOF.md": "cc9ba3b20391268666ebf7e232a07de5c1b725c681e60c11e4c99ee802d9c079",
+    "proofs/mxn/row_direction_reduction/VERIFICATION.md": "baeea777a3fd51f0c76cb15b23ce7993cf3736559e876b0f320fabd5367adb9e",
+    "lean/mxn/row_direction_reduction/GroupedRows.lean": "61f289841b3c9f2e0d3901cc504ac46937a4b5a8898a06dcedc04db972f083a7",
+    "lean/mxn/row_direction_reduction/GroupedRowsOriginal.lean": "35189df853d60d22aa182d6ab6e6d8cfbbeaec13dbe3183d59fcfc1a3de139d8",
+    "lean/mxn/row_direction_reduction/GroupedRowsNoPeriods.lean": "f97e5c8116fa627c998d58c04ca2aba382c780376b477aef398233405e673d62",
+    "lean/2xn/no_period_four/TwoRowNoPeriodFour.lean": "c644e22e4ccf65cb8bd1d9dbca8fef73db7914fd94ff4820c198613dcb4bdb8e",
+    "lean/2xn/no_period_five/TwoRowNoPeriodFive.lean": "d9931e6f322da24ef6636fc428aad057fb2b3e3a8175196baf9d180d7a090538",
+    "lean/mxn/two_column_directions/RankOne.lean": "8a0927431279fa5d01c50cb5a5a846a65d08e4220445611c85f20bd0cf22bdd7",
+    "code/mxn/row_direction_reduction/check_lean.sh": "8533f277992f3c47f18d1a6fdaa4f5bdeef838480227c989ca4fdc07647a763e"
+  }
+}

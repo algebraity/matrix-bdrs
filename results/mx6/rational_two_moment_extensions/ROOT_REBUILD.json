@@ -1,0 +1,17 @@
+{
+  "observed_exit_zero_utc": "2026-11-16T06:24:15.315513+00:00",
+  "command": "bash code/mx6/rational_two_moment_extensions/check_lean.sh",
+  "exit_code": 0,
+  "isolated_fresh_olean_cache": ".work/root-two-moment-isolated/.work/lean",
+  "top_object_completed_utc": "2026-11-16T06:19:22.206307+00:00",
+  "frozen_file_hashes_checked": 29,
+  "local_lean_modules": 26,
+  "manifest_sha256": "7104705e617026d7c57dc4c2fbead13aab2d9fcb1b74de55ab07cbe6a3c11446",
+  "log_sha256": "4e2f3096d627362d0da69c3eb3a438c0bb2481a89ee9888e7cb2e021ff3fac48",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Every literal Finm\u00d7Fin6 with m>=24 has a positive Nat input, rational probability row marginals, uniform column probabilities, fixed rational valid start, exact least6 actual matrix tail/nonconvergence, all m row directions nonproportional and exact largest cross-ratio2^64. Formal ebar family; saved tbar JSON witnesses remain separate."
+}

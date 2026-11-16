@@ -1,0 +1,66 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T05:23:20.069711+00:00",
+  "stopped_utc": "2026-11-16T05:23:20.105941+00:00",
+  "columns": 5,
+  "period": 4,
+  "permutation": [
+    3,
+    0,
+    1,
+    2,
+    4
+  ],
+  "q_center": [
+    "16384",
+    "8192",
+    "1",
+    "1024",
+    "1"
+  ],
+  "q_relative_radius": "1/34359738368",
+  "q_fixed_coordinate": "q4=1",
+  "q_box": [
+    [
+      "34359738367/2097152",
+      "34359738369/2097152"
+    ],
+    [
+      "34359738367/4194304",
+      "34359738369/4194304"
+    ],
+    [
+      "34359738367/34359738368",
+      "34359738369/34359738368"
+    ],
+    [
+      "34359738367/33554432",
+      "34359738369/33554432"
+    ],
+    [
+      "1",
+      "1"
+    ]
+  ],
+  "marginal_formula": "c=(a,a,a,a,1-4a)",
+  "a_box": [
+    "34359738367/206158430208",
+    "11453246123/68719476736"
+  ],
+  "fixed_separator_sha256": "ab24927d3efc4cc33065b02035e5cc231c9dfba4fefe1d85b4d317ce79bd3a98",
+  "degree6_coefficient_count": 210,
+  "box_certificate_sha256": "5dc0aa3f500f1395c26b45503e56d0ff601d03697d72c5fcce1ffe2d5a0e9e65",
+  "author_checker_sha256": "077846aa550e6d1bff9c8d5b49169c470cd82d07500ef89dfbb1e15f252a2cc2",
+  "all_published_interval_endpoints_matched": true,
+  "all_coefficient_lower_bounds_positive": true,
+  "minimum_polynomial_coefficient_lower_bound": "796539577012148315897697758411388552695596255251495849655432636070999841517410734281746038207757065607737043748651008",
+  "cleared_target_numerator_upper_bound": "-768021356379730410915890075693325962138436537850361093942591604076219994152937580260014078808598219018149978123378012055689057416310648893869072188343200201/15589350798196297794146228828135597430465443659776",
+  "target_dot_upper_bound": "-13194506433122012288721557127335198131409276618555068161096858563966180664752712518184542579929983977147197545852096059298712929392481975902824959819188789149102505984/187208282188728128019897658825378147212139343649075116491640377",
+  "checker_sha256": "2a6f6a64c2cf3831f4a2bf3684df32dbfe8b5f058038e5fbb8bac0c49d3502db",
+  "arithmetic": "unbounded Fraction interval endpoints; exact outward algebra",
+  "solver": "none; one prescribed parameter box",
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "interval_precision": "exact rational; no numerical rounding",
+  "scope": "All positive row counts/kernels at every rotating profile in this q/invariant-c box; full Lean pending"
+}

@@ -1,0 +1,9 @@
+{
+  "recorded_utc": "2026-11-16T06:23:28.429187+00:00",
+  "verification": "Four-column and marginal corollaries independently audited; tail robustness handed off for audit; specialized Lean pending",
+  "sha256": {
+    "proofs/4columns/parametric_quartic_tail/PROOF.md": "e68e5c9050f03d4808399504c1d42e281979fcc8100d264dad8933f2f6919d41",
+    "proofs/5columns/parametric_quartic_tail/MARGINALS.md": "e870f1f4b80a7a08c52757eae22f152a8d375681e30b65b42153c6d48f3c8c9a",
+    "proofs/5columns/parametric_quartic_tail/ROBUSTNESS.md": "4cd6af3578e865866393d4e5e12d548884e08af003291ec4ebd42796744237b7"
+  }
+}

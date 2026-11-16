@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T13:45:29.382692+00:00",
+  "stopped_utc": "2026-11-16T13:45:54.430357+00:00",
+  "manifest_sha256": "4d43cbf96ec6095e928cbcc7c9e6f10a3b293dee0b7647c9498216a1062144e0",
+  "all_frozen_hashes_match": true,
+  "files_checked": 36,
+  "base_independent_rebuild": "results/3x3/polynomial_periodic_cuts/ROOT_REBUILD.json",
+  "base_manifest_sha256": "9c352e410f98fc1e3da7c213a04d373c5dcd041a94c5a4e4a2d312a9f13d3f1d",
+  "base_modules_reused": 22,
+  "new_modules_compiled": [
+    "lean/3x3/polynomial_periodic_cuts/FiniteProfiles.lean",
+    "lean/3x3/polynomial_periodic_cuts/PolynomialTransitions.lean",
+    "lean/3x3/polynomial_periodic_cuts/QueryOverlaps.lean",
+    "lean/3x3/polynomial_periodic_cuts/QueryPairBounds.lean",
+    "lean/3x3/polynomial_periodic_cuts/FinitePolynomialQuery.lean",
+    "lean/3x3/polynomial_periodic_cuts/ClearedThree.lean",
+    "lean/3x3/polynomial_periodic_cuts/QueryThree.lean"
+  ],
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-three-query-extension-isolated/.work/lean",
+  "canonical_whole_driver_run": false,
+  "compiler_wrapper": "code/general/lean/check.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/root-three-query-extension.log",
+  "scope": "Independent compilation of all7 new finite cyclic, positive polynomial transition, overlap and literal three-coordinate query modules over byte-verified independently cold rebuilt22-module base. Exact same phase variables, original seed/start and four nonstrict hybrid cuts; canonical gauge/family/class/pairproduct and solver checking separate.",
+  "method": "Unchanged cryptographically checked base sources and byte-identical freshly rebuilt root oleans copied; every additional extension module independently compiled in dependency order.",
+  "ordered_module_exit_records_checked": 29,
+  "all_module_objects_checked": 29,
+  "new_module_exit_records": 7,
+  "top_axioms": {
+    "BDRS.FiniteQuery.profile_seed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.FiniteQuery.finite_profile_polynomial_cuts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.FiniteQuery.polynomial_transition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.FiniteQuery.query_overlap_polynomial_cuts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.FiniteQuery.factored_query_four_cuts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.FiniteQuery.cleared_query_four_cuts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "top_axioms_subset_standard": true,
+  "post_checked_utc": "2026-11-16T13:47:48.043147+00:00"
+}

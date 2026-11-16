@@ -1,0 +1,14 @@
+{
+  "recorded_utc": "2026-11-16T14:40:52.344899+00:00",
+  "status": "FULL ANALYTIC PROOF BEFORE USE; independent review/formal binding pending",
+  "source_hashes": {
+    "proofs/2xn/stieltjes_periodic_search/FINITE_COMPLETENESS.md": "964b21ab66869321a07175464d4aa6c44255f18927a39c636793449a4b88be2a",
+    "proofs/2xn/stieltjes_periodic_search/PROOF.md": "ee921ee552366f2052f1c0203d248b400bf36f368266e415fd27ca207a4a8d86",
+    "code/2xn/stieltjes_periodic_search/search.py": "a1915d4ca64f65caae39904f708995709c463d76f67c0d84c55dce0052cebf88",
+    "proofs/2xn/column_compression/PROOF.md": "a9a93298bf50f11f61856f963b8169500197129e740ef580f0d3cb39a6817057",
+    "proofs/2xn/stieltjes_diagonal_structure/PROOF.md": "82313ec01213ed489012800d8a3de21346d54f072b13ccd5d39269134845e857"
+  },
+  "production_sources_unchanged": true,
+  "solver": null,
+  "scope": "Finite p-word coverage N=p only; no global convergence or solver-result verification."
+}

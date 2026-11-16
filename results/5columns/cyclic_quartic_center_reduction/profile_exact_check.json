@@ -1,0 +1,55 @@
+{
+  "started_utc": "2026-11-16T06:03:39.463541+00:00",
+  "stopped_utc": "2026-11-16T06:03:39.467335+00:00",
+  "columns": 5,
+  "period": 4,
+  "solver": "none; independent625-term integer expansion",
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "arithmetic": "unbounded integer/Fraction",
+  "python": "3.14.8",
+  "checks": [
+    {
+      "q_exponents": [
+        14,
+        13,
+        0,
+        10,
+        0
+      ],
+      "quartic_coefficients": 70,
+      "nonnegative_noncentral_coefficients": 69,
+      "positive_noncentral_coefficients": 57,
+      "zero_noncentral_coefficients": 12,
+      "negative_central_coefficient": "-52593729844905410232104250750577986341050788515748481426407955490098924698394840322006859905203070588339789820480287539200",
+      "uniform_moving_coefficient_sum": "52645166207981733969878974222579889876081289862072367078183232520092877457507860283676913885905828726585533508347904000000",
+      "target_dot": "-19140415787763885942476817699933488653198329026563656113457361934030910688708359879819264/35181821953",
+      "fiber_slope": "0",
+      "integer_denominator_scale": 1024,
+      "cyclic_coefficient_invariance": "PASS"
+    },
+    {
+      "q_exponents": [
+        13,
+        12,
+        0,
+        9,
+        0
+      ],
+      "quartic_coefficients": 70,
+      "nonnegative_noncentral_coefficients": 69,
+      "positive_noncentral_coefficients": 57,
+      "zero_noncentral_coefficients": 12,
+      "negative_central_coefficient": "-5003471706610501086252039915926594825438200924413387457698183892844056723657950948555277660838501371619441553408000",
+      "uniform_moving_coefficient_sum": "5013253666245130788493636142798831687211945954902187861668482677133594016736811285754311758419586722090509578240000",
+      "target_dot": "-924104423674472382768037246712069137774598791642159412068621944663160160816039714816/4433379329",
+      "fiber_slope": "0",
+      "integer_denominator_scale": 512,
+      "cyclic_coefficient_invariance": "PASS"
+    }
+  ],
+  "data_sha256": "03825001e2fc6dfb0d66a97ecbc32ef5606b8f88cbc95709f0614aa0777e5a2b",
+  "checker_sha256": "80be055c37ac55d8da9b9a41407461390d5e9aa05221e3432f2449447fe09e8a",
+  "verification": "Finite quartic/target checks PASS; generic cyclic-AMGM proof and semantic Lean binding separate",
+  "scope": "Alternative certificates at two already excluded profiles; no new positive matrix or universal C4 exclusion"
+}

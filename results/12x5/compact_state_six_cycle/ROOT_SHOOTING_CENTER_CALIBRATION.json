@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T08:43:13.196093+00:00",
+  "stopped_utc": "2026-11-16T08:43:13.199274+00:00",
+  "shooting_packet_sha256": "00013dacbd69627f06f1ab8dabdd221cded2c49c228fd7141ca691a4513fc50e",
+  "dyadic_scale": 18446744073709551616,
+  "inverse_infinity_norm_upper": "83",
+  "exact_inverse_infinity_norm": "1526889133223302109463/18446744073709551616",
+  "center_dyadic_I_minus_CJ_infinity_norm": "25466453808601793584503730765109263372299/3138550867693340381917894711603833208051177722232017256448",
+  "center_dyadic_error_upper": "1/100000000000000",
+  "definition": "Jhat uses dyadic p/w, Ahat=1, current2diff,previous\u2212diff,next\u2212I; C is the dyadic packet inverse. Exact integer arithmetic; actual posterior/A errors and local variation are separate."
+}

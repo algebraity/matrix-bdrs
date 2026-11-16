@@ -1,0 +1,9 @@
+# Agent3 complete analytic family review
+
+Recorded 2026-11-16T12:55:00.300618+00:00. All3 sections of [the proof](../../../proofs/3x3/hybrid_column_dominant_family/PROOF.md), SHA256 `be5790709f913ddd83cc6fb1f1cf948d58bcf55f94a06fdbc732f7613a0fcf47`, and the complete exact checker read: **PASS**. Fresh [integer/Fraction replay](AGENT3_EXACT_CHECK.json) passed the full shifted degree-seven polynomial identity and all15 raw rational marginal examples.
+
+For real L>=4 the kernel is positive with determinant(L-1)^2>0 and attained cross-ratioL^2. The exact column overlap gives a strictly smaller complement than2L^2/(T+2L^2), due the two strictly positive remaining weights. At T>=4L^2(L-2)/(L+1), multiplication by the positive sharp coefficient is therefore strictly below1/3, including the boundary. Taking a minimum in each factor preserves this sufficient bound for EVERY positive probability row marginal.
+
+At the boundary and uniform rows, the row complement and exact denominatorA are correct. Expanding the old combined product minus1/3 gives exactly the displayed degree-seven numerator divided by3DA. Both the direct positive-power comparison and the complete positive-coefficient shift establish positivity for ALL real L>=4; the finite raw examples are checks, not the universal proof. The older uniform cross-ratio test also fails strictly throughout this boundary family. Separation from the older tests is not asserted over the entire wider T region.
+
+The analytic geometric/uniqueness conclusions inherit the reviewed complete hybrid proof. The newly frozen generic Lean criterion currently states Tendsto/positive scaling factors/both marginals, and the infinite real-parameter family and explicit geometric/uniqueness clients remain separate specialized formal obligations. There is no divergence, dimension threshold, literal auxiliary convergence or necessary-condition claim.

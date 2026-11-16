@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-16T08:30:57.324666+00:00",
+  "manifest_sha256": "f5e31e07539cff0911ce66592bb7686540e8c3a20108c32b28f367674b514230",
+  "files": 9,
+  "lean_modules": 7,
+  "all_frozen_hashes_match": true,
+  "scope": "Full generic current-first/projective original-realization semantic audit, no interval existence or literal packet promotion; no duplicate compilation"
+}

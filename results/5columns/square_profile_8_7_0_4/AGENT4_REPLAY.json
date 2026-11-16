@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T07:12:09.012905+00:00",
+  "stopped_utc": "2026-11-16T07:12:09.031689+00:00",
+  "shape": "arbitrary positive m-by-5",
+  "period": 4,
+  "profile": [
+    "256",
+    "128",
+    "1",
+    "16",
+    "1"
+  ],
+  "arithmetic": "Unbounded exact Fraction direct625 expansion",
+  "four_factor_choices": 625,
+  "coefficient_equalities": 70,
+  "positive_monomial_orbit_weights": 9,
+  "positive_weighted_square_weights": 7,
+  "quartic_coefficients": {
+    "positive": 52,
+    "zero": 8,
+    "negative": 10
+  },
+  "target_dot": "-1",
+  "marginal_strip": "1/6<=a<1/4; includes uniform five columns",
+  "exact_marginal_threshold": "1407681347597528885155966496600023131609572758980608/33132512370557308595142303156224745698125646601404895",
+  "stronger_marginal_interval": "a_star<=a<1/4; in particular1/23<=a<1/4",
+  "threshold_comparisons_and_zero_target_exact": true,
+  "fresh_uniform_four_target_negative": true,
+  "uniform_six_fixed_pair_merge": "Analytic bridge audited separately",
+  "optional_half_ones_strictification_target": "-1/2",
+  "all_denominator_product_coefficients_positive": true,
+  "alternate_integer_separator": [
+    7,
+    184767,
+    5,
+    -19,
+    6
+  ],
+  "alternate_integer_separator_target": "-108097/202753",
+  "integer_separator_residual_monomial_coefficients_strictly_positive": 70,
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "source_search": {
+    "started_utc": "2026-11-16T07:05:31.974367+00:00",
+    "stopped_utc": "2026-11-16T07:05:33.518877+00:00",
+    "solver": "Z3 5.4.1",
+    "variables": 53,
+    "assertions": 69
+  },
+  "hashes": {
+    "results/5columns/square_profile_8_7_0_4/witness.json": "658671464fa46d2d6a085ff0ef6c8255953256c302391d26f60b8f146d49feac",
+    "code/5columns/square_profile_8_7_0_4/check.py": "2c9a48fb4b0f4659f9acb027c4ac39f20449c04c757bf8e6896c316e0fa89e26",
+    "code/5columns/square_profile_8_7_0_4/independent_audit.py": "719c6979ef7760b0ebb52d0e883a45aaf59ddd5259be97377c9a07b99a70a248"
+  },
+  "scope": "Exact alternate-profile polynomial exclusion and stated marginal/size corollaries after analytic actual-phase bridge; specialized Lean binding pending. No generic period-four/convergence theorem."
+}

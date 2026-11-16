@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T10:16:43.901567+00:00",
+  "old_sha256": "8f869eb8ffb2a3cbc7a8fc536a8a15ea54b69c0f82a4165ba895d82823d1066c",
+  "new_sha256": "c50466bfbed11450e2a75e8a206a9da8e56b9317935e324ca8f98143fa174502",
+  "expand_evaluate_correct_AST_identical": true,
+  "entire_module_AST_identical_after_removing_one_metadata_field": true,
+  "only_new_field": "base_evaluator_sha256",
+  "solver": null,
+  "scope": "Independent metadata-only source delta audit; no numerical endpoint or claim"
+}

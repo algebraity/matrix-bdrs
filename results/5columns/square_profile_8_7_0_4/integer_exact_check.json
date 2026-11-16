@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T07:13:37.981005+00:00",
+  "stopped_utc": "2026-11-16T07:13:37.986583+00:00",
+  "columns": 5,
+  "period": 4,
+  "arithmetic": "Unbounded exact integer/Fraction polynomial convolution; no solver or numerical imports",
+  "separator": [
+    7,
+    184767,
+    5,
+    -19,
+    6
+  ],
+  "all70_coefficient_identity": true,
+  "positive_monomial_orbits": 20,
+  "minimum_raw_residual_coefficient": 92996,
+  "positive_raw_square_terms": 7,
+  "target_dot": "-108097/202753",
+  "closed_marginal_threshold": "12288/181825",
+  "witness_sha256": "19b35ab3ae89f672b3792cd577e4ab90efa79e7bec74f2153c74ae56e696300d",
+  "checker_sha256": "8d3f9a0447cab91fb976e7b227119ad3a925c5af039efdd43f1604ecae076b1d",
+  "scope": "Separate simpler integer SOS certificate; positive actual-phase bridge analytic and specialized Lean pending"
+}

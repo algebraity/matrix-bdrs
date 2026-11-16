@@ -1,0 +1,135 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T14:33:25.547826+00:00",
+  "stopped_utc": "2026-11-16T14:33:28.905758+00:00",
+  "manifest_sha256": "0af8793cc155253d44165181aac4b4f71d846cff34e78e2473ccdddf3b292fcd",
+  "all_frozen_hashes_match": true,
+  "files_checked": 25,
+  "base_independent_rebuilds": [
+    {
+      "manifest": "results/2xn/bernoulli_momentum/LEAN_SOURCE_MANIFEST.json",
+      "manifest_sha256": "d7a968242f40feb4b0f31c5e1fcda2b0eac74d1afa8686ef3312da3a13ef5806",
+      "root_report": "results/2xn/bernoulli_momentum/ROOT_REBUILD.json",
+      "root_report_sha256": "ff8b1f659b53881e945c157517cfaef1bb050dbafcfd384be88b98093dc08ac5",
+      "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-bernoulli-momentum-cold-isolated",
+      "modules": 14
+    },
+    {
+      "manifest": "results/2xn/scalar_convergence_transfer/LEAN_SOURCE_MANIFEST.json",
+      "manifest_sha256": "f0da04cae02282ee9b0e87cd1b9ef320c92eca4e9415c4987e79d0c0c88a6a98",
+      "root_report": "results/2xn/scalar_convergence_transfer/ROOT_REBUILD.json",
+      "root_report_sha256": "b4e42819fd5c28025fbfe545cace83a5097c8b04da58a2de9b518850ff1d0963",
+      "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-two-row-transfer-cold-isolated",
+      "modules": 6
+    }
+  ],
+  "base_modules_reused": 16,
+  "shared_byte_identical_modules": [
+    "lean/2xn/row_ratio_reduction/RowRatio.lean",
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean"
+  ],
+  "new_modules_compiled": [
+    "lean/2xn/bernoulli_momentum/OriginalBernoulli.lean"
+  ],
+  "base_object_checks": {
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-bernoulli-momentum-cold-isolated/.work/lean/ImplicitEnergy.olean",
+      "sha256": "70ebb673ed1ffc13c49866eff8ebf811d1fff10ba3b4cfc393cdaa3cafb6088f"
+    },
+    "lean/2x2/implicit_energy/ScalarBridge.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-bernoulli-momentum-cold-isolated/.work/lean/ScalarBridge.olean",
+      "sha256": "adce24b3655529a3847048b6e6ec7db63401c91001c28b9d690d5c5bbde0099d"
+    },
+    "lean/2xn/bernoulli_momentum/BernoulliDegenerate.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-bernoulli-momentum-cold-isolated/.work/lean/BernoulliDegenerate.olean",
+      "sha256": "a641f760ea4eb25d14748b34f501766583a7f218d5467d1b8fb918146f2e62ec"
+    },
+    "lean/2xn/bernoulli_momentum/BernoulliLogMomentum.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-bernoulli-momentum-cold-isolated/.work/lean/BernoulliLogMomentum.olean",
+      "sha256": "52edc591cdcdd96f970d3230f3901b559321f83fa1fb04a06b61b2342c23747d"
+    },
+    "lean/2xn/bernoulli_momentum/BernoulliMixture.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-bernoulli-momentum-cold-isolated/.work/lean/BernoulliMixture.olean",
+      "sha256": "a7360feaf823fdc0e8ae3b39ef25f8a8382f43c491eb8f722f0176c77fd841e3"
+    },
+    "lean/2xn/bernoulli_momentum/BernoulliMoments.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-bernoulli-momentum-cold-isolated/.work/lean/BernoulliMoments.olean",
+      "sha256": "5d63fa432eaf0f3bb753e2ce79f7d722027ae2dea3ca43c5c3dc05270b3fa68c"
+    },
+    "lean/2xn/bernoulli_momentum/BernoulliResponse.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-bernoulli-momentum-cold-isolated/.work/lean/BernoulliResponse.olean",
+      "sha256": "80c0262f655aff68cfeb47778e0007fa507740592b4cb5ed58c4e7d5810184b0"
+    },
+    "lean/2xn/no_period_four/TwoRowProperties.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-bernoulli-momentum-cold-isolated/.work/lean/TwoRowProperties.olean",
+      "sha256": "bafb03b3ed9cd7a51d475145b47e70cf6a162e19e1eef16ca1746ec09ac683c6"
+    },
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-bernoulli-momentum-cold-isolated/.work/lean/ColumnEquations.olean",
+      "sha256": "83a38e3a37e22ca86b417495143467aebf38bce70bbd6b867da6edb021df0203"
+    },
+    "lean/2xn/row_ratio_reduction/RowRatio.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-bernoulli-momentum-cold-isolated/.work/lean/RowRatio.olean",
+      "sha256": "169936452e6ff04d714819124cf5300ecf51a89919525956d830bcec993ff252"
+    },
+    "lean/general/dynamics/Cycle.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-bernoulli-momentum-cold-isolated/.work/lean/Cycle.olean",
+      "sha256": "61d873b90cbbec8d3e206db89355d2b291ad1bfb5651e662802c7eb227faef1a"
+    },
+    "lean/general/dynamics/Dynamics.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-bernoulli-momentum-cold-isolated/.work/lean/Dynamics.olean",
+      "sha256": "dab06c5e1f452590b3d5ae900276239e5ede618c8e587c6d78b9baf9e732f0a9"
+    },
+    "lean/general/projective_reduction/ProjectiveReduction.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-bernoulli-momentum-cold-isolated/.work/lean/ProjectiveReduction.olean",
+      "sha256": "cecaa73ee626b1f59674e46e74f443b621b86b86a54766d58badc2ed0b872b15"
+    },
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-bernoulli-momentum-cold-isolated/.work/lean/TwoColumn.olean",
+      "sha256": "4cca85d9a5ee35478344cfbc8bef842dc9290b11254240ad4042e4f1636cb2f1"
+    },
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-two-row-transfer-cold-isolated/.work/lean/TwoRowOriginal.olean",
+      "sha256": "640090f4fce2c90b5ba4c78559fbac0be08ac2b6500bdf71e67819da702d6f4f"
+    },
+    "lean/2xn/scalar_convergence_transfer/TwoRowConvergenceTransfer.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-two-row-transfer-cold-isolated/.work/lean/TwoRowConvergenceTransfer.olean",
+      "sha256": "8123be29b40c13625817c820f8493a2fdb8786804f3ffd2523a6780151861780"
+    }
+  },
+  "all_base_objects_still_byte_identical": true,
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-original-bernoulli-union-isolated/.work/lean",
+  "log": "/hdd/math/matrix-bdrs/.work/root-original-bernoulli-union.log",
+  "reported_axioms": [
+    [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  ],
+  "canonical_whole_driver_run": false,
+  "verification_runner_sha256": "7328628d242b6467dde07b246c55326bf9b94055e70b8e5b3e69c20e8dcea54b",
+  "scope": "Unconditional exact Bernoulli identities for every positive original two-row K/r/c/v, exact SAME seed, normalized masses and actual scalar-image prefix. No scalar convergence premise, energy or global convergence conclusion. One new original-start leaf over independently rebuilt14+6 module union.",
+  "method": "Copy all25 frozen files and16 byte-verified fresh dependency objects (four shared objects identical); independently compile the single new leaf in the frozen canonical order.",
+  "all_target_module_objects_checked": 17,
+  "top_axioms": {
+    "BDRS.TwoRow.Bernoulli.normalized_scalarMap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Bernoulli.original_start_bernoulli_identities": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "post_checked_utc": "2026-11-16T14:41:18.990994+00:00"
+}

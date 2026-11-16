@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T11:49:24.871277+00:00",
+  "stopped_utc": "2026-11-16T11:50:23.969248+00:00",
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-auxiliary-log-elementary-isolated/.work/lean",
+  "all_frozen_hashes_match": true,
+  "files_checked": 17,
+  "manifest_sha256": "96e0765c0a4ed292aa26f7b2537a1cb9a8a4f91432a55c7bda1249fb9b3be480",
+  "entrypoint": "code/general/auxiliary_log_drift/check_elementary_lean.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/root-auxiliary-log-elementary-independent-lean.log",
+  "scope": "Elementary actual original-iteration KL gain/nonnegativity/equality and strict positive multiplier product for nonconstant finite cycles under explicit actual phase equations, including normalized modulo-p and Euler/rational data clients. Only elementary finite identities/inequalities are covered; compactness/local-basin convergence equivalence, quantitative growth rates and general period exclusions are separate."
+}

@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "checked_utc": "2026-11-16T10:51:41.762148+00:00",
+  "proof_sha256": "3c62f864c866ef3aca833eebfe1bc17a1ca8ab19eafe02f6acdcfea2f7a85200",
+  "coefficient_order": [
+    "A0",
+    "B0",
+    "delta",
+    "e"
+  ],
+  "A_bound": [
+    1,
+    0,
+    2,
+    5
+  ],
+  "B_bound": [
+    0,
+    1,
+    2,
+    6
+  ],
+  "current_center_bound": [
+    20,
+    8,
+    56,
+    150
+  ],
+  "target_center_bound": [
+    20,
+    8,
+    57,
+    151
+  ],
+  "shape_example": [
+    12,
+    5
+  ],
+  "variables": 55,
+  "equations": 17,
+  "arithmetic": "Exact integer coefficient substitution; complete inequality proof independently read",
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0
+}

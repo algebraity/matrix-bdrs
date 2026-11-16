@@ -1,0 +1,12 @@
+{
+  "recorded_utc": "2026-11-16T06:19:15.245845+00:00",
+  "status": "Full analytic/source and different-method exact coefficient audit PASS; specialized Lean pending",
+  "sha256": {
+    "proofs/5columns/parametric_quartic_tail/PROOF.md": "f25a1859f124ee8448797f3c50481e979037fd826d4cf0b2ce2a46c5a0696c2d",
+    "results/5columns/parametric_quartic_tail/certificate.json": "f8b5f8ae253fa33190220c336dd7d11f09158b6b7400ae4fb95306e256c9c7d2",
+    "code/5columns/parametric_quartic_tail/check.py": "c170bbabd48c760d72bc4a52e02c87c545870051b62f88e2c7fca3104b3f203d",
+    "code/5columns/parametric_quartic_tail/audit.py": "7c876c726ecd399ba415863d7c07dd5d33de48f6308871355b31051f9dc45d46",
+    "proofs/5columns/cyclic_quartic_center_reduction/PROOF.md": "f5e1ef76c51a92799298ea64b465e5ef2ff8d549fda95ab88d9106e44cee0c57",
+    "proofs/5columns/partial_rotation_separator_model/PROOF.md": "e553c2242fc489f58b62580fc74ca34af6e873a2f23d367e2e44960894a04c93"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "recorded_utc": "2026-11-16T01:09:47.900209+00:00",
+  "algorithm": "SHA256",
+  "files": {
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean": "955493351a6f89eb2a462336a6e566fb86e0416a164a3117021b84a0c3e2d3df",
+    "lean/2x2/implicit_energy/ScalarBridge.lean": "df3c13c90e41e7b8ea1ac691a5fe4e6df20b8719cd31ae93518ff090d0ab410b",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean": "121ab3dbec004fd5d0a01ee8d644cfd2b8154b5f95d2eab15ba893b4beb5fa33",
+    "lean/mx2/implicit_energy_extension/MatrixBridge.lean": "e0ba279acf56a0eddd0a1c152172778c91652b808844f92786c02af42bd18817",
+    "code/mx2/implicit_energy_extension/check_lean.sh": "e87a64a0dc3ed1824d1626e250242807d374adbfabade8e8c83339e1fc460624",
+    "code/general/lean/check.sh": "130172884add6046fbc2183a354c23bca6c0520d85d2d5b73d5e824f501446ff"
+  }
+}

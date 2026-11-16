@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-16T07:33:10.591823+00:00",
+  "manifests": {
+    "results/general/orbit_coordinate_merging/LEAN_FIXED_PAIR_SOURCE_MANIFEST.json": {
+      "sha256": "fb13f33a2764d2ee4daeeeb58810df7619541f4ac975a3af802c45d0b7b7470d",
+      "files": 13,
+      "modules": 11,
+      "all_files_match": true
+    },
+    "results/6columns/parametric_quartic_tail/LEAN_SOURCE_MANIFEST.json": {
+      "sha256": "58f112631e350a61fedebed71ec7c0a352544bf6b5758a9e9c50272f59e100e0",
+      "files": 33,
+      "modules": 25,
+      "all_files_match": true
+    },
+    "results/6columns/square_profile_8_7_0_4/LEAN_SOURCE_MANIFEST.json": {
+      "sha256": "b5a4ae3c70d92005d9d9a3505be705e0c9f06ae45240beb7a5ffaac40dad8f47",
+      "files": 23,
+      "modules": 17,
+      "all_files_match": true
+    }
+  },
+  "scope": "Independent source fingerprint audit; full semantic review recorded separately; no duplicate build"
+}

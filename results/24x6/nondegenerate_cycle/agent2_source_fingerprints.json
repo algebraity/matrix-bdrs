@@ -1,0 +1,13 @@
+{
+  "recorded_utc": "2026-11-16T01:25:40.506433+00:00",
+  "scope": "Agent2 independent exact/directed-interval and analytic-semantic audit; full robustness Lean formalization pending",
+  "files": {
+    "results/24x6/rotating_six_cycle/witness.json": "22d639197b45ac2eb0febae0856dad40719c92b8333b004ef823a1d84011bd12",
+    "code/24x6/nondegenerate_cycle/check.py": "ee5bbc3016fba6ef19022dde7872d568347acf9fa5d461a1a5274e3077f80ce3",
+    "code/24x6/nondegenerate_cycle/check_stable_graph.py": "feb793a3eae93615df579fd29e115c1a646a61f44e131611905a93965f4c5ff8",
+    "results/24x6/nondegenerate_cycle/certificate.json": "f8b0a175e7d2ec62ffef4d9fd2468e0848cddd4617b1f8d0eb82b00043c8fb68",
+    "results/24x6/nondegenerate_cycle/stable_graph_certificate.json": "6ff84084c4e784d0c2551e1a67b65aa9b5977150404add032a86addae669ca0f",
+    "proofs/general/cycle_persistence_transversality/PROOF.md": "baeaf8f462a6734b63b1cd23c36e12c50178591746165027f5bc424c5f767747",
+    "proofs/24x6/open_matrix_failure/PROOF.md": "777ba364b5051f426bf0ce280ea48aa203da8736761adec144d1fb7eae36e338"
+  }
+}

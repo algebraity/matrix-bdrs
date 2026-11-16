@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T12:12:02.517106+00:00",
+  "stopped_utc": "2026-11-16T12:12:02.518116+00:00",
+  "manifest_sha256": "3ade606f015f270ccd85d5e01eba15346d1d6c9b31dc7184c0209568d5963fcf",
+  "lean_modules": 17,
+  "frozen_files_checked": 20,
+  "all_17_elementary_core_files_unchanged": true,
+  "new_files": {
+    "code/general/auxiliary_log_drift/check_cycle_scalars_lean.sh": "a01bc7fa661adb52bf14ca8d76345d58b66491eb47b0fe635b91fa4482517d12",
+    "lean/general/auxiliary_log_drift/OriginalCycleScalars.lean": "5f346b9b8c32c6ea7842b450389f7ccddaa7c5710b8a0f9baed4a248a4407013",
+    "lean/general/projective_cycle_realization/ProjectiveLift.lean": "812a0e9c050810fd3ede9de06eef5c0fb6f1171482d7484762b6918b2cc550b9"
+  },
+  "full_new_scalar_source_and_inherited_projective_lift_read": true,
+  "seed_convention": "x0 previous,x1 current; M=Kdiag(x1), initial auxiliary=x1/x0",
+  "prefix_convention": "after n+1 original updates: product(lambda0,...,lambda_n)*x_(n+2)/x_(n+1)",
+  "scope": "Exact actual auxiliary prefix, automatically periodic phase gauges, p-step multiplier and powers; strict growth conditional on product>1. No quantitative point multiplier/nonlinear bad-trajectory drift binding.",
+  "compiler_run_by_agent4": false
+}

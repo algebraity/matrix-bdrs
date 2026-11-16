@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "checked_utc": "2026-11-16T11:30:22.952098+00:00",
+  "manifest_sha256": "365554b9ddfe991715feb9f46b7b98198f3ec73010abd622f4a3cf33f1d353fe",
+  "unchanged_generic_sources": 22,
+  "shape_specific_base_sources": 9,
+  "base_logic_comparisons": [
+    {
+      "source": "lean/11x5/compact_state_six_cycle/CompactElevenFiveIntegerChecks.lean",
+      "sha256": "e6adeff08f892236b892776a7e001bb00d2fae54e65aed61b181bbb14f4d8727",
+      "exact_after_namespace_top_doc_and_cap128_to64": true
+    },
+    {
+      "source": "lean/11x5/compact_state_six_cycle/CompactElevenFiveProbabilities.lean",
+      "sha256": "37f561f11314652d47986b5e05433c8767c42593bcc50ca377e5a08d1ff36138",
+      "exact_after_namespace_top_doc_and_cap128_to64": true
+    },
+    {
+      "source": "lean/11x5/compact_state_six_cycle/CompactElevenFiveRounding.lean",
+      "sha256": "c9ba4d10cc2020a3bc537ab226313f63780657b90199394f3d45a981af91291c",
+      "exact_after_namespace_top_doc_and_cap128_to64": true
+    },
+    {
+      "source": "lean/11x5/compact_state_six_cycle/CompactElevenFiveCenterBounds.lean",
+      "sha256": "160079788376593292d81d053fe15e3f4c83b081af9bc4543452d1291b225b3e",
+      "exact_after_namespace_top_doc_and_cap128_to64": true
+    },
+    {
+      "source": "lean/11x5/compact_state_six_cycle/CompactElevenFiveSelectorCheck.lean",
+      "sha256": "1e54e62c41db2ce692138a3667898a8537f8d0ecd964d7741e128b242ac979c0",
+      "exact_after_namespace_top_doc_and_cap128_to64": true
+    },
+    {
+      "source": "lean/11x5/compact_state_six_cycle/CompactElevenFivePhysical.lean",
+      "sha256": "d60f3f3e137f1f23762b940ac9a8e6f7583922f16566c123970f886f433857d4",
+      "exact_after_namespace_top_doc_and_cap128_to64": true
+    },
+    {
+      "source": "lean/11x5/compact_state_six_cycle/CompactElevenFiveRoot.lean",
+      "sha256": "a74c5003b5ac47f80952ec042a7828b4488038a15a5176a69713108824b9c7ce",
+      "exact_after_namespace_top_doc_and_cap128_to64": true
+    },
+    {
+      "source": "lean/11x5/compact_state_six_cycle/CompactElevenFiveCounterexample.lean",
+      "sha256": "74b687f81809d73b587147e9ef460cc85efe5feda09ba81c658871aa10456da1",
+      "exact_after_namespace_top_doc_and_cap128_to64": true
+    }
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Unconditional positive original11x5 uniform-column probability-marginal counterexample, six distinct actual matrix phases, least tail period6 and nonconvergence; rank/row distinctions/root identity/stability excluded from this base top"
+}

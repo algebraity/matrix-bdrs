@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T08:02:50.298164+00:00",
+  "stopped_utc": "2026-11-16T08:03:08.600130+00:00",
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-gradient-rank-isolated/.work/lean",
+  "all_frozen_hashes_match": true,
+  "files_checked": 7,
+  "manifest_sha256": "bf291ec0d41ff61dd5480e05f83c008d2a96a727de47854399bb6644df2ea649",
+  "entrypoint": "code/6columns/rotating_gradient_rank/check_rank_lean.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/gradient_rank-independent-lean.log",
+  "scope": "Exact rotating-gradient factorization and rankC(1/q)<=rankK<=number of rows for arbitrary positive inputs/kernel/marginals; no covariance or recurrence assumption; rank>=3/density/rank3 refinements not formal here"
+}

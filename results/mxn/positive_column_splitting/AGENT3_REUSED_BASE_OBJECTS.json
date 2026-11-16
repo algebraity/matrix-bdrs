@@ -1,0 +1,367 @@
+{
+  "recorded_utc": "2026-11-16 10:01:19 UTC",
+  "method": "Each inherited object copied byte-identically from the complete verified fresh five- or nine-row extension closure; every inherited source hash equals the new pinned source and all transitive closure files are pinned unchanged.",
+  "modules_reused": 60,
+  "objects": [
+    {
+      "source": "lean/general/dynamics/Cycle.lean",
+      "source_sha256": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "61d873b90cbbec8d3e206db89355d2b291ad1bfb5651e662802c7eb227faef1a"
+    },
+    {
+      "source": "lean/general/dynamics/Dynamics.lean",
+      "source_sha256": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "dab06c5e1f452590b3d5ae900276239e5ede618c8e587c6d78b9baf9e732f0a9"
+    },
+    {
+      "source": "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "source_sha256": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "cecaa73ee626b1f59674e46e74f443b621b86b86a54766d58badc2ed0b872b15"
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/RowRatio.lean",
+      "source_sha256": "344fe151fa37a2011ca77ae1a87bf6752d767006929fca8f16d0a2257f20968a",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "169936452e6ff04d714819124cf5300ecf51a89919525956d830bcec993ff252"
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+      "source_sha256": "b40d6dd469ee6258e08fdb4827d63a14be9f72242f601a2c03eadf2fe3042e0c",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "83a38e3a37e22ca86b417495143467aebf38bce70bbd6b867da6edb021df0203"
+    },
+    {
+      "source": "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+      "source_sha256": "955493351a6f89eb2a462336a6e566fb86e0416a164a3117021b84a0c3e2d3df",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "70ebb673ed1ffc13c49866eff8ebf811d1fff10ba3b4cfc393cdaa3cafb6088f"
+    },
+    {
+      "source": "lean/2x2/implicit_energy/ScalarBridge.lean",
+      "source_sha256": "df3c13c90e41e7b8ea1ac691a5fe4e6df20b8719cd31ae93518ff090d0ab410b",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "adce24b3655529a3847048b6e6ec7db63401c91001c28b9d690d5c5bbde0099d"
+    },
+    {
+      "source": "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+      "source_sha256": "121ab3dbec004fd5d0a01ee8d644cfd2b8154b5f95d2eab15ba893b4beb5fa33",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "4cca85d9a5ee35478344cfbc8bef842dc9290b11254240ad4042e4f1636cb2f1"
+    },
+    {
+      "source": "lean/2xn/no_period_four/TwoRowProperties.lean",
+      "source_sha256": "295169b1b4828aee094285ab4913c599252a673b06268e3350f21276beede445",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "bafb03b3ed9cd7a51d475145b47e70cf6a162e19e1eef16ca1746ec09ac683c6"
+    },
+    {
+      "source": "lean/2xn/no_period_four/TwoRowDiagonal.lean",
+      "source_sha256": "aaae90fca81c6609b45ba2cae86813d83d46e9125c52ab98dde87251867f0f79",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "933a83cf12144d02152817c62c5d3b3d5772751933dd71b8c03c6fa8d8bde4d3"
+    },
+    {
+      "source": "lean/2xn/no_period_four/FourCycleOrder.lean",
+      "source_sha256": "79604158d9380bc826721c844a6109d76f3f543a49bfe9ed3913790f538ac047",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "f1e4ed4ef8e161dd88a74d3ccb264c5971074b7da1e613ddd030444d8ed796b4"
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean",
+      "source_sha256": "71ab7e2a9daeef0466a8027c2c6ef3ce28c89334a63e2b0f9ca7ba88bcc61b91",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "640090f4fce2c90b5ba4c78559fbac0be08ac2b6500bdf71e67819da702d6f4f"
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/TwoRowCycles.lean",
+      "source_sha256": "5fef688579654f6ce669afc4cea67c7ddb046116b9ca8f14e8a367f1b536e716",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "1fe9a5da802c5f6bba9f5c7fa5e21a040c8bb76355ef0bdbeebe264e9e070186"
+    },
+    {
+      "source": "lean/2xn/no_period_four/TwoRowNoPeriodFour.lean",
+      "source_sha256": "c644e22e4ccf65cb8bd1d9dbca8fef73db7914fd94ff4820c198613dcb4bdb8e",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "fc55396f7c3b7a16425f24c4d40c629c1b22b6286ac5d44af78b83eb7fa4c8af"
+    },
+    {
+      "source": "lean/2xn/no_period_five/TwoRowReciprocal.lean",
+      "source_sha256": "e9f7d76282aa4e3113eb159d069247eabd18a7cdc65c7e926b8b569bec895e0c",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "a93be1b12326509e59b81cf81596124ffa8b1a034870ff8bbad76adbc27b8e61"
+    },
+    {
+      "source": "lean/2xn/no_period_five/FiveCycleOrder.lean",
+      "source_sha256": "c70c2209b9a387928817ca5c92be0d15442496632e713a1d7cb045903d24d685",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "05a0ef25ea322495f14bf9d5c0e87dd3577bfca0cc3b2193730f552e138fcfad"
+    },
+    {
+      "source": "lean/2xn/no_period_five/TwoRowFiveOrder.lean",
+      "source_sha256": "4351ced53c44927757a6095a3f80708d3be7af80160c460ec16c26539644794c",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "8e4924c33cbe9e96c5ff1d9fe1a63ea428ce824a298c2e8424a747fb08f2e999"
+    },
+    {
+      "source": "lean/2xn/no_period_five/TwoRowNoPeriodFive.lean",
+      "source_sha256": "d9931e6f322da24ef6636fc428aad057fb2b3e3a8175196baf9d180d7a090538",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "58d39f319732656f7bbcf2641cbae84e2d64f48d90994e15ec733e5f173869ef"
+    },
+    {
+      "source": "lean/mxn/row_direction_reduction/GroupedRows.lean",
+      "source_sha256": "61f289841b3c9f2e0d3901cc504ac46937a4b5a8898a06dcedc04db972f083a7",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "530d1f1b1c27a3d0f41b777d60d360841d2a132c57731be4ef62e9c82cb2e7bf"
+    },
+    {
+      "source": "lean/mxn/row_direction_reduction/GroupedRowsOriginal.lean",
+      "source_sha256": "35189df853d60d22aa182d6ab6e6d8cfbbeaec13dbe3183d59fcfc1a3de139d8",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "25937667b81982e14e382deeea0feb014705491f53e21d0bfbd27b4718a36786"
+    },
+    {
+      "source": "lean/general/positive_row_splitting/PositiveRowSplit.lean",
+      "source_sha256": "e1b964964ddbcf0211e841143a4c559c2dba20b2cd9c8472ce9b9d2603cbeb19",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "5e86a95a09bcc2b37e8ea2259f08deb7a1a06bc90846ec6f21907c1719e383d5"
+    },
+    {
+      "source": "lean/mx6/rational_seed_parameter_certificate/QuotientBounds.lean",
+      "source_sha256": "003c6db4387c8ef1336b1cb892ff2fe9b787bf3d4e7f8427ccd1466678e38eb5",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "13ad5b5e5cd48ac431bacd709b343dff8dc61d1a786359929ec1192e2a09c6a5"
+    },
+    {
+      "source": "lean/mx6/rational_seed_parameter_certificate/AffinePosterior.lean",
+      "source_sha256": "0ff58fb97032a29e95adafb3f19dcf66b0d8c25c6cf12918c593fe585dc18e77",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "263f51626ea33b7d6c5900f262cf9f8c4e09ffb36ce62ca1af9571655f68c74a"
+    },
+    {
+      "source": "lean/general/periodic_state_multiple_shooting/ShootingModel.lean",
+      "source_sha256": "3eab2b5e59421b3d47375e9d997ff73a5e8fc110415d23d5206753ff96d6c02d",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "e687151abe3e8f5e4411d509ac1e7cf4ef0ff03c6c58d9b783f2979184e9f006"
+    },
+    {
+      "source": "lean/general/periodic_state_multiple_shooting/ShootingScalarBounds.lean",
+      "source_sha256": "50af7aeb052bf8619e0d0ee5a6c49b9f06cd7d4d8569021631bd481aaef0877f",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "a211184448600c919caf8e39aae5d90aacb99b630fe24484c0910566e502daa0"
+    },
+    {
+      "source": "lean/general/periodic_state_multiple_shooting/ShootingVariation.lean",
+      "source_sha256": "9cf2a1b10255098c9a3a151e49740e10378d9585940ec653c1938209e2930399",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "1c0a616a75dc19ced168b29b5764a963567890a8a509075a2855395feb2d95e9"
+    },
+    {
+      "source": "lean/mx6/rational_seed_parameter_certificate/ModelBounds.lean",
+      "source_sha256": "cdceefe54af37c320eb1c91a8b9221087febaa2fed4cb526dcd15690958aa554",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "37d7845cef4955632017c5502dcb44bc72866853cf55d4d05c981913fd720c99"
+    },
+    {
+      "source": "lean/mx6/rational_seed_parameter_certificate/ModelDerivative.lean",
+      "source_sha256": "af2b3a1ec63d08e5967b2488946029ea741b3a72156d9e356b917409f31b3570",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "a3b7debdb600f2908f1ef5cc9d64111e1a1c57e8cbce33cc783fa7a64ca43791"
+    },
+    {
+      "source": "lean/general/periodic_state_multiple_shooting/ShootingDerivative.lean",
+      "source_sha256": "28452779ad39b7083b9ef0193152001da07ac384c258f75d94bc354799f69f42",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "038955471ee6d9e0d0cc587b9688ace2638494a2f5c10c7fde5a436afb5ed7c9"
+    },
+    {
+      "source": "lean/mx6/rational_seed_parameter_certificate/ClosedBallRoot.lean",
+      "source_sha256": "bdfbcb85904f0174517bd06aada8615a352d94b74fd39175ff53b84a084c4fc0",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "fd151ad754cf77ea19991dbb047fb111ee371ddbb3f3caf4e959b1a848a5ae9b"
+    },
+    {
+      "source": "lean/general/finite_newton/FiniteNewtonBounds.lean",
+      "source_sha256": "66dbaf2df7bac8d5b08a75e4ae411c50bea04d0f1ac96d38d17da7124d724e78",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "4a59500d25a11a5257f697f45895343b27a0c2a4eb879d55f7840c40f5d722c3"
+    },
+    {
+      "source": "lean/general/finite_newton/FiniteNewtonRoot.lean",
+      "source_sha256": "a19491c6a1ceaa2ced4d4038e8ab822f9438647c34e2961aeb4bc2dbbddcab52",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "3d705040cf06e1584f2095e2abe1452390faf9ed7c5a4da3d860072d7620db0c"
+    },
+    {
+      "source": "lean/general/periodic_state_multiple_shooting/ShootingRoot.lean",
+      "source_sha256": "4b245546b4e8c72380a2dddcbc81f931beece73744d75aa2989f4427db0b25a7",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "7075910d32d0fb6d7612ea489cfa742c7e161874a4f7033f7c00ee0b89bc19e8"
+    },
+    {
+      "source": "lean/12x5/compact_state_six_cycle/CompactFiveData.lean",
+      "source_sha256": "7bbbc73b16eaab756810770984050a0a7f269b4c721c66de9747cc10cd52fc04",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "9dd920b95e74b8ef1978b02cb61896f201e512cccf1730acfbf9060da2bbd89d"
+    },
+    {
+      "source": "lean/12x5/compact_state_six_cycle/CompactFiveIntegerChecks.lean",
+      "source_sha256": "95be4ee1eb0e663ffe9a18a67f114287c0369a8c16d8c020b0c3ba37ddc3dae1",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "8dd0fcd8b5a57cf765b3ed0f439af2211d25bf4d00270c00b4aac84baf8cf724"
+    },
+    {
+      "source": "lean/12x5/compact_state_six_cycle/CompactFiveProbabilities.lean",
+      "source_sha256": "defaa2bb0637de76a04cec779d603fc2462619e6558a4f4bb69e872524fbff06",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "d6f12b052d6167196162f905975cecf0f5b38f23760a56cd3119062d5766acfe"
+    },
+    {
+      "source": "lean/general/periodic_state_multiple_shooting/PosteriorIntervalBounds.lean",
+      "source_sha256": "b1d83608bf59977d98a7542cdadd23ced32d628b227bb3ad687d3ec31d5703f2",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "6390c002800bb6c8a9c9201666344bd1f040ab8bb19f91ef1b57eb8f9f604f7d"
+    },
+    {
+      "source": "lean/12x5/compact_state_six_cycle/CompactFiveRounding.lean",
+      "source_sha256": "47401ea9a913a9457e1eddc477fe3effe6c65c6b0e00697ead9b403a366f8fc1",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "5b964c0ea60aa31776d39da6fc1ea2cd97c8f8c7d7c159ed984d254f5657ba53"
+    },
+    {
+      "source": "lean/general/periodic_state_multiple_shooting/ShootingIntegerCenter.lean",
+      "source_sha256": "e71ad19d95352d8708cc73d898e2b396e0a77e1d338a6cb5d5c5e90cb0c607cf",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "28c7218030b8d00e16ae2053fcf024e5555901d6b830a4c1a252fc27a7578ecf"
+    },
+    {
+      "source": "lean/12x5/compact_state_six_cycle/CompactFiveSelectorCheck.lean",
+      "source_sha256": "cbf75d225181be1b51b5e45888a1e92f220f966ab6634aa8c15fb77615a3e173",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "f6acddc1d7c32520fc46dbaa253de3ae5e00a263fe9e2bc7ccf06d0f0efe8102"
+    },
+    {
+      "source": "lean/general/periodic_state_multiple_shooting/ShootingCenterApprox.lean",
+      "source_sha256": "c79ff9157a6259caa6c2f771e8a57528b89e55860a88d2a2ea80d4e20d5c42dc",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "0e0e716037357f809a6fd44217a3eb75ec23be031394c87c42013c2b6a24af74"
+    },
+    {
+      "source": "lean/12x5/compact_state_six_cycle/CompactFiveCenterBounds.lean",
+      "source_sha256": "67bb89ab3ec5775aa0adf82ad28595dea0a70cee134cee9aa7854071730ecc20",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "18aaab13807590a4c387a7c4eac33e7c5d608bf7077077740e1dcd565a9a6b95"
+    },
+    {
+      "source": "lean/12x5/compact_state_six_cycle/CompactFiveRoot.lean",
+      "source_sha256": "37b5f5cf9d0c8e4e912b6e6f4b0577370b807eb7fe72e4acd4a875484d370848",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "a8250f5a8e972b50d1ac6030bef1d799b518f240ec3917955c5ca3df6c8feab3"
+    },
+    {
+      "source": "lean/general/projective_cycle_realization/ProjectiveLift.lean",
+      "source_sha256": "812a0e9c050810fd3ede9de06eef5c0fb6f1171482d7484762b6918b2cc550b9",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "527dc5a79c3811f1b5baa904f800dd4ac804616db86abe37271115421cd91824"
+    },
+    {
+      "source": "lean/general/projective_cycle_realization/PositiveStateOrbit.lean",
+      "source_sha256": "4a816fdf34196712401125b426e6facbf161c1bc2ea2b4fbc236a530766f4cd3",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "d51c262fe398c79e90556e6ef0da19eff60cb81b384b435f1b12579300d4e44d"
+    },
+    {
+      "source": "lean/12x5/compact_state_six_cycle/CompactFivePhysical.lean",
+      "source_sha256": "12ea6ef0d8a8b8ad8eceaaa6a8c62bac6cfcffd0608c27d21e82a0663f7c7143",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "da7ee8b349339e2071b9627c789455a420877c295d6f2c0f88c67f5c1509c7a5"
+    },
+    {
+      "source": "lean/general/projective_cycle_realization/ProjectivePeriod.lean",
+      "source_sha256": "c4bb5e597cd2a0d346034938c04b7c0c67b3e8a1c02cdab39acd14d8a6105340",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "2f099b718c15855c35365ab1036489b3732326820c7c94eb2be397a73ab869eb"
+    },
+    {
+      "source": "lean/general/projective_cycle_realization/PositiveStateRealization.lean",
+      "source_sha256": "d4e59996e802739c73f799567d522f8d39f2feff7421818ccd907ddd61301031",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "c026e54794020edd1a3b91043a82cfc848df84f323c905fc36e2fec1bf00c558"
+    },
+    {
+      "source": "lean/12x5/compact_state_six_cycle/CompactFiveCounterexample.lean",
+      "source_sha256": "6ee5c7bcb955d348518c00396385a2424a065d6639fd31c470994afbb932db5c",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "499c69eaa980e315b9f653892f3689f5d4ca84cc7d87ef72af17f1e35eeccd09"
+    },
+    {
+      "source": "lean/12x5/compact_state_six_cycle/CompactFiveRowLifts.lean",
+      "source_sha256": "5ea7c595a92134236ee5fa614e3fb140198d52c32a137f22f7dfd4192fc2a3ba",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-five-extensions-isolated",
+      "object_sha256": "45ca503dc8241f99185be08bff8f4548f960cad307a9d995df3f4dbee986abee"
+    },
+    {
+      "source": "lean/9x6/compact_state_six_cycle/CompactNineData.lean",
+      "source_sha256": "f15aac75de3b2c957fd388ec1d4310c8dfa1a6dd019a188587e1e09d4f8988dd",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-nine-extensions-isolated",
+      "object_sha256": "eb730358f50bc4a94619e8a743ce945b92b5f14c241a233bcd116e1958a1b00f"
+    },
+    {
+      "source": "lean/9x6/compact_state_six_cycle/CompactNineIntegerChecks.lean",
+      "source_sha256": "033de31b8815a6eea54a10e73dae151a925ec2745e3bad5414c63a73bec99a60",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-nine-extensions-isolated",
+      "object_sha256": "07cb7c3ea573fbb7d6fbb934a5e23acb8f5b07adc2ab2ffc5288fa5900a577df"
+    },
+    {
+      "source": "lean/9x6/compact_state_six_cycle/CompactNineProbabilities.lean",
+      "source_sha256": "48e520b0e258801e08a10e2ac64afa529b358b146f8676c351dfaf82a5463a38",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-nine-extensions-isolated",
+      "object_sha256": "ead46be51e0975c1ddcc1e7f9b8e88e5b87f893f49d448227da79032226c4a62"
+    },
+    {
+      "source": "lean/9x6/compact_state_six_cycle/CompactNineRounding.lean",
+      "source_sha256": "fc037db07e747f055993bfddb34342fce1068fcc619641e81667709e0b9b9b84",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-nine-extensions-isolated",
+      "object_sha256": "c2e00c25442fdd2cb16ec23eac91efb7d50e761c06fd3f73b5ab62ff7e0d714c"
+    },
+    {
+      "source": "lean/9x6/compact_state_six_cycle/CompactNineSelectorCheck.lean",
+      "source_sha256": "0e43abf07747d1ab20adcd5d332828a35c8af47ec5acc2c5d49638d30de9ed05",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-nine-extensions-isolated",
+      "object_sha256": "f7991222711e1aec654dfef8a1b6fd814a5b7293ad156f271c8a8144ce2ba651"
+    },
+    {
+      "source": "lean/9x6/compact_state_six_cycle/CompactNineCenterBounds.lean",
+      "source_sha256": "2478f6205545fee8fff8295bad4e79b1bad9d33b89903499ecbf530e38800002",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-nine-extensions-isolated",
+      "object_sha256": "f64795fe2b97e813b1765cf733468ca709d07204dfeaccf17dd79fa07598dd92"
+    },
+    {
+      "source": "lean/9x6/compact_state_six_cycle/CompactNineRoot.lean",
+      "source_sha256": "4844cc440c6204be9e740009a390e541ffc5c307023b153d84ba42e2f317b60c",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-nine-extensions-isolated",
+      "object_sha256": "f956992c618cef8d6a9f894759e79a90b4ba3d8dadf4b1e375529dcaff9f4502"
+    },
+    {
+      "source": "lean/9x6/compact_state_six_cycle/CompactNinePhysical.lean",
+      "source_sha256": "4c90ffc8ac144227a2ef1ac0a9b91677b41dc42c7033e6d8fa988ed54df4df39",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-nine-extensions-isolated",
+      "object_sha256": "bad8254687dd47f2e61960a1b9f926691b5dc2ffb4725d087f7284d9a0495a4f"
+    },
+    {
+      "source": "lean/9x6/compact_state_six_cycle/CompactNineCounterexample.lean",
+      "source_sha256": "70c798cec289d30a28bb55fe9da9811b1c669eb0df10a3e8c396b97110914786",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-nine-extensions-isolated",
+      "object_sha256": "7063963ce9cf427b898867a1a4688ea85c56bd7095ea58a262855ab0c4f85bba"
+    },
+    {
+      "source": "lean/9x6/compact_state_six_cycle/CompactNineRowLifts.lean",
+      "source_sha256": "b5fcc8c595836af7febf21ee423ee477472b0e93e19d2526f1013770c98ac917",
+      "from_cache": "/hdd/math/matrix-bdrs/.work/agent3-nine-extensions-isolated",
+      "object_sha256": "2bd4ae1be5eef9d06a015ee0b99c3853be0abfb86fab29cce9888a04b8c68d52"
+    }
+  ]
+}

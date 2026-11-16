@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T13:33:38.707460+00:00",
+  "stopped_utc": "2026-11-16T13:35:03.169281+00:00",
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-three-periodic-cuts-cold-isolated/.work/lean",
+  "all_frozen_hashes_match": true,
+  "files_checked": 26,
+  "manifest_sha256": "9c352e410f98fc1e3da7c213a04d373c5dcd041a94c5a4e4a2d312a9f13d3f1d",
+  "entrypoint": "code/3x3/polynomial_periodic_cuts/check_lean.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/root-three-periodic-cuts-cold.log",
+  "scope": "Independent whole22-module empty-cache rebuild of arbitrary-positive nonconstant projectively periodic-profile hybrid exclusion and all four nonstrict polynomial cuts; same actual original input/start. Canonical finite indexing, exact maxima and query-emitter binding remain separate; no solver verdict.",
+  "module_exit_records_checked": 22,
+  "all_module_exits_zero": true,
+  "dependency_order_checked": true,
+  "all_22_module_objects_nonempty": true,
+  "top_axioms": {
+    "BDRS.HybridProfiles.positive_recurrence_matrix_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.HybridProfiles.periodic_profile_rate_ge_third": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.HybridProfiles.min_sharp_product_ge_third_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.HybridProfiles.periodic_profile_polynomial_cuts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "top_axioms_subset_standard": true,
+  "root_post_check_utc": "2026-11-16T13:35:31.674197+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T14:23:17.037308+00:00",
+  "stopped_utc": "2026-11-16T14:23:17.063833+00:00",
+  "checker_sha256": "9fb6b50b8ebc10d2f23481d01168db9acc6c02c1b8e4e8358bbf4eb51d5353ad",
+  "proof_sha256": "0e9f09a93485589da2faaf6bd5485b0ddd2f2ce4741dc6b81d1728564096d1e9",
+  "cases": 75,
+  "row_components": 150,
+  "arithmetic": "Exact unbounded Fractions",
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "scope": "Finite rational calibration; universal log/Hilbert comparison uses complete proof, no convergence assertion."
+}

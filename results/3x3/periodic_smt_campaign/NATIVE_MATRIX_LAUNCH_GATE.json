@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "opened_utc": "2026-11-16T14:30:36.909502+00:00",
+  "source_hashes": {
+    "/hdd/math/matrix-bdrs/code/general/solver_backend_compare.py": "1bfe174113fa389f4822197ed22f1a667110f0d450a87d59f4e795c229077d0d",
+    "/hdd/math/matrix-bdrs/.work/backend-queries-20261116-1416/matrix-p6-uniform-factored.smt2": "849cda0e830a5d0df841854d79187c8469d22cbf4dae9e2b0172aebd703661ca"
+  },
+  "receipts": [
+    "ROOT_NATIVE_INPUT_CHECK.json",
+    "AGENT4_NATIVE_MATRIX_PRELAUNCH.json"
+  ],
+  "scope": "Exact polynomial input/backend source gate only; no certified SAT or UNSAT result."
+}

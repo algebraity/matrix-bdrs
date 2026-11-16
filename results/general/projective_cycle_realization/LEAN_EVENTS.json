@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16 08:27:25 UTC",
+  "first_module_attempt_utc": "2026-11-16 08:18:24 UTC",
+  "canonical_started_utc": "2026-11-16 08:26:30 UTC",
+  "canonical_stopped_utc": "2026-11-16 08:27:25 UTC",
+  "final_object_utc": "2026-11-16 08:26:54.698523 UTC",
+  "entrypoint": "bash code/general/projective_cycle_realization/check_lean.sh",
+  "local_lean_modules": 7,
+  "frozen_files": 9,
+  "manifest_sha256": "f5e31e07539cff0911ce66592bb7686540e8c3a20108c32b28f367674b514230",
+  "workers": 1,
+  "solver": null,
+  "variables": null,
+  "assertions": null,
+  "precision": "Exact symbolic real algebra and topology; no interval arithmetic",
+  "parameters": "Arbitrary nonempty finite row/column types and positive kernel, marginals, previous/current normalized vectors; arbitrary positive period; distinct-phase top requires p>=2",
+  "status_limit": "Generic conditional theorem; no concrete periodic-state interval root existence or packet literal binding is included",
+  "log": ".work/lean/ProjectiveCycleCanonical.log",
+  "module_object_times_utc": {
+    "Cycle": "2026-11-16 08:26:34.323458 UTC",
+    "Dynamics": "2026-11-16 08:26:37.582469 UTC",
+    "ProjectiveReduction": "2026-11-16 08:26:42.742485 UTC",
+    "ProjectiveLift": "2026-11-16 08:26:45.771495 UTC",
+    "ProjectivePeriod": "2026-11-16 08:26:48.596503 UTC",
+    "PositiveStateOrbit": "2026-11-16 08:26:51.585513 UTC",
+    "PositiveStateRealization": "2026-11-16 08:26:54.698523 UTC"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T14:00:48.981327+00:00",
+  "manifest_sha256": "f0da04cae02282ee9b0e87cd1b9ef320c92eca4e9415c4987e79d0c0c88a6a98",
+  "files_checked": 9,
+  "new_sources": [
+    "lean/2xn/scalar_convergence_transfer/TwoRowConvergenceTransfer.lean"
+  ],
+  "scope": "Full conditional analytic proof and new Lean source audit. Explicit unresolved scalar convergence premise remains; no unconditional two-row theorem."
+}

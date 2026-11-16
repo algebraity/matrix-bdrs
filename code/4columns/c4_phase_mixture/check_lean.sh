@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+set -euo pipefail
+project_root="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../../.." && pwd)"
+cd "$project_root"
+sources=(
+  lean/general/dynamics/Cycle.lean
+  lean/5columns/partial_rotation_polynomial_separator/PartialRotation5.lean
+  lean/5columns/cyclic_quartic_center_reduction/OrbitResponse5.lean
+  lean/general/dynamics/Dynamics.lean
+  lean/general/projective_reduction/ProjectiveReduction.lean
+  lean/general/no_period_two/NoPeriodTwo.lean
+  lean/general/no_period_three/NoPeriodThree.lean
+  lean/general/multiplicative_cycle_constraints/MultiplicativeCycle.lean
+  lean/general/gradient_order/GradientOrder.lean
+  lean/5columns/cyclic_quartic_center_reduction/C4RowMixture.lean
+  lean/general/c4_phase_mixture/PermutationMixture4.lean
+  lean/4columns/c4_phase_mixture/FourResponseBridge.lean
+)
+for source in "${sources[@]}"; do
+  module="${source##*/}"
+  module="${module%.lean}"
+  bash code/general/lean/check.sh -R "${source%/*}" \
+    -o ".work/lean/$module.olean" "$source"
+done

@@ -1,0 +1,24 @@
+{
+  "recorded_utc": "2026-11-16T12:46:24.788102+00:00",
+  "status": "All four optional concrete leaves compiled with standard axioms; independent closure replays pending",
+  "extensions": {
+    "STRUCTURE": {
+      "manifest_sha256": "641d5d32c716a7adb199dd313cc41b0334f8b1d796d16db280f960b027cf37c6",
+      "modules": 33,
+      "files": 41,
+      "final_object_utc": "2026-11-16T12:45:28.469215+00:00"
+    },
+    "LIFTS": {
+      "manifest_sha256": "aea77ef1404f90378a2da1e9c17c235141c883ba2f72117086c64d5e3ecf17fb",
+      "modules": 50,
+      "files": 58,
+      "final_object_utc": "2026-11-16T12:45:31.174233+00:00"
+    },
+    "AMBIENT_LIFTS": {
+      "manifest_sha256": "9aba08375c4362137393942284adc53c6af45a283bce90873f285e9bcb5c0b66",
+      "modules": 53,
+      "files": 63,
+      "final_object_utc": "2026-11-16T12:45:33.814250+00:00"
+    }
+  }
+}

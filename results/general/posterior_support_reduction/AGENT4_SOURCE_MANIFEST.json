@@ -1,0 +1,13 @@
+{
+  "recorded_utc": "2026-11-16T05:53:00.701091+00:00",
+  "proof": "proofs/general/posterior_support_reduction/PROOF.md",
+  "proof_sha256": "d629301ffa1fabdb556f4dee5834d728b1a124ba6c640545a24bfa6950ec0e11",
+  "reviewer": "Agent4",
+  "status": "Full analytic audit PASS; specialized Lean pending",
+  "solver": "none",
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "precision": "exact finite real algebra; no numerical approximation",
+  "parameters": "arbitrary positive p-phase n-column inputs, 1<=rank<=min(p,n)",
+  "scope": "Strict-target separation via support<=rank seeds; no positive sparse-row counterexample"
+}

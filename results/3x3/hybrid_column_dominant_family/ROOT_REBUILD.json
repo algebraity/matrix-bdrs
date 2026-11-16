@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T13:04:32.803313+00:00",
+  "stopped_utc": "2026-11-16T13:04:46.853537+00:00",
+  "manifest_sha256": "cb21172323a83f1599ac955f25c746b3b71c8390b6a5110531031af0f88819fb",
+  "all_frozen_hashes_match": true,
+  "files_checked": 24,
+  "base_independent_rebuild": "results/general/hybrid_overlap_convergence/ROOT_REBUILD.json",
+  "base_manifest_sha256": "cac034cffcd5329b7a52452b4ee82a424822278f1b6e33cd5e2238cf2ccd0745",
+  "base_modules_reused": 18,
+  "excluded_unused_base_module": "HybridExample3",
+  "new_modules_compiled": [
+    "lean/3x3/hybrid_column_dominant_family/ColumnDominantData.lean",
+    "lean/3x3/hybrid_column_dominant_family/ColumnDominantRate.lean",
+    "lean/3x3/hybrid_column_dominant_family/ColumnDominantConvergence.lean"
+  ],
+  "base_object_hashes": {
+    "lean/general/column_overlap_convergence/ColumnWeights.lean": "9fecb473ae15cb8cf3a89f6a7ac128079f14e9fa473a5cd27b1039c223c9ed62",
+    "lean/general/column_overlap_convergence/CombinedLogPath.lean": "5d915039c645f14b41991043b40225549ceb4d471f284ff423727c98085ac680",
+    "lean/general/column_overlap_convergence/DoubleOverlap.lean": "e75dc1aef534736d1cff1a951ee13d3f795ca47403813928e71eef9c9eafa4ae",
+    "lean/general/column_overlap_convergence/InputBoxes.lean": "17e9b0cb4ca6618505cee82f02e8637c1c3de93c09cc583a07b809e59a2d7501",
+    "lean/general/column_overlap_convergence/LocalizedOscillation.lean": "6848d4902af1dcd62c64fa9b84efe60c6cecb66fa544f7262033fa5cfca05e0b",
+    "lean/general/dynamics/Cycle.lean": "61d873b90cbbec8d3e206db89355d2b291ad1bfb5651e662802c7eb227faef1a",
+    "lean/general/dynamics/Dynamics.lean": "dab06c5e1f452590b3d5ae900276239e5ede618c8e587c6d78b9baf9e732f0a9",
+    "lean/general/hybrid_overlap_convergence/HybridConvergence.lean": "75d4d0b7a9a60668279857d8a934f819cf2453a221620854738f0b2418a99a8f",
+    "lean/general/hybrid_overlap_convergence/HybridJacobian.lean": "18c452118152eafec28bc7e8fc86ed3497a5762bbcb1e560f4e2cff5743419fe",
+    "lean/general/hybrid_overlap_convergence/HybridLogPath.lean": "18b6d8704e50a436811624fcfea2c67bffb57b38d397666e8d034dca37fbd613",
+    "lean/general/hybrid_overlap_convergence/SharpFactors.lean": "218b7af3d44ba834c89381b6a65ec07f2c5ec293caec12e73906369004a8dceb",
+    "lean/general/hybrid_overlap_convergence/SharpStochastic.lean": "868cc99815417e7f09acca9ba124a9df619c49c1bca9101a6bdf7d3d27dead45",
+    "lean/general/marginal_overlap_convergence/GlobalConvergence.lean": "17f598c1edcf9e936578f532bf207fc10514b689bfd9de27f6e50c6363ea17f0",
+    "lean/general/marginal_overlap_convergence/LogPath.lean": "66ac2a99415214890d3aed5f85d1c8be07c8369146a1fb98a0e9bf5739798e2c",
+    "lean/general/marginal_overlap_convergence/Oscillation.lean": "fddbed53ad4b184528dbfacc986d52a47706af93fe98b9e2460a2c6b17b8c1d7",
+    "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean": "43f3013ab86c5eb10986ca837f3d936dd94db5ea8ba258b6b83aac77fde4f060",
+    "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean": "fce96f82591b9c5058e2d54d0564768256e05cb5d7054d1cf927741fd374c59d",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "cecaa73ee626b1f59674e46e74f443b621b86b86a54766d58badc2ed0b872b15"
+  },
+  "base_objects_still_byte_identical": true,
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-hybrid-column-family-isolated/.work/lean",
+  "log": "/hdd/math/matrix-bdrs/.work/root-hybrid-column-family-independent-lean.log",
+  "reported_axioms": [
+    [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  ],
+  "canonical_whole_driver_run": false,
+  "verification_runner_sha256": "6260c028aaffd641639d63e9372b18e706f8c353896dae149ad4a9dd2e7bc157",
+  "scope": "Every realL>=4,T>=4L^2(L-2)/(L+1),every positive probability row marginal and positive original auxiliary start for K_L/c_T has actual matrix Tendsto to positive limiting factors with both target marginals. Includes weak threshold boundary. Three new modules compiled over18 byte-verified fresh generic dependencies. Explicit geometric/uniqueness, full-rank and older-test separation clients are outside this top."
+}

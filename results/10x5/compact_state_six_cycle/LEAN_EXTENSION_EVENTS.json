@@ -1,0 +1,24 @@
+{
+  "recorded_utc": "2026-11-16 11:44:01 UTC",
+  "status": "All concrete optional leaves compiled with standard axioms; independent closure replays pending",
+  "extensions": {
+    "STRUCTURE": {
+      "manifest_sha256": "f1458ed327c6c46806d6683798a04bcd5244f57425ee0a1d21c49a6a3a6c4f9d",
+      "modules": 33,
+      "files": 41,
+      "final_object_utc": "2026-11-16 11:41:32.134056 UTC"
+    },
+    "LIFTS": {
+      "manifest_sha256": "f97377fdc545aa46af5eae2f814227c7c68037953337f3cb5d8023ffeab7e0ca",
+      "modules": 50,
+      "files": 58,
+      "final_object_utc": "2026-11-16 11:41:35.047056 UTC"
+    },
+    "AMBIENT_LIFTS": {
+      "manifest_sha256": "8607188467ad6b4a525171a400c96fe74c3de170c5f6798251739f31abd6e3c4",
+      "modules": 53,
+      "files": 63,
+      "final_object_utc": "2026-11-16 11:41:37.871056 UTC"
+    }
+  }
+}

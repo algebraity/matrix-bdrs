@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T14:28:56.412078+00:00",
+  "config": {
+    "worker": 0,
+    "period": 6,
+    "family": "general",
+    "encoding": "factored",
+    "seed": 17,
+    "uniform_rows": true,
+    "uniform_columns": true,
+    "matrix_exponent": null,
+    "orbit_exponent": null,
+    "mass_floor_exponent": null,
+    "rank_two": false,
+    "pair_product_cuts": false,
+    "slice_ms": 900000
+  },
+  "variables": 59,
+  "assertions": 171,
+  "derived_cut_assertions": 82,
+  "input": ".work/backend-queries-20261116-1416/matrix-p6-uniform-factored.smt2",
+  "input_sha256": "849cda0e830a5d0df841854d79187c8469d22cbf4dae9e2b0172aebd703661ca",
+  "builder_source": "code/3x3/periodic_smt_campaign/query.py",
+  "builder_sha256": "6d4128e2d2e1406d1ad82fb1a74180983a9b01509fffb7e42cf2df11bfa34019",
+  "canonicalizer": "code/2xn/stieltjes_periodic_search/independent_backend_audit.py",
+  "canonicalizer_sha256": "ff988bf6f68db410ababb948ff3d63b102e44dfcdfe974183746eb3881a46224",
+  "canonicalizer_extension": "Constant rational division handled by dividing all numerator coefficients by a nonzero constant denominator; no free denominators admitted.",
+  "all_assertions_commutative_polynomial_roundtrip_equivalent": true,
+  "fixtures": [
+    {
+      "nonconstant_clause": false,
+      "exact_false_assertions": 0,
+      "clauses_checked": 170
+    },
+    {
+      "nonconstant_clause": true,
+      "exact_false_assertions": 1,
+      "clauses_checked": 171
+    }
+  ],
+  "scope": "Exact high-contrast fixed-ray substitution and algebraic input roundtrip only; no periodic counterexample or exclusion."
+}

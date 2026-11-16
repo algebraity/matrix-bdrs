@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T09:48:18.063297+00:00",
+  "stopped_utc": "2026-11-16T09:48:18.072711+00:00",
+  "manifest_sha256": "13a56d8d52b8f7534545cccc28b1ce4b2ac825be3e600fce5f386d09a8cf0ab5",
+  "files_checked": 38,
+  "lean_modules": 31,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "final_object_utc": "2026-11-16 09:46:57.478777 UTC",
+  "scope": "Unconditional positive original9x6 uniform-column probability-marginal counterexample, six distinct actual matrix phases, least tail period6 and nonconvergence; rank/row distinctions/root identity/stability excluded from this base top",
+  "method": "Independent SHA256 match after full source-equivalence/changed-line and exact4337literal audits; no duplicate compilation"
+}

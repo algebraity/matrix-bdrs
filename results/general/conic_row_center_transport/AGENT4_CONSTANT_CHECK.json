@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T10:27:23.498242+00:00",
+  "stopped_utc": "2026-11-16T10:27:23.498390+00:00",
+  "proof_sha256": "3fd8682cc35afcf05bc0577303a9f80a8f540edf309de8c1d00445cc83c7093e",
+  "source_constants": [
+    {
+      "preconditioner_bound": 128,
+      "controls": 24,
+      "new_entry_bound": "20480000000003/204800000000000000000000",
+      "new_calibration_bound": "122070312500001/100000000000000000000000000000000000000",
+      "new_displacement_bound": "1/800000000000000000000",
+      "generic_contraction": "78828137/48828125000000",
+      "strict_self_map": true
+    },
+    {
+      "preconditioner_bound": 256,
+      "controls": 30,
+      "new_entry_bound": "40960000000003/409600000000000000000000",
+      "new_calibration_bound": "61035156250001/100000000000000000000000000000000000000",
+      "new_displacement_bound": "1/800000000000000000000",
+      "generic_contraction": "24765631/9765625000000",
+      "strict_self_map": true
+    }
+  ],
+  "mix_change_coefficient": 8,
+  "jacobian_entry_change_coefficient": 48,
+  "solver": null,
+  "solver_assertions": 0,
+  "arithmetic": "Exact Fraction arithmetic; universal center transport proof reviewed separately"
+}

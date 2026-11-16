@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T08:13:26.996857+00:00",
+  "stopped_utc": "2026-11-16T08:14:06.396745+00:00",
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-opposite-order-isolated/.work/lean",
+  "all_frozen_hashes_match": true,
+  "files_checked": 12,
+  "manifest_sha256": "132a3e33303f1dfd3730de2b8907685faad8c2230da484e8d4d841aa054aa437",
+  "entrypoint": "code/6columns/rotating_gradient_rank/check_order_lean.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/opposite-order-independent-lean.log",
+  "scope": "Half-turn-invariant column masses and independent positive opposite-phase gauges: non-halfturn profiles force both strict signs in the three opposite contrasts; full six-rotation client, quantitative primitive bound, and exact boundary exclusions. No covariance or rank assumption; no unrestricted cycle-search filter."
+}

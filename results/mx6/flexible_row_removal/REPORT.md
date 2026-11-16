@@ -1,0 +1,17 @@
+# Unrestricted six-column row-reduction campaign
+
+Root, **2026-11-16T10:32:22.471602+00:00**. The campaign has certified positive valid-start failures at eleven, ten, nine, eight and seven rows. Separate compact seven-, eight-, nine- and ten-row models have complete unconditional Lean root/original-cycle theorems and independent full rebuilds. The current fully formal row upper bound is seven; no minimum failing row count is proved.
+
+| Shape | Original interval model | Compact fully formal model |
+| --- | --- | --- |
+| 11×6 | [Remove a small block row](../../11x6/remove_small_block_row_six_cycle/REPORT.md), [remove a large block row](../../11x6/remove_large_block_row_six_cycle/REPORT.md) | Not a new literal Lean point theorem |
+| 10×6 | [Delete the last row](../../10x6/remove_last_from_eleven_six_cycle/REPORT.md), [delete the first row](../../10x6/remove_first_from_eleven_six_cycle/REPORT.md) | [Full point, rank/distinct rows and larger row lifts](../../10x6/compact_state_six_cycle/REPORT.md) |
+| 9×6 | [Delete the last row from ten](../../9x6/remove_last_from_ten_six_cycle/REPORT.md) | [Full point and extensions](../../9x6/compact_state_six_cycle/REPORT.md) |
+| 8×6 | [Delete the last row from nine](../../8x6/remove_last_from_nine_six_cycle/REPORT.md) | [Full point, rank/distinct rows and every larger row count](../../8x6/compact_state_six_cycle/REPORT.md) |
+| 7×6 | [Delete interior row six from compact eight](../../7x6/remove_row_6_from_compact_eight_six_cycle/REPORT.md) | [Complete point, rank/distinct rows and every larger row count](../../7x6/compact_state_six_cycle/REPORT.md) |
+
+Each original certificate uses ten positive current/previous controls, a radius 10^-20 relative cube, fixed rational K/r/c and 250-digit independent directed quotient/posterior checks. All fifteen phase pairs, strict contraction/self-inclusion and valid original initialization are checked. Independent exact matrix audits show rank six and every row direction distinct. The compact models separately round and freeze physical data, export thirty shooting controls and discharge exact root/calculus/data/phase/original-update premises in Lean. Equal shape does not identify these different models.
+
+The numerical [driver](../../../code/general/remove_rows_from_state.py) uses the [live-kernel helper](../../../code/general/periodic_row_kernel_controls.py). At continuation parameter t, every removed actual row probability equals (1-t) times its source probability. The retained total is fixed; its individual conditional probabilities and five kernel ratios per retained row are free. For g retained rows there are 6g+9 real guidance variables and ten return equations. Guidance uses mpmath 1.4.1 at 150 digits, residual threshold 10^-100, up to 300 attempted continuation steps and eighty Newton iterations per correction. Positive fixed-rational endpoint recorrection precedes certification. No SMT solver or assertion count is involved.
+
+The source-eight interior-row-six deletion reached a certified seven-row endpoint. Further source-eight deletion paths remain active; two new source-seven paths now target six rows. No six-row endpoint is certified. Several paths approach t=1 while their kernel or state degenerates; closeness of t alone is not deletion or a counterexample. Completed and interrupted finite paths have no global UNSAT or minimum-row meaning. Timestamped runtime/source hashes and raw traces remain under ignored `.work`; certified evidence is linked above. The universal ledger records promotion times.

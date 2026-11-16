@@ -1,0 +1,11 @@
+# Independent semantic and directed-interval audit
+
+Agent 3, recorded 2026-11-16 02:39 UTC. The [complete proof](../../../proofs/2xn/projective_log_energy_obstruction/PROOF.md), [frozen certificate](certificate.json), and [standalone checker](../../../code/2xn/projective_log_energy_obstruction/check.py) were independently read and checked.
+
+Replay `python3 code/2xn/projective_log_energy_obstruction/check.py` passed at **2026-11-16 02:37:59.252786–02:37:59.256093 UTC** with mpmath 1.4.1 and 150-decimal-digit directed interval arithmetic. The positive next scalar state was reconstructed exactly with `fractions.Fraction`, matched the saved rational value, and all three previous/current/next states were checked strictly inside the individual attainable row-ratio interval. The recomputed interval's lower endpoint is exactly greater than `1/3` by rational comparison.
+
+The potential coefficient is correctly `rho/(1+rho)=1/17`, and the mean-subtracted velocity is exactly the weighted projective log difference because the positive column masses sum to one. The interval calculation encloses the entire one-step difference `E(next,current)−E(current,previous)`, rather than separately rounded point approximations. Checking that the saved interval overlaps a fresh enclosure does not by itself establish enclosure by the saved endpoints, but the fresh directed enclosure and its lower bound independently establish the stated strict increase.
+
+Matrix size is `2 × 5`. Exact parameters are the positive rational `k,c,rho,current,previous,next` in the linked certificate; period search, solver variables/assertions and SAT/UNSAT status are not applicable. This is a one-step counterexample to the proposed global energy decrease, not a periodic matrix orbit or nonconvergence witness. Membership of each scalar in the attainable interval is not a claim that the entire pair arises together from a prescribed original start. Full Lean certification of the interval/logarithm statement remains pending.
+
+The [result report](REPORT.md) retains complete original metadata. No outside dynamical theorem is used. Source/certificate fingerprints for this replay are in [AGENT3_FINGERPRINTS.json](AGENT3_FINGERPRINTS.json).

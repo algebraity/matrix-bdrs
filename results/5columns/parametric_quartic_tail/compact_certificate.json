@@ -1,0 +1,85 @@
+{
+  "recorded_utc": "2026-11-16T06:30:46.970126+00:00",
+  "columns": 5,
+  "period": 4,
+  "threshold": 4096,
+  "q": [
+    "2*t",
+    "t",
+    "1",
+    "t/8",
+    "1"
+  ],
+  "c": [
+    "1/6",
+    "1/6",
+    "1/6",
+    "1/6",
+    "1/3"
+  ],
+  "positive_input_scale": "128*t",
+  "scaled_input_monomials": [
+    [
+      128,
+      3
+    ],
+    [
+      1024,
+      0
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      512,
+      2
+    ],
+    [
+      128,
+      1
+    ]
+  ],
+  "multiplier_degree": 0,
+  "separator_coefficients_ascending": [
+    [
+      -192
+    ],
+    [
+      8000,
+      1920,
+      1
+    ],
+    [
+      -523456
+    ],
+    [
+      896,
+      128
+    ],
+    [
+      320
+    ]
+  ],
+  "uniform_moving_polynomial_ascending": [
+    8192000,
+    1966080,
+    -63680,
+    40960
+  ],
+  "target_numerator_polynomial_ascending": [
+    8192000,
+    1966080,
+    3752960,
+    -11456
+  ],
+  "target_denominator_polynomial_ascending": [
+    1024,
+    0,
+    4352,
+    65
+  ],
+  "source_high_degree_certificate_sha256": "f8b5f8ae253fa33190220c336dd7d11f09158b6b7400ae4fb95306e256c9c7d2",
+  "construction": "Polynomial part of normalized high-degree vector, positive all-ones shift and upward rounding of positive-weight coordinates; final literal verification is independent",
+  "verification": "Separate compact exact certificate; all69 noncentral shifted coefficients strict at t>=4096, uniform and target strict; specialized Lean pending"
+}

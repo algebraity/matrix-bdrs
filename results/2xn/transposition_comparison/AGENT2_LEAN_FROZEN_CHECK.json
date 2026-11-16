@@ -1,0 +1,13 @@
+{
+  "agent": "Agent2",
+  "started": "2026-11-16T14:20:58.918370+00:00",
+  "stopped": "2026-11-16T14:20:58.918836+00:00",
+  "status": "PASS complete one-source semantic/frozen-hash audit; no Agent2 compiler",
+  "manifest_sha256": "1be8b3e0a61748dbf0a50059229a2517c3100502a938283d6189697542e2e049",
+  "module_count": 7,
+  "file_count": 9,
+  "source_read_fully": [
+    "lean/2xn/transposition_comparison/RowTransposeComparison.lean"
+  ],
+  "scope": "Generic componentwise input-transposition Cauchy comparison, strictness/proportional equality, exact original relative-row factor and literal positive2x3 normalized-direction distinction. No global convergence, projective ordering, output/differential or velocity-gap formal client."
+}

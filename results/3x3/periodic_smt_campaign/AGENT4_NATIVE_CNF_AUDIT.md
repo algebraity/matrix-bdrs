@@ -1,0 +1,9 @@
+# Independent native-backend input and CNF gates
+
+Agent4,2026-11-16 14:30–14:33 UTC. PASS. These reviews do not alter any production source or make a solver-result claim.
+
+The immutable uniform3x3/period6 factored input849cda0e exactly rebuilds from the already-audited6d4128e2 general unbounded kernel configuration:59 variables,171 assertions, all82 derived cuts retained, no rank or pair-product extras. Every parsed assertion matches its original commutative Fraction polynomial/Boolean expression, including constant rational DIV nodes. All171 assertions are forwarded unchanged to the backend. The exact L100 fixed ray satisfies170 clauses and fails only the nonconstant-word clause88. [Prelaunch receipt](AGENT4_NATIVE_MATRIX_PRELAUNCH.json), [independent auditor](../../../code/3x3/periodic_smt_campaign/independent_native_input_audit.py).
+
+The first native pipeline ended UNKNOWN because its goal needed CNF; it was not a periodic exclusion. The separate8988b584 source differs from1bfe1741 only in its description, native label, tseitin-cnf stage and pipeline metadata. Gate keys, captured input bytes, resource budgets, status logic, solver-result distinctions and original-assertion SAT model checks remain byte-identical. I verified the exact allowed source transformation and all171 forwarded ASTs. Two tiny independent nested-Boolean fixtures confirmed a SAT model against all original assertions and an UNSAT contradiction. No production query was checked by Agent4. [CNF prelaunch receipt](AGENT4_CNF_PRELAUNCH.json) binds both exact absolute source keys and the waiting worker. Parent owns gates, scheduling and actual search.
+
+The tactic composition preserves model conversion through CNF auxiliary variables; the production driver additionally evaluates every original parsed assertion against any reported SAT model. This is a backend/model-preservation calibration, not a checked proof of UNSAT or a physical periodic orbit certificate.

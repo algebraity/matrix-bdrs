@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T13:26:14.881728+00:00",
+  "proof_sha256": "a3a3e48b82daf65f664a91efecd5ac655c4a1fde9b3926a22c42aa1aa52d295a",
+  "parameters_sha256": "ffe3f624da00f23dcb919bf9ad0ffc1ba64db543fd2cf754ac2fc7a8c24dd009",
+  "source_fractions_match": true,
+  "count_examples": 4,
+  "scope": "Text-to-parameter/source association only. Full finite arithmetic was performed by the generic standalone checker; independent application/packet audits remain pending."
+}

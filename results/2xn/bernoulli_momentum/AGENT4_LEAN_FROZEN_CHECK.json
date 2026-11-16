@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T14:17:54.607215+00:00",
+  "manifest_sha256": "d7a968242f40feb4b0f31c5e1fcda2b0eac74d1afa8686ef3312da3a13ef5806",
+  "files_checked": 18,
+  "new_sources": [
+    "lean/2xn/bernoulli_momentum/BernoulliMoments.lean",
+    "lean/2xn/bernoulli_momentum/BernoulliMixture.lean",
+    "lean/2xn/bernoulli_momentum/BernoulliDegenerate.lean",
+    "lean/2xn/bernoulli_momentum/BernoulliLogMomentum.lean",
+    "lean/2xn/bernoulli_momentum/BernoulliResponse.lean"
+  ],
+  "scope": "Exact accepted two-row Bernoulli intermediate for arbitrary nonempty finite columns, positive k,c,rho/current/previous and sum c=1. Probability p in(0,1), variance>=0,0<=mu<1; variance=0 and mu=0 iff all k coincide, with constant scalarMap in that case. Actual frozen scalarMap probability-mixture identity, rational/logarithmic momentum identities, velocity derivative, and coupled probability/logit/actual-diagonal derivatives. No energy inequality, beta secant-continuity theorem, unconditional scalar/global2xn convergence, cycle exclusion or solver result.",
+  "audit": "Full new-source and analytic route read; no duplicate compiler or unconditional convergence assertion."
+}

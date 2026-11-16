@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T06:29:25.538836+00:00",
+  "stopped_utc": "2026-11-16T06:29:25.766741+00:00",
+  "columns": [
+    5,
+    6
+  ],
+  "period": 5,
+  "solver": "none; exact identity and finite orbit checks",
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "arithmetic": "unbounded integer/Fraction",
+  "python": "3.14.8",
+  "interval_precision": "not used",
+  "four_term_identity": true,
+  "eight_term_identity": true,
+  "mean_padding_identity": true,
+  "pure_quintic_monomials": 126,
+  "pure_C5_orbits": 26,
+  "fixed_column_quintic_monomials": 252,
+  "fixed_column_C5_orbits": 52,
+  "all_monomial_rotation_products_checked": true,
+  "checker_sha256": "cb4d6cf6496cfae942042d5dfc57ca63a650ca1fdbe701d1d0228d2795fbc2d3",
+  "verification": "Finite algebra/counts PASS; complete analytic proof handed off, independent audit and Lean pending",
+  "scope": "Candidate separator criterion; no literal query, exclusion or periodic matrix"
+}

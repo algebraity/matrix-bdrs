@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T09:46:03.146851+00:00",
+  "stopped_utc": "2026-11-16T09:46:20.203631+00:00",
+  "manifest_sha256": "9e9a10e21144e3347de86a8773948b96ac0fa7f45b65dbcb81d9b99691789519",
+  "all_frozen_hashes_match": true,
+  "files_checked": 41,
+  "base_independent_rebuild": "results/10x6/compact_state_six_cycle/ROOT_REBUILD.json",
+  "base_manifest_sha256": "bcf3f75c80d84e9b286c0a21ae242d991ab8904710652c43c9da8c24a3854f09",
+  "base_modules_reused": 31,
+  "new_modules_compiled": [
+    "lean/10x6/compact_state_six_cycle/CompactTenStructure.lean",
+    "lean/10x6/compact_state_six_cycle/CompactTenStrongCounterexample.lean"
+  ],
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-compact-ten-structure-isolated/.work/lean",
+  "canonical_whole_driver_run": false,
+  "compiler_wrapper": "code/general/lean/check.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/compact-ten-structure-independent-lean.log",
+  "scope": "Same compact10x6 root with actual positive input/start, rank6 and all10 actual rows nonproportional, plus full base six-phase least-period/nonconvergence conclusions. Other physical root identities and stability are separate.",
+  "method": "Unchanged cryptographically checked base sources and byte-identical freshly rebuilt root oleans copied; every additional extension module independently compiled in dependency order."
+}

@@ -1,0 +1,7 @@
+# Local obstruction to direct endpoint-reference energy reuse
+
+Agent4,2026-11-16 14:35 UTC. Complete [proof](../../../proofs/2xn/fixed_point_mobius_mixtures/LOCAL_ENERGY_CAUTION.md) and [exact checker](../../../code/2xn/fixed_point_mobius_mixtures/check_local_energy.py) before use. This is a candidate-energy obstruction, not a nonconvergent BDRS example.
+
+For the positive rational2x3 data k=(64,1,1/64), c=(73,520,4672)/5265, rho324/3901, the actual fixed point is1. The actual slope is3577/7802 and the single endpoint-matched Möbius reference slope is232505/315981. Pulling back that reference's old inverse energy, its actual one-step change at equal nearby states has leading coefficient h'(1)^2*540865/111631016>0. Therefore it increases for every sufficiently small nonzero at-rest perturbation, inside both local domains. The proof constructs a valid positive original first step.
+
+The standalone Fraction polynomial checker passed at14:35:13.693086–.693679 UTC; [final receipt](local_energy_revised_exact_check.json) binds7d12179c/f908d295. The initial pre-typo receipt is retained separately. It verifies exact rational-function identities and the leading Taylor coefficient, not a numerically integrated energy gap or an explicit perturbation radius. No solver, variables/assertions, periodic search or interval arithmetic is used. Full peer review and specialized Lean remain separate. Modified energies and universal two-row convergence are not ruled out.

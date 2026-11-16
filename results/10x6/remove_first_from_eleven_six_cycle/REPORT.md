@@ -1,0 +1,13 @@
+# Certified original 10-by-6 row-removal cycle
+
+Root, **2026-11-16T10:28:47.399632+00:00**. The [fixed rational packet](interval_certificate.json), SHA256 `e7fec73112ea0a31b6a246a807d8a3c151595f512322f25cd9ae6d9cf2a72b02`, proves positive valid-start failure at 10×6, with fixed positive rational probability row marginals and uniform column marginals 1/6. Both independent state interval methods and independent data/shape audits by Agents 2 and 4 passed.
+
+There are ten positive current/previous unknowns, each normalized by final coordinate one, in a relative radius 10^-20 cube. At 250 directed decimal digits the raw quotient and posterior-monodromy checkers independently prove exact rational preconditioner nonsingularity, positive denominators, strict contraction below 1/2, strict self-map inclusion and separation of all fifteen current-phase pairs. No stored numerical bound or approximate inverse is trusted.
+
+The [full application proof](../../../proofs/10x6/remove_first_from_eleven_six_cycle/PROOF.md) and the [general original realization](../../../proofs/general/projective_cycle_realization/VERIFICATION.md) give actual input M=K diag(current_root), start=current_root/previous_root, every original update, six distinct actual matrix phases, least tail period six and nonconvergence. Exact matrix audits prove rank six and all 45 row pairs nonproportional. Positive input column scaling preserves these properties. The actual input/start depend on the real root and are not asserted rational.
+
+The independent records include [Agent2 quotient replay](AGENT2_RAW_REPLAY.json), [Agent2 posterior replay](AGENT2_POSTERIOR_REPLAY.json), [Agent2 matrix check](AGENT2_EXACT_MATRIX_CHECK.json), [Agent4 quotient replay](AGENT4_RAW_REPLAY.json), [Agent4 posterior replay](AGENT4_POSTERIOR_REPLAY.json) and [Agent4 exact data check](AGENT4_EXACT_DATA_CHECK.json). The [Agent4 audit](AGENT4_AUDIT.md) states the semantic limitations.
+
+Certificate generation ran **2026-11-16T09:31:24.963994+00:00–2026-11-16T09:31:25.522742+00:00**, using mpmath 1.4.1 at 250 digits. The exact parameter box, K/r/c, state center, rational preconditioner, source/runtime hashes and phase-separation coordinates are in the packet. There is no SMT solver or solver assertion count. Raw guidance remains under ignored `.work`.
+
+This original packet is distinct from the [fully formal compact model](../compact_state_six_cycle/REPORT.md), whose state hash begins `92e2cd36`. The compact theorem is independently rebuilt, but does not identify its physical root with this original model. This original packet has complete interval and analytic original-start bindings; its literal data are not a separate unconditional Lean root theorem. No stability or openness transfer is asserted.

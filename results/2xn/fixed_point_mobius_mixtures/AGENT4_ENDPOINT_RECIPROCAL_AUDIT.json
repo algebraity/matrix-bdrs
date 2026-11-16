@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T14:27:16.078285+00:00",
+  "proofs": {
+    "RECIPROCAL_LOWER_ENVELOPE.md": "4995a0f639705942d31b77a582ef546ac0a780f8bc2933d4b35fd092b7e347e5",
+    "ENDPOINT_REFERENCE.md": "7ca14d5eb85788b80e51f66d7188b056c33af98c86b561502ce8366ca763369c"
+  },
+  "full_analytic_review": true,
+  "reciprocal_replay": "AGENT4_RECIPROCAL_REPLAY.json",
+  "scope": "Static diagonal endpoint comparison and one-update reciprocal harmonic envelope only; no whole-transition ordering with endpoint reference, common energy or global two-row convergence."
+}

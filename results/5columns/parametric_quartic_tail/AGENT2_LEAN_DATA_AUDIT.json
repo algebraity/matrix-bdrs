@@ -1,0 +1,15 @@
+{
+  "status": "PASS: independent formal polynomial-literal/shift/geometry audit",
+  "started_utc": "2026-11-16T07:23:19.621784+00:00",
+  "stopped_utc": "2026-11-16T07:23:19.644213+00:00",
+  "arithmetic": "Unbounded integer polynomials; restricted AST source parser; raw625 expansion and Horner translation",
+  "formal_noncentral_orbit_polynomials": 19,
+  "formal_central_placeholder_deliberately_ignored": true,
+  "raw_positive_noncentral_monomial_polynomials": 69,
+  "translated_positions_checked": 727,
+  "manifest_files_checked": 30,
+  "manifest_sha256": "c60fac57696b17cd36713903a4c54d20ae3dfe61387ed71057409aeb1de8da80",
+  "compact_certificate_sha256": "cbc5a1f753e8d6072782ca48ff3424d4e2ae066c9f2188b5a51afb4460015fad",
+  "auditor_sha256": "09014671e3ac7fb848074a354945627d66566cf7ec95058bb6f5a9907b44a620",
+  "scope": "Full data/semantic audit of compact real t>=4096 five-column and invariant marginal strip formal chain; other certificates and four/six/open corollaries separate"
+}

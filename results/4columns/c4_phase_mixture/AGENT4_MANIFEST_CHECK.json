@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-16T07:40:44.268488+00:00",
+  "manifests": {
+    "general/c4_phase_mixture": {
+      "manifest_sha256": "194274145d810c5fa7303c486b276c65a4f777e0b4543b8707d8ad9b22257580",
+      "files": 13,
+      "modules": 11,
+      "all_files_match": true
+    },
+    "4columns/c4_phase_mixture": {
+      "manifest_sha256": "b5789e46ed61f259019e24200754c96074839c960eccc24b6f15553a12ddaca8",
+      "files": 14,
+      "modules": 12,
+      "all_files_match": true
+    },
+    "4columns/parametric_quartic_tail": {
+      "manifest_sha256": "a24c0503cc13a002de8c014ae1e2758c6aeb36435fd58af259ccc6a0d9df853e",
+      "files": 34,
+      "modules": 23,
+      "all_files_match": true
+    },
+    "4columns/square_profile_8_7_0_4": {
+      "manifest_sha256": "d23123c9e33af235c75859c803bb629eca696a2946ffba5d5d120f58b883f46c",
+      "files": 24,
+      "modules": 17,
+      "all_files_match": true
+    }
+  },
+  "scope": "Fresh four-column source fingerprint audit only; no duplicate full build"
+}

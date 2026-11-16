@@ -1,0 +1,20 @@
+{
+  "observed_exit_zero_utc": "2026-11-16T05:51:18.953249+00:00",
+  "command": "bash code/5columns/partial_rotation_polynomial_separator/check_lean.sh",
+  "isolated_fresh_olean_cache": ".work/root-fixed5-isolated/.work/lean",
+  "exit_code": 0,
+  "manifest_sha256": "ef76327d4231e7cf70696d0d43f87df4215e5e9ebb4cf46ed9be2581b1f207ec",
+  "frozen_files_checked": 19,
+  "completed_objects_utc": {
+    "FixedProfileExclusion5": "2026-11-16T05:42:04.997454+00:00",
+    "StrictProfileExclusion5": "2026-11-16T05:47:10.888815+00:00",
+    "FixedProfile6": "2026-11-16T05:42:11.282483+00:00"
+  },
+  "log_sha256": "20dcd6c7ba80089a33251b5fa2831c297e46cbecd7ab3ce3a8941337cd2eb054",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Complete old literal profile q=(16384,8192,1,1024,1) weak/strict arbitrary-positive-kernel four-cycle exclusions and concrete uniform-column six-column fixed-pair corollary. Does not bind the newer(8192,4096,1,512,1) boundary profile or nearby parameter boxes."
+}

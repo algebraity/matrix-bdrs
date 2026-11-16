@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T13:21:44.613193+00:00",
+  "manifest_sha256": "c27216570cc822976c9e70849936295c218cd4d2a50bd2eae0bc0193bcb43522",
+  "files_checked": 27,
+  "unchanged_base_files": 24,
+  "new_lean_sources": [
+    "lean/3x3/hybrid_column_dominant_family/ColumnDominantComparison.lean"
+  ],
+  "scope": "Complete one-module semantic/source audit and frozen closure comparison; no duplicate compiler run. All-real L>=4, uniform row marginal, T=threshold(L), exact old-test inequalities and coarse hybrid success. Existing all-start convergence client remains inherited from the unchanged family baseline."
+}

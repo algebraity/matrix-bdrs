@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "opened_utc": "2026-11-16T13:31:48.986226+00:00",
+  "source_hashes": {
+    "/hdd/math/matrix-bdrs/code/3x3/periodic_smt_campaign/worker.py": "78b0f17a9f5dccae35d6d551d37b9e82ffbd5fcd263877329d0e53896fa709f0",
+    "/hdd/math/matrix-bdrs/code/3x3/periodic_smt_campaign/query.py": "6d4128e2d2e1406d1ad82fb1a74180983a9b01509fffb7e42cf2df11bfa34019",
+    "/hdd/math/matrix-bdrs/code/3x3/periodic_smt_campaign/launch.py": "c174cae7dcac6b8f62e03fc84e2387d77135b4786dea5dc996182d144c0acc78"
+  },
+  "audit_receipts": [
+    "results/3x3/periodic_smt_campaign/ROOT_PRELAUNCH_CHECK.json",
+    "results/3x3/periodic_smt_campaign/AGENT4_PRELAUNCH_CHECK.json",
+    "results/3x3/polynomial_periodic_cuts/AGENT2_CAMPAIGN_SOURCE_CHECK.json"
+  ],
+  "scope": "Frozen source/mathematical encoding prelaunch gate only. Solver outcomes remain unverified until independent certification."
+}

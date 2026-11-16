@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T08:57:31.328173+00:00",
+  "stopped_utc": "2026-11-16T08:57:31.328671+00:00",
+  "all_fixed_data_and_centers_preconditioner_identical": [
+    "shape",
+    "period",
+    "kernel",
+    "row_marginals",
+    "column_marginals",
+    "state_centers",
+    "rational_preconditioner",
+    "state_order"
+  ],
+  "old_state_certificate_sha256": "a9829ab021a72d1dd700498fe79c0276e535ada54d2f61cb517996c88d270061",
+  "refinement_sha256": "3a5e4800b3b67637078d298909359bb53fbbf33cf002c408e7b9aebfcc65076c",
+  "stable_graph_sha256": "f965b9af345d02031ca0e0cc3bcb831c9a339a10646d1baa6e63761132c780c7",
+  "refined_state_cube_strictly_inside_old_cube": true,
+  "stable_graph_current_projection_surjective": true,
+  "stable_dimension": 6,
+  "unstable_dimension": 2,
+  "both_power_eight_bounds_below_half": true,
+  "adapted_norm_beta": "19/20",
+  "beta_power_eight_above_half": true,
+  "scope": "Same-root and stable-coordinate finite data association; nonlinear persistence proof separate"
+}

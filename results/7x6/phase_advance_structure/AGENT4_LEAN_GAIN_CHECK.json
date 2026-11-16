@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T12:33:19.931025+00:00",
+  "stopped_utc": "2026-11-16T12:33:19.939360+00:00",
+  "manifest_sha256": "23b26ca2300c085eea106e64186af46d952564bbeac3d8e5788d4a7a8db2b1d0",
+  "files_checked": 60,
+  "lean_modules_checked": 48,
+  "base_manifest_checks": [
+    {
+      "manifest": "results/7x6/compact_state_six_cycle/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "39971ae5d710b63168b2df013ae88119f4d73953435041b7c3dad78679d7435f",
+      "all_inherited_file_hashes_identical": 38
+    },
+    {
+      "manifest": "results/general/auxiliary_log_drift/LEAN_SCALAR_SOURCE_MANIFEST.json",
+      "sha256": "3ade606f015f270ccd85d5e01eba15346d1d6c9b31dc7184c0209568d5963fcf",
+      "all_inherited_file_hashes_identical": 20
+    }
+  ],
+  "all_four_complete_new_sources_read": true,
+  "new_source_hashes": {
+    "lean/general/auxiliary_log_drift/EntropyCoordinate.lean": "a1402d78f028cb7d97f97f1c8e8e9ce9c067549c2d3474f74d7bd6f73fc39cb1",
+    "lean/7x6/phase_advance_structure/PosteriorBounds7.lean": "7db4b89f68b7a50824b80e25ebd8fb96decfa3bb72c349e3a7cd71a0bd742c75",
+    "lean/7x6/phase_advance_structure/AuxiliaryGain7.lean": "99fc7e6f8eef41f7d31a46629d2173dbe9f6c3d4797d6e6567f5d3546b1dd104",
+    "lean/7x6/phase_advance_structure/OriginalGain7.lean": "3f2f65eba170b2d1ba88ede66e2b3527d1f738403ea53d55bd42770b95a99633"
+  },
+  "script_lists_exact_full_closure": true,
+  "root_selection": "One same proved compact7 shooting root for matrix tail and auxiliary multiplier",
+  "literal_auxiliary_indexing": "all natural iterate times including initial0; natural profile previous5/current0",
+  "scope": "Actual original least-six counterexample and exact six-step scalar multiplier Lambda>2^22; full1023 envelopes, nonlinear general drift and stability excluded",
+  "compiler_run_by_agent4": false
+}

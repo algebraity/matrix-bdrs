@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T12:48:32.287659+00:00",
+  "stopped_utc": "2026-11-16T12:48:32.306989+00:00",
+  "manifests": [
+    {
+      "manifest": "LEAN_STRUCTURE_SOURCE_MANIFEST.json",
+      "sha256": "641d5d32c716a7adb199dd313cc41b0334f8b1d796d16db280f960b027cf37c6",
+      "files": 41,
+      "unchanged_shared_files": 23,
+      "status": "PASS"
+    },
+    {
+      "manifest": "LEAN_LIFTS_SOURCE_MANIFEST.json",
+      "sha256": "aea77ef1404f90378a2da1e9c17c235141c883ba2f72117086c64d5e3ecf17fb",
+      "files": 58,
+      "unchanged_shared_files": 41,
+      "status": "PASS"
+    },
+    {
+      "manifest": "LEAN_AMBIENT_LIFTS_SOURCE_MANIFEST.json",
+      "sha256": "9aba08375c4362137393942284adc53c6af45a283bce90873f285e9bcb5c0b66",
+      "files": 63,
+      "unchanged_shared_files": 44,
+      "status": "PASS"
+    }
+  ],
+  "new_source_comparisons": [
+    {
+      "source": "lean/8x5/compact_state_six_cycle/CompactEightFiveStructure.lean",
+      "sha256": "ea4f0f3b4563c16aba7d13764a91abb168460321f433580ff520d73dcb937804",
+      "complete_body_matches_reviewed_NineFive_after_explicit_names_docs_and_row_threshold9_to8": true
+    },
+    {
+      "source": "lean/8x5/compact_state_six_cycle/CompactEightFiveStrongCounterexample.lean",
+      "sha256": "784b3b42f2b1d03d4c301926cde824ea2645e43708cd2fdc6595bb87e22ff6ff",
+      "complete_body_matches_reviewed_NineFive_after_explicit_names_docs_and_row_threshold9_to8": true
+    },
+    {
+      "source": "lean/8x5/compact_state_six_cycle/CompactEightFiveRowLifts.lean",
+      "sha256": "d68d2f221586308696ef074955a68eff2544a582f3f6d674cf0aeb3ab9ad61c8",
+      "complete_body_matches_reviewed_NineFive_after_explicit_names_docs_and_row_threshold9_to8": true
+    },
+    {
+      "source": "lean/8x5/compact_state_six_cycle/CompactEightFiveAmbientLifts.lean",
+      "sha256": "9ab9fccbde1ed128f541c98746bb16ef3eb98d2e609136da1e40fc7de1fa24c8",
+      "complete_body_matches_reviewed_NineFive_after_explicit_names_docs_and_row_threshold9_to8": true
+    }
+  ],
+  "scope": "Full optional source semantics and frozen closure checks; independent compilation/root identity/stability separate",
+  "compiler_run_by_agent4": false
+}

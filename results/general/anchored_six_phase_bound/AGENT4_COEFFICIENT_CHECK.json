@@ -1,0 +1,85 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T09:23:37.889569+00:00",
+  "stopped_utc": "2026-11-16T09:23:37.889615+00:00",
+  "shape": "arbitrary positive finite shape; count specialization n=6",
+  "period": 6,
+  "proof_sha256": "bf6d50bd2d97242bb90143499c12fc3bfccc675d05f7b4ca7be6703beaef010e",
+  "exact_increment_coefficients": [
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      12,
+      5
+    ],
+    [
+      29,
+      12
+    ],
+    [
+      70,
+      29
+    ]
+  ],
+  "exact_phase5_coefficients": [
+    49,
+    20
+  ],
+  "clamped_increment_coefficients": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      2,
+      1,
+      1
+    ],
+    [
+      5,
+      2,
+      2
+    ],
+    [
+      12,
+      5,
+      5
+    ],
+    [
+      29,
+      12,
+      12
+    ],
+    [
+      70,
+      29,
+      29
+    ]
+  ],
+  "clamped_phase5_coefficients": [
+    49,
+    20,
+    20
+  ],
+  "clamped_phase6_coefficients": [
+    119,
+    49,
+    49
+  ],
+  "solver": null,
+  "variables": 0,
+  "assertions": 0,
+  "arithmetic": "Exact integer recurrence coefficients; full analytic source audit separate",
+  "scope": "Uniform forward-state bound conditional on exact/controlled first-next anchors; no periodic endpoint or parameter compactness"
+}

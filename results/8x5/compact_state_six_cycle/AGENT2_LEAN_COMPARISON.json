@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T12:44:32.643100+00:00",
+  "stopped_utc": "2026-11-16T12:44:32.644065+00:00",
+  "normalization": "Namespace/theorem/shape names and explicit cap4096 to old512 only; all seven bodies then byte-identical",
+  "manual_sources": {
+    "lean/8x5/compact_state_six_cycle/CompactEightFiveProbabilities.lean": {
+      "sha256": "3c624d4b7dfeb9287e8c24eab3c7dac6610a85ff041090c4c0d93f0ce3f65657",
+      "old_frozen_comparison_source": "lean/9x5/compact_state_six_cycle/CompactNineFiveProbabilities.lean",
+      "old_sha256": "e1064544fa965f7344463e511748d420d3aa566a631389bcd30a7b2148fd1bcd"
+    },
+    "lean/8x5/compact_state_six_cycle/CompactEightFiveRounding.lean": {
+      "sha256": "40c78c2866af249795c3337599009e9168c6f338efc59904ff22dcb5afbe3032",
+      "old_frozen_comparison_source": "lean/9x5/compact_state_six_cycle/CompactNineFiveRounding.lean",
+      "old_sha256": "d77cf55932679d0f0be75c872b27f3a7121639dc089bbaa81b1ec0a0aa74ee94"
+    },
+    "lean/8x5/compact_state_six_cycle/CompactEightFiveSelectorCheck.lean": {
+      "sha256": "717b4aa6dfa0a5aa16919fe5018dc6213c1e3c80cdccdeaae13ca99593614fd8",
+      "old_frozen_comparison_source": "lean/9x5/compact_state_six_cycle/CompactNineFiveSelectorCheck.lean",
+      "old_sha256": "074a9bc6e8f916824dfcc957d5936ec469aaaf59dc76e7e3e802f66599ac9897"
+    },
+    "lean/8x5/compact_state_six_cycle/CompactEightFiveCenterBounds.lean": {
+      "sha256": "0e34ced5084c1e68bb6308abd6668744b489484a7b894b424c065e585e10507b",
+      "old_frozen_comparison_source": "lean/9x5/compact_state_six_cycle/CompactNineFiveCenterBounds.lean",
+      "old_sha256": "9e51ae7041569edc9402e63ec983a5fbea27f433ed8c846cf1926468817898d6"
+    },
+    "lean/8x5/compact_state_six_cycle/CompactEightFiveRoot.lean": {
+      "sha256": "2ba0a6a931f963fe4dc3ba0b159ca56fae551a520eb0090db4e0ddb621c0e989",
+      "old_frozen_comparison_source": "lean/9x5/compact_state_six_cycle/CompactNineFiveRoot.lean",
+      "old_sha256": "e9faabdc731ecd8e3b1b1c83b320c8a811cf3155fbe9aa7c658ffb968b952d5d"
+    },
+    "lean/8x5/compact_state_six_cycle/CompactEightFivePhysical.lean": {
+      "sha256": "dfb30ca89f85389cca3a498d6aacb8e8df18323022dfa72d68fed5ef77657b8d",
+      "old_frozen_comparison_source": "lean/9x5/compact_state_six_cycle/CompactNineFivePhysical.lean",
+      "old_sha256": "6e5bef0088cd5f1ed03bb62c0dad550fe24e2fcb081b7bbe7159216ee61a9689"
+    },
+    "lean/8x5/compact_state_six_cycle/CompactEightFiveCounterexample.lean": {
+      "sha256": "9150d1b6be19c08e112f3169d98415cac58a60ba3afabfff971717fafd4d02a7",
+      "old_frozen_comparison_source": "lean/9x5/compact_state_six_cycle/CompactNineFiveCounterexample.lean",
+      "old_sha256": "24835c06f7b27caa9e5de23b08c573b0ccb65c4ac3b042c045100f1e7317f4c0"
+    }
+  },
+  "data_literal_audit": "AGENT2_LEAN_LITERAL_CHECK.json",
+  "scope": "Full manual wrapper read/comparison plus separate literal audit; frozen closure/compiler tracked separately"
+}

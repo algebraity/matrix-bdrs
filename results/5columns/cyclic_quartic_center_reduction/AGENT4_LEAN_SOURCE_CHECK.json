@@ -1,0 +1,9 @@
+{
+  "recorded_utc": "2026-11-16T06:44:02.314404+00:00",
+  "verification": "Full six-module generic semantic audit PASS; all frozen sources match; root owns fresh rebuild",
+  "manifest_sha256": "88fbbc5e945f03227c268d7b4c91f050db01e01114919fa651ba72d083e9a356",
+  "frozen_files_matched": 18,
+  "local_lean_modules": 14,
+  "parametric_geometry_sha256": "481004e8b62561380228230704ee4da37a6ba5c98513f0e3a9a22d5d650b0a39",
+  "scope": "Generic actual positive five-column C4 coefficient criterion, plus separate geometry audit; no literal tail or neighborhood promotion"
+}

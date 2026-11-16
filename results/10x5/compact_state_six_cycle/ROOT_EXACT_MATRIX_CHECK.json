@@ -1,0 +1,529 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T11:51:33.615951+00:00",
+  "stopped_utc": "2026-11-16T11:51:33.625606+00:00",
+  "shape": [
+    10,
+    5
+  ],
+  "exact_rank": 5,
+  "minor_rows": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "minor_columns": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "nonzero_rank_minor": "9765624980642150535180545504444433493722326896908830965734609807668005603776591291447061114808346335102130504772222999240193922427045785186307915677644814395136969646686005287845861676025231527893758664314993453727992522098442896554065660582274548446284659094947578278318449753574772130124025817174285823950/9765624999999999999999999999999999999999966577514322394431566640624999999999999978337332202788071047003477312814143988634102033394775511529960079818464599532646163738674263062398050167450321170441045735832931745087060615523598413949519592688292353475087657889186340186522797523176147034987174200945140866403",
+  "nonproportional_row_pairs": 45,
+  "row_pair_witnesses": [
+    {
+      "rows": [
+        1,
+        0
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": 1
+    },
+    {
+      "rows": [
+        2,
+        0
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": -1
+    },
+    {
+      "rows": [
+        2,
+        1
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": -1
+    },
+    {
+      "rows": [
+        3,
+        0
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": -1
+    },
+    {
+      "rows": [
+        3,
+        1
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": -1
+    },
+    {
+      "rows": [
+        3,
+        2
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": -1
+    },
+    {
+      "rows": [
+        4,
+        0
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": -1
+    },
+    {
+      "rows": [
+        4,
+        1
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": -1
+    },
+    {
+      "rows": [
+        4,
+        2
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": 1
+    },
+    {
+      "rows": [
+        4,
+        3
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": 1
+    },
+    {
+      "rows": [
+        5,
+        0
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": 1
+    },
+    {
+      "rows": [
+        5,
+        1
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": -1
+    },
+    {
+      "rows": [
+        5,
+        2
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": 1
+    },
+    {
+      "rows": [
+        5,
+        3
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": 1
+    },
+    {
+      "rows": [
+        5,
+        4
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": 1
+    },
+    {
+      "rows": [
+        6,
+        0
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": -1
+    },
+    {
+      "rows": [
+        6,
+        1
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": -1
+    },
+    {
+      "rows": [
+        6,
+        2
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": 1
+    },
+    {
+      "rows": [
+        6,
+        3
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": 1
+    },
+    {
+      "rows": [
+        6,
+        4
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": -1
+    },
+    {
+      "rows": [
+        6,
+        5
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": -1
+    },
+    {
+      "rows": [
+        7,
+        0
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": -1
+    },
+    {
+      "rows": [
+        7,
+        1
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": -1
+    },
+    {
+      "rows": [
+        7,
+        2
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": 1
+    },
+    {
+      "rows": [
+        7,
+        3
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": 1
+    },
+    {
+      "rows": [
+        7,
+        4
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": -1
+    },
+    {
+      "rows": [
+        7,
+        5
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": -1
+    },
+    {
+      "rows": [
+        7,
+        6
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": 1
+    },
+    {
+      "rows": [
+        8,
+        0
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": -1
+    },
+    {
+      "rows": [
+        8,
+        1
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": -1
+    },
+    {
+      "rows": [
+        8,
+        2
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": 1
+    },
+    {
+      "rows": [
+        8,
+        3
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": 1
+    },
+    {
+      "rows": [
+        8,
+        4
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": -1
+    },
+    {
+      "rows": [
+        8,
+        5
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": -1
+    },
+    {
+      "rows": [
+        8,
+        6
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": -1
+    },
+    {
+      "rows": [
+        8,
+        7
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": -1
+    },
+    {
+      "rows": [
+        9,
+        0
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": -1
+    },
+    {
+      "rows": [
+        9,
+        1
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": -1
+    },
+    {
+      "rows": [
+        9,
+        2
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": 1
+    },
+    {
+      "rows": [
+        9,
+        3
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": 1
+    },
+    {
+      "rows": [
+        9,
+        4
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": 1
+    },
+    {
+      "rows": [
+        9,
+        5
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": -1
+    },
+    {
+      "rows": [
+        9,
+        6
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": 1
+    },
+    {
+      "rows": [
+        9,
+        7
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": 1
+    },
+    {
+      "rows": [
+        9,
+        8
+      ],
+      "columns": [
+        0,
+        1
+      ],
+      "sign": 1
+    }
+  ],
+  "positive_probability_marginals": true,
+  "uniform_column_marginals": true,
+  "certificate_sha256": "b060e8d3fb8e7341d21ad7fa5eb64c9b880c5a2d9cf60aa0769d8b7f14bcbbf4",
+  "checker_sha256": "46208f46ea9543ab5614014ab06a2ca6ec1a63106871c407cd579613bfb4a89b",
+  "arithmetic": "Exact Fraction elimination and independent complete signed minor expansion",
+  "scope": "Fixed K rank and row distinctions; positive unknown-root column scaling preserves both. No root existence or stability claim"
+}

@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T09:38:35.884006+00:00",
+  "stopped_utc": "2026-11-16T09:41:36.552273+00:00",
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-compact-ten-isolated/.work/lean",
+  "all_frozen_hashes_match": true,
+  "files_checked": 38,
+  "manifest_sha256": "bcf3f75c80d84e9b286c0a21ae242d991ab8904710652c43c9da8c24a3854f09",
+  "entrypoint": "code/10x6/compact_state_six_cycle/check_lean.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/compact-ten-independent-lean.log",
+  "scope": "Unconditional BDRS.CompactTen.ten_by_six_counterexample: positive actual10x6 input/start, fixed positive rational probability row marginals, uniformc6, six distinct actual matrix phases, least tail period6/nonconvergence. All30-variable root/derivative/posterior/dyadic premises discharged. Rank/row distinctions, stronger displacement/root identity and nonlinear stability remain separate from this base top."
+}

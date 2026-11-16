@@ -1,0 +1,15 @@
+{
+  "recorded_utc": "2026-11-16 03:56:45 UTC",
+  "scope": "Generic compact Newton existence from exact finite model premises; concrete18 identities separate",
+  "files": {
+    "lean/mx6/rational_seed_parameter_certificate/OrbitModelBridge.lean": "d596fb01cb2f01760a0451911b838b531bbe461d8ba58feb810bd559cf55914c",
+    "lean/mx6/rational_seed_parameter_certificate/QuotientBounds.lean": "003c6db4387c8ef1336b1cb892ff2fe9b787bf3d4e7f8427ccd1466678e38eb5",
+    "lean/mx6/rational_seed_parameter_certificate/AffinePosterior.lean": "0ff58fb97032a29e95adafb3f19dcf66b0d8c25c6cf12918c593fe585dc18e77",
+    "lean/mx6/rational_seed_parameter_certificate/ModelDerivative.lean": "af2b3a1ec63d08e5967b2488946029ea741b3a72156d9e356b917409f31b3570",
+    "lean/mx6/rational_seed_parameter_certificate/ClosedBallRoot.lean": "bdfbcb85904f0174517bd06aada8615a352d94b74fd39175ff53b84a084c4fc0",
+    "lean/mx6/rational_seed_parameter_certificate/NormalizedRows.lean": "0e031f8e10c4c1c7615812c55af56243daf984d2e53fd6f987311851e43510ff",
+    "lean/mx6/rational_seed_parameter_certificate/ModelBounds.lean": "cdceefe54af37c320eb1c91a8b9221087febaa2fed4cb526dcd15690958aa554",
+    "lean/mx6/rational_seed_parameter_certificate/FiniteMatrixBounds.lean": "50a7a92bdb225774ad1665f9f39598bbda963678e538960ea9886b2886996e37",
+    "lean/mx6/rational_seed_parameter_certificate/ModelRoot.lean": "ea715350872118d30ca22f6a8bf8930a2d9afd502e414e4557a1930ef481a17b"
+  }
+}

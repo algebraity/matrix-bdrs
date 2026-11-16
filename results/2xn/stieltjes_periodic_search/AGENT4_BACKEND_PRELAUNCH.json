@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T14:22:03.761225+00:00",
+  "stopped_utc": "2026-11-16T14:22:04.197864+00:00",
+  "source_hashes": {
+    "/hdd/math/matrix-bdrs/code/general/solver_backend_compare.py": "1bfe174113fa389f4822197ed22f1a667110f0d450a87d59f4e795c229077d0d",
+    "/hdd/math/matrix-bdrs/.work/backend-queries-20261116-1416/p6n3.smt2": "f120101e28f1320988eb3467fccbec5130f201de58cc4d83ae407a8c58a869fb",
+    "/hdd/math/matrix-bdrs/.work/backend-queries-20261116-1416/p7n3.smt2": "2e709aca1aebbdddd09cea6b271a0240e6c6ea1096ff04513531e778144afa2d"
+  },
+  "checker_sha256": "ff988bf6f68db410ababb948ff3d63b102e44dfcdfe974183746eb3881a46224",
+  "builder_sha256": "a1915d4ca64f65caae39904f708995709c463d76f67c0d84c55dce0052cebf88",
+  "waiting_workers": 4,
+  "inputs": [
+    {
+      "period": 6,
+      "terms": 3,
+      "assertions": 117,
+      "assertion_serializations_identical": true,
+      "commutative_polynomials_identical": true,
+      "backends_forwarding_exact_AST": [
+        "default_smt",
+        "smt_no_elimination",
+        "native_nlsat"
+      ],
+      "query_sha256": "f120101e28f1320988eb3467fccbec5130f201de58cc4d83ae407a8c58a869fb"
+    },
+    {
+      "period": 7,
+      "terms": 3,
+      "assertions": 134,
+      "assertion_serializations_identical": true,
+      "commutative_polynomials_identical": true,
+      "backends_forwarding_exact_AST": [
+        "default_smt",
+        "smt_no_elimination",
+        "native_nlsat"
+      ],
+      "query_sha256": "2e709aca1aebbdddd09cea6b271a0240e6c6ea1096ff04513531e778144afa2d"
+    }
+  ],
+  "solver_checks_run": 0,
+  "scope": "Full backend source review and exact polynomial/AST input forwarding audit. No solver search, physical orbit or proof-checked UNSAT claim."
+}

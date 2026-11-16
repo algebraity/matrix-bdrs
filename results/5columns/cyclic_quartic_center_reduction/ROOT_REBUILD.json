@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T06:34:25.918623+00:00",
+  "stopped_utc": "2026-11-16T06:37:49.232953+00:00",
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-c4-isolated/.work/lean",
+  "checked_files": 18,
+  "source_manifest_sha256": "88fbbc5e945f03227c268d7b4c91f050db01e01114919fa651ba72d083e9a356",
+  "all_frozen_hashes_match": true,
+  "log": "/hdd/math/matrix-bdrs/.work/root-c4-independent-lean.log",
+  "scope": "Generic complete actual-positive-kernel C4 coefficient-cone implication, arbitrary positive Z/q/invariant c/r and arbitrary positive phase gauges. Nineteen noncentral orbit coefficients plus uniform and target sign; no literal or full parametric-tail application inferred.",
+  "final_object_utc": "2026-11-16T06:37:49.071324+00:00"
+}

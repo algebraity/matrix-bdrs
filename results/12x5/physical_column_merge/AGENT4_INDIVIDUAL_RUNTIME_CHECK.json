@@ -1,0 +1,97 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-16T08:17:49.765371+00:00",
+  "traces": [
+    {
+      "trace": ".work/orbits/merge12x6-column2-individual-uniform5.jsonl",
+      "runtime_sha256": "6aa6e2c628c0e50dd3cae57d99d121898a40605c86edec778dd5a027f9154415",
+      "source_sha256": "17e2828891ef312c52a25a758494bd435cbf22edd911def1488dc26932c9e35f",
+      "resume_trace": ".work/orbits/merge12x6-column2-uniform5-endpoint.jsonl",
+      "resume_hash_verified": true,
+      "resume_last_checkpoint_variables": 11,
+      "merge_pair": [
+        2,
+        5
+      ],
+      "uniform_five_column_endpoint": true,
+      "initial_parameter": "0.17027657901302102497010355760302773020509192747340421192348003387451171875",
+      "old_checkpoint_parameter": "0.17027657901302102497010355760302773020509192747340421192348003387451171875"
+    },
+    {
+      "trace": ".work/orbits/merge12x6-column2-individual-weighted5.jsonl",
+      "runtime_sha256": "6aa6e2c628c0e50dd3cae57d99d121898a40605c86edec778dd5a027f9154415",
+      "source_sha256": "17e2828891ef312c52a25a758494bd435cbf22edd911def1488dc26932c9e35f",
+      "resume_trace": ".work/orbits/merge12x6-column2-free-weights-to5.jsonl",
+      "resume_hash_verified": true,
+      "resume_last_checkpoint_variables": 11,
+      "merge_pair": [
+        2,
+        5
+      ],
+      "uniform_five_column_endpoint": false,
+      "initial_parameter": "0.172612945307184992729567817239861779908365047031537642396870069205760955810546875",
+      "old_checkpoint_parameter": "0.172612945307184992729567817239861779908365047031537642396870069205760955810546875"
+    },
+    {
+      "trace": ".work/orbits/merge12x6-column3-individual-uniform5.jsonl",
+      "runtime_sha256": "6aa6e2c628c0e50dd3cae57d99d121898a40605c86edec778dd5a027f9154415",
+      "source_sha256": "17e2828891ef312c52a25a758494bd435cbf22edd911def1488dc26932c9e35f",
+      "resume_trace": ".work/orbits/merge12x6-column3-uniform5-endpoint.jsonl",
+      "resume_hash_verified": true,
+      "resume_last_checkpoint_variables": 11,
+      "merge_pair": [
+        3,
+        5
+      ],
+      "uniform_five_column_endpoint": true,
+      "initial_parameter": "0.0740136388037126949168761116146356218655345642065679356846885639242827892303466796875",
+      "old_checkpoint_parameter": "0.0740136388037126949168761116146356218655345642065679356846885639242827892303466796875"
+    },
+    {
+      "trace": ".work/orbits/merge12x6-column3-individual-weighted5.jsonl",
+      "runtime_sha256": "6aa6e2c628c0e50dd3cae57d99d121898a40605c86edec778dd5a027f9154415",
+      "source_sha256": "17e2828891ef312c52a25a758494bd435cbf22edd911def1488dc26932c9e35f",
+      "resume_trace": ".work/orbits/merge12x6-column3-free-weights-to5.jsonl",
+      "resume_hash_verified": true,
+      "resume_last_checkpoint_variables": 11,
+      "merge_pair": [
+        3,
+        5
+      ],
+      "uniform_five_column_endpoint": false,
+      "initial_parameter": "0.068064280557382966291033065002442778888662455738511880554142408072948455810546875",
+      "old_checkpoint_parameter": "0.068064280557382966291033065002442778888662455738511880554142408072948455810546875"
+    },
+    {
+      "trace": ".work/orbits/merge12x6-column4-individual-uniform5.jsonl",
+      "runtime_sha256": "6aa6e2c628c0e50dd3cae57d99d121898a40605c86edec778dd5a027f9154415",
+      "source_sha256": "17e2828891ef312c52a25a758494bd435cbf22edd911def1488dc26932c9e35f",
+      "resume_trace": ".work/orbits/merge12x6-column4-uniform5-endpoint.jsonl",
+      "resume_hash_verified": true,
+      "resume_last_checkpoint_variables": 11,
+      "merge_pair": [
+        4,
+        5
+      ],
+      "uniform_five_column_endpoint": true,
+      "initial_parameter": "0.3085741590463844302537930067716911534947410444829074549488723278045654296875",
+      "old_checkpoint_parameter": "0.3085741590463844302537930067716911534947410444829074549488723278045654296875"
+    },
+    {
+      "trace": ".work/orbits/merge12x6-column4-individual-weighted5.jsonl",
+      "runtime_sha256": "6aa6e2c628c0e50dd3cae57d99d121898a40605c86edec778dd5a027f9154415",
+      "source_sha256": "17e2828891ef312c52a25a758494bd435cbf22edd911def1488dc26932c9e35f",
+      "resume_trace": ".work/orbits/merge12x6-column4-free-weights-to5.jsonl",
+      "resume_hash_verified": true,
+      "resume_last_checkpoint_variables": 11,
+      "merge_pair": [
+        4,
+        5
+      ],
+      "uniform_five_column_endpoint": false,
+      "initial_parameter": "0.306208989416022254119127754345381954570459726028275326825678348541259765625",
+      "old_checkpoint_parameter": "0.306208989416022254119127754345381954570459726028275326825678348541259765625"
+    }
+  ],
+  "scope": "Initial runtime provenance and completed-resume binding only; active progress/endpoints not inspected."
+}

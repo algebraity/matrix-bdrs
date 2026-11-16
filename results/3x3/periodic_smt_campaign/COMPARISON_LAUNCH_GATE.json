@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "opened_utc": "2026-11-16T13:57:51.028897+00:00",
+  "source_hashes": {
+    "/hdd/math/matrix-bdrs/code/3x3/periodic_smt_campaign/comparison.py": "8049294ecdc6bfa85022ad8ed1328e5bb2f80f6599eb5268201bee565c706195",
+    "/hdd/math/matrix-bdrs/code/3x3/periodic_smt_campaign/query.py": "6d4128e2d2e1406d1ad82fb1a74180983a9b01509fffb7e42cf2df11bfa34019"
+  },
+  "receipts": [
+    "ROOT_COMPARISON_PRELAUNCH.json",
+    "AGENT4_COMPARISON_PRELAUNCH.json"
+  ],
+  "scope": "Pre-solve implementation/source audit only; all solver answers unverified until independently certified."
+}

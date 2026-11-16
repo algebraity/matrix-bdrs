@@ -1,0 +1,14 @@
+{
+  "recorded_utc": "2026-11-16T01:05:09.077055+00:00",
+  "algorithm": "SHA256",
+  "files": {
+    "results/24x6/rotating_six_cycle/witness.json": "22d639197b45ac2eb0febae0856dad40719c92b8333b004ef823a1d84011bd12",
+    "lean/24x6/rotating_six_cycle/Witness24.lean": "b104e58bbd99fadd5dc1d0fc74915f980c6c961f0aca63d795aff49e117dba81",
+    "lean/24x6/rotating_six_cycle/Counterexample24.lean": "5defc23a66b7b72bc9ac911e8e1050023cf808b449659237047d5baf64e1a996",
+    "lean/24x6/rotating_six_cycle/Binding24.lean": "0bfa3d698d86353f8de65d5cead887b794a63529ba8c1c50170fb0d0ca8cf68d",
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "code/24x6/rotating_six_cycle/check_lean.sh": "017a20b2752c9d2f18e1baf467699139e5ee3adcca6c2bce8c589c63823244b6",
+    "code/24x6/rotating_six_cycle/generate_lean.py": "f00b61c59921273a19027729f9134efd02618caa2f24f075636d2d0f508c2162"
+  }
+}

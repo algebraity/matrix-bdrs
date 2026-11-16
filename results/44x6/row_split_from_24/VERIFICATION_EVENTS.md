@@ -1,0 +1,4 @@
+- 2026-11-16T03:01:07.210443+00:00 to 2026-11-16T03:01:07.330331+00:00: PASS exact8 original updates, six distinct phases, positive probability marginals, unchanged auxiliary start and exact row lift.
+- 2026-11-16T03:02:33.673862+00:00 to 2026-11-16T03:02:33.801550+00:00: PASS exact8 original updates, six distinct phases, positive probability marginals, unchanged auxiliary start and exact row lift.
+- 2026-11-16T03:09:31.667119+00:00 to 2026-11-16T03:09:31.793548+00:00: PASS exact8 original updates, six distinct phases, positive probability marginals, unchanged auxiliary start and exact row lift.
+- 2026-11-16T03:11:50.659570+00:00 to 2026-11-16T03:11:50.781121+00:00: PASS exact8 original updates, six distinct phases, positive probability marginals, unchanged auxiliary start and exact row lift.

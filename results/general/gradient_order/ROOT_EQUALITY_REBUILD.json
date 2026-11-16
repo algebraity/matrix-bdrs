@@ -1,0 +1,18 @@
+{
+  "status": "PASS via complete frozen import-closure rebuilds",
+  "recorded_utc": "2026-11-16T08:22:15.054772+00:00",
+  "manifest_sha256": "151df5e025a217cb65c638593291166114e69162e849bc22530ca1813732c255",
+  "files_checked": 7,
+  "all_frozen_hashes_match": true,
+  "canonical_standalone_driver_run": false,
+  "coverage": [
+    {
+      "root_rebuild": "results/6columns/rotating_gradient_rank/ROOT_ORDER_REBUILD.json",
+      "started_utc": "2026-11-16T08:13:26.996857+00:00",
+      "stopped_utc": "2026-11-16T08:14:06.396745+00:00",
+      "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-opposite-order-isolated/.work/lean",
+      "lean_modules_covered": 5
+    }
+  ],
+  "scope": "Complete generic positive-gradient equality lemma; all five Lean modules compiled within the independent opposite-order chain. The standalone canonical equality driver was hash-checked but was not separately run."
+}

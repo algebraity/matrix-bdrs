@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T14:35:48.266596+00:00",
+  "stopped_utc": "2026-11-16T14:35:55.415191+00:00",
+  "manifest_sha256": "1be8b3e0a61748dbf0a50059229a2517c3100502a938283d6189697542e2e049",
+  "all_frozen_hashes_match": true,
+  "files_checked": 9,
+  "base_independent_rebuild": "results/2xn/bernoulli_momentum/ROOT_REBUILD.json",
+  "base_manifest_sha256": "d7a968242f40feb4b0f31c5e1fcda2b0eac74d1afa8686ef3312da3a13ef5806",
+  "base_modules_reused": 6,
+  "new_modules_compiled": [
+    "lean/2xn/transposition_comparison/RowTransposeComparison.lean"
+  ],
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-row-transposition-isolated/.work/lean",
+  "canonical_whole_driver_run": false,
+  "compiler_wrapper": "code/general/lean/check.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/root-row-transposition.log",
+  "scope": "One new generic Cauchy/transposition module independently compiled using6 needed byte-verified freshly rebuilt dependencies from the14-module Bernoulli cache (8 other cached modules unused). Componentwise weak/strict/proportional comparison and valid-original2x3 unequal-direction fixture; no normalized ordering or global convergence.",
+  "method": "Unchanged cryptographically checked base sources and byte-identical freshly rebuilt root oleans copied; every additional extension module independently compiled in dependency order.",
+  "all_target_module_objects_checked": 7,
+  "top_axioms": {
+    "BDRS.RowTransposeComparison.rowMap_le_transposed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.RowTransposeComparison.rowMap_lt_transposed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.RowTransposeComparison.rowMap_eq_transposed_of_proportional": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.RowTransposeComparison.original_relative_row_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.RowTransposeComparison.Fixture.valid_original_directions_differ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "post_checked_utc": "2026-11-16T14:41:18.990994+00:00",
+  "base_cache_modules_available": 14,
+  "unused_cached_modules": 8,
+  "base_dependencies_used": [
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+    "lean/2x2/implicit_energy/ScalarBridge.lean",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean"
+  ]
+}

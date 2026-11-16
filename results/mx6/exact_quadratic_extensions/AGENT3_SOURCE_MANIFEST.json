@@ -1,0 +1,9 @@
+{
+  "recorded_utc": "2026-11-16 04:45:32 UTC",
+  "scope": "Full analytic audit plus exact finite prerequisites; full infinite-family Lean pending",
+  "files": {
+    "proofs/mx6/exact_quadratic_extensions/PROOF.md": "aee0a88aa58a041427120885d42b5aaacc2684cba3fa4a4cb98ae6ee6973f318",
+    "code/mx6/exact_quadratic_extensions/check_prerequisites.py": "1bc601f33820b6eb1ca7bb3f46879fab73f82cc6f7667c548c4a500d99e6179b",
+    "results/24x6/reduced_crossratio_six_cycle/witness.json": "9e4024812b74a5dfd2102105b3a8f5880f41030a3b7b4f501bc9461b34f87211"
+  }
+}

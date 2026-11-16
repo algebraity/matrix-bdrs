@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T12:46:04.890655+00:00",
+  "stopped_utc": "2026-11-16T12:50:55.295857+00:00",
+  "cold_compilation_recorded_stop_utc": "2026-11-16 12:48:32 UTC",
+  "driver_exit_code": 0,
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-compact-eight-five-isolated/.work/lean",
+  "all_frozen_hashes_match": true,
+  "files_checked": 38,
+  "manifest_sha256": "8da85ff0af225ce09d0b896b1e8c95b71f943a782e5d0026d63bd4485357f043",
+  "entrypoint": "code/8x5/compact_state_six_cycle/check_lean.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/root-compact-eight-five-independent-lean.log",
+  "canonical_whole_driver_run": true,
+  "all31_module_exit_codes_zero": true,
+  "final_exact_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "post_check_recovery": {
+    "original_reporting_process_exit_code": 1,
+    "reason": "Reporting code incorrectly demanded every intermediate lemma list all3axioms; phase_gaps legitimately uses onlypropext. Cold Lean driver itself exited0.",
+    "original_reporting_script_sha256": "a3505afc0fb5a038cb54d54dfb1b61961e22d33f2706f45ac98dcce92392503f",
+    "corrected_reporting_script_sha256": "bd12bf255d66f21eb982359eac8759c631f412d3ad9f6eddd686aedc7aa71d1c",
+    "all_reported_axioms_subset_standard_three": true,
+    "all31_recorded_modules_match_frozen_dependency_order": true,
+    "verification_completed_utc": "2026-11-16T12:50:55.295857+00:00"
+  },
+  "scope": "Unconditional CompactEightFive positive actual8x5 input/start with fixed rational probability row marginals and uniform five column marginals, six distinct actual phases, least positive matrix-tail period6 and nonconvergence. All exact24-variable root/calibration/derivative/original-start premises discharged. Rank/row distinctions, root identity, family extensions and stability are outside this base top."
+}

@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T07:35:17.042564+00:00",
+  "stopped_utc": "2026-11-16T07:35:20.946956+00:00",
+  "precision": 150,
+  "jacobian_entries": 402,
+  "worst_scaled_error": "1.75033381979476626881506231570427075879723064121731275765223716678363917452177028600030543436804486826614925685698891589633749478275476495832141097768e-149",
+  "source_sha256": "0f3074497cebfcc3fa4652c0fac8ba1ea94c2b3bb6f3a24984485e239d60d869",
+  "method": "Independent raw six-step quotient recurrence differentiated in state and logistic mass;6/5column cases",
+  "scope": "Search evaluator only; no5columnendpointclaim"
+}

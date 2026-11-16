@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T12:08:30.068463+00:00",
+  "stopped_utc": "2026-11-16T12:08:36.184858+00:00",
+  "manifest_sha256": "3ade606f015f270ccd85d5e01eba15346d1d6c9b31dc7184c0209568d5963fcf",
+  "all_frozen_hashes_match": true,
+  "files_checked": 20,
+  "base_independent_rebuild": "results/general/auxiliary_log_drift/ROOT_ELEMENTARY_REBUILD.json",
+  "base_manifest_sha256": "96e0765c0a4ed292aa26f7b2537a1cb9a8a4f91432a55c7bda1249fb9b3be480",
+  "base_modules_reused": 15,
+  "new_modules_compiled": [
+    "lean/general/projective_cycle_realization/ProjectiveLift.lean",
+    "lean/general/auxiliary_log_drift/OriginalCycleScalars.lean"
+  ],
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-auxiliary-log-scalars-isolated/.work/lean",
+  "canonical_whole_driver_run": false,
+  "compiler_wrapper": "code/general/lean/check.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/root-auxiliary-log-scalars-independent-lean.log",
+  "scope": "Exact original auxiliary prefix formula, automatic phase-multiplier periodicity, literal p-step multiplier and kth-power formulas, and conditional strict same-phase growth for positive periodic profiles under explicit original-realization premises. Two added modules over byte-verified fresh15-module elementary core; no stronger arbitrary-bad-trajectory, local-basin or quantitative point-specific growth bound is included.",
+  "method": "Unchanged cryptographically checked base sources and byte-identical freshly rebuilt root oleans copied; every additional extension module independently compiled in dependency order."
+}

@@ -1,0 +1,118 @@
+{
+  "as_of_utc": "2026-11-16T06:37:22.253433+00:00",
+  "arithmetic": "mpmath120decimal guidance; independent exact/raw quotient derivative audits; no certified endpoint",
+  "runs": [
+    {
+      "rows": 18,
+      "round": "three_controls",
+      "started_utc": "2026-11-16T05:14:21.698468+00:00",
+      "stopped_utc": "2026-11-16T05:27:11.165990+00:00",
+      "completed_trials": 200,
+      "last_observed_utc": "2026-11-16T05:27:11.165990+00:00",
+      "approximate_endpoints": 0,
+      "trace": ".work/orbits/direct-uniform-18x6-batch.jsonl",
+      "finished_trace_sha256": "2aa4897345a2af3a4369cc8db64595edd70f8b6701f0fa51bbbdea2fe8b83dd7"
+    },
+    {
+      "rows": 18,
+      "round": "freeq4",
+      "started_utc": "2026-11-16T05:35:18.680372+00:00",
+      "stopped_utc": "2026-11-16T05:46:17.517632+00:00",
+      "completed_trials": 200,
+      "last_observed_utc": "2026-11-16T05:46:17.517632+00:00",
+      "approximate_endpoints": 0,
+      "trace": ".work/orbits/direct-uniform-18x6-freeq4-batch.jsonl",
+      "finished_trace_sha256": "02b1f6b950eccc2cc06e652be41c3d355780e72296c91894323bb850f64919f4"
+    },
+    {
+      "rows": 30,
+      "round": "three_controls",
+      "started_utc": "2026-11-16T05:14:21.702174+00:00",
+      "stopped_utc": "2026-11-16T05:32:40.366929+00:00",
+      "completed_trials": 200,
+      "last_observed_utc": "2026-11-16T05:32:40.366929+00:00",
+      "approximate_endpoints": 0,
+      "trace": ".work/orbits/direct-uniform-30x6-batch.jsonl",
+      "finished_trace_sha256": "dcf2d97e5a4bc3ed9509e83886cba7077725d74d34a852a4dbf97ad90589f5b0"
+    },
+    {
+      "rows": 30,
+      "round": "freeq4",
+      "started_utc": "2026-11-16T05:35:18.697156+00:00",
+      "stopped_utc": "2026-11-16T05:52:20.461261+00:00",
+      "completed_trials": 200,
+      "last_observed_utc": "2026-11-16T05:52:20.461261+00:00",
+      "approximate_endpoints": 0,
+      "trace": ".work/orbits/direct-uniform-30x6-freeq4-batch.jsonl",
+      "finished_trace_sha256": "265daac9f06ac75ff651832815d4b25c8062619a2e2e4c0b95736dfef261af20"
+    },
+    {
+      "rows": 42,
+      "round": "three_controls",
+      "started_utc": "2026-11-16T05:14:21.702111+00:00",
+      "stopped_utc": "2026-11-16T05:39:32.156007+00:00",
+      "completed_trials": 200,
+      "last_observed_utc": "2026-11-16T05:39:32.156007+00:00",
+      "approximate_endpoints": 0,
+      "trace": ".work/orbits/direct-uniform-42x6-batch.jsonl",
+      "finished_trace_sha256": "a649600a5d627e31b07f1157fe46464d3cda9849a10e8ff9dba5613fc0a4a644"
+    },
+    {
+      "rows": 42,
+      "round": "freeq4",
+      "started_utc": "2026-11-16T05:35:18.709925+00:00",
+      "stopped_utc": "2026-11-16T05:58:10.641147+00:00",
+      "completed_trials": 200,
+      "last_observed_utc": "2026-11-16T05:58:10.641147+00:00",
+      "approximate_endpoints": 0,
+      "trace": ".work/orbits/direct-uniform-42x6-freeq4-batch.jsonl",
+      "finished_trace_sha256": "d969268aad946de20a76103620fe3fd256f09e7059c9c2427bb5bedf4348a6be"
+    },
+    {
+      "rows": 44,
+      "round": "three_controls",
+      "started_utc": "2026-11-16T05:14:21.703314+00:00",
+      "stopped_utc": "2026-11-16T05:39:13.840940+00:00",
+      "completed_trials": 200,
+      "last_observed_utc": "2026-11-16T05:39:13.840940+00:00",
+      "approximate_endpoints": 0,
+      "trace": ".work/orbits/direct-uniform-44x6-batch.jsonl",
+      "finished_trace_sha256": "396b7b5baf6818208b85cd30f82992b7428e0764c01d4e9d986ff1aa1afc2f03"
+    },
+    {
+      "rows": 44,
+      "round": "freeq4",
+      "started_utc": "2026-11-16T05:35:18.714445+00:00",
+      "stopped_utc": "2026-11-16T05:58:14.340387+00:00",
+      "completed_trials": 200,
+      "last_observed_utc": "2026-11-16T05:58:14.340387+00:00",
+      "approximate_endpoints": 0,
+      "trace": ".work/orbits/direct-uniform-44x6-freeq4-batch.jsonl",
+      "finished_trace_sha256": "6f4d048e44aeeffcbe385bf92d8c9f20da4228abe2c2ea5765a2cd082e2a13d1"
+    },
+    {
+      "rows": 48,
+      "round": "three_controls",
+      "started_utc": "2026-11-16T05:14:21.695958+00:00",
+      "stopped_utc": "2026-11-16T05:45:14.274814+00:00",
+      "completed_trials": 200,
+      "last_observed_utc": "2026-11-16T05:45:14.274814+00:00",
+      "approximate_endpoints": 0,
+      "trace": ".work/orbits/direct-uniform-48x6-batch.jsonl",
+      "finished_trace_sha256": "618434f35f225b3ef512dca2f042207c762cde8c7c0cb74419f1ffd755215570"
+    },
+    {
+      "rows": 48,
+      "round": "freeq4",
+      "started_utc": "2026-11-16T05:35:18.698890+00:00",
+      "stopped_utc": "2026-11-16T05:59:53.170517+00:00",
+      "completed_trials": 200,
+      "last_observed_utc": "2026-11-16T05:59:53.170517+00:00",
+      "approximate_endpoints": 0,
+      "trace": ".work/orbits/direct-uniform-48x6-freeq4-batch.jsonl",
+      "finished_trace_sha256": "b211f9796e67f723681d44f02134f77c882f254678d7a6f78f5979060c8fc886"
+    }
+  ],
+  "scope": "Finite numerical search only; no UNSAT or uniform-row convergence conclusion",
+  "runtime_provenance": "RUNTIME_PROVENANCE.json pins original imported three-control version; four-control rounds capture source hashes once at import."
+}

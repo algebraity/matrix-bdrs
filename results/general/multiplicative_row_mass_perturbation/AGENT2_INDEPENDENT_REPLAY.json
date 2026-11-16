@@ -1,0 +1,17 @@
+{
+  "agent": "Agent2",
+  "started": "2026-11-16T13:32:27.368800+00:00",
+  "stopped": "2026-11-16T13:32:47.795191+00:00",
+  "status": "PASS independent raw-quotient and integer-selector reconstruction",
+  "certificate_sha256": "f3dfba0d9d64a68955641d42a4c734ebf2fcedc35dd5c359c8b56612cb7fdb3d",
+  "checker_sha256": "51088e112e38a49a3121d7b05515cb7bfccb29092308f2c4ea1ceae052f05208",
+  "source_count": 9,
+  "selected_count_cases": 8,
+  "arithmetic": "Exact integers and Fraction; no project or production imports",
+  "different_method": "Raw K/rowDen gradient calibration; dense generic selectors for Jhat; integer ceiling inequalities/divmod counts; unreduced all-oriented contrast comparisons; direct raw derivative changes",
+  "thresholds": {
+    "5": "1346666126861806988920311980043752981",
+    "6": "9665287637786090719219274818451494126"
+  },
+  "scope": "Finite premises and count packet only; universal all-N theorem and qualitative distinct extension use the separately fully reviewed analytic proofs. No new numerical root or actual-M openness."
+}

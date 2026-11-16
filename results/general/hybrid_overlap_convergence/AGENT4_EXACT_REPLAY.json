@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T12:38:41.618710+00:00",
+  "stopped_utc": "2026-11-16T12:38:41.632212+00:00",
+  "checker_sha256": "ecd4ac6aa8716a5f2ed7ca2cb3942ffbce89b9b77425f4a608f828974117d596",
+  "proof_sha256": "c46fd527a929ab0cb3fe9841201fc54a3a6f14c4360e9c4a60687d9c20eb0dad",
+  "python_version": "3.14.8",
+  "arithmetic": "exact Fraction/dual arithmetic",
+  "scope": "Exact separating example and raw derivative identities; universal bounds use the full proof",
+  "rank": 3,
+  "determinant": "16",
+  "gamma": "25",
+  "chi": "2/3",
+  "theta_r": "53/341",
+  "theta_c": "6389/11693",
+  "hybrid": "3536/11693",
+  "old_combined": "1527552/3987313",
+  "old_uniform": "4/9",
+  "raw_dual_derivative_entries_checked": 72,
+  "canonical_pairs_checked": 3,
+  "arbitrary_positive_pairs_checked": 1,
+  "row_spreads": [
+    [
+      "1",
+      "5",
+      "5"
+    ],
+    [
+      "5",
+      "1",
+      "25"
+    ],
+    [
+      "5",
+      "25",
+      "1"
+    ]
+  ],
+  "column_spreads": [
+    [
+      "1",
+      "25",
+      "5"
+    ],
+    [
+      "25",
+      "1",
+      "5"
+    ],
+    [
+      "5",
+      "5",
+      "1"
+    ]
+  ]
+}

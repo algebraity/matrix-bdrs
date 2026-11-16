@@ -1,0 +1,13 @@
+{
+  "recorded_utc": "2026-11-16 02:38:55 UTC",
+  "algorithm": "SHA256",
+  "files": {
+    "proofs/2xn/coefficient_cycle_exclusions/PROOF.md": "3895a7c8f4aaeaa8576f0d50ce0df188e7bb543c2331f67a2568b01d4bcb00ef",
+    "proofs/2xn/coefficient_cycle_exclusions/VERIFICATION.md": "800102d9cb4639e395c2f29875eb30332183eea224e526215d391f03c2628628",
+    "results/2xn/coefficient_cycle_exclusions/period_six_example.json": "86c006bdba1b13857b227f167e666f71033437fa8b2480d89704c3f76b094037",
+    "lean/2xn/coefficient_cycle_exclusions/PeriodSixSeparator.lean": "929845f909498228f0731cc22c89821350800bca66521deca86e5b4f8337ac85",
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean": "b40d6dd469ee6258e08fdb4827d63a14be9f72242f601a2c03eadf2fe3042e0c",
+    "lean/2xn/row_ratio_reduction/TwoRowCycles.lean": "5fef688579654f6ce669afc4cea67c7ddb046116b9ca8f14e8a367f1b536e716",
+    "code/2xn/coefficient_cycle_exclusions/check_lean.sh": "ba4cec6a48a03e56385fd8fa90d225d738d8a79eea48e55a9d0c275107ef5c63"
+  }
+}

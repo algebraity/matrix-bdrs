@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T08:27:53.020297+00:00",
+  "stopped_utc": "2026-11-16T08:28:17.035083+00:00",
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-projective-cycle-realization-isolated/.work/lean",
+  "all_frozen_hashes_match": true,
+  "files_checked": 9,
+  "manifest_sha256": "f5e31e07539cff0911ce66592bb7686540e8c3a20108c32b28f367674b514230",
+  "entrypoint": "code/general/projective_cycle_realization/check_lean.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/projective-cycle-realization-independent-lean.log",
+  "scope": "Arbitrary finite positive kernel and variable-gauge periodic direction profile, and normalized positive current-first pair-map roots: explicit actual original input/start, all-time tail, period equivalence, pairwise phase transfer and least-tail-period nonconvergence. Concrete interval-state root/literal binding remains separate."
+}

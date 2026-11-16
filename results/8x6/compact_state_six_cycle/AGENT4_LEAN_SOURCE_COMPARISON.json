@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T10:19:30.485357+00:00",
+  "shape": [
+    8,
+    6
+  ],
+  "period": 6,
+  "base_logic_comparisons": {
+    "IntegerChecks": {
+      "new_sha256": "bcb8282303ef750f5a4a42f65ce85ddd69b925e1ff7192461c2656374c67f241",
+      "audited_reference_sha256": "033de31b8815a6eea54a10e73dae151a925ec2745e3bad5414c63a73bec99a60",
+      "exact_equal_after_explicit_name_relabeling": true
+    },
+    "Probabilities": {
+      "new_sha256": "5cd87b343a037fc3ec28fcaf9a46b642158709c3d9d0155c56cd7b9a573bb3fb",
+      "audited_reference_sha256": "48e520b0e258801e08a10e2ac64afa529b358b146f8676c351dfaf82a5463a38",
+      "exact_equal_after_explicit_name_relabeling": true
+    },
+    "Rounding": {
+      "new_sha256": "3f9aae8ecb3d80fa9258a7ffa991b9750be882d988a793728a3cbd0486032f14",
+      "audited_reference_sha256": "fc037db07e747f055993bfddb34342fce1068fcc619641e81667709e0b9b9b84",
+      "exact_equal_after_explicit_name_relabeling": true
+    },
+    "SelectorCheck": {
+      "new_sha256": "f0d74be58ff5aeeb1b5a4f17ce54ea6e5108bc336c86d534112c7939ec3fdc24",
+      "audited_reference_sha256": "0e43abf07747d1ab20adcd5d332828a35c8af47ec5acc2c5d49638d30de9ed05",
+      "exact_equal_after_explicit_name_relabeling": true
+    },
+    "CenterBounds": {
+      "new_sha256": "098644c5004e1eca3d1668e3325876622dc141f2fa28cb1eb27e01802d3f91a7",
+      "audited_reference_sha256": "2478f6205545fee8fff8295bad4e79b1bad9d33b89903499ecbf530e38800002",
+      "exact_equal_after_explicit_name_relabeling": true
+    },
+    "Root": {
+      "new_sha256": "6f1d2f31df2ef6ab02948cc03c8f2b51dcdfa82539d9d9cb53dbe6091b814151",
+      "audited_reference_sha256": "4844cc440c6204be9e740009a390e541ffc5c307023b153d84ba42e2f317b60c",
+      "exact_equal_after_explicit_name_relabeling": true
+    },
+    "Physical": {
+      "new_sha256": "d79dc43c2508b18eac2901b6e637bdb791307f880adfa9206992b1f6b3d3992f",
+      "audited_reference_sha256": "4c90ffc8ac144227a2ef1ac0a9b91677b41dc42c7033e6d8fa988ed54df4df39",
+      "exact_equal_after_explicit_name_relabeling": true
+    },
+    "Counterexample": {
+      "new_sha256": "10a71ae98ce6b31f460a6f0c50279292d4c5f56aef97faa0263ee7731db04e54",
+      "audited_reference_sha256": "70c798cec289d30a28bb55fe9da9811b1c669eb0df10a3e8c396b97110914786",
+      "exact_equal_after_explicit_name_relabeling": true
+    }
+  },
+  "all22_generic_dependency_hashes_equal_frozen9": true,
+  "data_wrapper_read": "RowsFin8; ColsFin6; TimesFin6; ControlsFin30; anchor5; N256 in all bound/root modules"
+}

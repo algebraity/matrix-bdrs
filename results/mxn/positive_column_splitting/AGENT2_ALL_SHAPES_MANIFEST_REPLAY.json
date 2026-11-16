@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T10:05:31.829418+00:00",
+  "stopped_utc": "2026-11-16T10:05:31.848855+00:00",
+  "manifest_sha256": "572df8054054e5bc4e077345cd721a9d1b2b75a8e64a5dbe1aaa18256e09bea8",
+  "files_checked": 79,
+  "lean_modules": 63,
+  "scope": "Unconditional positive original six-cycle failures with probability marginals at every m>=12,n>=5 and every m>=9,n>=6, allowing copied row/column directions",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "method": "Independent frozen SHA256 match following complete3newsource semantic read; no duplicate compilation"
+}

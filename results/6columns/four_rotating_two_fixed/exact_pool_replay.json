@@ -1,0 +1,76 @@
+{
+  "columns": 6,
+  "period": 4,
+  "permutation": [
+    3,
+    0,
+    1,
+    2,
+    4,
+    5
+  ],
+  "column_marginals": "uniform 1/6",
+  "python": "3.14.8",
+  "replay_arithmetic": "unbounded exact rational; no solver",
+  "replay_solver_variables": 0,
+  "replay_solver_assertions": 0,
+  "checker_sha256": "5a7792384bd93110044d89bb2c19877ea244b5e7fc310006745b9b481ce2fe92",
+  "checks": [
+    {
+      "started_utc": "2026-11-16T05:04:14.596292+00:00",
+      "stopped_utc": "2026-11-16T05:04:18.080889+00:00",
+      "trace": ".work/orbits/embedded-four-cycle-pools.jsonl",
+      "trace_sha256": "59dd52aafe18cb7418aa45ffd43223a81a6722d9a9d7bccab15b0aee2febba7f",
+      "queries": 40,
+      "statuses": {
+        "unsat": 40
+      },
+      "exact_farkas_certificates_checked": 40,
+      "exact_interpolation_candidates_checked": 0,
+      "minimum_pool_blocks": 527,
+      "maximum_pool_blocks": 539,
+      "expanded_rows_in_farkas_checks": 71676,
+      "search_started_utc": "2026-11-16T04:33:59.032558+00:00",
+      "search_stopped_utc": "2026-11-16T04:34:06.081192+00:00",
+      "search_arithmetic": "mpmath120digit basis guidance, exact Fraction primal/dual checks"
+    },
+    {
+      "started_utc": "2026-11-16T05:04:18.089258+00:00",
+      "stopped_utc": "2026-11-16T05:05:13.858811+00:00",
+      "trace": ".work/orbits/embedded-four-admissible-pools.jsonl",
+      "trace_sha256": "673e7bcfce85b013e9c0c0d0d914d2fe5a23a408b854a838d6de46c4ee5ee73b",
+      "queries": 300,
+      "statuses": {
+        "unsat": 300
+      },
+      "exact_farkas_certificates_checked": 300,
+      "exact_interpolation_candidates_checked": 0,
+      "minimum_pool_blocks": 974,
+      "maximum_pool_blocks": 1007,
+      "expanded_rows_in_farkas_checks": 1042998,
+      "search_started_utc": "2026-11-16T04:41:00.745668+00:00",
+      "search_stopped_utc": "2026-11-16T04:43:11.531743+00:00",
+      "search_arithmetic": "mpmath140digit basis guidance, exact Fraction primal/dual checks"
+    },
+    {
+      "started_utc": "2026-11-16T05:05:13.902789+00:00",
+      "stopped_utc": "2026-11-16T05:07:20.812925+00:00",
+      "trace": ".work/orbits/embedded-four-chiral-pools.jsonl",
+      "trace_sha256": "b2e36196c1970c3d0dad37d6a930d029ad8f59f67f0189d1e8b7670e7c358325",
+      "queries": 300,
+      "statuses": {
+        "unsat": 300
+      },
+      "exact_farkas_certificates_checked": 300,
+      "exact_interpolation_candidates_checked": 0,
+      "minimum_pool_blocks": 2183,
+      "maximum_pool_blocks": 2224,
+      "expanded_rows_in_farkas_checks": 2338110,
+      "search_started_utc": "2026-11-16T04:55:10.464334+00:00",
+      "search_stopped_utc": "2026-11-16T05:00:24.405016+00:00",
+      "search_arithmetic": "mpmath160digit basis guidance, exact Fraction primal/dual checks"
+    }
+  ],
+  "verification": "PASS",
+  "scope": "Fixed finite pools only; no global period/column-count conclusion"
+}

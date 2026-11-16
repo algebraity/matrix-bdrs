@@ -1,0 +1,81 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T12:45:16.160861+00:00",
+  "stopped_utc": "2026-11-16T12:45:16.164465+00:00",
+  "checker_sha256": "a65a857429118bd52722fb992cae4fcf17cf594d1330d1635e984ab286825b8b",
+  "proof_sha256": "be5790709f913ddd83cc6fb1f1cf948d58bcf55f94a06fdbc732f7613a0fcf47",
+  "numerator_coefficients": [
+    13,
+    28,
+    6,
+    -21,
+    -19,
+    -16,
+    -6,
+    15
+  ],
+  "positive_coefficients_after_shift_by_four": [
+    198813,
+    366940,
+    287210,
+    123835,
+    31821,
+    4880,
+    414,
+    15
+  ],
+  "sample_boundary_records": [
+    {
+      "L": "4",
+      "T_boundary": "128/5",
+      "theta_r": "13/63",
+      "theta_c": "4474/9999",
+      "new_all_row_marginal_upper": "1105/3333",
+      "old_uniform": "9/25",
+      "old_combined_uniform_rows": "276250/629937"
+    },
+    {
+      "L": "5",
+      "T_boundary": "50",
+      "theta_r": "53/341",
+      "theta_c": "235/469",
+      "new_all_row_marginal_upper": "156/469",
+      "old_uniform": "4/9",
+      "old_combined_uniform_rows": "67392/159929"
+    },
+    {
+      "L": "8",
+      "T_boundary": "512/3",
+      "theta_r": "107/1241",
+      "theta_c": "25754/45059",
+      "new_all_row_marginal_upper": "2145/6437",
+      "old_uniform": "49/81",
+      "old_combined_uniform_rows": "3127410/7988317"
+    },
+    {
+      "L": "16",
+      "T_boundary": "14336/17",
+      "theta_r": "113/3003",
+      "theta_c": "8930506/14352435",
+      "new_all_row_marginal_upper": "318937/956829",
+      "old_uniform": "225/289",
+      "old_combined_uniform_rows": "3133874962/8620072461"
+    },
+    {
+      "L": "100",
+      "T_boundary": "3920000/101",
+      "theta_r": "1167/225589",
+      "theta_c": "97604041210/147900000303",
+      "new_all_row_marginal_upper": "497979793/1493939397",
+      "old_uniform": "9801/10201",
+      "old_combined_uniform_rows": "1026138157415386/3033146651668497"
+    }
+  ],
+  "raw_spread_cases": 5,
+  "marginal_cases": 15,
+  "arithmetic": "Exact unbounded integers and Fractions; complete polynomial identity",
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "scope": "Polynomial positivity identity and finite raw spread/marginal examples; all-real family/global convergence is supplied by the complete written proof"
+}

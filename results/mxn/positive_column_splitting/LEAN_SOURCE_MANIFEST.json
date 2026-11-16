@@ -1,0 +1,27 @@
+{
+  "recorded_utc": "2026-11-16 10:01:19 UTC",
+  "final_object_utc": "2026-11-16 09:56:39.417423 UTC",
+  "scope": "Exact original all-time matrix+auxiliary column-copy lift, phase equality and ordinary convergence equivalence for copied starts",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "local_import_closure": [
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/mxn/positive_column_splitting/PositiveColumnSplit.lean"
+  ],
+  "dependency_order": [
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/mxn/positive_column_splitting/PositiveColumnSplit.lean"
+  ],
+  "files": {
+    "code/general/lean/check.sh": "130172884add6046fbc2183a354c23bca6c0520d85d2d5b73d5e824f501446ff",
+    "code/mxn/positive_column_splitting/check_lean.sh": "0df9113dcff0c7c5bcf363cb854b6c60a803f7a83e528d3a9e720dde781d8d3f",
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "lean/mxn/positive_column_splitting/PositiveColumnSplit.lean": "6ff3c6057f30c90a2e3e53be2fb3c1b6a16a2002aa0f714b249ec20fe4321f98"
+  }
+}

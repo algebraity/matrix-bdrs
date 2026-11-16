@@ -1,0 +1,27 @@
+{
+  "status": "PASS: exact six distinct matrix phases and eight original updates",
+  "started_utc": "2026-11-16T03:11:50.659570+00:00",
+  "stopped_utc": "2026-11-16T03:11:50.781121+00:00",
+  "matrix_size": [
+    44,
+    6
+  ],
+  "period": 6,
+  "classification": "positive row-splitting lift; not a primitive counterexample",
+  "arithmetic": "fractions.Fraction, unbounded integers",
+  "python": "3.14.8",
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "interval_precision": "not used; exact algebraic lift and local Lean theorem",
+  "positive_probability_marginals": true,
+  "valid_original_start": true,
+  "all_eight_states_positive": true,
+  "auxiliary_matches_base": true,
+  "matrix_lift_matches_base": true,
+  "six_distinct_matrix_phases": true,
+  "distinct_proportional_row_classes": 24,
+  "exact_max_crossratio": "295147905179352825856",
+  "witness_sha256": "8594530cfa7d8cee0269621ddcb701f75144fdd4339be448a53f21fe052dcc59",
+  "base_sha256": "22d639197b45ac2eb0febae0856dad40719c92b8333b004ef823a1d84011bd12"
+}

@@ -1,0 +1,11 @@
+# Agent3 full polynomial-periodic-cut proof review
+
+Recorded 2026-11-16T13:24:22.822970+00:00. All seven sections fully read: **analytic PASS**. Proof SHA256 `36d347f7e78ffdc58721e2d795900bfae2858549ca53a4a51f6df1317a3b508a`. The complete new algebraic gauge/profile/cut client remains separate from the already kernel-checked component theorems; no solver implementation or checked UNSAT result is inferred by this review.
+
+The row/column gauge identity and anchor renormalization preserve positive projective cycles, while canonical first row/column1 leave phase0 free. The positive cleared-input and row-denominator polynomial equations are equivalent to the actual normalized Sinkhorn transitions; the optional positive auxiliary formulation has degree at most3 and uniquely reconstructs its positive denominators. A merely nonconstant profile suffices for the original recentered input/start failure; full current-phase injectivity is not assumed. No2/no3 correctly remove proper divisors for queried periods4/5/6.
+
+The hybrid exclusion must be applied to actual inputKdiag(q0), and the full exact spread/cross-ratio invariance supplies that step. The attained maximum constraints are exact because every cleared denominator is positive; all six reciprocal ratio lists were independently checked by direct canonical-matrix algebra. The symmetric row/column spreads and exact globalg bound retain positivity and the g=1 endpoint.
+
+For nonnegative chi,u,v the minimum-product equivalence gives all four NONSTRICT polynomial cuts, with every denominator cancellation using g+1>0. Equality at1/3 remains allowed. The canonical unbounded-family locus A=B,AC=1,D=1,C>=4 and c0=c1 has the displayed correctly cleared threshold. Its extra negated conjunction is redundant under the exact hybrid cut and supplies no new feasibility theorem or unmeasured performance claim.
+
+Finite parameter boxes/marginal floors are search restrictions, not gauge identities or universal completeness. Raw box bounds need not survive canonicalization. Arbitrary rank, permutation, stationary-linear-advance or covariance restrictions cannot be added to a general query without changing scope. SAT still needs fixed-data/root/original-start certification, and unchecked solver UNSAT remains unverified. The formal profile/recentered exclusion client is the next separate task.

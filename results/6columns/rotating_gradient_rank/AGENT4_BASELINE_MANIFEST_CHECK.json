@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-16T07:55:19.867541+00:00",
+  "manifests": {
+    "LEAN_RANK_SOURCE_MANIFEST.json": {
+      "sha256": "bf291ec0d41ff61dd5480e05f83c008d2a96a727de47854399bb6644df2ea649",
+      "files": 7,
+      "modules": 5,
+      "all_files_match": true
+    },
+    "LEAN_PRIMITIVE_SOURCE_MANIFEST.json": {
+      "sha256": "7fac10dd72a0c335a97adcbdc4e3a49f6df0a90bd1190b59924d73ccf9f473ed",
+      "files": 8,
+      "modules": 6,
+      "all_files_match": true
+    }
+  },
+  "scope": "Frozen rank-factorization and primitive-pair baseline hashes; no duplicate compilation and no stronger order/rank refinements promoted"
+}

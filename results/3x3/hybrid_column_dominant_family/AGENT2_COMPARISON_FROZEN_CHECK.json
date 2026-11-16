@@ -1,0 +1,14 @@
+{
+  "agent": "Agent2",
+  "started": "2026-11-16T13:25:30.029543+00:00",
+  "stopped": "2026-11-16T13:25:30.030625+00:00",
+  "status": "PASS full source/semantic/hash audit; no Agent2 compilation",
+  "manifest_sha256": "c27216570cc822976c9e70849936295c218cd4d2a50bd2eae0bc0193bcb43522",
+  "file_count": 27,
+  "module_count": 22,
+  "new_source_sha256": "58f20f59b6cd158be57f669f150b2c42cd216784f9e315d730138bd87337eae3",
+  "unchanged_base_file_count": 24,
+  "source_scope": "All real L>=4 at exact threshold T0 and uniform row masses: conservative new hybrid certificate<1/3; exact older overlap product and sharp squared crossratio>1/3. Row cross bounds and attainers exact, degree-seven shifted coefficients all positive. Actual all-start convergence comes from separate unchanged family theorem.",
+  "read_complete_new_module": true,
+  "old_generic_sources_unchanged": true
+}

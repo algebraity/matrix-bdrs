@@ -1,0 +1,11 @@
+{
+  "agent": "Agent2",
+  "status": "PASS complete four new source semantics and final frozen hash closure; no compiler",
+  "started_utc": "2026-11-16T14:52:50.068668+00:00",
+  "stopped_utc": "2026-11-16T14:52:50.069733+00:00",
+  "manifest_sha256": "40edd50eb8bebfab7459194dc3fec47e856b23e1b025b3d4e6948d391bdd4e18",
+  "module_count": 15,
+  "file_count": 19,
+  "all_hashes_match": true,
+  "scope": "Unconditional finite positive matrix INPUT comparison: if0<m<=a_i/b_i<=M, actual/dual component ratio lies in[1/cap,1], cap=(m+M)^2/(4mM); log errors lie in[-logcap,0], Hilbert oscillation<=logcap with no factor2. Exact cap logcosh and quadratic logspread forms. Two-row scalarMap F(x,y) vsF(x^2/y,x^2/y) is explicitly identified and bounded bylog((x+y)^2/(4xy))=2logcosh((logx-logy)/2)<=(logx-logy)^2/4. Includes equalspread/constant cases, arbitrary positive marginals without equal-total or normalization assumptions. No velocity decay/summability/energy/global2xn convergence or new periodic exclusion."
+}

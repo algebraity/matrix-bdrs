@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T10:27:09.748324+00:00",
+  "stopped_utc": "2026-11-16T10:27:25.768230+00:00",
+  "manifest_sha256": "e26d522d53283ff77e33b57bac012722d0a95f842a0af8ecc4e079c695b79043",
+  "all_frozen_hashes_match": true,
+  "files_checked": 41,
+  "base_independent_rebuild": "results/8x6/compact_state_six_cycle/ROOT_REBUILD.json",
+  "base_manifest_sha256": "8b658afee7dd36fe4749a1819cf427c0c3d0a0e89798a770bdfb46d4c41d6e40",
+  "base_modules_reused": 31,
+  "new_modules_compiled": [
+    "lean/8x6/compact_state_six_cycle/CompactEightStructure.lean",
+    "lean/8x6/compact_state_six_cycle/CompactEightStrongCounterexample.lean"
+  ],
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-compact-eight-structure-isolated/.work/lean",
+  "canonical_whole_driver_run": false,
+  "compiler_wrapper": "code/general/lean/check.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/compact-eight-structure-independent-lean.log",
+  "scope": "Same compact eight-by-six exact root: rank six and all eight actual input row directions pairwise nonproportional.",
+  "method": "Unchanged cryptographically checked base sources and byte-identical freshly rebuilt root oleans copied; every additional extension module independently compiled in dependency order."
+}

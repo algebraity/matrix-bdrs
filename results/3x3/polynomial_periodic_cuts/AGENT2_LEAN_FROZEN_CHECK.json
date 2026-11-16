@@ -1,0 +1,18 @@
+{
+  "agent": "Agent2",
+  "started": "2026-11-16T13:33:34.617984+00:00",
+  "stopped": "2026-11-16T13:33:34.619184+00:00",
+  "status": "PASS complete two-source semantic and frozen-hash audit; no Agent2 compiler",
+  "manifest_sha256": "9c352e410f98fc1e3da7c213a04d373c5dcd041a94c5a4e4a2d312a9f13d3f1d",
+  "file_count": 26,
+  "module_count": 22,
+  "new_sources": [
+    "lean/3x3/polynomial_periodic_cuts/HybridProfiles.lean",
+    "lean/3x3/polynomial_periodic_cuts/HybridPolynomialCuts.lean"
+  ],
+  "unchanged_prior_hybrid_lean_sources": 18,
+  "old_hybrid_example_not_needed_in_closure": [
+    "lean/general/hybrid_overlap_convergence/HybridExample3.lean"
+  ],
+  "scope": "Arbitrary finite positive shape/equal total; arbitrary positive gauges/free initial pair/repeated current values allowed; hybrid>=1/3 and four exact nonstrict polynomial cuts. Exact finite maxima/canonical gauge/query-emitter and structural clauses retain separate bindings."
+}

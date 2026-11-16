@@ -1,0 +1,16 @@
+{
+  "observed_exit_zero_utc": "2026-11-16T05:06:27.596316+00:00",
+  "command": "bash code/mx6/seed_parameter_six_cycle/check_compact_lean.sh 30",
+  "exit_code": 0,
+  "frozen_manifest_sha256": "48537bcceab6c1c1167b9d1b178a8e88a8f94f0cbcb787e9644566ae9e2ac05f",
+  "manifest_files_checked": 32,
+  "local_import_closure_size": 27,
+  "top_object_completed_utc": "2026-11-16T05:03:41.825171+00:00",
+  "build_log_sha256": "9f9db2ec277f33248656d4f83169a0454231051ba1a85d9c5491db9560eb6e79",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Complete real-root, valid-original-initialization, six distinct actual phases, nonconvergence and all30 actual row pairs nonproportional at the same root; separate compact model."
+}

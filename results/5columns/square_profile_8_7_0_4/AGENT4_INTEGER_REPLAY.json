@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T07:14:59.642755+00:00",
+  "stopped_utc": "2026-11-16T07:14:59.644718+00:00",
+  "columns": 5,
+  "period": 4,
+  "profile": [
+    "256",
+    "128",
+    "1",
+    "16",
+    "1"
+  ],
+  "arithmetic": "Unbounded integers: direct625 expansion and raw squared-difference sum; Fraction only for target",
+  "coefficient_equalities": 70,
+  "positive_raw_square_weights": 7,
+  "positive_monomial_orbit_weights": 20,
+  "minimum_residual_monomial_coefficient": 92996,
+  "raw_square_weights_equal_exact_floors": true,
+  "separator": [
+    7,
+    184767,
+    5,
+    -19,
+    6
+  ],
+  "target_dot": "-108097/202753",
+  "closed_marginal_threshold": "12288/181825",
+  "threshold_between": [
+    "1/15",
+    "1/14"
+  ],
+  "fresh_uniform_four_target_negative": true,
+  "fixed_pair_uniform_six_merge": "Analytic bridge audited separately",
+  "local_profile_openness": "All20residualcoefficientsstrict and targetnegative; no numerical radius",
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "hashes": {
+    "results/5columns/square_profile_8_7_0_4/integer_witness.json": "19b35ab3ae89f672b3792cd577e4ab90efa79e7bec74f2153c74ae56e696300d",
+    "results/5columns/square_profile_8_7_0_4/witness.json": "658671464fa46d2d6a085ff0ef6c8255953256c302391d26f60b8f146d49feac",
+    "code/5columns/square_profile_8_7_0_4/check_integer.py": "8d3f9a0447cab91fb976e7b227119ad3a925c5af039efdd43f1604ecae076b1d",
+    "code/5columns/square_profile_8_7_0_4/independent_integer_audit.py": "58ec45522f8e2862124a0d265124f65125882d1dbcf78f7032065083dfac166e"
+  },
+  "scope": "Separate exact integer polynomial packet, full literal identity independently checked. Actual phase implication analytic; concrete Lean binding pending."
+}

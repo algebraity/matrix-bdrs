@@ -1,0 +1,44 @@
+{
+  "recorded_utc": "2026-11-16T13:52:19.784085+00:00",
+  "final_object_utc": "2026-11-16T13:52:00.812694+00:00",
+  "scope": "CONDITIONAL convergence transfer only. For any positive two-row matrix/equal positive marginal totals/arbitrary positive original start, an explicit assumption that EVERY positive exact scalar recurrence for its k,c,rho converges to SOME positive limit implies actual matrix convergence to positive scaling factors with both prescribed marginals. Scalar convergence is an UNRESOLVED premise, not discharged here. Also common nonzero column-mass scaling invariance of scalarMap. No universal2xn theorem, energy, periodic exclusion or numerical result.",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "new_sources": [
+    "lean/2xn/scalar_convergence_transfer/TwoRowConvergenceTransfer.lean"
+  ],
+  "dependency_order": [
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean",
+    "lean/2xn/row_ratio_reduction/RowRatio.lean",
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean",
+    "lean/2xn/scalar_convergence_transfer/TwoRowConvergenceTransfer.lean"
+  ],
+  "local_import_closure": [
+    "lean/2xn/row_ratio_reduction/RowRatio.lean",
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean",
+    "lean/2xn/scalar_convergence_transfer/TwoRowConvergenceTransfer.lean",
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean"
+  ],
+  "top_theorems": [
+    "BDRS.TwoRow.scalarMap_mass_scaling",
+    "BDRS.TwoRow.original_converges_of_scalar_convergence"
+  ],
+  "files": {
+    "code/2xn/scalar_convergence_transfer/check_lean.sh": "d7fe86bfae572cf3e7c7fe0ba57dbfa8b3a944065472fee6aa818c4ee65c1084",
+    "code/general/lean/check.sh": "130172884add6046fbc2183a354c23bca6c0520d85d2d5b73d5e824f501446ff",
+    "lean/2xn/row_ratio_reduction/RowRatio.lean": "344fe151fa37a2011ca77ae1a87bf6752d767006929fca8f16d0a2257f20968a",
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean": "71ab7e2a9daeef0466a8027c2c6ef3ce28c89334a63e2b0f9ca7ba88bcc61b91",
+    "lean/2xn/scalar_convergence_transfer/TwoRowConvergenceTransfer.lean": "4978cb0d667874fc5797a16f5f534c69e96d0b042a7126a2fa9db321329f0738",
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+    "results/2xn/row_ratio_reduction/source_fingerprints.json": "19a7172d0889f650d6ee6c8d6465c576745c771423929b814b829f29d200c31e"
+  }
+}

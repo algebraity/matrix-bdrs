@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "checked_utc": "2026-11-16T12:05:49.142032+00:00",
+  "manifest_sha256": "45fce2921598ec143265831856cf75931faebbe62306c81f90b5951c3f758bf4",
+  "generic_hashes_unchanged": 22,
+  "new_base_sources": 9,
+  "comparisons": [
+    {
+      "source": "lean/9x5/compact_state_six_cycle/CompactNineFiveIntegerChecks.lean",
+      "sha256": "27e1db6a821f2b60c0bb09c1e59aef04e8d860ac01a59d8ca22c000e4c83d634",
+      "full_body_equal_after_explicit_names_doc_and_numeric_cap256_to512": true
+    },
+    {
+      "source": "lean/9x5/compact_state_six_cycle/CompactNineFiveProbabilities.lean",
+      "sha256": "e1064544fa965f7344463e511748d420d3aa566a631389bcd30a7b2148fd1bcd",
+      "full_body_equal_after_explicit_names_doc_and_numeric_cap256_to512": true
+    },
+    {
+      "source": "lean/9x5/compact_state_six_cycle/CompactNineFiveRounding.lean",
+      "sha256": "d77cf55932679d0f0be75c872b27f3a7121639dc089bbaa81b1ec0a0aa74ee94",
+      "full_body_equal_after_explicit_names_doc_and_numeric_cap256_to512": true
+    },
+    {
+      "source": "lean/9x5/compact_state_six_cycle/CompactNineFiveCenterBounds.lean",
+      "sha256": "9e51ae7041569edc9402e63ec983a5fbea27f433ed8c846cf1926468817898d6",
+      "full_body_equal_after_explicit_names_doc_and_numeric_cap256_to512": true
+    },
+    {
+      "source": "lean/9x5/compact_state_six_cycle/CompactNineFiveSelectorCheck.lean",
+      "sha256": "074a9bc6e8f916824dfcc957d5936ec469aaaf59dc76e7e3e802f66599ac9897",
+      "full_body_equal_after_explicit_names_doc_and_numeric_cap256_to512": true
+    },
+    {
+      "source": "lean/9x5/compact_state_six_cycle/CompactNineFivePhysical.lean",
+      "sha256": "6e5bef0088cd5f1ed03bb62c0dad550fe24e2fcb081b7bbe7159216ee61a9689",
+      "full_body_equal_after_explicit_names_doc_and_numeric_cap256_to512": true
+    },
+    {
+      "source": "lean/9x5/compact_state_six_cycle/CompactNineFiveRoot.lean",
+      "sha256": "e9faabdc731ecd8e3b1b1c83b320c8a811cf3155fbe9aa7c658ffb968b952d5d",
+      "full_body_equal_after_explicit_names_doc_and_numeric_cap256_to512": true
+    },
+    {
+      "source": "lean/9x5/compact_state_six_cycle/CompactNineFiveCounterexample.lean",
+      "sha256": "24835c06f7b27caa9e5de23b08c573b0ccb65c4ac3b042c045100f1e7317f4c0",
+      "full_body_equal_after_explicit_names_doc_and_numeric_cap256_to512": true
+    }
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Unconditional positive original9x5 uniform-column probability-marginal counterexample, six distinct actual matrix phases, least tail period6 and nonconvergence; rank/row distinctions/root identity/stability excluded from this base top"
+}

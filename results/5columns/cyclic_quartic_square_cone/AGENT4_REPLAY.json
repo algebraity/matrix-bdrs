@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T07:06:15.374064+00:00",
+  "stopped_utc": "2026-11-16T07:06:15.381985+00:00",
+  "arithmetic": "Unbounded integer multiset/index-permutation reconstruction",
+  "monomials": 70,
+  "invariant_basis": 20,
+  "raw_squares": 150,
+  "primitive_squares": 39,
+  "optional_center_deficits": 9,
+  "all_saved_raw_representatives_and_positive_divisors_match": true,
+  "four_term_SOS_coefficient_identity": true,
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "hashes": {
+    "results/5columns/cyclic_quartic_square_cone/catalogue.json": "7ee54a2e3272fd34455d6763c02fd4c2c16b454edfe44dd8c65803d4d0e05e88",
+    "code/5columns/cyclic_quartic_square_cone/check.py": "fc0cc4d9eb60d2313dc91fae22c2c9444305ccd7b73e2312f98c8e9b1492dd4c",
+    "proofs/5columns/cyclic_quartic_square_cone/PROOF.md": "9632c0e82a8fd05f32006baf4beb129e0f4913ead7ee97753551fb893f2b1419",
+    "code/5columns/cyclic_quartic_square_cone/independent_audit.py": "80ba0471cf8c41578d4968f226d44e4af4635dc78bda7b6515800927679c7a08"
+  },
+  "scope": "Catalogue and analytic sufficient-cone audit only. No feasibility query, new excluded profile, or complete specialized Lean theorem."
+}

@@ -1,0 +1,18 @@
+{
+  "status": "SEMANTIC_PASS",
+  "checked_utc": "2026-11-16T11:22:08.451958+00:00",
+  "hashes": {
+    "code/general/periodic_row_kernel_controls_generic.py": "16729d3879af86fabc74e5014f03621b46cc86c77b1244dc6bd687b873572353",
+    "code/general/remove_rows_generic.py": "333cb513e6e6fea77ac4f690af4ea78be5b5e305073d3e89663c41ba4f7c88c8",
+    "code/general/periodic_row_kernel_controls.py": "5ccd48cdcff5e843ddda89bc054c53ead170e0feef21250a1c0316f9d0658cc8",
+    "code/general/merge_six_columns.py": "c315427fb9f7b9a590a15c52623bfe7ed716541409c0b77b8bd283b3d1b18833"
+  },
+  "dimension": "d=n-1,state_dim=2d",
+  "retained_g_variables": "n*g+2*n-3",
+  "equations": "2*(n-1)",
+  "five_column_eleven_retained_example": [
+    62,
+    8
+  ],
+  "scope": "Complete source/formula/probability/start/endpoint review; independent raw derivative and n6 runtime agreement are parent-owned separate checks; numerical guidance only"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T13:53:33.172752+00:00",
+  "stopped_utc": "2026-11-16T13:53:58.777292+00:00",
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-two-row-transfer-cold-isolated/.work/lean",
+  "all_frozen_hashes_match": true,
+  "files_checked": 9,
+  "manifest_sha256": "f0da04cae02282ee9b0e87cd1b9ef320c92eca4e9415c4987e79d0c0c88a6a98",
+  "entrypoint": "code/2xn/scalar_convergence_transfer/check_lean.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/root-two-row-transfer-cold.log",
+  "scope": "Conditional transfer only: assuming the still-unresolved convergence of EVERY positive exact matrix-derived scalar recurrence to a positive limit, arbitrary positive original two-row input/start converges to a positive scaling with both marginals. Whole6-module empty-cache rebuild, no unconditional two-row convergence claim.",
+  "ordered_module_exits_checked": 6,
+  "all_objects_checked": 6,
+  "top_axioms": {
+    "BDRS.TwoRow.scalarMap_mass_scaling": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.original_converges_of_scalar_convergence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "post_checked_utc": "2026-11-16T14:21:10.269802+00:00"
+}

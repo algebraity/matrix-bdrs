@@ -1,0 +1,11 @@
+{
+  "recorded_utc": "2026-11-16T06:45:47.852760+00:00",
+  "verification": "Complete compact analytic/source and independent exact finite audit PASS; generic criterion formal, compact literal binding pending",
+  "sha256": {
+    "proofs/5columns/parametric_quartic_tail/COMPACT.md": "bac4884645776458638ad87dc98ed77ff3b62dc4e8251eea3ccf25db96735b95",
+    "results/5columns/parametric_quartic_tail/compact_certificate.json": "cbc5a1f753e8d6072782ca48ff3424d4e2ae066c9f2188b5a51afb4460015fad",
+    "code/5columns/parametric_quartic_tail/check_compact.py": "901ec13fac9a81753b66672aed2f6f7cbb6c1f4f07cc15bd0de9282aa2c43888",
+    "code/5columns/parametric_quartic_tail/audit_compact.py": "00a2d47e99efb37c160af062fd2b1c732fab03e45350aedff2d320c8721e4f1c",
+    "code/5columns/parametric_quartic_tail/audit.py": "7c876c726ecd399ba415863d7c07dd5d33de48f6308871355b31051f9dc45d46"
+  }
+}

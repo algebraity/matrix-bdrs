@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T14:07:10.029880+00:00",
+  "stopped_utc": "2026-11-16T14:07:10.527913+00:00",
+  "source_hashes": {
+    "/hdd/math/matrix-bdrs/code/2xn/stieltjes_periodic_search/search.py": "a1915d4ca64f65caae39904f708995709c463d76f67c0d84c55dce0052cebf88"
+  },
+  "proof_sha256": "ee921ee552366f2052f1c0203d248b400bf36f368266e415fd27ca207a4a8d86",
+  "z3_version": "5.4.1.0",
+  "configurations_built": [
+    {
+      "nonconstant": false,
+      "variables": 85,
+      "assertions": 167,
+      "constant_fixture_false_assertions": 0
+    },
+    {
+      "nonconstant": true,
+      "variables": 85,
+      "assertions": 168,
+      "constant_fixture_false_assertions": 1
+    }
+  ],
+  "solver_checks_run": 0,
+  "scope": "Full source/math prelaunch audit, configured85variable cubic query built and exact constant fixture substituted. No solver or actual matrix/root certification."
+}

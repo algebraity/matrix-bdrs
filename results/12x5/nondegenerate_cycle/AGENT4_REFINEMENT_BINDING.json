@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-16T09:01:06.104963+00:00",
+  "parent_sha256": "a9829ab021a72d1dd700498fe79c0276e535ada54d2f61cb517996c88d270061",
+  "refined_sha256": "3a5e4800b3b67637078d298909359bb53fbbf33cf002c408e7b9aebfcc65076c",
+  "all_fixed_data_centers_and_preconditioner_unchanged": true,
+  "strictly_nested_radius": true,
+  "scope": "Same-root association follows from nested certified state cubes and common fixed data; shooting identification uses its separate bridge; no other model or stability transfer"
+}

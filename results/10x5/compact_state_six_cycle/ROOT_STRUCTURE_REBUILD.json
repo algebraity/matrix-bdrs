@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T11:47:56.928583+00:00",
+  "stopped_utc": "2026-11-16T11:48:03.568275+00:00",
+  "manifest_sha256": "f1458ed327c6c46806d6683798a04bcd5244f57425ee0a1d21c49a6a3a6c4f9d",
+  "all_frozen_hashes_match": true,
+  "files_checked": 41,
+  "base_independent_rebuild": "results/10x5/compact_state_six_cycle/ROOT_REBUILD.json",
+  "base_manifest_sha256": "9b2c97f5d9f060777f76cfe326f7d0e0d41384692fea604b83921b3c9b51ef1e",
+  "base_modules_reused": 31,
+  "new_modules_compiled": [
+    "lean/10x5/compact_state_six_cycle/CompactTenFiveStructure.lean",
+    "lean/10x5/compact_state_six_cycle/CompactTenFiveStrongCounterexample.lean"
+  ],
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-compact-ten-five-structure-isolated/.work/lean",
+  "canonical_whole_driver_run": false,
+  "compiler_wrapper": "code/general/lean/check.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/root-compact-ten-five-structure-independent-lean.log",
+  "scope": "Same compact ten-by-five root: rank5 and all ten actual input row directions pairwise nonproportional.",
+  "method": "Unchanged cryptographically checked base sources and byte-identical freshly rebuilt root oleans copied; every additional extension module independently compiled in dependency order."
+}

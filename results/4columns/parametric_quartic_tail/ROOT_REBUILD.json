@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T07:39:21.005704+00:00",
+  "stopped_utc": "2026-11-16T07:43:39.534272+00:00",
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-c4-tail4-isolated/.work/lean",
+  "all_frozen_hashes_match": true,
+  "files_checked": 34,
+  "manifest_sha256": "a24c0503cc13a002de8c014ae1e2758c6aeb36435fd58af259ccc6a0d9df853e",
+  "entrypoint": "code/4columns/parametric_quartic_tail/check_lean.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/root-c4-tail4-independent-lean.log",
+  "scope": "Complete fresh positive m by4 REALt>=4096 q=(2t,t,1,t/8) exclusion with uniform4 actual recurrence, compactcbc5 separator"
+}

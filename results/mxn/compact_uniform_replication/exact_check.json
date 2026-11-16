@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T10:23:32.740774+00:00",
+  "stopped_utc": "2026-11-16T10:23:32.815090+00:00",
+  "period": 6,
+  "source_shapes": [
+    [
+      8,
+      6
+    ],
+    [
+      9,
+      6
+    ],
+    [
+      12,
+      5
+    ]
+  ],
+  "expanded_shapes": [
+    [
+      "10000000000000000000000000000000000000000596839518573",
+      6
+    ],
+    [
+      "250000000000000000000000000000000000000005203512694357",
+      6
+    ],
+    [
+      "1000000000000000000000000000000000000000021331197957",
+      5
+    ]
+  ],
+  "all_counts_positive_and_exact": true,
+  "all_totals_equal_N": true,
+  "both_marginals_uniform": true,
+  "checker_sha256": "33b413d898e2509f24cdd51733c60d111f3b3674abab094a166a6ddefe37f344",
+  "witness_sha256": "90792251135d0e2abaef8ae349706b250ab778c3bae7359c22139cca1ce2bb34",
+  "proof_sha256": "7a9c122cbdb0320aca7e2726dd5095cbb9ac904a1aa7b9cbc088a57a59a2c5ed",
+  "old_integer_uniform_packet_unchanged": "00413112a80e99836267f152c938f496b82036963df32ae330392145b59e433b",
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "arithmetic": "Unbounded exact Fraction/LCM/integer counts; no matrix expansion or real-root trajectory",
+  "scope": "Compressed finite data audit; underlying source root and universal original-row-update proof are separate; no integer actual input or rational-start claim"
+}

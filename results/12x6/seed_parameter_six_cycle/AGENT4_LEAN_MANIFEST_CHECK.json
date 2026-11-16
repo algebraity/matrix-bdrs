@@ -1,0 +1,31 @@
+{
+  "status": "PASS: all frozen root/lift source files match",
+  "utc": "2026-11-16T07:01:26.968166+00:00",
+  "manifests": {
+    "LEAN_ROOT_SOURCE_MANIFEST.json": {
+      "sha256": "c1eff4ec5a83261e8674096b64b5ad33513b32f7d66ec1424363660409198fb9",
+      "file_count": 35,
+      "module_count": 27,
+      "all_files_match": true,
+      "final_object_utc": "2026-11-16 07:00:16.921131 UTC",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "LEAN_LIFT_SOURCE_MANIFEST.json": {
+      "sha256": "ee8aab0d498043dd8f9fd6b137119832755d5c9c2813f8e7522a9929e7976ed9",
+      "file_count": 56,
+      "module_count": 47,
+      "all_files_match": true,
+      "final_object_utc": "2026-11-16 07:00:19.461921 UTC",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  },
+  "scope": "Independent frozen-source hash audit; no duplicate Lean compilation"
+}

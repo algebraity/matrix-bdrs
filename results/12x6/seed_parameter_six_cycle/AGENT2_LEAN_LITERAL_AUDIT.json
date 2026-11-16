@@ -1,0 +1,27 @@
+{
+  "status": "PASS: every formal literal matches independently reconstructed exact compact12 data",
+  "started_utc": "2026-11-16T06:57:34.185021+00:00",
+  "stopped_utc": "2026-11-16T06:57:34.248974+00:00",
+  "arithmetic": "Exact Python Fraction, custom source parser",
+  "posterior_entries": 72,
+  "F0_entries": 6,
+  "J0_entries": 36,
+  "C_entries": 36,
+  "inverse_entries": 36,
+  "exact_inverse_identities": 36,
+  "ordered_minor_gaps": 132,
+  "model_sha256": "93f6fc667070709fd09e3cefd1c8a0559b60a8c7d92bc5691014dd4dc53ffeee",
+  "source_snapshot": {
+    "lean/12x6/seed_parameter_six_cycle/CenterIdentity12.lean": "0c428dc8427ebcefc474403fd6f0179cf6ac488c58ad9422127cc74dfa0ebde2",
+    "lean/12x6/seed_parameter_six_cycle/CenterPacket12.lean": "fb4fab6a6233cb5353d79a69355d483b4762e4941b1602f7455c8f8d580944ba",
+    "lean/12x6/seed_parameter_six_cycle/CertifiedRoot12.lean": "fca6310a4656114e7126f2adeabc6021d17d702a2de4645762c738bf2adca13a",
+    "lean/12x6/seed_parameter_six_cycle/DistinctModel12.lean": "09f5d446f1530889f76009905e4bbf6cc5269ddf3db35f458f62686631da848f",
+    "lean/12x6/seed_parameter_six_cycle/Lift12.lean": "1cd4c749cca50c8d1cd5ea48b60a82b863a063dc8e8573ec8c5f226f459cad9c",
+    "lean/12x6/seed_parameter_six_cycle/MinorCertificate12.lean": "278bbbdee7f476539864320a408ad195c6298f25d80d4108cd3e4fc0dd8d4199",
+    "lean/12x6/seed_parameter_six_cycle/NormalizedNewton12.lean": "1682afa5708cf5d2d07888f58d8d37d7ebc74cd84fd370ca9ab7f2a03cea5bce",
+    "lean/12x6/seed_parameter_six_cycle/PosteriorTable12.lean": "d31f0a4959b418bc1bbabf870480e76a7c22dce1a0ef20bebbd76483d9d05bfb",
+    "lean/12x6/seed_parameter_six_cycle/RationalNewton12.lean": "fca23a6dd580e34b7ab94024784840e57f71cf7f271bd2b2265fa0606446fbc5",
+    "lean/12x6/seed_parameter_six_cycle/StrictRows12.lean": "e7382bef6de502ea2a3667b0dbebf851d720e99272d95ffd01878f071f6282a8"
+  },
+  "scope": "Independent literal and semantic data audit; full Lean compilation/status reported separately"
+}

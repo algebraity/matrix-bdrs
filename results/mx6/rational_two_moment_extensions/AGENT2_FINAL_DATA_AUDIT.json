@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T06:16:31.346804+00:00",
+  "stopped_utc": "2026-11-16T06:16:31.352807+00:00",
+  "manifest_sha256": "7104705e617026d7c57dc4c2fbead13aab2d9fcb1b74de55ab07cbe6a3c11446",
+  "frozen_files_checked": 29,
+  "source_packet_sha256": "9e4024812b74a5dfd2102105b3a8f5880f41030a3b7b4f501bc9461b34f87211",
+  "six_exact_weight_mirrors_match": true,
+  "retained_seed_natural_literals_match": true,
+  "source24_minor_pairs": 276,
+  "retained21_nonperiod_two_rows": 21,
+  "source_crossratio_inequalities": 20736,
+  "both_closed_attainers_match": true,
+  "E_O_rational_literals_match": true,
+  "arithmetic": "unbounded integer/Fraction",
+  "scope": "Independent literal/finite-data audit; full source semantic audit recorded separately"
+}

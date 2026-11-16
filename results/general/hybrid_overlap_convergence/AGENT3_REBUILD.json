@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T12:53:36.731254+00:00",
+  "stopped_utc": "2026-11-16T12:54:46.814669+00:00",
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/agent3-hybrid-overlap-isolated/.work/lean",
+  "all_frozen_hashes_match": true,
+  "files_checked": 22,
+  "manifest_sha256": "cac034cffcd5329b7a52452b4ee82a424822278f1b6e33cd5e2238cf2ccd0745",
+  "entrypoint": "code/general/hybrid_overlap_convergence/check_lean.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/agent3-hybrid-overlap-independent-lean.log",
+  "scope": "New mixed-factor/sqrt cross-ratio sufficient all-original-start convergence theorem and exact separating3x3 client; explicit geometric/uniqueness and infinite-family refinements separate"
+}

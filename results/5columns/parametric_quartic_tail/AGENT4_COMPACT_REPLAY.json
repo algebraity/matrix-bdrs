@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T06:34:04.247238+00:00",
+  "stopped_utc": "2026-11-16T06:34:04.264107+00:00",
+  "columns": [
+    4,
+    5,
+    6
+  ],
+  "period": 4,
+  "real_parameter_region": "t>=4096",
+  "solver": "none; independent sparse convolution and Horner translation",
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "arithmetic": "unbounded integer/Fraction",
+  "python": "3.14.8",
+  "interval_precision": "not used",
+  "strict_noncentral_polynomials": 69,
+  "translated_noncentral_positions_checked": 727,
+  "maximum_coefficient_degree": 12,
+  "uniform_and_target_cubics_matched": true,
+  "pure_four_column_target_matched": true,
+  "fiber_slope_strictly_positive_on_tail": true,
+  "compact_certificate_sha256": "cbc5a1f753e8d6072782ca48ff3424d4e2ae066c9f2188b5a51afb4460015fad",
+  "helper_sha256": "7c876c726ecd399ba415863d7c07dd5d33de48f6308871355b31051f9dc45d46",
+  "auditor_sha256": "00a2d47e99efb37c160af062fd2b1c732fab03e45350aedff2d320c8721e4f1c",
+  "full_coefficient_polynomials_sha256": "fb939ab3caf8fcaa9c0db2c775600135e2f82a72702d30720976c331af7c8dc8",
+  "verification": "Full independent finite signs and identities PASS; entire real tail uses audited direct cyclic quartic/phase theorem, specialized Lean pending",
+  "scope": "Compact tail, marginal-strip/four-column/fixed-pair corollaries; old high-degree packet unchanged; no general convergence claim"
+}

@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T08:12:59.677999+00:00",
+  "stopped_utc": "2026-11-16T08:12:59.678439+00:00",
+  "manifest": "results/6columns/rotating_gradient_rank/LEAN_ORDER_SOURCE_MANIFEST.json",
+  "manifest_sha256": "132a3e33303f1dfd3730de2b8907685faad8c2230da484e8d4d841aa054aa437",
+  "file_count": 12,
+  "hashes": {
+    "code/6columns/rotating_gradient_rank/check_order_lean.sh": "16649894b645f9ed3b6391ff868d83d79578ed495041d562f97e6c2258c642bf",
+    "code/general/lean/check.sh": "130172884add6046fbc2183a354c23bca6c0520d85d2d5b73d5e824f501446ff",
+    "lean/6columns/rotating_gradient_rank/OppositeOrder6.lean": "18f0c1f0bcbcae5aa5d15743d257faac23c704b6ac4ff0487a2f5fc9c1ef1723",
+    "lean/6columns/rotating_gradient_rank/OppositeOrderAlgebra6.lean": "d36df981d00766c3939a7856861f31f2b7650817319270af691dc4177de9d1d1",
+    "lean/6columns/rotating_gradient_rank/OppositeOrderConsequences6.lean": "43c7ddeff7f3b14e7021b9e7595e6065f0f3bf126b8eda72fa54846f6a62b4cb",
+    "lean/6columns/rotating_gradient_rank/PrimitiveAlgebra6.lean": "a4b34579c7db1f9b449e907847e506528e8ea12dc540c1b3fd28770a2369d34e",
+    "lean/6columns/rotating_gradient_rank/PrimitiveComponent6.lean": "bdbde0863f2fb670b14b2166a2d5ba747a3959bf1e316bb3c35283f7247af500",
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "lean/general/gradient_order/GradientEquality.lean": "7e4b596d42c7ca68d0c561e247b53f0afdd3b8dd0e3da6d6d8c5ec3a237342da",
+    "lean/general/no_period_two/NoPeriodTwo.lean": "60036ca1a5f73ba133ae2fafc8c7ee62b9eb2af58bd7b88f4a2300c6f5448426",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8"
+  },
+  "scope": "Independent exact source hash replay; full semantic review recorded separately; no duplicate Lean compilation"
+}

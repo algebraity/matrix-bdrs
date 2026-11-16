@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T04:43:40.540185+00:00",
+  "stopped_utc": "2026-11-16T04:43:40.593932+00:00",
+  "source_sha256": "f2ebac486c2f31b3fa777830341122b82d7adc11722a8a2d172022149a635c07",
+  "raw_checker_sha256": "38c58dce9bb772e72bce4d50f56d430feab2e03f983009ce59d688798e2c7110",
+  "interval_decimal_digits": 250,
+  "raw_quotient_image_radius_less_than": "source_radius/2",
+  "contraction_less_than": "1/2",
+  "scope": "Independently recomputed quotient derivative and Newton image; no stored image endpoint used"
+}

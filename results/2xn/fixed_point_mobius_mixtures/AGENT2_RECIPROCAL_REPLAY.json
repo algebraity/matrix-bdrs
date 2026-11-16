@@ -1,0 +1,122 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T14:25:42.332289+00:00",
+  "stopped_utc": "2026-11-16T14:25:42.348332+00:00",
+  "checker_sha256": "f876226937424cef083122117c94ee8b3d460fb2161c76075e5fff8f5516e46b",
+  "proof_sha256": "4995a0f639705942d31b77a582ef546ac0a780f8bc2933d4b35fd092b7e347e5",
+  "arithmetic": "Exact unbounded Fraction controls; no project arithmetic or solver imports",
+  "cases": [
+    {
+      "rho": "1/4",
+      "x": "1/3",
+      "y": "2",
+      "actual": "46083525/212841016",
+      "harmonic": "9216705/42946444",
+      "minimum_component": "71/492",
+      "variance": "472801/3802500"
+    },
+    {
+      "rho": "1/4",
+      "x": "2",
+      "y": "1/3",
+      "actual": "260173500/117578119",
+      "harmonic": "26017350/11768783",
+      "minimum_component": "1119/778",
+      "variance": "109711/18275625"
+    },
+    {
+      "rho": "1/4",
+      "x": "1",
+      "y": "5",
+      "actual": "179/409",
+      "harmonic": "179/409",
+      "minimum_component": "11/31",
+      "variance": "0"
+    },
+    {
+      "rho": "1/4",
+      "x": "4",
+      "y": "4",
+      "actual": "2220/1273",
+      "harmonic": "664668/384569",
+      "minimum_component": "4/3",
+      "variance": "30037/3696300"
+    },
+    {
+      "rho": "1",
+      "x": "1/3",
+      "y": "2",
+      "actual": "23268525/85426441",
+      "harmonic": "4653705/17463529",
+      "minimum_component": "7/39",
+      "variance": "472801/3802500"
+    },
+    {
+      "rho": "1",
+      "x": "2",
+      "y": "1/3",
+      "actual": "191385750/73795913",
+      "harmonic": "38277150/14803067",
+      "minimum_component": "156/97",
+      "variance": "109711/18275625"
+    },
+    {
+      "rho": "1",
+      "x": "1",
+      "y": "5",
+      "actual": "26/49",
+      "harmonic": "26/49",
+      "minimum_component": "3/7",
+      "variance": "0"
+    },
+    {
+      "rho": "1",
+      "x": "4",
+      "y": "4",
+      "actual": "2220/1273",
+      "harmonic": "152181/88766",
+      "minimum_component": "4/3",
+      "variance": "30037/3696300"
+    },
+    {
+      "rho": "3",
+      "x": "1/3",
+      "y": "2",
+      "actual": "18198525/57112091",
+      "harmonic": "1213235/3933553",
+      "minimum_component": "9/43",
+      "variance": "472801/3802500"
+    },
+    {
+      "rho": "3",
+      "x": "2",
+      "y": "1/3",
+      "actual": "1714250/549827",
+      "harmonic": "23656650/7631497",
+      "minimum_component": "24/13",
+      "variance": "109711/18275625"
+    },
+    {
+      "rho": "3",
+      "x": "1",
+      "y": "5",
+      "actual": "131/223",
+      "harmonic": "131/223",
+      "minimum_component": "11/23",
+      "variance": "0"
+    },
+    {
+      "rho": "3",
+      "x": "4",
+      "y": "4",
+      "actual": "2220/1273",
+      "harmonic": "971028/568825",
+      "minimum_component": "4/3",
+      "variance": "30037/3696300"
+    }
+  ],
+  "solver": null,
+  "scope": "Finite algebra calibration of the complete reciprocal lower-envelope derivation; no convergence or original failure claim.",
+  "audit_agent": "Agent2",
+  "replay_method": "Byte-identical production checker in private temporary working directory; frozen receipt unchanged."
+}

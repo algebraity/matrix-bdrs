@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-16T08:13:19.974264+00:00",
+  "manifests": {
+    "results/general/gradient_order/LEAN_EQUALITY_SOURCE_MANIFEST.json": {
+      "sha256": "151df5e025a217cb65c638593291166114e69162e849bc22530ca1813732c255",
+      "all_files_match": true,
+      "files": 7,
+      "lean_modules": 5
+    },
+    "results/6columns/rotating_gradient_rank/LEAN_ORDER_SOURCE_MANIFEST.json": {
+      "sha256": "132a3e33303f1dfd3730de2b8907685faad8c2230da484e8d4d841aa054aa437",
+      "all_files_match": true,
+      "files": 12,
+      "lean_modules": 10
+    }
+  },
+  "scope": "All frozen files match; full source semantics separately audited; no duplicate compilation."
+}

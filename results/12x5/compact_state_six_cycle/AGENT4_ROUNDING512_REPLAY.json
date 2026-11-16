@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T08:50:30.821749+00:00",
+  "stopped_utc": "2026-11-16T08:50:30.863558+00:00",
+  "shape": [
+    12,
+    5
+  ],
+  "period": 6,
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "arithmetic": "Unbounded exact integer/Fraction posterior interval comparisons",
+  "posterior_rounding_bits": 512,
+  "coarse_error_bits": 48,
+  "p_and_w_bounds_checked": 720,
+  "A_bounds_checked": 24,
+  "max_posterior_integer_decimal_digits": 282,
+  "packet_sha256": "fe1e9013a113bcf9b93c319ff24047a51e7c4e7d9cbbbee0901bd089ef9117ba",
+  "checker_sha256": "fa85b5979fa8e93019abd5d824dd881f79a473ccddaa105cc9e664c826d7bfe3",
+  "source_shooting_packet_sha256": "00013dacbd69627f06f1ab8dabdd221cded2c49c228fd7141ca691a4513fc50e",
+  "scope": "Additional exact literal-bound packet; existing shooting/state packets remain unchanged"
+}

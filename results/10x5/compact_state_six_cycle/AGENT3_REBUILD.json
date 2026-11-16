@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16 11:45:42 UTC",
+  "final_top_object_utc": "2026-11-16 11:44:36.175152 UTC",
+  "exit_code": 0,
+  "method": "Complete31-module canonical driver from an empty isolated object cache",
+  "manifest_sha256": "9b2c97f5d9f060777f76cfe326f7d0e0d41384692fea604b83921b3c9b51ef1e",
+  "frozen_files_matched": 38,
+  "modules": 31,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "cache": "/hdd/math/matrix-bdrs/.work/agent3-compact-ten-five-isolated/.work/lean",
+  "log": ".work/compact-ten-five-independent-lean.log",
+  "stdout_log_provenance": "The inherited stdout name may also be used by the ROOT replay. Independent empty caches, process exit0 and exact object/source checks provide separate evidence; do not attribute a shared raw log to a single worker."
+}

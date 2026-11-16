@@ -1,0 +1,13 @@
+{
+  "recorded_utc": "2026-11-16T01:18:48.795536+00:00",
+  "algorithm": "SHA256",
+  "files": {
+    "lean/general/no_period_three/NoPeriodThree.lean": "0891080af903bb50abd8f6711b932620220bd5c9d5f941f40ca4bb22a89844b6",
+    "code/general/no_period_three/check_lean.sh": "b3cb06e8fc6b17f607a9d5ab36c4cd0b3064d375fc3fda63fb2b31bda995040a",
+    "lean/general/no_period_two/NoPeriodTwo.lean": "60036ca1a5f73ba133ae2fafc8c7ee62b9eb2af58bd7b88f4a2300c6f5448426",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "code/general/lean/check.sh": "130172884add6046fbc2183a354c23bca6c0520d85d2d5b73d5e824f501446ff"
+  }
+}

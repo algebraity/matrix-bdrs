@@ -1,0 +1,66 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T12:26:00.601116+00:00",
+  "stopped_utc": "2026-11-16T12:26:00.607350+00:00",
+  "proof_sha256": "e7df60586c47baa4b87c3cf032de0cde7bf8c6e6ce840909f0c45b35933bea0e",
+  "shooting_packet_sha256": "9b5a94102bf6d2ec9a83f900dd0b875ba788ac3838211380079f218d942e29a8",
+  "rowDen_upper": "28/25",
+  "columnMix_upper": "31/25",
+  "product_upper": "868/625",
+  "centers": [
+    {
+      "phase": 1,
+      "row": 0,
+      "column": 5,
+      "center_posterior_above_3_over_4": true,
+      "mass_times_power2_below_1": 50,
+      "whole_cube_posterior_above_1_over_2": true
+    },
+    {
+      "phase": 3,
+      "row": 2,
+      "column": 1,
+      "center_posterior_above_3_over_4": true,
+      "mass_times_power2_below_1": 48,
+      "whole_cube_posterior_above_1_over_2": true
+    },
+    {
+      "phase": 5,
+      "row": 4,
+      "column": 3,
+      "center_posterior_above_3_over_4": true,
+      "mass_times_power2_below_1": 53,
+      "whole_cube_posterior_above_1_over_2": true
+    }
+  ],
+  "log_product_lower": "(139*log(2)-3)/6",
+  "positive_gap_above_22log2_at_log2_half": "1/12",
+  "arithmetic": "Exact integer/Fraction check plus fully read analytic KL/log argument",
+  "scope": "Alternate sufficient analytic route for same compact7 multiplier>2^22; concrete Lean binding separate",
+  "formal_dyadic_sufficient_conditions": [
+    {
+      "phase": 1,
+      "row": 0,
+      "column": 5,
+      "w64_numerator": "18446744073709381890",
+      "dyadic_scale": "18446744073709551616",
+      "w64_minus_2pow_minus48_above_3_over_4": true
+    },
+    {
+      "phase": 3,
+      "row": 2,
+      "column": 1,
+      "w64_numerator": "18446744073709443734",
+      "dyadic_scale": "18446744073709551616",
+      "w64_minus_2pow_minus48_above_3_over_4": true
+    },
+    {
+      "phase": 5,
+      "row": 4,
+      "column": 3,
+      "w64_numerator": "18446744073709539806",
+      "dyadic_scale": "18446744073709551616",
+      "w64_minus_2pow_minus48_above_3_over_4": true
+    }
+  ]
+}

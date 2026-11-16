@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T09:51:28.821935+00:00",
+  "stopped_utc": "2026-11-16T09:51:28.831750+00:00",
+  "manifest_sha256": "53da0c905749e698b0111d2b0c274b3f17ee5e66ffa73f02634019a2f1ba7ed0",
+  "files_checked": 41,
+  "lean_modules": 33,
+  "scope": "Same-root positive9x6 input with rank6 and nine distinct row directions, plus every frozen six-phase original point conclusion",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "method": "Independent frozen file SHA256 match; full mathematical scope audit separate"
+}

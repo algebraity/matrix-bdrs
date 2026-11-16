@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T14:36:00.791689+00:00",
+  "manifest_sha256": "102c966dd5012d8187ecce6035acbc5967659813acf64d34e930cc687dd4932d",
+  "all_file_hashes": {
+    "code/general/lean/check.sh": true,
+    "code/mxn/differential_sinkhorn_comparison/check_bounded_lean.sh": true,
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean": true,
+    "lean/2x2/implicit_energy/ScalarBridge.lean": true,
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean": true,
+    "lean/mxn/differential_sinkhorn_comparison/BoundedMoments.lean": true
+  },
+  "complete_new_source_read": true,
+  "own_compile": false,
+  "scope": "Finite bounded reciprocal moments, cap>=1 and endpoint equality only; no matrix/Hilbert/global convergence client."
+}

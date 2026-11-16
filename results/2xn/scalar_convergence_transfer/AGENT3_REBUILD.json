@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T13:52:39.390727+00:00",
+  "stopped_utc": "2026-11-16T13:53:05.959033+00:00",
+  "exit_code": 0,
+  "manifest_sha256": "f0da04cae02282ee9b0e87cd1b9ef320c92eca4e9415c4987e79d0c0c88a6a98",
+  "files_checked": 9,
+  "all_frozen_hashes_match": true,
+  "modules_compiled": 6,
+  "dependency_order": [
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean",
+    "lean/2xn/row_ratio_reduction/RowRatio.lean",
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean",
+    "lean/2xn/scalar_convergence_transfer/TwoRowConvergenceTransfer.lean"
+  ],
+  "object_sha256": {
+    "lean/general/dynamics/Cycle.lean": "61d873b90cbbec8d3e206db89355d2b291ad1bfb5651e662802c7eb227faef1a",
+    "lean/general/dynamics/Dynamics.lean": "dab06c5e1f452590b3d5ae900276239e5ede618c8e587c6d78b9baf9e732f0a9",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "cecaa73ee626b1f59674e46e74f443b621b86b86a54766d58badc2ed0b872b15",
+    "lean/2xn/row_ratio_reduction/RowRatio.lean": "169936452e6ff04d714819124cf5300ecf51a89919525956d830bcec993ff252",
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean": "640090f4fce2c90b5ba4c78559fbac0be08ac2b6500bdf71e67819da702d6f4f",
+    "lean/2xn/scalar_convergence_transfer/TwoRowConvergenceTransfer.lean": "8123be29b40c13625817c820f8493a2fdb8786804f3ffd2523a6780151861780"
+  },
+  "canonical_whole_driver_run": true,
+  "empty_initial_cache": true,
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/agent3-two-row-transfer-isolated/.work/lean",
+  "unique_stdout_log": "/hdd/math/matrix-bdrs/.work/agent3-two-row-transfer-independent-lean.log",
+  "log_sha256": "a2f26e17c8dc9689e996f80cda724e3da4db50149268cd333d0240ce6e59724c",
+  "axiom_lists_checked": 9,
+  "only_permitted_axioms": true,
+  "scope": "CONDITIONAL convergence transfer only. For any positive two-row matrix/equal positive marginal totals/arbitrary positive original start, an explicit assumption that EVERY positive exact scalar recurrence for its k,c,rho converges to SOME positive limit implies actual matrix convergence to positive scaling factors with both prescribed marginals. Scalar convergence is an UNRESOLVED premise, not discharged here. Also common nonzero column-mass scaling invariance of scalarMap. No universal2xn theorem, energy, periodic exclusion or numerical result."
+}

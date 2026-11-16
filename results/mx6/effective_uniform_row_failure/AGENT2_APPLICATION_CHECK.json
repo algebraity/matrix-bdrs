@@ -1,0 +1,11 @@
+{
+  "agent": "Agent2",
+  "recorded_utc": "2026-11-16T13:34:08.375203+00:00",
+  "status": "PASS full four-section proof/application and different-method finite audit",
+  "proof_sha256": "a3a3e48b82daf65f664a91efecd5ac655c4a1fde9b3926a22c42aa1aa52d295a",
+  "parameters_sha256": "ffe3f624da00f23dcb919bf9ad0ffc1ba64db543fd2cf754ac2fc7a8c24dd009",
+  "source_certificate_sha256": "f3dfba0d9d64a68955641d42a4c734ebf2fcedc35dd5c359c8b56612cb7fdb3d",
+  "independent_replay_sha256": "319275bf8469411a242a51499fe917c7414bbf205b8f6bce1ccef1d1eb4e7a3d",
+  "arithmetic": "Exact integers/Fractions",
+  "scope": "Every N at/above explicit threshold, both uniform marginals, actual real-root-dependent input/start; optional distinct/full-rank family analytic; no new stability or actual-input openness."
+}

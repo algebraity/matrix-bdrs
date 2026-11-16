@@ -1,0 +1,38 @@
+{
+  "agent": "Agent2",
+  "started": "2026-11-16T13:26:20.227183+00:00",
+  "stopped": "2026-11-16T13:26:20.257215+00:00",
+  "status": "PASS exact finite calibration",
+  "shape": [
+    3,
+    3
+  ],
+  "arithmetic": "exact Fraction rational",
+  "solver": null,
+  "counts": {
+    "kernel_classifications": 5,
+    "image_pairs": 405,
+    "strict_nonproportional_pairs": 297,
+    "proportional_equality_pairs": 108
+  },
+  "rank_two_three_direction_example": [
+    [
+      "1",
+      "1",
+      "1"
+    ],
+    [
+      "1",
+      "2",
+      "3"
+    ],
+    [
+      "1",
+      "3",
+      "5"
+    ]
+  ],
+  "proof_sha256": "8a4372f1efa27f7c13fd00bc8235dd6f495c307e81abacc7581c50162ba25270",
+  "checker_sha256": "87eed6c496481f867ea480ac89701b4613d3f626c6a9e6364e048c5086ead7f9",
+  "scope": "Universal clauses use the full analytic proof and cited formal components; no new solver result or full literal-client formal claim."
+}

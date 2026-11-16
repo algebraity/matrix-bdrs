@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T11:58:36.447917+00:00",
+  "stopped_utc": "2026-11-16T11:58:36.448804+00:00",
+  "manifest_sha256": "3ade606f015f270ccd85d5e01eba15346d1d6c9b31dc7184c0209568d5963fcf",
+  "files_matched": 20,
+  "lean_modules": 17,
+  "axioms_reported": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Frozen elementary KL/product core plus exact literal-original auxiliary phase-gauge prefix, periodic p-step multiplier, conditional strict same-phase growth and exact geometric powers; nonlinear local/compact drift and point numerical multiplier bounds excluded",
+  "method": "Full new scalar-source and imported ProjectiveLift semantic read plus frozen-file hashes; no duplicate compilation",
+  "excluded_layers": "Unconditional all-bad-trajectory exponential drift and quantitative compact7 Lambda>2^22; strict scalar growth requires the explicit product>1 hypothesis"
+}

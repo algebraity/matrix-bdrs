@@ -1,0 +1,19 @@
+{
+  "observed_group_exit_zero_utc": "2026-11-16T05:44:38.289213+00:00",
+  "command": "bash code/mx6/seed_parameter_six_cycle/check_compact_lean.sh 42 48",
+  "group_exit_code": 0,
+  "shape": [
+    48,
+    6
+  ],
+  "manifest_sha256": "7ea5f86257d752f38f861686f6d8567f652c2b0ddab14863cbe1c6ea51d71591",
+  "frozen_file_hashes_checked": 34,
+  "top_object_completed_utc": "2026-11-16T05:40:29.881027+00:00",
+  "log_sha256": "23b709309bcceae8a0de7b16261a4ff91afe3c644c39f8414b7ff1b06e4e6656",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Complete separate compact real-root, valid-original exact-six-cycle and nonconvergence theorem; all48 actual positive row directions pairwise nonproportional at the same root."
+}

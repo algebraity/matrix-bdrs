@@ -1,0 +1,52 @@
+{
+  "recorded_utc": "2026-11-16 07:38:15 UTC",
+  "final_object_utc": "2026-11-16 07:31:36.954679 UTC",
+  "period": 4,
+  "scope": "Actual posterior mixture from four positive equations over any nonempty finite column type and four marginal-preserving permutations; no group-action or kernel-covariance premise",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "local_import_closure": [
+    "lean/5columns/cyclic_quartic_center_reduction/C4RowMixture.lean",
+    "lean/5columns/cyclic_quartic_center_reduction/OrbitResponse5.lean",
+    "lean/5columns/partial_rotation_polynomial_separator/PartialRotation5.lean",
+    "lean/general/c4_phase_mixture/PermutationMixture4.lean",
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/gradient_order/GradientOrder.lean",
+    "lean/general/multiplicative_cycle_constraints/MultiplicativeCycle.lean",
+    "lean/general/no_period_three/NoPeriodThree.lean",
+    "lean/general/no_period_two/NoPeriodTwo.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean"
+  ],
+  "dependency_order": [
+    "lean/general/dynamics/Cycle.lean",
+    "lean/5columns/partial_rotation_polynomial_separator/PartialRotation5.lean",
+    "lean/5columns/cyclic_quartic_center_reduction/OrbitResponse5.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean",
+    "lean/general/no_period_two/NoPeriodTwo.lean",
+    "lean/general/no_period_three/NoPeriodThree.lean",
+    "lean/general/multiplicative_cycle_constraints/MultiplicativeCycle.lean",
+    "lean/general/gradient_order/GradientOrder.lean",
+    "lean/5columns/cyclic_quartic_center_reduction/C4RowMixture.lean",
+    "lean/general/c4_phase_mixture/PermutationMixture4.lean"
+  ],
+  "files": {
+    "code/general/c4_phase_mixture/check_lean.sh": "9db307be483922fee915ab273ce4ca40a0dbb5757860b9abd65d0056f7c7b1ed",
+    "code/general/lean/check.sh": "130172884add6046fbc2183a354c23bca6c0520d85d2d5b73d5e824f501446ff",
+    "lean/5columns/cyclic_quartic_center_reduction/C4RowMixture.lean": "23e4271e81d13e1c3d27b65e506256f1786231c758b65da36c7d9eee8a42c0b2",
+    "lean/5columns/cyclic_quartic_center_reduction/OrbitResponse5.lean": "83931f138d7a80c49ad83f7d82fbf65bf5bc9181fdecd7d241e632a19cf0585e",
+    "lean/5columns/partial_rotation_polynomial_separator/PartialRotation5.lean": "88888f4b0188846e227a5fce6a2f0e6bc83cdb184a1d52c88dda0dc9f3f5802d",
+    "lean/general/c4_phase_mixture/PermutationMixture4.lean": "51122fa49303950b82884afd91a97db2e0071835d3345b0b63068a2fdb505e4d",
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "lean/general/gradient_order/GradientOrder.lean": "782ac5eccd59a954843a589d7e290f94b257ea8390b15bec50f891fb53f8272c",
+    "lean/general/multiplicative_cycle_constraints/MultiplicativeCycle.lean": "c7261c34f065bba328f2057f5dfc4c18e51509bc1892b6d08e0f6fb76bd21285",
+    "lean/general/no_period_three/NoPeriodThree.lean": "0891080af903bb50abd8f6711b932620220bd5c9d5f941f40ca4bb22a89844b6",
+    "lean/general/no_period_two/NoPeriodTwo.lean": "60036ca1a5f73ba133ae2fafc8c7ee62b9eb2af58bd7b88f4a2300c6f5448426",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8"
+  }
+}

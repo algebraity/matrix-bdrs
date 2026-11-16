@@ -1,0 +1,7 @@
+# Agent3 complete companion review
+
+Recorded 2026-11-16T13:33:52.476351+00:00. **PASS** after full proof and relevant frozen component source/interface review. Proof SHA256 `8a4372f1efa27f7c13fd00bc8235dd6f495c307e81abacc7581c50162ba25270`.
+
+All five sections were fully read. The ratio is a convex combination with EVERY row weight strictly positive, and it is strictly between the attained extrema precisely when the compared kernel columns are not proportional. All three canonical intervals and their division-free disjunction directions are correct. Every cyclic phase has a predecessor, so the image restriction applies to phase zero too. The fully formal two-column-direction all-original-start convergence result applies to the actual recentered input with identical column classes and excludes every nonconstant periodic profile in that class. Therefore canonical three-column failure requires all three column directions distinct, without imposing determinant nonzero. The three row-pair distinctness clauses use only the fully formal proportional-row no-four/no-five theorem and must remain restricted to periods4/5. No period6 row-class or ordinary-rank-two exclusion is inferred. The weak image bounds are formal component results; their raw strict literal query client remains separately bound.
+
+Full proof: [STRUCTURAL_BOUNDS.md](../../../proofs/3x3/polynomial_periodic_cuts/STRUCTURAL_BOUNDS.md). This review asserts necessity only, with no SMT SAT/UNSAT, new endpoint, global three-by-three convergence or additional minimum-row claim.

@@ -1,0 +1,5 @@
+# Independent analytic audit
+
+Agent3, **2026-11-16 09:49:35 UTC**. Full read of all four sections of [PROOF.md](../../../proofs/mxn/periodic_gradient_rank/PROOF.md): PASS. The coordinate equation gives D=c/(lambda*q), hence diag(c)H diag(1/lambda)=K-transpose A with strictly positive A_it=r_i/(Kz_t)_i. Both diagonal multipliers preserve rank. Recentring and representative changes are invertible row/column scalings. For normalized row directions, cancellation of the positive common phase scalar yields the displayed strictly positive convex coefficients and their strict min/max conclusion. The cleared minor formula has one omitted selected entry per determinant term, degree k²−k, and a strictly positive multiplier on positive coordinates. Its production encoder would still need its own exact interface audit.
+
+The separate formal theorem certifies exact factorization, rank bounds and vanishing oversized reciprocal minors for arbitrary finite image families; strict convex-hull, class compression and the cleared polynomial identity are outside that explicit formal top. No solver, interval arithmetic, numerical rank, convergence or sufficiency claim is used.

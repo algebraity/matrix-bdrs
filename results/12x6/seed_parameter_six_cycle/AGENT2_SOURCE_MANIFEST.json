@@ -1,0 +1,16 @@
+{
+  "recorded_utc": "2026-11-16 07:08 UTC",
+  "files": {
+    "proofs/12x6/seed_parameter_six_cycle/PROOF.md": "e0b9f492992b8355a22e0954a19d6e65fabb6186c679e7f497622011699107f7",
+    "proofs/12x6/seed_parameter_six_cycle/RATIONAL_MODEL.md": "685aa184baff7053bde4ea107fccfea52318c771821460b1511175f72b6bdc64",
+    "results/12x6/seed_parameter_six_cycle/interval_certificate.json": "17e2828891ef312c52a25a758494bd435cbf22edd911def1488dc26932c9e35f",
+    "results/12x6/seed_parameter_six_cycle/rational_newton_certificate.json": "93f6fc667070709fd09e3cefd1c8a0559b60a8c7d92bc5691014dd4dc53ffeee",
+    "results/12x6/seed_parameter_six_cycle/rational_center_data.json": "718c98b98d153cd112d01fd037bef0a0497da5e12dbeb8ad7919522be20e610b",
+    "results/12x6/seed_parameter_six_cycle/rational_row_data.json": "dd0a87c18b82be8b02c026556359df9f6e74dd1daab8f87e56cf383aa65c1ff7",
+    "code/general/certify_seed_parameter_cycle.py": "4258663d35652c87ce9e829049b6353d85e62b2e22af34e942d5a71faeed337e",
+    "code/mx6/seed_parameter_six_cycle/check.py": "38c58dce9bb772e72bce4d50f56d430feab2e03f983009ce59d688798e2c7110",
+    "code/mx6/seed_parameter_six_cycle/rational_newton.py": "81fe7a8c9454cd895329fce92d10c9ea3ac369cfd1677131d2d2832b5d044d4c",
+    "code/12x6/seed_parameter_six_cycle/export_compact.py": "5a55e97f401203c935e82ede57531c3239a1fba8c14023294b40e9ad902b537e",
+    "code/12x6/seed_parameter_six_cycle/audit_compact.py": "39c5b5a900c8a2f0608b5fd0729139332a8688f21dbc8f1291dc456eeb5c841a"
+  }
+}

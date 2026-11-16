@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16 10:03:27 UTC",
+  "started_utc": "2026-11-16 10:01:45 UTC",
+  "final_object_utc": "2026-11-16 10:01:55.015206 UTC",
+  "exit_code": 0,
+  "all_frozen_hashes_match": true,
+  "files_checked": 5,
+  "manifest_sha256": "f26a64455befc2f4ada2378f89abad66facfcbc33a2a58c72da56580e7b124d3",
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/agent3-column-core-isolated/.work/lean",
+  "method": "Complete three-module core closure rebuilt in an empty isolated object cache.",
+  "modules_newly_compiled": 3,
+  "inherited_modules_reused": 0,
+  "log": ".work/lean/PositiveColumnCoreReplay.log"
+}

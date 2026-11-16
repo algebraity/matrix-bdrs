@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T12:21:47.601332+00:00",
+  "stopped_utc": "2026-11-16T12:21:47.929976+00:00",
+  "shape": [
+    9,
+    5
+  ],
+  "source_sha256": "db5a67ec6d2b0652eeed3d8803ec28677592170bb1de4015ce9e7ed036c30862",
+  "certificate_sha256": "7d038481087040956d233660b7d8aaf73c8eded93273f0df80d40b9789af318d",
+  "checker_sha256": "ceb0c77a0254d7669cebe0460a8e0f440a6825484d928d7415a5afe3c5a5acf5",
+  "integer_row_cleared_minors": 6,
+  "integer_determinant_terms": 720,
+  "cross_multiplied_permutation_exclusions": 120,
+  "canceled_common_factor_exclusions": 120,
+  "raw_quotient_probabilities_matched": 540,
+  "strict_maxima_matched": 84,
+  "row_summaries_matched": 9,
+  "deleted_rows_with_strict_frozen_input_distance": 9,
+  "direct_deleted_gradient_identities": 45,
+  "positive_signed_advance_gauges_product": "1",
+  "method": "Integer row clearing/cycle parity; direct raw column quotient; integer cross products and common-factor cancellation; no production imports",
+  "scope": "Conditional whole-cube arithmetic and mechanism/application audit; source roots and new specialized Lean closure separately tracked"
+}

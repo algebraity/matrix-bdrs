@@ -1,0 +1,15 @@
+{
+  "recorded_utc": "2026-11-16 12:44:34 UTC",
+  "final_single_object_utc": "2026-11-16 12:43:55.942581 UTC",
+  "manifest_sha256": "8da85ff0af225ce09d0b896b1e8c95b71f943a782e5d0026d63bd4485357f043",
+  "status": "All nine concrete modules compiled with standard axioms; complete isolated31-module replay starting",
+  "fresh_cache": ".work/agent3-compact-eight-five-isolated/.work/lean",
+  "log": ".work/agent3-compact-eight-five-independent-lean.log",
+  "precision": "Exact rational integer/Lean proof, no interval-library premise",
+  "controls": 24,
+  "radius": "1e-20",
+  "period": 6,
+  "norm_bound": 4096,
+  "kappa": "528828509/48828125000000",
+  "solver": "Not used; no SMT variables/assertions"
+}

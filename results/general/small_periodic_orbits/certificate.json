@@ -1,0 +1,12 @@
+{
+  "recorded_utc": "2026-11-16 02:18:56 UTC",
+  "checker_pass_utc": "2026-11-16T02:18:56.663807+00:00",
+  "python": "3.14.8",
+  "coefficient_order": "ascending powers of t, with p=4+t",
+  "exponent_polynomial_at_p_eq_4_plus_t": [0, 1280, 672, 112, 7],
+  "gap_polynomial_at_p_eq_4_plus_t": [12544, 850304, 546736, 111648, 6914],
+  "diameter_bound_general": "64/(27*p^3), p>=4",
+  "diameter_bound_p5": "1/36",
+  "diameter_bound_p6": "1/48",
+  "verification_scope": "Exact integer and rational certificates only. Full analytic theorem and Lean coverage are separate obligations."
+}

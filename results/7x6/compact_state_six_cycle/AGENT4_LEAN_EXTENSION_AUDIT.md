@@ -1,0 +1,11 @@
+# Agent4 complete seven-row optional Lean audit
+
+Recorded **2026-11-16T11:08:47.081945+00:00**. All four new source leaves were read completely: **PASS**. The complete41/58/63-file closures respectively match frozen manifests eae8c58f/fda97194/4e4f3de1. See [AGENT4_LEAN_EXTENSION_CHECK.json](AGENT4_LEAN_EXTENSION_CHECK.json) for full hashes and exact source comparisons. Agent4 launched no duplicate compiler.
+
+The structure leaf binds the actual frozen integer kernel to a nonzero leading6x6 determinant and every ordered row-pair minor in columns0/1. Positive denominator clearing gives rank6. Both rank and every row distinction transfer under any positive right diagonal scaling, including the exact root's M=Kdiag(phase0). The strong top uses the SAME shooting root and generic original realization. The4021 literal checks and independent integer physical audit already matched this kernel.
+
+The row lift fixes the first seven rows and sends extras to old row0, proves surjectivity, and uses positive split masses and the actual-tail equality equivalence. It preserves positivity/probability/six distinct phases/least6/nonconvergence for every m>=7 at uniformc6. Larger inputs may repeat row directions. The ambient leaf applies the already reviewed consistent positive column split: input and marginal copies use the same fiber weights. It proves suitable positive probability-marginal failures for every m>=7,n>=6; repeated row AND column directions are allowed, and arbitrary-width column marginals need not be uniform. The corrected source docstring says seven-row.
+
+All four full bodies exactly match the previously reviewed compact8 bodies after explicit namespace/top-name/docstring and row-threshold8-to7 changes. Every shared inherited file in the old frozen ambient closure is unchanged. Parent cold rebuilding is separate; a hash audit does not assert that rebuild finished.
+
+The conic all-distinct-row family, qualitative full-rank/all-directions physical perturbation family, same-compact-root association, stability, actual-input openness, uniform rows and rational actual M/start are not conclusions of these optional manifests. No solver query, numerical search worker or own compiler was added.

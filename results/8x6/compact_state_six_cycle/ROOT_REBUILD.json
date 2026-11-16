@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T10:19:34.683564+00:00",
+  "stopped_utc": "2026-11-16T10:22:21.617921+00:00",
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-compact-eight-isolated/.work/lean",
+  "all_frozen_hashes_match": true,
+  "files_checked": 38,
+  "manifest_sha256": "8b658afee7dd36fe4749a1819cf427c0c3d0a0e89798a770bdfb46d4c41d6e40",
+  "entrypoint": "code/8x6/compact_state_six_cycle/check_lean.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/compact-eight-independent-lean.log",
+  "scope": "Unconditional BDRS.CompactEight.eight_by_six_counterexample: positive actual8x6 input/start, fixed positive rational probability row marginals, uniformc6, six distinct actual matrix phases, least tail period6/nonconvergence. All30-variable exact root/derivative/posterior/dyadic premises discharged. Rank/row distinctions, same-model root identity and stability remain separate from this base top."
+}

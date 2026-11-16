@@ -1,0 +1,9 @@
+{
+  "recorded_utc": "2026-11-16 02:39:27 UTC",
+  "algorithm": "SHA256",
+  "files": {
+    "proofs/2xn/projective_log_energy_obstruction/PROOF.md": "b854f8decf140e317cc6c333f96ad3e80882f24e8794d0fa39d3999d4909c1f7",
+    "results/2xn/projective_log_energy_obstruction/certificate.json": "71a7abd7ac4d701a5ad4d3e59e803356b181088a0f7f1341fd4fd2ae5693cdfa",
+    "code/2xn/projective_log_energy_obstruction/check.py": "9e77d9d1121f1bb0d3c433c7077a01186314c8349c62a8e62b3ac7dc95e09403"
+  }
+}

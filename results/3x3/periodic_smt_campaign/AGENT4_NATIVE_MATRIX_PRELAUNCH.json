@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T14:30:17.795747+00:00",
+  "stopped_utc": "2026-11-16T14:30:18.266335+00:00",
+  "source_hashes": {
+    "/hdd/math/matrix-bdrs/code/general/solver_backend_compare.py": "1bfe174113fa389f4822197ed22f1a667110f0d450a87d59f4e795c229077d0d",
+    "/hdd/math/matrix-bdrs/.work/backend-queries-20261116-1416/matrix-p6-uniform-factored.smt2": "849cda0e830a5d0df841854d79187c8469d22cbf4dae9e2b0172aebd703661ca"
+  },
+  "builder_sha256": "6d4128e2d2e1406d1ad82fb1a74180983a9b01509fffb7e42cf2df11bfa34019",
+  "auditor_sha256": "ef092ff59ad845ee929b56eb6b5c8a75bd59af12d0f213e550e46cffc7fcd9c7",
+  "configuration": {
+    "worker": 0,
+    "period": 6,
+    "family": "general",
+    "encoding": "factored",
+    "seed": 17,
+    "uniform_rows": true,
+    "uniform_columns": true,
+    "matrix_exponent": null,
+    "orbit_exponent": null,
+    "mass_floor_exponent": null,
+    "rank_two": false,
+    "pair_product_cuts": false,
+    "slice_ms": 900000
+  },
+  "variables": 59,
+  "assertions": 171,
+  "derived_cuts": 82,
+  "exact_polynomial_roundtrip": true,
+  "exact_AST_forwarding": true,
+  "fixed_ray_fixture": {
+    "clauses": 171,
+    "only_false_clause": "Nonconstant phase word",
+    "false_indices": [
+      88
+    ]
+  },
+  "solver_checks_run": 0,
+  "scope": "Immutable already-audited query and native backend; no solver conclusion or physical nonconstant cycle."
+}

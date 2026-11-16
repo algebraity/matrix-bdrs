@@ -1,0 +1,112 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T12:30:47.638749+00:00",
+  "stopped_utc": "2026-11-16T12:30:47.731671+00:00",
+  "shape": [
+    9,
+    5
+  ],
+  "period": 6,
+  "source_sha256": "db5a67ec6d2b0652eeed3d8803ec28677592170bb1de4015ce9e7ed036c30862",
+  "shooting_cube_radius": "1/100000000000000000000",
+  "posterior_relative_factor": "1000000000000000000030000000000000000000300000000000000000001/999999999999999999970000000000000000000299999999999999999999",
+  "all_nine_rows_have_witness": true,
+  "witnesses": [
+    {
+      "deleted_row": 0,
+      "phase_input": 0,
+      "high_column": 4,
+      "low_column": 0,
+      "competitor_row_in_low_column": 4,
+      "whole_cube_high_posterior_above_1023_over_1024": true,
+      "whole_cube_low_posterior_below_1_over_1024": true,
+      "output_Hilbert_distance_strictly_above": "log(1023)"
+    },
+    {
+      "deleted_row": 1,
+      "phase_input": 2,
+      "high_column": 0,
+      "low_column": 1,
+      "competitor_row_in_low_column": 5,
+      "whole_cube_high_posterior_above_1023_over_1024": true,
+      "whole_cube_low_posterior_below_1_over_1024": true,
+      "output_Hilbert_distance_strictly_above": "log(1023)"
+    },
+    {
+      "deleted_row": 2,
+      "phase_input": 4,
+      "high_column": 2,
+      "low_column": 3,
+      "competitor_row_in_low_column": 7,
+      "whole_cube_high_posterior_above_1023_over_1024": true,
+      "whole_cube_low_posterior_below_1_over_1024": true,
+      "output_Hilbert_distance_strictly_above": "log(1023)"
+    },
+    {
+      "deleted_row": 3,
+      "phase_input": 5,
+      "high_column": 3,
+      "low_column": 4,
+      "competitor_row_in_low_column": 8,
+      "whole_cube_high_posterior_above_1023_over_1024": true,
+      "whole_cube_low_posterior_below_1_over_1024": true,
+      "output_Hilbert_distance_strictly_above": "log(1023)"
+    },
+    {
+      "deleted_row": 4,
+      "phase_input": 0,
+      "high_column": 0,
+      "low_column": 4,
+      "competitor_row_in_low_column": 0,
+      "whole_cube_high_posterior_above_1023_over_1024": true,
+      "whole_cube_low_posterior_below_1_over_1024": true,
+      "output_Hilbert_distance_strictly_above": "log(1023)"
+    },
+    {
+      "deleted_row": 5,
+      "phase_input": 2,
+      "high_column": 1,
+      "low_column": 0,
+      "competitor_row_in_low_column": 1,
+      "whole_cube_high_posterior_above_1023_over_1024": true,
+      "whole_cube_low_posterior_below_1_over_1024": true,
+      "output_Hilbert_distance_strictly_above": "log(1023)"
+    },
+    {
+      "deleted_row": 6,
+      "phase_input": 2,
+      "high_column": 2,
+      "low_column": 0,
+      "competitor_row_in_low_column": 1,
+      "whole_cube_high_posterior_above_1023_over_1024": true,
+      "whole_cube_low_posterior_below_1_over_1024": true,
+      "output_Hilbert_distance_strictly_above": "log(1023)"
+    },
+    {
+      "deleted_row": 7,
+      "phase_input": 2,
+      "high_column": 3,
+      "low_column": 0,
+      "competitor_row_in_low_column": 1,
+      "whole_cube_high_posterior_above_1023_over_1024": true,
+      "whole_cube_low_posterior_below_1_over_1024": true,
+      "output_Hilbert_distance_strictly_above": "log(1023)"
+    },
+    {
+      "deleted_row": 8,
+      "phase_input": 4,
+      "high_column": 4,
+      "low_column": 2,
+      "competitor_row_in_low_column": 2,
+      "whole_cube_high_posterior_above_1023_over_1024": true,
+      "whole_cube_low_posterior_below_1_over_1024": true,
+      "output_Hilbert_distance_strictly_above": "log(1023)"
+    }
+  ],
+  "checker_sha256": "f7885600d8729e3218f0c5217a511728ce18439ac02aec327c75d6af228b04ec",
+  "arithmetic": "Exact unbounded integer/Fraction positive-mixture quotient bounds",
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "scope": "Deletion and normalization of one target row mass at a fixed phase input and fixed K; no new trajectory/minimum-row/deletion impossibility claim"
+}

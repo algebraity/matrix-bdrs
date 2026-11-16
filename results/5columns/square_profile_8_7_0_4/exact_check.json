@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T07:07:56.357429+00:00",
+  "stopped_utc": "2026-11-16T07:07:56.365140+00:00",
+  "columns": 5,
+  "period": 4,
+  "q": [
+    "256",
+    "128",
+    "1",
+    "16",
+    "1"
+  ],
+  "arithmetic": "Exact unbounded Fraction sparse convolution and squared-difference expansion",
+  "monomial_orbit_terms": 9,
+  "weighted_square_terms": 7,
+  "all70_coefficient_identity": true,
+  "target_dot": "-1",
+  "positive_fixed_separator_coordinate": true,
+  "marginal_strip_sufficient_signs": true,
+  "fresh_four_column_target_negative": true,
+  "witness_sha256": "658671464fa46d2d6a085ff0ef6c8255953256c302391d26f60b8f146d49feac",
+  "checker_sha256": "2c9a48fb4b0f4659f9acb027c4ac39f20449c04c757bf8e6896c316e0fa89e26",
+  "scope": "Exact literal positive-polynomial certificate; actual phase bridge analytic, specialized Lean binding pending"
+}

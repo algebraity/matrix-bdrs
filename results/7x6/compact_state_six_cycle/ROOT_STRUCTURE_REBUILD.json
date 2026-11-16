@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T11:07:23.251264+00:00",
+  "stopped_utc": "2026-11-16T11:07:37.959817+00:00",
+  "manifest_sha256": "eae8c58f1a5d621e119f1ab8cfc79190e38c6f35e080ff6a8506efbc03f0d876",
+  "all_frozen_hashes_match": true,
+  "files_checked": 41,
+  "base_independent_rebuild": "results/7x6/compact_state_six_cycle/ROOT_REBUILD.json",
+  "base_manifest_sha256": "39971ae5d710b63168b2df013ae88119f4d73953435041b7c3dad78679d7435f",
+  "base_modules_reused": 31,
+  "new_modules_compiled": [
+    "lean/7x6/compact_state_six_cycle/CompactSevenStructure.lean",
+    "lean/7x6/compact_state_six_cycle/CompactSevenStrongCounterexample.lean"
+  ],
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-compact-seven-structure-isolated/.work/lean",
+  "canonical_whole_driver_run": false,
+  "compiler_wrapper": "code/general/lean/check.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/compact-seven-structure-independent-lean.log",
+  "scope": "Same compact seven-by-six root: rank6 and all seven actual input row directions pairwise nonproportional.",
+  "method": "Unchanged cryptographically checked base sources and byte-identical freshly rebuilt root oleans copied; every additional extension module independently compiled in dependency order."
+}

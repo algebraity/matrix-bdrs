@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T12:56:57.428544+00:00",
+  "stopped_utc": "2026-11-16T12:56:57.430281+00:00",
+  "manifest_sha256": "cac034cffcd5329b7a52452b4ee82a424822278f1b6e33cd5e2238cf2ccd0745",
+  "lean_modules": 19,
+  "frozen_files": 22,
+  "complete_new_sources_read": 6,
+  "all_shared_older_fingerprints_unchanged": 14,
+  "new_source_hashes": {
+    "lean/general/hybrid_overlap_convergence/SharpStochastic.lean": "b5420f5b0b3de9a8264c9a5831f6cbc31af526fd390d8be90325a891c87e221d",
+    "lean/general/hybrid_overlap_convergence/SharpFactors.lean": "04770f1470296ebb43a0477b640e8a55e1ff229a30917d5698f4637e9e62a7c5",
+    "lean/general/hybrid_overlap_convergence/HybridJacobian.lean": "2ec9c6739cd2b933498fffabf5962e344c88ad401ff753de456030833f035f36",
+    "lean/general/hybrid_overlap_convergence/HybridLogPath.lean": "988a5082cfab657ffb3f80e8910c4f94b410d23bd40311261836550367cc3b99",
+    "lean/general/hybrid_overlap_convergence/HybridConvergence.lean": "1add8ae89e82a088919941ef91e453bd1c3ee1582a52d25bccbebfd9a8ec205e",
+    "lean/general/hybrid_overlap_convergence/HybridExample3.lean": "13f97998c7706eecf9fbd4c2877481f43e61f8956cbe46cf0f89f7e43a1fea99"
+  },
+  "canonical_driver_lists_exact_closure": true,
+  "formal_scope": "Generic certified-bound and sqrtGamma all-original-positive-start Tendsto, positive limiting diagonal factors and both marginals; exact3x3 example and strict old-test separation; determinant16 lemma",
+  "separate_scopes": [
+    "explicit geometric rate",
+    "uniqueness conclusion",
+    "infinite real-parameter family",
+    "literal auxiliary convergence"
+  ],
+  "compiler_run_by_agent4": false
+}

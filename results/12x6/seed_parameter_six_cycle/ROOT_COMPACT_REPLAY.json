@@ -1,0 +1,26 @@
+{
+  "status": "PASS: independent exact posterior/covariance finite reconstruction",
+  "started_utc": "2026-11-16T06:58:26.479294+00:00",
+  "stopped_utc": "2026-11-16T06:58:26.640520+00:00",
+  "shape": [
+    12,
+    6
+  ],
+  "arithmetic": "Exact unbounded Python Fraction; no floating-point or interval premise",
+  "row_posterior_entries": 72,
+  "F0_entries": 6,
+  "J0_entries": 36,
+  "row_pairs_separated": 66,
+  "preconditioner_norm_bound": "2^47",
+  "radius": "1e-20",
+  "center_defect_and_displacement_bounds": "1e-30",
+  "hessian64_contraction_less_half": true,
+  "formal360r_contraction_less_half": true,
+  "model_sha256": "93f6fc667070709fd09e3cefd1c8a0559b60a8c7d92bc5691014dd4dc53ffeee",
+  "center_arrays_sha256": "718c98b98d153cd112d01fd037bef0a0497da5e12dbeb8ad7919522be20e610b",
+  "row_data_sha256": "dd0a87c18b82be8b02c026556359df9f6e74dd1daab8f87e56cf383aa65c1ff7",
+  "auditor_sha256": "39c5b5a900c8a2f0608b5fd0729139332a8688f21dbc8f1291dc456eeb5c841a",
+  "scope": "Finite premises for a separate compact model; analytic Banach and original binding audited separately, full concrete Lean root pending",
+  "agent": "root",
+  "note": "Root reran the independent Agent2 checker; its fixed output path was restored to the original Agent2 event, using the precise times Agent2 reported."
+}

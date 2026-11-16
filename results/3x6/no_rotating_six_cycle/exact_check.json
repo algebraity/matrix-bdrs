@@ -1,0 +1,23 @@
+{
+  "status": "PASS: full finite Gram/product/projection polynomial identities",
+  "started_utc": "2026-11-16T08:32:22.253213+00:00",
+  "stopped_utc": "2026-11-16T08:32:22.254187+00:00",
+  "shape": [
+    3,
+    6
+  ],
+  "period": 6,
+  "arithmetic": "Exact Fraction/integer polynomial dictionaries; no solver or numerical sampling",
+  "orthogonal_basis_squared_norms": [
+    6,
+    12,
+    4,
+    12,
+    4
+  ],
+  "gram_entries_checked": 25,
+  "two_second_harmonic_coefficient_identities": true,
+  "sum_of_squares_product_identity": true,
+  "checker_sha256": "0c105dbf997f9dd189e01d5f95dc4652921cd637f28c7d9f5854320714dedd38",
+  "scope": "Finite algebra supporting full analytic three-row rotating obstruction; no actual periodic example or global rank-three assertion"
+}

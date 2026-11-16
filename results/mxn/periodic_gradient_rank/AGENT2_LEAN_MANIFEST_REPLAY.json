@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T09:48:37.839727+00:00",
+  "stopped_utc": "2026-11-16T09:48:37.840162+00:00",
+  "manifest_sha256": "ab3e666ba9371b0c442a6d9e7cf386ec02a0366a7183a0d47ee976238fe4f9f4",
+  "files_checked": 7,
+  "lean_modules": 5,
+  "scope": "Arbitrary finite actual positive-image reciprocal rank bound and exact vanishing oversized minors; no permutation/recurrence/common-gauge premise",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "method": "Independent SHA256 check; full analytic/formal scope audit separate"
+}

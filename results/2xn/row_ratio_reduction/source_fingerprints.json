@@ -1,0 +1,14 @@
+{
+  "recorded_utc": "2026-11-16 02:29:17 UTC",
+  "algorithm": "SHA256",
+  "files": {
+    "proofs/2xn/row_ratio_reduction/PROOF.md": "3d40435e8831fdf60af2c9190975a9cda34b8d249f7cbe2c6afc1d6f0ced18a5",
+    "proofs/2xn/row_ratio_reduction/VERIFICATION.md": "137c39a4998b90e37d142913396606c76742e7d89ee58f46b5eb8b90a621a8b9",
+    "lean/2xn/row_ratio_reduction/RowRatio.lean": "344fe151fa37a2011ca77ae1a87bf6752d767006929fca8f16d0a2257f20968a",
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean": "71ab7e2a9daeef0466a8027c2c6ef3ce28c89334a63e2b0f9ca7ba88bcc61b91",
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean": "b40d6dd469ee6258e08fdb4827d63a14be9f72242f601a2c03eadf2fe3042e0c",
+    "lean/2xn/row_ratio_reduction/TwoRowCycles.lean": "5fef688579654f6ce669afc4cea67c7ddb046116b9ca8f14e8a367f1b536e716",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+    "code/2xn/row_ratio_reduction/check_lean.sh": "382fc4ef067b036f07c3dc25a2337935cb32fadf6cb9d5f2e81555121fd723ea"
+  }
+}

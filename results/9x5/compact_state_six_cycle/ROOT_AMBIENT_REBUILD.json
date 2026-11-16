@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T12:08:21.620312+00:00",
+  "stopped_utc": "2026-11-16T12:08:29.943486+00:00",
+  "manifest_sha256": "f84110716bd2f69d57494a3502e091a26bf492e7ec185264b567659786ea9150",
+  "all_frozen_hashes_match": true,
+  "files_checked": 63,
+  "base_independent_rebuild": "results/9x5/compact_state_six_cycle/ROOT_LIFTS_REBUILD.json",
+  "base_manifest_sha256": "18a5e2bdfac8afd192664d94024ef9c7887fb0b07226e552f78937cb864a768a",
+  "base_modules_reused": 50,
+  "new_modules_compiled": [
+    "lean/mxn/positive_column_splitting/PositiveColumnSplit.lean",
+    "lean/mxn/positive_column_splitting/ColumnFailureLift.lean",
+    "lean/9x5/compact_state_six_cycle/CompactNineFiveAmbientLifts.lean"
+  ],
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-compact-nine-five-ambient-isolated/.work/lean",
+  "canonical_whole_driver_run": false,
+  "compiler_wrapper": "code/general/lean/check.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/root-compact-nine-five-ambient-independent-lean.log",
+  "scope": "Every literal m by n with m at least9 and n at least5: positive actual input/start and suitable positive probability marginals, six distinct actual phases, least positive tail period6 and nonconvergence. Copies may repeat row/column directions; arbitrary target marginals and uniform rows are not asserted.",
+  "method": "Unchanged cryptographically checked base sources and byte-identical freshly rebuilt root oleans copied; every additional extension module independently compiled in dependency order."
+}

@@ -1,0 +1,16 @@
+{
+  "recorded_utc": "2026-11-16T07:03:09.240720+00:00",
+  "status": "PASS",
+  "certificate_sha256": "ba0a901b5772b0a34e4a3952d3f5348b7edc6827b6005e2487f133b4c6f7feda",
+  "checker_sha256": "212013b9ff2cde482adb447504a163724748ed1efbf2e857cd655b61535f9e04",
+  "shape": [
+    12,
+    6
+  ],
+  "stable_dimension": 7,
+  "unstable_quotient_dimension": 3,
+  "root_model": "interval17e282",
+  "stable_power": 4,
+  "inverse_power": 4,
+  "scope": "Rootreplay ofdirectedlineargraph+projectioncertificate only; nonlinearproof/A4auditpending"
+}

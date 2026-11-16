@@ -1,0 +1,55 @@
+{
+  "checked_utc": "2026-11-16T10:56:15.296196+00:00",
+  "status": "PASS",
+  "replacements": "Eight\u2192Seven; lowercase standalone/top-name eight\u2192seven only, preserving weight; isolated norm-cap256\u21921024; data excluded",
+  "comparisons": [
+    {
+      "suffix": "IntegerChecks",
+      "exact_after_explicit_namespace_docstring_and_C_bound_relabeling": true,
+      "source8_sha256": "bcb8282303ef750f5a4a42f65ce85ddd69b925e1ff7192461c2656374c67f241",
+      "source7_sha256": "0f9353a489a8727d9037c52caab322993d3adb9471ebfe96bf93e15c04eae10d"
+    },
+    {
+      "suffix": "Probabilities",
+      "exact_after_explicit_namespace_docstring_and_C_bound_relabeling": true,
+      "source8_sha256": "5cd87b343a037fc3ec28fcaf9a46b642158709c3d9d0155c56cd7b9a573bb3fb",
+      "source7_sha256": "e8efc7a84ecc8934a51104553fe138fa997dfbdcee147e33b6b56b2c2c2c7f24"
+    },
+    {
+      "suffix": "Rounding",
+      "exact_after_explicit_namespace_docstring_and_C_bound_relabeling": true,
+      "source8_sha256": "3f9aae8ecb3d80fa9258a7ffa991b9750be882d988a793728a3cbd0486032f14",
+      "source7_sha256": "b9078b0f71d68d4c9f899caa5b1b770fa2346cc7e84a1cdb02f1ea8c405a39e5"
+    },
+    {
+      "suffix": "CenterBounds",
+      "exact_after_explicit_namespace_docstring_and_C_bound_relabeling": true,
+      "source8_sha256": "098644c5004e1eca3d1668e3325876622dc141f2fa28cb1eb27e01802d3f91a7",
+      "source7_sha256": "ec7e7d7ee14829efc07431a862ebc54862293ed1868156bb0fdce4323a502aec"
+    },
+    {
+      "suffix": "SelectorCheck",
+      "exact_after_explicit_namespace_docstring_and_C_bound_relabeling": true,
+      "source8_sha256": "f0d74be58ff5aeeb1b5a4f17ce54ea6e5108bc336c86d534112c7939ec3fdc24",
+      "source7_sha256": "aa4bb80934239c73f719d59ec79abecb2c2e8b47ec8e01af07f278ecef83a7a4"
+    },
+    {
+      "suffix": "Physical",
+      "exact_after_explicit_namespace_docstring_and_C_bound_relabeling": true,
+      "source8_sha256": "d79dc43c2508b18eac2901b6e637bdb791307f880adfa9206992b1f6b3d3992f",
+      "source7_sha256": "864605b57c96ab895ccd2ff12cfecdf542eb599aa1e161386f1d781941f33667"
+    },
+    {
+      "suffix": "Root",
+      "exact_after_explicit_namespace_docstring_and_C_bound_relabeling": true,
+      "source8_sha256": "6f1d2f31df2ef6ab02948cc03c8f2b51dcdfa82539d9d9cb53dbe6091b814151",
+      "source7_sha256": "95233b9d490d0e36b2fdadc84a7a7df1ab743f2d062153a7d10da049d3a93f0b"
+    },
+    {
+      "suffix": "Counterexample",
+      "exact_after_explicit_namespace_docstring_and_C_bound_relabeling": true,
+      "source8_sha256": "10a71ae98ce6b31f460a6f0c50279292d4c5f56aef97faa0263ee7731db04e54",
+      "source7_sha256": "c049cd79e1a254993a10b0e5232396d6ecb306b3a03556607261c9e0c88db878"
+    }
+  ]
+}

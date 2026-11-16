@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T09:05:07.170986+00:00",
+  "stopped_utc": "2026-11-16T09:05:07.171324+00:00",
+  "sources_completely_read": [
+    "lean/general/finite_newton/FiniteNewtonBounds.lean",
+    "lean/general/finite_newton/FiniteNewtonRoot.lean",
+    "lean/general/periodic_state_multiple_shooting/ShootingScalarBounds.lean",
+    "lean/general/periodic_state_multiple_shooting/ShootingModel.lean",
+    "lean/general/periodic_state_multiple_shooting/ShootingVariation.lean",
+    "lean/general/periodic_state_multiple_shooting/ShootingDerivative.lean",
+    "lean/general/periodic_state_multiple_shooting/ShootingRoot.lean",
+    "lean/general/periodic_state_multiple_shooting/ShootingCenterApprox.lean",
+    "lean/general/periodic_state_multiple_shooting/PosteriorIntervalBounds.lean"
+  ],
+  "source_hashes": {
+    "lean/general/finite_newton/FiniteNewtonBounds.lean": "66dbaf2df7bac8d5b08a75e4ae411c50bea04d0f1ac96d38d17da7124d724e78",
+    "lean/general/finite_newton/FiniteNewtonRoot.lean": "a19491c6a1ceaa2ced4d4038e8ab822f9438647c34e2961aeb4bc2dbbddcab52",
+    "lean/general/periodic_state_multiple_shooting/ShootingScalarBounds.lean": "50af7aeb052bf8619e0d0ee5a6c49b9f06cd7d4d8569021631bd481aaef0877f",
+    "lean/general/periodic_state_multiple_shooting/ShootingModel.lean": "3eab2b5e59421b3d47375e9d997ff73a5e8fc110415d23d5206753ff96d6c02d",
+    "lean/general/periodic_state_multiple_shooting/ShootingVariation.lean": "9cf2a1b10255098c9a3a151e49740e10378d9585940ec653c1938209e2930399",
+    "lean/general/periodic_state_multiple_shooting/ShootingDerivative.lean": "28452779ad39b7083b9ef0193152001da07ac384c258f75d94bc354799f69f42",
+    "lean/general/periodic_state_multiple_shooting/ShootingRoot.lean": "4b245546b4e8c72380a2dddcbc81f931beece73744d75aa2989f4427db0b25a7",
+    "lean/general/periodic_state_multiple_shooting/ShootingCenterApprox.lean": "c79ff9157a6259caa6c2f771e8a57528b89e55860a88d2a2ea80d4e20d5c42dc",
+    "lean/general/periodic_state_multiple_shooting/PosteriorIntervalBounds.lean": "b1d83608bf59977d98a7542cdadd23ced32d628b227bb3ad687d3ec31d5703f2"
+  },
+  "scope": "Full semantic audit snapshot; final generic/concrete manifests and compilation status are separate"
+}

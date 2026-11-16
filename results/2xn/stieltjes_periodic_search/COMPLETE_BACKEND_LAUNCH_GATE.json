@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "opened_utc": "2026-11-16T14:47:30.753364+00:00",
+  "source_hashes": {
+    "/hdd/math/matrix-bdrs/.work/backend-queries-20261116-1416/p6n6.smt2": "57287a8240147e2103864c7b818b3dc3ce1a8cb178cb616ef8105c7f7241924e",
+    "/hdd/math/matrix-bdrs/code/general/solver_backend_compare.py": "1bfe174113fa389f4822197ed22f1a667110f0d450a87d59f4e795c229077d0d",
+    "/hdd/math/matrix-bdrs/code/general/solver_backend_compare_cnf.py": "8988b584c388b97e2ab5efc7c53042341458054a27328be43d0b2ce344d6b881"
+  },
+  "receipts": [
+    "ROOT_COMPLETE_BACKEND_PRELAUNCH.json",
+    "AGENT4_COMPLETE_BACKEND_PRELAUNCH.json"
+  ],
+  "scope": "Backend/input source gate only; no independently certified solver answer."
+}

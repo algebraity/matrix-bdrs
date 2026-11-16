@@ -1,0 +1,246 @@
+{
+  "recorded_utc": "2026-11-16T09:08:47.133979+00:00",
+  "runs": [
+    {
+      "trace": ".work/orbits/remove12-flexible-keep0to5.jsonl",
+      "started_utc": "2026-11-16T08:36:23.593723+00:00",
+      "stopped_utc": null,
+      "latest_event_utc": "2026-11-16T09:08:38.787601+00:00",
+      "source_shape": [
+        12,
+        6
+      ],
+      "endpoint_shape": [
+        6,
+        6
+      ],
+      "variables": 45,
+      "equations": 10,
+      "dps": 150,
+      "source_sha256": "17e2828891ef312c52a25a758494bd435cbf22edd911def1488dc26932c9e35f",
+      "driver_sha256": "f01b3b8d8f470b86fb8dab81eea0bb5163c9e5ae5d35d881859c0f82d9d5a029",
+      "model_sha256": "5ccd48cdcff5e843ddda89bc054c53ead170e0feef21250a1c0316f9d0658cc8",
+      "parameter_reached": "0.0000832937199120383437618753555288432707681706554945969903054933510118837901824162539554663453600369393825531005859375",
+      "actual_removed_probability_total": "0.999916705993084058011633862559417599775858211757586166881507834561310084128253443402617716206288513597314834221957047496317665843324969517056233791279",
+      "approximate_candidates": 0,
+      "trace_sha256": null
+    },
+    {
+      "trace": ".work/orbits/remove12-flexible-keep6to11.jsonl",
+      "started_utc": "2026-11-16T08:36:23.591781+00:00",
+      "stopped_utc": null,
+      "latest_event_utc": "2026-11-16T09:08:41.473919+00:00",
+      "source_shape": [
+        12,
+        6
+      ],
+      "endpoint_shape": [
+        6,
+        6
+      ],
+      "variables": 45,
+      "equations": 10,
+      "dps": 150,
+      "source_sha256": "17e2828891ef312c52a25a758494bd435cbf22edd911def1488dc26932c9e35f",
+      "driver_sha256": "f01b3b8d8f470b86fb8dab81eea0bb5163c9e5ae5d35d881859c0f82d9d5a029",
+      "model_sha256": "5ccd48cdcff5e843ddda89bc054c53ead170e0feef21250a1c0316f9d0658cc8",
+      "parameter_reached": "0.4112186427373203941078573240039206621675996731519388974285180588695340783356589852743069968566964715595002388681677985005080699920654296875",
+      "actual_removed_probability_total": "0.000000000168996624285046694113848300989499416168688852078219361422784615362616467026483483827573523335964117012128555407632839724836868566605189891842909193778",
+      "approximate_candidates": 0,
+      "trace_sha256": null
+    },
+    {
+      "trace": ".work/orbits/remove12-flexible-remove0.jsonl",
+      "started_utc": "2026-11-16T08:36:23.596522+00:00",
+      "stopped_utc": "2026-11-16T08:47:37.014681+00:00",
+      "latest_event_utc": "2026-11-16T08:47:37.014681+00:00",
+      "source_shape": [
+        12,
+        6
+      ],
+      "endpoint_shape": [
+        11,
+        6
+      ],
+      "variables": 75,
+      "equations": 10,
+      "dps": 150,
+      "source_sha256": "17e2828891ef312c52a25a758494bd435cbf22edd911def1488dc26932c9e35f",
+      "driver_sha256": "f01b3b8d8f470b86fb8dab81eea0bb5163c9e5ae5d35d881859c0f82d9d5a029",
+      "model_sha256": "5ccd48cdcff5e843ddda89bc054c53ead170e0feef21250a1c0316f9d0658cc8",
+      "parameter_reached": "1.0",
+      "actual_removed_probability_total": "0.0",
+      "approximate_candidates": 1,
+      "trace_sha256": "210e59847b6912aa7562639207e5c4c4643b54df79dd645470c4906d96eaf552"
+    },
+    {
+      "trace": ".work/orbits/remove12-flexible-remove6.jsonl",
+      "started_utc": "2026-11-16T08:36:23.593099+00:00",
+      "stopped_utc": "2026-11-16T08:47:29.759987+00:00",
+      "latest_event_utc": "2026-11-16T08:47:29.759987+00:00",
+      "source_shape": [
+        12,
+        6
+      ],
+      "endpoint_shape": [
+        11,
+        6
+      ],
+      "variables": 75,
+      "equations": 10,
+      "dps": 150,
+      "source_sha256": "17e2828891ef312c52a25a758494bd435cbf22edd911def1488dc26932c9e35f",
+      "driver_sha256": "f01b3b8d8f470b86fb8dab81eea0bb5163c9e5ae5d35d881859c0f82d9d5a029",
+      "model_sha256": "5ccd48cdcff5e843ddda89bc054c53ead170e0feef21250a1c0316f9d0658cc8",
+      "parameter_reached": "1.0",
+      "actual_removed_probability_total": "0.0",
+      "approximate_candidates": 1,
+      "trace_sha256": "ef82cad2b95a84ab463efe32ff41acff322006b40f453ca70053c7322a06592e"
+    },
+    {
+      "trace": ".work/orbits/remove11-flexible-drop_first.jsonl",
+      "started_utc": "2026-11-16T08:52:44.810518+00:00",
+      "stopped_utc": "2026-11-16T09:06:13.762889+00:00",
+      "latest_event_utc": "2026-11-16T09:06:13.762889+00:00",
+      "source_shape": [
+        11,
+        6
+      ],
+      "endpoint_shape": [
+        10,
+        6
+      ],
+      "variables": 69,
+      "equations": 10,
+      "dps": 150,
+      "source_sha256": "38b5d808418ac8d87e9668477e28228a7c57c515d087a17dae5ba4d5feb86849",
+      "driver_sha256": "e3483c5cca80f5916275d849e1f64d83aaa072f8cee2b67b9c263631f4b2620f",
+      "model_sha256": "5ccd48cdcff5e843ddda89bc054c53ead170e0feef21250a1c0316f9d0658cc8",
+      "parameter_reached": "1.0",
+      "actual_removed_probability_total": "0.0",
+      "approximate_candidates": 1,
+      "trace_sha256": "363a1a3ebb9238de8b4aa9938c9340323f597d1810179028daa0534100a3b29b"
+    },
+    {
+      "trace": ".work/orbits/remove11-flexible-drop_last.jsonl",
+      "started_utc": "2026-11-16T08:52:44.798462+00:00",
+      "stopped_utc": "2026-11-16T08:54:06.204817+00:00",
+      "latest_event_utc": "2026-11-16T08:54:06.204817+00:00",
+      "source_shape": [
+        11,
+        6
+      ],
+      "endpoint_shape": [
+        10,
+        6
+      ],
+      "variables": 69,
+      "equations": 10,
+      "dps": 150,
+      "source_sha256": "38b5d808418ac8d87e9668477e28228a7c57c515d087a17dae5ba4d5feb86849",
+      "driver_sha256": "e3483c5cca80f5916275d849e1f64d83aaa072f8cee2b67b9c263631f4b2620f",
+      "model_sha256": "5ccd48cdcff5e843ddda89bc054c53ead170e0feef21250a1c0316f9d0658cc8",
+      "parameter_reached": "1.0",
+      "actual_removed_probability_total": "0.0",
+      "approximate_candidates": 1,
+      "trace_sha256": "9887dbb7a37c3a69c0b1128eb0b6de0d6f891b4fee413e43d41e5d61a3eacc7f"
+    },
+    {
+      "trace": ".work/orbits/remove11-flexible-keep_first_six.jsonl",
+      "started_utc": "2026-11-16T08:52:44.799611+00:00",
+      "stopped_utc": null,
+      "latest_event_utc": "2026-11-16T09:08:18.383177+00:00",
+      "source_shape": [
+        11,
+        6
+      ],
+      "endpoint_shape": [
+        6,
+        6
+      ],
+      "variables": 45,
+      "equations": 10,
+      "dps": 150,
+      "source_sha256": "38b5d808418ac8d87e9668477e28228a7c57c515d087a17dae5ba4d5feb86849",
+      "driver_sha256": "e3483c5cca80f5916275d849e1f64d83aaa072f8cee2b67b9c263631f4b2620f",
+      "model_sha256": "5ccd48cdcff5e843ddda89bc054c53ead170e0feef21250a1c0316f9d0658cc8",
+      "parameter_reached": "0.045010843563739365295949793558474993915297091007232666015625",
+      "actual_removed_probability_total": "0.92411405966668077662623404237157384803956694976682858215255748688583539580146314214246006615413928268694653320773260311189951387278974903597177783152",
+      "approximate_candidates": 0,
+      "trace_sha256": null
+    },
+    {
+      "trace": ".work/orbits/remove11-flexible-keep_heavy_six.jsonl",
+      "started_utc": "2026-11-16T08:52:44.799586+00:00",
+      "stopped_utc": null,
+      "latest_event_utc": "2026-11-16T09:08:41.586726+00:00",
+      "source_shape": [
+        11,
+        6
+      ],
+      "endpoint_shape": [
+        6,
+        6
+      ],
+      "variables": 45,
+      "equations": 10,
+      "dps": 150,
+      "source_sha256": "38b5d808418ac8d87e9668477e28228a7c57c515d087a17dae5ba4d5feb86849",
+      "driver_sha256": "e3483c5cca80f5916275d849e1f64d83aaa072f8cee2b67b9c263631f4b2620f",
+      "model_sha256": "5ccd48cdcff5e843ddda89bc054c53ead170e0feef21250a1c0316f9d0658cc8",
+      "parameter_reached": "0.99996736405137044373566483652108445312478579580783843994140625",
+      "actual_removed_probability_total": "0.0000000000320317057982044774896607790265343789582602130871934233242938037479669324273314035768561677859048424125868423421671157648519495338730356588712871249515",
+      "approximate_candidates": 0,
+      "trace_sha256": null
+    },
+    {
+      "trace": ".work/orbits/remove10-flexible-drop_first.jsonl",
+      "started_utc": "2026-11-16T08:57:37.846951+00:00",
+      "stopped_utc": null,
+      "latest_event_utc": "2026-11-16T09:08:42.792603+00:00",
+      "source_shape": [
+        10,
+        6
+      ],
+      "endpoint_shape": [
+        9,
+        6
+      ],
+      "variables": 63,
+      "equations": 10,
+      "dps": 150,
+      "source_sha256": "037d72c381e0acd809fea30bd1f378b1896921149eb616e9830b15f1bdfd26e5",
+      "driver_sha256": "e3483c5cca80f5916275d849e1f64d83aaa072f8cee2b67b9c263631f4b2620f",
+      "model_sha256": "5ccd48cdcff5e843ddda89bc054c53ead170e0feef21250a1c0316f9d0658cc8",
+      "parameter_reached": "0.99999999992003606876859028314252830771380331498221494257450103759765625",
+      "actual_removed_probability_total": "0.000000000000000000377717440177494198338292702454718683136219773672485025560731611989908793627816312416975957666601572768697866499488348019139446034040611437618512606213",
+      "approximate_candidates": 0,
+      "trace_sha256": null
+    },
+    {
+      "trace": ".work/orbits/remove10-flexible-drop_last.jsonl",
+      "started_utc": "2026-11-16T08:57:37.857165+00:00",
+      "stopped_utc": null,
+      "latest_event_utc": "2026-11-16T09:08:17.697786+00:00",
+      "source_shape": [
+        10,
+        6
+      ],
+      "endpoint_shape": [
+        9,
+        6
+      ],
+      "variables": 63,
+      "equations": 10,
+      "dps": 150,
+      "source_sha256": "037d72c381e0acd809fea30bd1f378b1896921149eb616e9830b15f1bdfd26e5",
+      "driver_sha256": "e3483c5cca80f5916275d849e1f64d83aaa072f8cee2b67b9c263631f4b2620f",
+      "model_sha256": "5ccd48cdcff5e843ddda89bc054c53ead170e0feef21250a1c0316f9d0658cc8",
+      "parameter_reached": "0.9998684220428466796875",
+      "actual_removed_probability_total": "0.0000000000288527892450319268092275381542571029529352662393194904115215484738101600707067500031800192815956671367111639736807257977714823124083543981122749509501",
+      "approximate_candidates": 0,
+      "trace_sha256": null
+    }
+  ],
+  "scope": "Completed11-row and10-row endpoints certified separately; six-/nine-row targets remain guidance unless certified"
+}

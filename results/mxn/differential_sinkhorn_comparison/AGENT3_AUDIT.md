@@ -1,0 +1,7 @@
+# Agent3 full differential/output comparison review
+
+Recorded 2026-11-16T14:29:24.501793+00:00. **PASS** after all three proof sections and the complete exact dual-number checker were read. Proof SHA256 `1bf9e1b1b1245fe93848da8d07982612d88a7c7b525ab9b23f48b595f54d434b`. Fresh exact replay 2026-11-16T14:23:58.368377+00:00 through 2026-11-16T14:23:58.371309+00:00 passes all four fixtures/nine row components, including image-proportional/rank-deficient equality cases.
+
+Finite differentiation of S_i=r_i/d_i gives DS_i(a)[b]=r_i(B(a)b)_i/d_i(a)^2>0 for positive b, hence the exact reciprocal differential identity. The second derivative has the stated negative weighted-square factor for arbitrary signed directions on the positive cone. Its pair denominator is L_j^3L_k^3. The separate finite Cauchy output gap has denominator L_j(a)^2L_k(a)^2L_j(b)L_k(b); both expansions and signs were checked directly. Concavity/Euler or the direct Cauchy identity gives H<=S(a)^2/S(b). Strictness is exactly nonconstant COLUMN-IMAGE ratio L(b)/L(a), not arbitrary nonproportional a,b in a rank-deficient shape. Independent actual rows in the two-row case make K^T injective, so the stated special equivalence is valid.
+
+The input-extrapolation comparison and output-extrapolation comparison are distinct. Neither compares normalized directions or entire trajectories. No global convergence, local attraction, energy decrease or new specialized Lean output/Hessian binding is inferred here. The newly frozen INPUT-only formal comparison retains its own precise scope.

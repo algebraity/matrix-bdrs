@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T08:27:56.030737+00:00",
+  "stopped_utc": "2026-11-16T08:27:56.031132+00:00",
+  "manifest_sha256": "f5e31e07539cff0911ce66592bb7686540e8c3a20108c32b28f367674b514230",
+  "files_checked": 9,
+  "hashes": {
+    "code/general/lean/check.sh": "130172884add6046fbc2183a354c23bca6c0520d85d2d5b73d5e824f501446ff",
+    "code/general/projective_cycle_realization/check_lean.sh": "92d5116051327edfb4331c65ab6c72cce3d33821673a7f61c446f018f2895a1c",
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "lean/general/projective_cycle_realization/PositiveStateOrbit.lean": "4a816fdf34196712401125b426e6facbf161c1bc2ea2b4fbc236a530766f4cd3",
+    "lean/general/projective_cycle_realization/PositiveStateRealization.lean": "d4e59996e802739c73f799567d522f8d39f2feff7421818ccd907ddd61301031",
+    "lean/general/projective_cycle_realization/ProjectiveLift.lean": "812a0e9c050810fd3ede9de06eef5c0fb6f1171482d7484762b6918b2cc550b9",
+    "lean/general/projective_cycle_realization/ProjectivePeriod.lean": "c4bb5e597cd2a0d346034938c04b7c0c67b3e8a1c02cdab39acd14d8a6105340",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8"
+  },
+  "scope": "Exact final source manifest replay plus separate full semantic audit; no duplicate Lean compiler process"
+}

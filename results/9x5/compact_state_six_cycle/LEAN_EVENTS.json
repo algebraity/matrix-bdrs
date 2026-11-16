@@ -1,0 +1,32 @@
+{
+  "recorded_utc": "2026-11-16 12:04:28 UTC",
+  "final_single_object_utc": "2026-11-16 12:02:41.388597 UTC",
+  "manifest_sha256": "45fce2921598ec143265831856cf75931faebbe62306c81f90b5951c3f758bf4",
+  "status": "PASS: complete clean31-module rebuild with frozen hashes/standard axioms",
+  "fresh_cache": ".work/agent3-compact-nine-five-isolated/.work/lean",
+  "log": ".work/agent3-compact-nine-five-independent-lean.log",
+  "precision": "Exact rational integer/Lean proof, no interval-library premise",
+  "controls": 24,
+  "radius": "1e-20",
+  "period": 6,
+  "norm_bound": 512,
+  "kappa": "108828173/48828125000000",
+  "solver": "Not used; no SMT variables/assertions",
+  "agent3_rebuild": {
+    "status": "PASS",
+    "recorded_utc": "2026-11-16 12:07:34 UTC",
+    "final_top_object_utc": "2026-11-16 12:07:04.456577 UTC",
+    "exit_code": 0,
+    "method": "Complete31-module canonical driver from an empty isolated cache",
+    "manifest_sha256": "45fce2921598ec143265831856cf75931faebbe62306c81f90b5951c3f758bf4",
+    "frozen_files_checked": 38,
+    "modules": 31,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "cache": "/hdd/math/matrix-bdrs/.work/agent3-compact-nine-five-isolated/.work/lean",
+    "unique_stdout_log": ".work/agent3-compact-nine-five-independent-lean.log"
+  }
+}

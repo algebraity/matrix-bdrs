@@ -1,0 +1,25 @@
+{
+  "status": "PASS via complete frozen import-closure rebuilds",
+  "recorded_utc": "2026-11-16T08:22:15.056555+00:00",
+  "manifest_sha256": "fb13f33a2764d2ee4daeeeb58810df7619541f4ac975a3af802c45d0b7b7470d",
+  "files_checked": 13,
+  "all_frozen_hashes_match": true,
+  "canonical_standalone_driver_run": false,
+  "coverage": [
+    {
+      "root_rebuild": "results/6columns/parametric_quartic_tail/ROOT_REBUILD.json",
+      "started_utc": "2026-11-16T07:38:03.009455+00:00",
+      "stopped_utc": "2026-11-16T07:42:17.070951+00:00",
+      "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-c4-tail6-isolated/.work/lean",
+      "lean_modules_covered": 11
+    },
+    {
+      "root_rebuild": "results/6columns/square_profile_8_7_0_4/ROOT_REBUILD.json",
+      "started_utc": "2026-11-16T07:38:03.018219+00:00",
+      "stopped_utc": "2026-11-16T07:39:33.300315+00:00",
+      "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-square128-6-isolated/.work/lean",
+      "lean_modules_covered": 11
+    }
+  ],
+  "scope": "Complete generic fixed-pair six-to-five actual phase merge; all eleven Lean modules freshly compiled within each independent six-column family chain. Standalone canonical driver was hash-checked but not separately run; the wider analytic original-trajectory merging proof remains separate."
+}

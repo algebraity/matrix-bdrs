@@ -1,0 +1,276 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T12:33:05.828799+00:00",
+  "stopped_utc": "2026-11-16T12:33:19.965576+00:00",
+  "manifest_sha256": "23b26ca2300c085eea106e64186af46d952564bbeac3d8e5788d4a7a8db2b1d0",
+  "all_frozen_hashes_match": true,
+  "files_checked": 60,
+  "base_independent_rebuilds": [
+    {
+      "manifest": "results/7x6/compact_state_six_cycle/LEAN_SOURCE_MANIFEST.json",
+      "manifest_sha256": "39971ae5d710b63168b2df013ae88119f4d73953435041b7c3dad78679d7435f",
+      "root_report": "results/7x6/compact_state_six_cycle/ROOT_REBUILD.json",
+      "root_report_sha256": "f6eebcdc44eef4c53d0b1af87e5be937720567c1e7909fd2098adfb7d107eaff",
+      "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-compact-seven-isolated",
+      "modules": 31
+    },
+    {
+      "manifest": "results/general/auxiliary_log_drift/LEAN_SCALAR_SOURCE_MANIFEST.json",
+      "manifest_sha256": "3ade606f015f270ccd85d5e01eba15346d1d6c9b31dc7184c0209568d5963fcf",
+      "root_report": "results/general/auxiliary_log_drift/ROOT_SCALAR_REBUILD.json",
+      "root_report_sha256": "825ddf206afca6e3c7153915537024809aac2e8345c96558ac289f08b81fd7b5",
+      "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-auxiliary-log-scalars-isolated",
+      "modules": 17
+    }
+  ],
+  "base_modules_reused": 44,
+  "shared_byte_identical_modules": [
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_cycle_realization/ProjectiveLift.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean"
+  ],
+  "new_modules_compiled": [
+    "lean/general/auxiliary_log_drift/EntropyCoordinate.lean",
+    "lean/7x6/phase_advance_structure/PosteriorBounds7.lean",
+    "lean/7x6/phase_advance_structure/AuxiliaryGain7.lean",
+    "lean/7x6/phase_advance_structure/OriginalGain7.lean"
+  ],
+  "base_object_checks": {
+    "lean/7x6/compact_state_six_cycle/CompactSevenCenterBounds.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-compact-seven-isolated/.work/lean/CompactSevenCenterBounds.olean",
+      "sha256": "aab5f13b616bfd7dfa421e60d2ddfe7079f8f366824fabe9ab6e1a297c96d15a"
+    },
+    "lean/7x6/compact_state_six_cycle/CompactSevenCounterexample.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-compact-seven-isolated/.work/lean/CompactSevenCounterexample.olean",
+      "sha256": "8036c0e7fb32ac6f9d02c9c9733981b1b238e5dade02c75cdbb012e66b86041e"
+    },
+    "lean/7x6/compact_state_six_cycle/CompactSevenData.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-compact-seven-isolated/.work/lean/CompactSevenData.olean",
+      "sha256": "d223b8b62a2268f4d80bc63b0fc8d2ce2e6e5c06e7dcaaa294092d2ab5beaeb6"
+    },
+    "lean/7x6/compact_state_six_cycle/CompactSevenIntegerChecks.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-compact-seven-isolated/.work/lean/CompactSevenIntegerChecks.olean",
+      "sha256": "8a9f264270f0f7412a9ec7241cd313c96152afd122c6f8c644ae071c4a1754bc"
+    },
+    "lean/7x6/compact_state_six_cycle/CompactSevenPhysical.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-compact-seven-isolated/.work/lean/CompactSevenPhysical.olean",
+      "sha256": "d7db0d94ff4d11b964f547cf2fcbf3fb3626ebe462d3d0ea4318a75f438182c9"
+    },
+    "lean/7x6/compact_state_six_cycle/CompactSevenProbabilities.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-compact-seven-isolated/.work/lean/CompactSevenProbabilities.olean",
+      "sha256": "7f04c7173721d833cb20e3514a1b99ba7260afa6aa5a152999963d48733e4716"
+    },
+    "lean/7x6/compact_state_six_cycle/CompactSevenRoot.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-compact-seven-isolated/.work/lean/CompactSevenRoot.olean",
+      "sha256": "c4dc40feb79eedeb8e595e2230435ee7b687e9110cfed220eea3510e8ac2c578"
+    },
+    "lean/7x6/compact_state_six_cycle/CompactSevenRounding.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-compact-seven-isolated/.work/lean/CompactSevenRounding.olean",
+      "sha256": "c41c14e5f1a2c362319eac72e9df808767cc73657750e3761230a8332bd53062"
+    },
+    "lean/7x6/compact_state_six_cycle/CompactSevenSelectorCheck.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-compact-seven-isolated/.work/lean/CompactSevenSelectorCheck.olean",
+      "sha256": "8e22504133a01afa1baecb28e290755a7a5833895bbcc32e98a92df7a7306da2"
+    },
+    "lean/general/dynamics/Cycle.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-compact-seven-isolated/.work/lean/Cycle.olean",
+      "sha256": "61d873b90cbbec8d3e206db89355d2b291ad1bfb5651e662802c7eb227faef1a"
+    },
+    "lean/general/dynamics/Dynamics.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-compact-seven-isolated/.work/lean/Dynamics.olean",
+      "sha256": "dab06c5e1f452590b3d5ae900276239e5ede618c8e587c6d78b9baf9e732f0a9"
+    },
+    "lean/general/finite_newton/FiniteNewtonBounds.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-compact-seven-isolated/.work/lean/FiniteNewtonBounds.olean",
+      "sha256": "4a59500d25a11a5257f697f45895343b27a0c2a4eb879d55f7840c40f5d722c3"
+    },
+    "lean/general/finite_newton/FiniteNewtonRoot.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-compact-seven-isolated/.work/lean/FiniteNewtonRoot.olean",
+      "sha256": "3d705040cf06e1584f2095e2abe1452390faf9ed7c5a4da3d860072d7620db0c"
+    },
+    "lean/general/periodic_state_multiple_shooting/PosteriorIntervalBounds.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-compact-seven-isolated/.work/lean/PosteriorIntervalBounds.olean",
+      "sha256": "6390c002800bb6c8a9c9201666344bd1f040ab8bb19f91ef1b57eb8f9f604f7d"
+    },
+    "lean/general/periodic_state_multiple_shooting/ShootingCenterApprox.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-compact-seven-isolated/.work/lean/ShootingCenterApprox.olean",
+      "sha256": "0e0e716037357f809a6fd44217a3eb75ec23be031394c87c42013c2b6a24af74"
+    },
+    "lean/general/periodic_state_multiple_shooting/ShootingDerivative.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-compact-seven-isolated/.work/lean/ShootingDerivative.olean",
+      "sha256": "038955471ee6d9e0d0cc587b9688ace2638494a2f5c10c7fde5a436afb5ed7c9"
+    },
+    "lean/general/periodic_state_multiple_shooting/ShootingIntegerCenter.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-compact-seven-isolated/.work/lean/ShootingIntegerCenter.olean",
+      "sha256": "28c7218030b8d00e16ae2053fcf024e5555901d6b830a4c1a252fc27a7578ecf"
+    },
+    "lean/general/periodic_state_multiple_shooting/ShootingModel.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-compact-seven-isolated/.work/lean/ShootingModel.olean",
+      "sha256": "e687151abe3e8f5e4411d509ac1e7cf4ef0ff03c6c58d9b783f2979184e9f006"
+    },
+    "lean/general/periodic_state_multiple_shooting/ShootingRoot.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-compact-seven-isolated/.work/lean/ShootingRoot.olean",
+      "sha256": "7075910d32d0fb6d7612ea489cfa742c7e161874a4f7033f7c00ee0b89bc19e8"
+    },
+    "lean/general/periodic_state_multiple_shooting/ShootingScalarBounds.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-compact-seven-isolated/.work/lean/ShootingScalarBounds.olean",
+      "sha256": "a211184448600c919caf8e39aae5d90aacb99b630fe24484c0910566e502daa0"
+    },
+    "lean/general/periodic_state_multiple_shooting/ShootingVariation.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-compact-seven-isolated/.work/lean/ShootingVariation.olean",
+      "sha256": "1c0a616a75dc19ced168b29b5764a963567890a8a509075a2855395feb2d95e9"
+    },
+    "lean/general/projective_cycle_realization/PositiveStateOrbit.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-compact-seven-isolated/.work/lean/PositiveStateOrbit.olean",
+      "sha256": "d51c262fe398c79e90556e6ef0da19eff60cb81b384b435f1b12579300d4e44d"
+    },
+    "lean/general/projective_cycle_realization/PositiveStateRealization.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-compact-seven-isolated/.work/lean/PositiveStateRealization.olean",
+      "sha256": "c026e54794020edd1a3b91043a82cfc848df84f323c905fc36e2fec1bf00c558"
+    },
+    "lean/general/projective_cycle_realization/ProjectiveLift.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-compact-seven-isolated/.work/lean/ProjectiveLift.olean",
+      "sha256": "527dc5a79c3811f1b5baa904f800dd4ac804616db86abe37271115421cd91824"
+    },
+    "lean/general/projective_cycle_realization/ProjectivePeriod.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-compact-seven-isolated/.work/lean/ProjectivePeriod.olean",
+      "sha256": "2f099b718c15855c35365ab1036489b3732326820c7c94eb2be397a73ab869eb"
+    },
+    "lean/general/projective_reduction/ProjectiveReduction.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-compact-seven-isolated/.work/lean/ProjectiveReduction.olean",
+      "sha256": "cecaa73ee626b1f59674e46e74f443b621b86b86a54766d58badc2ed0b872b15"
+    },
+    "lean/mx6/rational_seed_parameter_certificate/AffinePosterior.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-compact-seven-isolated/.work/lean/AffinePosterior.olean",
+      "sha256": "263f51626ea33b7d6c5900f262cf9f8c4e09ffb36ce62ca1af9571655f68c74a"
+    },
+    "lean/mx6/rational_seed_parameter_certificate/ClosedBallRoot.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-compact-seven-isolated/.work/lean/ClosedBallRoot.olean",
+      "sha256": "fd151ad754cf77ea19991dbb047fb111ee371ddbb3f3caf4e959b1a848a5ae9b"
+    },
+    "lean/mx6/rational_seed_parameter_certificate/ModelBounds.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-compact-seven-isolated/.work/lean/ModelBounds.olean",
+      "sha256": "37d7845cef4955632017c5502dcb44bc72866853cf55d4d05c981913fd720c99"
+    },
+    "lean/mx6/rational_seed_parameter_certificate/ModelDerivative.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-compact-seven-isolated/.work/lean/ModelDerivative.olean",
+      "sha256": "a3b7debdb600f2908f1ef5cc9d64111e1a1c57e8cbce33cc783fa7a64ca43791"
+    },
+    "lean/mx6/rational_seed_parameter_certificate/QuotientBounds.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-compact-seven-isolated/.work/lean/QuotientBounds.olean",
+      "sha256": "13ad5b5e5cd48ac431bacd709b343dff8dc61d1a786359929ec1192e2a09c6a5"
+    },
+    "lean/general/auxiliary_log_drift/AuxiliaryLogGain.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-auxiliary-log-scalars-isolated/.work/lean/AuxiliaryLogGain.olean",
+      "sha256": "bf3dcb06a2a6d94f61a62c78a802156fae84b1bb534efff710bc3a7fdc85c083"
+    },
+    "lean/general/auxiliary_log_drift/CycleProduct.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-auxiliary-log-scalars-isolated/.work/lean/CycleProduct.olean",
+      "sha256": "0b5c3629d5ae4f04016c82059b7586bfc68d83b3dbf89a34447ff70f7f93e8e9"
+    },
+    "lean/general/auxiliary_log_drift/OriginalAuxiliaryGain.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-auxiliary-log-scalars-isolated/.work/lean/OriginalAuxiliaryGain.olean",
+      "sha256": "8354a01a67b5668392b7b5a8fb75b718ac8735d8939cd2ab776312dfe04b8809"
+    },
+    "lean/general/auxiliary_log_drift/OriginalCycleScalars.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-auxiliary-log-scalars-isolated/.work/lean/OriginalCycleScalars.olean",
+      "sha256": "023d80b1cfac496e89d43955d9529bc1e96c63a4e16a594d0eae5229d28bc7f7"
+    },
+    "lean/general/auxiliary_log_drift/PeriodicCycleProduct.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-auxiliary-log-scalars-isolated/.work/lean/PeriodicCycleProduct.olean",
+      "sha256": "5348f192f66b272aafddb5baa1d55e95ddcbaf7a15e19d17b9258ab80b565446"
+    },
+    "lean/general/marginal_overlap_convergence/LogPath.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-auxiliary-log-scalars-isolated/.work/lean/LogPath.olean",
+      "sha256": "66ac2a99415214890d3aed5f85d1c8be07c8369146a1fb98a0e9bf5739798e2c"
+    },
+    "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-auxiliary-log-scalars-isolated/.work/lean/OverlapPrimitives.olean",
+      "sha256": "43f3013ab86c5eb10986ca837f3d936dd94db5ea8ba258b6b83aac77fde4f060"
+    },
+    "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-auxiliary-log-scalars-isolated/.work/lean/PosteriorOverlap.olean",
+      "sha256": "fce96f82591b9c5058e2d54d0564768256e05cb5d7054d1cf927741fd374c59d"
+    },
+    "lean/general/multiplicative_cycle_constraints/MultiplicativeCycle.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-auxiliary-log-scalars-isolated/.work/lean/MultiplicativeCycle.olean",
+      "sha256": "d09751299c158d07d92f7da693ea69c5c03f4425f7cc1b9d716440f138b70015"
+    },
+    "lean/general/no_period_three/NoPeriodThree.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-auxiliary-log-scalars-isolated/.work/lean/NoPeriodThree.olean",
+      "sha256": "56618a8e4bc95c5c8ae303c5833fb0b0248af94af0bc5c51c2a6ef95076ea252"
+    },
+    "lean/general/no_period_two/NoPeriodTwo.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-auxiliary-log-scalars-isolated/.work/lean/NoPeriodTwo.olean",
+      "sha256": "e899f5defd9b4841f583a9f74a2e9557326d8ac6e827026358820f1e75642a5d"
+    },
+    "lean/general/output_log_convexity/OutputLogConvexity.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-auxiliary-log-scalars-isolated/.work/lean/OutputLogConvexity.olean",
+      "sha256": "af1fa6f0a65e87475ee4ec68be34f05b35dba7ce17d598b3f998c6a30cc31ce9"
+    },
+    "lean/general/transposition_four_cycle_exclusion/OutputLogEquality.lean": {
+      "object": "/hdd/math/matrix-bdrs/.work/root-auxiliary-log-scalars-isolated/.work/lean/OutputLogEquality.olean",
+      "sha256": "ecfd0fcb5ec4683b0825e5b70cd61b8583e141d1c06a356c8cb6d0d2c49e3024"
+    }
+  },
+  "all_base_objects_still_byte_identical": true,
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-seven-gain-union-isolated/.work/lean",
+  "log": "/hdd/math/matrix-bdrs/.work/root-seven-gain-union-independent-lean.log",
+  "reported_axioms": [
+    [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  ],
+  "canonical_whole_driver_run": false,
+  "verification_runner_sha256": "710c5d86442929d64aba068ae12356a3785ca718b27d80d118ac5ac7cf7abbec",
+  "scope": "Same proved positive original7x6 M/v, probability marginals/uniform c6, least-six distinct nonconvergent matrix tail, exact literal auxiliary multiplier for all n>=0, Lambda>2^22 and strict coordinate growth. Four new modules independently compiled over byte-verified union of two already independently rebuilt frozen root chains. No arbitrary-bad-trajectory, attracting-cycle or actual-input-openness theorem.",
+  "method": "Copy exactly the60 frozen sources/data and44 byte-verified freshly rebuilt dependency objects (four shared objects identical); compile every new module in frozen canonical order using unique root cache/log."
+}

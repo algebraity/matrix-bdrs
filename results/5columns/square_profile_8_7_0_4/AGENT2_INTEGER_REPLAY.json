@@ -1,0 +1,16 @@
+{
+  "status": "PASS: independent raw625 all-integer polynomial reconstruction",
+  "started_utc": "2026-11-16T07:14:48.069378+00:00",
+  "stopped_utc": "2026-11-16T07:14:48.070721+00:00",
+  "arithmetic": "Unbounded integer polynomial arithmetic and exact Fraction targets",
+  "coefficient_identities": 70,
+  "strict_positive_monomial_orbits": 20,
+  "strict_positive_raw_squares": 7,
+  "minimum_raw_residual_coefficient": 92996,
+  "target_dot": "-108097/202753",
+  "closed_marginal_threshold": "12288/181825",
+  "fresh_uniform4_target": "-132673/198657",
+  "witness_sha256": "19b35ab3ae89f672b3792cd577e4ab90efa79e7bec74f2153c74ae56e696300d",
+  "auditor_sha256": "897c586e7785eb8013d45f9f549591b524cfbb00e2e84ed16547582c2cb88407",
+  "scope": "Separate all-integer finite identity; analytic actual-profile bridge applies, literal Lean pending"
+}

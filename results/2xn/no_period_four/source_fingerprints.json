@@ -1,0 +1,16 @@
+{
+  "recorded_utc": "2026-11-16 02:31:31 UTC",
+  "algorithm": "SHA256",
+  "files": {
+    "proofs/2xn/no_period_four/PROOF.md": "85a64dbb12652417442526c9a391cee03a86dd3373a380c1116042982e56ec7c",
+    "proofs/2xn/no_period_four/VERIFICATION.md": "e518f2e5f9adb8642bc3bc771f57aa25fb0934ecfe49edd183ad6260c1ce0982",
+    "lean/2xn/no_period_four/TwoRowProperties.lean": "295169b1b4828aee094285ab4913c599252a673b06268e3350f21276beede445",
+    "lean/2xn/no_period_four/TwoRowDiagonal.lean": "aaae90fca81c6609b45ba2cae86813d83d46e9125c52ab98dde87251867f0f79",
+    "lean/2xn/no_period_four/FourCycleOrder.lean": "79604158d9380bc826721c844a6109d76f3f543a49bfe9ed3913790f538ac047",
+    "lean/2xn/no_period_four/TwoRowNoPeriodFour.lean": "c644e22e4ccf65cb8bd1d9dbca8fef73db7914fd94ff4820c198613dcb4bdb8e",
+    "lean/2xn/row_ratio_reduction/RowRatio.lean": "344fe151fa37a2011ca77ae1a87bf6752d767006929fca8f16d0a2257f20968a",
+    "lean/2xn/row_ratio_reduction/TwoRowCycles.lean": "5fef688579654f6ce669afc4cea67c7ddb046116b9ca8f14e8a367f1b536e716",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean": "121ab3dbec004fd5d0a01ee8d644cfd2b8154b5f95d2eab15ba893b4beb5fa33",
+    "code/2xn/no_period_four/check_lean.sh": "d0156feba90929387539e16bf51a2fd5872ea396b0ce9b6618c44b91fec6741d"
+  }
+}

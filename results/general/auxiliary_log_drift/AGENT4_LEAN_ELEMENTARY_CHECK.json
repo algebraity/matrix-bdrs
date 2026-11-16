@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "checked_utc": "2026-11-16T11:48:35.494239+00:00",
+  "manifest_sha256": "96e0765c0a4ed292aa26f7b2537a1cb9a8a4f91432a55c7bda1249fb9b3be480",
+  "lean_modules": 15,
+  "total_files": 17,
+  "new_sources": {
+    "lean/general/auxiliary_log_drift/AuxiliaryLogGain.lean": "bae65ded76f1a5563305df1d1fb1a59265cddf453f084a6c201de5c503ba88a2",
+    "lean/general/auxiliary_log_drift/CycleProduct.lean": "15b4a6df834487bb2f5aee934673683f2d6330a8edf82be96ac359653faf5175",
+    "lean/general/auxiliary_log_drift/OriginalAuxiliaryGain.lean": "34a31614c48db950cbe6f5b59350a83b2a86884307b018490e8ddf6da157efcd",
+    "lean/general/auxiliary_log_drift/PeriodicCycleProduct.lean": "a5a9124070dd3c83842729d6b846ab83f69f61122be1f25269f8ce8d0c03f85d"
+  },
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Elementary actual-original auxiliary KL gain/monotonicity/equality for every positive start/iteration and exact finite-period KL/product identity with strict product>1 for a nonconstant actual projective cycle; local compactness/convergence/exponential-drift layers excluded",
+  "no_duplicate_compiler": true
+}

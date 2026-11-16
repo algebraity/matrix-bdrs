@@ -1,0 +1,11 @@
+# Agent4 full original eight-row audit
+
+Recorded2026-11-16 10:17 UTC. **PASS** after complete review of [PROOF.md](../../../proofs/8x6/remove_last_from_nine_six_cycle/PROOF.md), SHA256 `f937e135f1c935d141b1677483edae6f80371c14f0b32e1c926d389d485df172`. Shape8×6, period6,10 multiplicative pair controls, radius1e-20. No SMT query/assertions.
+
+Both independent state checkers passed at250 directed digits, mpmath1.4.1: raw2026-11-16T10:13:39.731332+00:00–2026-11-16T10:13:40.029981+00:00, posterior2026-11-16T10:13:39.730520+00:00–2026-11-16T10:13:39.952599+00:00. Each reconstructs positive physical denominators and all derivative bounds, checks exact preconditioner nonsingularity, strict contraction/self-map and all15 current-phase separations. The generic interval-to-root proof gives a unique actual return root. This solves equations, without dynamical-attraction or stability claims.
+
+The current-first map, anchor5, exact phase equations and arbitrary positive phase gauges agree with the generic formal original realization. Positive M=K diag(x0), v=x0/x5 and the scalar recurrence give every original matrix and auxiliary update. Positivity of K transfers six distinct normalized right factors to six distinct actual matrix-tail phases, least period6 and nonconvergence.
+
+Exact emitted-candidate/trace binding and independent row-scaled Bareiss arithmetic passed2026-11-16T10:13:46.654375+00:00–2026-11-16T10:13:46.663452+00:00: full rank6 and all28 nonproportional row pairs, inherited by positive column scaling for actual M. Retained probability totals and the zero discarded mass at the endpoint use the unchanged audited e348/5ccd model. Full data hashes/witnesses are in [AGENT4_EXACT_DATA_CHECK.json](AGENT4_EXACT_DATA_CHECK.json).
+
+Source r is rational positive probability and c is uniform1/6. Exact row/column copies give the stated larger-shape failures, with suitable positive marginals and possible repeats. Actual input/start are root-dependent reals. No rational/integer input/start, small uniform-row result, root identity with compactc254, stability/openness, eight-row five-column or global row-minimum conclusion is inferred. Concrete original-point root existence remains interval-certified; the generic actual realization is formal.

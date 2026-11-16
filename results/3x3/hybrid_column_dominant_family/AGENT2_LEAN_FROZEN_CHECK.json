@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T13:04:00.798952+00:00",
+  "stopped_utc": "2026-11-16T13:04:00.800466+00:00",
+  "manifest_sha256": "cb21172323a83f1599ac955f25c746b3b71c8390b6a5110531031af0f88819fb",
+  "files_checked": 24,
+  "lean_modules": 21,
+  "all_frozen_hashes_match": true,
+  "unchanged_generic_files_checked": 22,
+  "new_sources_fully_read": [
+    "lean/3x3/hybrid_column_dominant_family/ColumnDominantConvergence.lean",
+    "lean/3x3/hybrid_column_dominant_family/ColumnDominantData.lean",
+    "lean/3x3/hybrid_column_dominant_family/ColumnDominantRate.lean"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "compiler_started_by_agent2": false,
+  "scope": "Full three-source semantic/frozen-hash audit of all-real all-r/all-start convergence client; comparison/rate/rank claims separate"
+}

@@ -1,0 +1,16 @@
+{
+  "started_utc": "2026-11-16T04:26:03.374429+00:00",
+  "stopped_utc": "2026-11-16T04:26:03.377303+00:00",
+  "columns": 6,
+  "period": 4,
+  "solver": "none",
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "arithmetic": "unbounded exact rationals; symbolic log2 factor",
+  "python": "3.14.8",
+  "interval_precision": "not used",
+  "ordered_support_pairs": 12,
+  "strict_gradient_component_comparisons": 72,
+  "elementary_multiplicative_cycles": 20,
+  "status": "PASS: fixed coordinates do not obstruct these finite necessary filters"
+}

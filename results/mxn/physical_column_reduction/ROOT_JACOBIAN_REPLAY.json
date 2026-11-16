@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T08:43:12.061616+00:00",
+  "stopped_utc": "2026-11-16T08:43:13.179198+00:00",
+  "dps": 150,
+  "mpmath_version": "1.4.1",
+  "entries_checked": 686,
+  "worst_absolute_derivative_error": "2.01625799990973909015430639952098768186100580877773559816978518012565247350631550208322577517129005064953760077776970832250978326235082742002518785537e-149",
+  "cases": [
+    {
+      "source_columns": 5,
+      "target_columns": 4,
+      "merge_column": 0,
+      "parameter": "0.333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333",
+      "variables": 55,
+      "equations": 8
+    },
+    {
+      "source_columns": 4,
+      "target_columns": 3,
+      "merge_column": 2,
+      "parameter": "1.0",
+      "variables": 41,
+      "equations": 6
+    }
+  ],
+  "evaluator_sha256": "c9d18f7fac1175d42616b8adfd6b8bac7bb9ddc9fad7a4791578b1d35e607c9a",
+  "scope": "Independent raw quotient/log differentiation of generic physical column merge at five/four source columns; positive probability path and duplicate endpoints checked. Guidance audit only."
+}

@@ -1,0 +1,10 @@
+{
+  "status": "PASS full analytic and exact finite prerequisite audit",
+  "recorded_utc": "2026-11-16 10:07:03 UTC",
+  "proof_sha256": "4bde423a04072df31d642795840623b464168b4f771bd53efff18a0b9fd87e1b",
+  "checker_sha256": "3e30ab1b7b144c0629cb06e958d5e2e05d9cbae172203b929c60f192401ecc7d",
+  "formal_status": "Specialized conic-family Lean pending; existing copy-family and point roots remain separate",
+  "arithmetic": "Unbounded exact integers/Fractions plus fully audited symbolic real norm proof",
+  "scope_wording_clarified_utc": "2026-11-16 10:09:19 UTC",
+  "root_comparison": "No equality or inequality of the old and new control roots is asserted"
+}

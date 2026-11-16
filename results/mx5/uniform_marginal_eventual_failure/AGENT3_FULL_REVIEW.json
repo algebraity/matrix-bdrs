@@ -1,0 +1,13 @@
+{
+  "status": "PASS complete analytic deduction and exact source/count binding",
+  "recorded_utc": "2026-11-16 10:48:28 UTC",
+  "proof_sha256": "04785876c2b231b8bc23628e82d5e21cdb17eab71c86912d0d451e769b34ea65",
+  "sections_read": 7,
+  "source_open_application_sections_read": 6,
+  "source_binding": "AGENT3_SOURCE_BINDING_CHECK.json",
+  "formal_status": "New nonlinear uniform deduction remains analytic; no full nonlinear Lean promotion",
+  "threshold_effective": false,
+  "integer_matrix_entries_explicit": false,
+  "bad_start_rational_claim": false,
+  "integer_trajectory_exact_period_claim": false
+}

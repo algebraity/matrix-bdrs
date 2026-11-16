@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T07:19:46.208665+00:00",
+  "stopped_utc": "2026-11-16T07:19:46.212611+00:00",
+  "arithmetic": "Restrictive exact AST parser and Fraction cyclic exponent matching",
+  "columns": 5,
+  "period": 4,
+  "monomial_weights": 20,
+  "raw_square_weights": 7,
+  "square_exponent_entries": 35,
+  "all_orbit_multiplicities_match_distinct_orbits": true,
+  "phase_recurrence_coordinate_identities": 20,
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "hashes": {
+    "results/5columns/square_profile_8_7_0_4/integer_witness.json": "19b35ab3ae89f672b3792cd577e4ab90efa79e7bec74f2153c74ae56e696300d",
+    "lean/5columns/square_profile_8_7_0_4/IntegerProfile5.lean": "915511b9954ec61306ce1773e1352511625e61193ed8254bcc65c47a73f51e18",
+    "lean/5columns/cyclic_quartic_center_reduction/QuarticOrbitBasis.lean": "e1df80aef5fe040a9277899fa860abc069e1d8fb0a650d209ce9eab3d48f7a9a",
+    "lean/5columns/partial_rotation_polynomial_separator/PartialRotation5.lean": "88888f4b0188846e227a5fce6a2f0e6bc83cdb184a1d52c88dda0dc9f3f5802d",
+    "lean/5columns/cyclic_quartic_square_cone/SquareCone5.lean": "bbb2518beb21f5fe4069cf5bf7c0856880f118a5de0ea6e194225640e1f19e1e",
+    "code/5columns/square_profile_8_7_0_4/independent_lean_audit.py": "864f858b82374bd9fbca97e6ed8bfea1c36f3f58769e0f67288d107e86d32969"
+  },
+  "scope": "Complete literal match and phase convention audit; semantic review and frozen-source full compilation/rebuild are separate statuses."
+}

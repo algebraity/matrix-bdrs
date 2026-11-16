@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T05:18:44.053604+00:00",
+  "stopped_utc": "2026-11-16T05:18:44.124409+00:00",
+  "source_sha256": "0a0a12eacfa528d589226b27fc10e8828d0e95f3e14913ec1a60a7d5cace1d49",
+  "batch_sha256": "67052fd2b4d77828366254568274d99e864a63883d3c8807cc0697cb8398d498",
+  "checker_sha256": "76e452d474dcbf654ae3268fd87a2d0a415834739a2031a0e3ec9a330667c930",
+  "direct_parameters_checked": [
+    "0",
+    "1/3",
+    "1"
+  ],
+  "direct_parameter_invariance": true,
+  "direct_jacobian_entries": 90,
+  "direct_residual_entries": 5,
+  "initializations_checked": 20,
+  "implementation_decimal_digits": 160,
+  "reference_arithmetic": "exact Fraction raw quotient derivatives",
+  "maximum_absolute_error": "7.11282799835e-161",
+  "solver": "none; no correction or continuation executed",
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "scope": "Guidance direct branch and positive/full-period initialization audit only"
+}

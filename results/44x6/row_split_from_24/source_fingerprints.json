@@ -1,0 +1,18 @@
+{
+  "recorded_utc": "2026-11-16 03:06:53 UTC",
+  "algorithm": "SHA256",
+  "files": {
+    "proofs/mx6/row_splitting_lift/PROOF.md": "c58024055a63d90c0d53027df02e83cbd195e483da4d04e52d0523db1726a500",
+    "proofs/mx6/row_splitting_lift/VERIFICATION.md": "2fd1638ad459d1ec229f3d114be345cfad3c9faed79d6cf6a01bc11dc094e095",
+    "lean/general/positive_row_splitting/PositiveRowSplit.lean": "e1b964964ddbcf0211e841143a4c559c2dba20b2cd9c8472ce9b9d2603cbeb19",
+    "lean/mx6/row_splitting_lift/Base24Phases.lean": "360f3a3f1ac3ff0b31e9bff2bca18728d8c3aa0f2f08cb99d2ba78c2e0743a0d",
+    "lean/mx6/row_splitting_lift/Lift24.lean": "0728d5f189d84c99afeeadf56337912704f5d62445d9b69145e4dfa6e578e060",
+    "lean/mx6/row_splitting_lift/ConcreteLiftRows.lean": "61b2654836616cd7a8054b434b19b34a08e383f9f9533d726cf1a6d7154bd8f7",
+    "lean/mxn/row_direction_reduction/GroupedRowsOriginal.lean": "35189df853d60d22aa182d6ab6e6d8cfbbeaec13dbe3183d59fcfc1a3de139d8",
+    "lean/24x6/rotating_six_cycle/Counterexample24.lean": "5defc23a66b7b72bc9ac911e8e1050023cf808b449659237047d5baf64e1a996",
+    "results/24x6/rotating_six_cycle/witness.json": "22d639197b45ac2eb0febae0856dad40719c92b8333b004ef823a1d84011bd12",
+    "code/mx6/row_splitting_lift/check.py": "8b0a75cdc8478d628375d749ef9177c86b7e3fc6d732ae10594df234e8fa1555",
+    "code/mx6/row_splitting_lift/check_lean.sh": "d7c748ce051a2fa8014c8b077499afca3ecfba95bf48f1a0ea5a5dd10a14f203",
+    "results/44x6/row_split_from_24/witness.json": "8594530cfa7d8cee0269621ddcb701f75144fdd4339be448a53f21fe052dcc59"
+  }
+}

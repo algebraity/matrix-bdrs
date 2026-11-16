@@ -1,0 +1,54 @@
+{
+  "status": "PASS: exact opposite-order and zero-pairing boundary controls",
+  "started_utc": "2026-11-16T07:59:48.620565+00:00",
+  "stopped_utc": "2026-11-16T07:59:48.624299+00:00",
+  "columns": 6,
+  "period": 6,
+  "arithmetic": "Exact Fraction identities; full720-term integer determinants, no solver",
+  "controls": [
+    {
+      "h": [
+        8,
+        3,
+        4,
+        5,
+        5,
+        3
+      ],
+      "contrasts": [
+        "3",
+        "2",
+        "1"
+      ],
+      "circulant_determinant": 15624,
+      "primitive_nonzero": true,
+      "weighted_pairing": "53831/17280",
+      "zero_pairing_boundary": false,
+      "gradients_distinct": true,
+      "quantitative_condition_detects": true
+    },
+    {
+      "h": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "contrasts": [
+        "1",
+        "0",
+        "0"
+      ],
+      "circulant_determinant": 7,
+      "primitive_nonzero": true,
+      "weighted_pairing": "0",
+      "zero_pairing_boundary": true,
+      "gradients_distinct": true,
+      "quantitative_condition_detects": false
+    }
+  ],
+  "checker_sha256": "ae267ec6d836d6add56ff349e4bfd9296cd4a2946eefe5b9691060777f2b57f8",
+  "scope": "Analytic necessary rotating-profile condition, not a matrix counterexample or unrestricted-cycle constraint"
+}

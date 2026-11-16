@@ -1,0 +1,15 @@
+# Semantic verification of unrestricted reciprocal phase rank
+
+Agent3, **2026-11-16 09:46:29 UTC**. [PeriodicGradientRank.lean](../../../lean/mxn/periodic_gradient_rank/PeriodicGradientRank.lean) compiled successfully at **2026-11-16 09:45:42.642501 UTC**, with only propext, Classical.choice and Quot.sound. This formalizes the factorization/rank baseline and vanishing-minor necessity from [the analytic proof](../../../proofs/mxn/periodic_gradient_rank/PROOF.md). Matrix sizes: arbitrary finite nonempty row and column types, arbitrary finite phase type. No solver/search, SMT variables/assertions or interval arithmetic; all reasoning is exact symbolic Lean4.35.0/mathlib arithmetic and rank theory.
+
+The theorem accepts arbitrary positive inputs z_t and positive image directions q_t with actual Sinkhorn equations S_K(z_t)=lambda_t q_t. It derives the exact reciprocal-table factorization diag(1/c) K-transpose A diag(lambda), with A_it=r_i/(Kz_t)_i. All positivity premises refer to the actual finite kernel/marginals/inputs/outputs and each independently positive gauge. The finite rank multiplication laws yield rank(1/q)≤rankK≤row count. The inputs need not be extrapolations and the outputs need not arise from a permutation. Therefore the result applies directly to the actual phase equations of arbitrary periodic profiles. No equal-total, fixed-point, numerical-rank or reachability premise is hidden.
+
+For any selected k coordinate indices and k phase indices, if k exceeds the number of rows, the exact reciprocal minor vanishes. The selection maps may even repeat indices. A nonzero determinant would force rank k, contradicting the proved rank bound. This supplies a necessary condition only. The formal statement does not certify a solver's denominator-cleared polynomial encoding, strict simultaneous row-convex-hull description, row-class compression, minimum rank three, or any convergence/sufficiency assertion. Those need their separate interfaces.
+
+Replay: `bash code/mxn/periodic_gradient_rank/check_lean.sh`. [Manifest](../../../results/mxn/periodic_gradient_rank/LEAN_SOURCE_MANIFEST.json) pins5 local Lean modules and7 files; SHA256 `ab3e666ba9371b0c442a6d9e7cf386ec02a0366a7183a0d47ee976238fe4f9f4`. The new source and driver are frozen. A full dependency replay and peer source audit will be recorded separately.
+
+
+Complete five-module canonical dependency replay **PASS**, final object **2026-11-16 09:47:04.272803 UTC**. Every displayed top has only the three standard axioms. Agent4's complete source/frozen-manifest audit also passed; the arbitrary-profile baseline and minor statement match the proof. No denominator-cleared solver formula is promoted by this record. Recorded 2026-11-16 09:49:35 UTC.
+
+
+Independent parent complete five-module cold replay **PASS**, **2026-11-16T10:27:32.733461+00:00–2026-11-16T10:27:51.912683+00:00**, all seven frozen files matching. [ROOT_REBUILD.json](../../../results/mxn/periodic_gradient_rank/ROOT_REBUILD.json) records the isolated rebuild. Exact factorization/rank/vanishing-minor scope remains unchanged; no cleared-polynomial solver encoding is added. Recorded 2026-11-16 10:49:32 UTC.

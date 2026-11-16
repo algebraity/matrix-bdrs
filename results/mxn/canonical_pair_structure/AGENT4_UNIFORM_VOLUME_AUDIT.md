@@ -1,0 +1,9 @@
+# Agent4 complete uniform-volume refinement review
+
+Recorded **2026-11-16T12:29:57.365761+00:00**. Full two-section [UNIFORM_VOLUME_BOUND.md](../../../proofs/mxn/canonical_pair_structure/UNIFORM_VOLUME_BOUND.md), SHA256 `2a473199e8698977d5ce3e9ef01522cbbb260ee2b97309332683d06994c6bb61`: **PASS**. This audits the displayed factor1-1/Gamma, not a later sharpening. Main48f944 and orientationcf484001 remain separately pinned. No finite point, query, numerical worker or compiler is involved. Specialized formalization remains pending.
+
+For each pair of row indices the B_il/B_hl ratio is a positive weighted average of the K_ij/K_hj ratios. The same holds for (Bb)_i/(Bb)_h. Their ranges have U/L<=Gamma, so every corresponding normalized lag entry ratio is>=1/Gamma. Thus common row overlap is at least1/Gamma. Subtracting coordinatewise common masses from two stochastic rows bounds their average difference by(1-overlap)*oscx, proving the asserted uniform contraction on the entire positive pair cone. No marginal or state lower bound is required beyond positivity.
+
+RankK>=2 makesGamma>1, hence0<q<1. On an actual periodic canonical profile, the previously audited lag tangent isomorphisms compose by phase+2 cycles. A lengthl cycle has norm<=q^l on a d=rankK-1 dimensional quotient tangent, so its determinant modulus<=q^(l*d). The cycle lengths sum exactlyp. Multiplying gives0<|det intrinsic return|<=q^(p*d)<1. The orientation companion removes absolute bars; redundant ambient zero modes are not claimed to satisfy an invertible ambient determinant inequality.
+
+This controls a product of multipliers and allows unstable individual multipliers. It supplies no convergence, row threshold, cycle-exclusion, individual spectral-radius or pointwise affine-volume bound. The proof correctly labels the theorem conditional on a genuine periodic profile and uses no numerical spectrum.

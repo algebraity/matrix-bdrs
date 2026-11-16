@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T11:29:19.528055+00:00",
+  "stopped_utc": "2026-11-16T11:32:01.803851+00:00",
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-compact-eleven-five-isolated/.work/lean",
+  "all_frozen_hashes_match": true,
+  "files_checked": 38,
+  "manifest_sha256": "365554b9ddfe991715feb9f46b7b98198f3ec73010abd622f4a3cf33f1d353fe",
+  "entrypoint": "code/11x5/compact_state_six_cycle/check_lean.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/compact-eleven-five-independent-lean.log",
+  "scope": "Unconditional CompactElevenFive positive actual11x5 input/start with fixed rational probability row marginals and uniform five column marginals, six distinct actual phases, least positive matrix-tail period6 and nonconvergence. Exact24-variable root/calibration/derivative/original-start premises discharged. Rank/row distinctions, same-model root identity and stability remain separate from this base top.",
+  "raw_log_provenance": "Shared with an independent Agent3 run; do not attribute its lines to one run. See ROOT_IMPORT_AUDIT.json for a uniquely logged import of the private fresh root objects.",
+  "private_cache_import_audit": "results/11x5/compact_state_six_cycle/ROOT_IMPORT_AUDIT.json"
+}

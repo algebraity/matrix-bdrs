@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T07:00:18.471869+00:00",
+  "stopped_utc": "2026-11-16T07:00:18.556599+00:00",
+  "method": "Independent restrictive Python AST evaluator of every Lean rational/list/option literal",
+  "arithmetic": "Unbounded exact Fraction",
+  "shape": [
+    12,
+    6
+  ],
+  "period": 6,
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "posterior_entries": 72,
+  "F0_entries": 6,
+  "J0_entries": 36,
+  "C_entries": 36,
+  "inverse_entries": 36,
+  "inverse_identities": 36,
+  "ordered_uniform_minor_gaps": 132,
+  "data_hashes": {
+    "results/12x6/seed_parameter_six_cycle/rational_newton_certificate.json": "93f6fc667070709fd09e3cefd1c8a0559b60a8c7d92bc5691014dd4dc53ffeee",
+    "results/12x6/seed_parameter_six_cycle/rational_center_data.json": "718c98b98d153cd112d01fd037bef0a0497da5e12dbeb8ad7919522be20e610b",
+    "results/12x6/seed_parameter_six_cycle/rational_row_data.json": "dd0a87c18b82be8b02c026556359df9f6e74dd1daab8f87e56cf383aa65c1ff7"
+  },
+  "source_hashes": {
+    "lean/12x6/seed_parameter_six_cycle/CenterIdentity12.lean": "0c428dc8427ebcefc474403fd6f0179cf6ac488c58ad9422127cc74dfa0ebde2",
+    "lean/12x6/seed_parameter_six_cycle/CenterPacket12.lean": "fb4fab6a6233cb5353d79a69355d483b4762e4941b1602f7455c8f8d580944ba",
+    "lean/12x6/seed_parameter_six_cycle/CertifiedRoot12.lean": "fca6310a4656114e7126f2adeabc6021d17d702a2de4645762c738bf2adca13a",
+    "lean/12x6/seed_parameter_six_cycle/DistinctModel12.lean": "09f5d446f1530889f76009905e4bbf6cc5269ddf3db35f458f62686631da848f",
+    "lean/12x6/seed_parameter_six_cycle/Lift12.lean": "1cd4c749cca50c8d1cd5ea48b60a82b863a063dc8e8573ec8c5f226f459cad9c",
+    "lean/12x6/seed_parameter_six_cycle/MinorCertificate12.lean": "278bbbdee7f476539864320a408ad195c6298f25d80d4108cd3e4fc0dd8d4199",
+    "lean/12x6/seed_parameter_six_cycle/NormalizedNewton12.lean": "1682afa5708cf5d2d07888f58d8d37d7ebc74cd84fd370ca9ab7f2a03cea5bce",
+    "lean/12x6/seed_parameter_six_cycle/PosteriorTable12.lean": "d31f0a4959b418bc1bbabf870480e76a7c22dce1a0ef20bebbd76483d9d05bfb",
+    "lean/12x6/seed_parameter_six_cycle/RationalNewton12.lean": "fca23a6dd580e34b7ab94024784840e57f71cf7f271bd2b2265fa0606446fbc5",
+    "lean/12x6/seed_parameter_six_cycle/StrictRows12.lean": "e7382bef6de502ea2a3667b0dbebf851d720e99272d95ffd01878f071f6282a8"
+  },
+  "auditor_sha256": "9e6817292b4fe19150cf4f0c04743382a0c099068229a376891e0c06d1f8bc5f",
+  "scope": "Literal data binding and independently checked arithmetic. Source semantics audited separately; compilation/final frozen manifest status is independent."
+}

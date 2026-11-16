@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T08:46:49.282529+00:00",
+  "stopped_utc": "2026-11-16T08:46:49.294416+00:00",
+  "shooting_packet_sha256": "00013dacbd69627f06f1ab8dabdd221cded2c49c228fd7141ca691a4513fc50e",
+  "checker_sha256": "d508d146332882af22d52bb11ca31da7ae7e57e6bb27c78cf889a58453e35e33",
+  "shape": [
+    12,
+    5
+  ],
+  "period": 6,
+  "unknowns": 24,
+  "dyadic_scale": 18446744073709551616,
+  "exact_C_infinity_norm": "1526889133223302109463/18446744073709551616",
+  "exact_I_minus_C_Jhat_infinity_norm": "25466453808601793584503730765109263372299/3138550867693340381917894711603833208051177722232017256448",
+  "all_Jhat_and_E_integer_entries_reconstructed": true,
+  "N0": "128",
+  "S0": "1/1000000",
+  "center_error_bound": "9822542779147624969583085171/838860800000000000000000000000000000000000000",
+  "e0_upper": "1/10000000000",
+  "center_displacement_upper": "1/1000000000000000000000000000000",
+  "entry_variation_constant": "8000",
+  "radius": "1/100000000000000000000",
+  "contraction_upper": "49453137/48828125000000",
+  "strict_self_map": true,
+  "arithmetic": "Unbounded integer matrices and exact Fraction inequalities",
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "scope": "Exact finite Newton margins; concrete existence follows by combining the separately audited probability model/error bounds and generic analytic contraction theorem. No interval library or numerical inverse premise"
+}

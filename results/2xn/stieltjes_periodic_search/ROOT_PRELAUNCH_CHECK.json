@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T14:05:25.096081+00:00",
+  "stopped_utc": "2026-11-16T14:05:25.218571+00:00",
+  "source_hashes": {
+    "/hdd/math/matrix-bdrs/code/2xn/stieltjes_periodic_search/search.py": "a1915d4ca64f65caae39904f708995709c463d76f67c0d84c55dce0052cebf88"
+  },
+  "proof_hashes": {
+    "/hdd/math/matrix-bdrs/proofs/2xn/stieltjes_periodic_search/PROOF.md": "ee921ee552366f2052f1c0203d248b400bf36f368266e415fd27ca207a4a8d86"
+  },
+  "period": 6,
+  "terms": 6,
+  "variables": 85,
+  "assertions": 168,
+  "maximum_polynomial_degree": 3,
+  "query_sha256": "57287a8240147e2103864c7b818b3dc3ce1a8cb178cb616ef8105c7f7241924e",
+  "constant_fixtures": [
+    "sat",
+    "unsat"
+  ],
+  "exact_physical_transition_and_gauge_cases": 75,
+  "solver_version": "5.4.1.0",
+  "scope": "Finite exact fixtures/source gate only; no verdict about nonconstant family query."
+}

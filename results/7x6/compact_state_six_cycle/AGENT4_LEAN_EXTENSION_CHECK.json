@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T11:08:47.059864+00:00",
+  "stopped_utc": "2026-11-16T11:08:47.081945+00:00",
+  "manifests": [
+    {
+      "manifest": "LEAN_STRUCTURE_SOURCE_MANIFEST.json",
+      "manifest_sha256": "eae8c58f1a5d621e119f1ab8cfc79190e38c6f35e080ff6a8506efbc03f0d876",
+      "file_count": 41,
+      "shared_old_ambient_files_unchanged": 23,
+      "status": "PASS"
+    },
+    {
+      "manifest": "LEAN_LIFTS_SOURCE_MANIFEST.json",
+      "manifest_sha256": "fda971940c83a15d1209c09a4a9455d15185c0e4499d7d1dff1d13dc0e03ddf7",
+      "file_count": 58,
+      "shared_old_ambient_files_unchanged": 41,
+      "status": "PASS"
+    },
+    {
+      "manifest": "LEAN_AMBIENT_LIFTS_SOURCE_MANIFEST.json",
+      "manifest_sha256": "4e4f3de1d89d3cc611f7f1f3527a45f1ebeff84fa01dc489a14d17a0ce9fb3c2",
+      "file_count": 63,
+      "shared_old_ambient_files_unchanged": 44,
+      "status": "PASS"
+    }
+  ],
+  "additional_source_comparisons": [
+    {
+      "source": "lean/7x6/compact_state_six_cycle/CompactSevenStructure.lean",
+      "sha256": "199db7a64d9459e4c2d6ac418a7d6ce3351d7d017a8bf67f948037248191394f",
+      "exact_after_explicit_names_doc_and_row_threshold_8_to_7": true
+    },
+    {
+      "source": "lean/7x6/compact_state_six_cycle/CompactSevenStrongCounterexample.lean",
+      "sha256": "00fe64d9e2acd659f6ce886d8f94e3cea14fdbb79bef09663cd435806a97773b",
+      "exact_after_explicit_names_doc_and_row_threshold_8_to_7": true
+    },
+    {
+      "source": "lean/7x6/compact_state_six_cycle/CompactSevenRowLifts.lean",
+      "sha256": "0b80ae2f101352d0e474f2838da2156a97d07ae78a4a2274fb2d4ff5f7503028",
+      "exact_after_explicit_names_doc_and_row_threshold_8_to_7": true
+    },
+    {
+      "source": "lean/7x6/compact_state_six_cycle/CompactSevenAmbientLifts.lean",
+      "sha256": "a8f0f375cfd975d63d8ceb3c23e0e4d68cc166cedb81c215b6464332540b154d",
+      "exact_after_explicit_names_doc_and_row_threshold_8_to_7": true
+    }
+  ],
+  "scope": "Full analytic source composition read plus exact frozen closures; base/root and optional structure/row/ambient scopes kept separate"
+}

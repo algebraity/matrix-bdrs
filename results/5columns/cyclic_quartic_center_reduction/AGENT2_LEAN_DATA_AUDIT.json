@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T06:39:13.674046+00:00",
+  "stopped_utc": "2026-11-16T06:39:13.680679+00:00",
+  "method": "Independent parse of20basis representatives/multiplicities and148Lean formula summands against625symbolic denominator selections",
+  "seed_monomials_covered": 70,
+  "basis_orbits": 20,
+  "central_index": 9,
+  "formula_condensed_terms": 148,
+  "all_symbolic_coefficients_match": true,
+  "frozen_files_match": 18,
+  "manifest_sha256": "88fbbc5e945f03227c268d7b4c91f050db01e01114919fa651ba72d083e9a356",
+  "arithmetic": "exact integer combinatorics; no solver/SymPy/rounding"
+}

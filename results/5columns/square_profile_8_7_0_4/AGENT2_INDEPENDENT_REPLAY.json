@@ -1,0 +1,20 @@
+{
+  "status": "PASS: independent625-choice exact coefficient and target reconstruction",
+  "started_utc": "2026-11-16T07:09:27.636072+00:00",
+  "stopped_utc": "2026-11-16T07:09:27.650064+00:00",
+  "arithmetic": "Unbounded Fraction; no production import, solver or interval",
+  "coefficient_identities": 70,
+  "monomial_orbits": 9,
+  "weighted_squares": 7,
+  "negative_coefficients": 10,
+  "target_dot": "-1",
+  "fixed_separator_positive": true,
+  "canonical_and_uniform5_marginal_strip": true,
+  "fresh_uniform4_target_negative": true,
+  "strict_marginal_threshold": "1407681347597528885155966496600023131609572758980608/33132512370557308595142303156224745698125646601404895",
+  "larger_strip_a_at_least_1_over_23": true,
+  "pure_four_positive_orbits": 3,
+  "witness_sha256": "658671464fa46d2d6a085ff0ef6c8255953256c302391d26f60b8f146d49feac",
+  "auditor_sha256": "df999eeae2cc85dfbcf94f584f3e3d9e0cbb3050d429f5753fb1bcdd3566f1dd",
+  "scope": "Finite positive-polynomial certificate audit; actual phase-mixture theorem is analytic, specialized Lean pending"
+}

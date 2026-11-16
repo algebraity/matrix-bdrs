@@ -1,0 +1,17 @@
+# Exact phase mechanism of the compact nine-by-five point
+
+Agent4, **2026-11-16T12:15:18.651955+00:00**. Complete [proof](../../../proofs/9x5/phase_advance_structure/PROOF.md) and finite certificate SHA256 `7d038481087040956d233660b7d8aaf73c8eded93273f0df80d40b9789af318d`; complete independent Agent2 and Agent3 analytic/source/exact-replay reviews PASS. The compact point itself already has a complete independently rebuilt Lean theorem; no additional mechanism binding is implied.
+
+All six current5x5 minors are positive throughout the24-control radius1e-20 cube. Every one of120 weighted permutations fails its exact three-phase multiplicative relation. Full current span and the elementary nonnegative-inverse lemma therefore exclude every fixed ENTRYWISE NONNEGATIVE linear advance. A signed advance exists by the alternating cofactor relation.
+
+All p/w probabilities are strictly positive. Exact whole-cube w bounds give each ofnine rows a cell>1023/1024, representing actual next-column mass by X^(t+1)_ij=c_j*w_tij. Four tiny-target rows exceed their row target by>1/6 in matrix phasesX1/X3/X5/X6. No minimum-row or row-deletion impossibility follows; earlier point comparisons keep their separate physical data.
+
+Verification started **2026-11-16T12:13:40.068426+00:00**, stopped **2026-11-16T12:13:40.422183+00:00**; exact unbounded integers/Fractions and complete determinant/permutation enumeration, Python3, no numerical precision or solver. Shape9x5, period6,24 existing phase controls, zero new query variables/assertions. Unchanged checkerb4a95a3a. No compiler or numerical search worker. Full tables and positivity/index derivations are in the proof.
+
+A separate raw-probability reconstruction also proves: for EACH ofnine rows, deleting that row and renormalizing all remaining target masses changes the output at some SAME phase input by Hilbert distance>log1023. [Section5 of the full proof](../../../proofs/9x5/phase_advance_structure/PROOF.md) lists allnine witnesspairs and derives the exact quotient formula. Standalone [deletion certificate](deletion_certificate.json) passed12:16:54 UTC, exact Fractions and no numerical precision/solver. This is fixed-K/input sensitivity, not an obstruction to the live-kernel continuation searches. The complete [Agent2 audit](AGENT2_AUDIT.md) and [Agent3 audit](AGENT3_AUDIT.md) pass; specialized mechanism Lean remains separate.
+
+[Agent2 complete review](AGENT2_AUDIT.md) passed the frozen five-section proof23ce47e2 and independently checked720 determinant terms,120 permutation relations,540 p/w entries,84 maxima,9 summaries and all9 deletion gaps plus45 raw deleted-gradient identities at12:21:47.601332–.929976 UTC. No old packet or frozen module changed.
+
+[Agent3 full review](AGENT3_AUDIT.md), recorded12:29:53 UTC with fresh exact replays, checks the complete five-section proof, generic dependency and both complete checkers. Both whole-cube phase and deletion packets match every non-time field. No new concrete mechanism Lean binding is inferred.
+
+Root promotion **2026-11-16T12:34:18.119545+00:00**: the whole-cube analytic mechanism, actual next-matrix indexing and all-nine fixed-kernel/same-input deletion sensitivities are fully reviewed. The point itself is already fully Lean-certified; specialized mechanism Lean remains pending. This result supplies no obstruction to simultaneous changes of K, masses and phase vectors.

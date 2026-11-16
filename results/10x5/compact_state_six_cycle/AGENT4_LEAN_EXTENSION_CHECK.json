@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T11:52:14.925365+00:00",
+  "stopped_utc": "2026-11-16T11:52:14.949225+00:00",
+  "manifests": [
+    {
+      "manifest": "LEAN_STRUCTURE_SOURCE_MANIFEST.json",
+      "sha256": "f1458ed327c6c46806d6683798a04bcd5244f57425ee0a1d21c49a6a3a6c4f9d",
+      "files": 41,
+      "unchanged_shared_files": 23,
+      "status": "PASS"
+    },
+    {
+      "manifest": "LEAN_LIFTS_SOURCE_MANIFEST.json",
+      "sha256": "f97377fdc545aa46af5eae2f814227c7c68037953337f3cb5d8023ffeab7e0ca",
+      "files": 58,
+      "unchanged_shared_files": 41,
+      "status": "PASS"
+    },
+    {
+      "manifest": "LEAN_AMBIENT_LIFTS_SOURCE_MANIFEST.json",
+      "sha256": "8607188467ad6b4a525171a400c96fe74c3de170c5f6798251739f31abd6e3c4",
+      "files": 63,
+      "unchanged_shared_files": 44,
+      "status": "PASS"
+    }
+  ],
+  "new_source_comparisons": [
+    {
+      "source": "lean/10x5/compact_state_six_cycle/CompactTenFiveStructure.lean",
+      "sha256": "a5c3aeffe2969bb6cc221af0959294fef6a97440379af632c537f680f51c42b5",
+      "complete_body_exact_after_explicit_names_doc_and_row_threshold11_to10": true
+    },
+    {
+      "source": "lean/10x5/compact_state_six_cycle/CompactTenFiveStrongCounterexample.lean",
+      "sha256": "de9af13461a794cbcde96f14c13dfce116c450d55b13c114b28ad27a8a6ad57c",
+      "complete_body_exact_after_explicit_names_doc_and_row_threshold11_to10": true
+    },
+    {
+      "source": "lean/10x5/compact_state_six_cycle/CompactTenFiveRowLifts.lean",
+      "sha256": "b8fecb0a006a569d39c9bd6122a7c550562b18b965e9c902837c80a14e85e4b3",
+      "complete_body_exact_after_explicit_names_doc_and_row_threshold11_to10": true
+    },
+    {
+      "source": "lean/10x5/compact_state_six_cycle/CompactTenFiveAmbientLifts.lean",
+      "sha256": "d6f817267b26041ad81b5c5a5891a235f74d84d976bee1b1027ac72106f0cdaa",
+      "complete_body_exact_after_explicit_names_doc_and_row_threshold11_to10": true
+    }
+  ],
+  "scope": "Complete optional semantic composition and exact frozen closures; no new compiler or inferred root identity/stability"
+}

@@ -1,0 +1,9 @@
+# Certified original eight-by-five failure
+
+Root, **2026-11-16T13:00:22.743597+00:00**. The [fixed rational packet](interval_certificate.json), SHA256 `d24f5ccce40f252661c60965a6ce07cfa9274d53a11b34f99859be9a12130b99`, proves positive valid-start nonconvergence at8×5, with positive rational probability row marginals and uniform c=1/5. Its six actual matrix-tail phases are distinct and have least positive period6.
+
+The automatic dual250-digit gate passed **12:37:29.190711 UTC**. Root, Agent2 and Agent4 separately passed both quotient and posterior-monodromy checks, strict self-map/contraction, exact preconditioner nonsingularity and all15 phase gaps. Exact elimination and independent complete minors give rank5 and all28 row pairs nonproportional. Full emitted-data/source/trace/t1-zero-removed-probability checks pass. This is a new physical model from original9×5 source3c92b77d. Its fresh contrast is below2^370, not the older source's bound.
+
+The [full application proof](../../../proofs/8x5/automatic_uniform_row_deletion_six_cycle/PROOF.md), [Agent2 audit](AGENT2_AUDIT.md) and [Agent4 audit](AGENT4_AUDIT.md) bind M=K diag(current_root), the positive auxiliary current_root/previous_root, every original update, actual phase distinction and matrix nonconvergence. The actual input/start depend on the real root. The independently rebuilt general realization theorem supplies the original-algorithm bridge.
+
+The [separate compact uniform model](../compact_state_six_cycle/REPORT.md) now has a complete independently checked unconditional Lean theorem with different K/r. No identity with that compact root, older8×6 points, stability or actual-input openness is inferred. Exact packet generation **2026-11-16T12:37:28.299955+00:00–2026-11-16T12:37:28.588242+00:00**, eight unknowns, relative radius10^-20, directed250 digits/mpmath1.4.1. No SMT solver/assertion count. Raw continuation remains ignored in `.work`; numerical finite failure is never UNSAT.

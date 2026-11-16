@@ -1,0 +1,13 @@
+# Independent analytic audit of the fixed-period amplitude exclusion
+
+Agent 3, recorded 2026-11-16 02:39 UTC. The complete [proof](../../../proofs/general/small_periodic_orbits/PROOF.md), its [four-phase predecessor](../../../proofs/general/small_four_cycles/PROOF.md), exact certificate and standalone integer/rational checker were independently read. The analytic chain passes this audit; full corresponding Lean certification remains pending.
+
+The gauge projection is chosen at the original temporal mean, and projecting the log representatives changes the mean by a constant vector. The base weights `pi=z*D(z)` and reversible positive-semidefinite Jacobian are unchanged by that shift. This avoids circularity in the metric. The coefficient masses `2−1/p` give the stated input sup-norm bound, and temporal orthogonal mean removal eliminates the constant Taylor bias.
+
+For each nonzero finite temporal mode, the multiplier expansion has `a=5−4c` and `b=1+2c−2c²`. The completed-square identity `a−b²=4(1−c)³(1+c)`, and the derivative `−24b(1−c)²/a²` on the positive-`b` branch, give the asserted monotone lower bound. When `b<0`, positivity of the spatial Jacobian supplies the stronger bound one. The elementary finite transform and Parseval argument require only self-adjointness and positivity; there is no unproved spatial spectral-gap premise.
+
+The sine-chord bound, substitution `delta≥16/p²`, exponential coefficient majorant, both shifted polynomial comparisons and the separate period-five/six constants all match their stated inequalities. The normalized-coordinate boxes follow from `4 log B` as claimed. Repeated phases and zero Hilbert diameter cause no exception.
+
+Scope/metadata: arbitrary positive finite matrix shapes and positive marginals; all integer periods `p≥4`; general diameter threshold `64/(27p³)`, and stronger `1/36` at period five and `1/48` at period six. No solver variables/assertions, SAT/UNSAT query, floating-point or interval premise. Exact integer/rational checker replay passed at **2026-11-16 02:38:55.352997 UTC**, Python 3.14.8; its limited coverage is the two polynomial identities and rational comparisons, not the nonlinear Jacobian/Taylor/transform chain. See [REPORT.md](REPORT.md) for the complete original result metadata and [AGENT3_FINGERPRINTS.json](AGENT3_FINGERPRINTS.json) for this audit's source binding.
+
+This is an independently audited analytic amplitude exclusion. It is not yet a kernel-certified general-shape theorem, a universal period exclusion, or global convergence. The newly kernel-certified two-row period-four/five exclusions are separate stronger shape-specific results.

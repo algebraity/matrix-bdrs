@@ -1,0 +1,7 @@
+# Root complete uniform replication audit
+
+**PASS, 2026-11-16T10:42:34.341750+00:00**, proof SHA256 `7a9c122cbdb0320aca7e2726dd5095cbb9ac904a1aa7b9cbc088a57a59a2c5ed`. I independently read all three sections of [the proof](../../../proofs/mxn/compact_uniform_replication/PROOF.md) and checked the exact multiplicities in [ROOT_REPLAY.json](ROOT_REPLAY.json).
+
+Raw copies have the same first row denominator and mass r_i/k_i, so their first row multipliers are divided by k_i. Summing all copies gives precisely the original column denominator and auxiliary update. From the first updated matrix onward the copied row equals the original divided by k_i; thereafter both its row denominator and mass have that factor, so its new row multiplier equals the original. This proves the stated induction with the correct first-step distinction. Finite aggregation is a continuous left inverse to the updated-row lift, preserving phase equality, least tail period and nonconvergence.
+
+The exact counts match the fixed source rational masses and the compressed physical K/c data; the same proved real-root actual representatives/start are used. Every old direction occurs, preserving rank and exact cross-ratio. Positive integer count multiples work identically. No computation of huge matrices or unknown real trajectories is involved, and no rational/integer actual-entry or start claim follows from the rational kernel/mass packet. New literal uniform-row instantiations and nonlinear openness remain separate from existing formal source and generic row-copy theorems.

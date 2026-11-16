@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T11:46:14.195612+00:00",
+  "stopped_utc": "2026-11-16T11:46:16.848166+00:00",
+  "exit_code": 0,
+  "method": "Import exact final theorem from Agent3 private completed cold-rebuild cache and print axioms, without redoing proof chain",
+  "private_cache": ".work/agent3-compact-eleven-five-isolated",
+  "theorems": [
+    "BDRS.CompactElevenFive.eleven_by_five_counterexample"
+  ],
+  "unique_stdout_log": ".work/agent3-eleven-five-cached-axioms.log",
+  "unique_stdout_sha256": "9b46bda7ada56c97533bdc855b8d6eefafa2ed00ca0c253459997d31e34f5b78",
+  "compiler_output": "'BDRS.CompactElevenFive.eleven_by_five_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

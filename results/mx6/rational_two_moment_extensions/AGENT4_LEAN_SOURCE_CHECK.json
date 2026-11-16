@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T06:15:26.868748+00:00",
+  "stopped_utc": "2026-11-16T06:15:26.873054+00:00",
+  "manifest_sha256": "7104705e617026d7c57dc4c2fbead13aab2d9fcb1b74de55ab07cbe6a3c11446",
+  "all_frozen_files_matched": 29,
+  "Lean_modules_in_closure": 26,
+  "new_modules_read_fully": 15,
+  "source_rational_weights_matched": 6,
+  "retained_seed_tables_matched": 4,
+  "retained_row_pairs_checked": 210,
+  "source_row_pairs_checked": 276,
+  "retained_rows_nonperiod_two": 21,
+  "retained_and_source_crossratio_attainers_checked": true,
+  "largest_source_crossratio": "18446744073709551616",
+  "source_auxiliary_vector_matched": true,
+  "verification": "Full semantic/source audit and independent exact source-literal checks PASS; no separate Lean rebuild performed by Agent4",
+  "solver": "none",
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "arithmetic": "unbounded integer/Fraction",
+  "scope": "Ebar formal family; frozen tbar JSON literals remain separate"
+}

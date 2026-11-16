@@ -1,0 +1,16 @@
+{
+  "observed_exit_zero_utc": "2026-11-16T05:38:52.066699+00:00",
+  "command": "bash code/mx6/seed_parameter_six_cycle/check_compact_lean.sh 44",
+  "isolated_fresh_olean_cache": ".work/root44-isolated/.work/lean",
+  "exit_code": 0,
+  "manifest_sha256": "864e9599fb694633e708b53863d2c4fd74ac29c26adc1349d5cf32bef364a540",
+  "frozen_file_hashes_checked": 34,
+  "top_object_completed_utc": "2026-11-16T05:37:36.587082+00:00",
+  "log_sha256": "840c8bf843607a06f3be96ccb20b1d0c6a132bbb4607f5d485f9331312694977",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Complete compact real-root original BDRS counterexample with exactly44 actual positive rows and all44 directions pairwise nonproportional; internal private padded calculus rows are not actual input rows."
+}

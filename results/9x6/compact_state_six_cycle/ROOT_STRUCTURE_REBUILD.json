@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T10:17:54.195251+00:00",
+  "stopped_utc": "2026-11-16T10:18:08.789840+00:00",
+  "manifest_sha256": "53da0c905749e698b0111d2b0c274b3f17ee5e66ffa73f02634019a2f1ba7ed0",
+  "all_frozen_hashes_match": true,
+  "files_checked": 41,
+  "base_independent_rebuild": "results/9x6/compact_state_six_cycle/ROOT_REBUILD.json",
+  "base_manifest_sha256": "13a56d8d52b8f7534545cccc28b1ce4b2ac825be3e600fce5f386d09a8cf0ab5",
+  "base_modules_reused": 31,
+  "new_modules_compiled": [
+    "lean/9x6/compact_state_six_cycle/CompactNineStructure.lean",
+    "lean/9x6/compact_state_six_cycle/CompactNineStrongCounterexample.lean"
+  ],
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-compact-nine-structure-isolated/.work/lean",
+  "canonical_whole_driver_run": false,
+  "compiler_wrapper": "code/general/lean/check.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/compact-nine-structure-independent-lean.log",
+  "scope": "Same compact9x6 root, actual positive input/start, full rank6 and all9 actual row directions nonproportional, plus the complete base six-phase/least-period/nonconvergence theorem. Other physical roots and stability remain separate.",
+  "method": "Unchanged cryptographically checked base sources and byte-identical freshly rebuilt root oleans copied; every additional extension module independently compiled in dependency order."
+}

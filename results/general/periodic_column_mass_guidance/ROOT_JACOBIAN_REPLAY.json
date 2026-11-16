@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T12:39:19.066366+00:00",
+  "stopped_utc": "2026-11-16T12:39:33.026452+00:00",
+  "dps": 150,
+  "mpmath_version": "1.4.1",
+  "entries_checked": 1379,
+  "worst_absolute_derivative_error": "2.56614654533966793292366269029943886782309830208075439767063568379628496628076518446956007749073279173577512826261599241046699687935559853457751181593e-149",
+  "cases": [
+    {
+      "source_shape": [
+        9,
+        5
+      ],
+      "target_shape": [
+        9,
+        4
+      ],
+      "merge_column": 1,
+      "parameter": "3/8",
+      "anchors": false,
+      "variables": 47,
+      "equations": 8,
+      "entries_checked": 376,
+      "source_sha256": "d90b448ed82c9b6d93fad8dab30a32e331636c7c73359242cf3e92e1e0ea98fb",
+      "column_probability_ratio_test": "7/3",
+      "unequal_endpoint_compression_checked": false
+    },
+    {
+      "source_shape": [
+        12,
+        5
+      ],
+      "target_shape": [
+        12,
+        4
+      ],
+      "merge_column": 3,
+      "parameter": "1",
+      "anchors": true,
+      "variables": 59,
+      "equations": 17,
+      "entries_checked": 1003,
+      "source_sha256": "a9829ab021a72d1dd700498fe79c0276e535ada54d2f61cb517996c88d270061",
+      "column_probability_ratio_test": "7/3",
+      "unequal_endpoint_compression_checked": true
+    }
+  ],
+  "hashes": {
+    "code/general/periodic_column_mass_guidance/check_jacobian.py": "33bca9d64043e4b7f993baaba3ca624a9a50072b9d120d2403ee14231ace68b3",
+    "code/general/free_column_mass_model.py": "c139853d7e4f937f6c8311da7c0f3c99178ead4ef82a51bd80edd594db17fe19",
+    "code/general/merge_periodic_columns_free_marginals.py": "6f37d29792cd2a0bcbeb013ffce42d14582917517a78158ad42d1fbf54186cc8",
+    "code/general/merge_periodic_cycle_columns.py": "c9d18f7fac1175d42616b8adfd6b8bac7bb9ddc9fad7a4791578b1d35e607c9a",
+    "code/general/merge_six_columns.py": "c315427fb9f7b9a590a15c52623bfe7ed716541409c0b77b8bd283b3d1b18833"
+  },
+  "scope": "Finite raw differentiation and nonuniform paired-mass endpoint compression guidance audit; no periodic root, four-column counterexample or UNSAT claim"
+}

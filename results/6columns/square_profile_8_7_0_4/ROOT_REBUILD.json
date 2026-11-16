@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T07:38:03.018219+00:00",
+  "stopped_utc": "2026-11-16T07:39:33.300315+00:00",
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-square128-6-isolated/.work/lean",
+  "all_frozen_hashes_match": true,
+  "files_checked": 23,
+  "manifest_sha256": "b5a4ae3c70d92005d9d9a3505be705e0c9f06ae45240beb7a5ffaac40dad8f47",
+  "entrypoint": "code/6columns/square_profile_8_7_0_4/check_lean.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/root-square128-6-independent-lean.log",
+  "scope": "Integer19b35 q=(256,128,1,16,1,1) actual recurrence exclusion with uniform6 or positive c6 merging to closed12288/181825<=a<1/4"
+}

@@ -1,0 +1,7 @@
+# Agent3 complete reference-domain caution review
+
+Recorded 2026-11-16T14:39:37.365995+00:00. **PASS** after all four proof sections and the author checker were fully read. Proof SHA256 `57562e82d177be6d09b5600b242cc6169e36e9bece4c31a6859e51d8b30d0fb9`. Independent exact original-step/quadratic-sign replay passed 2026-11-16T14:37:40.709604+00:00 through 2026-11-16T14:37:40.710237+00:00; [AGENT3_DOMAIN_REPLAY.json](AGENT3_DOMAIN_REPLAY.json). It imports no production model, uses no numerical roots and preserves the author's receipt.
+
+The chosen c is a positive probability, rho=a/(1-a) fixes the actual diagonal at1, and the endpoint reference has positive a0<1<B and pole m>0. Its positive row-image endpoints are the roots of P(q)=q^2-(rho*m+B)q+rho*a0*m. The positive sum/product and P(rho*m)<0 give two distinct positive roots bracketing rho*m. P(a0)<0 puts a0 inside too. Exact P(z)>0 and0<z<rho*m therefore imply z<q_minus<a0. The independently recomputed original row update gives precisely z from positive input/auxiliary data with the correct positive probability targets.
+
+Thus this particular actual updated state lies outside both specified reference-image domains. This does not rule out eventual entry, another energy/domain extension, or global two-row convergence. There is no periodic orbit or divergence claim. No new Lean domain-caution theorem or approximate algebraic root is asserted.

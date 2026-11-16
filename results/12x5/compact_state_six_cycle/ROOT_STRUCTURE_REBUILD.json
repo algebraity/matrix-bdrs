@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T09:27:15.718164+00:00",
+  "stopped_utc": "2026-11-16T09:27:23.253727+00:00",
+  "manifest_sha256": "79e7d5d0bb7a00541a3daf87489b98790aa507371e995aa428ea46708f65cdea",
+  "all_frozen_hashes_match": true,
+  "files_checked": 41,
+  "base_independent_rebuild": "results/12x5/compact_state_six_cycle/ROOT_REBUILD.json",
+  "base_manifest_sha256": "d0a30016b257e6b33629774afbe95e4a8bf16dde804364d13ed85f15e5b33ed6",
+  "base_modules_reused": 31,
+  "new_modules_compiled": [
+    "lean/12x5/compact_state_six_cycle/CompactFiveStructure.lean",
+    "lean/12x5/compact_state_six_cycle/CompactFiveStrongCounterexample.lean"
+  ],
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-compact-five-structure-isolated/.work/lean",
+  "canonical_whole_driver_run": false,
+  "compiler_wrapper": "code/general/lean/check.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/compact-five-structure-independent-lean.log",
+  "scope": "Same compact12x5 root, positive actual input/start, rank5 and all12 input rows nonproportional, plus full base six-phase least-period/nonconvergence theorem. Original8state root identity/nonlinear openness remain separate.",
+  "method": "Unchanged cryptographically checked base sources and byte-identical freshly rebuilt root oleans copied; every additional extension module independently compiled in dependency order."
+}

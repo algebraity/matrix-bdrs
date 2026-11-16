@@ -1,0 +1,548 @@
+{
+  "as_of_utc": "2026-11-16T07:14:50.108388+00:00",
+  "arithmetic": "mpmath120decimal positive-log guidance; exact rational starting source, independent evaluator audits",
+  "runs": [
+    {
+      "trace": ".work/orbits/remove18-keep-0-freeq4.jsonl",
+      "trace_sha256": "2991637e871c9a09d759c44c00ed6fa95b29d883046cdf37b732e2cce22370cc",
+      "started_utc": "2026-11-16T06:36:56.213580+00:00",
+      "stopped_utc": "2026-11-16T06:42:56.035298+00:00",
+      "last_observed_utc": "2026-11-16T06:42:56.035298+00:00",
+      "shape": [
+        6,
+        6
+      ],
+      "kept": [
+        0
+      ],
+      "q_controls": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "variables": 10,
+      "equations": 6,
+      "profile_guard": null,
+      "profile_sum_anchor": null,
+      "source_sha256": "e2d7735a0aa13a018271361a81bba74497026edc6a279cbd280fcd38cdeb2807",
+      "evaluator_sha256": "7a4cd3e1fc6a09b8ad6d3693bbe0e09accbbdfca765ecbbf62a2391bf8f57eca",
+      "preparer_sha256": null,
+      "latest_successful_parameter": "0.2963452436733838300506257442890625",
+      "approximate_candidates": 0
+    },
+    {
+      "trace": ".work/orbits/remove18-keep-0-freeq5.jsonl",
+      "trace_sha256": "99c12ba46f8ccc76d6ee9da83139e46abdbff9b43ffc148aaf7cec6e8839b605",
+      "started_utc": "2026-11-16T06:36:56.208383+00:00",
+      "stopped_utc": "2026-11-16T06:43:29.658702+00:00",
+      "last_observed_utc": "2026-11-16T06:43:29.658702+00:00",
+      "shape": [
+        6,
+        6
+      ],
+      "kept": [
+        0
+      ],
+      "q_controls": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "variables": 11,
+      "equations": 7,
+      "profile_guard": null,
+      "profile_sum_anchor": "52417.0347266167404474716430426206395014563277157032322554620181198428033122707242250312895650838299702264292111541987894",
+      "source_sha256": "e2d7735a0aa13a018271361a81bba74497026edc6a279cbd280fcd38cdeb2807",
+      "evaluator_sha256": "7a4cd3e1fc6a09b8ad6d3693bbe0e09accbbdfca765ecbbf62a2391bf8f57eca",
+      "preparer_sha256": null,
+      "latest_successful_parameter": "0.3187083470694058637420319942890625",
+      "approximate_candidates": 0
+    },
+    {
+      "trace": ".work/orbits/remove18-keep-0-unanchored.jsonl",
+      "trace_sha256": "567b33c36785b24a087046124b6d85dfcd28a0ee4866e8a5e2a6583b8ebd45bd",
+      "started_utc": "2026-11-16T06:48:50.027706+00:00",
+      "stopped_utc": "2026-11-16T06:55:06.698876+00:00",
+      "last_observed_utc": "2026-11-16T06:55:06.698876+00:00",
+      "shape": [
+        6,
+        6
+      ],
+      "kept": [
+        0
+      ],
+      "q_controls": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "variables": 11,
+      "equations": 6,
+      "profile_guard": "q2=1+2^-20+exp(v),q4=1; no profile-sum equation",
+      "profile_sum_anchor": null,
+      "source_sha256": "e2d7735a0aa13a018271361a81bba74497026edc6a279cbd280fcd38cdeb2807",
+      "evaluator_sha256": "994b8ee8975bca9bb95c7bd3f3fc7c6151e60694561447ff94fff2fae9955f0a",
+      "preparer_sha256": null,
+      "latest_successful_parameter": "0.3241124649943631391326569942890625",
+      "approximate_candidates": 0
+    },
+    {
+      "trace": ".work/orbits/remove18-keep-0.jsonl",
+      "trace_sha256": "6dd2cc311fe83bf4fbd413272531c1931968ac11549a175401511031404df738",
+      "started_utc": "2026-11-16T06:19:28.428455+00:00",
+      "stopped_utc": "2026-11-16T06:25:15.601176+00:00",
+      "last_observed_utc": "2026-11-16T06:25:15.601176+00:00",
+      "shape": [
+        6,
+        6
+      ],
+      "kept": [
+        0
+      ],
+      "q_controls": [
+        0,
+        1,
+        3
+      ],
+      "variables": 9,
+      "equations": 6,
+      "profile_guard": null,
+      "profile_sum_anchor": null,
+      "source_sha256": "e2d7735a0aa13a018271361a81bba74497026edc6a279cbd280fcd38cdeb2807",
+      "evaluator_sha256": "3b46555fe55934f11648b45af0b002039eaf94b4c5f44a9cdb51f870c9a5d918",
+      "preparer_sha256": null,
+      "latest_successful_parameter": "0.0075246157296429853240632442890625",
+      "approximate_candidates": 0
+    },
+    {
+      "trace": ".work/orbits/remove18-keep-0_1-freeq4.jsonl",
+      "trace_sha256": "f6d9dfe6fb582638adc3f8e5fb92f909fc45b356f20b806ca6c5eeab41696f49",
+      "started_utc": "2026-11-16T06:36:56.198193+00:00",
+      "stopped_utc": "2026-11-16T06:50:08.725129+00:00",
+      "last_observed_utc": "2026-11-16T06:50:08.725129+00:00",
+      "shape": [
+        12,
+        6
+      ],
+      "kept": [
+        0,
+        1
+      ],
+      "q_controls": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "variables": 16,
+      "equations": 6,
+      "profile_guard": null,
+      "profile_sum_anchor": null,
+      "source_sha256": "e2d7735a0aa13a018271361a81bba74497026edc6a279cbd280fcd38cdeb2807",
+      "evaluator_sha256": "7a4cd3e1fc6a09b8ad6d3693bbe0e09accbbdfca765ecbbf62a2391bf8f57eca",
+      "preparer_sha256": null,
+      "latest_successful_parameter": "0.510820158322455063458377951775043471526085220713516220891863621945457215547135592282974337899254979225051540289852950823",
+      "approximate_candidates": 0
+    },
+    {
+      "trace": ".work/orbits/remove18-keep-0_1-freeq5.jsonl",
+      "trace_sha256": "2e55b12ba62bf6ac33f592e5bb5a126a8b6aad4662f1f2adcc54f9a98999e5c7",
+      "started_utc": "2026-11-16T06:36:56.184960+00:00",
+      "stopped_utc": "2026-11-16T06:51:50.073560+00:00",
+      "last_observed_utc": "2026-11-16T06:51:50.073560+00:00",
+      "shape": [
+        12,
+        6
+      ],
+      "kept": [
+        0,
+        1
+      ],
+      "q_controls": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "variables": 17,
+      "equations": 7,
+      "profile_guard": null,
+      "profile_sum_anchor": "50981.8827709179702195908902331810776345161406195537119961346269299941048454173293047070571246161641527531302098393292607",
+      "source_sha256": "e2d7735a0aa13a018271361a81bba74497026edc6a279cbd280fcd38cdeb2807",
+      "evaluator_sha256": "7a4cd3e1fc6a09b8ad6d3693bbe0e09accbbdfca765ecbbf62a2391bf8f57eca",
+      "preparer_sha256": null,
+      "latest_successful_parameter": "0.390831511929735359416548202694151300458825273769442318641987300460556892219893598223293355274243639798382960618327121289",
+      "approximate_candidates": 0
+    },
+    {
+      "trace": ".work/orbits/remove18-keep-0_1-unanchored.jsonl",
+      "trace_sha256": "91e21eea43f596ca1a6b727d5230504e3119132fc8405459d21d906c430f081d",
+      "started_utc": "2026-11-16T06:48:50.025682+00:00",
+      "stopped_utc": "2026-11-16T07:02:59.876326+00:00",
+      "last_observed_utc": "2026-11-16T07:02:59.876326+00:00",
+      "shape": [
+        12,
+        6
+      ],
+      "kept": [
+        0,
+        1
+      ],
+      "q_controls": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "variables": 17,
+      "equations": 6,
+      "profile_guard": "q2=1+2^-20+exp(v),q4=1; no profile-sum equation",
+      "profile_sum_anchor": null,
+      "source_sha256": "e2d7735a0aa13a018271361a81bba74497026edc6a279cbd280fcd38cdeb2807",
+      "evaluator_sha256": "994b8ee8975bca9bb95c7bd3f3fc7c6151e60694561447ff94fff2fae9955f0a",
+      "preparer_sha256": null,
+      "latest_successful_parameter": "0.569976074912312688940618303715161661629824186471543290907792575252601471754664566201332511049270216537187653073236654836",
+      "approximate_candidates": 0
+    },
+    {
+      "trace": ".work/orbits/remove18-keep-0_1.jsonl",
+      "trace_sha256": "d519551ef7632758d8b7add2aec3010c3a48eca852d8cb47fe90206eac00ddbc",
+      "started_utc": "2026-11-16T06:19:28.434670+00:00",
+      "stopped_utc": "2026-11-16T06:30:50.907200+00:00",
+      "last_observed_utc": "2026-11-16T06:30:50.907200+00:00",
+      "shape": [
+        12,
+        6
+      ],
+      "kept": [
+        0,
+        1
+      ],
+      "q_controls": [
+        0,
+        1,
+        3
+      ],
+      "variables": 15,
+      "equations": 6,
+      "profile_guard": null,
+      "profile_sum_anchor": null,
+      "source_sha256": "e2d7735a0aa13a018271361a81bba74497026edc6a279cbd280fcd38cdeb2807",
+      "evaluator_sha256": "3b46555fe55934f11648b45af0b002039eaf94b4c5f44a9cdb51f870c9a5d918",
+      "preparer_sha256": null,
+      "latest_successful_parameter": "0.338400336823439812216239325183322255358155062073372596850932120163331349961769554345643926514956178161891810197201740327",
+      "approximate_candidates": 0
+    },
+    {
+      "trace": ".work/orbits/remove18-keep-0_2-freeq4.jsonl",
+      "trace_sha256": "f105a9643d7052bd6e4daf4e705a3b75a237d0fbb9f5ec87d8b904bf690f1e9e",
+      "started_utc": "2026-11-16T06:36:56.198105+00:00",
+      "stopped_utc": "2026-11-16T06:43:21.979119+00:00",
+      "last_observed_utc": "2026-11-16T06:43:21.979119+00:00",
+      "shape": [
+        12,
+        6
+      ],
+      "kept": [
+        0,
+        2
+      ],
+      "q_controls": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "variables": 16,
+      "equations": 6,
+      "profile_guard": null,
+      "profile_sum_anchor": null,
+      "source_sha256": "e2d7735a0aa13a018271361a81bba74497026edc6a279cbd280fcd38cdeb2807",
+      "evaluator_sha256": "7a4cd3e1fc6a09b8ad6d3693bbe0e09accbbdfca765ecbbf62a2391bf8f57eca",
+      "preparer_sha256": null,
+      "latest_successful_parameter": "0.7787145411912442369684146452249794503498852203574678727867341094042773663913280774859674796163072",
+      "approximate_candidates": 0
+    },
+    {
+      "trace": ".work/orbits/remove18-keep-0_2-freeq5.jsonl",
+      "trace_sha256": "279c85df9280bb045c0bf026e2e77212cfb45c429d245a706e804ba05c585d4d",
+      "started_utc": "2026-11-16T06:36:56.205789+00:00",
+      "stopped_utc": "2026-11-16T06:47:15.239575+00:00",
+      "last_observed_utc": "2026-11-16T06:47:15.239575+00:00",
+      "shape": [
+        12,
+        6
+      ],
+      "kept": [
+        0,
+        2
+      ],
+      "q_controls": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "variables": 17,
+      "equations": 7,
+      "profile_guard": null,
+      "profile_sum_anchor": "60402.9208058467763476544492550231886515808571935750411240904783987113869233280832217461851327156646667211815405327220345",
+      "source_sha256": "e2d7735a0aa13a018271361a81bba74497026edc6a279cbd280fcd38cdeb2807",
+      "evaluator_sha256": "7a4cd3e1fc6a09b8ad6d3693bbe0e09accbbdfca765ecbbf62a2391bf8f57eca",
+      "preparer_sha256": null,
+      "latest_successful_parameter": "0.9305375869757930823226017370227370304177072656987990727867341094042773663913280774859674796163072",
+      "approximate_candidates": 0
+    },
+    {
+      "trace": ".work/orbits/remove18-keep-0_2-unanchored.jsonl",
+      "trace_sha256": "d301afef9a13a86dbce103933929e34d2aa3cd77593d72cc01d8450f0f6e2718",
+      "started_utc": "2026-11-16T06:48:50.018546+00:00",
+      "stopped_utc": "2026-11-16T06:53:09.804872+00:00",
+      "last_observed_utc": "2026-11-16T06:53:09.804872+00:00",
+      "shape": [
+        12,
+        6
+      ],
+      "kept": [
+        0,
+        2
+      ],
+      "q_controls": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "variables": 17,
+      "equations": 6,
+      "profile_guard": "q2=1+2^-20+exp(v),q4=1; no profile-sum equation",
+      "profile_sum_anchor": null,
+      "source_sha256": "e2d7735a0aa13a018271361a81bba74497026edc6a279cbd280fcd38cdeb2807",
+      "evaluator_sha256": "994b8ee8975bca9bb95c7bd3f3fc7c6151e60694561447ff94fff2fae9955f0a",
+      "preparer_sha256": null,
+      "latest_successful_parameter": "0.9305811096198360510726017370227370304177072656987990727867341094042773663913280774859674796163072",
+      "approximate_candidates": 0
+    },
+    {
+      "trace": ".work/orbits/remove18-keep-0_2.jsonl",
+      "trace_sha256": "2f5dca229b4567a3b0faec4568c5e2feb76769f1fbe45c28b2654188090b3f47",
+      "started_utc": "2026-11-16T06:19:28.434551+00:00",
+      "stopped_utc": "2026-11-16T06:30:41.186725+00:00",
+      "last_observed_utc": "2026-11-16T06:30:41.186725+00:00",
+      "shape": [
+        12,
+        6
+      ],
+      "kept": [
+        0,
+        2
+      ],
+      "q_controls": [
+        0,
+        1,
+        3
+      ],
+      "variables": 15,
+      "equations": 6,
+      "profile_guard": null,
+      "profile_sum_anchor": null,
+      "source_sha256": "e2d7735a0aa13a018271361a81bba74497026edc6a279cbd280fcd38cdeb2807",
+      "evaluator_sha256": "3b46555fe55934f11648b45af0b002039eaf94b4c5f44a9cdb51f870c9a5d918",
+      "preparer_sha256": null,
+      "latest_successful_parameter": "0.5218940253823129769495175904745307390998852203574678727867341094042773663913280774859674796163072",
+      "approximate_candidates": 0
+    },
+    {
+      "trace": ".work/orbits/remove18-keep-1_2-freeq4.jsonl",
+      "trace_sha256": "250c223b2aaf859610f2a3ec58e77d2ec00ac38cb0e01f9852337c963e2e5311",
+      "started_utc": "2026-11-16T06:36:56.216061+00:00",
+      "stopped_utc": "2026-11-16T06:54:02.054135+00:00",
+      "last_observed_utc": "2026-11-16T06:54:02.054135+00:00",
+      "shape": [
+        12,
+        6
+      ],
+      "kept": [
+        1,
+        2
+      ],
+      "q_controls": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "variables": 16,
+      "equations": 6,
+      "profile_guard": null,
+      "profile_sum_anchor": null,
+      "source_sha256": "e2d7735a0aa13a018271361a81bba74497026edc6a279cbd280fcd38cdeb2807",
+      "evaluator_sha256": "7a4cd3e1fc6a09b8ad6d3693bbe0e09accbbdfca765ecbbf62a2391bf8f57eca",
+      "preparer_sha256": null,
+      "latest_successful_parameter": "0.690635342334413708871476632847085834039095730661633177933832116530877740125205166803163463580778194294063404895074407902",
+      "approximate_candidates": 0
+    },
+    {
+      "trace": ".work/orbits/remove18-keep-1_2-freeq5.jsonl",
+      "trace_sha256": "6a2e43aae2a5d0d502e7ae5a6f58f3b81247186be03f03fc6888e343477ad1ec",
+      "started_utc": "2026-11-16T06:36:56.198496+00:00",
+      "stopped_utc": "2026-11-16T06:49:47.908951+00:00",
+      "last_observed_utc": "2026-11-16T06:49:47.908951+00:00",
+      "shape": [
+        12,
+        6
+      ],
+      "kept": [
+        1,
+        2
+      ],
+      "q_controls": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "variables": 17,
+      "equations": 7,
+      "profile_guard": null,
+      "profile_sum_anchor": "59195.9254084027689634301234015385649285949360319186116246123517992228361497491600470342296909892793038057560493524411829",
+      "source_sha256": "e2d7735a0aa13a018271361a81bba74497026edc6a279cbd280fcd38cdeb2807",
+      "evaluator_sha256": "7a4cd3e1fc6a09b8ad6d3693bbe0e09accbbdfca765ecbbf62a2391bf8f57eca",
+      "preparer_sha256": null,
+      "latest_successful_parameter": "0.18873097512923929529209687640196552456553699407089890105067760984619653060821737313739709813196893254849443412100479917",
+      "approximate_candidates": 0
+    },
+    {
+      "trace": ".work/orbits/remove18-keep-1_2-unanchored.jsonl",
+      "trace_sha256": "a132d76bc5144d90867e9ebf5de7f0f823aa0f4ac59b705870df854ad8a462c2",
+      "started_utc": "2026-11-16T06:48:50.022044+00:00",
+      "stopped_utc": "2026-11-16T06:48:51.088435+00:00",
+      "last_observed_utc": "2026-11-16T06:48:51.088435+00:00",
+      "shape": [
+        12,
+        6
+      ],
+      "kept": [
+        1,
+        2
+      ],
+      "q_controls": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "variables": 17,
+      "equations": 6,
+      "profile_guard": "q2=1+2^-20+exp(v),q4=1; no profile-sum equation",
+      "profile_sum_anchor": null,
+      "source_sha256": "e2d7735a0aa13a018271361a81bba74497026edc6a279cbd280fcd38cdeb2807",
+      "evaluator_sha256": "994b8ee8975bca9bb95c7bd3f3fc7c6151e60694561447ff94fff2fae9955f0a",
+      "preparer_sha256": null,
+      "latest_successful_parameter": "1.0",
+      "approximate_candidates": 1
+    },
+    {
+      "trace": ".work/orbits/remove18-keep-1_2.jsonl",
+      "trace_sha256": "5f019216e5c00ff9d98eb84d87668db7a5c543382ba661b8785d0525af0cb26b",
+      "started_utc": "2026-11-16T06:19:28.423659+00:00",
+      "stopped_utc": "2026-11-16T06:31:35.997570+00:00",
+      "last_observed_utc": "2026-11-16T06:31:35.997570+00:00",
+      "shape": [
+        12,
+        6
+      ],
+      "kept": [
+        1,
+        2
+      ],
+      "q_controls": [
+        0,
+        1,
+        3
+      ],
+      "variables": 15,
+      "equations": 6,
+      "profile_guard": null,
+      "profile_sum_anchor": null,
+      "source_sha256": "e2d7735a0aa13a018271361a81bba74497026edc6a279cbd280fcd38cdeb2807",
+      "evaluator_sha256": "3b46555fe55934f11648b45af0b002039eaf94b4c5f44a9cdb51f870c9a5d918",
+      "preparer_sha256": null,
+      "latest_successful_parameter": "0.18837187330052345357512090606932211520661485215395285992471468863427394283645520614859709813196893254849443412100479917",
+      "approximate_candidates": 0
+    },
+    {
+      "trace": ".work/orbits/remove12-keep-0-unanchored.jsonl",
+      "trace_sha256": "5cb0fc3b73446776a9699bb5d8156cf5582ecd1060148e21bfd03555671340aa",
+      "started_utc": "2026-11-16T06:55:51.550722+00:00",
+      "stopped_utc": "2026-11-16T07:02:40.742870+00:00",
+      "last_observed_utc": "2026-11-16T07:02:40.742870+00:00",
+      "shape": [
+        6,
+        6
+      ],
+      "kept": [
+        0
+      ],
+      "q_controls": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "variables": 11,
+      "equations": 6,
+      "profile_guard": "q2=1+2^-20+exp(v),q4=1; no profile-sum equation",
+      "profile_sum_anchor": null,
+      "source_sha256": "17e2828891ef312c52a25a758494bd435cbf22edd911def1488dc26932c9e35f",
+      "evaluator_sha256": "709f78568afd3bb2c285cd5c0b19af847b0eb80ac5f5f619c8bfd1fd4561820b",
+      "preparer_sha256": "b70c8d79434a46663728153e69fbc575ac3bfeb7ee30888a5f953e2630d095b2",
+      "latest_successful_parameter": "0.0",
+      "approximate_candidates": 0
+    },
+    {
+      "trace": ".work/orbits/remove12-keep-1-unanchored.jsonl",
+      "trace_sha256": "61b7bee0043b9c12b3134cb98dd04450e9fc05a9083787794928615d0e6974ca",
+      "started_utc": "2026-11-16T06:55:51.551010+00:00",
+      "stopped_utc": "2026-11-16T07:06:18.828905+00:00",
+      "last_observed_utc": "2026-11-16T07:06:18.828905+00:00",
+      "shape": [
+        6,
+        6
+      ],
+      "kept": [
+        1
+      ],
+      "q_controls": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "variables": 11,
+      "equations": 6,
+      "profile_guard": "q2=1+2^-20+exp(v),q4=1; no profile-sum equation",
+      "profile_sum_anchor": null,
+      "source_sha256": "17e2828891ef312c52a25a758494bd435cbf22edd911def1488dc26932c9e35f",
+      "evaluator_sha256": "709f78568afd3bb2c285cd5c0b19af847b0eb80ac5f5f619c8bfd1fd4561820b",
+      "preparer_sha256": "b70c8d79434a46663728153e69fbc575ac3bfeb7ee30888a5f953e2630d095b2",
+      "latest_successful_parameter": "0.411705797610109054647643343913143061534348948645478391581254782722181731061583843612072390370861289904318793654320870779",
+      "approximate_candidates": 0
+    }
+  ],
+  "certified_new_example": "12x6 interval17e282; separatecompact93f6 fullyLean andfreshindependentrebuild07:07:32",
+  "scope": "Stopped paths give no row lower bound; no6rowcounterexample certified"
+}

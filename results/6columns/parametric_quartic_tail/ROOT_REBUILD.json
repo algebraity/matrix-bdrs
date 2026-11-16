@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T07:38:03.009455+00:00",
+  "stopped_utc": "2026-11-16T07:42:17.070951+00:00",
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-c4-tail6-isolated/.work/lean",
+  "all_frozen_hashes_match": true,
+  "files_checked": 33,
+  "manifest_sha256": "58f112631e350a61fedebed71ec7c0a352544bf6b5758a9e9c50272f59e100e0",
+  "entrypoint": "code/6columns/parametric_quartic_tail/check_lean.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/root-c4-tail6-independent-lean.log",
+  "scope": "Full real t>=4096 four-moving/two-fixed actual recurrence profile exclusion on six columns, with uniform6 or any positive c6 merging to 1/6<=a<1/4"
+}

@@ -1,0 +1,48 @@
+# User prompts and research directions
+
+Recorded retrospectively at **2026-11-16T13:21:17.107322+00:00** from the human prompts visible in the current conversation and the saved active-goal objective. Original chat receipt timestamps are unavailable here; the timestamp above is the archive time, not an invented receipt time. The standing objective's source is the active-goal record. This archive is not claimed to contain unavailable earlier-session messages. Future visible human prompts will be appended with their observed/recorded UTC time.
+
+The [main timed research ledger](RESEARCH_LOG.md) records actions, results and verification evidence. This companion retains the prompts themselves.
+
+## Standing research objective (reproduced from the active goal)
+
+Archive time: 2026-11-16T13:21:17.107322+00:00. Original receipt time: unavailable.
+
+> The counterexample to the universal convergence of matrix BDRS with shape 36x6 has been independenly verified in the directory `/hdd/math/matrix-bdrs-verification`. Your goal is to study the convergence behavior of the BDRS algorithm further and derive stronger results and conditions for convergence. Start by reading PROBLEM.md to understand what is open, and then read the proof that convergence holds for all 2x2 matrices in the verification directory from the previous session. Then, before you start working, read PROCESS.md for the details of the 4-agent team, and start the other 3 agents as subagents. Your goal is to run this 4-agent team towards extending the known convergence results for matrix BDRS, e.g. by extending to mx2 matrices using an argument similar to that which holds for 2x2, examining 3x3 and mx3 matrices, etc., either finding a counterexample (SAT) or a proof of convergence for each. Keep working continuously and document your work, providing date and time stamps for each result as in the verification session before, keeping a universal record of work done and results achieved so that the narrative can be reconstructed later.
+
+## Earlier status question
+
+Archive time: 2026-11-16T13:21:17.107322+00:00. Original receipt time: unavailable.
+
+> What are you currently working on?
+
+## Requested dimension campaign
+
+Archive time: 2026-11-16T13:21:17.107322+00:00. Original receipt time: unavailable.
+
+> Here is the new search direction for you to move into: 24 and 36 both divide 6, and the other dimension is 6 in each of the known examples of non-convergence so far. I want the numerics to focus on looking for counterexamples at 18x6, 30x6, 42x6, 44x6, and 48x6 and then higher multiples of 6 in the first dimension if you can't find any for a few hours, and also have the team focus on trying to find a pattern behind both the first dimension here and also the fact that there are 6 columns and see if 6 columns is special somehow.
+
+## Project status question
+
+Archive time: 2026-11-16T13:21:17.107322+00:00. Original receipt time: unavailable.
+
+> What is the current status of the project?
+
+## Dedicated 3x3 SAT campaign and twenty additional processes
+
+Archive time: 2026-11-16T13:21:17.107322+00:00. Original receipt time: unavailable.
+
+> Have you done a lot of SAT work specifically focused on seeing if a counterexample exists for real 3x3 matrices? It might be fruitful to focus efforts on finding a 3x3 counterexample, since having difficulties proving it must converge much mean that it doesn't. You should enter the infinite family and derived criteria into the SAT solver and try to get SAT or UNSAT for a periodic counterexample to convergence for 3x3 matrices. You should start another 20 processes on the host now to start this search in parallel to existing numerics / SAT solver work, and I will check in later and update the goals depending on whether or not this works in a few hours.
+
+## Prompt-log question
+
+Archive time: 2026-11-16T13:21:17.107322+00:00. Original receipt time: unavailable.
+
+> Where are you keeping the timed log of everything you do? Are you including my prompts in it?
+
+
+## Requested extension to all two-row matrices
+
+Observed and archived UTC: 2026-11-16T13:36:34.707189+00:00.
+
+> Also, one more thing I forgot to mention: is there a clear reason why mx2 can't be extended to 2xn for all n? If you think it could work by a similar argument, try to extend it and thus prove convergence for all matrices with either rows or columns <= 2.

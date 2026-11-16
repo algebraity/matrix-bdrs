@@ -1,0 +1,22 @@
+{
+  "agent": "Agent2",
+  "started": "2026-11-16T14:19:29.307140+00:00",
+  "stopped": "2026-11-16T14:19:29.307515+00:00",
+  "status": "PASS exact rational algebra and one valid original update",
+  "shape": [
+    2,
+    3
+  ],
+  "checker_sha256": "3e8e3dae511ec90a9bbc6c863b7ea17f6eb0759b06bedb298510cf2aa8d28192",
+  "proof_sha256": "0a347ce526ff316ef1b2da7f19c3ae470dcb8074fa95c508456f3483f4d59927",
+  "arithmetic": "Exact Fraction; no solver",
+  "actual_row_direction": "133/274",
+  "transposed_inertial_direction": "83/171",
+  "cross_difference": 1,
+  "cauchy_gaps": [
+    "1/12",
+    "1/6",
+    "1/3"
+  ],
+  "scope": "Distinguishes two recurrences only; no convergence or divergence assertion."
+}

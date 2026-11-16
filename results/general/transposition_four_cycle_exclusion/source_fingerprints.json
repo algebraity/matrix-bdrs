@@ -1,0 +1,14 @@
+{
+  "recorded_utc": "2026-11-16 02:17:40 UTC",
+  "algorithm": "SHA256",
+  "files": {
+    "proofs/general/transposition_four_cycle_exclusion/PROOF.md": "23bd195b083aa051585ecf1c8b6388c623a381c197f6e998b16c793b8eb750c2",
+    "proofs/general/transposition_four_cycle_exclusion/VERIFICATION.md": "1f85eb36c5070d30271fb962dd6bb189e612fdcf32e1a1287b63a8e4d46a6c69",
+    "lean/general/transposition_four_cycle_exclusion/OutputLogEquality.lean": "9a9537ac1f491c430f7fee68ae9a447859d4949679dcc1856f81b523ccf82ef5",
+    "lean/general/transposition_four_cycle_exclusion/SwapSymmetry.lean": "eaf0ff2318b5b01cffd536268bde58e28b2945fa175af51bec5c00236011628b",
+    "lean/general/transposition_four_cycle_exclusion/TranspositionFour.lean": "9587b24e4b9e387114474d9de974ff223670f69670a89c4cbd7b02e928fd8d95",
+    "lean/general/output_log_convexity/OutputLogConvexity.lean": "bda6eaef86c1a65cd9f78a795eda848be940c5bc0046ebb104ba598982640093",
+    "lean/general/no_period_two/NoPeriodTwo.lean": "60036ca1a5f73ba133ae2fafc8c7ee62b9eb2af58bd7b88f4a2300c6f5448426",
+    "code/general/transposition_four_cycle_exclusion/check_lean.sh": "2160b2f471691022b47817f2eb3894b05f4fd283ea7adadce6891451665e7df2"
+  }
+}

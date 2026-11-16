@@ -1,0 +1,49 @@
+{
+  "recorded_utc": "2026-11-16T14:20:17.099787+00:00",
+  "final_object_utc": "2026-11-16T14:17:59.239912+00:00",
+  "scope": "Generic all-positive finite-shape Cauchy comparison of exact row coefficient update H(a,b) with ordinary transposed INPUT-inertial S_(K^T)(a^2/b), componentwise weak bound, strict at every row for nonproportional a,b, equality for positive proportional representatives. Exact actual ORIGINAL one-step relative row-factor binding. Literal positive2x3 input/auxiliary fixture has normalized actual direction133/274 versus transposed83/171. No normalized projective ordering, convergence/divergence, energy, OUTPUT-extrapolation/differential bound or velocity-gap theorem is claimed by these tops.",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "new_sources": [
+    "lean/2xn/transposition_comparison/RowTransposeComparison.lean"
+  ],
+  "dependency_order": [
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+    "lean/2x2/implicit_energy/ScalarBridge.lean",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean",
+    "lean/2xn/transposition_comparison/RowTransposeComparison.lean"
+  ],
+  "local_import_closure": [
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+    "lean/2x2/implicit_energy/ScalarBridge.lean",
+    "lean/2xn/transposition_comparison/RowTransposeComparison.lean",
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean"
+  ],
+  "top_theorems": [
+    "BDRS.RowTransposeComparison.rowMap_le_transposed",
+    "BDRS.RowTransposeComparison.rowMap_lt_transposed",
+    "BDRS.RowTransposeComparison.rowMap_eq_transposed_of_proportional",
+    "BDRS.RowTransposeComparison.original_relative_row_factor",
+    "BDRS.RowTransposeComparison.Fixture.valid_original_directions_differ"
+  ],
+  "files": {
+    "code/2xn/transposition_comparison/check_lean.sh": "3f68d18a35af88fbb29d9782556a265461b759d066a1f226739ff26a31d480f2",
+    "code/general/lean/check.sh": "130172884add6046fbc2183a354c23bca6c0520d85d2d5b73d5e824f501446ff",
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean": "955493351a6f89eb2a462336a6e566fb86e0416a164a3117021b84a0c3e2d3df",
+    "lean/2x2/implicit_energy/ScalarBridge.lean": "df3c13c90e41e7b8ea1ac691a5fe4e6df20b8719cd31ae93518ff090d0ab410b",
+    "lean/2xn/transposition_comparison/RowTransposeComparison.lean": "93e794c5a08ed583c93851470496c6376fce8115a8257b89060726edba8e7034",
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean": "121ab3dbec004fd5d0a01ee8d644cfd2b8154b5f95d2eab15ba893b4beb5fa33"
+  }
+}

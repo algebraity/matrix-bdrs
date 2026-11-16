@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T12:22:54.715815+00:00",
+  "stopped_utc": "2026-11-16T12:22:54.729843+00:00",
+  "shooting_sha256": "9b5a94102bf6d2ec9a83f900dd0b875ba788ac3838211380079f218d942e29a8",
+  "proof_sha256": "148b1d849473439f244bb7da86cf4fff3fe5163a6f86275d917fa45ce2306231",
+  "records": [
+    {
+      "phase": 1,
+      "row": 0,
+      "column": 5,
+      "mass_exponent": 50,
+      "center_posterior_gt_three_quarters": true,
+      "scaled_mass_lt_one": true
+    },
+    {
+      "phase": 3,
+      "row": 2,
+      "column": 1,
+      "mass_exponent": 48,
+      "center_posterior_gt_three_quarters": true,
+      "scaled_mass_lt_one": true
+    },
+    {
+      "phase": 5,
+      "row": 4,
+      "column": 3,
+      "mass_exponent": 53,
+      "center_posterior_gt_three_quarters": true,
+      "scaled_mass_lt_one": true
+    }
+  ],
+  "arithmetic": "exact Fraction raw-gradient reconstruction and rational constants",
+  "scope": "finite premises/constants; full logarithmic proof independently read; concrete Lean binding separate"
+}

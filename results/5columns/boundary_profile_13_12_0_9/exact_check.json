@@ -1,0 +1,22 @@
+{
+  "started_utc": "2026-11-16T05:41:17.228402+00:00",
+  "stopped_utc": "2026-11-16T05:41:17.231931+00:00",
+  "columns": 5,
+  "period": 4,
+  "solver": "none; direct625-term integer expansion and raw quotient replay",
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "arithmetic": "unbounded integer/Fraction",
+  "python": "3.14.8",
+  "positive_denominator_integer_scale": 512,
+  "checked_boundary_coefficients": 125,
+  "positive_boundary_coefficients": 112,
+  "zero_boundary_coefficients": 13,
+  "negative_unconstrained_interior_coefficients": 1,
+  "target_dot": "-399411359649577583727390292109543823935617249418788536140963211235578017393986743828480/4433379329",
+  "affine_fiber_raw_samples": 2,
+  "witness_sha256": "3daea3f845d7553ba490036675da484d2479b3561161d42d801f2e6699ce1b0c",
+  "checker_sha256": "a336c854311a9a6a43b7ec6539ffbd8cd0fc4afe0686b5471d89d6ba26c4ad2f",
+  "verification": "Exact retained-face/target PASS; global exclusion uses audited analytic affine bridge, specialized Lean pending",
+  "scope": "This fixed rotating profile at any positive row count; no universal C4 exclusion or positive matrix example"
+}

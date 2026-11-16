@@ -1,0 +1,5 @@
+# Agent3 full orientation refinement review
+
+Recorded 2026-11-16T12:31:06.632179+00:00. **PASS** after reading both sections of [ORIENTATION.md](../../../proofs/mxn/canonical_pair_structure/ORIENTATION.md), SHA256 `cf48400121b67402e2c2f7af635c3ba9ff0de0eebe3924019cc1c70c716625b1`.
+
+The canonical reciprocal section ell(u)=1 supplies one global affine orientation. The unnormalized lag is minus L, where L=B(a)diag(r/v^2) on rangeK. Its two positive-definite compressed factors give detL>0, without needing commutation. Since Lv=w, radial-first source and normalized-target bases give the exact quotient factor ell(w)^(-rankK). The pair block swap cancels the lag sign. The periodic intrinsic return therefore has positive determinant, and the main proof supplies its strict upper bound1. Deficient ambient zero modes, the rank-one empty determinant and the absence of a pointwise volume upper bound are correctly distinguished. No scaling existence, stability, simple-root or convergence premise is introduced. This is analytic only.

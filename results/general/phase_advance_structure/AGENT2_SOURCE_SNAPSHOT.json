@@ -1,0 +1,12 @@
+{
+  "recorded_utc": "2026-11-16T11:21:17.019460+00:00",
+  "status": "PASS",
+  "scope": "Full Agent2 semantic/source and different-arithmetic finite audit; no new mechanism Lean promotion",
+  "files": {
+    "proofs/general/phase_advance_structure/PROOF.md": "5a40c7c29bf96905c0b747ddec68d38a0e872af6a39b42bd9e819b7088cc8add",
+    "proofs/7x6/phase_advance_structure/PROOF.md": "273f5a3e5748839ba81a384d38133737475358f3bfda3c31cedfd59dcd8e0dd6",
+    "proofs/12x5/phase_advance_structure/PROOF.md": "7b73c91fa003cb650359b67793a50b2978e6447162dd6b1e71670127f27058e7",
+    "code/general/phase_advance_structure/check.py": "b4a95a3a6784b6c46e5c43a7583c50bf7d8329bf2d74c9d7a7ba499ab96e8bf3",
+    "code/general/phase_advance_structure/independent_audit.py": "05fc3bb0343f421485fb7dad0340c92d6c08e15ba56fc90d98f83a9a8cb03955"
+  }
+}

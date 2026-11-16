@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T14:43:59.587183+00:00",
+  "stopped_utc": "2026-11-16T14:43:59.605411+00:00",
+  "arithmetic": "Python Fraction; exact integers and rational arithmetic",
+  "source_hashes": {
+    "proofs/2xn/stieltjes_periodic_search/FINITE_COMPLETENESS.md": "964b21ab66869321a07175464d4aa6c44255f18927a39c636793449a4b88be2a",
+    "proofs/2xn/stieltjes_periodic_search/PROOF.md": "ee921ee552366f2052f1c0203d248b400bf36f368266e415fd27ca207a4a8d86",
+    "code/2xn/stieltjes_periodic_search/search.py": "a1915d4ca64f65caae39904f708995709c463d76f67c0d84c55dce0052cebf88",
+    "proofs/2xn/column_compression/PROOF.md": "a9a93298bf50f11f61856f963b8169500197129e740ef580f0d3cb39a6817057",
+    "proofs/2xn/stieltjes_diagonal_structure/PROOF.md": "82313ec01213ed489012800d8a3de21346d54f072b13ccd5d39269134845e857"
+  },
+  "solver": null,
+  "compiler": null,
+  "search_workers": 0,
+  "exact_controls": {
+    "response_dimension": 7,
+    "initial_columns": 11,
+    "final_columns": 7,
+    "support_elimination_steps": 4,
+    "response_and_total_preserved": true,
+    "original_terms": 3,
+    "padded_terms": 6,
+    "rational_transition_padding_and_scaling_controls": 36
+  },
+  "control_scope": "The support test word is arbitrary and is NOT asserted to be a periodic orbit; these are finite algebra controls for the separately read universal proof.",
+  "analytic_scope": "N=p mathematical-family coverage for positive finite-column nonconstant scalar p-words, including repeated phases; combined specialized Lean binding pending; no solver result or global convergence.",
+  "verifier_sha256": "54c4b48adf1bd865bf031f462c41d8164a65cce1dce18044156ce99a7ef37fae"
+}

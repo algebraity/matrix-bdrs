@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T13:28:00.727643+00:00",
+  "stopped_utc": "2026-11-16T13:28:00.927975+00:00",
+  "z3_version": "5.4.1.0",
+  "records": [
+    {
+      "encoding": "cubic",
+      "constant_positive_fixture": "sat",
+      "rank_one_nonconstant_fixture": "unsat",
+      "solver_fixture_only": true
+    },
+    {
+      "encoding": "factored",
+      "constant_positive_fixture": "sat",
+      "rank_one_nonconstant_fixture": "unsat",
+      "solver_fixture_only": true
+    },
+    {
+      "encoding": "cleared",
+      "constant_positive_fixture": "sat",
+      "rank_one_nonconstant_fixture": "unsat",
+      "solver_fixture_only": true
+    },
+    {
+      "L": "100",
+      "T": "1",
+      "all_failure_cuts_hold": true,
+      "clauses_checked": 82,
+      "finite_substitution_only": true
+    },
+    {
+      "L": "5",
+      "T": "60",
+      "all_failure_cuts_hold": false,
+      "clauses_checked": 82,
+      "finite_substitution_only": true
+    }
+  ],
+  "source_hashes": {
+    "/hdd/math/matrix-bdrs/code/3x3/periodic_smt_campaign/query.py": "6d4128e2d2e1406d1ad82fb1a74180983a9b01509fffb7e42cf2df11bfa34019",
+    "/hdd/math/matrix-bdrs/code/3x3/periodic_smt_campaign/worker.py": "78b0f17a9f5dccae35d6d551d37b9e82ffbd5fcd263877329d0e53896fa709f0",
+    "/hdd/math/matrix-bdrs/code/3x3/periodic_smt_campaign/launch.py": "c174cae7dcac6b8f62e03fc84e2387d77135b4786dea5dc996182d144c0acc78"
+  },
+  "scope": "Finite implementation fixtures and exact rational substitutions only; not a general periodic exclusion or checked solver proof"
+}

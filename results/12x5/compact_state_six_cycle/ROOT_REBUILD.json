@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T09:16:10.436931+00:00",
+  "stopped_utc": "2026-11-16T09:18:43.670098+00:00",
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-compact-five-isolated/.work/lean",
+  "all_frozen_hashes_match": true,
+  "files_checked": 38,
+  "manifest_sha256": "d0a30016b257e6b33629774afbe95e4a8bf16dde804364d13ed85f15e5b33ed6",
+  "entrypoint": "code/12x5/compact_state_six_cycle/check_lean.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/compact-five-independent-lean.log",
+  "scope": "Unconditional BDRS.CompactFive.twelve_by_five_counterexample: positive actual12x5 input/start, fixed positive rational probability row marginals, uniformc5, six distinct actual matrix phases, least tail period6 and nonconvergence. All24-variable exact root/derivative/posterior/dyadic premises discharged. Separate analytic rank/row-distinction, root identity, stability and nonlinear openness are not asserted as explicit conclusions of this top."
+}

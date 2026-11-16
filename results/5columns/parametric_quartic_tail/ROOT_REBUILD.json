@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T07:21:35.117433+00:00",
+  "stopped_utc": "2026-11-16T07:25:34.593511+00:00",
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-c4-tail-isolated/.work/lean",
+  "all_frozen_hashes_match": true,
+  "files_checked": 30,
+  "manifest_sha256": "c60fac57696b17cd36713903a4c54d20ae3dfe61387ed71057409aeb1de8da80",
+  "entrypoint": "code/5columns/parametric_quartic_tail/check_lean.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/root-c4-tail-independent-lean.log",
+  "scope": "Full real t>=4096 actual arbitrary-positive-kernel C4 profile exclusions; canonical marginals and invariant strip a in[1/6,1/4), including uniform5; compact degree2 vector, not old high-degree packet"
+}

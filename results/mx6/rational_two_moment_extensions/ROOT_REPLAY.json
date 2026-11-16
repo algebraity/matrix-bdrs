@@ -1,0 +1,131 @@
+{
+  "recorded_utc": "2026-11-16T04:52:46.373063+00:00",
+  "agent": "root; independent replay",
+  "command": "python code/mx6/rational_two_moment_extensions/check.py --rows 30 42 44 48",
+  "exit_code": 0,
+  "checks": [
+    {
+      "started_utc": "2026-11-16T04:50:59.934252+00:00",
+      "stopped_utc": "2026-11-16T04:51:00.409136+00:00",
+      "matrix_size": [
+        30,
+        6
+      ],
+      "period": 6,
+      "solver": "none; explicit rational algebra",
+      "solver_variables": 0,
+      "solver_assertions": 0,
+      "arithmetic": "unbounded exact rational/integer",
+      "interval_precision": "not used",
+      "python": "3.14.8",
+      "all_six_gradient_phases": "PASS",
+      "original_steps_checked_per_input": 8,
+      "input_types_checked": [
+        "rational",
+        "integer"
+      ],
+      "same_original_start_and_identical_updated_matrices": "PASS",
+      "six_distinct_matrix_phases": "PASS",
+      "distinct_row_pairs_checked": 435,
+      "crossratio_upper_envelopes_and_attainment": "PASS",
+      "largest_crossratio_exponent": 64,
+      "source_sha256": "9e4024812b74a5dfd2102105b3a8f5880f41030a3b7b4f501bc9461b34f87211",
+      "checker_sha256": "7982c20166eabd55afee37bffce962bcef5e84edded5c10e101b5957f4bc650c",
+      "verification": "exact arithmetic PASS; full new family Lean binding pending"
+    },
+    {
+      "started_utc": "2026-11-16T04:51:00.411380+00:00",
+      "stopped_utc": "2026-11-16T04:51:03.959983+00:00",
+      "matrix_size": [
+        42,
+        6
+      ],
+      "period": 6,
+      "solver": "none; explicit rational algebra",
+      "solver_variables": 0,
+      "solver_assertions": 0,
+      "arithmetic": "unbounded exact rational/integer",
+      "interval_precision": "not used",
+      "python": "3.14.8",
+      "all_six_gradient_phases": "PASS",
+      "original_steps_checked_per_input": 8,
+      "input_types_checked": [
+        "rational",
+        "integer"
+      ],
+      "same_original_start_and_identical_updated_matrices": "PASS",
+      "six_distinct_matrix_phases": "PASS",
+      "distinct_row_pairs_checked": 861,
+      "crossratio_upper_envelopes_and_attainment": "PASS",
+      "largest_crossratio_exponent": 64,
+      "source_sha256": "9e4024812b74a5dfd2102105b3a8f5880f41030a3b7b4f501bc9461b34f87211",
+      "checker_sha256": "7982c20166eabd55afee37bffce962bcef5e84edded5c10e101b5957f4bc650c",
+      "verification": "exact arithmetic PASS; full new family Lean binding pending"
+    },
+    {
+      "started_utc": "2026-11-16T04:51:03.973757+00:00",
+      "stopped_utc": "2026-11-16T04:51:08.476732+00:00",
+      "matrix_size": [
+        44,
+        6
+      ],
+      "period": 6,
+      "solver": "none; explicit rational algebra",
+      "solver_variables": 0,
+      "solver_assertions": 0,
+      "arithmetic": "unbounded exact rational/integer",
+      "interval_precision": "not used",
+      "python": "3.14.8",
+      "all_six_gradient_phases": "PASS",
+      "original_steps_checked_per_input": 8,
+      "input_types_checked": [
+        "rational",
+        "integer"
+      ],
+      "same_original_start_and_identical_updated_matrices": "PASS",
+      "six_distinct_matrix_phases": "PASS",
+      "distinct_row_pairs_checked": 946,
+      "crossratio_upper_envelopes_and_attainment": "PASS",
+      "largest_crossratio_exponent": 64,
+      "source_sha256": "9e4024812b74a5dfd2102105b3a8f5880f41030a3b7b4f501bc9461b34f87211",
+      "checker_sha256": "7982c20166eabd55afee37bffce962bcef5e84edded5c10e101b5957f4bc650c",
+      "verification": "exact arithmetic PASS; full new family Lean binding pending"
+    },
+    {
+      "started_utc": "2026-11-16T04:51:08.489328+00:00",
+      "stopped_utc": "2026-11-16T04:51:15.453640+00:00",
+      "matrix_size": [
+        48,
+        6
+      ],
+      "period": 6,
+      "solver": "none; explicit rational algebra",
+      "solver_variables": 0,
+      "solver_assertions": 0,
+      "arithmetic": "unbounded exact rational/integer",
+      "interval_precision": "not used",
+      "python": "3.14.8",
+      "all_six_gradient_phases": "PASS",
+      "original_steps_checked_per_input": 8,
+      "input_types_checked": [
+        "rational",
+        "integer"
+      ],
+      "same_original_start_and_identical_updated_matrices": "PASS",
+      "six_distinct_matrix_phases": "PASS",
+      "distinct_row_pairs_checked": 1128,
+      "crossratio_upper_envelopes_and_attainment": "PASS",
+      "largest_crossratio_exponent": 64,
+      "source_sha256": "9e4024812b74a5dfd2102105b3a8f5880f41030a3b7b4f501bc9461b34f87211",
+      "checker_sha256": "7982c20166eabd55afee37bffce962bcef5e84edded5c10e101b5957f4bc650c",
+      "verification": "exact arithmetic PASS; full new family Lean binding pending"
+    }
+  ],
+  "frozen_witnesses": {
+    "30": "fe76392ad1165da7289d2187f5baa4ba933043265255f93c4791b5d69131fa92",
+    "42": "bb20f88312e2d920f5a3666cc5e0512263ee208aa23ab48e60a5d3b4ec7f620a",
+    "44": "b6dd0972ee240db302ba69517fb8c7b2b1c2a2af049adfa06647ba0501d6532c",
+    "48": "411ae9274a5f0238205a9966451eb8095347e0b496806e3f0b486ef84ee722f9"
+  },
+  "scope": "Exact explicit integer and rational input/start checks; new family full Lean binding pending."
+}

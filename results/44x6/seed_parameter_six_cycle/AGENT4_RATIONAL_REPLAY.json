@@ -1,0 +1,16 @@
+{
+  "shape": [
+    44,
+    6
+  ],
+  "row_pairs_separated": 946,
+  "rational_center_checks": "PASS",
+  "contraction_less_one_half": true,
+  "center_displacement_less_radius_quarter": true,
+  "scope": "Exact rational finite premises; analytic Hessian/Banach theorem and full Lean binding separate",
+  "started_utc": "2026-11-16T03:29:59.885700+00:00",
+  "stopped_utc": "2026-11-16T03:29:59.936055+00:00",
+  "arithmetic": "Unbounded exact Python Fraction; no interval or floating-point premise",
+  "certificate_sha256": "4a7211f04b704ad41be7ad77e6bba9131563cfe64035f8d118377041d8c089c9",
+  "checker_sha256": "5c190808c2c0e40e10fb9dc1b74554f49117e9e3f14a718c8468c5a571b6f5af"
+}

@@ -1,0 +1,24 @@
+{
+  "recorded_utc": "2026-11-16 11:30:47 UTC",
+  "status": "All optional structure and row-lift concrete leaves compiled with standard axioms; independent dependency replays pending",
+  "extensions": {
+    "STRUCTURE": {
+      "manifest_sha256": "c5a989cea4406e583ec1a767e63648697856c0551d484b0551ad16cd40c351da",
+      "files": 41,
+      "modules": 33,
+      "final_object_utc": "2026-11-16 11:28:32.893286 UTC"
+    },
+    "LIFTS": {
+      "manifest_sha256": "30dd48a8aaa5870266105912d5034c4a8aeb09c930fe4b7f94edb97b06998560",
+      "files": 58,
+      "modules": 50,
+      "final_object_utc": "2026-11-16 11:28:28.686266 UTC"
+    },
+    "AMBIENT": {
+      "manifest_sha256": "54d7025655f24ee32d1264af033c902b4d9e8ef0b0cc549a9c1179f40397f75b",
+      "files": 63,
+      "modules": 53,
+      "final_object_utc": "2026-11-16 11:30:36.522882 UTC"
+    }
+  }
+}

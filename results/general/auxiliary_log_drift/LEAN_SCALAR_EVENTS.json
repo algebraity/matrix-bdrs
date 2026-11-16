@@ -1,0 +1,31 @@
+{
+  "recorded_utc": "2026-11-16 11:56:26 UTC",
+  "final_object_utc": "2026-11-16 11:55:24.635397 UTC",
+  "manifest_sha256": "3ade606f015f270ccd85d5e01eba15346d1d6c9b31dc7184c0209568d5963fcf",
+  "status": "PASS: full clean17-module replay, exact hashes and standard axioms",
+  "modules": 17,
+  "files": 20,
+  "scope": "Frozen elementary KL/product core plus exact literal-original auxiliary phase-gauge prefix, periodic p-step multiplier, conditional strict same-phase growth and exact geometric powers; nonlinear local/compact drift and point numerical multiplier bounds excluded",
+  "solver": null,
+  "variables": 0,
+  "assertions": 0,
+  "precision": "Exact symbolic Lean finite algebra; no intervals",
+  "log": ".work/agent3-auxiliary-scalars-independent-lean.log",
+  "agent3_rebuild": {
+    "status": "PASS",
+    "recorded_utc": "2026-11-16 11:58:29 UTC",
+    "final_top_object_utc": "2026-11-16 11:57:32.758732 UTC",
+    "exit_code": 0,
+    "method": "Complete17-module canonical driver in initially empty isolated cache",
+    "manifest_sha256": "3ade606f015f270ccd85d5e01eba15346d1d6c9b31dc7184c0209568d5963fcf",
+    "files_checked": 20,
+    "modules": 17,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "cache": "/hdd/math/matrix-bdrs/.work/agent3-auxiliary-scalars-isolated/.work/lean",
+    "unique_log": ".work/agent3-auxiliary-scalars-independent-lean.log"
+  }
+}

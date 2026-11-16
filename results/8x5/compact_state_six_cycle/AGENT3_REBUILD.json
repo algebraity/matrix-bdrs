@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T12:46:24.907462+00:00",
+  "stopped_utc": "2026-11-16T12:48:49.008632+00:00",
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/agent3-compact-eight-five-cold-isolated/.work/lean",
+  "all_frozen_hashes_match": true,
+  "files_checked": 38,
+  "manifest_sha256": "8da85ff0af225ce09d0b896b1e8c95b71f943a782e5d0026d63bd4485357f043",
+  "entrypoint": "code/8x5/compact_state_six_cycle/check_lean.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/agent3-compact-eight-five-independent-lean.log",
+  "scope": "Unconditional positive original8x5 probability/uniformc5/six distinct actual matrix phases/least6/nonconvergence; root/rank/row/stability extension scopes separate"
+}

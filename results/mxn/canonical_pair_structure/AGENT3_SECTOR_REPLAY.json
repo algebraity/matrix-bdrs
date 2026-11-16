@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T12:30:37.870741+00:00",
+  "stopped_utc": "2026-11-16T12:30:37.871628+00:00",
+  "source_sha256": "7f3c8107ec07fc58d71f49158da278e3ba61f383f489d0acc2a7a15422678cea",
+  "proof_sha256": "48f9449152c3ca55ca41af4a42527af4b424c8a4936abc6d20f3fa98b634df71",
+  "arithmetic": "exact Fraction / first-order dual arithmetic",
+  "scope": "finite scalar-sector obstruction only; no orbit search",
+  "mu": "112009089789/152288428409",
+  "nu": "11311786890/152288428409",
+  "sector_gap": "60417964279/152288428409",
+  "canonical_previous": [
+    "1/100",
+    "1"
+  ],
+  "current_stochastic": [
+    [
+      "172120207/229629257",
+      "57509050/229629257"
+    ],
+    [
+      "11501810/818592577",
+      "807090767/818592577"
+    ]
+  ],
+  "lag_stochastic": [
+    [
+      "170057/2273557",
+      "2103500/2273557"
+    ],
+    [
+      "4207/8104877",
+      "8100670/8104877"
+    ]
+  ],
+  "gram_determinant": "221778/1234321"
+}

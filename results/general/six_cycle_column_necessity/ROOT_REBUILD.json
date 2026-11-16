@@ -1,0 +1,16 @@
+{
+  "observed_exit_zero_utc": "2026-11-16T05:28:34.913316+00:00",
+  "command": "bash code/general/six_cycle_column_necessity/check_lean.sh",
+  "isolated_fresh_olean_cache": ".work/root-column-necessity-isolated/.work/lean",
+  "exit_code": 0,
+  "manifest_sha256": "75829415bcda3c61034274c8d9455a0061d19f155b1dc8ad4e5488015df7d1f3",
+  "frozen_file_hashes_checked": 12,
+  "top_object_completed_utc": "2026-11-16T05:27:24.204279+00:00",
+  "log_sha256": "bd41818310c173032af2973f28f278086d91904d75debd0bda1a80174549a587",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Actual six-phase permutation profiles under P^6=identity require a literal six-point column orbit when nonconstant; arbitrary positive phase gauges, only literal two-cycle column masses equal, no kernel covariance/row restriction. Includes complete five-column(012)(34) exclusion with only c3=c4."
+}

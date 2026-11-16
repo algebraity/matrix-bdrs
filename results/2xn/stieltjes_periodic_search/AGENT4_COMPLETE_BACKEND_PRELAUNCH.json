@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T14:46:57.859171+00:00",
+  "stopped_utc": "2026-11-16T14:46:58.113689+00:00",
+  "source_hashes": {
+    "/hdd/math/matrix-bdrs/.work/backend-queries-20261116-1416/p6n6.smt2": "57287a8240147e2103864c7b818b3dc3ce1a8cb178cb616ef8105c7f7241924e",
+    "/hdd/math/matrix-bdrs/code/general/solver_backend_compare.py": "1bfe174113fa389f4822197ed22f1a667110f0d450a87d59f4e795c229077d0d",
+    "/hdd/math/matrix-bdrs/code/general/solver_backend_compare_cnf.py": "8988b584c388b97e2ab5efc7c53042341458054a27328be43d0b2ce344d6b881"
+  },
+  "builder_sha256": "a1915d4ca64f65caae39904f708995709c463d76f67c0d84c55dce0052cebf88",
+  "period": 6,
+  "terms": 6,
+  "variables": 85,
+  "assertions": 168,
+  "seed": 21116,
+  "assertion_serializations_identical": true,
+  "exact_original_sexpr_byte_match": true,
+  "exact_AST_forwarding": [
+    "smt_no_elimination",
+    "native_nlsat_cnf"
+  ],
+  "constant_fixture": {
+    "true_clauses": 167,
+    "only_false_clause": 167
+  },
+  "solver_checks_run": 0,
+  "scope": "Existing complete mathematical p6/N6 family, immutable input and reviewed backend forwarding only; no checked solver conclusion/global convergence."
+}

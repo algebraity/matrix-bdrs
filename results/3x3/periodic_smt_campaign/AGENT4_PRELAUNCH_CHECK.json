@@ -1,0 +1,271 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T13:31:10.463252+00:00",
+  "stopped_utc": "2026-11-16T13:31:11.809248+00:00",
+  "source_hashes": {
+    "/hdd/math/matrix-bdrs/code/3x3/periodic_smt_campaign/worker.py": "78b0f17a9f5dccae35d6d551d37b9e82ffbd5fcd263877329d0e53896fa709f0",
+    "/hdd/math/matrix-bdrs/code/3x3/periodic_smt_campaign/query.py": "6d4128e2d2e1406d1ad82fb1a74180983a9b01509fffb7e42cf2df11bfa34019",
+    "/hdd/math/matrix-bdrs/code/3x3/periodic_smt_campaign/launch.py": "c174cae7dcac6b8f62e03fc84e2387d77135b4786dea5dc996182d144c0acc78"
+  },
+  "checker_sha256": "d782bdf00e163e6d76aa12e349ad1143504ce23a15328d91257d41aba0ab7a1a",
+  "z3_version": "5.4.1.0",
+  "configurations_built": [
+    {
+      "worker": 0,
+      "period": 4,
+      "family": "general",
+      "encoding": "cubic",
+      "variables": 63,
+      "assertions": 178,
+      "cut_assertions": 85
+    },
+    {
+      "worker": 1,
+      "period": 4,
+      "family": "general",
+      "encoding": "cleared",
+      "variables": 31,
+      "assertions": 144,
+      "cut_assertions": 85
+    },
+    {
+      "worker": 2,
+      "period": 4,
+      "family": "general",
+      "encoding": "factored",
+      "variables": 45,
+      "assertions": 146,
+      "cut_assertions": 85
+    },
+    {
+      "worker": 3,
+      "period": 4,
+      "family": "column_dominant",
+      "encoding": "cubic",
+      "variables": 54,
+      "assertions": 120,
+      "cut_assertions": 24
+    },
+    {
+      "worker": 4,
+      "period": 5,
+      "family": "general",
+      "encoding": "cleared",
+      "variables": 33,
+      "assertions": 128,
+      "cut_assertions": 95
+    },
+    {
+      "worker": 5,
+      "period": 5,
+      "family": "general",
+      "encoding": "factored",
+      "variables": 58,
+      "assertions": 202,
+      "cut_assertions": 85
+    },
+    {
+      "worker": 6,
+      "period": 5,
+      "family": "general",
+      "encoding": "cubic",
+      "variables": 67,
+      "assertions": 190,
+      "cut_assertions": 85
+    },
+    {
+      "worker": 7,
+      "period": 5,
+      "family": "column_dominant",
+      "encoding": "cleared",
+      "variables": 24,
+      "assertions": 60,
+      "cut_assertions": 24
+    },
+    {
+      "worker": 8,
+      "period": 6,
+      "family": "general",
+      "encoding": "factored",
+      "variables": 65,
+      "assertions": 194,
+      "cut_assertions": 97
+    },
+    {
+      "worker": 9,
+      "period": 6,
+      "family": "general",
+      "encoding": "cubic",
+      "variables": 83,
+      "assertions": 215,
+      "cut_assertions": 82
+    },
+    {
+      "worker": 10,
+      "period": 6,
+      "family": "general",
+      "encoding": "cleared",
+      "variables": 35,
+      "assertions": 119,
+      "cut_assertions": 82
+    },
+    {
+      "worker": 11,
+      "period": 6,
+      "family": "general",
+      "encoding": "factored",
+      "variables": 65,
+      "assertions": 232,
+      "cut_assertions": 97
+    },
+    {
+      "worker": 12,
+      "period": 6,
+      "family": "general",
+      "encoding": "cubic",
+      "variables": 83,
+      "assertions": 253,
+      "cut_assertions": 82
+    },
+    {
+      "worker": 13,
+      "period": 6,
+      "family": "general",
+      "encoding": "cleared",
+      "variables": 29,
+      "assertions": 126,
+      "cut_assertions": 97
+    },
+    {
+      "worker": 14,
+      "period": 6,
+      "family": "column_dominant",
+      "encoding": "factored",
+      "variables": 50,
+      "assertions": 113,
+      "cut_assertions": 21
+    },
+    {
+      "worker": 15,
+      "period": 6,
+      "family": "column_dominant",
+      "encoding": "cubic",
+      "variables": 74,
+      "assertions": 172,
+      "cut_assertions": 36
+    },
+    {
+      "worker": 16,
+      "period": 6,
+      "family": "column_dominant",
+      "encoding": "cleared",
+      "variables": 23,
+      "assertions": 57,
+      "cut_assertions": 21
+    },
+    {
+      "worker": 17,
+      "period": 6,
+      "family": "general",
+      "encoding": "factored",
+      "variables": 62,
+      "assertions": 176,
+      "cut_assertions": 83
+    },
+    {
+      "worker": 18,
+      "period": 8,
+      "family": "general",
+      "encoding": "cubic",
+      "variables": 103,
+      "assertions": 283,
+      "cut_assertions": 110
+    },
+    {
+      "worker": 19,
+      "period": 12,
+      "family": "general",
+      "encoding": "cleared",
+      "variables": 47,
+      "assertions": 143,
+      "cut_assertions": 82
+    }
+  ],
+  "waiting_workers": 20,
+  "exact_fixed_ray_checks": [
+    {
+      "family": "general",
+      "encoding": "cubic",
+      "nonconstant_required": false,
+      "false_assertions": 0
+    },
+    {
+      "family": "general",
+      "encoding": "cubic",
+      "nonconstant_required": true,
+      "false_assertions": 1
+    },
+    {
+      "family": "general",
+      "encoding": "factored",
+      "nonconstant_required": false,
+      "false_assertions": 0
+    },
+    {
+      "family": "general",
+      "encoding": "factored",
+      "nonconstant_required": true,
+      "false_assertions": 1
+    },
+    {
+      "family": "general",
+      "encoding": "cleared",
+      "nonconstant_required": false,
+      "false_assertions": 0
+    },
+    {
+      "family": "general",
+      "encoding": "cleared",
+      "nonconstant_required": true,
+      "false_assertions": 1
+    },
+    {
+      "family": "column_dominant",
+      "encoding": "cubic",
+      "nonconstant_required": false,
+      "false_assertions": 0
+    },
+    {
+      "family": "column_dominant",
+      "encoding": "cubic",
+      "nonconstant_required": true,
+      "false_assertions": 1
+    },
+    {
+      "family": "column_dominant",
+      "encoding": "factored",
+      "nonconstant_required": false,
+      "false_assertions": 0
+    },
+    {
+      "family": "column_dominant",
+      "encoding": "factored",
+      "nonconstant_required": true,
+      "false_assertions": 1
+    },
+    {
+      "family": "column_dominant",
+      "encoding": "cleared",
+      "nonconstant_required": false,
+      "false_assertions": 0
+    },
+    {
+      "family": "column_dominant",
+      "encoding": "cleared",
+      "nonconstant_required": true,
+      "false_assertions": 1
+    }
+  ],
+  "solver_checks_run": 0,
+  "scope": "Complete three-source semantic audit accompanies these finite checks. All20 frozen configs built; twelve exact fixed-ray substitutions checked. No solver search, checked UNSAT proof or new formal query-client claim."
+}

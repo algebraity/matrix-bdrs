@@ -1,0 +1,11 @@
+{
+  "recorded_utc": "2026-11-16T14:55:44.501644+00:00",
+  "status": "PASS",
+  "manifest_sha256": "40edd50eb8bebfab7459194dc3fec47e856b23e1b025b3d4e6948d391bdd4e18",
+  "frozen_files_checked": 19,
+  "before_use_route_hash_matches": true,
+  "docs_checked": 4,
+  "local_links_checked": 18,
+  "own_empty_cache_replay": "2026-11-16T14:53:57.763892+00:00",
+  "only_one_step_comparison_scope": true
+}

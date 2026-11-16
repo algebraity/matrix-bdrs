@@ -1,0 +1,12 @@
+{
+  "recorded_utc": "2026-11-16 02:54:04 UTC",
+  "algorithm": "SHA256",
+  "files": {
+    "proofs/2xn/six_cycle_ordering/PROOF.md": "2c6f918910057020edc7157bd12c1fee838e7da79125aa620632d00ab46dd0b4",
+    "proofs/2xn/six_cycle_ordering/VERIFICATION.md": "992be79d3d79d254e1c4c014a4d1dfb003d9b0e71d46d8e41f21468befb9f4c4",
+    "lean/2xn/six_cycle_ordering/SixResponseComparison.lean": "23190edef68008d2daffda07db2f28a76c083c3d38ec26118d440dda72b1813b",
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean": "b40d6dd469ee6258e08fdb4827d63a14be9f72242f601a2c03eadf2fe3042e0c",
+    "lean/2xn/row_ratio_reduction/TwoRowCycles.lean": "5fef688579654f6ce669afc4cea67c7ddb046116b9ca8f14e8a367f1b536e716",
+    "code/2xn/six_cycle_ordering/check_lean.sh": "0bf4708c22064944c4cfc689b4640642eda40b8b73cef32ddcf19aa6816af747"
+  }
+}

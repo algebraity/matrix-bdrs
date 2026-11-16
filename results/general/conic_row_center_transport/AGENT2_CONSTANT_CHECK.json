@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T10:24:56.351010+00:00",
+  "stopped_utc": "2026-11-16T10:24:56.351155+00:00",
+  "cases": [
+    {
+      "N_C": 128,
+      "controls": 24,
+      "delta_new": "122070312500001/100000000000000000000000000000000000000",
+      "center_entry_error": "20480000000003/204800000000000000000000",
+      "center_entry_bound": "1/5000000000",
+      "eta_new": "1/800000000000000000000",
+      "contraction_upper": "78828137/48828125000000",
+      "strict_self_map": true
+    },
+    {
+      "N_C": 256,
+      "controls": 30,
+      "delta_new": "61035156250001/100000000000000000000000000000000000000",
+      "center_entry_error": "40960000000003/409600000000000000000000",
+      "center_entry_bound": "1/5000000000",
+      "eta_new": "1/800000000000000000000",
+      "contraction_upper": "24765631/9765625000000",
+      "strict_self_map": true
+    }
+  ],
+  "arithmetic": "Exact Fraction comparisons; analytic finite-center lemma is a separate proof",
+  "scope": "Source5/8/9 coarse finite-Newton specialization only; no full-family Lean assertion"
+}

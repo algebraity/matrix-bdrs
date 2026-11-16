@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T08:31:42.348920+00:00",
+  "stopped_utc": "2026-11-16T08:31:44.586626+00:00",
+  "dps": 150,
+  "mpmath_version": "1.4.1",
+  "entries_checked": 1650,
+  "worst_absolute_derivative_error": "2.99732596816667370056030185751872981775970542163687005371815983949749926740431843948011087433189317824878621137676197568624787783718360091300538519008e-141",
+  "cases": [
+    {
+      "retained": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "parameter": "0.0",
+      "variables": 45
+    },
+    {
+      "retained": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "parameter": "1.0",
+      "variables": 45
+    },
+    {
+      "retained": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "parameter": "0.333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333",
+      "variables": 75
+    }
+  ],
+  "model_sha256": "5ccd48cdcff5e843ddda89bc054c53ead170e0feef21250a1c0316f9d0658cc8",
+  "driver_sha256": "f01b3b8d8f470b86fb8dab81eea0bb5163c9e5ae5d35d881859c0f82d9d5a029",
+  "source_sha256": "17e2828891ef312c52a25a758494bd435cbf22edd911def1488dc26932c9e35f",
+  "scope": "Independent raw quotient/log differentiation with live retained kernels, fixed auxiliary probabilities, conditional retained masses, six/eleven row targets; no common raw mass scale. Numerical model audit only."
+}

@@ -1,0 +1,11 @@
+{
+  "recorded_utc": "2026-11-16T05:53:22.626983+00:00",
+  "scope": "Partial semantic audit of current five sources; final all-size integer/distinctness/contrast wrapper not yet complete or claimed",
+  "files": {
+    "lean/mx6/rational_two_moment_extensions/TwoOrbitMoments.lean": "cc82c08b52045b71a1232112cb3ad3bb956b4bc80d3351ddde886466ddfd16cb",
+    "lean/mx6/rational_two_moment_extensions/PositiveMomentMasses.lean": "16172976c39249e2ebcb30198b1dd6c0721645707ef817a1f26d16b76ed3e8fe",
+    "lean/mx6/rational_two_moment_extensions/SourceMoments24.lean": "59a6e600f4393ed3ae79fcaff4283f96abe264f5b616a8d5c9fcd384b8a0880b",
+    "lean/mx6/rational_two_moment_extensions/MomentFamilySix.lean": "73d449ad117a0c12adc94338a9ea715633292e1068164bd4e878a83f6a0fd3c8",
+    "lean/mx6/rational_two_moment_extensions/RationalInputScale.lean": "cc1221d3d97e9a3a35cfc205cbe8bb72175523787379ff16b86c9d787865b380"
+  }
+}

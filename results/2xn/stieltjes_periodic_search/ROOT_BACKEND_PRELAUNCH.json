@@ -1,0 +1,111 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T14:19:26.812772+00:00",
+  "stopped_utc": "2026-11-16T14:19:27.089632+00:00",
+  "source_hashes": {
+    "/hdd/math/matrix-bdrs/code/general/solver_backend_compare.py": "1bfe174113fa389f4822197ed22f1a667110f0d450a87d59f4e795c229077d0d",
+    "/hdd/math/matrix-bdrs/.work/backend-queries-20261116-1416/p6n3.smt2": "f120101e28f1320988eb3467fccbec5130f201de58cc4d83ae407a8c58a869fb",
+    "/hdd/math/matrix-bdrs/.work/backend-queries-20261116-1416/p7n3.smt2": "2e709aca1aebbdddd09cea6b271a0240e6c6ea1096ff04513531e778144afa2d"
+  },
+  "builder_source": "code/2xn/stieltjes_periodic_search/search.py",
+  "builder_sha256": "a1915d4ca64f65caae39904f708995709c463d76f67c0d84c55dce0052cebf88",
+  "inputs": [
+    {
+      "query": ".work/backend-queries-20261116-1416/p6n3.smt2",
+      "period": 6,
+      "terms": 3,
+      "variables": 58,
+      "assertions": 117,
+      "query_sha256": "f120101e28f1320988eb3467fccbec5130f201de58cc4d83ae407a8c58a869fb",
+      "assertion_digest": "1f1c5c40430ee98bc61b93a42b86d49042955d39666a171b2fc647ef274e7386",
+      "roundtrip_exact_assertion_serializations_match": true
+    },
+    {
+      "query": ".work/backend-queries-20261116-1416/p7n3.smt2",
+      "period": 7,
+      "terms": 3,
+      "variables": 66,
+      "assertions": 134,
+      "query_sha256": "2e709aca1aebbdddd09cea6b271a0240e6c6ea1096ff04513531e778144afa2d",
+      "assertion_digest": "734d7717a101f33fdbfbea10745435cd35e18184157ae0acc39fc8c0fb232de9",
+      "roundtrip_exact_assertion_serializations_match": true
+    }
+  ],
+  "fixtures": [
+    {
+      "period": 6,
+      "backend": "default_smt",
+      "nonconstant_clause": false,
+      "answer": "sat"
+    },
+    {
+      "period": 6,
+      "backend": "default_smt",
+      "nonconstant_clause": true,
+      "answer": "unsat"
+    },
+    {
+      "period": 6,
+      "backend": "smt_no_elimination",
+      "nonconstant_clause": false,
+      "answer": "sat"
+    },
+    {
+      "period": 6,
+      "backend": "smt_no_elimination",
+      "nonconstant_clause": true,
+      "answer": "unsat"
+    },
+    {
+      "period": 6,
+      "backend": "native_nlsat",
+      "nonconstant_clause": false,
+      "answer": "sat"
+    },
+    {
+      "period": 6,
+      "backend": "native_nlsat",
+      "nonconstant_clause": true,
+      "answer": "unsat"
+    },
+    {
+      "period": 7,
+      "backend": "default_smt",
+      "nonconstant_clause": false,
+      "answer": "sat"
+    },
+    {
+      "period": 7,
+      "backend": "default_smt",
+      "nonconstant_clause": true,
+      "answer": "unsat"
+    },
+    {
+      "period": 7,
+      "backend": "smt_no_elimination",
+      "nonconstant_clause": false,
+      "answer": "sat"
+    },
+    {
+      "period": 7,
+      "backend": "smt_no_elimination",
+      "nonconstant_clause": true,
+      "answer": "unsat"
+    },
+    {
+      "period": 7,
+      "backend": "native_nlsat",
+      "nonconstant_clause": false,
+      "answer": "sat"
+    },
+    {
+      "period": 7,
+      "backend": "native_nlsat",
+      "nonconstant_clause": true,
+      "answer": "unsat"
+    }
+  ],
+  "diagnostic": "AST identity and a generic simplifier are not associativity invariants. Every original and parsed assertion instead has EXACTLY the same SMT-LIB serialization; within each backend the forwarded parsed ASTs are checked identical. No formula changed.",
+  "scope": "Identical input assertion forwarding and exact finite fixtures only; no result about nonconstant family.",
+  "final_checked_utc": "2026-11-16T14:20:00.229949+00:00"
+}

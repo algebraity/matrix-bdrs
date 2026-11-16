@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T07:21:35.117493+00:00",
+  "stopped_utc": "2026-11-16T07:22:57.528439+00:00",
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-square128-isolated/.work/lean",
+  "all_frozen_hashes_match": true,
+  "files_checked": 20,
+  "manifest_sha256": "bc3c2114fcc7c07612bf9dda8ba1aabc377af6a3263f241aacd4d41e7cc80cfd",
+  "entrypoint": "code/5columns/square_profile_8_7_0_4/check_lean.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/root-square128-independent-lean.log",
+  "scope": "Complete literal integer19b35 numerator identity and actual q=(256,128,1,16,1) exclusion; closed marginal threshold12288/181825<=a<1/4, including uniform5; old rational6586 packet separate"
+}

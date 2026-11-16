@@ -1,0 +1,33 @@
+{
+  "status": "PASS: exact primitive-component obstruction example",
+  "started_utc": "2026-11-16T07:33:37.400571+00:00",
+  "stopped_utc": "2026-11-16T07:33:37.401124+00:00",
+  "columns": 6,
+  "period": 6,
+  "arithmetic": "Unbounded exact Fraction and rational elimination",
+  "h": [
+    "7",
+    "2",
+    "4",
+    "5",
+    "4",
+    "2"
+  ],
+  "q": [
+    "1/7",
+    "1/2",
+    "1/4",
+    "1/5",
+    "1/4",
+    "1/2"
+  ],
+  "reciprocal_circulant_rank": 4,
+  "equal_opposite_parity_contrasts": "2",
+  "primitive_linear_components": [
+    "0",
+    "0"
+  ],
+  "strict_antimonotone_pairing_contradiction": "47661/4900",
+  "checker_sha256": "d9ea35c4519e5dc1f7b1e9968b5dd986e6e4d549097dae14f3fb78f1773d735a",
+  "scope": "Analytic necessary-profile exclusion at uniform c; no actual periodic positive kernel or general period6 exclusion"
+}

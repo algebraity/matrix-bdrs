@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T12:32:53.473356+00:00",
+  "stopped_utc": "2026-11-16T12:32:53.480742+00:00",
+  "manifest_sha256": "23b26ca2300c085eea106e64186af46d952564bbeac3d8e5788d4a7a8db2b1d0",
+  "files_checked": 60,
+  "lean_modules": 48,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "all_frozen_hashes_match": true,
+  "new_sources_fully_read": [
+    "lean/general/auxiliary_log_drift/EntropyCoordinate.lean",
+    "lean/7x6/phase_advance_structure/PosteriorBounds7.lean",
+    "lean/7x6/phase_advance_structure/AuxiliaryGain7.lean",
+    "lean/7x6/phase_advance_structure/OriginalGain7.lean"
+  ],
+  "compiler_started_by_agent2": false,
+  "scope": "Full semantic/frozen-source review; original same-root growth including initial step, separate full compiler replay"
+}

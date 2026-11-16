@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T11:46:16.849005+00:00",
+  "stopped_utc": "2026-11-16T11:46:19.306339+00:00",
+  "exit_code": 0,
+  "method": "Import exact final theorem from Agent3 private completed cold-rebuild cache and print axioms, without redoing proof chain",
+  "private_cache": ".work/agent3-compact-ten-five-isolated",
+  "theorems": [
+    "BDRS.CompactTenFive.ten_by_five_counterexample"
+  ],
+  "unique_stdout_log": ".work/agent3-ten-five-cached-axioms.log",
+  "unique_stdout_sha256": "0aa31b1b1a2c9783e1f693cc97a5b9ab69e094146bd376a9e651f394285450d3",
+  "compiler_output": "'BDRS.CompactTenFive.ten_by_five_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

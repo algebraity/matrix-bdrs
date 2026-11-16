@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T13:49:02.286924+00:00",
+  "stopped_utc": "2026-11-16T13:49:16.781923+00:00",
+  "manifest_sha256": "c27216570cc822976c9e70849936295c218cd4d2a50bd2eae0bc0193bcb43522",
+  "all_frozen_hashes_match": true,
+  "files_checked": 27,
+  "base_independent_rebuild": "results/3x3/hybrid_column_dominant_family/ROOT_REBUILD.json",
+  "base_manifest_sha256": "cb21172323a83f1599ac955f25c746b3b71c8390b6a5110531031af0f88819fb",
+  "base_modules_reused": 21,
+  "new_modules_compiled": [
+    "lean/3x3/hybrid_column_dominant_family/ColumnDominantComparison.lean"
+  ],
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-three-family-comparison-isolated/.work/lean",
+  "canonical_whole_driver_run": false,
+  "compiler_wrapper": "code/general/lean/check.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/root-three-family-comparison.log",
+  "scope": "Independent one-module comparison leaf over unchanged21-module independently rebuilt real column-dominant family. Every real L>=4 at threshold and uniform rows passes hybrid while both exact older combined overlap and sharp squared tests fail. Base all-row convergence theorem unchanged.",
+  "method": "Unchanged cryptographically checked base sources and byte-identical freshly rebuilt root oleans copied; every additional extension module independently compiled in dependency order.",
+  "top_axioms": {
+    "BDRS.HybridOverlap.ColumnDominantComparison.boundary_strict_improvement": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.HybridOverlap.ColumnDominantComparison.older_combined_test_fails": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.HybridOverlap.ColumnDominantComparison.older_uniform_test_fails": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "all_22_module_objects_checked": true,
+  "post_checked_utc": "2026-11-16T13:52:01.332917+00:00"
+}

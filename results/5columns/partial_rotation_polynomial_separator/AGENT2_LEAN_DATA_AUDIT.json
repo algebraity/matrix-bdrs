@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T05:37:17.691645+00:00",
+  "stopped_utc": "2026-11-16T05:37:17.699204+00:00",
+  "method": "Independent integer polynomial convolution of four linear denominators, no generator imports",
+  "arithmetic": "unbounded integer/Fraction",
+  "results": [
+    {
+      "name": "Weak",
+      "degree": 5,
+      "nonzero_terms": 120,
+      "coefficients_match": "all",
+      "vector_matches_packet": true,
+      "target_matches_packet": true,
+      "source_sha256": "dcd4b529436104a59a321a40d13816399999e3121da0c374d765860cde3214b1"
+    },
+    {
+      "name": "Strict",
+      "degree": 6,
+      "nonzero_terms": 210,
+      "coefficients_match": "all",
+      "vector_matches_packet": true,
+      "target_matches_packet": true,
+      "source_sha256": "e8067853899ad70e05017f595641cbed5d456cbe7ccbeb7160a442cd57c217e6"
+    }
+  ],
+  "scope": "Literal data/semantic audit; kernel compilation of identities still pending at audit time"
+}

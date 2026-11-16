@@ -1,0 +1,18 @@
+{
+  "recorded_utc": "2026-11-16T01:28:54.935956+00:00",
+  "algorithm": "SHA256",
+  "files": {
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+    "code/general/lean/check.sh": "130172884add6046fbc2183a354c23bca6c0520d85d2d5b73d5e824f501446ff",
+    "code/general/marginal_overlap_convergence/check_lean.sh": "270778525dc0f1a12b141f424cc3b80aa8805dac2a4db9d2e1ef9898d4159722",
+    "lean/general/marginal_overlap_convergence/GlobalConvergence.lean": "fe116c45777b1d31f60932b340d7b57916fdaa5d7825bff72294cb873e1bbd76",
+    "lean/general/marginal_overlap_convergence/LogPath.lean": "213f53aa23d957572f3f86e0563bc1b67058a38c33d824284e0d903436cafb3f",
+    "lean/general/marginal_overlap_convergence/Oscillation.lean": "45be416513c57ef00931e0c0bd24d453775fd1b5b66f95fa9276f11506d70a93",
+    "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean": "09c9634b80c26624e773315fba1256b6feda376ecbcc98d27ab31b225f9d2170",
+    "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean": "913897ef7c56dd16d8aac7d5d42b2bb465871443eb6fc7d5232f57fadd3f7164",
+    "lean/3x3/dominant_row_family/DominantRowFamily.lean": "d8f432cf91a33e095d86f0dfa39c3073573aa2a3592648c992d5edf0e8245886",
+    "code/3x3/dominant_row_family/check_lean.sh": "9a316ae9afb3ea71b31eb18465b315f6e9482a6d898c0a0696c5b7c4493896db"
+  }
+}

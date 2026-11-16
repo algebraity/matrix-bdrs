@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T05:19:08.725571+00:00",
+  "stopped_utc": "2026-11-16T05:19:08.744073+00:00",
+  "q_exponents": [
+    14,
+    13,
+    0,
+    10,
+    0
+  ],
+  "permutation": [
+    3,
+    0,
+    1,
+    2,
+    4
+  ],
+  "c": [
+    "1/6",
+    "1/6",
+    "1/6",
+    "1/6",
+    "1/3"
+  ],
+  "multiplier_degree": 2,
+  "epsilon": "362397079441636618062184279509856855076136662739794735231959938111556975525582156552309446156968395800576/784955038247465509070963532336586878515520940399398913",
+  "beta": "35198599169/70363643906",
+  "integer_separator": [
+    "-3441318689113952448041340511249213235820995560508491529764470861492164313463301902088282390359931635789243",
+    "408130638613741205416287771237662012090288227884540531766338383460834069674165866224192448332491997126035796159790841856",
+    "-24910255198596262367144878162656160056768090629698870562491724453272986373284079443020011887009027851734361850332672",
+    "49818990408824455893006293017496635130785163279340537502024816230946667287616734553404984481956201556387368439322624",
+    "181112131261249559406155130639351353396613434427194044850564895584966471123473350935852531212676027645952"
+  ],
+  "target_dot": "-181112131261249559406155130639351353396613434427194044850564895584966471123473350935852531212676027645952",
+  "all_degree6_coefficients_positive": true,
+  "coefficient_count": 210,
+  "weak_elevated_zero_monomial": [
+    0,
+    0,
+    0,
+    0,
+    6
+  ],
+  "weak_witness_sha256": "60189d9905e2b12c5252d3b14c51a209137fda790a544e578ea5a6d8dba002b9",
+  "period": 4,
+  "columns": 5,
+  "positive_degree6_coefficients": 210,
+  "zero_degree6_coefficients": 0,
+  "strictification_formula": "integer_separator = strictification_scalar*(y_weak + epsilon*(e_fixed - beta*ones))",
+  "integer_polynomial_formula": "(sum s)^2 * sum_j y_j sum_i (1024 z_j)(P^i s)_j product_{h!=i} ell_h(s)",
+  "integer_denominator_formula": "ell_i(s)=sum_j (1024 z_j)(P^i s)_j",
+  "construction": "Exact arithmetic strictification of frozen degree-five weak separator; no new solver",
+  "verification": "Exact arithmetic coefficient/target check; semantic proof/Lean separate",
+  "epsilon_max": "724794158883273236124368559019713710152273325479589470463919876223113951051164313104618892313936791601152/784955038247465509070963532336586878515520940399398913",
+  "binding_monomials": [
+    [
+      1,
+      1,
+      1,
+      1,
+      2
+    ]
+  ],
+  "strictification_scalar": "784955038247465509070963532336586878515520940399398913",
+  "positive_coefficients": 210,
+  "negative_perturbation_coefficients": 205,
+  "epsilon_choice": "One half of the exact upper bound from every negative coefficient perturbation"
+}

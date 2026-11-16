@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T14:53:41.183000+00:00",
+  "manifest_sha256": "40edd50eb8bebfab7459194dc3fec47e856b23e1b025b3d4e6948d391bdd4e18",
+  "files_checked": 19,
+  "all_file_hashes": {
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean": true,
+    "lean/2x2/implicit_energy/ScalarBridge.lean": true,
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean": true,
+    "lean/general/dynamics/Cycle.lean": true,
+    "lean/general/dynamics/Dynamics.lean": true,
+    "lean/general/projective_reduction/ProjectiveReduction.lean": true,
+    "lean/2xn/transposition_comparison/RowTransposeComparison.lean": true,
+    "lean/mxn/differential_sinkhorn_comparison/BoundedMoments.lean": true,
+    "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean": true,
+    "lean/general/marginal_overlap_convergence/Oscillation.lean": true,
+    "lean/2xn/transposition_comparison/InputGapBounds.lean": true,
+    "lean/2xn/transposition_comparison/InputHilbertGap.lean": true,
+    "lean/2xn/transposition_comparison/InputLogCosh.lean": true,
+    "lean/2xn/row_ratio_reduction/RowRatio.lean": true,
+    "lean/2xn/transposition_comparison/InputScalarGap.lean": true,
+    "code/general/lean/check.sh": true,
+    "code/2xn/transposition_comparison/check_input_gap_lean.sh": true,
+    "results/2xn/transposition_comparison/LEAN_SOURCE_MANIFEST.json": true,
+    "results/mxn/differential_sinkhorn_comparison/LEAN_BOUNDED_SOURCE_MANIFEST.json": true
+  },
+  "new_sources_full_semantic_review": [
+    "lean/2xn/transposition_comparison/InputGapBounds.lean",
+    "lean/2xn/transposition_comparison/InputHilbertGap.lean",
+    "lean/2xn/transposition_comparison/InputLogCosh.lean",
+    "lean/2xn/transposition_comparison/InputScalarGap.lean"
+  ],
+  "own_compile": false,
+  "scope": "Actual finite-shape INPUT error, exact scalar F vsF(x\u00b2/y,x\u00b2/y), logcosh/quadratic bounds; no velocity decay or global convergence."
+}

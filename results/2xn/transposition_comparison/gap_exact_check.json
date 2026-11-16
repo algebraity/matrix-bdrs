@@ -1,0 +1,13 @@
+{
+  "agent": "Agent2",
+  "started": "2026-11-16T14:13:24.789144+00:00",
+  "stopped": "2026-11-16T14:13:24.813219+00:00",
+  "status": "PASS exact identity and multiplicative gap bounds",
+  "cases": 75,
+  "cells": 255,
+  "arithmetic": "Exact Fraction; no project/solver imports",
+  "solver": null,
+  "checker_sha256": "9462c1e4ced866f5076b4739574434c1121ea33f4c933c0ce4556cbcc08c523a",
+  "proof_sha256": "50628e79e05c57b316ce3aa62a6120d85055951a17b6ec5e622c4d2244a89b99",
+  "scope": "Universal quadratic log-velocity comparison uses complete proof; finite checks are calibration, no global convergence claim."
+}

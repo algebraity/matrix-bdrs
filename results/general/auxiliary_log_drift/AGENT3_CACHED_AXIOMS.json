@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T11:46:19.307137+00:00",
+  "stopped_utc": "2026-11-16T11:46:21.974074+00:00",
+  "exit_code": 0,
+  "method": "Import exact final theorem from Agent3 private completed cold-rebuild cache and print axioms, without redoing proof chain",
+  "private_cache": ".work/agent3-auxiliary-elementary-isolated",
+  "theorems": [
+    "BDRS.AuxiliaryLogDrift.original_orbit_log_gain",
+    "BDRS.AuxiliaryLogDrift.original_orbit_log_mean_monotone",
+    "BDRS.AuxiliaryLogDrift.original_orbit_log_mean_eq_iff",
+    "BDRS.AuxiliaryLogDrift.periodic_cycle_product_gt_one",
+    "BDRS.AuxiliaryLogDrift.periodic_orbit_data_product_gt_one"
+  ],
+  "unique_stdout_log": ".work/agent3-auxiliary-elementary-cached-axioms.log",
+  "unique_stdout_sha256": "d83bdf61afcb327f5cb00ac2eb84b6f3dcf3e0a3208cc7d441cdb1f5dbf87e76",
+  "compiler_output": "'BDRS.AuxiliaryLogDrift.original_orbit_log_gain' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BDRS.AuxiliaryLogDrift.original_orbit_log_mean_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BDRS.AuxiliaryLogDrift.original_orbit_log_mean_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BDRS.AuxiliaryLogDrift.periodic_cycle_product_gt_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BDRS.AuxiliaryLogDrift.periodic_orbit_data_product_gt_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

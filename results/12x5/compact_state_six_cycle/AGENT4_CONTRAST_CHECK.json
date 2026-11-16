@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-16T09:13:25.697197+00:00",
+  "shape": [
+    12,
+    5
+  ],
+  "oriented_nontrivial_contrasts_checked": 1320,
+  "maximum_cross_ratio": "1111111111101422532430892179457378664778843879751640226820853181725586310642536000000000000000000000000000000000000000000000/439619011938491748859983791935872033348772394325000890812085416650509596197223",
+  "strict_bound": "2^151",
+  "source_sha256": "00013dacbd69627f06f1ab8dabdd221cded2c49c228fd7141ca691a4513fc50e",
+  "arithmetic": "Exact Fraction comparisons",
+  "scope": "Fixed compact kernel contrast, invariant under positive row/column scaling and exact subdivisions; continuity extension is the separately audited theorem"
+}

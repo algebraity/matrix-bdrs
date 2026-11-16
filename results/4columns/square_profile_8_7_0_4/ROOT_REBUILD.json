@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T07:39:21.023337+00:00",
+  "stopped_utc": "2026-11-16T07:40:52.411548+00:00",
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-square128-4-isolated/.work/lean",
+  "all_frozen_hashes_match": true,
+  "files_checked": 24,
+  "manifest_sha256": "d23123c9e33af235c75859c803bb629eca696a2946ffba5d5d120f58b883f46c",
+  "entrypoint": "code/4columns/square_profile_8_7_0_4/check_lean.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/root-square128-4-independent-lean.log",
+  "scope": "Complete fresh positive m by4 q=(256,128,1,16) actual recurrence exclusion with uniform4, separate integer19b35 certificate"
+}

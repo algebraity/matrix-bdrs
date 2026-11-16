@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T12:44:40.038645+00:00",
+  "full_three_source_and_endpoint_semantic_review": true,
+  "hashes": {
+    "code/general/free_column_mass_model.py": "c139853d7e4f937f6c8311da7c0f3c99178ead4ef82a51bd80edd594db17fe19",
+    "code/general/merge_periodic_columns_free_marginals.py": "6f37d29792cd2a0bcbeb013ffce42d14582917517a78158ad42d1fbf54186cc8",
+    "code/general/periodic_column_mass_guidance/check_jacobian.py": "33bca9d64043e4b7f993baaba3ca624a9a50072b9d120d2403ee14231ace68b3",
+    "code/general/merge_periodic_cycle_columns.py": "c9d18f7fac1175d42616b8adfd6b8bac7bb9ddc9fad7a4791578b1d35e607c9a",
+    "code/general/merge_six_columns.py": "c315427fb9f7b9a590a15c52623bfe7ed716541409c0b77b8bd283b3d1b18833"
+  },
+  "root_raw_receipt": ".work/root-free-column-mass-jacobian.json",
+  "root_raw_receipt_sha256": "bffb93aee3acc1bc29f9346135fd1ce145c4f825396e6d3e1ed7b8d25fda0a92",
+  "root_raw_started_utc": "2026-11-16T12:39:19.066366+00:00",
+  "root_raw_stopped_utc": "2026-11-16T12:39:33.026452+00:00",
+  "root_raw_derivatives_checked": 1379,
+  "root_raw_dps": 150,
+  "unequal_endpoint_ratio_test": "7/3",
+  "production_driver_executed_by_agent4": false,
+  "scope": "Finite guidance source/endpoint gate; no smaller-column cycle, rank-box, actual-root identity, convergence or UNSAT claim"
+}

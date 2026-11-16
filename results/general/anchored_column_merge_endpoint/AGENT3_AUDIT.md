@@ -1,0 +1,11 @@
+# Agent3 full anchored-column-merge endpoint review
+
+Agent3, **2026-11-16 11:32:12 UTC**. Full read of all four sections of [PROOF.md](../../../proofs/general/anchored_column_merge_endpoint/PROOF.md), SHA256 `3c62f864c866ef3aca833eebfe1bc17a1ca8ab19eafe02f6acdcfea2f7a85200`, and [anchored_periodic_column_model.py](../../../code/general/anchored_periodic_column_model.py): **PASS**.
+
+The column-gradient ratio is a positive weighted mean of physical row ratios, so the logarithmic image gap is bounded by delta independently of input. At equal columns/equal marginals delta0 forces the omitted periodic coordinate to zero; merging to2K_h/2c_h gives exactly the reduced normalized map. The retained coordinate targets are complete reduced directions at that endpoint, with no incompatible old nonzero omitted-coordinate anchor.
+
+For bounded retained target and six-return LOG residuals, image bounds control initial omitted coordinates by delta+e and first-next bydelta. Adding one coordinate to a set containing anchor zero increases oscillation by at most its absolute value, giving A<=A0+2delta+5e,B<=B0+2delta+6e. The actual-forward return-sharpened recurrence then gives20A0+8B0+56delta+150e, and the fixed target box gainsdelta+e to57delta+151e. The previous initial vector is covered as well. These are exact residual premises, not an assumption about uncontrolled Newton trials.
+
+The implementation keeps precisely T, uses current-first state order, evaluates physicalK/r/c fixed during six steps, and appends retained-current, retained-previous and ACTUAL-first-next anchor equations with the stated derivatives. The live kernel controls and(m-1)-coordinate mass simplex give55variables/17equations at12x5. Re-correction releases anchors; a newly emitted candidate needs independent interval/original checks. Delta can grow with physical parameters, so no uniform physical parameter compactness, exclusion or endpoint existence is implied.
+
+Metadata: arbitrary positive m-by-n, n>=3; period6; exact analytic bound and source review, no new numerical or solver worker. Solver variables/assertions0 for this review (55/17 describes only the guidance model). Precision is exact real/log reasoning; specialized bound/model Lean closure remains pending. This review does not promote a production solver cut or any numerical endpoint.

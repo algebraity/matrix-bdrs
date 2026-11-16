@@ -1,0 +1,15 @@
+{
+  "status": "PASS: exact coefficient/orbit/SOS catalogue replay",
+  "started_utc": "2026-11-16T07:02:37.877999+00:00",
+  "stopped_utc": "2026-11-16T07:02:37.890336+00:00",
+  "arithmetic": "Unbounded integer polynomial operations; no solver or numerical evaluation",
+  "monomials": 70,
+  "basis_columns": 20,
+  "raw_square_columns": 150,
+  "primitive_square_columns": 39,
+  "optional_center_columns": 9,
+  "sos_identity_exact": true,
+  "catalogue_sha256": "7ee54a2e3272fd34455d6763c02fd4c2c16b454edfe44dd8c65803d4d0e05e88",
+  "checker_sha256": "fc0cc4d9eb60d2313dc91fae22c2c9444305ccd7b73e2312f98c8e9b1492dd4c",
+  "scope": "Finite analytic certificate catalogue only; no new direction exclusion"
+}

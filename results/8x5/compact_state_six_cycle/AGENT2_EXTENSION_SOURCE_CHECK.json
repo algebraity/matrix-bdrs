@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T12:47:18.167954+00:00",
+  "stopped_utc": "2026-11-16T12:47:18.188304+00:00",
+  "closures": [
+    {
+      "name": "STRUCTURE",
+      "manifest_sha256": "641d5d32c716a7adb199dd313cc41b0334f8b1d796d16db280f960b027cf37c6",
+      "files": 41,
+      "lean_modules": 33,
+      "all_frozen_hashes_match": true
+    },
+    {
+      "name": "LIFTS",
+      "manifest_sha256": "aea77ef1404f90378a2da1e9c17c235141c883ba2f72117086c64d5e3ecf17fb",
+      "files": 58,
+      "lean_modules": 50,
+      "all_frozen_hashes_match": true
+    },
+    {
+      "name": "AMBIENT_LIFTS",
+      "manifest_sha256": "9aba08375c4362137393942284adc53c6af45a283bce90873f285e9bcb5c0b66",
+      "files": 63,
+      "lean_modules": 53,
+      "all_frozen_hashes_match": true
+    }
+  ],
+  "scope": "All four optional sources read; complete frozen closures match; Agent2 starts no compiler"
+}

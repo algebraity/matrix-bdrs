@@ -1,0 +1,7 @@
+# Agent3 full positive-definite-failure corollary review
+
+Recorded 2026-11-16T12:55:00.300618+00:00. Both sections of [the proof](../../../proofs/mxn/canonical_pair_structure/POSITIVE_DEFINITE_FAILURE.md), SHA256 `59bd0106068a46c88a9f139f5cfb2ed0cbf46743ad1c1979dcbdfedd7d76146f`, fully read: **PASS** as an analytic consequence of the already fully reviewed simple-periodic-state persistence/distinct-direction family.
+
+For n>=m>=7 that family has actual rank m; the positive diagonal Gram weights and injectivity of M^T prove positive definiteness for every positive row state. The square7x7 example is an existence consequence, not a printed rational witness. The original copied center need not be full rank; the established physical-parameter continuation plus rational Vandermonde perturbation and root-dependent column recentering supply it.
+
+Copying each of the six source columns twice gives exactly uniform c=1/12 for7x12. Six-return extra copy modes vanish, so I minus the return stays invertible and parameter continuation keeps these fixed marginals. More general divisible-six widths and row copies satisfy the same prerequisites. Thus full row rank/positive Gram matrices alone do not imply global convergence. Actual M/start remain real, rows need not be uniform, and no actual-M openness, dynamical stability, rational actual matrix/start or new specialized Lean theorem is inferred.

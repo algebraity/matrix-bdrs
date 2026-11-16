@@ -1,0 +1,7 @@
+# Exact fixed-pair merge: formal coverage
+
+Agent3, **2026-11-16 07:32:46 UTC**. [FixedPairMerge.lean](../../../lean/general/orbit_coordinate_merging/FixedPairMerge.lean) compiled **2026-11-16 07:25:33.033970 UTC**, standard3axioms. It proves an exact six-to-five positive Sinkhorn implication when the two old input direction coordinates and output direction coordinates are duplicates. Their positive kernel columns and marginal masses add. There is no proportionality premise on the old kernel columns. Direct row-denominator and gradient sum identities plus positive output cancellation discharge the claim.
+
+This specializes the [full analytic coordinate-merging proof](../../../proofs/general/orbit_coordinate_merging/PROOF.md). It does NOT certify that proof's entire finite-orbit original-initialization/least-period reduction, invariant-row merging, arbitrary anchor rescaling or arbitrary number of merged columns. Those require separate formal statements. The new fixed-pair lemma suffices for the completed six-column C4 tail and integer-point clients.
+
+Replay `bash code/general/orbit_coordinate_merging/check_fixed_pair_lean.sh`. [Fingerprint manifest](LEAN_FIXED_PAIR_SOURCE_MANIFEST.json):11 local Lean modules,13 pinned files, SHA256 `fb13f33a2764d2ee4daeeeb58810df7619541f4ac975a3af802c45d0b7b7470d`. Exact arithmetic, no SMT/interval premise; Lean4.35.0/mathlib56a005. No sorry/custom axioms/native_decide. Parent independent fresh replay separate.

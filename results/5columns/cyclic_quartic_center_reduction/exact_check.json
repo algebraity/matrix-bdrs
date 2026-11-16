@@ -1,0 +1,96 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T06:06:33.665443+00:00",
+  "stopped_utc": "2026-11-16T06:06:33.675038+00:00",
+  "columns": 5,
+  "period": 4,
+  "solver": "none; exact finite polynomial identities",
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "python": "3.14.8",
+  "arithmetic": "unbounded integer/Fraction; no rounding",
+  "interval_precision": "not used",
+  "four_term_AMGM_SOS_identity": true,
+  "pure_quartic_monomials": 35,
+  "pure_cyclic_orbits": 10,
+  "five_variable_quartic_monomials": 70,
+  "five_variable_cyclic_orbits": 20,
+  "packets": [
+    {
+      "path": "results/5columns/boundary_profile_13_12_0_9/witness.json",
+      "sha256": "3daea3f845d7553ba490036675da484d2479b3561161d42d801f2e6699ce1b0c",
+      "only_negative_monomial": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "central_coefficient": "-2160304922617719920695480898300507486471254739893528210194810240042591439846184623228620900492448168145933049717063680",
+      "A": "4984573444223924584846727971228507286903656665000400486804036120576403249585327513600",
+      "y_fixed": "0",
+      "uniform_quartic_slice_value": "6489362604599001620663062556885564943266204025453362166570114363312385381501162491464437683243869627060158904401920000",
+      "target_dot": "-399411359649577583727390292109543823935617249418788536140963211235578017393986743828480/4433379329",
+      "all_slices_uniform_generating_identity": true
+    },
+    {
+      "path": "results/5columns/boundary_profile_13_12_0_9/strict_witness.json",
+      "sha256": "ccd9994b75da714f4472ba7a0c7f97ca6ecf25c1de41d69bb9e6628f70e30fd6",
+      "only_negative_monomial": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "central_coefficient": "-5228245579480956519054539559401958623490678439112705454948408100979996900048932887834796600221972963587908640270111436879953920",
+      "A": "25452288567182059305905671473069441856946544153483653795939104838072218383554369172467403673600",
+      "y_fixed": "199705679824788791863695146054771911967808624709394268070481605617789008696993371914240",
+      "uniform_quartic_slice_value": "33136062024440011172382231506603883493415273909824813926000151381177289269475311500189586005762196038319099245992360725708800000",
+      "target_dot": "-199705679824788791863695146054771911967808624709394268070481605617789008696993371914240",
+      "all_slices_uniform_generating_identity": true
+    }
+  ],
+  "checker_sha256": "ba4e1ad400e9e434aba1b73a87e4be309e75741e2464230935672169f2bb452b",
+  "verification": "Finite identities/counts/packet arithmetic PASS; general analytic proof submitted for audit and new Lean pending",
+  "scope": "Direct polynomial separation reduction; no universal C4 exclusion or new periodic matrix",
+  "quartic_profiles": {
+    "profiles_sha256": "03825001e2fc6dfb0d66a97ecbc32ef5606b8f88cbc95709f0614aa0777e5a2b",
+    "checks": [
+      {
+        "q_exponents": [
+          14,
+          13,
+          0,
+          10,
+          0
+        ],
+        "integer_denominator_scale": 1024,
+        "positive_noncentral_coefficients": 57,
+        "zero_noncentral_coefficients": 12,
+        "negative_central_coefficient": "-52593729844905410232104250750577986341050788515748481426407955490098924698394840322006859905203070588339789820480287539200",
+        "uniform_moving_value": "52645166207981733969878974222579889876081289862072367078183232520092877457507860283676913885905828726585533508347904000000",
+        "target_dot": "-19140415787763885942476817699933488653198329026563656113457361934030910688708359879819264/35181821953",
+        "fiber_slope": "0",
+        "expansion": "independent sparse convolution of four linear forms"
+      },
+      {
+        "q_exponents": [
+          13,
+          12,
+          0,
+          9,
+          0
+        ],
+        "integer_denominator_scale": 512,
+        "positive_noncentral_coefficients": 57,
+        "zero_noncentral_coefficients": 12,
+        "negative_central_coefficient": "-5003471706610501086252039915926594825438200924413387457698183892844056723657950948555277660838501371619441553408000",
+        "uniform_moving_value": "5013253666245130788493636142798831687211945954902187861668482677133594016736811285754311758419586722090509578240000",
+        "target_dot": "-924104423674472382768037246712069137774598791642159412068621944663160160816039714816/4433379329",
+        "fiber_slope": "0",
+        "expansion": "independent sparse convolution of four linear forms"
+      }
+    ]
+  }
+}

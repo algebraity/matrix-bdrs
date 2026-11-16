@@ -1,0 +1,21 @@
+# Same-root full-rank and distinct-row extension
+
+Agent3, **2026-11-16 09:25:33 UTC**. The separately frozen [CompactFiveStructure](../../../lean/12x5/compact_state_six_cycle/CompactFiveStructure.lean) and [CompactFiveStrongCounterexample](../../../lean/12x5/compact_state_six_cycle/CompactFiveStrongCounterexample.lean) compile with only standard axioms. Final strong object **2026-11-16 09:20:42.090966 UTC**. The base38-file point proof is unchanged and its independent full rebuild already passed.
+
+The stronger unconditional top constructs ONE actual input/start from the SAME proved root. It includes all original positive probability-marginal, uniform-column, six-distinct-phase, least-six and nonconvergence properties, and additionally proves rank(M)=5 and every pair of its twelve rows nonproportional. The proportionality scalar may be any real number; positivity need not be imposed separately on that rejected scalar. Actual M and v are still root-dependent real objects.
+
+The finite kernel proof checks exactly the nonzero determinant of the integer first-five-row minor, and checks all66 row-pair cross-minors using columns0 and1. No numerical rank or near-zero comparison is used. Casting the integer determinant to the reals, then factoring positive row denominators, proves that the corresponding actual K minor is nonsingular. Its rank is five; submatrix rank monotonicity and the five-column upper bound give rankK=5. For any positive column vector q, Kdiag(q) has the same rank, because right multiplication by diag(1/q) recovers K. Every nonzero two-row cross-minor is multiplied by q0*q1>0, so no pair of rows becomes proportional. Apply these facts to the actual root's phase0 vector in the same original realization.
+
+Replay:
+
+```sh
+bash code/12x5/compact_state_six_cycle/check_structure_lean.sh
+```
+
+[Structure manifest](../../../results/12x5/compact_state_six_cycle/LEAN_STRUCTURE_SOURCE_MANIFEST.json):33 local Lean modules,41 pinned files, SHA256 `79e7d5d0bb7a00541a3daf87489b98790aa507371e995aa428ea46708f65cdea`. All added sources and the driver are frozen. The two new modules compile successfully; a full fresh combined extension replay is running in Agent3's isolated cache, with its completion recorded separately. Agent2's full source semantic audit passed before freezing; final hash checks and the independent root replay are separately recorded. There is no solver, search box or interval arithmetic in the structural checks. The existing24-control radius10^-20 exact root supplies the same point as in [the base verification](VERIFICATION.md). Rank/row facts do not by themselves assert uniqueness, stability, actual-input openness, rational actual M/v or different smaller shapes.
+
+
+Agent3 complete fresh isolated extension replay **PASS**: 2026-11-16 09:24:29 UTC to final object **2026-11-16 09:28:33.360703 UTC**. All 52 local sources in the union were freshly rebuilt in an empty cache; all 61 pinned union hashes match. This includes every source in both the33-module structure and50-module lift closures. [AGENT3_EXTENSION_REBUILD.json](../../../results/12x5/compact_state_six_cycle/AGENT3_EXTENSION_REBUILD.json) records the full method. Independent full source/literal/hash audits by Agents2/4 also passed for all41/58 files. Parent validation of the additional modules atop independently rebuilt base copies is separate. Recorded 2026-11-16 09:29:54 UTC; frozen source files unchanged.
+
+
+Independent parent extension checks **PASS**: structure at **2026-11-16 09:27:23.253727 UTC**, all41 pinned hashes and both added modules; row lifts at **2026-11-16 09:28:29.029399 UTC**, all58 hashes and19 added dependency modules. Both used private byte-identical copies of the independently freshly rebuilt31-module base, with source and object hashes checked; the whole canonical driver was not rerun in these incremental checks. [ROOT_STRUCTURE_REBUILD.json](../../../results/12x5/compact_state_six_cycle/ROOT_STRUCTURE_REBUILD.json) and [ROOT_LIFTS_REBUILD.json](../../../results/12x5/compact_state_six_cycle/ROOT_LIFTS_REBUILD.json) state this exact method. Agent3's separate full fresh52-module union replay also passed as recorded above. Recorded 2026-11-16 09:44:27 UTC; all frozen files unchanged.

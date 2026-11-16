@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T05:53:57.104997+00:00",
+  "stopped_utc": "2026-11-16T05:53:57.112665+00:00",
+  "columns": 5,
+  "period": 4,
+  "solver": "none; exact raw625-term expansion and literal parsing",
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "arithmetic": "unbounded integer/Fraction",
+  "python": "3.14.8",
+  "interval_precision": "not used",
+  "polynomial_checks": [
+    {
+      "kind": "weak",
+      "positive_terms": 120,
+      "zero_terms": 6,
+      "target_dot": "0",
+      "source_sha256": "dcd4b529436104a59a321a40d13816399999e3121da0c374d765860cde3214b1",
+      "packet_sha256": "60189d9905e2b12c5252d3b14c51a209137fda790a544e578ea5a6d8dba002b9"
+    },
+    {
+      "kind": "strict",
+      "positive_terms": 210,
+      "zero_terms": 0,
+      "target_dot": "-181112131261249559406155130639351353396613434427194044850564895584966471123473350935852531212676027645952",
+      "source_sha256": "e8067853899ad70e05017f595641cbed5d456cbe7ccbeb7160a442cd57c217e6",
+      "packet_sha256": "ab24927d3efc4cc33065b02035e5cc231c9dfba4fefe1d85b4d317ce79bd3a98"
+    }
+  ],
+  "checked_positive_Lean_literal_terms": 330,
+  "sha256": {
+    "lean/5columns/partial_rotation_polynomial_separator/PartialRotation5.lean": "88888f4b0188846e227a5fce6a2f0e6bc83cdb184a1d52c88dda0dc9f3f5802d",
+    "lean/5columns/partial_rotation_polynomial_separator/WeakPolynomial5.lean": "dcd4b529436104a59a321a40d13816399999e3121da0c374d765860cde3214b1",
+    "results/5columns/partial_rotation_polynomial_separator/witness.json": "60189d9905e2b12c5252d3b14c51a209137fda790a544e578ea5a6d8dba002b9",
+    "lean/5columns/partial_rotation_polynomial_separator/StrictPolynomial5.lean": "e8067853899ad70e05017f595641cbed5d456cbe7ccbeb7160a442cd57c217e6",
+    "results/5columns/partial_rotation_polynomial_separator/strict_witness.json": "ab24927d3efc4cc33065b02035e5cc231c9dfba4fefe1d85b4d317ce79bd3a98"
+  },
+  "auditor_sha256": "fc4d1ce7d1eee6cc15b112550929c0847a8fa30cc66ead68e8e0dc843d4f3685",
+  "scope": "Literal finite arithmetic PASS; full semantic Lean chain/rebuild separately audited"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T13:58:46.829294+00:00",
+  "config": {
+    "worker": 1,
+    "period": 5,
+    "family": "general",
+    "encoding": "cubic",
+    "seed": 982,
+    "uniform_rows": true,
+    "uniform_columns": false,
+    "matrix_exponent": null,
+    "orbit_exponent": null,
+    "mass_floor_exponent": null,
+    "slice_ms": 900000
+  },
+  "variables": 57,
+  "assertions": 109,
+  "fixtures": [
+    "sat",
+    "unsat"
+  ],
+  "source_hashes": {
+    "/hdd/math/matrix-bdrs/code/3x3/periodic_smt_campaign/comparison.py": "8049294ecdc6bfa85022ad8ed1328e5bb2f80f6599eb5268201bee565c706195",
+    "/hdd/math/matrix-bdrs/code/3x3/periodic_smt_campaign/query.py": "6d4128e2d2e1406d1ad82fb1a74180983a9b01509fffb7e42cf2df11bfa34019"
+  },
+  "replacement_reason": "Previous cleared period5 comparison terminal UNKNOWN/out of memory, owned parent observed exit0. Reuse independently audited worker and builder; no running query restarted."
+}

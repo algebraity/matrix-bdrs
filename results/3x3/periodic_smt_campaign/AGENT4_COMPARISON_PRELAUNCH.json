@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T13:57:28.766477+00:00",
+  "stopped_utc": "2026-11-16T13:57:28.868129+00:00",
+  "source_hashes": {
+    "/hdd/math/matrix-bdrs/code/3x3/periodic_smt_campaign/comparison.py": "8049294ecdc6bfa85022ad8ed1328e5bb2f80f6599eb5268201bee565c706195",
+    "/hdd/math/matrix-bdrs/code/3x3/periodic_smt_campaign/query.py": "6d4128e2d2e1406d1ad82fb1a74180983a9b01509fffb7e42cf2df11bfa34019"
+  },
+  "configurations_built": [
+    {
+      "worker": 0,
+      "period": 4,
+      "variables": 18,
+      "assertions": 29,
+      "cut_assertions": 0,
+      "config_sha256": "fc1a5ce2f03b788083d429897991eaf0ca7409c3f9587a148954b73325d07e9d"
+    },
+    {
+      "worker": 1,
+      "period": 5,
+      "variables": 17,
+      "assertions": 29,
+      "cut_assertions": 0,
+      "config_sha256": "910e74284af264ba50d22eb82df1d0ba77737602fa81f1a2d0bc9533ab659125"
+    },
+    {
+      "worker": 2,
+      "period": 6,
+      "variables": 16,
+      "assertions": 29,
+      "cut_assertions": 0,
+      "config_sha256": "b21bb2d049dbb76fc9227739017ab3ab258375a7f7b336a4e0f4a702fb99063b"
+    }
+  ],
+  "solver_checks_run": 0,
+  "scope": "Full comparison launcher/worker source audit; three base queries built with cuts disabled, all waiting startup hashes bound. Existing query source unchanged. No solver search or checked UNSAT proof."
+}

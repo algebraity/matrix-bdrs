@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T10:33:18.190095+00:00",
+  "stopped_utc": "2026-11-16T10:33:18.235133+00:00",
+  "witness_sha256": "90792251135d0e2abaef8ae349706b250ab778c3bae7359c22139cca1ce2bb34",
+  "checker_sha256": "5ab656f6924f71c3f7877a8184e33cc7a84fa4d84404ec2fc730ee50f1e35259",
+  "sources": [
+    {
+      "source_shape": [
+        8,
+        6
+      ],
+      "row_count": "10000000000000000000000000000000000000000596839518573",
+      "digits": 53,
+      "N_mod_columns": 1,
+      "gcd_N_columns": 1,
+      "counts_positive_sum_N": true,
+      "minimal_common_denominator_by_gcd": true,
+      "counts_checked": 8
+    },
+    {
+      "source_shape": [
+        9,
+        6
+      ],
+      "row_count": "250000000000000000000000000000000000000005203512694357",
+      "digits": 54,
+      "N_mod_columns": 5,
+      "gcd_N_columns": 1,
+      "counts_positive_sum_N": true,
+      "minimal_common_denominator_by_gcd": true,
+      "counts_checked": 9
+    },
+    {
+      "source_shape": [
+        12,
+        5
+      ],
+      "row_count": "1000000000000000000000000000000000000000021331197957",
+      "digits": 52,
+      "N_mod_columns": 2,
+      "gcd_N_columns": 1,
+      "counts_positive_sum_N": true,
+      "minimal_common_denominator_by_gcd": true,
+      "counts_checked": 12
+    }
+  ],
+  "old_integer_packet_sha256": "00413112a80e99836267f152c938f496b82036963df32ae330392145b59e433b",
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "arithmetic": "Unbounded exact integers/Fractions with gcd-normal-form reconstruction; no production imports",
+  "scope": "Compressed finite counts/data only. Full original-update and source-root proofs are separately audited; no unknown real trajectory or enormous matrix evaluated."
+}

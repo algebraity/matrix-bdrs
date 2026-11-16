@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T10:36:23.814604+00:00",
+  "stopped_utc": "2026-11-16T10:36:23.833325+00:00",
+  "hashes": {
+    "shooting": "00013dacbd69627f06f1ab8dabdd221cded2c49c228fd7141ca691a4513fc50e",
+    "state": "a9829ab021a72d1dd700498fe79c0276e535ada54d2f61cb517996c88d270061",
+    "refined": "3a5e4800b3b67637078d298909359bb53fbbf33cf002c408e7b9aebfcc65076c",
+    "graph": "f965b9af345d02031ca0e0cc3bcb831c9a339a10646d1baa6e63761132c780c7"
+  },
+  "same_physical_data": true,
+  "same_state_centers_and_preconditioner": true,
+  "nested_refined_radius": true,
+  "explicit_uniform_count": "1000000000000000000000000000000000000000021331197957",
+  "N_mod_five": 2,
+  "all_counts_positive_sum_N": true,
+  "scope": "Independent exact frozen-source/count binding; existing graph validity/root identity have their earlier full independent audits, not rerun or transferred."
+}

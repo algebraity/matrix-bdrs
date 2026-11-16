@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T12:21:54.276307+00:00",
+  "full_qr_and_comparison_source_audit": true,
+  "serialized_replay_started_utc": "2026-11-16T12:20:52.601818+00:00",
+  "serialized_replay_stopped_utc": "2026-11-16T12:20:55.064567+00:00",
+  "source_hashes": {
+    "code/general/minimum_norm_qr.py": "30a32712c718fbe805778d3da33273b530ef1f9084b5e2b7ff5618d2fe3b08f2",
+    "code/general/periodic_row_deletion_guidance/check_qr.py": "4a45192396c23ff748d276dd0f4736a890ffa12153ec1983edb84c9ba2337e73",
+    "code/general/periodic_row_kernel_controls_generic.py": "16729d3879af86fabc74e5014f03621b46cc86c77b1244dc6bd687b873572353",
+    "code/general/merge_six_columns.py": "c315427fb9f7b9a590a15c52623bfe7ed716541409c0b77b8bd283b3d1b18833"
+  },
+  "all_four_manufactured_cases_exactly_match_root": true,
+  "own_snapshot_count": 3,
+  "own_snapshots_frozen_before_evaluation": true,
+  "comparison_path": ".work/agent4-qr-audit/comparison.json",
+  "snapshot_binding_path": ".work/agent4-qr-audit/snapshot_binding.json",
+  "local_mpmath_linalg_sha256": "347a3c4e833ea232a71e69debcae78459cfff06fab5fc62171208e9534d33034",
+  "scope": "Guidance-only minimum-norm linear algebra; no certified nonlinear endpoint, rank-box theorem, UNSAT or demonstrated cause of stalled paths",
+  "compiler_or_search_worker_started": false
+}

@@ -1,0 +1,84 @@
+{
+  "recorded_utc": "2026-11-16T09:08:47.142379+00:00",
+  "runs": [
+    {
+      "trace": ".work/orbits/merge12x5-column0-uniform4.jsonl",
+      "started_utc": "2026-11-16T08:46:39.424622+00:00",
+      "stopped_utc": null,
+      "latest_event_utc": "2026-11-16T09:08:42.917454+00:00",
+      "source_shape": [
+        12,
+        5
+      ],
+      "endpoint_shape": [
+        12,
+        4
+      ],
+      "variables": 55,
+      "equations": 8,
+      "dps": 150,
+      "source_sha256": "a9829ab021a72d1dd700498fe79c0276e535ada54d2f61cb517996c88d270061",
+      "driver_sha256": "c9d18f7fac1175d42616b8adfd6b8bac7bb9ddc9fad7a4791578b1d35e607c9a",
+      "merge_pair": [
+        0,
+        4
+      ],
+      "parameter_reached": "0.2214552060352284744811477734143661511544851669152462782257281916206684475346977425402883454808034002780914306640625",
+      "physical_log_column_gap": "51.3479501029184064086336838678813998392217247593849795284586643478263328297337572313491153905750889127987356165106167605936708542177408397545733810399",
+      "approximate_candidates": 0
+    },
+    {
+      "trace": ".work/orbits/merge12x5-column2-uniform4.jsonl",
+      "started_utc": "2026-11-16T08:46:39.403075+00:00",
+      "stopped_utc": null,
+      "latest_event_utc": "2026-11-16T09:08:25.230092+00:00",
+      "source_shape": [
+        12,
+        5
+      ],
+      "endpoint_shape": [
+        12,
+        4
+      ],
+      "variables": 55,
+      "equations": 8,
+      "dps": 150,
+      "source_sha256": "a9829ab021a72d1dd700498fe79c0276e535ada54d2f61cb517996c88d270061",
+      "driver_sha256": "c9d18f7fac1175d42616b8adfd6b8bac7bb9ddc9fad7a4791578b1d35e607c9a",
+      "merge_pair": [
+        2,
+        4
+      ],
+      "parameter_reached": "0.34419322896433221888967458204640912986522158809086546832831786183176978107924338912658457356741337207495234906673431396484375",
+      "physical_log_column_gap": "39.1235815335542213466112935616405500034040989002768236527499728729796920542019273442612969955342499828164172331325540757303629135089318058207934704953",
+      "approximate_candidates": 0
+    },
+    {
+      "trace": ".work/orbits/merge12x5-column3-uniform4.jsonl",
+      "started_utc": "2026-11-16T08:46:39.415374+00:00",
+      "stopped_utc": null,
+      "latest_event_utc": "2026-11-16T09:08:25.793165+00:00",
+      "source_shape": [
+        12,
+        5
+      ],
+      "endpoint_shape": [
+        12,
+        4
+      ],
+      "variables": 55,
+      "equations": 8,
+      "dps": 150,
+      "source_sha256": "a9829ab021a72d1dd700498fe79c0276e535ada54d2f61cb517996c88d270061",
+      "driver_sha256": "c9d18f7fac1175d42616b8adfd6b8bac7bb9ddc9fad7a4791578b1d35e607c9a",
+      "merge_pair": [
+        3,
+        4
+      ],
+      "parameter_reached": "0.5175785572941636938414285135474006067414066834917448517780955428329274198802331988754354963333526029600761830806732177734375",
+      "physical_log_column_gap": "32.2560651421888894738825976770541929104565431534411684387814044987521176118047155872654195655974084022691790952050445226547190422252188595213717015205",
+      "approximate_candidates": 0
+    }
+  ],
+  "scope": "Unrestricted5-to4 guidance; no four-column endpoint is claimed"
+}

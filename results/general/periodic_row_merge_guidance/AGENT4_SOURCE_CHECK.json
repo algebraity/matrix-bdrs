@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T12:24:57.478597+00:00",
+  "hashes": {
+    "code/general/periodic_row_merge_controls.py": "2d4a488c712c779cdc6ce0c71b65a1ae0315d7375384c223ac3f48eb4985ceb6",
+    "code/general/merge_rows_generic.py": "b63a3b343da885d75c821471de8fe6aaaef5779fd099f4fc518b7e2cafec0326",
+    "code/general/periodic_row_merge_guidance/check_jacobian.py": "2f5a60ddf5af2fce3167cbad79b872eb27966fcb76fc0213fb7c0c401e6ca1ca",
+    "code/general/periodic_row_kernel_controls_generic.py": "16729d3879af86fabc74e5014f03621b46cc86c77b1244dc6bd687b873572353",
+    "code/general/merge_six_columns.py": "c315427fb9f7b9a590a15c52623bfe7ed716541409c0b77b8bd283b3d1b18833"
+  },
+  "complete_model_driver_and_independent_raw_checker_read": true,
+  "root_derivative_replay_status": "PASS",
+  "root_derivative_entries": 1304,
+  "root_derivative_started_utc": "2026-11-16T12:22:47.770019+00:00",
+  "root_derivative_stopped_utc": "2026-11-16T12:22:59.620947+00:00",
+  "production_driver_executed_by_agent4": false,
+  "duplicate_raw_derivative_worker_started": false,
+  "scope": "Full guidance source/endpoint semantics only; no root, successful row merging, minimum-row, rank-box or UNSAT claim"
+}

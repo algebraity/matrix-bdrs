@@ -1,0 +1,82 @@
+{
+  "recorded_utc": "2026-11-16 07:02:09 UTC",
+  "verification_started_utc": "2026-11-16 06:55:35 UTC",
+  "shape": [
+    12,
+    6
+  ],
+  "period": 6,
+  "variables": 6,
+  "residual_equalities": 6,
+  "parameter_box": "Exact normalized cube about1, radius1/10^20; model93f6fc667070709fd09e3cefd1c8a0559b60a8c7d92bc5691014dd4dc53ffeee",
+  "solver": "Lean4.35.0; no SMT run",
+  "arithmetic": "Exact unbounded rational arithmetic; no finite-precision premise",
+  "standard_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "status": "All ten concrete modules exited0, unconditional root/distinct-original-failure/all-m>=12 subdivision; parent independent replay separate",
+  "events": [
+    {
+      "module": "RationalNewton12",
+      "object_utc": "2026-11-16 06:55:40.663603 UTC",
+      "log": ".work/lean/RationalNewton12.log",
+      "source": "lean/12x6/seed_parameter_six_cycle/RationalNewton12.lean"
+    },
+    {
+      "module": "NormalizedNewton12",
+      "object_utc": "2026-11-16 06:56:12.261732 UTC",
+      "log": ".work/lean/NormalizedNewton12.log",
+      "source": "lean/12x6/seed_parameter_six_cycle/NormalizedNewton12.lean"
+    },
+    {
+      "module": "PosteriorTable12",
+      "object_utc": "2026-11-16 06:56:54.009904 UTC",
+      "log": ".work/lean/PosteriorTable12.log",
+      "source": "lean/12x6/seed_parameter_six_cycle/PosteriorTable12.lean"
+    },
+    {
+      "module": "CenterPacket12",
+      "object_utc": "2026-11-16 06:56:14.759743 UTC",
+      "log": ".work/lean/CenterPacket12.log",
+      "source": "lean/12x6/seed_parameter_six_cycle/CenterPacket12.lean"
+    },
+    {
+      "module": "CenterIdentity12",
+      "object_utc": "2026-11-16 06:59:53.524743 UTC",
+      "log": ".work/lean/CenterIdentity12.log",
+      "source": "lean/12x6/seed_parameter_six_cycle/CenterIdentity12.lean"
+    },
+    {
+      "module": "CertifiedRoot12",
+      "object_utc": "2026-11-16 06:59:56.167761 UTC",
+      "log": ".work/lean/CertifiedRoot12.log",
+      "source": "lean/12x6/seed_parameter_six_cycle/CertifiedRoot12.lean"
+    },
+    {
+      "module": "MinorCertificate12",
+      "object_utc": "2026-11-16 06:56:35.511828 UTC",
+      "log": ".work/lean/MinorCertificate12.log",
+      "source": "lean/12x6/seed_parameter_six_cycle/MinorCertificate12.lean"
+    },
+    {
+      "module": "StrictRows12",
+      "object_utc": "2026-11-16 06:56:37.959838 UTC",
+      "log": ".work/lean/StrictRows12.log",
+      "source": "lean/12x6/seed_parameter_six_cycle/StrictRows12.lean"
+    },
+    {
+      "module": "DistinctModel12",
+      "object_utc": "2026-11-16 07:00:16.921131 UTC",
+      "log": ".work/lean/DistinctModel12.log",
+      "source": "lean/12x6/seed_parameter_six_cycle/DistinctModel12.lean"
+    },
+    {
+      "module": "Lift12",
+      "object_utc": "2026-11-16 07:00:19.461921 UTC",
+      "log": ".work/lean/Lift12.log",
+      "source": "lean/12x6/seed_parameter_six_cycle/Lift12.lean"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T14:35:03.772723+00:00",
+  "stopped_utc": "2026-11-16T14:35:03.773305+00:00",
+  "checker_sha256": "f908d2953c54207bd84525f08ebf1372e4c6dffdc68eb8defd6bd7c279097b26",
+  "proof_sha256": "a322852d369a9cc45a0eb69956fc718fc4e79717053f909083ce3441b49f8ae6",
+  "arithmetic": "Exact unbounded Fraction polynomial identities and leading Taylor coefficient",
+  "actual_kernel_rows": [
+    [
+      "64",
+      "1",
+      "1/64"
+    ],
+    [
+      "1",
+      "1",
+      "1"
+    ]
+  ],
+  "column_probability": [
+    "73/5265",
+    "8/81",
+    "4672/5265"
+  ],
+  "rho": "324/3901",
+  "actual_fixed_slope": "3577/7802",
+  "reference_fixed_slope": "232505/315981",
+  "strict_margin": "8321/631962",
+  "twice_leading_coefficient_divided_by_coordinate_derivative_square": "540865/55815508",
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "scope": "Exact finite calibration of the complete local Taylor proof; no explicit epsilon/radius, integrated energy evaluation, periodic orbit or actual divergence."
+}

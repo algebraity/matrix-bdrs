@@ -1,0 +1,13 @@
+{
+  "started_utc": "2026-11-16T12:32:18.426051+00:00",
+  "stopped_utc": "2026-11-16T12:36:08.121698+00:00",
+  "exit_code": 0,
+  "method": "Canonical48-module driver in empty isolated object cache; every60 manifest source/data/script byte checked before copy and after exit",
+  "manifest_sha256": "23b26ca2300c085eea106e64186af46d952564bbeac3d8e5788d4a7a8db2b1d0",
+  "files_checked": 60,
+  "modules": 48,
+  "private_cache": "/hdd/math/matrix-bdrs/.work/agent3-gain-seven-isolated/.work/lean",
+  "unique_stdout_log": "/hdd/math/matrix-bdrs/.work/agent3-gain-seven-independent-lean.log",
+  "final_object_utc": "2026-11-16T12:36:07.943990+00:00",
+  "final_axioms": "standard3 only"
+}

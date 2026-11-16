@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T12:36:32.513377+00:00",
+  "root_receipt_sha256": "2185cfdc1935fc747b848b7ea93fb596e2400dcd08ffa3ddd6992bbf7eb58e77",
+  "receipt_stopped_utc": "2026-11-16T12:33:19.965576+00:00",
+  "copied_frozen_source_files_checked": 60,
+  "fresh_base_objects_byte_checked": 44,
+  "shared_modules_count": 4,
+  "new_objects": {
+    "lean/general/auxiliary_log_drift/EntropyCoordinate.lean": {
+      "object_sha256": "afd73e1c4eed4f21025de622da58a16f7cd2db2495befa18e9d9393b4e28e4fb",
+      "object_mtime_utc": "2026-11-16T12:33:09.944263+00:00"
+    },
+    "lean/7x6/phase_advance_structure/PosteriorBounds7.lean": {
+      "object_sha256": "41da31d48de2ce5e20a0ae9ead676b443c057ebafb4724b5997ddeb7c59b2cc1",
+      "object_mtime_utc": "2026-11-16T12:33:13.633278+00:00"
+    },
+    "lean/7x6/phase_advance_structure/AuxiliaryGain7.lean": {
+      "object_sha256": "76c3e396ff3a36257d1984f846e92db91962475690e4d7383097a013b415cd99",
+      "object_mtime_utc": "2026-11-16T12:33:16.594290+00:00"
+    },
+    "lean/7x6/phase_advance_structure/OriginalGain7.lean": {
+      "object_sha256": "7d740ecffec35a12aaeb10d6aa166388e436b5cbfbd1eaa8e9a90f92cf68c744",
+      "object_mtime_utc": "2026-11-16T12:33:19.636302+00:00"
+    }
+  },
+  "scope": "Verification of parent independent fresh-union receipt and physical cache; no duplicate compiler"
+}

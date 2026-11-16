@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T14:10:15.966464+00:00",
+  "stopped_utc": "2026-11-16T14:10:15.966955+00:00",
+  "arithmetic": "Independent exact Fraction matrix products and original first update",
+  "checker_sha256": "462a22ae7571721b8ab2b7e2ba5f9572be395090585184efee9fb727855100b1",
+  "proof_sha256": "0a347ce526ff316ef1b2da7f19c3ae470dcb8074fa95c508456f3483f4d59927",
+  "actual_direction": "133/274",
+  "dual_direction": "83/171",
+  "direction_difference": "1/46854",
+  "cauchy_gaps": [
+    "1/12",
+    "1/6",
+    "1/3"
+  ],
+  "solver": null,
+  "scope": "Fixed positive valid-start comparison only; no convergence/divergence claim."
+}

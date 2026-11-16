@@ -1,0 +1,9 @@
+{
+  "status": "PASS analytic audit",
+  "recorded_utc": "2026-11-16 10:04:53 UTC",
+  "proof_sha256": "6eb98792b6e4318cbf9548acf79b68d132b435a8ec2dde7f7b70e44b82879c59",
+  "full_sections_read": 6,
+  "formal_status": "Specialized conic perturbation interface pending; no new Lean theorem claimed",
+  "arithmetic": "Symbolic real probability/norm inequalities",
+  "solver": null
+}

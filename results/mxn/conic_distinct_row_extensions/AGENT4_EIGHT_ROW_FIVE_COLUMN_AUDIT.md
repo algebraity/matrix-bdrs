@@ -1,0 +1,11 @@
+# Agent4 full EightFive source-family application audit
+
+Recorded **2026-11-16T12:51:13.650111+00:00**. Complete [application](../../../proofs/mxn/conic_distinct_row_extensions/EIGHT_ROW_FIVE_COLUMN_SOURCE.md), SHA256 `e7c4531ed84b421e072c344f2fc47ec15f9c6f396d213e8bc87d1a5cced70812`: **PASS**. Source53d703a6/state91d45793 is separate from originald24 and every old8x6/9x5 model. The source base/copy Lean checks and these analytic all-distinct deductions have separate statuses.
+
+Our different-arithmetic [finite prerequisites](../../8x5/compact_state_six_cycle/AGENT4_CONIC_EXTENSION_CHECK.json) passed12:50:01.081959–.097953: allsix(0,1,i) plane exclusions,28 row pairs,rank5, exact source contrast and retained attainer<2^370,cap4096/kappa528828509/48828125000000 and explicit W=R*min(r0,r1)/1048576 reconstructed independently. All physical probabilities/calibrations/center arrays had already passed the separate exact packet audit.
+
+For m>8 the explicit positive rational conic rows(K0+t_l*K1)/(1+t_l),t_l=1/(l+2), with total massW and old masses(1-W)r exactly meet the generic perturbation theorem. N_C4096 andB=1/min(r0,r1) giveW=R/(256*N_C*B); residual/Jacobian margins16WB/640WB imply the stated strict self-map, contraction<=11/40 and root within5R/29. Every new direction differs from all old directions by the checked plane minors; differentt_l are distinct because source rows0/1 are independent. The retained rank minor and whole-cube phase gaps persist. Each conic row ratio lies between the old extrema and all old attainers remain, so EXACT source contrast is retained.
+
+This gives allm>=8,uniformc5,rank5 and all row directions distinct, with actual real-root M/start and exact original least-six nonconvergence. Column copies give m>=8,n>=5 with suitable rational probabilitymarginals/samecontrast/distinctrows; columns may repeat. No new-root equality, actual-M openness, arbitrary uniform marginals or rational actual input/start is asserted.
+
+Old9/10/11 five-column sources retain their better187/152/151 contrast bounds for their larger ranges. Their proofs/data were not altered. No compiler/searchworker was used; specialized family Lean remains separate from the source point.

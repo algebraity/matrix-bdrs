@@ -1,0 +1,41 @@
+{
+  "recorded_utc": "2026-11-16 08:27:25 UTC",
+  "final_object_utc": "2026-11-16 08:26:54.698523 UTC",
+  "scope": "Complete arbitrary finite-shape variable-gauge projective recurrence/original realization; current-first positive normalized pair periodic root with exact tail-period iff, distinct phases, least period and nonconvergence; concrete root/interval existence remains separate",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "lean_version": "4.35.0 (eb6cafb7290e8bd5f2937522d8d804f58f02bafc)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "local_import_closure": [
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_cycle_realization/PositiveStateOrbit.lean",
+    "lean/general/projective_cycle_realization/PositiveStateRealization.lean",
+    "lean/general/projective_cycle_realization/ProjectiveLift.lean",
+    "lean/general/projective_cycle_realization/ProjectivePeriod.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean"
+  ],
+  "dependency_order": [
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean",
+    "lean/general/projective_cycle_realization/ProjectiveLift.lean",
+    "lean/general/projective_cycle_realization/ProjectivePeriod.lean",
+    "lean/general/projective_cycle_realization/PositiveStateOrbit.lean",
+    "lean/general/projective_cycle_realization/PositiveStateRealization.lean"
+  ],
+  "files": {
+    "code/general/lean/check.sh": "130172884add6046fbc2183a354c23bca6c0520d85d2d5b73d5e824f501446ff",
+    "code/general/projective_cycle_realization/check_lean.sh": "92d5116051327edfb4331c65ab6c72cce3d33821673a7f61c446f018f2895a1c",
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "lean/general/projective_cycle_realization/PositiveStateOrbit.lean": "4a816fdf34196712401125b426e6facbf161c1bc2ea2b4fbc236a530766f4cd3",
+    "lean/general/projective_cycle_realization/PositiveStateRealization.lean": "d4e59996e802739c73f799567d522f8d39f2feff7421818ccd907ddd61301031",
+    "lean/general/projective_cycle_realization/ProjectiveLift.lean": "812a0e9c050810fd3ede9de06eef5c0fb6f1171482d7484762b6918b2cc550b9",
+    "lean/general/projective_cycle_realization/ProjectivePeriod.lean": "c4bb5e597cd2a0d346034938c04b7c0c67b3e8a1c02cdab39acd14d8a6105340",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8"
+  }
+}

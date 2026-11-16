@@ -1,0 +1,7 @@
+# Bernoulli momentum reformulation
+
+The exact positive two-row scalar recurrence has been rewritten as a strict weighted average of two Bernoulli probabilities. This is a reformulation of the earlier nonlinear momentum identity, with no new global convergence theorem. The [complete proof](../../../proofs/2xn/bernoulli_momentum/PROOF.md) was written before independent review.
+
+The [75-case root check](ROOT_EXACT_CHECK.json) passed with exact Python Fraction arithmetic at 2026-11-16T13:41:24.022821+00:00. There are no solver variables, assertions, searched period or floating-point decisions. Full [Agent4 proof/code audit](AGENT4_AUDIT.md) and [Agent3 proof audit](AGENT3_AUDIT.md) passed. Full Agent2 review has also passed. The [14-module core](ROOT_REBUILD.json) independently rebuilt at14:06:59UTC; the [original-start leaf](ROOT_ORIGINAL_REBUILD.json) independently compiled at14:33:28UTC over16 byte-verified fresh dependencies from the14+6 union. Full Agent2/Agent4 formal source/hash reviews passed. The original-start theorem uses only unconditional mass normalization and has no scalar-convergence hypothesis. Beta secant-continuity and global convergence remain separate.
+
+The identity gives a bounded increasing diagonal response and a state-dependent momentum coefficient beta in [0,1), including the zero-velocity and rank-one cases. Neither arbitrary-beta heavy-ball stability nor a decreasing global energy follows merely from these bounds. The [user-requested two-row convergence theorem](../two_column_extension_request/REPORT.md) remains open.

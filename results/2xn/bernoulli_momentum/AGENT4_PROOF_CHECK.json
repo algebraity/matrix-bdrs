@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T13:45:50.236777+00:00",
+  "proof_sha256": "b03c695f4576e0f6d49fd28c8fedcabeacb282eec5cc12faecb62cf9c6796716",
+  "checker_sha256": "e93f16339cf4b7959f2f7ff325713ba212397d918bf4bd626ce5cddbe888ef1a",
+  "scope": "Full three-section analytic/source review and75exact Fraction fixtures; no universal convergence claim or new formal binding."
+}

@@ -1,0 +1,54 @@
+{
+  "recorded_utc": "2026-11-16T14:08:19.873666+00:00",
+  "source_hashes": {
+    "/hdd/math/matrix-bdrs/code/2xn/stieltjes_periodic_search/search.py": "a1915d4ca64f65caae39904f708995709c463d76f67c0d84c55dce0052cebf88"
+  },
+  "initial_queries": [
+    {
+      "runtime": ".work/two-row-stieltjes-six-20261116-1404",
+      "period": 6,
+      "terms": 6,
+      "seed": 21116,
+      "variables": 85,
+      "assertions": 168,
+      "query_sha256": "57287a8240147e2103864c7b818b3dc3ce1a8cb178cb616ef8105c7f7241924e"
+    },
+    {
+      "runtime": ".work/two-row-stieltjes-p6-n2-20261116-1407",
+      "period": 6,
+      "terms": 2,
+      "seed": 2162,
+      "variables": 49,
+      "assertions": 100,
+      "query_sha256": "3b5225f6341ff41d76f522f26589e30493daca0a3268c623bd007aa6a90c788f"
+    },
+    {
+      "runtime": ".work/two-row-stieltjes-p6-n3-20261116-1407",
+      "period": 6,
+      "terms": 3,
+      "seed": 2163,
+      "variables": 58,
+      "assertions": 117,
+      "query_sha256": "f120101e28f1320988eb3467fccbec5130f201de58cc4d83ae407a8c58a869fb"
+    },
+    {
+      "runtime": ".work/two-row-stieltjes-p7-n2-20261116-1407",
+      "period": 7,
+      "terms": 2,
+      "seed": 2172,
+      "variables": 56,
+      "assertions": 115,
+      "query_sha256": "789e04f498394471d4e9f70f329752241ed4e33d67e95319fca1cc084fc0d1be"
+    },
+    {
+      "runtime": ".work/two-row-stieltjes-p7-n3-20261116-1407",
+      "period": 7,
+      "terms": 3,
+      "seed": 2173,
+      "variables": 66,
+      "assertions": 134,
+      "query_sha256": "2e709aca1aebbdddd09cea6b271a0240e6c6ea1096ff04513531e778144afa2d"
+    }
+  ],
+  "scope": "Before-use analytic/source audit only; physical-matrix/root/start certification and checked solver proof remain separate."
+}

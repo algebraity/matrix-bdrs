@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T09:38:57.191881+00:00",
+  "stopped_utc": "2026-11-16T09:38:57.191905+00:00",
+  "phase_increment_coefficients_A_B_E": [
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      2,
+      1,
+      1
+    ],
+    [
+      5,
+      2,
+      2
+    ],
+    [
+      12,
+      5,
+      5
+    ]
+  ],
+  "phase_distance_coefficients_A_B_E": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      3,
+      1,
+      1
+    ],
+    [
+      8,
+      3,
+      3
+    ],
+    [
+      20,
+      8,
+      8
+    ]
+  ],
+  "return_term_coefficients_B_E5": [
+    1,
+    1
+  ],
+  "exact_return_box": "20*A+8*B",
+  "clamped_residual_box": "max(20*A+8*B+8*E,B+E5)",
+  "common_coordinate_residual_box": "20*A+8*B+16*e",
+  "arithmetic": "Unbounded exact integer coefficient recurrence; universal comparison supplied by full analytic proof",
+  "scope": "Independent finite coefficient regeneration, no root or new search"
+}

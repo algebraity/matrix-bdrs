@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T05:13:43.497082+00:00",
+  "stopped_utc": "2026-11-16T05:13:45.723667+00:00",
+  "cyclic_orders_checked": [
+    1,
+    20
+  ],
+  "embedded_shape": [
+    6,
+    6
+  ],
+  "embedded_permutation": [
+    3,
+    0,
+    1,
+    2,
+    4,
+    5
+  ],
+  "embedded_inverse": [
+    [
+      "4/15",
+      "2/15",
+      "1/15",
+      "8/15",
+      "0",
+      "0"
+    ],
+    [
+      "8/15",
+      "4/15",
+      "2/15",
+      "1/15",
+      "0",
+      "0"
+    ],
+    [
+      "1/15",
+      "8/15",
+      "4/15",
+      "2/15",
+      "0",
+      "0"
+    ],
+    [
+      "2/15",
+      "1/15",
+      "8/15",
+      "4/15",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1"
+    ]
+  ],
+  "arithmetic": "unbounded exact Fraction",
+  "solver": "none",
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "interval_precision": "not used",
+  "checker_sha256": "a52c1e4c58681dea879827b658c2073e2e71c91b6a98c9701d0c3a25b2006a12",
+  "scope": "Exact averaging identity, not orbit existence or exclusion"
+}

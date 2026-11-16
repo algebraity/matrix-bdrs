@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T13:22:58.647405+00:00",
+  "stopped_utc": "2026-11-16T13:22:58.651353+00:00",
+  "proof_sha256": "36d347f7e78ffdc58721e2d795900bfae2858549ca53a4a51f6df1317a3b508a",
+  "arithmetic": "Exact unbounded Fractions; finite algebra checks supplement full analytic audit",
+  "finite_checks": 173,
+  "scope": "Exact ratio-list maxima/global equality, denominator-cleared residual association, and four-cut/min equivalence on fixed rational cases. Full universal claim uses reviewed algebra; no solver, cycle or formal client is asserted."
+}

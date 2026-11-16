@@ -1,0 +1,11 @@
+{
+  "recorded_utc": "2026-11-16 09:50:38 UTC",
+  "status": "PASS: compiled extensions plus private21-additional-module replay over byte-identical fresh31-module base; both peer audits pass",
+  "structure_manifest_sha256": "53da0c905749e698b0111d2b0c274b3f17ee5e66ffa73f02634019a2f1ba7ed0",
+  "lifts_manifest_sha256": "0aca866420160cffcd81ef277bb23484fcfd21cc4de640feaab5eca5cfbf273d",
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/agent3-nine-extensions-isolated/.work/lean",
+  "log": ".work/lean/CompactNineExtensionsCanonical.log",
+  "updated_utc": "2026-11-16 09:58:38 UTC",
+  "extension_replay_stopped_utc": "2026-11-16 09:53:09.942559 UTC",
+  "all61_union_hashes_match": true
+}

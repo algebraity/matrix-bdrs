@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T06:31:16.415597+00:00",
+  "stopped_utc": "2026-11-16T06:31:16.421728+00:00",
+  "columns": 5,
+  "period": 4,
+  "threshold": 4096,
+  "solver": "none; exact univariate polynomial identities and coefficient signs",
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "arithmetic": "unbounded integer arithmetic; exact binomial translation",
+  "python": "3.14.8",
+  "interval_precision": "not used",
+  "separator_degrees": [
+    0,
+    2,
+    0,
+    1,
+    0
+  ],
+  "quartic_seed_monomials": 70,
+  "strict_noncentral_polynomials": 69,
+  "shifted_noncentral_coefficients_checked": 727,
+  "maximum_coefficient_degree": 12,
+  "uniform_moving_numerator": [
+    8192000,
+    1966080,
+    -63680,
+    40960
+  ],
+  "target_numerator": [
+    8192000,
+    1966080,
+    3752960,
+    -11456
+  ],
+  "strict_fixed_coordinate": 320,
+  "all_real_parameters_at_least_threshold": true,
+  "certificate_sha256": "cbc5a1f753e8d6072782ca48ff3424d4e2ae066c9f2188b5a51afb4460015fad",
+  "checker_sha256": "901ec13fac9a81753b66672aed2f6f7cbb6c1f4f07cc15bd0de9282aa2c43888",
+  "verification": "Entire real tail exact coefficient signs PASS; cyclic-AMGM/phase bridge analytic, new Lean pending",
+  "scope": "Compact alternative to the preserved high-degree tail; no sample interpolation or universal C4 claim"
+}

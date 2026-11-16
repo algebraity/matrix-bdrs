@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T10:27:00.840683+00:00",
+  "stopped_utc": "2026-11-16T10:27:00.848421+00:00",
+  "manifest_sha256": "e26d522d53283ff77e33b57bac012722d0a95f842a0af8ecc4e079c695b79043",
+  "files_checked": 41,
+  "lean_modules": 33,
+  "scope": "Same-root positive8x6 input with rank6 and eight distinct row directions, plus every frozen six-phase original point conclusion",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "method": "Independent SHA256 match after complete prepared leaf/ambient source semantic review; no duplicate compilation"
+}

@@ -1,0 +1,9 @@
+# Agent3 complete local reference-energy caution review
+
+Recorded 2026-11-16T14:39:37.365995+00:00. **PASS** after all four proof sections and the complete finite polynomial checker were read. Proof SHA256 `7d12179ce56b21ce181d364a228c5a0eff0988824248aa7f31815adf0b5270e5`. Fresh exact replay passed 2026-11-16T14:37:40.533022+00:00 through 2026-11-16T14:37:40.533591+00:00; [AGENT3_LOCAL_ENERGY_REPLAY.json](AGENT3_LOCAL_ENERGY_REPLAY.json).
+
+The positive reference two-column curve h is locally invertible because its two column ratios differ. Its ordinary diagonal is conjugate to the endpoint reference M, so the reference inverse-potential curvature is1/nu-1. Taylor expansion at the common fixedpoint correctly gives leading change h'(1)^2/2 times (1-mu)(2nu-1-mu)/nu. Only first-order h/T expansions and second-order zero-gradient potential are needed; no false global conjugacy of the actual multi-column recurrence is assumed.
+
+The checker verifies FULL rational-function identities by polynomial convolution, not sampled values, and independently reconstructs the actual fixed slope. The exact mu=3577/7802,nu=232505/315981 give positive margin8321/631962 and coefficient540865/55815508. Hence the little-o definition proves a positive change for every sufficiently small nonzero epsilon. Both actual attainability and the local reference-energy domain contain these states. The positive actual input diag(x,1)Kdiag(q(x)) with all-one multiplier realizes the used diagonal transition.
+
+This refutes only directly reusing this endpoint-reference energy as a universal Lyapunov function. It gives no explicit epsilon radius, integrated numerical energy value, divergence, instability, cycle, impossibility of a modified energy, or global-convergence conclusion. A new specialized Lean Taylor-obstruction binding is not claimed.

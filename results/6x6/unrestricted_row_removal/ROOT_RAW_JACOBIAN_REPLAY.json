@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T07:54:47.729028+00:00",
+  "stopped_utc": "2026-11-16T07:54:54.272867+00:00",
+  "precision": 150,
+  "jacobian_entries": 656,
+  "worst_scaled_error": "2.02389534081848810185943634800402172611047931562916641482951921489885570257262730322748041825906008872017978865950368449039807789592033812994952568816e-149",
+  "method": "Separate raw quotient six-step recurrence differentiation, auxiliary rows positive/zero, retained individual weights and contrast anchor",
+  "scope": "Numerical model audit only; no six-row root claim"
+}

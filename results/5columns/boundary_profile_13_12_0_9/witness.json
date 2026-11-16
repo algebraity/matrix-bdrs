@@ -1,0 +1,44 @@
+{
+  "columns": 5,
+  "period": 4,
+  "q_exponents": [
+    13,
+    12,
+    0,
+    9,
+    0
+  ],
+  "permutation": [
+    3,
+    0,
+    1,
+    2,
+    4
+  ],
+  "c": [
+    "1/6",
+    "1/6",
+    "1/6",
+    "1/6",
+    "1/3"
+  ],
+  "multiplier_degree": 1,
+  "integer_separator": [
+    "-99196344971958962653375776171857452174466817390424864486954911726385324244131",
+    "19043611185219014870110843453851809478072149619276660714586666746537761437357441024",
+    "-406205787508969284548981734515949558300980337604280488093961660035317049302086656",
+    "406602376762462459145232893523852689501623575215345861570035183893343722392059904",
+    "0"
+  ],
+  "target_dot": "-399411359649577583727390292109543823935617249418788536140963211235578017393986743828480/4433379329",
+  "checked_coefficient_count": 125,
+  "distinct_normalized_coefficient_rows": 33,
+  "search_solver": "Z3 5.4.1.0 QF_LRA; exact rational model",
+  "search_started_utc": "2026-11-16T05:36:52.358148+00:00",
+  "search_stopped_utc": "2026-11-16T05:36:52.420027+00:00",
+  "search_variables": 5,
+  "search_assertions": 34,
+  "trace_sha256": "8b6ec8d650e5a58e2d904cf8d0ca9053a435c93ecdcc933a1044fe417671e12c",
+  "generator_sha256": "8b95b254d16c300e73c4aaa81583628fed136da90333ca3e9f41954525575699",
+  "verification": "Exact retained-face coefficients and negative target; affine boundary bridge analytically audited; specialized Lean pending"
+}

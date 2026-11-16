@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T07:24:12.799709+00:00",
+  "stopped_utc": "2026-11-16T07:24:12.902812+00:00",
+  "arithmetic": "Exact Fraction Laurent/Horner AST evaluation plus independent sparse numerator convolution",
+  "columns": 5,
+  "period": 4,
+  "real_region": "t>=4096",
+  "noncentral_orbit_polynomials": 19,
+  "translated_weighted_positions": 727,
+  "per_case_collect_translation_sign_literals_each_checked": 19,
+  "central_zero_placeholders_guarded_and_not_used_as_actual_coefficient": true,
+  "V_Z_geometry_uniform_target_literals_all_match": true,
+  "manifests": {
+    "cyclic_quartic_square_cone": {
+      "sha256": "f63bb5eceab39ce5d71479f6ad28b4d83c96792d0627b051279fba800df10b11",
+      "files": 17,
+      "modules": 13,
+      "all_files_match": true
+    },
+    "square_profile_8_7_0_4": {
+      "sha256": "bc3c2114fcc7c07612bf9dda8ba1aabc377af6a3263f241aacd4d41e7cc80cfd",
+      "files": 20,
+      "modules": 15,
+      "all_files_match": true
+    },
+    "parametric_quartic_tail": {
+      "sha256": "c60fac57696b17cd36713903a4c54d20ae3dfe61387ed71057409aeb1de8da80",
+      "files": 30,
+      "modules": 23,
+      "all_files_match": true
+    }
+  },
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "hashes": {
+    "results/5columns/parametric_quartic_tail/compact_certificate.json": "cbc5a1f753e8d6072782ca48ff3424d4e2ae066c9f2188b5a51afb4460015fad",
+    "code/5columns/parametric_quartic_tail/audit.py": "7c876c726ecd399ba415863d7c07dd5d33de48f6308871355b31051f9dc45d46",
+    "lean/5columns/cyclic_quartic_center_reduction/QuarticOrbitBasis.lean": "e1df80aef5fe040a9277899fa860abc069e1d8fb0a650d209ce9eab3d48f7a9a",
+    "lean/5columns/parametric_quartic_tail/CompactCollect5.lean": "6028015659bb4be1226b7251f9f670db20fdef2cb1f97307316ee67bffffbfc1",
+    "lean/5columns/parametric_quartic_tail/CompactData5.lean": "a5184439230162eb81460cdaadca70b92908c6cbfa93cae4760302074cce8edb",
+    "lean/5columns/parametric_quartic_tail/CompactExclusion5.lean": "a0ca806a92b3cd3c5aca5b1c86d0d8fa13dee7134b7af4f4de3cb527686d98f4",
+    "lean/5columns/parametric_quartic_tail/CompactPolynomialCases5.lean": "4b04cb149533cf0d8db0daca56714efea346afc2ad1bacaf9555bb7703b239c3",
+    "lean/5columns/parametric_quartic_tail/CompactRaw5.lean": "8d07a83ca1db5e43f665548c44b3208eb40c7619cf3ecf204e6a9a34f1262ff3",
+    "lean/5columns/parametric_quartic_tail/CompactSigns5.lean": "d69a9e6747db7a453e64011127efc2d82d17035adf0bacc731b16edb070a44c7",
+    "lean/5columns/parametric_quartic_tail/CompactTranslationCases5.lean": "7d9c10531232bda69e4414a7c277dd389b3d59d4041384c035b6801d6d3c160b",
+    "lean/5columns/parametric_quartic_tail/MarginalStrip5.lean": "c865bbbece1309ac7a699adb377834a92de88d30259aa11bc7a66688653fba27",
+    "lean/5columns/parametric_quartic_tail/ParametricGeometry5.lean": "481004e8b62561380228230704ee4da37a6ba5c98513f0e3a9a22d5d650b0a39",
+    "code/5columns/parametric_quartic_tail/agent4_lean_polynomials.py": "57009cdbd37f8e16354e5ab1856dbad242d86dc22c152f5f7c84105897f11133"
+  },
+  "scope": "Complete compact-tail polynomial literal/identity and frozen hash audit. Semantic review and independent full Lean rebuild statuses recorded separately."
+}

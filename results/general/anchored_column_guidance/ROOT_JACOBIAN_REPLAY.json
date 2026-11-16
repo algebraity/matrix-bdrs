@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T10:35:28.074922+00:00",
+  "stopped_utc": "2026-11-16T10:35:50.719996+00:00",
+  "dps": 150,
+  "mpmath_version": "1.4.1",
+  "entries_checked": 1870,
+  "worst_absolute_derivative_error": "8.24832818144893264154034436167676778943138739954528199251275755505948739161674523579501453479164111629356291227269426131935820425507156671828485940834e-150",
+  "cases": [
+    {
+      "merge_column": 3,
+      "parameter": "0.375",
+      "variables": 55,
+      "equations": 17,
+      "entries": 935
+    },
+    {
+      "merge_column": 1,
+      "parameter": "1.0",
+      "variables": 55,
+      "equations": 17,
+      "entries": 935
+    }
+  ],
+  "anchor_model_sha256": "924a043ad019c0aede61540c8f66ec248e88eda2993efcb9aec6bbd78a53af31",
+  "physical_model_sha256": "c9d18f7fac1175d42616b8adfd6b8bac7bb9ddc9fad7a4791578b1d35e607c9a",
+  "driver_sha256": "b121c0c5c1c0a41e28c70c06de4c61da10f8d92218071c89149aebfe641befce",
+  "scope": "Independent direct quotient/log differentiation of all return and anchor residuals at interior and exact duplicate endpoint. Numerical guidance audit, not an existence/exclusion certificate.",
+  "replay_script": "code/general/anchored_column_guidance/check_jacobian.py",
+  "replay_script_sha256": "9f1a1e700b29dac247a74c2a5982ab64bdb6afcd7b5514edc4b8318c71a487f6",
+  "replay_script_matches_executed_scratch_bytes": true
+}

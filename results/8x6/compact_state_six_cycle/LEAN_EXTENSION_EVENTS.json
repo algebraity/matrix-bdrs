@@ -1,0 +1,12 @@
+{
+  "recorded_utc": "2026-11-16 10:20:57 UTC",
+  "status": "PASS: same-root structure, row lifts and ambient leaf private verified-base replays; peer audits passed",
+  "structure_manifest_sha256": "e26d522d53283ff77e33b57bac012722d0a95f842a0af8ecc4e079c695b79043",
+  "lifts_manifest_sha256": "e33c9e251b288e773f990bdce83ae401a715bdae73f6043b701bbc534a7b7d2c",
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/agent3-eight-extensions-isolated/.work/lean",
+  "log": ".work/lean/CompactEightExtensionsCanonical.log",
+  "updated_utc": "2026-11-16 10:29:41 UTC",
+  "extension_replay_stopped_utc": "2026-11-16 10:24:30.025165 UTC",
+  "ambient_replay_stopped_utc": "2026-11-16 10:24:32.910389 UTC",
+  "all_frozen_hashes_match": true
+}

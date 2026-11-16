@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T10:01:59.019519+00:00",
+  "stopped_utc": "2026-11-16T10:01:59.021781+00:00",
+  "shape": "arbitrary finite positive conic-row extension with a certified phase solver",
+  "period": "arbitrary positive period",
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "arithmetic": "Exact Fraction proof-constant and source-margin arithmetic",
+  "checker_sha256": "105ccdddfd0a192086798e29c037d3768c0cbd53c5c290d81ddd38659ce2d40d",
+  "proof_sha256": "6eb98792b6e4318cbf9548acf79b68d132b435a8ec2dde7f7b70e44b82879c59",
+  "source_checks": {
+    "12x5": {
+      "packet_sha256": "64625b66e437515ab192e65f677b010d7cc1cc78f180fdd314f8cfdec96ef575",
+      "norm_bound": 128,
+      "source_contraction": "63828137/48828125000000",
+      "packet_contraction": "49453137/48828125000000",
+      "formal_entry_count_factor": 24,
+      "source_radius": "1/100000000000000000000",
+      "source_displacement": "1/1000000000000000000000000000000"
+    },
+    "9x6": {
+      "packet_sha256": "19e42bbc526e8e34c76618678159712d7ff4d28d4681e280194f95f51981e95f",
+      "norm_bound": 256,
+      "source_contraction": "17265631/9765625000000",
+      "packet_contraction": "17265631/9765625000000",
+      "formal_entry_count_factor": 30,
+      "source_radius": "1/100000000000000000000",
+      "source_displacement": "1/1000000000000000000000000000000"
+    }
+  },
+  "output_change_constant": 16,
+  "jacobian_row_change_constant": 640,
+  "explicit_mass_denominator_factor": 256,
+  "new_contraction_bound": "11/40",
+  "new_cube_image_radius_fraction": "2/5",
+  "new_root_distance_radius_fraction": "5/29",
+  "scope": "Arithmetic support for the universal analytic proof; no new root packet, IFT, stability or actual-M openness claim"
+}

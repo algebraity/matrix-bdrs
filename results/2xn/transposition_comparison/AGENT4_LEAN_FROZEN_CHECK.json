@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T14:26:44.822232+00:00",
+  "manifest_sha256": "1be8b3e0a61748dbf0a50059229a2517c3100502a938283d6189697542e2e049",
+  "all_file_hashes": {
+    "code/2xn/transposition_comparison/check_lean.sh": true,
+    "code/general/lean/check.sh": true,
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean": true,
+    "lean/2x2/implicit_energy/ScalarBridge.lean": true,
+    "lean/2xn/transposition_comparison/RowTransposeComparison.lean": true,
+    "lean/general/dynamics/Cycle.lean": true,
+    "lean/general/dynamics/Dynamics.lean": true,
+    "lean/general/projective_reduction/ProjectiveReduction.lean": true,
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean": true
+  },
+  "files": 9,
+  "full_new_source_semantic_audit": true,
+  "own_compile": false,
+  "scope": "All-positive finite INPUT Cauchy comparison, strict nonproportional case, proportional equality and exact actual-original one-step relative row factor; fixture133/274 vs83/171. No OUTPUT/differential/velocity bound or universal convergence."
+}

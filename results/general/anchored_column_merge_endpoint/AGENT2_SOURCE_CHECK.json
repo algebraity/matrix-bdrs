@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T10:46:56.343939+00:00",
+  "source_hashes": {
+    "code/general/anchored_periodic_column_model.py": "924a043ad019c0aede61540c8f66ec248e88eda2993efcb9aec6bbd78a53af31",
+    "code/general/merge_periodic_columns_anchored.py": "b121c0c5c1c0a41e28c70c06de4c61da10f8d92218071c89149aebfe641befce",
+    "code/general/merge_periodic_cycle_columns.py": "c9d18f7fac1175d42616b8adfd6b8bac7bb9ddc9fad7a4791578b1d35e607c9a"
+  },
+  "conditional_full_state_coefficients_A0_B0_delta_e": [
+    20,
+    8,
+    56,
+    150
+  ],
+  "target_box_coefficients": [
+    20,
+    8,
+    57,
+    151
+  ],
+  "example_source_shape": [
+    12,
+    5
+  ],
+  "variables": 55,
+  "equations": 17,
+  "scope": "Exact coefficient/count/source snapshot for the analytic bound; no derivative replay, numerical root, residual or parametercompactness certification"
+}

@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T07:26:47.999722+00:00",
+  "stopped_utc": "2026-11-16T07:26:51.355798+00:00",
+  "decimal_digits": 150,
+  "jacobian_entries": 364,
+  "worst_scaled_error": "1.93224724991349996139787696620761319511679723341199661491271079762041695377688568949642470120581963187247353407869597047573854229308620961085747169473e-149",
+  "method": "Separate raw Sinkhorn quotient/log recurrence with150-digit differentiation; six-composition Jacobians for6/5columns at3mergeparameters",
+  "source_sha256": "c315427fb9f7b9a590a15c52623bfe7ed716541409c0b77b8bd283b3d1b18833",
+  "scope": "Search evaluator only, no5columnendpointclaim"
+}

@@ -1,0 +1,461 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T13:57:31.696238+00:00",
+  "stopped_utc": "2026-11-16T13:57:31.711218+00:00",
+  "method": "Exact Python Fraction arithmetic; no solver or floating point",
+  "cases": 75,
+  "records": [
+    {
+      "columns": 1,
+      "equal_states": true,
+      "one_ratio": true,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 1,
+      "equal_states": false,
+      "one_ratio": true,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 1,
+      "equal_states": false,
+      "one_ratio": true,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 1,
+      "equal_states": false,
+      "one_ratio": true,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 1,
+      "equal_states": false,
+      "one_ratio": true,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 1,
+      "equal_states": true,
+      "one_ratio": true,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 1,
+      "equal_states": false,
+      "one_ratio": true,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 1,
+      "equal_states": false,
+      "one_ratio": true,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 1,
+      "equal_states": false,
+      "one_ratio": true,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 1,
+      "equal_states": false,
+      "one_ratio": true,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 1,
+      "equal_states": true,
+      "one_ratio": true,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 1,
+      "equal_states": false,
+      "one_ratio": true,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 1,
+      "equal_states": false,
+      "one_ratio": true,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 1,
+      "equal_states": false,
+      "one_ratio": true,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 1,
+      "equal_states": false,
+      "one_ratio": true,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 3,
+      "equal_states": true,
+      "one_ratio": true,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 3,
+      "equal_states": false,
+      "one_ratio": true,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 3,
+      "equal_states": false,
+      "one_ratio": true,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 3,
+      "equal_states": false,
+      "one_ratio": true,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 3,
+      "equal_states": false,
+      "one_ratio": true,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 3,
+      "equal_states": true,
+      "one_ratio": true,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 3,
+      "equal_states": false,
+      "one_ratio": true,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 3,
+      "equal_states": false,
+      "one_ratio": true,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 3,
+      "equal_states": false,
+      "one_ratio": true,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 3,
+      "equal_states": false,
+      "one_ratio": true,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 3,
+      "equal_states": true,
+      "one_ratio": true,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 3,
+      "equal_states": false,
+      "one_ratio": true,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 3,
+      "equal_states": false,
+      "one_ratio": true,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 3,
+      "equal_states": false,
+      "one_ratio": true,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 3,
+      "equal_states": false,
+      "one_ratio": true,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 2,
+      "equal_states": true,
+      "one_ratio": false,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 2,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    },
+    {
+      "columns": 2,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    },
+    {
+      "columns": 2,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    },
+    {
+      "columns": 2,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    },
+    {
+      "columns": 2,
+      "equal_states": true,
+      "one_ratio": false,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 2,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    },
+    {
+      "columns": 2,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    },
+    {
+      "columns": 2,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    },
+    {
+      "columns": 2,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    },
+    {
+      "columns": 2,
+      "equal_states": true,
+      "one_ratio": false,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 2,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    },
+    {
+      "columns": 2,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    },
+    {
+      "columns": 2,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    },
+    {
+      "columns": 2,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "equal_states": true,
+      "one_ratio": false,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 3,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "equal_states": true,
+      "one_ratio": false,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 3,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "equal_states": true,
+      "one_ratio": false,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 3,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    },
+    {
+      "columns": 3,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    },
+    {
+      "columns": 5,
+      "equal_states": true,
+      "one_ratio": false,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 5,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    },
+    {
+      "columns": 5,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    },
+    {
+      "columns": 5,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    },
+    {
+      "columns": 5,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    },
+    {
+      "columns": 5,
+      "equal_states": true,
+      "one_ratio": false,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 5,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    },
+    {
+      "columns": 5,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    },
+    {
+      "columns": 5,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    },
+    {
+      "columns": 5,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    },
+    {
+      "columns": 5,
+      "equal_states": true,
+      "one_ratio": false,
+      "strict_probability_mixing": false
+    },
+    {
+      "columns": 5,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    },
+    {
+      "columns": 5,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    },
+    {
+      "columns": 5,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    },
+    {
+      "columns": 5,
+      "equal_states": false,
+      "one_ratio": false,
+      "strict_probability_mixing": true
+    }
+  ],
+  "checker_sha256": "e93f16339cf4b7959f2f7ff325713ba212397d918bf4bd626ce5cddbe888ef1a",
+  "scope": "Finite rational implementation fixtures only; no global two-row convergence claim"
+}

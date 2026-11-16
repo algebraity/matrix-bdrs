@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T11:46:25.566028+00:00",
+  "stopped_utc": "2026-11-16T11:46:25.572496+00:00",
+  "source_sha256": "834e1cc9aa58db73839a542a7de2ca7f0a0e8d1606d4fd14f8efe71d5645cd4a",
+  "reconstructed_previous_source_sha256": "6ee000098c536acc8e042f14d135a69166c7c88f462d432ea07184f5359cac35",
+  "only_reviewed_three_deltas": true,
+  "valid_bootstrap_receipts": [
+    {
+      "source": "results/10x5/remove_row_five_from_uniform_eleven_six_cycle/interval_certificate.json",
+      "sha256": "4db089fa5d8ced5797430073f8481b6c2556cd4afc6411ee42fc527522261a44",
+      "receipt_prefix": "AUTO",
+      "status": "PASS"
+    },
+    {
+      "source": "results/10x5/remove_last_from_weighted_eleven_six_cycle/interval_certificate.json",
+      "sha256": "2f8f635f391e04dc9a91babacdced351134646c0ab6c3a7bcbee99336c3a7a10",
+      "receipt_prefix": "AUTO",
+      "status": "PASS"
+    }
+  ],
+  "duplicate_checker_receipt_rejected_without_file_mutation": true,
+  "no_children_launched": true,
+  "no_registry_or_source_files_modified": true,
+  "scope": "Complete orchestration semantic read plus exact delta reconstruction and bootstrap/independence gate checks; numerical guidance and global worker allocation remain parent-owned"
+}

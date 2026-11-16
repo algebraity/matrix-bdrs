@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T10:40:45.694860+00:00",
+  "stopped_utc": "2026-11-16T10:40:45.733609+00:00",
+  "method": "Independent reduced-fraction count equality, gcd minimal denominator, exact source physical-data match; no huge matrix expansion",
+  "records": [
+    {
+      "source_shape": [
+        8,
+        6
+      ],
+      "uniform_rows": "10000000000000000000000000000000000000000596839518573",
+      "digits": 53,
+      "residue": 1,
+      "gcd_counts": 1,
+      "all_counts_positive_exact": true
+    },
+    {
+      "source_shape": [
+        9,
+        6
+      ],
+      "uniform_rows": "250000000000000000000000000000000000000005203512694357",
+      "digits": 54,
+      "residue": 5,
+      "gcd_counts": 1,
+      "all_counts_positive_exact": true
+    },
+    {
+      "source_shape": [
+        12,
+        5
+      ],
+      "uniform_rows": "1000000000000000000000000000000000000000021331197957",
+      "digits": 52,
+      "residue": 2,
+      "gcd_counts": 1,
+      "all_counts_positive_exact": true
+    }
+  ],
+  "witness_sha256": "90792251135d0e2abaef8ae349706b250ab778c3bae7359c22139cca1ce2bb34",
+  "old_integer_packet_unchanged": "00413112a80e99836267f152c938f496b82036963df32ae330392145b59e433b"
+}

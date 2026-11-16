@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T14:19:48.497070+00:00",
+  "stopped_utc": "2026-11-16T14:19:48.512537+00:00",
+  "cases": 75,
+  "cells": 255,
+  "arithmetic": "Independent exact Fraction cell-difference and positive row dot-products",
+  "checker_sha256": "f6eb8a92cb9760b7abd5f48e12e88b3bc35c31f90436831c2b8cc126e2708bb0",
+  "proof_sha256": "50628e79e05c57b316ce3aa62a6120d85055951a17b6ec5e622c4d2244a89b99",
+  "scope": "Finite rational calibration only; universal log/cosh and convergence discussion require the separately read complete proof.",
+  "solver": null
+}

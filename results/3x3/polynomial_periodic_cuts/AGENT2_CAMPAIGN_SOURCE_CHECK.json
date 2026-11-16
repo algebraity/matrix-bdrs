@@ -1,0 +1,26 @@
+{
+  "agent": "Agent2",
+  "started": "2026-11-16T13:28:14.368187+00:00",
+  "stopped": "2026-11-16T13:28:14.373364+00:00",
+  "status": "PASS complete source/semantic audit; no solver or worker launched",
+  "source_hashes": {
+    "/hdd/math/matrix-bdrs/code/3x3/periodic_smt_campaign/query.py": "6d4128e2d2e1406d1ad82fb1a74180983a9b01509fffb7e42cf2df11bfa34019",
+    "/hdd/math/matrix-bdrs/code/3x3/periodic_smt_campaign/worker.py": "78b0f17a9f5dccae35d6d551d37b9e82ffbd5fcd263877329d0e53896fa709f0",
+    "/hdd/math/matrix-bdrs/code/3x3/periodic_smt_campaign/launch.py": "c174cae7dcac6b8f62e03fc84e2387d77135b4786dea5dc996182d144c0acc78"
+  },
+  "proof_hashes": {
+    "/hdd/math/matrix-bdrs/proofs/3x3/polynomial_periodic_cuts/PROOF.md": "36d347f7e78ffdc58721e2d795900bfae2858549ca53a4a51f6df1317a3b508a",
+    "/hdd/math/matrix-bdrs/proofs/3x3/polynomial_periodic_cuts/STRUCTURAL_BOUNDS.md": "8a4372f1efa27f7c13fd00bc8235dd6f495c307e81abacc7581c50162ba25270",
+    "/hdd/math/matrix-bdrs/proofs/3x3/polynomial_periodic_cuts/PAIR_PRODUCT.md": "50b42432d91f096ea5e0f3ddd2d45328bef324baecf521bd9a81dff224492135"
+  },
+  "all_three_sources_read": true,
+  "cuts_mathematically_necessary": true,
+  "exact_maxima_attainment": true,
+  "nonstrict_boundary_preserved": true,
+  "phase_zero_free": true,
+  "constant_direction_sequence_only_excluded": true,
+  "rank_two_query_is_explicit_subfamily": true,
+  "pair_product_all_positive_gauges": true,
+  "solver_result_verification_scope": "SAT_CANDIDATE_UNVERIFIED and UNSAT_UNVERIFIED only; no proof-checked UNSAT; independent point certification required",
+  "formal_scope": "Old component results fully formal; newly assembled profile/gauge/polynomial and optional pair-product literal clients pending separate A3 verification."
+}

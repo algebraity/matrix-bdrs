@@ -1,0 +1,16 @@
+{
+  "started_utc": "2026-11-16T03:42:10.878560+00:00",
+  "stopped_utc": "2026-11-16T03:42:10.900712+00:00",
+  "columns": 5,
+  "rotating_period": 5,
+  "symmetry_sample_count": 10,
+  "ordered_support_pairs": 90,
+  "strict_gradient_component_comparisons": 450,
+  "solver": "none",
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "arithmetic": "unbounded exact rational; symbolic positive log2 factor",
+  "python": "3.14.8",
+  "interval_precision": "not used",
+  "status": "PASS: dihedral finite-filter obstruction only"
+}

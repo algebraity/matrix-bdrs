@@ -1,0 +1,170 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T09:38:57.167632+00:00",
+  "stopped_utc": "2026-11-16T09:38:57.177969+00:00",
+  "manifest_sha256": "bcf3f75c80d84e9b286c0a21ae242d991ab8904710652c43c9da8c24a3854f09",
+  "files_checked": 38,
+  "lean_modules": 31,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "final_object_utc": "2026-11-16 09:35:49.601313 UTC",
+  "scope": "Unconditional positive10x6 original BDRS counterexample with fixed rational positive probability row masses and uniform c=1/6; positive actual input/start; six distinct actual matrix-tail phases, least tail period6 and nonconvergence. Rank/row distinctions/root identity/stability remain separate",
+  "files": [
+    {
+      "path": "code/10x6/compact_state_six_cycle/check_lean.sh",
+      "sha256": "a5676a0f00b28f209456c4746befc4c51bf1f273d2f4f3c4e4c041ae13d1aefd"
+    },
+    {
+      "path": "code/10x6/compact_state_six_cycle/generate_shooting_lean.py",
+      "sha256": "2eb7afcbb0d49ae9f87243915fb2f5efc53fe55709897c60243ac64e10a03bb7"
+    },
+    {
+      "path": "code/general/lean/check.sh",
+      "sha256": "130172884add6046fbc2183a354c23bca6c0520d85d2d5b73d5e824f501446ff"
+    },
+    {
+      "path": "lean/10x6/compact_state_six_cycle/CompactTenCenterBounds.lean",
+      "sha256": "2311491c98ec2cadb29745450441506c5fbbc4985c269548fd4d849c4b77d970"
+    },
+    {
+      "path": "lean/10x6/compact_state_six_cycle/CompactTenCounterexample.lean",
+      "sha256": "032bbbed00b1728cdf17c939b207daec84b05887dcf96f99383664f8e3c2e232"
+    },
+    {
+      "path": "lean/10x6/compact_state_six_cycle/CompactTenData.lean",
+      "sha256": "a87ab18b3b4e2484ea6b36fd3415f4b35b9f3194d8633316593f2fdcbf9450f0"
+    },
+    {
+      "path": "lean/10x6/compact_state_six_cycle/CompactTenIntegerChecks.lean",
+      "sha256": "ca25d84d2aac562edb8c62dac4b77912c3c6b74900adb638419525d43d29b23b"
+    },
+    {
+      "path": "lean/10x6/compact_state_six_cycle/CompactTenPhysical.lean",
+      "sha256": "a6e22d2b797e19df4ff0b4a5bf4bb60e3d76c2cc70d5b7b16092a8ee89bf5a7c"
+    },
+    {
+      "path": "lean/10x6/compact_state_six_cycle/CompactTenProbabilities.lean",
+      "sha256": "4ac47aa76bd0d6fd266c9dd18d74c72bf213988e63e1c68fe88e19bcb4ccf6e1"
+    },
+    {
+      "path": "lean/10x6/compact_state_six_cycle/CompactTenRoot.lean",
+      "sha256": "65a9a670c22aa63b25124e02f8dd682abc6a53a1d85b0bc3e56a08729f74423d"
+    },
+    {
+      "path": "lean/10x6/compact_state_six_cycle/CompactTenRounding.lean",
+      "sha256": "68cc95dd326f929692f0e91574a81eabd58ee34f4297d832ae57ac507f5d2725"
+    },
+    {
+      "path": "lean/10x6/compact_state_six_cycle/CompactTenSelectorCheck.lean",
+      "sha256": "06c51ea6acfe8de8706cccf93cc70653b62c5e1567cfa06423f2a9e59d169659"
+    },
+    {
+      "path": "lean/general/dynamics/Cycle.lean",
+      "sha256": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f"
+    },
+    {
+      "path": "lean/general/dynamics/Dynamics.lean",
+      "sha256": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2"
+    },
+    {
+      "path": "lean/general/finite_newton/FiniteNewtonBounds.lean",
+      "sha256": "66dbaf2df7bac8d5b08a75e4ae411c50bea04d0f1ac96d38d17da7124d724e78"
+    },
+    {
+      "path": "lean/general/finite_newton/FiniteNewtonRoot.lean",
+      "sha256": "a19491c6a1ceaa2ced4d4038e8ab822f9438647c34e2961aeb4bc2dbbddcab52"
+    },
+    {
+      "path": "lean/general/periodic_state_multiple_shooting/PosteriorIntervalBounds.lean",
+      "sha256": "b1d83608bf59977d98a7542cdadd23ced32d628b227bb3ad687d3ec31d5703f2"
+    },
+    {
+      "path": "lean/general/periodic_state_multiple_shooting/ShootingCenterApprox.lean",
+      "sha256": "c79ff9157a6259caa6c2f771e8a57528b89e55860a88d2a2ea80d4e20d5c42dc"
+    },
+    {
+      "path": "lean/general/periodic_state_multiple_shooting/ShootingDerivative.lean",
+      "sha256": "28452779ad39b7083b9ef0193152001da07ac384c258f75d94bc354799f69f42"
+    },
+    {
+      "path": "lean/general/periodic_state_multiple_shooting/ShootingIntegerCenter.lean",
+      "sha256": "e71ad19d95352d8708cc73d898e2b396e0a77e1d338a6cb5d5c5e90cb0c607cf"
+    },
+    {
+      "path": "lean/general/periodic_state_multiple_shooting/ShootingModel.lean",
+      "sha256": "3eab2b5e59421b3d47375e9d997ff73a5e8fc110415d23d5206753ff96d6c02d"
+    },
+    {
+      "path": "lean/general/periodic_state_multiple_shooting/ShootingRoot.lean",
+      "sha256": "4b245546b4e8c72380a2dddcbc81f931beece73744d75aa2989f4427db0b25a7"
+    },
+    {
+      "path": "lean/general/periodic_state_multiple_shooting/ShootingScalarBounds.lean",
+      "sha256": "50af7aeb052bf8619e0d0ee5a6c49b9f06cd7d4d8569021631bd481aaef0877f"
+    },
+    {
+      "path": "lean/general/periodic_state_multiple_shooting/ShootingVariation.lean",
+      "sha256": "9cf2a1b10255098c9a3a151e49740e10378d9585940ec653c1938209e2930399"
+    },
+    {
+      "path": "lean/general/projective_cycle_realization/PositiveStateOrbit.lean",
+      "sha256": "4a816fdf34196712401125b426e6facbf161c1bc2ea2b4fbc236a530766f4cd3"
+    },
+    {
+      "path": "lean/general/projective_cycle_realization/PositiveStateRealization.lean",
+      "sha256": "d4e59996e802739c73f799567d522f8d39f2feff7421818ccd907ddd61301031"
+    },
+    {
+      "path": "lean/general/projective_cycle_realization/ProjectiveLift.lean",
+      "sha256": "812a0e9c050810fd3ede9de06eef5c0fb6f1171482d7484762b6918b2cc550b9"
+    },
+    {
+      "path": "lean/general/projective_cycle_realization/ProjectivePeriod.lean",
+      "sha256": "c4bb5e597cd2a0d346034938c04b7c0c67b3e8a1c02cdab39acd14d8a6105340"
+    },
+    {
+      "path": "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "sha256": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8"
+    },
+    {
+      "path": "lean/mx6/rational_seed_parameter_certificate/AffinePosterior.lean",
+      "sha256": "0ff58fb97032a29e95adafb3f19dcf66b0d8c25c6cf12918c593fe585dc18e77"
+    },
+    {
+      "path": "lean/mx6/rational_seed_parameter_certificate/ClosedBallRoot.lean",
+      "sha256": "bdfbcb85904f0174517bd06aada8615a352d94b74fd39175ff53b84a084c4fc0"
+    },
+    {
+      "path": "lean/mx6/rational_seed_parameter_certificate/ModelBounds.lean",
+      "sha256": "cdceefe54af37c320eb1c91a8b9221087febaa2fed4cb526dcd15690958aa554"
+    },
+    {
+      "path": "lean/mx6/rational_seed_parameter_certificate/ModelDerivative.lean",
+      "sha256": "af2b3a1ec63d08e5967b2488946029ea741b3a72156d9e356b917409f31b3570"
+    },
+    {
+      "path": "lean/mx6/rational_seed_parameter_certificate/QuotientBounds.lean",
+      "sha256": "003c6db4387c8ef1336b1cb892ff2fe9b787bf3d4e7f8427ccd1466678e38eb5"
+    },
+    {
+      "path": "results/10x6/compact_state_six_cycle/AGENT4_DYADIC_CENTER_PACKET.json",
+      "sha256": "56b324b1441142822031096a77da12105fcccd9958b90d77c43ebebb8c22429b"
+    },
+    {
+      "path": "results/10x6/compact_state_six_cycle/AGENT4_ROUNDING512_PACKET.json",
+      "sha256": "6d99fce5744df7b594b1cfca532e44a45b205b47aa51632557427d4b284aa5bd"
+    },
+    {
+      "path": "results/10x6/compact_state_six_cycle/interval_certificate.json",
+      "sha256": "92e2cd36d92ba6fa61fca6c5992c611684689e3bed5428019f264f734cec49a4"
+    },
+    {
+      "path": "results/10x6/compact_state_six_cycle/shooting_packet.json",
+      "sha256": "52ee0e8531031ef93a2884839d29973bc8d0351517b44e26747be7138f099b2c"
+    }
+  ],
+  "method": "Independent SHA256 match after full concrete source and exact literal audits; no duplicate compilation"
+}

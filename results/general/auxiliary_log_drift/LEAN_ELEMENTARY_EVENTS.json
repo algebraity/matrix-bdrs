@@ -1,0 +1,32 @@
+{
+  "recorded_utc": "2026-11-16 11:43:26 UTC",
+  "final_object_utc": "2026-11-16 11:42:43.947073 UTC",
+  "status": "PASS: complete clean15-module replay with exact frozen hashes and standard axioms",
+  "manifest_sha256": "96e0765c0a4ed292aa26f7b2537a1cb9a8a4f91432a55c7bda1249fb9b3be480",
+  "modules": 15,
+  "files": 17,
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "precision": "Exact symbolic Lean proof; no interval arithmetic",
+  "period": "Arbitrary positive finite period, modulo-p or finite permutation",
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/agent3-auxiliary-elementary-isolated/.work/lean",
+  "log": ".work/agent3-auxiliary-elementary-independent-lean.log",
+  "agent3_rebuild": {
+    "status": "PASS",
+    "recorded_utc": "2026-11-16 11:45:42 UTC",
+    "final_top_object_utc": "2026-11-16 11:44:28.499145 UTC",
+    "exit_code": 0,
+    "method": "Complete15-module canonical driver from an empty isolated object cache",
+    "manifest_sha256": "96e0765c0a4ed292aa26f7b2537a1cb9a8a4f91432a55c7bda1249fb9b3be480",
+    "frozen_files_matched": 17,
+    "modules": 15,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "cache": "/hdd/math/matrix-bdrs/.work/agent3-auxiliary-elementary-isolated/.work/lean",
+    "log": ".work/agent3-auxiliary-elementary-independent-lean.log"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T09:37:22.703946+00:00",
+  "stopped_utc": "2026-11-16T09:37:22.703974+00:00",
+  "shape": "any finite positive kernel; residual-count example n=6",
+  "period": 6,
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "arithmetic": "Exact integer recurrence coefficients and nonnegative coefficient comparisons",
+  "proof_sha256": "87d96a3f2af0dfad64311f2def36480f03adf87146871534638a8e3d3d026dc7",
+  "phase4_coefficients_A_B_E": [
+    20,
+    8,
+    8
+  ],
+  "direct_phase5_coefficients_B_E5": [
+    1,
+    1
+  ],
+  "exact_return_radius_A_B": [
+    20,
+    8
+  ],
+  "common_residual_radius_A_B_e": [
+    20,
+    8,
+    16
+  ],
+  "common_radius_minus_phase5_A_B_e": [
+    20,
+    7,
+    14
+  ],
+  "verification": "Complete proof written; independent analytic and specialized Lean audit pending"
+}

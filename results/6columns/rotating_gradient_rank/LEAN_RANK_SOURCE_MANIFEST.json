@@ -1,0 +1,35 @@
+{
+  "recorded_utc": "2026-11-16 07:53:28 UTC",
+  "final_object_utc": "2026-11-16 07:52:35.584784 UTC",
+  "columns": 6,
+  "period_addressed": 6,
+  "scope": "Exact rotating-gradient factorization and rankC(1/q)<=rankK<=number of rows for arbitrary positive inputs/kernel/marginals; no covariance or recurrence assumption; rank>=3/density/rank3 refinements not formal here",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "local_import_closure": [
+    "lean/6columns/rotating_gradient_rank/GradientRank6.lean",
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/no_period_two/NoPeriodTwo.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean"
+  ],
+  "dependency_order": [
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean",
+    "lean/general/no_period_two/NoPeriodTwo.lean",
+    "lean/6columns/rotating_gradient_rank/GradientRank6.lean"
+  ],
+  "files": {
+    "code/6columns/rotating_gradient_rank/check_rank_lean.sh": "9790ede2d5f2f1e8679c4535a0f355f3960d8d5eadbd4bb3ae68c2562360d477",
+    "code/general/lean/check.sh": "130172884add6046fbc2183a354c23bca6c0520d85d2d5b73d5e824f501446ff",
+    "lean/6columns/rotating_gradient_rank/GradientRank6.lean": "753cc2ef47c82b4e7f1bffb74f326155b72e8b159113aef11089cc87cb63e734",
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "lean/general/no_period_two/NoPeriodTwo.lean": "60036ca1a5f73ba133ae2fafc8c7ee62b9eb2af58bd7b88f4a2300c6f5448426",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8"
+  }
+}

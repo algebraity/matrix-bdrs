@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T08:54:05.815528+00:00",
+  "stopped_utc": "2026-11-16T08:54:05.869207+00:00",
+  "packet_sha256": "fe1e9013a113bcf9b93c319ff24047a51e7c4e7d9cbbbee0901bd089ef9117ba",
+  "shooting_packet_sha256": "00013dacbd69627f06f1ab8dabdd221cded2c49c228fd7141ca691a4513fc50e",
+  "checker_sha256": "5a0050948c0a39609c6a60cd78b0459e658cd07e8459c6c70b13a9a9352025d1",
+  "exact_row_probability_rounding_checks": 360,
+  "frozen_row_table_error_checks": 360,
+  "frozen_column_table_error_checks": 360,
+  "calibration_interval_checks": 24,
+  "posterior_error_upper": "1/281474976710656",
+  "center_ratio_error_upper": "1/100000000000000000000000000000000000000",
+  "center_jacobian_error_below_1e_minus_10": true,
+  "arithmetic": "Exact Fraction intervals, independently of exporter's cross-multiplied integer comparisons",
+  "scope": "Complete P512/H finite interface and source association; separate analytic rounding/Newton proofs give its mathematical implication. No numerical estimates or exporter imports"
+}

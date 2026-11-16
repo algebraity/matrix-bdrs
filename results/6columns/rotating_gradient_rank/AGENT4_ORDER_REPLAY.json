@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T08:06:09.352703+00:00",
+  "stopped_utc": "2026-11-16T08:06:09.353190+00:00",
+  "columns": 6,
+  "period": 6,
+  "arithmetic": "Exact Fraction and fraction-free integer Bareiss determinants",
+  "solver": null,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "controls": [
+    {
+      "h": [
+        8,
+        3,
+        4,
+        5,
+        5,
+        3
+      ],
+      "determinant": 15624,
+      "weighted_pairing": "53831/17280",
+      "all_coordinate_products_nonnegative": true,
+      "gradients_distinct": true
+    },
+    {
+      "h": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "determinant": 7,
+      "weighted_pairing": "0",
+      "all_coordinate_products_nonnegative": true,
+      "gradients_distinct": true
+    }
+  ],
+  "hashes": {
+    "code/6columns/rotating_gradient_rank/independent_order_audit.py": "e53c0cf6aab62cff80536a5050d5ed2782f52b5e45dceac9841d9b6b2004daf3",
+    "proofs/6columns/rotating_gradient_rank/OPPOSITE_ORDER.md": "1349ecca4dabe1d8adef6acf27085318e5a4a039cd969eaa4e702fa72ebe3bea",
+    "code/6columns/rotating_gradient_rank/check_order.py": "ae267ec6d836d6add56ff349e4bfd9296cd4a2946eefe5b9691060777f2b57f8"
+  },
+  "scope": "Fixed controls for the universal analytic opposite-order theorem; no actual kernel cycle"
+}

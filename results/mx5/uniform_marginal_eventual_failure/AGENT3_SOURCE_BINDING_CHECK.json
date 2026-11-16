@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T10:47:08.635753+00:00",
+  "stopped_utc": "2026-11-16T10:47:08.679797+00:00",
+  "same_physical_keys_checked": [
+    "shape",
+    "period",
+    "kernel",
+    "row_marginals",
+    "column_marginals",
+    "state_centers",
+    "rational_preconditioner"
+  ],
+  "source_hashes": {
+    "results/12x5/compact_state_six_cycle/interval_certificate.json": "a9829ab021a72d1dd700498fe79c0276e535ada54d2f61cb517996c88d270061",
+    "results/12x5/nondegenerate_cycle/state_refinement_certificate.json": "3a5e4800b3b67637078d298909359bb53fbbf33cf002c408e7b9aebfcc65076c",
+    "results/12x5/nondegenerate_cycle/stable_graph_certificate.json": "f965b9af345d02031ca0e0cc3bcb831c9a339a10646d1baa6e63761132c780c7",
+    "results/mxn/compact_uniform_replication/witness.json": "90792251135d0e2abaef8ae349706b250ab778c3bae7359c22139cca1ce2bb34",
+    "proofs/mx5/uniform_marginal_eventual_failure/PROOF.md": "04785876c2b231b8bc23628e82d5e21cdb17eab71c86912d0d451e769b34ea65"
+  },
+  "explicit_count": "1000000000000000000000000000000000000000021331197957",
+  "source_graph_and_nonlinear_theorem": "Previously independently audited source premises reused; new deduction reviewed in full, no graph recomputation",
+  "scope": "Exact source/count binding only; no effective threshold, expanded integer array, rational bad start or new root"
+}

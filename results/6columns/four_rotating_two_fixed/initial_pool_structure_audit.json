@@ -1,0 +1,25 @@
+{
+  "started_utc": "2026-11-16T04:52:58.144348+00:00",
+  "stopped_utc": "2026-11-16T04:52:58.154677+00:00",
+  "source_path": "code/general/embedded_four_cycle_search.py",
+  "source_sha256": "5b5e9637787810202dac40cb3abd5cfd51564402a9f2c7d545068c12bbd0320a",
+  "scope": "Exact structural audit of the original default first pool; no feasibility or cycle conclusion",
+  "rng_seed": 2401,
+  "seed_trials": 512,
+  "period_spread_counts": {
+    "period2_spread12": 128,
+    "period4_spread24": 128,
+    "period4_spread40": 128,
+    "period4_spread64": 128
+  },
+  "deduplicated_period_counts": {
+    "1": 41,
+    "2": 109,
+    "4": 384
+  },
+  "full4_chirality_counts": {
+    "chiral_both_channels": 364,
+    "achiral": 20
+  },
+  "finding": "period and spread use same i%4; all period2 draws restricted to spread12; every chiral dyadic4seed has both odd coefficients nonzero"
+}

@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T10:27:00.848600+00:00",
+  "stopped_utc": "2026-11-16T10:27:00.856191+00:00",
+  "manifest_sha256": "e33c9e251b288e773f990bdce83ae401a715bdae73f6043b701bbc534a7b7d2c",
+  "files_checked": 58,
+  "lean_modules": 50,
+  "scope": "Every m>=8 has positive m-by-six original failure with uniform column probabilities, positive row probabilities, six distinct phases and least tail period6; row directions may repeat",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "method": "Independent SHA256 match after complete prepared leaf/ambient source semantic review; no duplicate compilation"
+}

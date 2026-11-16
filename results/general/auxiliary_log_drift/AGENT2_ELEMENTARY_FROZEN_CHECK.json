@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T11:44:52.574309+00:00",
+  "stopped_utc": "2026-11-16T11:44:52.575213+00:00",
+  "manifest_sha256": "96e0765c0a4ed292aa26f7b2537a1cb9a8a4f91432a55c7bda1249fb9b3be480",
+  "files_matched": 17,
+  "lean_modules": 15,
+  "axioms_reported": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Elementary actual-original auxiliary KL gain/monotonicity/equality for every positive start/iteration and exact finite-period KL/product identity with strict product>1 for a nonconstant actual projective cycle; local compactness/convergence/exponential-drift layers excluded",
+  "method": "Full four-source semantic read and frozen-file SHA256 matching; no duplicate compilation",
+  "excluded_layers": "Local-basin/compactness convergence equivalence and exponential drift; literal p-step auxiliary factor and quantitative Lambda bound not explicit new tops"
+}

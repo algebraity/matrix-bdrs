@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "checked_utc": "2026-11-16T11:05:34.678287+00:00",
+  "manifest_sha256": "39971ae5d710b63168b2df013ae88119f4d73953435041b7c3dad78679d7435f",
+  "unchanged_generic_lean_sources": 22,
+  "shape_specific_base_sources": 9,
+  "all_frozen_comparison_bodies_unchanged": true,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Unconditional positive original7x6 uniform-column probability-marginal counterexample, six distinct actual matrix phases, least tail period6 and nonconvergence; rank/row distinctions/root identity/stability excluded from this base top"
+}

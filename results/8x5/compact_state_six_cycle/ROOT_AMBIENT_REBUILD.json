@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T12:52:38.995098+00:00",
+  "stopped_utc": "2026-11-16T12:52:47.326086+00:00",
+  "manifest_sha256": "9aba08375c4362137393942284adc53c6af45a283bce90873f285e9bcb5c0b66",
+  "all_frozen_hashes_match": true,
+  "files_checked": 63,
+  "base_independent_rebuild": "results/8x5/compact_state_six_cycle/ROOT_LIFTS_REBUILD.json",
+  "base_manifest_sha256": "aea77ef1404f90378a2da1e9c17c235141c883ba2f72117086c64d5e3ecf17fb",
+  "base_modules_reused": 50,
+  "new_modules_compiled": [
+    "lean/mxn/positive_column_splitting/PositiveColumnSplit.lean",
+    "lean/mxn/positive_column_splitting/ColumnFailureLift.lean",
+    "lean/8x5/compact_state_six_cycle/CompactEightFiveAmbientLifts.lean"
+  ],
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-compact-eight-five-ambient-isolated/.work/lean",
+  "canonical_whole_driver_run": false,
+  "compiler_wrapper": "code/general/lean/check.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/root-compact-eight-five-ambient-independent-lean.log",
+  "scope": "Everym>=8,n>=5 withsuitablepositiveprobabilitymarginals/validstart andleast-sixnonconvergentactualtail; row/columncopiesmayrepeatdirections.3addedmodules overbyteverifiedfresh50modulepoint/liftchain,63sources checked.",
+  "method": "Unchanged cryptographically checked base sources and byte-identical freshly rebuilt root oleans copied; every additional extension module independently compiled in dependency order."
+}

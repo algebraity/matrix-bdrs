@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T11:32:29.071095+00:00",
+  "stopped_utc": "2026-11-16T11:32:29.098459+00:00",
+  "closures": [
+    {
+      "manifest": "LEAN_STRUCTURE_SOURCE_MANIFEST.json",
+      "manifest_sha256": "c5a989cea4406e583ec1a767e63648697856c0551d484b0551ad16cd40c351da",
+      "files": 41,
+      "unchanged_shared_seven_ambient_files": 23,
+      "status": "PASS"
+    },
+    {
+      "manifest": "LEAN_LIFTS_SOURCE_MANIFEST.json",
+      "manifest_sha256": "30dd48a8aaa5870266105912d5034c4a8aeb09c930fe4b7f94edb97b06998560",
+      "files": 58,
+      "unchanged_shared_seven_ambient_files": 41,
+      "status": "PASS"
+    },
+    {
+      "manifest": "LEAN_AMBIENT_LIFTS_SOURCE_MANIFEST.json",
+      "manifest_sha256": "54d7025655f24ee32d1264af033c902b4d9e8ef0b0cc549a9c1179f40397f75b",
+      "files": 63,
+      "unchanged_shared_seven_ambient_files": 44,
+      "status": "PASS"
+    }
+  ],
+  "comparisons": [
+    {
+      "source": "lean/11x5/compact_state_six_cycle/CompactElevenFiveStructure.lean",
+      "sha256": "39172e0f0f568666b32bec122ebf4d4724dd855cf66ccb94dc1bf7950adf63e6",
+      "exact_after_explicit_names_doc_and_row_threshold12_to11": true
+    },
+    {
+      "source": "lean/11x5/compact_state_six_cycle/CompactElevenFiveStrongCounterexample.lean",
+      "sha256": "e261d473b3d35c1278f339bb92d0332362b377e60e6e8d7a0800e6bb75e43939",
+      "exact_after_explicit_names_doc_and_row_threshold12_to11": true
+    },
+    {
+      "source": "lean/11x5/compact_state_six_cycle/CompactElevenFiveRowLifts.lean",
+      "sha256": "1ca184fb6fac5d3df050e2fda2afb914446fc392952a6c6dad40568117f1effb",
+      "exact_after_explicit_names_doc_and_row_threshold12_to11": true
+    },
+    {
+      "source": "lean/11x5/compact_state_six_cycle/CompactElevenFiveAmbientLifts.lean",
+      "sha256": "8ef626598c96f5a0cb38e50d0febf4e44ba82baf67205eaa63b8979e42045e28",
+      "exact_after_explicit_names_doc_threshold7_to11_columns6_to5": true
+    }
+  ],
+  "scope": "Full optional source semantics and exact final closures; no duplicate compiler or inference of root rebuild completion"
+}

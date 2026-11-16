@@ -1,0 +1,29 @@
+{
+  "started_utc": "2026-11-16T04:41:13.559070+00:00",
+  "stopped_utc": "2026-11-16T04:41:13.745761+00:00",
+  "matrix_size": [
+    26,
+    6
+  ],
+  "period": 6,
+  "solver": "none; explicit rational algebra",
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "arithmetic": "unbounded exact rational/integer",
+  "interval_precision": "not used",
+  "python": "3.14.8",
+  "all_six_gradient_phases": "PASS",
+  "original_steps_checked_per_input": 8,
+  "input_types_checked": [
+    "rational",
+    "integer"
+  ],
+  "same_original_start_and_identical_updated_matrices": "PASS",
+  "six_distinct_matrix_phases": "PASS",
+  "distinct_row_pairs_checked": 325,
+  "crossratio_upper_envelopes_and_attainment": "PASS",
+  "largest_crossratio_exponent": 64,
+  "source_sha256": "9e4024812b74a5dfd2102105b3a8f5880f41030a3b7b4f501bc9461b34f87211",
+  "checker_sha256": "7982c20166eabd55afee37bffce962bcef5e84edded5c10e101b5957f4bc650c",
+  "verification": "exact arithmetic PASS; full new family Lean binding pending"
+}

@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T08:02:50.294439+00:00",
+  "stopped_utc": "2026-11-16T08:03:16.680355+00:00",
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-primitive6-isolated/.work/lean",
+  "all_frozen_hashes_match": true,
+  "files_checked": 8,
+  "manifest_sha256": "7fac10dd72a0c335a97adcbdc4e3a49f6df0a90bd1190b59924d73ccf9f473ed",
+  "entrypoint": "code/6columns/rotating_gradient_rank/check_primitive_lean.sh",
+  "log": "/hdd/math/matrix-bdrs/.work/primitive6-independent-lean.log",
+  "scope": "Full reciprocal proper-component obstruction from only opposite actual phases and half-turn-invariant positive column masses; arbitrary gauges, no covariance; nonzero primitive condition for six distinct rotations and concrete q reciprocal(7,2,4,5,4,2) exclusion"
+}
