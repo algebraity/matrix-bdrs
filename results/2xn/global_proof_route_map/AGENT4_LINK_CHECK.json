@@ -1,0 +1,9 @@
+{
+  "author": "agent4",
+  "utc": "2026-11-16T19:39:31.294551+00:00",
+  "status": "PASS local navigation links",
+  "report_sha256": "6d5dff28e859710bf235514046a78568e7cf6be5d1b6679b083f90ae0aee1b08",
+  "local_links": 32,
+  "missing": [],
+  "scope": "Navigation/link check only. No new mathematical result, solver, quadrature or numerical control."
+}

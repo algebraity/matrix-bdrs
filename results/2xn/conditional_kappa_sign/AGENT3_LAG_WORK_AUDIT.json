@@ -1,0 +1,15 @@
+{
+  "status": "FULL_ANALYTIC_READ_PASS",
+  "utc": "2026-11-16T19:26:03.103436+00:00",
+  "proof_sha256": "d061a94348319e1faeb5db0d2e8460c0fba2befed0ace93365915678c19421bc",
+  "scope": "Exact same-kernel divided-difference multiplier and lag-transport decomposition, favorable transport work on same-direction steps, total turn compensation and conditional finite-block reduction. The diagonal-source bound(10) remains explicitly UNPROVED; no global convergence follows without it.",
+  "checks": [
+    "positive log divided difference including equal kappas",
+    "same physical coefficient/factor and orientation of integral y to x",
+    "strict lag transport for >=3 supports, constant transport at two",
+    "same-direction B*vnext nonnegative; total compensation retained at turns",
+    "finite block loss budget and lower bound by m/2 times output velocity squares",
+    "conditional(10) gives summability then same-original convergence via accepted analytic output bounds",
+    "local-order statement requires small common velocity; it is not a trajectory-smallness assertion"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "recorded_utc": "2026-11-16T20:03:34.981734+00:00",
+  "status": "PASS full independent semantic mathematical read",
+  "scope": "Full four companion proofs PASS: SAME-residual current derivative/SOS and gap comparison; exact extended inverse domain and nonconvex implicit energy/paid turns; exact Fenchel remainder and favorable reflection damping; actual column KL split. Information velocity uses the original positive-row ratio. Global compensation/summability remains unproved. No code or Lean claim.",
+  "source_hashes": {
+    "proofs/2xn/global_arc_reflection/CURRENT_DERIVATIVE.md": "f245d7b4c92e2095a37dad5ba99e6ff4f62bc31d1cbe2a6723bcf7b4c25bf530",
+    "proofs/2xn/global_arc_reflection/IMPLICIT_ENERGY_TARGET.md": "d16b020c90c0663553a62e6debf97e569c5b28afbb24bc6bccbee01c527a6e12",
+    "proofs/2xn/global_arc_reflection/FENCHEL_REDUCTION.md": "b2b955e8c0f22c065fb208a1ce679f195ae53da784c5314949ec89505436d3fe",
+    "proofs/2xn/global_arc_reflection/EFFECTIVE_INFORMATION_SPLIT.md": "7343135307545dd678857b4de678c2a1fcd607a4e91b58d669c215cde8b42cc1"
+  },
+  "solver_called": false,
+  "compiler_called": false,
+  "finite_checker_replay": false
+}

@@ -1,0 +1,103 @@
+{
+  "shape": [
+    6,
+    4
+  ],
+  "period": 6,
+  "unknowns": 6,
+  "positive_kernel_and_probability_marginals": true,
+  "positive_state_box": true,
+  "exactly_nonsingular_rational_preconditioner": true,
+  "normalized_state_radius": "1/100000000000000000000",
+  "contraction_upper": "4811840741902050292309327622917085757788008894013428007241229364215126863380118676208032665110960616311636313337282876884712644194218860546058954397086991134374215496651556050824572556848253381907049000515112710641589302918316131933942085605005765537706108454413325115145725403487185546466074242804294910239707467322267/869311058591606943537504914149930738306236062036316511839052588625800379362714783181145093325283877907109008829046232542402478434767035518153955093939240238200688863962008981234103305226539566769077578273678283296819099889416317219414738306060997144369648622868492735046072576260423431877385464027979754141917769532722595375626584064",
+  "strict_self_map": true,
+  "phase_pairs_separated": 15,
+  "phase_separation_coordinates": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      0
+    ],
+    [
+      2,
+      1,
+      0
+    ],
+    [
+      3,
+      0,
+      0
+    ],
+    [
+      3,
+      1,
+      0
+    ],
+    [
+      3,
+      2,
+      0
+    ],
+    [
+      4,
+      0,
+      0
+    ],
+    [
+      4,
+      1,
+      0
+    ],
+    [
+      4,
+      2,
+      0
+    ],
+    [
+      4,
+      3,
+      0
+    ],
+    [
+      5,
+      0,
+      0
+    ],
+    [
+      5,
+      1,
+      0
+    ],
+    [
+      5,
+      2,
+      0
+    ],
+    [
+      5,
+      3,
+      0
+    ],
+    [
+      5,
+      4,
+      0
+    ]
+  ],
+  "actual_input_formula": "M_ij=kernel_ij*current_root_j; last current coordinate=1",
+  "actual_auxiliary_start_formula": "v_j=current_root_j/previous_root_j; last coordinates=1",
+  "realization": "General positive projective-cycle realization; specialized full Lean binding separate",
+  "status": "PASS",
+  "started_utc": "2026-11-16T19:46:06.295137+00:00",
+  "stopped_utc": "2026-11-16T19:46:06.404743+00:00",
+  "interval_decimal_digits": 330,
+  "mpmath_version": "1.4.1",
+  "certificate_sha256": "3aea0fb21e792693c06125552a4d8266d9ef4e54edf6a3779b0fc39fdfccaa3c",
+  "checker_sha256": "7a4f18a5c23231a733214594f2383e917b54506d5ac9469c79f2edfa4417a511",
+  "scope": "Directed rational period-point/phase certificate; no claim that another model shares this root"
+}

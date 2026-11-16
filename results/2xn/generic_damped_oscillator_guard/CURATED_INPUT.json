@@ -1,0 +1,19 @@
+{
+  "scope": "Exact rational finite graph for a generic bounded restoring damped oscillator. No physical BDRS kernel is constructed.",
+  "theta": "99/100",
+  "denominator": 10000,
+  "positive_word": [
+    "1",
+    "10643/10000",
+    "1327/1250",
+    "10561/10000",
+    "10479/10000",
+    "1037/1000",
+    "1273/1250",
+    "7/2500"
+  ],
+  "original_proposal_sha256": "7950ebac10a5362b3cbada347511ec6dca60e53701ed76b728d2167dc0303b63",
+  "rounding": "A single nearest rounding of the preserved rational proposal to denominator10000; every graph property is then checked directly with exact Fractions.",
+  "reflection_bump_radius": "27/20000",
+  "realization_proof": "proofs/2xn/generic_damped_oscillator_guard/PROOF.md"
+}

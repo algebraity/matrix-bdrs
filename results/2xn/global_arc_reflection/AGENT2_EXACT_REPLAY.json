@@ -1,0 +1,38 @@
+{
+  "status": "PASS exact global-reflection SOS algebra and same-kernel controls",
+  "started_utc": "2026-11-16T19:52:39.383080+00:00",
+  "stopped_utc": "2026-11-16T19:52:40.075236+00:00",
+  "universal_symbolic_identities": [
+    "SOS affine remainder",
+    "tilt residual numerator",
+    "rational convex integrand derivative",
+    "positive pair covariance numerator",
+    "effective input derivative",
+    "same physical chart",
+    "same physical row update",
+    "ordinary mean derivative"
+  ],
+  "counts": {
+    "models": 6,
+    "valid_matched_triples": 210,
+    "out_of_domain_choices": 0,
+    "mean_matches": 210,
+    "covariance_identities": 210,
+    "SOS_identities": 168,
+    "strict_three_class_arc_controls": 140,
+    "exact_two_class_arc_controls": 28,
+    "diagonal_arc_controls": 42,
+    "same_kernel_row_updates": 210,
+    "projective_column_outputs": 210,
+    "arc_endpoint_lower_bounds": 630
+  },
+  "source_hashes": {
+    "code/2xn/global_arc_reflection/check.py": "1d44eb731070b509ad1cd603c7b683d9635758ab26c59cca1aa72f9728f92c29",
+    "proofs/2xn/global_arc_reflection/PROOF.md": "5cf7f8cfb15a99cd0dea169a8b159098fc4f15ad2598b1994d016f86fa0181ad"
+  },
+  "sympy_version": "1.14.0",
+  "arithmetic": "Exact abstract rational identities and unbounded Fraction physical column/row updates; no root solve, square-root approximation, quadrature or floating point",
+  "solver_calls": 0,
+  "compiler_calls": 0,
+  "scope": "Supports complete analytic global effective-input arc contraction. Finite controls alone do not prove the inequalities. No Darc contraction, common metric, finite return-energy decrease or convergence asserted."
+}

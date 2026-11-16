@@ -1,0 +1,41 @@
+{
+ "certificate": "results/7x4/continuation_six_cycle/interval_certificate.json",
+ "certificate_sha256": "56270d017fb1238b4f540c39fe63992f7ed2b8317da45cb48975700280b1f096",
+ "checker_sha256": "7a4f18a5c23231a733214594f2383e917b54506d5ac9469c79f2edfa4417a511",
+ "shape": [
+  7,
+  4
+ ],
+ "period": 6,
+ "interval_decimal_digits": 330,
+ "point_certificate": "PASS",
+ "widest_entry_of_A": "8.51e-16",
+ "numerical_multipliers_of_midpoint": [
+  "(-1.09004 + 3.56069e-62j)",
+  "0.650744",
+  "(-0.233366 - 9.78651e-63j)",
+  "(9.35239e-5 - 5.65308e-60j)",
+  "(-1.12554e-25 + 2.90571e-22j)",
+  "(-1.12554e-25 - 2.90571e-22j)"
+ ],
+ "numerical_spectral_radius": "1.0900374",
+ "similarity": "identity",
+ "inf_norm_upper_of_powers_1_2_4_...": [
+  "10.183",
+  "2.80637",
+  "2.97583",
+  "4.56857",
+  "9.21205",
+  "36.6017",
+  "577.598",
+  "143838.0",
+  "8.92018e+9",
+  "3.43061e+19",
+  "5.0742e+38",
+  "1.11009e+77",
+  "5.31303e+153"
+ ],
+ "status": "NOT CERTIFIED ATTRACTING",
+ "started_utc": "2026-11-16T19:46:05.574564+00:00",
+ "stopped_utc": "2026-11-16T19:46:05.790290+00:00"
+}

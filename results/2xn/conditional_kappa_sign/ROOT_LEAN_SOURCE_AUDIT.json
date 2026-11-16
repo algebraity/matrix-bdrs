@@ -1,0 +1,126 @@
+{
+  "status": "PASS full six-source semantics and closed frozen import order",
+  "recorded_utc": "2026-11-16T19:27:46.438803+00:00",
+  "author": "root",
+  "manifest_sha256": "62eeb1c32ae93652b901051d001eb9d0720ab5e0313a5362d9340ab1d3f918a1",
+  "frozen_files": 29,
+  "modules": 21,
+  "new_sources_fully_read": [
+    "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean",
+    "lean/2xn/conditional_kappa_sign/GramMoments.lean",
+    "lean/2xn/conditional_kappa_sign/PowerMoments.lean",
+    "lean/2xn/conditional_kappa_sign/PowerRatioDerivative.lean",
+    "lean/2xn/conditional_kappa_sign/PhysicalConditionalMoments.lean",
+    "lean/2xn/conditional_kappa_sign/ConditionalSignClients.lean"
+  ],
+  "new_source_lines": 731,
+  "local_import_edges": [
+    [
+      "lean/2xn/conditional_kappa_sign/GramMoments.lean",
+      "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean"
+    ],
+    [
+      "lean/2xn/conditional_kappa_sign/PowerMoments.lean",
+      "lean/2xn/conditional_kappa_sign/GramMoments.lean"
+    ],
+    [
+      "lean/2xn/conditional_kappa_sign/PowerRatioDerivative.lean",
+      "lean/2xn/conditional_kappa_sign/PowerMoments.lean"
+    ],
+    [
+      "lean/2x2/implicit_energy/ScalarBridge.lean",
+      "lean/2x2/implicit_energy/ImplicitEnergy.lean"
+    ],
+    [
+      "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+      "lean/2x2/implicit_energy/ScalarBridge.lean"
+    ],
+    [
+      "lean/general/dynamics/Dynamics.lean",
+      "lean/general/dynamics/Cycle.lean"
+    ],
+    [
+      "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "lean/general/dynamics/Dynamics.lean"
+    ],
+    [
+      "lean/2xn/transposition_comparison/RowTransposeComparison.lean",
+      "lean/mx2/implicit_energy_extension/TwoColumn.lean"
+    ],
+    [
+      "lean/2xn/transposition_comparison/RowTransposeComparison.lean",
+      "lean/general/projective_reduction/ProjectiveReduction.lean"
+    ],
+    [
+      "lean/mxn/differential_sinkhorn_comparison/BoundedMoments.lean",
+      "lean/mx2/implicit_energy_extension/TwoColumn.lean"
+    ],
+    [
+      "lean/2xn/transposition_comparison/InputGapBounds.lean",
+      "lean/2xn/transposition_comparison/RowTransposeComparison.lean"
+    ],
+    [
+      "lean/2xn/transposition_comparison/InputGapBounds.lean",
+      "lean/mxn/differential_sinkhorn_comparison/BoundedMoments.lean"
+    ],
+    [
+      "lean/general/marginal_overlap_convergence/Oscillation.lean",
+      "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean"
+    ],
+    [
+      "lean/2xn/transposition_comparison/InputHilbertGap.lean",
+      "lean/2xn/transposition_comparison/InputGapBounds.lean"
+    ],
+    [
+      "lean/2xn/transposition_comparison/InputHilbertGap.lean",
+      "lean/general/marginal_overlap_convergence/Oscillation.lean"
+    ],
+    [
+      "lean/2xn/transposition_comparison/InputLogCosh.lean",
+      "lean/2xn/transposition_comparison/InputHilbertGap.lean"
+    ],
+    [
+      "lean/2xn/row_ratio_reduction/RowRatio.lean",
+      "lean/general/projective_reduction/ProjectiveReduction.lean"
+    ],
+    [
+      "lean/2xn/threshold_jump_energy/OutputScalarGap.lean",
+      "lean/2xn/transposition_comparison/InputLogCosh.lean"
+    ],
+    [
+      "lean/2xn/threshold_jump_energy/OutputScalarGap.lean",
+      "lean/2xn/row_ratio_reduction/RowRatio.lean"
+    ],
+    [
+      "lean/2xn/conditional_kappa_sign/PhysicalConditionalMoments.lean",
+      "lean/2xn/conditional_kappa_sign/PowerRatioDerivative.lean"
+    ],
+    [
+      "lean/2xn/conditional_kappa_sign/PhysicalConditionalMoments.lean",
+      "lean/2xn/threshold_jump_energy/OutputScalarGap.lean"
+    ],
+    [
+      "lean/2xn/conditional_kappa_sign/ConditionalSignClients.lean",
+      "lean/2xn/conditional_kappa_sign/PhysicalConditionalMoments.lean"
+    ]
+  ],
+  "semantic_points": [
+    "Actual weighted finite Gram PSD/PD, two/three distinct ratio witnesses",
+    "General integer power derivative binds same higher-denominator moment family",
+    "Exact determinant quotient identity has no unrelated positivity premise",
+    "Physical current and lag parameterizations bind p2 andp1 respectively",
+    "Two SAME-kernel kappas and exact prefactor from physical ordinary/extrapolated moments",
+    "Actual F output-defect identity at arbitrary positive rho",
+    "Strict lag sign-order client retains forced diagonal zero guard",
+    "Constant/repeated ratios do not trigger an illicit strict sign; strict clients require >=3 actual values",
+    "No current-reduced-sign derivative orientation is proved"
+  ],
+  "compiler_receipt": {
+    "status": "PASS",
+    "started_utc": "2026-11-16T19:27:21.428883+00:00",
+    "stopped_utc": "2026-11-16T19:30:10.625277+00:00",
+    "owned_session_consumed_exit0": 23896,
+    "receipt": "results/2xn/conditional_kappa_sign/ROOT_REBUILD.json"
+  },
+  "scope": "Fixed-current actual conditional-moment sign structure; no global/energy-decay/period or query claim"
+}

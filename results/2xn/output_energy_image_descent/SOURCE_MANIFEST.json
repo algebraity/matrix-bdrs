@@ -1,0 +1,10 @@
+{
+  "recorded_utc": "2026-11-16T19:33:16.428450+00:00",
+  "scope": "Exact positive D1 OUTPUT-energy increase>1/6, not BDRS nonconvergence; no quadrature/solver/period claim.",
+  "files": {
+    "proofs/2xn/output_energy_image_descent/REDUCTION.md": "4a1d48bb54f565e927e2cd1b5ebc4f22a21d9e8d505133543972867b6a6d4d7f",
+    "proofs/2xn/output_energy_image_descent/OBSTRUCTION.md": "85e7829fe883b0cc98bd71a2e3254c9eab276e73c27e5ca87f5ea9d02e3bd448",
+    "code/2xn/output_energy_image_descent/check_obstruction.py": "b7f1ca0c2aa822e426e19cb8b5e9ab983fd193cc67f6a13d887c158bd48c2488",
+    "results/2xn/output_energy_image_descent/certificate.json": "a856ca240af919101cb1ec2f37c74fa104556006439ba729d76b19d57bf97090"
+  }
+}

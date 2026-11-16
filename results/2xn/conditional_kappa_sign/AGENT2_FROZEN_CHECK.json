@@ -1,0 +1,170 @@
+{
+  "status": "PASS",
+  "author": "agent2",
+  "started_utc": "2026-11-16T19:27:18.665073+00:00",
+  "finished_utc": "2026-11-16T19:27:18.667667+00:00",
+  "manifest_sha256": "62eeb1c32ae93652b901051d001eb9d0720ab5e0313a5362d9340ab1d3f918a1",
+  "files_checked": 29,
+  "ordered_module_count": 21,
+  "new_sources_semantically_read": [
+    "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean",
+    "lean/2xn/conditional_kappa_sign/GramMoments.lean",
+    "lean/2xn/conditional_kappa_sign/PowerMoments.lean",
+    "lean/2xn/conditional_kappa_sign/PowerRatioDerivative.lean",
+    "lean/2xn/conditional_kappa_sign/PhysicalConditionalMoments.lean",
+    "lean/2xn/conditional_kappa_sign/ConditionalSignClients.lean"
+  ],
+  "all_new_sources_semantically_read": true,
+  "top_theorems": [
+    "BDRS.ConditionalMoments.quotient_numerator_identity",
+    "BDRS.ConditionalMoments.minor_pos",
+    "BDRS.ConditionalMoments.hankel_nonneg",
+    "BDRS.ConditionalMoments.hankel_pos",
+    "BDRS.ConditionalMoments.powerMoment_derivative",
+    "BDRS.ConditionalMoments.powerRatio_derivative",
+    "BDRS.ConditionalMoments.powerRatio_strict_antitone",
+    "BDRS.ConditionalMoments.physical_kappa_factorization",
+    "BDRS.ConditionalMoments.reducedSign_strict_lag",
+    "BDRS.ConditionalMoments.actualDefect_identity",
+    "BDRS.ConditionalMoments.actualDefect_positive_iff",
+    "BDRS.ConditionalMoments.actualDefect_negative_iff",
+    "BDRS.ConditionalMoments.positive_defect_propagates_in_lag",
+    "BDRS.ConditionalMoments.physicalRatio_lag_derivative",
+    "BDRS.ConditionalMoments.physicalRatio_current_derivative"
+  ],
+  "files": [
+    {
+      "path": "code/2xn/conditional_kappa_sign/check_lean.sh",
+      "sha256": "f108de299bdc1e3fe70c6a97e51bb007120e980fc137eaab3e769d36cc18f7e6"
+    },
+    {
+      "path": "code/2xn/conditional_kappa_sign/independent_root_moment_check.py",
+      "sha256": "82b7461fa6ed77819d1666486e393c8e7852b3ab17a25226e40975e2f9d1f133"
+    },
+    {
+      "path": "code/general/lean/check.sh",
+      "sha256": "130172884add6046fbc2183a354c23bca6c0520d85d2d5b73d5e824f501446ff"
+    },
+    {
+      "path": "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+      "sha256": "955493351a6f89eb2a462336a6e566fb86e0416a164a3117021b84a0c3e2d3df"
+    },
+    {
+      "path": "lean/2x2/implicit_energy/ScalarBridge.lean",
+      "sha256": "df3c13c90e41e7b8ea1ac691a5fe4e6df20b8719cd31ae93518ff090d0ab410b"
+    },
+    {
+      "path": "lean/2xn/conditional_kappa_sign/ConditionalSignClients.lean",
+      "sha256": "4bfc81c15c97b9dbaacd269f77805550bcbce8eddf8ce6bd31518d047ee6143a"
+    },
+    {
+      "path": "lean/2xn/conditional_kappa_sign/GramMoments.lean",
+      "sha256": "a47aa90f38f3389c7ff382227159c7cdf8f01d263fb714bad9dd4d9091ea5492"
+    },
+    {
+      "path": "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean",
+      "sha256": "7f856817709de5779ef7fabf2cea67533420e71dccc6d3340f9fec3408c8f19f"
+    },
+    {
+      "path": "lean/2xn/conditional_kappa_sign/PhysicalConditionalMoments.lean",
+      "sha256": "ab48f942289704c206adb240ef406b93e765d3072c1ab27b095947f689e609e2"
+    },
+    {
+      "path": "lean/2xn/conditional_kappa_sign/PowerMoments.lean",
+      "sha256": "7f5318c8ddb2d8d19f809c51f22003ee0e69c4cb60471a76bfa5072d5c1cfaa6"
+    },
+    {
+      "path": "lean/2xn/conditional_kappa_sign/PowerRatioDerivative.lean",
+      "sha256": "453be75d0cbaa45e23bbbf5e46fcc876acff3d7527abd769c7025e7fa7415e08"
+    },
+    {
+      "path": "lean/2xn/row_ratio_reduction/RowRatio.lean",
+      "sha256": "344fe151fa37a2011ca77ae1a87bf6752d767006929fca8f16d0a2257f20968a"
+    },
+    {
+      "path": "lean/2xn/threshold_jump_energy/OutputScalarGap.lean",
+      "sha256": "770d33e805b4a4e62c0bac2a7b37aaadde7f6417574448ac37f1c5815dc11399"
+    },
+    {
+      "path": "lean/2xn/transposition_comparison/InputGapBounds.lean",
+      "sha256": "61d656a570792da21262d62f5be800b632e76d98c00e5685f0b6acfaf0519f42"
+    },
+    {
+      "path": "lean/2xn/transposition_comparison/InputHilbertGap.lean",
+      "sha256": "6f7bb501545f161e0a358f3ed34480294f1cb0d2bfe3c7d830b045d687bcc138"
+    },
+    {
+      "path": "lean/2xn/transposition_comparison/InputLogCosh.lean",
+      "sha256": "7e9cf1828c7d16666df9424f99ec84f343bd095824db2fee7b667a0003569aaf"
+    },
+    {
+      "path": "lean/2xn/transposition_comparison/RowTransposeComparison.lean",
+      "sha256": "93e794c5a08ed583c93851470496c6376fce8115a8257b89060726edba8e7034"
+    },
+    {
+      "path": "lean/general/dynamics/Cycle.lean",
+      "sha256": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f"
+    },
+    {
+      "path": "lean/general/dynamics/Dynamics.lean",
+      "sha256": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2"
+    },
+    {
+      "path": "lean/general/marginal_overlap_convergence/Oscillation.lean",
+      "sha256": "45be416513c57ef00931e0c0bd24d453775fd1b5b66f95fa9276f11506d70a93"
+    },
+    {
+      "path": "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean",
+      "sha256": "09c9634b80c26624e773315fba1256b6feda376ecbcc98d27ab31b225f9d2170"
+    },
+    {
+      "path": "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "sha256": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8"
+    },
+    {
+      "path": "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+      "sha256": "121ab3dbec004fd5d0a01ee8d644cfd2b8154b5f95d2eab15ba893b4beb5fa33"
+    },
+    {
+      "path": "lean/mxn/differential_sinkhorn_comparison/BoundedMoments.lean",
+      "sha256": "2298059988c2f605312f7c417d2f3394430cf40be66e5fe09a204219593a84cf"
+    },
+    {
+      "path": "proofs/2xn/conditional_kappa_sign/ALL_CLASS_MONOTONICITY.md",
+      "sha256": "ff2edc3099ba1789152d9d2630e35079b6ed1a2781219efa8aac29fdb5f0b1c0"
+    },
+    {
+      "path": "proofs/2xn/conditional_kappa_sign/DETERMINANT_DERIVATIVE.md",
+      "sha256": "b3e8ef06ca4e9c406d5a6b2ddb1517287ad5a58ba66f9291dffead9837885161"
+    },
+    {
+      "path": "proofs/2xn/conditional_kappa_sign/FORMAL_DETERMINANT_ROUTE.md",
+      "sha256": "2ccf6bc62d589ff8cb1574a3f69eccb1aedd27b862b5ac26558103bcf47591e3"
+    },
+    {
+      "path": "proofs/2xn/conditional_kappa_sign/PROOF.md",
+      "sha256": "eec74d48613d669ad5f3399319148dc2978d04b8730e315d1067850c8bf7a966"
+    },
+    {
+      "path": "results/2xn/conditional_kappa_sign/ROOT_DETERMINANT_REPLAY.json",
+      "sha256": "f60ee916c2d40df1611cba600c5acc675da98b41158e6b89878dc78793cf9b2c"
+    }
+  ],
+  "prior_closure_comparisons": [
+    {
+      "path": "results/2xn/threshold_jump_energy/LEAN_OUTPUT_SOURCE_MANIFEST.json",
+      "sha256": "4b2b0ce633104963628640374ada82c715d1444e4594a0104bd7b540a741d50c",
+      "shared_file_count": 16,
+      "all_shared_hashes_unchanged": true
+    },
+    {
+      "path": "results/2xn/transposition_comparison/LEAN_INPUT_GAP_SOURCE_MANIFEST.json",
+      "sha256": "40edd50eb8bebfab7459194dc3fec47e856b23e1b025b3d4e6948d391bdd4e18",
+      "shared_file_count": 15,
+      "all_shared_hashes_unchanged": true
+    }
+  ],
+  "compiler_calls": 0,
+  "solver_calls": 0,
+  "scope": "Full6newsource semantic read and29file hash gate, no fresh compiler execution by Agent2. Same-physical actual defect sign and fixed-current lag order; no current zero-curve orientation, forcing budget or unrestricted global convergence."
+}

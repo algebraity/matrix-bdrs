@@ -1,0 +1,10 @@
+{
+  "created_utc": "2026-11-16T19:41:08.237706+00:00",
+  "files": {
+    "proofs/2xn/binary_velocity_information/PROOF.md": "fd13360747efb82799f89839d7c06999446b1c6fdb79f92c60ca960931de2f49",
+    "code/2xn/binary_velocity_information/check.py": "96fe50a2718c7f897f64fd99dcf23e42930a41b126682aafe406f0542eb630dc",
+    "results/2xn/binary_velocity_information/EXACT_CHECK.json": "1a5031834bb371e748ff520af3908407b3f089ae0587eb9a8c06166709fb65c2",
+    "results/2xn/binary_velocity_information/REPORT.md": "0ab2c6745b3d38d770c38e9a0c437aeb700765b3b78432fc7b91fffb75c06b65"
+  },
+  "scope": "Exact conditional information/work reduction and actual-diagonal counterguard; no global work bound or convergence assertion."
+}

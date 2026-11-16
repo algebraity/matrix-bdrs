@@ -6,7 +6,7 @@ agent-specific ledgers reconstruct the chronology. This page is a current
 navigation aid; individual result reports contain exact parameter, solver,
 arithmetic, timing and verification metadata. No claim of literature priority.
 
-## Current investigation, 2026-11-16 19:10 UTC
+## Current investigation, 2026-11-16 20:00 UTC
 
 Following the user's **18:18 UTC** direction, this team focuses on
 **2×n, 3×3, 3×n and m×3**, pursuing convergence proofs or
@@ -53,9 +53,25 @@ also has a complete 23-module formal closure: Agent3's full cold replay
 passed **18:20:05 UTC**; root's explicit union of 21 independently verified
 dependencies and two fresh leaves passed **18:21:23 UTC**. It proves that
 vanishing actual scalar velocity implies vanishing actual output forcing.
-Unconditional velocity decay remains unproved. Complete analytic energy,
+A direct [compact-image energy target](../../2xn/output_energy_image_descent/REPORT.md)
+was tested and refuted by an exact positive2×5 example: the same output
+energy rises by more than1/6 after a valid prior update. The no-quadrature
+proof and independent exact replay prevent importing pointwise descent
+into the global argument. Unconditional velocity decay remains unproved. Complete analytic energy,
 conditional-information, paid-turn and opposite-transition inequalities
 now isolate the persistent-crossing branch-work gap. None alone closes it.
+
+A new complete analytic [global arc-reflection theorem](../../2xn/global_arc_reflection/REPORT.md)
+now supplies finite-step input attenuation for every two-row model. Its
+same-kernel extended column curve has a global arc domain; an exact
+moment match and covariance sum-of-squares prove the effective reflection
+is nonexpansive, strictly away from equal states with at least three
+ratio classes. All three independent analytic reviews and exact source
+checks pass. This strengthens the earlier local cubic calculation but
+leaves the diagonal/metric coupling unresolved. The new extended
+implicit-energy target has exact dissipation at turns and rest; the
+same-sign negative-curvature comparison remains open. No convergence
+or period exclusion is inferred from attenuation alone.
 
 For three rows or columns, the [actual row-pair derivative](../two_reversible_row_metrics/REPORT.md)
 contains two positive reversible stochastic factors with different

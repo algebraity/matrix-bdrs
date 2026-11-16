@@ -1,0 +1,11 @@
+{
+  "recorded_utc": "2026-11-16T20:03:34.981734+00:00",
+  "status": "PASS full independent semantic mathematical read",
+  "scope": "Full six-section actual moment/information identities and boundary-indexed balance PASS; bounded signed cumulative discrepancy is an explicit unproved hypothesis. Exact arbitrary-word guard has no actual-transition premise. No checker replay or new convergence claim.",
+  "source_hashes": {
+    "proofs/2xn/binary_velocity_information/PROOF.md": "fd13360747efb82799f89839d7c06999446b1c6fdb79f92c60ca960931de2f49"
+  },
+  "solver_called": false,
+  "compiler_called": false,
+  "finite_checker_replay": false
+}

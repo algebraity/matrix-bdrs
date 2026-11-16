@@ -1,0 +1,143 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-16T19:28:24.715683+00:00",
+  "manifest_sha256": "62eeb1c32ae93652b901051d001eb9d0720ab5e0313a5362d9340ab1d3f918a1",
+  "frozen_hash_checks": {
+    "code/2xn/conditional_kappa_sign/check_lean.sh": true,
+    "code/2xn/conditional_kappa_sign/independent_root_moment_check.py": true,
+    "code/general/lean/check.sh": true,
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean": true,
+    "lean/2x2/implicit_energy/ScalarBridge.lean": true,
+    "lean/2xn/conditional_kappa_sign/ConditionalSignClients.lean": true,
+    "lean/2xn/conditional_kappa_sign/GramMoments.lean": true,
+    "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean": true,
+    "lean/2xn/conditional_kappa_sign/PhysicalConditionalMoments.lean": true,
+    "lean/2xn/conditional_kappa_sign/PowerMoments.lean": true,
+    "lean/2xn/conditional_kappa_sign/PowerRatioDerivative.lean": true,
+    "lean/2xn/row_ratio_reduction/RowRatio.lean": true,
+    "lean/2xn/threshold_jump_energy/OutputScalarGap.lean": true,
+    "lean/2xn/transposition_comparison/InputGapBounds.lean": true,
+    "lean/2xn/transposition_comparison/InputHilbertGap.lean": true,
+    "lean/2xn/transposition_comparison/InputLogCosh.lean": true,
+    "lean/2xn/transposition_comparison/RowTransposeComparison.lean": true,
+    "lean/general/dynamics/Cycle.lean": true,
+    "lean/general/dynamics/Dynamics.lean": true,
+    "lean/general/marginal_overlap_convergence/Oscillation.lean": true,
+    "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean": true,
+    "lean/general/projective_reduction/ProjectiveReduction.lean": true,
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean": true,
+    "lean/mxn/differential_sinkhorn_comparison/BoundedMoments.lean": true,
+    "proofs/2xn/conditional_kappa_sign/ALL_CLASS_MONOTONICITY.md": true,
+    "proofs/2xn/conditional_kappa_sign/DETERMINANT_DERIVATIVE.md": true,
+    "proofs/2xn/conditional_kappa_sign/FORMAL_DETERMINANT_ROUTE.md": true,
+    "proofs/2xn/conditional_kappa_sign/PROOF.md": true,
+    "results/2xn/conditional_kappa_sign/ROOT_DETERMINANT_REPLAY.json": true
+  },
+  "documentation_links": [
+    {
+      "from": "proofs/2xn/conditional_kappa_sign/VERIFICATION.md",
+      "target": "PROOF.md",
+      "exists": true
+    },
+    {
+      "from": "proofs/2xn/conditional_kappa_sign/VERIFICATION.md",
+      "target": "ALL_CLASS_MONOTONICITY.md",
+      "exists": true
+    },
+    {
+      "from": "proofs/2xn/conditional_kappa_sign/VERIFICATION.md",
+      "target": "DETERMINANT_DERIVATIVE.md",
+      "exists": true
+    },
+    {
+      "from": "proofs/2xn/conditional_kappa_sign/VERIFICATION.md",
+      "target": "FORMAL_DETERMINANT_ROUTE.md",
+      "exists": true
+    },
+    {
+      "from": "proofs/2xn/conditional_kappa_sign/VERIFICATION.md",
+      "target": "../../../results/2xn/conditional_kappa_sign/LEAN_SOURCE_MANIFEST.json",
+      "exists": true
+    },
+    {
+      "from": "proofs/2xn/conditional_kappa_sign/VERIFICATION.md",
+      "target": "../../../code/2xn/conditional_kappa_sign/check_lean.sh",
+      "exists": true
+    },
+    {
+      "from": "proofs/2xn/conditional_kappa_sign/VERIFICATION.md",
+      "target": "../../../results/2xn/conditional_kappa_sign/AGENT3_REBUILD.json",
+      "exists": true
+    },
+    {
+      "from": "proofs/2xn/conditional_kappa_sign/VERIFICATION.md",
+      "target": "../../../results/2xn/conditional_kappa_sign/LEAN_AUDIT.md",
+      "exists": true
+    },
+    {
+      "from": "proofs/2xn/conditional_kappa_sign/VERIFICATION.md",
+      "target": "../../../results/2xn/conditional_kappa_sign/ROOT_REBUILD.json",
+      "exists": true
+    },
+    {
+      "from": "results/2xn/conditional_kappa_sign/LEAN_AUDIT.md",
+      "target": "../../../proofs/2xn/conditional_kappa_sign/VERIFICATION.md",
+      "exists": true
+    },
+    {
+      "from": "results/2xn/conditional_kappa_sign/LEAN_AUDIT.md",
+      "target": "../../../proofs/2xn/conditional_kappa_sign/DETERMINANT_DERIVATIVE.md",
+      "exists": true
+    },
+    {
+      "from": "results/2xn/conditional_kappa_sign/LEAN_AUDIT.md",
+      "target": "../../../proofs/2xn/conditional_kappa_sign/FORMAL_DETERMINANT_ROUTE.md",
+      "exists": true
+    },
+    {
+      "from": "results/2xn/conditional_kappa_sign/LEAN_AUDIT.md",
+      "target": "LEAN_SOURCE_MANIFEST.json",
+      "exists": true
+    },
+    {
+      "from": "results/2xn/conditional_kappa_sign/LEAN_AUDIT.md",
+      "target": "AGENT3_REBUILD.json",
+      "exists": true
+    },
+    {
+      "from": "results/2xn/conditional_kappa_sign/LEAN_AUDIT.md",
+      "target": "AGENT2_LEAN_AUDIT.md",
+      "exists": true
+    },
+    {
+      "from": "results/2xn/conditional_kappa_sign/LEAN_AUDIT.md",
+      "target": "AGENT2_FROZEN_CHECK.json",
+      "exists": true
+    },
+    {
+      "from": "results/2xn/conditional_kappa_sign/LEAN_AUDIT.md",
+      "target": "AGENT4_LEAN_AUDIT.md",
+      "exists": true
+    },
+    {
+      "from": "results/2xn/conditional_kappa_sign/LEAN_AUDIT.md",
+      "target": "AGENT4_FROZEN_CHECK.json",
+      "exists": true
+    },
+    {
+      "from": "results/2xn/conditional_kappa_sign/LEAN_AUDIT.md",
+      "target": "ROOT_REBUILD.json",
+      "exists": true
+    },
+    {
+      "from": "results/2xn/conditional_kappa_sign/LEAN_AUDIT.md",
+      "target": "ROOT_REBUILD.json",
+      "exists": true
+    }
+  ],
+  "all_fifteen_final_top_axioms_exact_standard_three": true,
+  "owned_cold_process_consumed_exit": 0,
+  "coordinator_replay": "PASS separate complete canonical21 empty-cache19:27:21.428883\u201319:30:10.625277UTC",
+  "peer_gates": "A2 PASS19:27:18, A4 PASS19:29:18, all6bodies/29hashes",
+  "updated_utc": "2026-11-16T19:30:45.937201+00:00"
+}

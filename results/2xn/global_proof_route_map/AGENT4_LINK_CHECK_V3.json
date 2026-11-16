@@ -1,0 +1,9 @@
+{
+  "author": "agent4",
+  "utc": "2026-11-16T19:56:03.859747+00:00",
+  "status": "PASS navigation links after global reflection/implicit target entries",
+  "report_sha256": "39638233f089e95602c9a478e0c0f85c7b60c14f93fc9762c732dae52d45b323",
+  "local_links": 35,
+  "earlier_receipts_preserved": true,
+  "scope": "Navigation and source read only; no new numerical or solver result."
+}

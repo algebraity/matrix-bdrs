@@ -1,0 +1,30 @@
+{
+  "status": "PASS exact local-jet and SAME-Hankel identities",
+  "started_utc": "2026-11-16T19:34:24.856682+00:00",
+  "stopped_utc": "2026-11-16T19:34:25.097159+00:00",
+  "universal_symbolic_identities": [
+    "first lag jet",
+    "second lag jet",
+    "third lag jet Schwarzian difference",
+    "physical Schwarzian identity",
+    "unit determinant Gram congruence"
+  ],
+  "counts": {
+    "physical_models": 7,
+    "current_controls": 21,
+    "Gram_congruences": 21,
+    "Schwarzian_controls": 18,
+    "positive_three_class_controls": 15,
+    "two_class_zero_guards": 3,
+    "one_class_zero_guards": 3
+  },
+  "source_hashes": {
+    "code/2xn/arc_hankel_input_defect/check.py": "4ec6075b51534f30584340146e1a5683756d9107b7cf700d929e9f400c9cdb02",
+    "proofs/2xn/arc_hankel_input_defect/PROOF.md": "a434e0bf86c86e064a939cf7c8daae345f9c24f4c01fadcc786906daec1e35e2"
+  },
+  "sympy_version": "1.14.0",
+  "arithmetic": "Exact abstract polynomial/rational algebra and unbounded Fraction finite Gram controls",
+  "solver_calls": 0,
+  "quadrature_calls": 0,
+  "scope": "Supports the complete local cubic input-damping proof. No global arc contraction, uniform radius, potential convexity, finite-step work budget or convergence inferred."
+}

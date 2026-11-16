@@ -1,0 +1,9 @@
+{
+  "recorded_utc": "2026-11-16T20:01:00.308134+00:00",
+  "scope": "Complete analytic GLOBAL effective-input arc-reflection attenuation, samephysicalK/marginals; no global diagonal/pair contraction or convergence. Full specialized Lean separate.",
+  "files": {
+    "proofs/2xn/global_arc_reflection/PROOF.md": "5cf7f8cfb15a99cd0dea169a8b159098fc4f15ad2598b1994d016f86fa0181ad",
+    "code/2xn/global_arc_reflection/check.py": "1d44eb731070b509ad1cd603c7b683d9635758ab26c59cca1aa72f9728f92c29",
+    "results/2xn/global_arc_reflection/exact_check.json": "96206d8f0b35295ab54730c803c98afa283d3ccb7017e8f861a1212cb31312fd"
+  }
+}

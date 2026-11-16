@@ -1,0 +1,17 @@
+{
+  "author": "agent4",
+  "recorded_utc": "2026-11-16T19:37:07.350148+00:00",
+  "status": "ABORTED finite audit, no control receipt",
+  "tool_session_id": 51549,
+  "actual_exit_code": 130,
+  "exact_started_utc": null,
+  "stopped_before_utc": "2026-11-16T19:36:17Z",
+  "stop_reason": "Agent2 identified exact two-row energy as previously rejected E1. Stopped redundant control evaluation, no expanded run.",
+  "expected_output": "results/general/two_reversible_row_metrics/ROW_ENERGY_FIXED_CONTROLS.json",
+  "output_exists": false,
+  "source_hashes": {
+    "proofs/general/two_reversible_row_metrics/ROW_BREGMAN_ENERGY_TARGET.md": "2a81b53e1da09ebe00011cfbc98f2e10ff8bc3ae7f17ee824139a0ddb4d34e23",
+    "code/general/two_reversible_row_metrics/check_row_energy.py": "0b64bd06108f4d11b8398b341ea1e22298d650d6b32e0c7681dd28ecdc4772c5"
+  },
+  "scope": "No completed finite check, sign verdict, solver or convergence result. Production queries/processes unchanged."
+}

@@ -1,0 +1,9 @@
+{
+  "recorded_utc": "2026-11-16T20:01:00.308134+00:00",
+  "author": "root",
+  "status": "PASS full analytic read",
+  "proof": "proofs/2xn/binary_velocity_information/PROOF.md",
+  "proof_sha256": "fd13360747efb82799f89839d7c06999446b1c6fdb79f92c60ca960931de2f49",
+  "sections_fully_read": 6,
+  "scope": "Exact same-model identities and conditional all-time convergence implication; missing global budget/negative-remainder inequality explicitly remains unproved. No compiler, solver or duplicate finite replay."
+}

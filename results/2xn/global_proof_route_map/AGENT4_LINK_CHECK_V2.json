@@ -1,0 +1,9 @@
+{
+  "author": "agent4",
+  "utc": "2026-11-16T19:46:32.872051+00:00",
+  "status": "PASS navigation links after exact fixed-blend identification",
+  "report_sha256": "da726f9abcb1d48a9d19c50c6e535069a3c3f207bd31f126b5176d79604ca358",
+  "local_links": 32,
+  "previous_receipt_preserved": "AGENT4_LINK_CHECK.json",
+  "scope": "Navigation and elementary shared-certificate consequence; no new solver/calibration/global theorem."
+}

@@ -1,0 +1,17 @@
+{
+  "author": "agent4",
+  "utc": "2026-11-16T19:56:03.858687+00:00",
+  "status": "PASS full analytic/checker source read",
+  "source_hashes": {
+    "code/2xn/global_arc_reflection/check.py": "1d44eb731070b509ad1cd603c7b683d9635758ab26c59cca1aa72f9728f92c29",
+    "proofs/2xn/global_arc_reflection/PROOF.md": "5cf7f8cfb15a99cd0dea169a8b159098fc4f15ad2598b1994d016f86fa0181ad",
+    "proofs/2xn/global_arc_reflection/IMPLICIT_ENERGY_TARGET.md": "d16b020c90c0663553a62e6debf97e569c5b28afbb24bc6bccbee01c527a6e12",
+    "results/2xn/global_arc_reflection/AGENT4_AUDIT.md": "924300500430790e5a97b3fc666e7897c5d2e4cb2f909e05d188ba8b15686fd3",
+    "results/2xn/global_arc_reflection/AGENT4_IMPLICIT_TARGET_AUDIT.md": "b775ab70ce4fe017fe804d1a56491fb64f35cfbe216ae21424ac12b52578dfb3"
+  },
+  "author_receipt_sha256": "96206d8f0b35295ab54730c803c98afa283d3ccb7017e8f861a1212cb31312fd",
+  "replay_calls": 0,
+  "compiler_calls": 0,
+  "solver_calls": 0,
+  "scope": "Actual global effective-input attenuation and conditional extended implicit energy. No Darc contraction, same-sign budget, three-row or global convergence claim."
+}

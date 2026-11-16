@@ -1,0 +1,11 @@
+{
+  "recorded_utc": "2026-11-16T20:03:34.981734+00:00",
+  "status": "PASS full independent semantic mathematical read",
+  "scope": "Full six-section positive rank-two factorization, column-gauge SAME-original seed, strict Phi/elasticity, actual profile prefix and global reflection transfer PASS. No scalar convergence, two-row-only no6 transfer, code replay or Lean claim.",
+  "source_hashes": {
+    "proofs/general/rank_two_arc_reflection/PROOF.md": "285f44ab8b190cb77e54f81533fd2db59569b7d7ca69d793dbcb0c33841367f1"
+  },
+  "solver_called": false,
+  "compiler_called": false,
+  "finite_checker_replay": false
+}

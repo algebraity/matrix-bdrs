@@ -1,0 +1,8 @@
+{
+  "status": "PASS full five-section analytic review",
+  "recorded_utc": "2026-11-16T19:33:16.428450+00:00",
+  "author": "root",
+  "proof": "proofs/2xn/threshold_jump_energy/OUTPUT_ENERGY_OBSTRUCTION.md",
+  "proof_sha256": "cdcb7ced332ffa3526ecc856e521e69e3a471184d2e8274beaabe77a208d7d25",
+  "scope": "Exact all-pair OUTPUT-E gain>5/2 on raretwo-column fixture. Whole-intervalmu/f bounds andoldkinetic bound correct; pair hasno positive predecessor. DistinctfromnewD1five-column obstruction. No rootduplicatefinitecode replay or globalnonconvclaim."
+}

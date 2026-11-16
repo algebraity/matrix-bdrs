@@ -1,0 +1,9 @@
+{
+  "recorded_utc": "2026-11-16T20:01:00.308134+00:00",
+  "scope": "Complete analytic LOCAL cubic input-damping identity and SAME-Hankel bridge; global reflection theorem separate; no convergence claim.",
+  "files": {
+    "proofs/2xn/arc_hankel_input_defect/PROOF.md": "a434e0bf86c86e064a939cf7c8daae345f9c24f4c01fadcc786906daec1e35e2",
+    "code/2xn/arc_hankel_input_defect/check.py": "4ec6075b51534f30584340146e1a5683756d9107b7cf700d929e9f400c9cdb02",
+    "results/2xn/arc_hankel_input_defect/exact_check.json": "c5e333ab5e640fadbfaf1bdf9085b9ffda0fd778ec6aed2e06273a629f3dc6dd"
+  }
+}

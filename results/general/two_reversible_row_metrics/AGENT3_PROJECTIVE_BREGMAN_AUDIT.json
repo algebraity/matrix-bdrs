@@ -1,0 +1,19 @@
+{
+  "status": "FULL_SIX_SECTION_ANALYTIC_PASS",
+  "utc": "2026-11-16T19:35:01.797214+00:00",
+  "proof_sha256": "bf6a8844b2dabd9446a8eb2e6046975ba1513dc8a0ad834f8a4732e1b8dcdc8f",
+  "checks": [
+    "same physical barriers, Hessian B and exact gradient Taylor law",
+    "both directed Bregman divergences and exact cross-work signs",
+    "unique output-rescaling minimizer and projective direction separation",
+    "input representative scalings and per-step canonical gauge invariance",
+    "positive column constraints and correctly signed Jensen correlation bound",
+    "raw reversible cocycle and normalized gauge-independent transport",
+    "raw output-Hessian differential identities",
+    "strict log-direction convexity, properness and unique balancing direction",
+    "conditional global budget implies summable projective divergence and successive-distance decay",
+    "compactness/continuity gives same original matrix convergence, without literal scalar-factor convergence"
+  ],
+  "critical_equation_note": "On the weighted-zero log hyperplane, constrained stationarity differs by a multiple of r; equal totals make the sum of the full log-gradient zero, hence that multiplier is zero.",
+  "scope": "Exact same-kernel projective work law, metric transport and a conditional global convergence implication. Budget(12) is explicitly UNPROVED, in all dimensions including intrinsic<=4. No global convergence, one-step energy sign, periodic bound or production query conclusion."
+}

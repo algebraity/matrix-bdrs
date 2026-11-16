@@ -1,0 +1,245 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T19:27:21.428883+00:00",
+  "stopped_utc": "2026-11-16T19:30:10.625277+00:00",
+  "manifest_sha256": "62eeb1c32ae93652b901051d001eb9d0720ab5e0313a5362d9340ab1d3f918a1",
+  "files_checked": 29,
+  "all_main_and_copied_hashes_match": true,
+  "fresh_cache": "/hdd/math/matrix-bdrs/.work/root-conditional-hankel-cold-isolated/.work/lean",
+  "entrypoint": "code/2xn/conditional_kappa_sign/check_lean.sh",
+  "canonical_whole_driver_run": true,
+  "ordered_modules": [
+    "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean",
+    "lean/2xn/conditional_kappa_sign/GramMoments.lean",
+    "lean/2xn/conditional_kappa_sign/PowerMoments.lean",
+    "lean/2xn/conditional_kappa_sign/PowerRatioDerivative.lean",
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+    "lean/2x2/implicit_energy/ScalarBridge.lean",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean",
+    "lean/2xn/transposition_comparison/RowTransposeComparison.lean",
+    "lean/mxn/differential_sinkhorn_comparison/BoundedMoments.lean",
+    "lean/2xn/transposition_comparison/InputGapBounds.lean",
+    "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean",
+    "lean/general/marginal_overlap_convergence/Oscillation.lean",
+    "lean/2xn/transposition_comparison/InputHilbertGap.lean",
+    "lean/2xn/transposition_comparison/InputLogCosh.lean",
+    "lean/2xn/row_ratio_reduction/RowRatio.lean",
+    "lean/2xn/threshold_jump_energy/OutputScalarGap.lean",
+    "lean/2xn/conditional_kappa_sign/PhysicalConditionalMoments.lean",
+    "lean/2xn/conditional_kappa_sign/ConditionalSignClients.lean"
+  ],
+  "ordered_module_exit_codes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "module_objects": [
+    {
+      "source": "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-conditional-hankel-cold-isolated/.work/lean/HankelAlgebra.olean",
+      "bytes": 799328
+    },
+    {
+      "source": "lean/2xn/conditional_kappa_sign/GramMoments.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-conditional-hankel-cold-isolated/.work/lean/GramMoments.olean",
+      "bytes": 619672
+    },
+    {
+      "source": "lean/2xn/conditional_kappa_sign/PowerMoments.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-conditional-hankel-cold-isolated/.work/lean/PowerMoments.olean",
+      "bytes": 458472
+    },
+    {
+      "source": "lean/2xn/conditional_kappa_sign/PowerRatioDerivative.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-conditional-hankel-cold-isolated/.work/lean/PowerRatioDerivative.olean",
+      "bytes": 339440
+    },
+    {
+      "source": "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-conditional-hankel-cold-isolated/.work/lean/ImplicitEnergy.olean",
+      "bytes": 879488
+    },
+    {
+      "source": "lean/2x2/implicit_energy/ScalarBridge.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-conditional-hankel-cold-isolated/.work/lean/ScalarBridge.olean",
+      "bytes": 375496
+    },
+    {
+      "source": "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-conditional-hankel-cold-isolated/.work/lean/TwoColumn.olean",
+      "bytes": 886768
+    },
+    {
+      "source": "lean/general/dynamics/Cycle.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-conditional-hankel-cold-isolated/.work/lean/Cycle.olean",
+      "bytes": 257632
+    },
+    {
+      "source": "lean/general/dynamics/Dynamics.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-conditional-hankel-cold-isolated/.work/lean/Dynamics.olean",
+      "bytes": 249920
+    },
+    {
+      "source": "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-conditional-hankel-cold-isolated/.work/lean/ProjectiveReduction.olean",
+      "bytes": 859224
+    },
+    {
+      "source": "lean/2xn/transposition_comparison/RowTransposeComparison.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-conditional-hankel-cold-isolated/.work/lean/RowTransposeComparison.olean",
+      "bytes": 829232
+    },
+    {
+      "source": "lean/mxn/differential_sinkhorn_comparison/BoundedMoments.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-conditional-hankel-cold-isolated/.work/lean/BoundedMoments.olean",
+      "bytes": 457608
+    },
+    {
+      "source": "lean/2xn/transposition_comparison/InputGapBounds.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-conditional-hankel-cold-isolated/.work/lean/InputGapBounds.olean",
+      "bytes": 284344
+    },
+    {
+      "source": "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-conditional-hankel-cold-isolated/.work/lean/OverlapPrimitives.olean",
+      "bytes": 398328
+    },
+    {
+      "source": "lean/general/marginal_overlap_convergence/Oscillation.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-conditional-hankel-cold-isolated/.work/lean/Oscillation.olean",
+      "bytes": 264680
+    },
+    {
+      "source": "lean/2xn/transposition_comparison/InputHilbertGap.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-conditional-hankel-cold-isolated/.work/lean/InputHilbertGap.olean",
+      "bytes": 263416
+    },
+    {
+      "source": "lean/2xn/transposition_comparison/InputLogCosh.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-conditional-hankel-cold-isolated/.work/lean/InputLogCosh.olean",
+      "bytes": 298376
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/RowRatio.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-conditional-hankel-cold-isolated/.work/lean/RowRatio.olean",
+      "bytes": 461688
+    },
+    {
+      "source": "lean/2xn/threshold_jump_energy/OutputScalarGap.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-conditional-hankel-cold-isolated/.work/lean/OutputScalarGap.olean",
+      "bytes": 500752
+    },
+    {
+      "source": "lean/2xn/conditional_kappa_sign/PhysicalConditionalMoments.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-conditional-hankel-cold-isolated/.work/lean/PhysicalConditionalMoments.olean",
+      "bytes": 712864
+    },
+    {
+      "source": "lean/2xn/conditional_kappa_sign/ConditionalSignClients.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-conditional-hankel-cold-isolated/.work/lean/ConditionalSignClients.olean",
+      "bytes": 215896
+    }
+  ],
+  "top_axiom_lists": {
+    "BDRS.ConditionalMoments.quotient_numerator_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ConditionalMoments.minor_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ConditionalMoments.hankel_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ConditionalMoments.hankel_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ConditionalMoments.powerMoment_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ConditionalMoments.powerRatio_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ConditionalMoments.powerRatio_strict_antitone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ConditionalMoments.physical_kappa_factorization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ConditionalMoments.reducedSign_strict_lag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ConditionalMoments.actualDefect_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ConditionalMoments.actualDefect_positive_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ConditionalMoments.actualDefect_negative_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ConditionalMoments.positive_defect_propagates_in_lag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ConditionalMoments.physicalRatio_lag_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ConditionalMoments.physicalRatio_current_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "all_reported_axiom_lists_checked": 55,
+  "errors": [],
+  "log": "/hdd/math/matrix-bdrs/.work/root-conditional-hankel-cold.log",
+  "scope": "Complete finite positive-measure direct Hankel derivative and SAME physical conditional-product/sign client for any finite nonempty column set, arbitrary positive ratios/masses and positive row ratio. Universal moment identities, actual finite Gram PSD/PD with two/three distinct VALUE witnesses, p>=1 power weights and exact guarded quotient derivative are proved. At >=3 distinct ratios the SAME physical reduced output-defect sign is strictly increasing in lag at fixed current. The actual F output defect has that reduced sign away from its forced diagonal zero; strict positive-sign propagation keeps both diagonal guards. Literal p1 lag/p2 current physical ratio derivatives are exported. Positive-minor/support guards are explicit; no division-by-zero or strictness assertion is applied to the one-support case, and no strictness is asserted below three distinct ratios. No universal current-Z orientation, inter-current work budget, D1 energy descent, forcing/velocity decay, period exclusion, global convergence, solver verdict, production query or README change."
+}

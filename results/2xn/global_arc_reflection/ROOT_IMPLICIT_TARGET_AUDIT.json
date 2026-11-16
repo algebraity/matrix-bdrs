@@ -1,0 +1,9 @@
+{
+  "recorded_utc": "2026-11-16T20:01:00.308134+00:00",
+  "author": "root",
+  "status": "PASS full analytic read",
+  "proof": "proofs/2xn/global_arc_reflection/IMPLICIT_ENERGY_TARGET.md",
+  "proof_sha256": "d16b020c90c0663553a62e6debf97e569c5b28afbb24bc6bccbee01c527a6e12",
+  "sections_fully_read": 4,
+  "scope": "Exact same-model identities and conditional all-time convergence implication; missing global budget/negative-remainder inequality explicitly remains unproved. No compiler, solver or duplicate finite replay."
+}

@@ -1,0 +1,27 @@
+{
+  "status": "PASS exact binary velocity-information controls",
+  "author": "agent2",
+  "started_utc": "2026-11-16T19:40:49.205884+00:00",
+  "stopped_utc": "2026-11-16T19:40:49.264050+00:00",
+  "counts": {
+    "physical_models": 6,
+    "actual_steps": 36,
+    "column_projection_and_log_cancelled_work_entries": 96,
+    "compatible_prefix_steps": 18
+  },
+  "diagonal_only_counterguard": {
+    "left_product": "66049/58824",
+    "right_product": "10251/10201",
+    "positive_difference": "70761025/600063624",
+    "actual_cycle_asserted": false
+  },
+  "source_hashes": {
+    "code/2xn/binary_velocity_information/check.py": "96fe50a2718c7f897f64fd99dcf23e42930a41b126682aafe406f0542eb630dc",
+    "proofs/2xn/binary_velocity_information/PROOF.md": "fd13360747efb82799f89839d7c06999446b1c6fdb79f92c60ca960931de2f49"
+  },
+  "arithmetic": "Unbounded exact Fraction sums and positive rational log arguments; no logarithm approximation",
+  "solver_calls": 0,
+  "quadrature_calls": 0,
+  "compiler_calls": 0,
+  "scope": "Finite controls after the universal proof. The required cumulative ACTUAL-history budget remains unproved; no new decreasing energy, period cut or global convergence."
+}

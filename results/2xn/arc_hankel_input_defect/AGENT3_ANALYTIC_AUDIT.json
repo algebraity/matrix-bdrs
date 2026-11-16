@@ -1,0 +1,21 @@
+{
+  "status": "FULL_SIX_SECTION_ANALYTIC_AND_CHECKER_SOURCE_PASS",
+  "utc": "2026-11-16T19:36:42.520234+00:00",
+  "source_hashes": {
+    "proofs/2xn/arc_hankel_input_defect/PROOF.md": "a434e0bf86c86e064a939cf7c8daae345f9c24f4c01fadcc786906daec1e35e2",
+    "code/2xn/arc_hankel_input_defect/check.py": "4ec6075b51534f30584340146e1a5683756d9107b7cf700d929e9f400c9cdb02"
+  },
+  "checks": [
+    "probability-normalized identity G=C-Q^2=AC-B^2 and positive arc inverse",
+    "literal lag derivatives F_y=-T_prime and F_yy=2*T_prime*C/Q",
+    "complete first/second chain-rule match of P(q,r) and D(2q-r)",
+    "Schwarzian composition and inverse laws, with nonzero derivative guards",
+    "third-jet sign and exact factor1/6 in Taylor defect",
+    "T_prime/T_second/T_third moment formulas and ST=6H/G^2",
+    "unit-triangular Gram congruence with determinant1 and SAME conditional diagonal Hankel",
+    "two-sided local comparison requires both reflected points inside open arc domain",
+    "strictness only at >=3 distinct ratios, two-class cubic vanishing and one-class arc guard"
+  ],
+  "method": "Full mathematical read and full checker implementation read. Independent hand differentiation/composition and expansion of the Schwarzian numerator; no author checker execution or finite controls are attributed to this receipt.",
+  "scope": "Local cubic reflected INPUT damping at every fixed positive current, in the guarded old arc coordinate. No global diagonal contraction, domain extension, finite-step comparison, convex implicit potential, work budget, higher-period or global-convergence conclusion."
+}

@@ -1,0 +1,15 @@
+{
+  "author": "agent4",
+  "recorded_utc": "2026-11-16T19:40:22.729529+00:00",
+  "scope": "Complete exact projective row Bregman work, minimizing gauge, actual metric cocycle and conditional finite cross-work budget implication. No budget or small-shape/global convergence established.",
+  "files": {
+    "proofs/general/two_reversible_row_metrics/PROJECTIVE_BREGMAN_WORK.md": "bf6a8844b2dabd9446a8eb2e6046975ba1513dc8a0ad834f8a4732e1b8dcdc8f",
+    "code/general/two_reversible_row_metrics/check_projective_work.py": "411b3619c6625cc5c98c3ddf6363336dbada96e3bdb885cb2a128c25b371bf6c",
+    "results/general/two_reversible_row_metrics/PROJECTIVE_WORK_CERTIFICATE.json": "f61dbc46063cf69398a96909ba2ed399f84085a3e9dd62e25784fa276d2b2bc3",
+    "results/general/two_reversible_row_metrics/PROJECTIVE_WORK_REPORT.md": "316bc0afb6acbbaceb2c386b9c325f7db70f913087896aea03af3b9224f7e494",
+    "results/general/two_reversible_row_metrics/SOURCE_MANIFEST.json": "8d1849fe437c29ac984cbffd439a251620ffeb4f75017f0d5636e3511e79fb4b"
+  },
+  "compiler_calls": 0,
+  "solver_calls": 0,
+  "worker_launches": 0
+}

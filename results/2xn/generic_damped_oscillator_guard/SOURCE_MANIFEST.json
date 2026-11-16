@@ -1,0 +1,18 @@
+{
+  "recorded_utc": "2026-11-16T20:02:14.153719+00:00",
+  "status": "Complete before-use analytic construction and exact finite realization audit; independent peer gates separate",
+  "scope": "Generic bounded smooth increasing restoring diagonal and smooth damped reflection with a locally attracting16-cycle and a locally attracting unique fixed point. No physical BDRS kernel or convergence result.",
+  "solver_called_by_author_checker": false,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "source_proposal_metadata": "One earlier root QF_LRA SAT proposal is byte-preserved; exact mathematical graph realization is checked separately.",
+  "files": {
+    "proofs/2xn/generic_damped_oscillator_guard/PROOF.md": "612173cbe1c1090b21a92b66dc5c6cc6f1e0bdeb103947ef8afe99b789d35697",
+    "code/2xn/generic_damped_oscillator_guard/check.py": "198299f882f5e9fe8b48e40e244d7af2a6bdedeb52623a177a8cf0f3690b9e5b",
+    "results/2xn/generic_damped_oscillator_guard/CURATED_INPUT.json": "c1cadfab28279efeb5c992ccdf19796db99873506e9d564300276cf1b5303765",
+    "results/2xn/generic_damped_oscillator_guard/SAT_PROPOSAL.json": "7950ebac10a5362b3cbada347511ec6dca60e53701ed76b728d2167dc0303b63",
+    "results/2xn/generic_damped_oscillator_guard/PROPOSAL_SOURCE.py": "87cc7ce3151dd520b4a57e8d6bf202873366431c5f46397e9c2a626a17161541",
+    "results/2xn/generic_damped_oscillator_guard/exact_check.json": "cb4b475e8c551828df3354de1a09ca7a017d38665097d5bbb5371cca258499db",
+    "results/2xn/generic_damped_oscillator_guard/REPORT.md": "1cf14e18fae2500becc3b4f5f985455d6c21fd939c2c3fc0dddd364b842273b4"
+  }
+}

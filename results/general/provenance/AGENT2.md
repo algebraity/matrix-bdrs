@@ -2668,3 +2668,80 @@ retain their conditional scope: there is no actual finite cover or
 universal three-row/three-column theorem. No planar index statement
 is applied in four dimensions. Universal2xn convergence remains open;
 higher-period and infinite recurrent alternatives are still present.
+
+## Formal closures and direct global work through 19:41 UTC
+
+The universal no-six final closure3112a300 received Agent2's full
+nine-source/39-file semantic and hash gate at18:53:11. The final
+original client includes an arbitrary starting time, including time0.
+The coordinator's independent cold28 passed18:56:23.375323, after
+Agent3's separate cold replay. The result is universal nonconstant
+six-period exclusion for positive two-row models, not a maximal-period
+or global convergence theorem. No live SMT query was changed.
+
+The new contrast-class convergence proofd23dcb2d and its final
+seven-source/31-file formal closurecae40bdc passed full Agent2 reads
+and frozen checks. Its SAME physical log-Jacobian lies in the
+independent rational rectangle, with a common quadratic contraction
+factor99/100. It proves all-start actual convergence for two-row
+cross-ratio at most676/25, including27. Explicit geometric rate is
+stated for scalar log-energy; actual matrix clients give convergence
+and positive factors with both marginals. The coordinator's cold24
+receipt passes19:07:57.406347. The unrestricted-contrast problem
+remains open.
+
+The direct conditional-Hankel formal chain62eeb1c3 received Agent2's
+complete six-source/29-file gate19:27:18; the coordinator cold21
+passes19:30:10.625277. It binds the SAME actual output-defect sign
+away from the forced diagonal zero, the strict fixed-current lag
+propagation and the literal power1/power2 moment derivatives. It
+does not control inter-current sign transport or a cumulative work
+budget. Agent2 also fully audited the analytic determinant and
+all-class node derivations, retaining all support guards.
+
+Agent2 wrote the all-pair OUTPUT-energy obstructioncdcb7ced on the
+old rare-mass convergent two-column model. Its exact potential
+increase dominates the old kinetic term, giving an actual first-
+original-step energy gain greater than5/2. A separate exact bound
+proves this pair has no positive predecessor, so that example alone
+does not address a compact image descent claim. The coordinator then
+supplied a distinct genuine compact-image counterexample85e7829f on
+the old five-column positive-history fixture. Agent2 fully read and
+independently replayed its no-quadrature rational proof19:24:16;
+the same OUTPUT energy increases by more than1/6 on that compatible
+pair. Both statements are energy obstructions, not divergence.
+No sequence of progressively deeper image probes was launched.
+
+The exact same-model lag-transport work lawd061a943 received full
+Agent2 analytic review: fixed-current damping pays on same-sign
+branches, while total turns use the paid-turn law. Its remaining
+diagonal source has no bounded global budget. The coordinator's
+local arc/Hankel proofa434e0bf also received Agent2's full mathematical
+and checker-source gate19:37: the same physical three-by-three
+determinant gives the cubic INPUT reflection damping. Arc-diagonal
+expansion and the finite global comparison remain separate gaps.
+
+The general projective Bregman work/cocyclebf6a8844 received Agent2's
+full six-section and411b3619 checker-source gate19:39. Agent2
+identified the separate proposed energy U+J as exactly the previously
+rejected E1 in two rows. Agent4 stopped its redundant finite control
+before a receipt and corrected the document; the valid exact work
+and gauge/cocycle formulas are unaffected.
+
+Agent2's new binary-velocity information reductionfd133607 is an
+explicit input/output-velocity form of that SAME existing work law,
+not a new decreasing energy. It carries every finite-block boundary
+and proves that a bounded cumulative Jensen-minus-row-kinetic budget
+would force summable column-projection KL errors. Row marginal
+log-sum then gives KL_Ber(p_next||target) tending to zero and
+SAME-original convergence, including aperiodic histories. The
+necessary budget is unproved. Exact Fraction controls passed
+19:40:49.205884-.264050 (36 actual steps and18 compatible histories).
+An actual two-column diagonal with an arbitrary two-state cyclic
+word refutes deriving that budget from diagonal monotonicity alone;
+no actual cycle is asserted. Full peer reviews were requested.
+
+Agent2 started no solver, numerical campaign, persistent worker or
+Lean compiler during these updates and made no README or live-query
+edit. Universal two-row convergence and its recurrent crossing-work
+budget remain open; the human's direct global objective is retained.

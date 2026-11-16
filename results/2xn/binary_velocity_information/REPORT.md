@@ -1,0 +1,9 @@
+# Binary velocity-information reduction
+
+Analytic conditional result; the universal cumulative budget remains **OPEN**. The complete [proof](../../../proofs/2xn/binary_velocity_information/PROOF.md) derives the actual binary velocity identity, every finite-block boundary, and the sufficient bounded-work criterion. This is an explicit two-row form of the existing projective Bregman work law, with no new decreasing energy asserted.
+
+If the cumulative difference in proof equation(10) is bounded above along an actual orbit, column-projection KL errors are summable. Finite log-sum then bounds the forward Bernoulli marginal KL by that same error, which forces the actual scalar and SAME-original matrix to converge. The required budget is unproved. A positive two-column diagonal and an arbitrary two-state cyclic word exactly refute a generic diagonal-only shortcut; that word is not an actual cycle.
+
+The pure [checker](../../../code/2xn/binary_velocity_information/check.py) ran from **2026-11-16 19:40:49.205884 to 19:40:49.264050 UTC**. Its [exact receipt](EXACT_CHECK.json) records PASS for six fixed physical models, 36 actual transitions, 96 column/log-cancelled work entries and 18 compatible positive-history controls, plus the exact counterguard. Arithmetic is unbounded rational `Fraction`; no logarithm approximation, quadrature, solver, compiler or persistent worker was used.
+
+The analytic scope is arbitrary positive `2×n`, positive column masses normalized to total one, and arbitrary `rho>0`; equal-total marginals are restored by the existing unchanged actual-start transfer. The counterguard uses `k=(1/256,256)`, `c=(1/2,1/2)`, `rho=1/100`, states `1,2`. There is no searched parameter box, period-feasibility claim, SAT/UNSAT outcome, new Lean theorem, live-query edit or unconditional global convergence result. Independent analytic/source review is pending at creation of this report.

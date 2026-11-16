@@ -3180,3 +3180,66 @@ uniformallblockbudgetwhichwouldyieldfinitevelocitysquaresandSAME
 originalconvergence,aperiodicincluded. Noactualbudget/globalclaim,
 periodcutornewprocess. Rootownspossiblekernel-specificcorrection,
 A2fullreturnargument; fullnew5sectionpeerreviewsrequested.
+
+## 2026-11-16 20:03 UTC — actual metric work, route navigation and global arc gates
+
+FullHankel21/29/6new731lineclosure62eeb1c3gatePASS19:29:18, all15tops,
+actualFdefect/support/diagonalguardsandp1/p2derivs. AGENT4_LEAN_AUDIT/
+FROZEN_CHECKsaved,noowncompiler. Gamma24root/A3coldPASS19:07:52/57;
+allunrestricted2rowconvergencestillOPEN. NoREADMEeditedbyAgent4.
+
+NewprojectiveBregmanworkbf6a8844 full6sectionroot/A2/A3PASS. Exact
+barriergradextrapolation+worklaw,minimizinggaugeremovesharmlessliteral
+scalegrowth,actualνNproportionalνMprevνMcur/rmetriccocycleandrawoutput
+Hessiansymmetries. Code411b3619 finiteFraction/2m-jetPASS19:31:08–09,
+448rawderivs24actual+24regaugedcocycles/24pairs6fixedmodels.Noenergy
+sign/quad/search. Five-filePROJECTIVE_WORK_SOURCE_MANIFEST93c0907c
+isnew,separatefromoldfrozeninitialtwo-metricpacket. Globalcross-work
+budgetandall3row/colspecialclosuresremainUNPROVED.
+
+Meaningfulcorrection:A2identifiedthenaturalrowenergyasEXACTOLDtwo-row
+E1(reverseE2),alreadycertifiedpositiveonJensenfixture. Ishouldhave
+checkedthatbeforestartingoptionalcontrols. Stoppedownfinite51549via
+Ctrl-C, actualEXIT130, nooutputreceipt; preservedsources2a81b53e/
+0b64bd06in.work/agent4-row-bregman-energy-initial-20261116-1936and
+ROW_ENERGY_ABORTED_CONTROL.json. Noexpandedrun/rootagrees. Corrected
+newenergyinterpretationpaperexplicitlylinksoldfailure,notnewcandidate.
+FixedforwardPhi/psibarriergapblendsalsoinheritSAMEoldnegativepacket.
+
+ParentrequestedsharedCOMPACTglobalroute mapwrittenresults/2xn/
+global_proof_route_map/REPORT.md, current39638233/35links(V3receipt,
+earlierreceiptspreserved). Exactformulas+oldnegativepacketdomains,
+acceptedpositivelemmasandpreciseopenglobalobligations.Navigationnot
+newresult; distinguishesI²/fromactualfirstimageD1/fixedpointlocal.
+
+RootactualD1OUTPUTEobstruction85e7829f/b7f1ca0c ALL6/fullcheckerA4
+PASS19:22:46, exactgain3793/22400>1/6and2literaloriginalupdates.
+Noownreplay(A2owns). Pureenergyobstruction,noglobalBDRSfailure.
+A2earlierallpairOUTPUTguardcdcb7ced alsofull5/fullcheckerA4PASS,
+explicitpairhasNOpositivepredecessor; preservedseparatedomains.
+
+RootNEWGLOBALarcproof5cf7f8cf ALL7/fullchecker1d44eb73A4PASS,
+AGENT4_AUDIT+SOURCE_CHECKsaved, noownreplay. SameKextendedpositive
+columnconeaffinechartarcONTOℝremovesreflectiondomainhole. Actual
+momentmatch/SOSgapimpliesglobalfiniteeffectiveinputattenuation,
+strict3supportandexact2supportreflection. Darcstillcanexpand; no
+globalconv. A2extendedimplicitenergy ALL4+appendedpositiveTURNlemma
+A4PASS: inversecoversactualcompacttail, nonnegativepotentialpossibly
+nonconvex, exactdriftandremainder;semiconvexitygivesallnonfixedturn/
+fromrestdecay. SAMEkernelnegativecurvaturevsSOSglobalbudgetUNPROVED.
+
+OurCURRENT_DERIVATIVEf245d7b4 nowcomplete4sectionA2/A3PASS: second
+SAMEresidualSOSgives0<E_q<=2globallystrictoffdiagrich3, guardscomplete;
+positiveK0comparestwocovariancesquaregapsnottotalderivativegaps.
+Noowncalibrationyet. Rootrank2bridgeFULL6sectionproofnowwritten,
+A3fullPASS: positiveextremeactualrowfactorizationKij=dj(Ai+Bi kj),
+exactcolumn-gaugeoriginalseed, generalstrictdecreasingPhi,V/U,
+profileprefixandunchangedglobalreflectiongeometry. Dualcoeffparameter
+notactualrowratioform>2; mixedPhi!=rho/msoNOTwoRow-onlyno6import.
+No3row/colconv, noactualrank3matrixnonexpansivenessasserted.
+
+A2binaryinformationfd133607/96fe50a2 ALL6/fullsourceA4PASS, noown
+replay; actualKLcolumnprojectionlowerboundgivesconditionalalltime
+convergenceincludingzero-mucase. Budgetstillunproved;sameoldworklaw
+identificationexplicit. PendingfullreadsA2Fenchel/informationsplit,
+A3abstractdampedoscillator16cycleguard; noclaimaboutphysicalcycles.

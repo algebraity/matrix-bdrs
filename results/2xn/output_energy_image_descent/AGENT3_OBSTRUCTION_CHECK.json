@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T19:26:02.923288+00:00",
+  "stopped_utc": "2026-11-16T19:26:02.934601+00:00",
+  "method": "Full six-section mathematical proof and author checker source read; independent exact Fraction three-moment physical step and two literal original updates, no author imports, log evaluation, integration, numerical quadrature or solver.",
+  "checks": {
+    "positive_probability_data": true,
+    "genuine_predecessor_in_absorbing_interval": true,
+    "all_states_inside": true,
+    "image_strip": true,
+    "states_and_root_brackets": true,
+    "ratioA": true,
+    "ratioB": true,
+    "ratioC": true,
+    "matches_frozen_exact_states": true,
+    "initial_matrix_and_start_match": true,
+    "two_literal_positive_original_steps": true,
+    "exact_energy_lower_margin": true
+  },
+  "source_hashes": {
+    "proofs/2xn/output_energy_image_descent/OBSTRUCTION.md": "85e7829fe883b0cc98bd71a2e3254c9eab276e73c27e5ca87f5ea9d02e3bd448",
+    "code/2xn/output_energy_image_descent/check_obstruction.py": "b7f1ca0c2aa822e426e19cb8b5e9ab983fd193cc67f6a13d887c158bd48c2488",
+    "results/2xn/output_energy_image_descent/certificate.json": "a856ca240af919101cb1ec2f37c74fa104556006439ba729d76b19d57bf97090"
+  },
+  "analytic_energy_lower": "3793/22400",
+  "strict_threshold": "1/6",
+  "exact_margin": "179/67200",
+  "scope": "Refutes this SAME one-step OUTPUT energy descent even on its compact first physical image. No nonconvergence, periodic witness or obstruction to every multistep correction."
+}

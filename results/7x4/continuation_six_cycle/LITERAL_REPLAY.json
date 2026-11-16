@@ -1,0 +1,32 @@
+{
+ "file": "results/7x4/continuation_six_cycle/interval_certificate.json",
+ "shape": [
+  7,
+  4
+ ],
+ "period": 6,
+ "dps": 140,
+ "exact_positive": true,
+ "exact_marginal_sums_one": true,
+ "exact_rank": 4,
+ "exact_rows_pairwise_nonproportional": true,
+ "log2_max_cross_ratio": 274.78338656667523,
+ "min_r": "6.34e-25",
+ "min_c": "2.09e-14",
+ "newton_iterations": 0,
+ "newton_residual": "7.35e-140",
+ "state_shift_from_certificate_centre_log": "0.0",
+ "return_error_log_last_period": "1.61e-139",
+ "min_phase_separation_log_entries": "28.4164",
+ "min_phase_separation_abs_entries": "9.12e-15",
+ "L1_row_marginal_error_by_phase": [
+  "0.755",
+  "3.48e-6",
+  "3.48e-6",
+  "2.8e-6",
+  "1.65",
+  "1.37"
+ ],
+ "max_L1_column_marginal_error": "1.31e-141",
+ "oscillation": "macroscopic"
+}
