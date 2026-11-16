@@ -2271,3 +2271,34 @@ fixtures PASS14:47:56.851394–.917222. Full peerreviews and specialized
 Lean arepending. No claimthatV+mu*psi_p decreases is made from the
 few finiteguidance passes. Universalall-start2xn convergence remains
 unresolved, and Agent2 launchedno solver or ongoingsearch worker.
+
+## 2026-11-16 14:52–15:04 UTC — quantitative formal closure and partial metric
+
+Fullfournew InputGap source/pre-use/frozenhash audit PASS14:52:50;
+manifest40edd50e covers15Lean/19files. ExactactualscalarF vsT(x²/y),
+logcosh andquadratic1/4boundsnowformal, includingequalspread and
+arbitrarypositive finite marginals. Agent3wholeemptycache15PASS
+14:53:57.763892; coordinatorwholeemptycache15PASS14:54:54.813329,
+allfrozenhashesmatch. No velocity/summability/global2xn conclusion.
+
+A4combinedplateauenergyproof f2262cac fullyread/A2PASS, exactplus
+180digitdirectedownreplay14:53:20.710735–.714204. SAMEpositive2col
+input/twostarts givesmu*psi kinetic increase>1/2 andoldV+intrinsic
+arc kinetic increase>1/4. Exactarcantiderivative avoidsquadrature;
+originalfirststep andattainabilitychecked. Bothactual2coltrajectories
+stillconverge bytheuniversaltheorem. No candidate successinferred
+fromearlierfinitepasses. A3/A4entropy25f202 fullanalyticreviewsPASS.
+
+Correctedsecantmetric fromrestpartial57340d80 full5sectionA2PASS
+14:57:44.125773–.125979. Continuouslogisticsecant mean, bothforce
+signs, exactintegralCauchybound andconstantmapcasecheck. Thisgives
+atleasthalfthepotentialdropfromEQUALconsecutive states only. General
+unequal-state inequality remainsunproved; laterfiniteguidancepasses
+are notresults. A3subsequently identifieda possibleunequal-state
+asymptoticobstructionandischeckingfiniteboundsbeforeclaim.
+
+Wrote separateFINITE_PAIR_BOUNDS beforeuse: concavity+reciprocal
+concavity clear toD_x B_y<=D_y B_x andy²D_y B_x<=x²D_x B_y for
+x>=y, B_x=T(x)−xT'(x)>0. Repeatedknots/constantdiagonal included.
+Theseareonly redundantStieltjespropagationinequalities, notanew
+exclusion. No productionquerywasmodified; formalbindingpending.

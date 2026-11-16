@@ -1,0 +1,9 @@
+{
+  "agent": "Agent2",
+  "status": "PASS full five-section analytic proof; no compiler or solver",
+  "started_utc": "2026-11-16T14:57:44.125773+00:00",
+  "stopped_utc": "2026-11-16T14:57:44.125979+00:00",
+  "proof_sha256": "57340d802ff0d9d44901da74d987134070a2fef5c779a49fd9dce8e0c7255dfc",
+  "scope": "Exact actual diagonal/equal-state dissipation and limiting plateau work only; no general-pair energy decrease/global convergence.",
+  "source_check_sha256": "34f43ebeb05b23fac02ba3c39ced430eb4dda5bd8fe1fd4ed56849df1f1927a0"
+}

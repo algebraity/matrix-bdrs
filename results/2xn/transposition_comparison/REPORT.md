@@ -24,7 +24,7 @@ comparison, strictness/proportional equality, exact original row-factor
 identity and literal positive two-by-three distinction now have a
 complete separate Lean chain, manifest `1be8b3e0` (seven modules/nine
 files), fully source/hash audited by Agent2. The velocity-gap companion
-retains its separate analytic status.
+now also has a complete quantitative formal chain as described below.
 
 The quantitative [velocity-gap companion](../../../proofs/2xn/transposition_comparison/VELOCITY_GAP.md)
 also has complete Agent3/4 analytic/source audits. It proves, uniformly
@@ -38,3 +38,16 @@ coordinates. The [exact calibration](gap_exact_check.json) passed
 The error is explicit and quadratic; no summability or velocity decay
 has been proved. Thus this comparison does not yet extend the global
 two-column convergence theorem to two rows.
+
+The full one-step bound now has an independently rebuilt
+[Lean proof](../../../proofs/2xn/transposition_comparison/INPUT_GAP_VERIFICATION.md),
+manifest `40edd50e` (15 modules/19 frozen files). It proves the generic
+component interval `[1/cap,1]`, Hilbert log-cap bound, exact log-cosh
+identity and quadratic bound, and explicitly binds both directions to
+the existing scalarMap. All four new modules passed independent
+Agent2/4 semantic and hash audits. Agent3's entire empty-cache replay
+passed **14:53:57.763892 UTC**; the coordinator's separate entire
+empty-cache replay passed **14:54:54.813329 UTC**, matching all frozen
+files. See [coordinator receipt](ROOT_INPUT_GAP_REBUILD.json).
+Neither formal theorem assumes or establishes that successive
+velocities vanish. Universal two-row convergence remains unresolved.

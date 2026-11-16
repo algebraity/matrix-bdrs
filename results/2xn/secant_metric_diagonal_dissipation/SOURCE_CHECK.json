@@ -1,0 +1,7 @@
+{
+  "recorded_utc": "2026-11-16T14:56:25.193877+00:00",
+  "status": "Complete analytic proof before independent review",
+  "proof_sha256": "57340d802ff0d9d44901da74d987134070a2fef5c779a49fd9dce8e0c7255dfc",
+  "solver": null,
+  "scope": "Exact actual diagonal/equal-state dissipation and limiting plateau work only; no general-pair energy decrease/global convergence."
+}

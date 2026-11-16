@@ -8,7 +8,7 @@ Each query uses T(x)=a+sum b_h*x/(x+t_h) with positive unbounded parameters, sor
 
 | Period | Terms | Constructive matrix width | Variables | Assertions | Initial outcome |
 | --- | --- | --- | --- | --- | --- |
-|6|6|at most7|85|168|Still searching; timeout is unknown|
+|6|6|at most7|85|168|Unknown, memory limit at14:40:22UTC|
 |6|2|at most3|49|100|Unknown, memory limit|
 |6|3|at most4|58|117|Unknown, memory limit|
 |7|2|at most3|56|115|Unknown, memory limit|
@@ -19,3 +19,5 @@ The N=6,p=6 formulation is analytically complete for every finite-column two-row
 Root exact75-case physical-transition/gauge checks and constant-fixture checks passed in [ROOT_PRELAUNCH_CHECK.json](ROOT_PRELAUNCH_CHECK.json). Full Agent2 source/math review and Agent4 five-configuration source/fixture review passed before solving. Two additional seed-only retries of the N3 queries also reached memory limits and terminated; no live query was restarted.
 
 A controlled comparison then used identical immutable p6/N3 input and seed17. Its default solver reached the memory limit after3.56seconds; disabling equality elimination and using explicit native NLSAT remained active for materially longer. The p7/N3 native query is also active. [ROOT_BACKEND_PRELAUNCH.json](ROOT_BACKEND_PRELAUNCH.json), [AGENT4_BACKEND_PRELAUNCH.json](AGENT4_BACKEND_PRELAUNCH.json) and [BACKEND_LAUNCH_GATE.json](BACKEND_LAUNCH_GATE.json) preserve all exact input hashes,12 finite fixtures and unchanged assertion forwarding. Those runtime differences support a backend experiment, with no mathematical exclusion or existence inference. Fresh handle/status observations are recorded in the universal ledger and root inventory.
+
+The original complete p6/N6 default-engine query ended with an explicit memory-limit UNKNOWN at **14:40:22.176219UTC**. Two backend comparisons began **14:47:31UTC**, using the exact same immutable 85-variable,168-assertion input and original seed21116: equality elimination disabled and native NLSAT with CNF preprocessing. Both remained active at the14:53UTC observation. [ROOT_COMPLETE_BACKEND_PRELAUNCH.json](ROOT_COMPLETE_BACKEND_PRELAUNCH.json), [AGENT4_COMPLETE_BACKEND_PRELAUNCH.json](AGENT4_COMPLETE_BACKEND_PRELAUNCH.json) and [COMPLETE_BACKEND_LAUNCH_GATE.json](COMPLETE_BACKEND_LAUNCH_GATE.json) preserve the input and source gates. The complete period-six problem has no certified answer yet.

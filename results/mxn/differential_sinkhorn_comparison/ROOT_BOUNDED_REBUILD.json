@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T15:01:32.435772+00:00",
+  "manifest_sha256": "102c966dd5012d8187ecce6035acbc5967659813acf64d34e930cc687dd4932d",
+  "files_checked": 6,
+  "all_main_hashes_match": true,
+  "fresh_compilation_receipt": "results/2xn/transposition_comparison/ROOT_INPUT_GAP_REBUILD.json",
+  "fresh_compilation_started_utc": "2026-11-16T14:53:36.353497+00:00",
+  "fresh_compilation_stopped_utc": "2026-11-16T14:54:54.813329+00:00",
+  "modules_checked": [
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+    "lean/2x2/implicit_energy/ScalarBridge.lean",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+    "lean/mxn/differential_sinkhorn_comparison/BoundedMoments.lean"
+  ],
+  "top_standard_axiom_lists_present_and_checked": [
+    "BDRS.BoundedMoments.reciprocal_product_bounds",
+    "BDRS.BoundedMoments.two_endpoints_attain"
+  ],
+  "compiled_top_without_separate_axiom_print": [
+    "BDRS.BoundedMoments.cap_ge_one"
+  ],
+  "scope": "All four frozen Lean sources independently compiled from empty cache as a subset of the fifteen-module input-gap closure. Six main source/driver hashes checked. The separate canonical four-module driver was NOT executed. Two emitted top axiom lists checked; cap_ge_one has no separate axiom print. Only reciprocal moment bounds and endpoint sharpness, no global convergence."
+}
