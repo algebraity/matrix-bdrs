@@ -6,6 +6,12 @@ The four-agent continuation is recorded in the
 [universal research ledger](results/general/provenance/RESEARCH_LOG.md).
 The original background below is retained; the current certified changes are:
 
+Following the user's **2026-11-16 18:18 UTC** direction, this team
+now prioritizes convergence or counterexamples within **2×n, 3×3,
+3×n and m×3**. Claude handles further general-shape counterexample
+reductions. The proposed 6×5 continuation was set aside before any
+production run; the existing small-shape solver searches continue.
+
 * **Every positive m×2 matrix converges**, with arbitrary positive
   equal-total marginals and positive initialization. The complete original
   BDRS theorem, including positive diagonal scaling factors and both limiting
@@ -44,6 +50,15 @@ The original background below is retained; the current certified changes are:
   sides of its scalar fixed point arbitrarily late. Persistent crossing
   orbits remain the unresolved case; this is not universal two-row
   convergence.
+
+  A new [complete analytic period-six exclusion](results/2xn/no_period_six/REPORT.md)
+  now covers **every positive two-row finite-column model**, with
+  arbitrary positive row ratio and repeated phases. Its explicit
+  weighted opposite-phase quartic is strictly positive on the full
+  necessary ordered region; independent analytic reviews and exact
+  symbolic identities pass. The complete new Lean proof, including
+  the different row-dual model and original clients, is in progress.
+  Higher periods and aperiodic nonconvergence remain open.
 
 * **A positive 24×6 counterexample is certified**, reducing the known row
   upper bound from 36. Its exact rational SAT/Krawczyk check and independently

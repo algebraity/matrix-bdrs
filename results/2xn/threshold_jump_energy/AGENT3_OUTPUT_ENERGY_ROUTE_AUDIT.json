@@ -1,0 +1,16 @@
+{
+  "status": "PASS full six-section analytic read",
+  "recorded_utc": "2026-11-16T18:28:34.113113+00:00",
+  "source": "proofs/2xn/threshold_jump_energy/FORMAL_OUTPUT_ENERGY_ROUTE.md",
+  "sha256": "d83506dcb5b41fc2215ec36c964109e286328dec327036244c8aa867a6749781",
+  "checks": [
+    "same physical diagonal global nonnegative derivative and strict upper gap",
+    "inverse-free primitive and adjusted-function minimum proof",
+    "exact ISS energy contraction with input coefficient1/m",
+    "vanishing forcing convergence including zero-mu/constant-ratio branch",
+    "local sublevel critical energy and square containment with additional lower-mu premise",
+    "rational endpoint margins and integer excursion horizon"
+  ],
+  "scope": "Sections1-4 support new generic/physical ISS implementation. Sections5-6 additional quantitative local/horizon clients remain separately unformalized. No unconditional forcing decay/global convergence.",
+  "compiler_scope": "New energy chain remains UNFROZEN/incomplete until same-original client closes."
+}

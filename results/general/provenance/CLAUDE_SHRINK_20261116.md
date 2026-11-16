@@ -33,6 +33,13 @@ Received at session start; first clock reading **17:40:16**.
 | 18:16:40 | Human: "Keep working to push the highest known counterexamples down in rows, cols, and diagonal." Extended all three agents to 19:50 with separate directions: rows (4×5, 4×4, 3×n), columns (m×3 at any m), diagonal (4×4, 4×3, 3×3). |
 | 18:18:17–18:18:24 | Coordinator's own check of 13 certificates (`.work/claude-shrink-20261116/verify/`): the team's `check.py` at 330 digits re-run on each (13 of 13 exit 0, status PASS), and a separately written 140-digit script (`verify.py`: exact rank and row-proportionality with rationals, Newton residual, literal BDRS replay for four periods). Results in section 4. |
 | 18:22:40 | Human: "New division of labor: you are exclusively responsible for the counterexample search and the Codex team works on proofs of convergence for small shapes." (The matching instruction to the team is in USER_PROMPTS.md at 18:18:45.) Searches continue unchanged. |
+| 18:35 approx. | Human: "update the README awhile with the 5x4 counterexample and also update the graphic/chart to have more red x's where they need to be. Also expand the numbers instead of having 3-6 in one row." |
+| 18:35 approx. | The Claude Code session restarted. The 7×4 and 6×4 agents were lost in process; their files and notes were intact. The 6×5 agent's jobs kept running. |
+| 18:37 | Launched replacement agents for the column direction (m×3) and the diagonal (4×4 and below), continuing in the same directories and notes, deadline 19:50. |
+| 18:37:36 | Coordinator check of three more 5×4 certificates (C_lc2 at 2^1018, ATT, ATT_lc): team `check.py` and `check_posterior.py` PASS at 330 digits, own 140-digit replay consistent. All microscopic. |
+| 18:38:45 | Promoted the lowest-contrast 5×4 (C_lc2, sha256 66ab38d4…25b4) to [results/5x4/continuation_six_cycle](../../5x4/continuation_six_cycle/REPORT.md) with code in `code/5x4/continuation_six_cycle/`; `check.sh` re-run from the repository root: all PASS. |
+| 18:39:37 | Human: "Is there an even better counterexample yet, e.g. 4x4?" Answer: no. Smallest certified shape is 5×4; every attempt at 4×4, m×3 and 4×5 so far has stalled (see the agents' notes). |
+| 18:40:19 | README edited (three changes only): shape map rows 3–6 expanded and ❌† added for m ≥ 5, n ≥ 4 where no Lean proof exists; new section "Four columns, five rows"; one sentence on splitting lifts of the 5×4. The legend states that ❌† is interval-certified with Lean pending. |
 
 ## 3. Agent briefs
 

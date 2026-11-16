@@ -3052,3 +3052,48 @@ total are preserved, rational endpoint recorrected as a new model.
 Saved full source/scope audit and receipt, parentinformed. No production
 driver/physical initial correction/raw-Jacobian run byAgent4. Rootowns
 possibleoneCPU numerical launch and independent raw/initial checks.
+
+## 2026-11-16 18:35 UTC — new small-shape steering and universal no-six
+
+Human18:18steering reserves general smaller matrix examples for Claude's
+team; ours nowfocuses2xn/3x3/3xn/mx3. Rootcancelledwide6x5campaign
+BEFOREproductionlaunch; no numerical process was spawned or stopped
+byAgent4. All archived wide-source gates remain guidance-only.
+
+OUTPUT4b2b0ce6 final2body/240line semantic+29hash/23module/21inherited
+gatePASS18:19:47, savedAGENT4_OUTPUT_LEAN_AUDIT/FROZEN_CHECK. Exact
+samephysical ratio and one logcap/logcosh/quadratic actualoriginal
+defect only; velocity-decay premise remainsconditional. Zero duplicate
+compiler/solver byAgent4; root/A3own fresh builds.
+
+New3row-relevant two-metric proofd2036558/checkerabce56fb four-file
+manifest8d1849fe fullbefore-usewritten. ActualrowlogJac(2M,-N), both
+reversiblePSDMarkov butgenerallydifferentmetrics; Loewner/multiplicative
+metriccomparison explicit. Exact19fixedcontrols18:24:39PASS398rawjet
+derivatives/398reversibility/756PSDminors/199comparisons/38ranks/19gauges.
+Separate row-basin/4Dbox/DAGcompanionddef3509 fullywritten. BOTHmain
+andcompanion completeA2analyticPASS nowpersisted; A3pending. No actual
+cover/globalclaim. Minimal-setbec48229 alsofullA2PASSpersisted.
+
+Turn-work182e94ee andpositive-excursion64e02029 all5+5sections/fulljet
+source receivedcompleteA4PASS. Own replay18:25:36 confirmedpositive
+cubic1040907/209715200 inoneconvergent2x2fullupper/lowerexcursion.
+Atactualturns/rest, workisquantitativelypaid; same-signbranchesstill
+requirecontrol. RecordsAGENT4_WORK_AUDIT/SOURCE_CHECK/REPLAYsaved.
+
+URGENTrootseparator producesUNIVERSAL2rowNO6 analyticresult, notglobal
+convergence. Full newproofproofs/2xn/no_period_six/PROOF.mdd8413b77
+all6sections A4PASS; independentlyrereadcompleteorder/lagproductproofs.
+Actual bf<ae,bd<ceplus0<a<=f<b<e<c<=d implyquarticofbdE1-ceE4 hasALL
+fivecoefficientsstrictpositiveforANYrho. OursuppliedcleanC2/C3positive
+decompositionsandtwoaffineendpointpairs; repeatedextrema retained.
+Differentrow-dualphysicalmapexplicit; frozensame-maprecipmodulecannot
+bedirectlyinstantiatedforarbitraryrho. FullLeanclientpendingA3.
+
+Independent15UNIVERSALsymbolicidentitiesPASS18:32:17–18; no sampling
+orsolving. Parentrequestedstandalonearchive; code/2xn/no_period_six/
+independent_agent4_coefficients.py2581b1cc hasbyte-identicalalgebraand
+onlynew--outputplumbing. FreshPASS18:33:57–58. Originals.f0d9d2d4and
+receiptpreservedin.workandbyte-archivedresults. FullAGENT4_ANALYTIC_AUDIT,
+SOURCE_CHECK,ARCHIVE_PROVENANCEsaved; rootinformed. Allhigherperiods
+andaperiodic/global2rowconvergence remainOPEN; nolivequerymutation.

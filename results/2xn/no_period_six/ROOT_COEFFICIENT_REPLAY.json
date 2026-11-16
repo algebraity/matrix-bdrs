@@ -1,0 +1,27 @@
+{
+  "status": "PASS universal polynomial identities",
+  "author": "agent4",
+  "started_utc": "2026-11-16T18:34:42.151376+00:00",
+  "finished_utc": "2026-11-16T18:34:42.554191+00:00",
+  "identities": [
+    "raw coefficient0",
+    "raw coefficient1",
+    "raw coefficient2",
+    "raw coefficient3",
+    "raw coefficient4",
+    "C2 positive decomposition",
+    "C3 positive decomposition",
+    "T positive certificate",
+    "R1 lower endpoint",
+    "R1 upper endpoint",
+    "R2 lower endpoint",
+    "R2 upper endpoint",
+    "affine endpoint interpolation R1",
+    "affine endpoint interpolation R2",
+    "physical phase common denominator"
+  ],
+  "count": 15,
+  "checker_sha256": "2581b1cc07946319de1b9bf3afc12ff1640d40305f7d6815a69730ff6e33fc03",
+  "arithmetic": "Exact symbolic expansion and rational-function cancellation; no assumptions/sampling/solver",
+  "scope": "Identities only. Analytic positivity uses 0<a<=f<b<e<c<=d, ae>bf, ce>bd and rho>0. No global convergence or solver UNSAT is asserted."
+}

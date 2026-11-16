@@ -1,0 +1,107 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T18:28:34.112472+00:00",
+  "manifest_sha256": "4b2b0ce633104963628640374ada82c715d1444e4594a0104bd7b540a741d50c",
+  "frozen_hash_checks": {
+    "code/2xn/threshold_jump_energy/check_output_lean.sh": true,
+    "code/general/lean/check.sh": true,
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean": true,
+    "lean/2x2/implicit_energy/ScalarBridge.lean": true,
+    "lean/2xn/no_period_four/TwoRowDiagonal.lean": true,
+    "lean/2xn/no_period_four/TwoRowProperties.lean": true,
+    "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean": true,
+    "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean": true,
+    "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean": true,
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean": true,
+    "lean/2xn/row_ratio_reduction/RowRatio.lean": true,
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean": true,
+    "lean/2xn/threshold_jump_energy/OriginalOutputGap.lean": true,
+    "lean/2xn/threshold_jump_energy/OutputScalarGap.lean": true,
+    "lean/2xn/transposition_comparison/InputGapBounds.lean": true,
+    "lean/2xn/transposition_comparison/InputHilbertGap.lean": true,
+    "lean/2xn/transposition_comparison/InputLogCosh.lean": true,
+    "lean/2xn/transposition_comparison/RowTransposeComparison.lean": true,
+    "lean/general/dynamics/Cycle.lean": true,
+    "lean/general/dynamics/Dynamics.lean": true,
+    "lean/general/marginal_overlap_convergence/Oscillation.lean": true,
+    "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean": true,
+    "lean/general/projective_reduction/ProjectiveReduction.lean": true,
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean": true,
+    "lean/mxn/differential_sinkhorn_comparison/BoundedMoments.lean": true,
+    "proofs/2xn/threshold_jump_energy/FORMAL_OUTPUT_ROUTE.md": true,
+    "proofs/2xn/threshold_jump_energy/PROOF.md": true,
+    "results/2xn/one_sided_orbit_convergence/LEAN_SOURCE_MANIFEST.json": true,
+    "results/2xn/transposition_comparison/LEAN_INPUT_GAP_SOURCE_MANIFEST.json": true
+  },
+  "documentation_hashes": {
+    "proofs/2xn/threshold_jump_energy/OUTPUT_VERIFICATION.md": "bbbe5c314fa5d53a7d43a081fb7196d0ff6021310bdbb04bc83f2febe0e7421e",
+    "results/2xn/threshold_jump_energy/LEAN_OUTPUT_AUDIT.md": "0885f6aa0f4769fc6c06629f11f6c58f655c407cbdea4502643d2791398bf5dc"
+  },
+  "links": [
+    {
+      "source": "proofs/2xn/threshold_jump_energy/OUTPUT_VERIFICATION.md",
+      "target": "../../../lean/2xn/threshold_jump_energy/OriginalOutputGap.lean",
+      "exists": true
+    },
+    {
+      "source": "proofs/2xn/threshold_jump_energy/OUTPUT_VERIFICATION.md",
+      "target": "FORMAL_OUTPUT_ROUTE.md",
+      "exists": true
+    },
+    {
+      "source": "proofs/2xn/threshold_jump_energy/OUTPUT_VERIFICATION.md",
+      "target": "../../../results/2xn/threshold_jump_energy/LEAN_OUTPUT_SOURCE_MANIFEST.json",
+      "exists": true
+    },
+    {
+      "source": "proofs/2xn/threshold_jump_energy/OUTPUT_VERIFICATION.md",
+      "target": "../../../code/2xn/threshold_jump_energy/check_output_lean.sh",
+      "exists": true
+    },
+    {
+      "source": "proofs/2xn/threshold_jump_energy/OUTPUT_VERIFICATION.md",
+      "target": "../../../results/2xn/threshold_jump_energy/AGENT3_OUTPUT_REBUILD.json",
+      "exists": true
+    },
+    {
+      "source": "proofs/2xn/threshold_jump_energy/OUTPUT_VERIFICATION.md",
+      "target": "../../../results/2xn/threshold_jump_energy/ROOT_OUTPUT_REBUILD.json",
+      "exists": true
+    },
+    {
+      "source": "results/2xn/threshold_jump_energy/LEAN_OUTPUT_AUDIT.md",
+      "target": "../../../proofs/2xn/threshold_jump_energy/OUTPUT_VERIFICATION.md",
+      "exists": true
+    },
+    {
+      "source": "results/2xn/threshold_jump_energy/LEAN_OUTPUT_AUDIT.md",
+      "target": "LEAN_OUTPUT_SOURCE_MANIFEST.json",
+      "exists": true
+    },
+    {
+      "source": "results/2xn/threshold_jump_energy/LEAN_OUTPUT_AUDIT.md",
+      "target": "AGENT3_OUTPUT_REBUILD.json",
+      "exists": true
+    },
+    {
+      "source": "results/2xn/threshold_jump_energy/LEAN_OUTPUT_AUDIT.md",
+      "target": "ROOT_OUTPUT_REBUILD.json",
+      "exists": true
+    },
+    {
+      "source": "results/2xn/threshold_jump_energy/LEAN_OUTPUT_AUDIT.md",
+      "target": "AGENT4_OUTPUT_LEAN_AUDIT.md",
+      "exists": true
+    },
+    {
+      "source": "results/2xn/threshold_jump_energy/LEAN_OUTPUT_AUDIT.md",
+      "target": "AGENT2_OUTPUT_LEAN_AUDIT.md",
+      "exists": true
+    }
+  ],
+  "own_canonical_rebuild": "PASS full23 empty cache",
+  "root_rebuild": "PASS union21 byte-verified dependencies plus2new leaves, whole driver not rerun",
+  "all_eight_tops_exact_standard_three": true,
+  "output_component_compiler_jobs_remaining": 0,
+  "separate_unfrozen_energy_compile_running": true
+}

@@ -1,0 +1,24 @@
+{
+  "status": "PASS full six-section analytic and coefficient-code review",
+  "recorded_utc": "2026-11-16T18:39:06.524252+00:00",
+  "proof_sha256": "d8413b77900144eb9f5defd9d903187aeb0d84cf1b8bb50cc90dbaf92b3cd70b",
+  "checker_sha256": "2581b1cc07946319de1b9bf3afc12ff1640d40305f7d6815a69730ff6e33fc03",
+  "findings": [
+    "EveryactualpositivefinitecolumnmodelhascommonFandpositivephase-responses; cphase vs c_jmass distinguished.",
+    "CompletegenerictemporalorientationpermitsrowexchangetoDIFFERENTdualmodel; noSameFreciprocityassumed.",
+    "Directcurrentmonotonicity+strictlagproductgivebf<ae,bd<ce,includingequalendpointphases.",
+    "ExplicitbdE1\u2212ceE4commonpositive denominatorandallfivecoefficientschecked; affineendpoint+strictpositive decompositionsprovefullregion signs.",
+    "Finitepositiveweightedzerophasesumscontradictstrictpointwisepositivity.",
+    "Actualscalar/originalfinite-prefixinjectiveB(x)bridge suppliesanalyticprojective/matrixperiod6scope; completeLeanversionsmuststilldischargeallphysical/duallayers."
+  ],
+  "symbolic_replay": "ROOT_COEFFICIENT_REPLAY.json;15universalidentitiesPASS18:34:42",
+  "exploratory_guidance": {
+    "completed_cases_with_all5cuts": 696,
+    "dense_exact_rational_cases": 10000,
+    "explicit_ce_over_bd_pair_cases_only2cuts": 20000,
+    "scope": "Guidanceonly; universalclaimrestsonthecompleteanalyticproof,notfinitesamples."
+  },
+  "solver_calls": 0,
+  "full_Lean_complete": false,
+  "universal_two_row_convergence_proved": false
+}

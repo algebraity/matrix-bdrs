@@ -1,0 +1,16 @@
+{
+  "recorded_utc": "2026-11-16T18:39:06.524252+00:00",
+  "status": "Cancelledbeforeproductionlaunchbyhumanfocuschange18:18:45",
+  "production_campaigns_started": 0,
+  "production_children_started": 0,
+  "finite_calibration_only": {
+    "session": 28746,
+    "exit_code": 0,
+    "started_utc": "2026-11-16T18:15:21.631248+00:00",
+    "stopped_utc": "2026-11-16T18:15:31.480256+00:00",
+    "raw_derivatives": 592,
+    "decimal_digits": 220
+  },
+  "reason": "Humanassigns general-shapesmallercounterexamplestoClaude; thisteamnowfocuses2xn,3x3,3xn,mx3.",
+  "scope": "No6x5candidateorsearchexclusion; preparedguidancecodearchivedandnotlaunched."
+}

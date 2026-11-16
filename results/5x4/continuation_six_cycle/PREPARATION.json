@@ -1,0 +1,18 @@
+{
+  "started_utc": "2026-11-16T18:31:25.913159+00:00",
+  "stopped_utc": "2026-11-16T18:31:25.919629+00:00",
+  "source": "/hdd/math/matrix-bdrs/.work/claude-shrink-20261116/6x5/realcand_5x4_C_lc2.json",
+  "source_sha256": "c5c4d0abb995b3b7673f713cb8178f1e5247e9bed629983725cf7c7af5939bdd",
+  "output_sha256": "023bc65dc6b133f477941609106567e0e2d68edbd7b80add4d23faed235fb7b7",
+  "preparation_sha256": "7a8dd819439a12d3d927119f25dcd0bb8c78b4c4d61ccc74f93b00f328bb6248",
+  "digits": 300,
+  "shape": [
+    5,
+    4
+  ],
+  "period": 6,
+  "positive_rational_model": true,
+  "exact_probability_marginals": true,
+  "kernel_row_maxima_exactly_one": true,
+  "scope": "Exact rationalized model and approximate state only; independent interval certification required."
+}

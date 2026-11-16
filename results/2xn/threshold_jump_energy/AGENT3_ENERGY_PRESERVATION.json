@@ -1,0 +1,30 @@
+{
+  "status": "UNFROZEN energy work preserved before controlled compiler stop",
+  "recorded_utc": "2026-11-16T18:34:00.552372+00:00",
+  "reason": "Parent-directed reprioritization to newly reviewed universal two-row period-six exclusion; not a mathematical failure or compiler timeout",
+  "physical_compile_session": 8403,
+  "physical_compile_started_utc": "2026-11-16T18:26:22+00:00",
+  "elapsed_wall_seconds": 458.552372,
+  "physical_compile_result": null,
+  "physical_log_bytes": 0,
+  "physical_olean_exists": false,
+  "snapshot": ".work/agent3-output-energy-preserved-20261116-1834",
+  "source_hashes": {
+    "lean/2xn/threshold_jump_energy/ForcedOutputEnergy.lean": "e5ebf813fa7390ad24331da40179a7cbaf6362fbcb89764dab60174f902b1072",
+    "lean/2xn/threshold_jump_energy/PullbackOutputPotential.lean": "df30debc651329fae8d4bcbd682c9a980d4a8e2659d89b3fe97c3ad7afc8e795",
+    "lean/2xn/threshold_jump_energy/PhysicalOutputEnergy.lean": "33fbe2fe184255099c08e25298b2176c2e33a105448ff54bc4b9b57df13d0b91",
+    "lean/2xn/threshold_jump_energy/OriginalOutputEnergy.lean": "089cc55558604a2cb9e6662397d3710348f1ecd3276896ab108cb9916214ca24",
+    "proofs/2xn/threshold_jump_energy/FORMAL_OUTPUT_ENERGY_ROUTE.md": "d83506dcb5b41fc2215ec36c964109e286328dec327036244c8aa867a6749781"
+  },
+  "completed_generic_modules_only": [
+    "ForcedOutputEnergy",
+    "PullbackOutputPotential"
+  ],
+  "original_client_status": "prepared, not compiled",
+  "controlled_stop_requested_next": true,
+  "solver_queries_touched": false,
+  "controlled_stop_completed_utc": "2026-11-16T18:34:08.582441+00:00",
+  "controlled_stop_exit_code": 130,
+  "physical_compile_session_consumed": true,
+  "own_compiler_jobs_remaining": 0
+}

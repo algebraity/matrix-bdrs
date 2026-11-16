@@ -4,15 +4,18 @@ The Bregman Douglas-Rachford splitting method (BDRS), used as a matrix scaling a
 
 ## The shape map
 
-✅ means BDRS converges for every positive matrix of that shape, for all positive marginals and starts; ❌ means a counterexample of that shape has a complete Lean proof; ❔ means open.
+✅ means BDRS converges for every positive matrix of that shape, for all positive marginals and starts; ❌ means a counterexample of that shape has a complete Lean proof; ❌† means a counterexample of that shape is certified by exact interval arithmetic, directly or by splitting rows and columns of the 5×4 example below, with its Lean proof pending; ❔ means open.
 
 | Rows \ Columns | 2 | 3 | 4 | 5 | 6 | 7+ |
 | :-- | :-: | :-: | :-: | :-: | :-: | :-: |
 | 1 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | 2 | ✅ | ❔ | ❔ | ❔ | ❔ | ❔ |
-| 3–6 | ✅ | ❔ | ❔ | ❔ | ❔ | ❔ |
-| 7 | ✅ | ❔ | ❔ | ❌ | ❌ | ❌ |
-| 8+ | ✅ | ❔ | ❔ | ❌ | ❌ | ❌ |
+| 3 | ✅ | ❔ | ❔ | ❔ | ❔ | ❔ |
+| 4 | ✅ | ❔ | ❔ | ❔ | ❔ | ❔ |
+| 5 | ✅ | ❔ | ❌† | ❌† | ❌† | ❌† |
+| 6 | ✅ | ❔ | ❌† | ❌† | ❌† | ❌† |
+| 7 | ✅ | ❔ | ❌† | ❌ | ❌ | ❌ |
+| 8+ | ✅ | ❔ | ❌† | ❌ | ❌ | ❌ |
 
 ### Six columns, seven rows
 
@@ -57,6 +60,18 @@ The [8×5 example](results/8x5/compact_state_six_cycle/REPORT.md) has uniform co
 | 7 | 2.92e8 | 1.19e14 | 3.51e15 | 1.65e-27 | 1.67e-33 | 3.53e-3 |
 | 8 | 1 | 0.992 | 0.237 | 2.24e-8 | 1 | 0.996 |
 
+### Four columns, five rows
+
+The [5×4 example](results/5x4/continuation_six_cycle/REPORT.md) has column marginals c ≈ (2.04e-16, 1.41e-35, 9.60e-59, 1.00), rank four and five pairwise nonproportional rows. It has no Lean theorem yet: its period-six root and six distinct phases are certified by 330-digit interval arithmetic, and its exact data are in the [state certificate](results/5x4/continuation_six_cycle/interval_certificate.json). The start is v ≈ (1.00, 9.05e29, 5.26e120, 1). Its oscillation is tiny in absolute terms, with every phase within 4.1e-16 of the target row sums; certified cycles with errors of order one exist at 6×4 and 6×5.
+
+| Row | Column 1 | Column 2 | Column 3 | Column 4 | r |
+| :-: | --: | --: | --: | --: | --: |
+| 1 | 1.00 | 1.83e-34 | 1.34e-123 | 2.59e-84 | 6.91e-40 |
+| 2 | 3.23e-184 | 3.90e-69 | 1.00 | 1.37e-168 | 4.56e-104 |
+| 3 | 2.36e-50 | 1.00 | 9.62e-93 | 1.18e-91 | 3.67e-40 |
+| 4 | 1.96e-54 | 7.82e-5 | 1.00 | 3.73e-95 | 4.90e-40 |
+| 5 | 2.04e-16 | 1.41e-35 | 5.06e-59 | 1.00 | 1.00 |
+
 ### Carrying the examples to larger shapes
 
-A row of M with marginal rᵢ can be split into several proportional copies αₐ·(row i) with marginals αₐ·rᵢ, where the positive weights αₐ sum to one. A column can be split in the same way into copies βₐ·(column j) with marginals βₐ·cⱼ, with the start v copied onto the new columns. BDRS on the enlarged matrix then performs exactly the original updates on each copy, and adding the copies back together recovers the original iterates, so the six distinct phases, the least period six and the nonconvergence all carry over. Splitting rows of the 7×6 example gives a counterexample at every m×6 with m ≥ 7, still with uniform column marginals, and splitting its columns as well gives every shape with m ≥ 7 and n ≥ 6; the 8×5 example gives every shape with m ≥ 8 and n ≥ 5 in the same way. These [splitting lifts](results/mxn/positive_column_splitting/REPORT.md) have complete Lean proofs for both families. The enlarged matrices use suitable positive marginals rather than arbitrary prescribed ones, and their copied rows and columns are proportional to the originals; a separate [conic extension](results/mxn/conic_distinct_row_extensions/REPORT.md) keeps every row direction distinct, with an analytic proof whose Lean formalization is pending.
+A row of M with marginal rᵢ can be split into several proportional copies αₐ·(row i) with marginals αₐ·rᵢ, where the positive weights αₐ sum to one. A column can be split in the same way into copies βₐ·(column j) with marginals βₐ·cⱼ, with the start v copied onto the new columns. BDRS on the enlarged matrix then performs exactly the original updates on each copy, and adding the copies back together recovers the original iterates, so the six distinct phases, the least period six and the nonconvergence all carry over. Splitting rows of the 7×6 example gives a counterexample at every m×6 with m ≥ 7, still with uniform column marginals, and splitting its columns as well gives every shape with m ≥ 7 and n ≥ 6; the 8×5 example gives every shape with m ≥ 8 and n ≥ 5 in the same way. These [splitting lifts](results/mxn/positive_column_splitting/REPORT.md) have complete Lean proofs for both families. The same splitting applied to the 5×4 example gives every shape with m ≥ 5 and n ≥ 4, at the level of its interval certificate and without a Lean proof. The enlarged matrices use suitable positive marginals rather than arbitrary prescribed ones, and their copied rows and columns are proportional to the originals; a separate [conic extension](results/mxn/conic_distinct_row_extensions/REPORT.md) keeps every row direction distinct, with an analytic proof whose Lean formalization is pending.

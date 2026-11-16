@@ -1,0 +1,15 @@
+{
+  "recorded_utc": "2026-11-16T18:33:57.011898+00:00",
+  "author": "agent4",
+  "initial_scratch_preserved": true,
+  "original_source": ".work/agent4-no-six/check_symbolic.py",
+  "original_sha256": "f0d9d2d44f34fc6ee3d0d25715a70bb1ae5d87622f094f130d898c8d2c10bd53",
+  "archived_source": "results/2xn/no_period_six/AGENT4_INITIAL_SYMBOLIC_SOURCE.txt",
+  "archived_receipt_sha256": "91ef83da4a802afca001c454c9304f6a8c5165d79c0fa3ca0fcbf2811b2670c4",
+  "standalone_source": "code/2xn/no_period_six/independent_agent4_coefficients.py",
+  "standalone_sha256": "2581b1cc07946319de1b9bf3afc12ff1640d40305f7d6815a69730ff6e33fc03",
+  "delta": "Only replace fixed scratch output path with required --output CLI, forbid overwrite and create parent; the complete symbolic algebra region is byte-identical.",
+  "algebra_region_byte_identical": true,
+  "production_source_mutations": 0,
+  "solver_or_worker_calls": 0
+}

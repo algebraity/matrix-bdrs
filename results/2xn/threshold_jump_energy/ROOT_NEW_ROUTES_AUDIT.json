@@ -1,0 +1,18 @@
+{
+  "status": "PASS complete four-route analytic review",
+  "recorded_utc": "2026-11-16T18:39:06.524252+00:00",
+  "files": {
+    "proofs/2xn/threshold_jump_energy/FORMAL_OUTPUT_ENERGY_ROUTE.md": "d83506dcb5b41fc2215ec36c964109e286328dec327036244c8aa867a6749781",
+    "proofs/2xn/threshold_jump_energy/ROW_CONDITIONAL_INFORMATION.md": "294c183234f8a503322c7f72bb75cdd8680eeffdebd4306fea0ac10ceb600855",
+    "proofs/2xn/threshold_jump_energy/POSITIVE_EXCURSION_WORK.md": "64e0202958da2ce5c7b6511bfe9378c33eb12b39131e10c4f189449e253ae58b",
+    "proofs/2xn/threshold_jump_energy/TURN_WORK_COMPENSATION.md": "182e94eeea766212e2f5af7a8e8ffdffebc313dc8f42251f6072cb67c877d405"
+  },
+  "findings": [
+    "Inverse-freepullbackstrong-convexity proofcoverszero-mu; ISS Enew<=qEold+delta\u00b2/m coefficientchecked.",
+    "Rationalfixed-data localbasin square/horizon hastruecontainmentinsideabsorbinginterval; no practicalcoverclaimed.",
+    "Samephysicalconditionalinformation/KLbalancekeepsnormalization/projectionandfiniteblockboundaryterms.",
+    "Positivecomplete-excursionworkcoefficientverifiedbyfullTaylorproofandexactrootrawjetreplay; valid2x2startsconverge andnosignedenergyincreaseimplied.",
+    "Turncompensation inequality usesactualphysicalsigns andexactkineticidentity; same-sign row-log chargesstilluncontrolled."
+  ],
+  "scope": "No global2xnconvergence/velocitydecay/solvercut; fullnewenergyformalizationcurrentlypreservedandreprioritizedbehinduniversalno6."
+}

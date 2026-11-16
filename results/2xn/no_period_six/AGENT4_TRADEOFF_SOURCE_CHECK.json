@@ -1,0 +1,14 @@
+{
+  "status": "FULL_ANALYTIC_PASS",
+  "author": "agent4",
+  "checked_utc": "2026-11-16T18:40:40.857580+00:00",
+  "sections_read": 4,
+  "files": {
+    "proofs/2xn/no_period_six/OPPOSED_TRANSITION_TRADEOFF.md": "2b4cc4be93fca9fac74eac549cbac4f35e33111b064e379ddf08d457d7ee431f",
+    "results/2xn/no_period_six/AGENT4_TRADEOFF_AUDIT.md": "f27e19d0189142e1f19b65ee05ee2b6c337966e9c2d6ad39614bd30d8df9941e"
+  },
+  "new_calibration_calls": 0,
+  "solver_checks": 0,
+  "worker_launches": 0,
+  "specialized_formal_client": "pending"
+}
