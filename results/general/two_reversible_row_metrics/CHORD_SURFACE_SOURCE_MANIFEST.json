@@ -1,0 +1,13 @@
+{
+  "recorded_utc": "2026-11-16T22:34:55.132568+00:00",
+  "author": "Agent4",
+  "scope": "Analytic obstruction to the direct fixed-metric projected-chord potential on an actual positive3x3 surface; no algorithmic nonconvergence or cumulative work result.",
+  "files": {
+    "proofs/general/two_reversible_row_metrics/CHORD_SURFACE_INTEGRABILITY_GUARD.md": "6cea63ef5b14ce792fe4f42d0c3045763d6f85b0ec75efa66fc28f694324ddf7",
+    "proofs/general/two_reversible_row_metrics/ENTROPIC_CURL_GUARD.md": "72e6713c8dc947c39ac646aa3ca0ea49a54cad814c16d9fd2ff31eadd4deb383",
+    "proofs/general/two_reversible_row_metrics/ENTROPIC_COLUMN_WORK.md": "10b98fb6cb7d93c2d7bf299c8a20f43088e71beae9953cb961fcebef33074645",
+    "results/general/two_reversible_row_metrics/CHORD_SURFACE_REPORT.md": "3bf3903f8175d8715a0af47baf38d1475583ebdd062b3421ec45ea478b2221fd"
+  },
+  "implementation_runs": 0,
+  "compiler_runs": 0
+}

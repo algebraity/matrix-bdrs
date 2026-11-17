@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T21:47:59.148963+00:00",
+  "manifest_sha256": "51c4b3285c6c72f214e0b568209d4d1356db9a903d5cba9417a637292dff8f4a",
+  "files": 54,
+  "modules": 43,
+  "new_sources": 21,
+  "new_lines": 2008,
+  "all_manifest_hashes_match": true,
+  "local_dependency_order_checked": true,
+  "unproved_declaration_scan_checked": true,
+  "errors": [],
+  "new_compiler_execution": false
+}

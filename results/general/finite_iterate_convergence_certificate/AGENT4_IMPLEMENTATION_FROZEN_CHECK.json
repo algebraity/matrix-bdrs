@@ -1,0 +1,69 @@
+{
+  "status": "PASS HASH CLOSURE ONLY",
+  "utc": "2026-11-17T00:58:57.328844+00:00",
+  "reviewer": "Agent4",
+  "manifest_path": "results/general/finite_iterate_convergence_certificate/IMPLEMENTATION_SOURCE_MANIFEST.json",
+  "manifest_sha256": "f548e26fb39721b0db0b00de9f64c7a238a42aca3c4a9b2495469501962df8ff",
+  "pins": [
+    {
+      "path": "code/general/finite_iterate_convergence_certificate/dyadic.py",
+      "sha256": "f74517fb7eafb3f5f80c157c98d82ff958404512811a4dadcc37887a6d89e1e2",
+      "pass": true
+    },
+    {
+      "path": "code/general/finite_iterate_convergence_certificate/check_dyadic_arithmetic.py",
+      "sha256": "f415aa5c036df3f3541f0bbd7c9a3d34da367629e38b4891f76f6880a9da2d34",
+      "pass": true
+    },
+    {
+      "path": "code/general/finite_iterate_convergence_certificate/interval_graph.py",
+      "sha256": "712b95bc6eea8bc38e420d37e435ae47e2a44c8426a6ba8cdf7be8ff8ed53582",
+      "pass": true
+    },
+    {
+      "path": "code/general/finite_iterate_convergence_certificate/certificate.py",
+      "sha256": "5ad481129037f571810c09ac051c09065f4ba9a606659c73bdaae828e69d1432",
+      "pass": true
+    },
+    {
+      "path": "code/general/finite_iterate_convergence_certificate/run_candidate.py",
+      "sha256": "25ff242852673656d2c7b7d2de2c1417198d53e73c6328cd272c7f05096f1ff7",
+      "pass": true
+    },
+    {
+      "path": "code/general/finite_iterate_convergence_certificate/check_interval_graph.py",
+      "sha256": "e2b718e78f9a6eb0bdd40d67da04a150407a42d93397ab6de9d7a9b8e8da38e6",
+      "pass": true
+    },
+    {
+      "path": "results/general/finite_iterate_convergence_certificate/MATH_SOURCE_MANIFEST.json",
+      "sha256": "270cb082072d4b66cb90cc75d2bb32187080cc3e0c738b7e7f87deda3226fd01",
+      "pass": true
+    },
+    {
+      "path": "proofs/general/finite_iterate_convergence_certificate/PROOF.md",
+      "sha256": "5349e18ca2fb622294ed9c1135debd3c739311e0cbd583b8e9bba1f293ee8849",
+      "pass": true
+    },
+    {
+      "path": "proofs/general/finite_iterate_convergence_certificate/DYADIC_INFINITY_ROUTE.md",
+      "sha256": "27357a72c1e5fc797b95629888cb7fb452f55fe1bee0cbe38432672e3e55ab71",
+      "pass": true
+    },
+    {
+      "path": "proofs/general/finite_iterate_convergence_certificate/ADAPTIVE_COVER_ROUTE.md",
+      "sha256": "8e56ff2b0300f23bb98159df22261f20a9ca84e75d823facf141440bb4fd270d",
+      "pass": true
+    },
+    {
+      "path": "proofs/general/finite_iterate_convergence_certificate/CALIBRATION_ROUTE.md",
+      "sha256": "6a89a0750d9908366858e6caf84336446394fa17c117885323ab1f31f817b4e2",
+      "pass": true
+    }
+  ],
+  "source_body_gate": "AGENT4_INTERVAL_IMPLEMENTATION_SOURCE_AUDIT.json",
+  "root_point_controls_receipt": "results/general/finite_iterate_convergence_certificate/POINT_GRAPH_CONTROLS.json",
+  "root_point_control_sha256": "7495edf60b7ec13023468e5d888675b37fc8f92dec01ae398f777c38faf8e5d0",
+  "no_control_or_cover_replay_by_agent4": true,
+  "scope": "Source closure and existing root evidence read only, not a matrix certificate or own independent execution"
+}

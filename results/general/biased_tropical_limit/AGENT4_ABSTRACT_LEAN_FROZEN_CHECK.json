@@ -1,0 +1,82 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-16T23:58:41.696279+00:00",
+  "reviewer": "Agent4",
+  "manifest_path": "results/general/biased_tropical_limit/ABSTRACT_LEAN_SOURCE_MANIFEST.json",
+  "manifest_sha256": "405b3169d25a1fdc5d3fdc473524f8c33ecf9773d4d456a33cb0c74c6cc10aee",
+  "new_bodies_read": 4,
+  "new_lines": 418,
+  "pins": [
+    {
+      "path": "code/general/biased_tropical_limit/check_abstract_lean.sh",
+      "sha256": "22ea133d2fd830a108dfd82ebbd7cf22030dd72fba66f397f87c23807137e50a",
+      "pass": true
+    },
+    {
+      "path": "code/general/lean/check.sh",
+      "sha256": "130172884add6046fbc2183a354c23bca6c0520d85d2d5b73d5e824f501446ff",
+      "pass": true
+    },
+    {
+      "path": "lean/general/biased_tropical_limit/AffineReturnDerivative.lean",
+      "sha256": "ed8daa7340b540f034cecf806f90765965cb489abf4fb1003474ac17cc319827",
+      "pass": true
+    },
+    {
+      "path": "lean/general/biased_tropical_limit/AffineReturnPrefix.lean",
+      "sha256": "ef9c807127aa15f9396391d83477a779f585afa09e8d0fdee1e5d140834f2b48",
+      "pass": true
+    },
+    {
+      "path": "lean/general/biased_tropical_limit/EffectiveReturnBudgets.lean",
+      "sha256": "8943e5be0b5c0e33697d285bdb9405b388fa55e22bf592f62bd9fbafd12b5d7a",
+      "pass": true
+    },
+    {
+      "path": "lean/general/biased_tropical_limit/ReturnBallContinuation.lean",
+      "sha256": "3244b9f38453968b182b5e32983763402fe40ddc98e206951ae5d07971d79575",
+      "pass": true
+    },
+    {
+      "path": "proofs/3x3/biased_tropical_six_witness/PROOF.md",
+      "sha256": "f37c3987bcc769b01c472d1b94a774d4072230d1c7b022e08fe61cb147395b28",
+      "pass": true
+    },
+    {
+      "path": "proofs/general/biased_tropical_limit/C1_STRICT_BRANCHES.md",
+      "sha256": "ee0357f94a3c85a683eb098725007ca894de2e3e793b7425a66315971d626684",
+      "pass": true
+    },
+    {
+      "path": "proofs/general/biased_tropical_limit/EFFECTIVE_THRESHOLD.md",
+      "sha256": "692e048af54ee6d7cdc9577894c195e3827ede8520852d73e1e22ee6fd382b18",
+      "pass": true
+    },
+    {
+      "path": "proofs/general/biased_tropical_limit/FORMAL_CONTINUATION_ROUTE.md",
+      "sha256": "640403014b42ea3de4288b623fdcae3635e274ec618ccb500334f14f4a6fa6a1",
+      "pass": true
+    },
+    {
+      "path": "proofs/general/biased_tropical_limit/PROOF.md",
+      "sha256": "5e0bb7fb61a5ca577e231299bf79d86f2656e1c4662b234b9335f954f51cfc37",
+      "pass": true
+    }
+  ],
+  "module_count": 4,
+  "file_count": 11,
+  "local_import_edges": 3,
+  "top_theorems": 12,
+  "old_reference_files_unchanged": [
+    {
+      "manifest": "results/general/rank_two_arc_reflection/CHORD_LEAN_SOURCE_MANIFEST.json",
+      "files_unchanged": 100
+    },
+    {
+      "manifest": "results/2xn/global_arc_reflection/CHORD_LEAN_SOURCE_MANIFEST.json",
+      "files_unchanged": 85
+    }
+  ],
+  "scope": "CONDITIONAL ABSTRACT return certificate only; no physical witness/softmax/phase/rank/original client supplied",
+  "compiler_solver_or_calibration_runs_by_agent4": 0
+}

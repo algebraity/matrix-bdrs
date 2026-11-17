@@ -1,0 +1,13 @@
+{
+  "recorded_utc": "2026-11-17T00:25:45.360641+00:00",
+  "status": "PASS ALL FULL TARGET REVIEWS",
+  "calibration_sha256": "6a89a0750d9908366858e6caf84336446394fa17c117885323ab1f31f817b4e2",
+  "dyadic_sha256": "27357a72c1e5fc797b95629888cb7fb452f55fe1bee0cbe38432672e3e55ab71",
+  "all_root_agent3_agent4_dyadic_math_gates": "PASS",
+  "all_agent2_agent3_agent4_fixed_target_gates": "PASS",
+  "scope": "Before-code exact arithmetic and fixed target only; adaptive-cover companion still being written",
+  "actual_interval_certificate": "NONE",
+  "positive_delta_supplied": false,
+  "new_arithmetic_code_allowed": "Generic signed dyadic primitives per27357; adaptive-cover/search requires its full companion and source gates",
+  "README_changed": false
+}

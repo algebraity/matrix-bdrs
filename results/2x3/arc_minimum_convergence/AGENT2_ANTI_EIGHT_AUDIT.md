@@ -1,0 +1,11 @@
+# Agent2 full frozen anti-eight applicability audit
+
+Full four-section semantic and complete checker-source read: **PASS**, 2026-11-16 20:25 UTC. Pinned [note](../../../proofs/2x3/arc_minimum_convergence/ANTI_EIGHT_APPLICABILITY.md) SHA256 `f25e244168578148bdeaa5e11cb855ee701052bc8eac79ee7e43981d8ef81e99`; [checker](../../../code/2x3/arc_minimum_convergence/check_anti_eight_binding.py) SHA256 `584a25c4a0aead8c5db4aeffe4134e58beec37377b5b6bd0ca617125e3826b79`. No duplicate solver/container execution, regeneration, compiler or numerical check was run by this review.
+
+The positive real reconstruction is valid: `T>2` gives the unique `M>1`, and the strict inequality `T>d+1/d` with `d>1` gives `M>d`. The retained domain makes `G0<0`; with `P0>0`, the eliminated mass ratio is positive. The two outer/middle conventions coincide exactly under `eta_theorem=1/eta_query`. There is no rationality, contrast or finite upper-bound restriction in that conversion.
+
+The exact original realization has input `K*diag(phi(a))` and positive start `phi(a)/phi(1/d)`. Fixed column scaling preserves all physical row ratios and hence every premise of the all-start convergence theorem. Its matrix tail starts at `B(q)`, as stated. The weak scalar endpoint bounds allow repeats, but the distinct subsequences `B(d)` and `B(1/d)` already contradict actual convergence, without any least-period classification. The injectivity uses a positive physical entry and is valid for every reconstructed model.
+
+The checker preserves the old manifest/input/source hashes, reconstructs the literal assertion bytes from the pinned builder, checks five variables/thirteen assertions and verifies the exact positive mass/gauge identities. Its assertion container is emitted without a solver check, and its only new write is the explicit receipt. The main analytic theorem, input parser/realization binding and final complete Lean convergence remain distinct verification gates.
+
+This supports mathematical supersession of this specified physical family after the required formal gate. It is not a solver-produced UNSAT certificate and does not itself alter or retire the owned live process. Any actual retirement must retain its actual process exit and mathematical-supersession label. No general two-row/three-by-three or README claim follows from this applicability note.

@@ -1,0 +1,31 @@
+{
+  "recorded_utc": "2026-11-16T22:57:54.683628+00:00",
+  "author": "Agent4",
+  "status": "PASS",
+  "manifest": "results/general/rank_two_arc_reflection/CHORD_SOURCE_MANIFEST.json",
+  "manifest_sha256": "326a0710a18a254d0d270f332512fe859b4d2c262e4d3f375c88c7879c5a7621",
+  "all_file_hashes": {
+    "proofs/general/rank_two_arc_reflection/CHORD_GLOBAL_CONVERGENCE.md": true,
+    "proofs/general/rank_two_arc_reflection/CHORD_BINDING_ROUTE.md": true,
+    "code/general/rank_two_arc_reflection/check_chord_global.py": true,
+    "proofs/general/rank_two_arc_reflection/PROOF.md": true,
+    "proofs/2xn/global_arc_reflection/CHORD_ENERGY_GLOBAL_CONVERGENCE.md": true,
+    "results/general/rank_two_arc_reflection/CHORD_EXACT_CHECK.json": true
+  },
+  "full_checker_read": true,
+  "checker_sha256": "7bd53aa5abd8c3f004b7e3dc6a967765d1e639a41004682be4a2532e795c18b0",
+  "author_receipt_pins_match": true,
+  "agent4_checker_runs": 0,
+  "agent4_compiler_runs": 0,
+  "semantic_checks": [
+    "exact nonnegative factor, positive pure rows and rank minor",
+    "fixed profile and both original total marginals",
+    "mixed tilt covariance and independent raw Phi derivative",
+    "global endpoint product and extended chart positivity",
+    "retained W/U and literal original column gauge",
+    "two original cumulative updates and later profile pair",
+    "separate rank-one literal guard",
+    "fixed declared loops and immutable output receipt"
+  ],
+  "scope": "Source/frozen audit only, not an Agent4 execution or complete new Lean theorem."
+}

@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T22:45:30.312556+00:00",
+  "reviewer": "Agent3 independent complete eight-section analytic review at compiler boundary",
+  "source": "proofs/general/rank_two_arc_reflection/CHORD_GLOBAL_CONVERGENCE.md",
+  "sha256": "c769cd100024b83d3ee815b57239c538d4719df473ccad8002d1d2f22aa045de",
+  "checks": [
+    "Attained positive rank-two row-direction endpoints give nonnegative A/B with both pure endpoint rows and nonconstant positive k.",
+    "Exact column gauge Qhat=dQ preserves the SAME original seed K and auxiliary start v, including the inertial extrapolate and common scales.",
+    "The mixed profile output and parameter recurrence use the literal physical weighted mean; row and column mass normalization cancels correctly.",
+    "Actual endpoint response Wout=J/H with rowlambda in[0,Delta/low] has strict positive logodds derivative by the positive finite covariance of increasing observations.",
+    "Uniform chi<=Delta/high<1 and unchanged endpoint variance identity imply the SAME global diagonal-times-column-correlation bound without a separate arc contraction assumption.",
+    "All new chord hypotheses are therefore discharged for the mixed response; both work orientations, turns/rest and finite-threshold proof do not use pure-two-row rho/m beyond that global bound.",
+    "The actual positive compact output image lies strictly inside the true inverse range; strict compact Lyapunov loss handles all aperiodic trajectories.",
+    "Fixed-point identities U+mV=C and W+x*m*W=C imply U=W, give literal Sinkhorn fixed columns and explicit positive factors with both ORIGINAL marginals.",
+    "The final projective extrapolate and scale-invariant actual matrix map preserve the original K/start and need no literal auxiliary/cumulative scalar limit."
+  ],
+  "scope": "Analytic convergence for all strictly positive matrices of ordinary rank at most2; no unrestricted rank3 conclusion. Specialized implementation, calibration and Lean/original binding remain separate pending gates; current Lean work remains unrestricted two-row only.",
+  "method": "Full mathematical source read only. No new test, compiler, numerical run or solver."
+}

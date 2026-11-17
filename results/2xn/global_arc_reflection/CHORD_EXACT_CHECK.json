@@ -1,0 +1,49 @@
+{
+  "status": "PASS exact chord TP2 and SAME-physical binding controls",
+  "started_utc": "2026-11-16T22:37:18.663119+00:00",
+  "stopped_utc": "2026-11-16T22:37:18.946163+00:00",
+  "arithmetic": "Exact symbolic rational algebra and unbounded Fraction; no approximate transcendental arithmetic",
+  "models": 4,
+  "universal_identities": [
+    "coefficient determinant",
+    "basis mass row",
+    "basis first probability row",
+    "basis second probability row",
+    "mass-one Schur covariance determinant",
+    "literal output rho solution",
+    "raw positive-lag derivative",
+    "new kernel-weighted product square cancellation",
+    "matching chord force and kinetic derivative"
+  ],
+  "counts": {
+    "TP2_quadruples": 24,
+    "Hankel_triple_terms": 90,
+    "strict_TP2_controls": 12,
+    "zero_minor_guards": 12,
+    "matched_same_model_controls": 96,
+    "raw_positive_scalar_bindings": 192,
+    "new_weighted_speed_controls": 96,
+    "raw_derivative_square_controls": 96,
+    "inward_beyond_matched_output_controls": 48,
+    "between_current_and_matched_output_controls": 48,
+    "positive_speed_controls": 48,
+    "negative_speed_controls": 48,
+    "two_class_reflection_equalities": 24,
+    "literal_original_updates": 4,
+    "constant_ratio_guards": 8
+  },
+  "sympy_version": "1.14.0",
+  "solver_calls": 0,
+  "quadrature_calls": 0,
+  "numerical_root_solves": 0,
+  "trajectory_or_energy_sign_tests": 0,
+  "source_hashes": {
+    "proofs/2xn/global_arc_reflection/CHORD_ENERGY_GLOBAL_CONVERGENCE.md": "5b53d553d7bbe857000ea9549ea763da257b8036d7d6a3d7cdced8189f31d85e",
+    "proofs/2xn/global_arc_reflection/CHORD_TP2_BINDING_ROUTE.md": "f2874fd8893cdfe86e00bd4f8bf0b051df522e2f03b935eedffde2b086691123",
+    "code/2xn/global_arc_reflection/check_chord_energy.py": "b895a87d1a6c53720d9dc8b534c98b128d3bb700f19a9c03fb4e1eb3831d1921",
+    "proofs/2xn/global_arc_reflection/PROOF.md": "5cf7f8cfb15a99cd0dea169a8b159098fc4f15ad2598b1994d016f86fa0181ad",
+    "proofs/2xn/global_arc_reflection/CORRELATION_AND_EXCURSION_WORK.md": "09753026c5192455a93ec5b70e72d50383fa7d1ed59ba4c79f4594e365a068e9",
+    "proofs/2xn/global_arc_reflection/IMPLICIT_ENERGY_TARGET.md": "d16b020c90c0663553a62e6debf97e569c5b28afbb24bc6bccbee01c527a6e12"
+  },
+  "scope": "Finite algebra and original-binding controls for the separately reviewed universal chord-force Lyapunov proof. Includes actual inward output beyond the matched input, repeated and two classes, constant ratios and literal positive original updates. This is not an energy evaluation or substitute for the universal analytic proof/future complete Lean binding."
+}

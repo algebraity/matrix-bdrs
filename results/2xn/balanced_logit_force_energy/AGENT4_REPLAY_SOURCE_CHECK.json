@@ -1,0 +1,27 @@
+{
+  "status": "PASS complete final checker-source review and independent exact replay; all non-time receipt fields match",
+  "agent": "/root/agent4_literature",
+  "recorded_utc": "2026-11-16T21:00:19.694989+00:00",
+  "started_utc": "2026-11-16T20:59:55.233897+00:00",
+  "stopped_utc": "2026-11-16T20:59:56.225610+00:00",
+  "source_hashes": {
+    "code/2xn/balanced_logit_force_energy/check.py": "71aa55c39736082e74596abed6c00266fe4319acee94d2041acadb6e9a5a1095",
+    "proofs/2xn/balanced_logit_force_energy/GLOBAL_CONVERGENCE.md": "83a99e2599fc10fab255c6f66e43d5397673ace57d888808f06aecbbb94fa209",
+    "proofs/2xn/balanced_logit_energy/PROOF.md": "a2b9a76c4c5d600f695f8ac738173996614fadd835f425ee1385db7213f3145c",
+    "proofs/2xn/balanced_logit_force_energy/CALCULUS_REDUCTION.md": "ac9709c24b87a80ee02927bd2b250eaaefa479e8e11195ac21700866c13ae16e",
+    "proofs/2xn/balanced_logit_force_energy/SMALL_DISPLACEMENT.md": "dc28f0a1fac96b9e9beaac532b40f3c040f96f8400d6f629b84a8b80537d3050"
+  },
+  "identities": 17,
+  "counts": {
+    "models": 6,
+    "physical_moment_and_force_controls": 18,
+    "literal_original_and_cumulative_updates": 16,
+    "actual_scalar_prefix_identities": 4
+  },
+  "author_receipt_sha256": "93b0355bb35975e18b161e4db4032114aba991f0d43e51290dd503f18fdb6d16",
+  "independent_replay_sha256": "a7bb435f48d823aa5241e3bc969354fbbbe4f2f9ae8b5b0768842f682c7558b7",
+  "solver_calls": 0,
+  "compiler_calls": 0,
+  "numerical_root_solves": 0,
+  "quadrature_calls": 0
+}

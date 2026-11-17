@@ -1,0 +1,26 @@
+{
+  "status": "PASS full analytic proof and complete checker-source review",
+  "agent": "/root/agent4_literature",
+  "reviewed_utc": "2026-11-16T20:13:21.444900+00:00",
+  "source_hashes": {
+    "proofs/2x3/arc_minimum_convergence/PROOF.md": "4545e70c8fc84603e6cc1a442480b81dce0915e581126144a5470e59f5a01775",
+    "code/2x3/arc_minimum_convergence/check.py": "d3ab449a99b6d2de8091a2cbb089c2d2769b295befe5960d51418d2670a426f0",
+    "results/2x3/arc_minimum_convergence/exact_check.json": "e521599d47bcdcd8d3c69d87d4daef83ae113fa68dc571d75df06e8ed1bce627"
+  },
+  "proof_sections_read": 7,
+  "checker_source_read_entirely": true,
+  "own_replay": false,
+  "replay_attribution": "Author exact_check.json; independent replay assigned to Agent2. This receipt claims no duplicate execution.",
+  "scope": "All positive original starts and equal-total marginals on the arc-minimum-aligned three-class two-row family, including all balanced reciprocal M/eta data; unrestricted 2xn and general 2x3 remain open.",
+  "checks": [
+    "Grouped probability masses and original column gauges distinguished",
+    "Kbar rows(k,1) used explicitly in the global diagonal derivative",
+    "Entire extended positive-column chart and same-arc derivative bound",
+    "Strong-convexity inverse potential and exact damped implicit energy",
+    "Geometric energy decay without an unproved forcing or velocity premise",
+    "Reciprocal family fixed point and arbitrary finite positive mass parameters",
+    "Same original input and arbitrary positive start retained through the finite prefix",
+    "All 14 symbolic identities, 27 models, 189 chart controls and literal original-step assertions inspected"
+  ],
+  "notation": "The limit-entry c_j in Section 6 is the prescribed original marginal, as required by the stated same-marginal completion; scalar statistical c in Sections 1-5 is normalized. Parent will clarify this notation in the report without changing the frozen proof."
+}

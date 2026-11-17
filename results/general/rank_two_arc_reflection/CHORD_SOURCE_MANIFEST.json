@@ -1,0 +1,12 @@
+{
+  "recorded_utc": "2026-11-16T22:56:34.925264+00:00",
+  "scope": "Analytic all-positive rank<=2 mixed-row chord convergence and one declared exact response/original-binding calibration. No energy search, solver verdict, rank3 conclusion or complete new Lean claim.",
+  "files": {
+    "proofs/general/rank_two_arc_reflection/CHORD_GLOBAL_CONVERGENCE.md": "c769cd100024b83d3ee815b57239c538d4719df473ccad8002d1d2f22aa045de",
+    "proofs/general/rank_two_arc_reflection/CHORD_BINDING_ROUTE.md": "c2501f28a140d976ed6ee4c909ada04f515a7b7cfd2261815b05aee5f91014a7",
+    "code/general/rank_two_arc_reflection/check_chord_global.py": "7bd53aa5abd8c3f004b7e3dc6a967765d1e639a41004682be4a2532e795c18b0",
+    "proofs/general/rank_two_arc_reflection/PROOF.md": "285f44ab8b190cb77e54f81533fd2db59569b7d7ca69d793dbcb0c33841367f1",
+    "proofs/2xn/global_arc_reflection/CHORD_ENERGY_GLOBAL_CONVERGENCE.md": "5b53d553d7bbe857000ea9549ea763da257b8036d7d6a3d7cdced8189f31d85e",
+    "results/general/rank_two_arc_reflection/CHORD_EXACT_CHECK.json": "f721d629f154714f2c5b04fa26963b36be889c35b1448abaf42cd067d657b1f6"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-17T00:13:54.081588+00:00",
+  "reviewer": "Agent4",
+  "route_path": "proofs/general/rank_two_neighborhood_convergence/FORMAL_ROUTE.md",
+  "route_sha256": "b091da952e8ca282daf7f18778585a67b56fcffe6c59320889aa6cc0cdb6a6bb",
+  "sections_read": 9,
+  "lines_read": 504,
+  "checks": [
+    "fixed anchored complete space and relative positive probability parameter topology",
+    "actual rank-two column-gauged original all-pairs limit with exact R3 indices",
+    "strict positive maximum-ratio uniqueness and exact projective eigenvalue one",
+    "actual joint C1 derivative and common complete compact convex global absorber",
+    "new physical balanced Gram derivative and zero-safe modal norm/equivalence",
+    "fixed-centered Banach ball and compact finite-entry perturbation without IFT",
+    "SAME-original R1 completion with both original unnormalized marginals",
+    "compact rank closure/tube, correct three-singular-value corrections and actual rank3 perturbations",
+    "finite-power q^k L^N and rational profile/LOG-Jacobian interval certificate soundness/completeness"
+  ],
+  "installed_API_check": "Read installed Spectrum/Positive spectral signatures and compact tube/thickening statements; MVT and Banach exact APIs previously read for405b route",
+  "scope": "Before-code route only; the new physical local-stability/all-pairs/neighborhood and interval clients remain new implementation obligations; no computed certificate/radius/universal rank3 claim",
+  "compiler_solver_or_calibration_runs": 0
+}

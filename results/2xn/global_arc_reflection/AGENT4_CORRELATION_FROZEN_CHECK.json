@@ -1,0 +1,47 @@
+{
+  "status": "PASS full checker-source review and all five frozen source hashes",
+  "reviewer": "Agent4",
+  "checked_utc": "2026-11-16T21:52:51.209797+00:00",
+  "manifest": "results/2xn/global_arc_reflection/CORRELATION_SOURCE_MANIFEST.json",
+  "manifest_sha256": "7cb8732d19497516160eb14b63f844918f5ef0d218a894553f54c71f172caef1",
+  "files_checked": 5,
+  "checks": [
+    {
+      "path": "proofs/2xn/global_arc_reflection/CORRELATION_AND_EXCURSION_WORK.md",
+      "sha256": "09753026c5192455a93ec5b70e72d50383fa7d1ed59ba4c79f4594e365a068e9",
+      "matches": true
+    },
+    {
+      "path": "code/2xn/global_arc_reflection/check_correlation_work.py",
+      "sha256": "7f713edff3e92a64849323d2d25764a5292cfb7ac5ba8f3df74610088ec62340",
+      "matches": true
+    },
+    {
+      "path": "results/2xn/global_arc_reflection/CORRELATION_EXACT_CHECK.json",
+      "sha256": "b3ce8959188910280adddb77544d6ee0f35ac21a4873b22504f553a9d9fc1b78",
+      "matches": true
+    },
+    {
+      "path": "proofs/2xn/global_arc_reflection/PROOF.md",
+      "sha256": "5cf7f8cfb15a99cd0dea169a8b159098fc4f15ad2598b1994d016f86fa0181ad",
+      "matches": true
+    },
+    {
+      "path": "proofs/2xn/global_arc_reflection/IMPLICIT_ENERGY_TARGET.md",
+      "sha256": "d16b020c90c0663553a62e6debf97e569c5b28afbb24bc6bccbee01c527a6e12",
+      "matches": true
+    }
+  ],
+  "author_receipt_counts": {
+    "ordered_same_model_controls": 36,
+    "correlation_derivative_controls": 72,
+    "triple_determinants": 264,
+    "literal_positive_scalar_bindings": 72,
+    "two_class_equality_guards": 12
+  },
+  "author_universal_identities": 4,
+  "own_checker_runs": 0,
+  "compiler_calls": 0,
+  "solver_calls": 0,
+  "scope": "Exact identities and same-physical-map calibration support the separately fully reviewed correlation/outward/crossing work theorem. Root owns independent replay; inward compensation and general convergence remain open."
+}

@@ -1,0 +1,42 @@
+{
+  "recorded_utc": "2026-11-16T23:05:16.027958+00:00",
+  "status": "PASS all full mathematical/source/exact/canonical build gates closed",
+  "manifest_sha256": "26a2170fecbc88d0baa4973f6e09474677a8aac2b58b22fa64953ce75cb17ae1",
+  "modules": 72,
+  "files": 85,
+  "new_bodies": 13,
+  "new_lines": 1491,
+  "old_sources_unchanged": 59,
+  "custom_import_edges": 102,
+  "named_tops": 20,
+  "axiom_reports_per_full_build": 224,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "canonical_builds": {
+    "root": {
+      "receipt": "ROOT_CHORD_LEAN_REBUILD.json",
+      "started_utc": "2026-11-16T22:58:34.190677+00:00",
+      "stopped_utc": "2026-11-16T23:03:15.733526+00:00",
+      "actual_tool_exit_code": 0,
+      "terminal_consumed_by_owner": true
+    },
+    "Agent3": {
+      "receipt": "AGENT3_CHORD_LEAN_REBUILD.json",
+      "started_utc": "2026-11-16T22:57:38.713283+00:00",
+      "stopped_utc": "2026-11-16T23:02:18.212654+00:00",
+      "actual_tool_exit_code": 0,
+      "terminal_consumed_by_owner": true
+    }
+  },
+  "full_source_reviews": [
+    "ROOT_CHORD_LEAN_SOURCE_CHECK.json",
+    "AGENT2_CHORD_LEAN_FROZEN_CHECK.json",
+    "AGENT4_CHORD_LEAN_FROZEN_CHECK.json"
+  ],
+  "scope": "Unconditional convergence for EVERY strictly positive original two-row finite-nonempty-column matrix K, all positive prescribed row and column marginals of equal total, and EVERY positive original auxiliary start v. The limit is a positive row/column scaling of the SAME K with BOTH ORIGINAL prescribed marginals. Arbitrary positive row ratio, nonunit target total, repeated/constant column-ratio classes, one column and aperiodic histories are included. The complete chain derives SAME finite-column centered-log curve, positive TP2 unit-tangent Pearson kernel, actual global diagonal-times-kernel and lag-kernel bounds, matching NEW projected-chord force/potential and finite weighted chord kinetic, both orientations of full nonturn speed payment, strict turn/rest and exhaustive actual pair descent, actual open inverse range, compact positive raw-output absorber, strict compact descent on the J-times-J SUBTYPE, derived physical fixed scalar and raw scalar convergence, and exact SAME original-history completion. No scalar-convergence, velocity/forcing decay, energy budget, basin, balance, symmetry, contrast or rich-support premise remains. No uniform convergence rate is claimed. General rank-two/mixed-row and unrestricted rank-three matrices are outside this specialized Lean closure; their separate analytic proofs are not imported as new formal claims. Old implicit-energy obstructions concern a DIFFERENT force and kinetic and remain valid. No solver/period verdict, runtime/query mutation, numerical model claim or README edit is made.",
+  "README_update_authorized": "User explicitly requested README update once full2xn proof finishes. All complete verification gates now closed; only two-row shape cells and convergence paragraph may change.",
+  "original_goal_status": "ACTIVE; unrestricted rank3 small-shape convergence remains open"
+}

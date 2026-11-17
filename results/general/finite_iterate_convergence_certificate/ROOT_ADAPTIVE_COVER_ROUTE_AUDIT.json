@@ -1,0 +1,17 @@
+{
+  "recorded_utc": "2026-11-17T00:32:13.961432+00:00",
+  "status": "PASS ROOT FULL ADAPTIVE BEFORE-CODE REVIEW",
+  "source": "proofs/general/finite_iterate_convergence_certificate/ADAPTIVE_COVER_ROUTE.md",
+  "source_sha256": "8e56ff2b0300f23bb98159df22261f20a9ca84e75d823facf141440bb4fd270d",
+  "sections_read": 6,
+  "lines": 229,
+  "checks": [
+    "Exact positive source endpoints and first maximal-ratio choice; midpoint is exact control data, not rounded to p.",
+    "Relative width in either child at most halves; ALL free parameter/state coordinates count toward the uniform depth bound.",
+    "BOTH closed children cover parent; completed finite accepted leaves cover root, while every missing/budget/depth branch is INCONCLUSIVE.",
+    "Factored J(B)W uses OLD top/bottom and yields actual ordered LOG-Jacobian product with the same interval proof.",
+    "Finite-expression consistency and strict margin yield finite depth/precision; fair outer box/iterate/budget refinement is required for completeness."
+  ],
+  "root_interval_execution_started": false,
+  "new_Lean_client_complete": false
+}

@@ -1,0 +1,44 @@
+{
+  "status": "PASS local work-target proof/report links",
+  "recorded_utc": "2026-11-16T21:03:38.736096+00:00",
+  "count": 9,
+  "links": [
+    {
+      "source": "proofs/general/two_reversible_row_metrics/ENTROPIC_COLUMN_WORK.md",
+      "link": "PROJECTIVE_BREGMAN_WORK.md"
+    },
+    {
+      "source": "proofs/general/two_reversible_row_metrics/ENTROPIC_COLUMN_WORK.md",
+      "link": "ROW_BREGMAN_ENERGY_TARGET.md"
+    },
+    {
+      "source": "proofs/general/two_reversible_row_metrics/ENTROPIC_CONDITIONAL_INFORMATION.md",
+      "link": "ENTROPIC_COLUMN_WORK.md"
+    },
+    {
+      "source": "proofs/general/two_reversible_row_metrics/ENTROPIC_CURL_GUARD.md",
+      "link": "ENTROPIC_COLUMN_WORK.md"
+    },
+    {
+      "source": "results/general/two_reversible_row_metrics/ENTROPIC_WORK_REPORT.md",
+      "link": "../../../proofs/general/two_reversible_row_metrics/ENTROPIC_COLUMN_WORK.md"
+    },
+    {
+      "source": "results/general/two_reversible_row_metrics/ENTROPIC_WORK_REPORT.md",
+      "link": "../../../proofs/general/two_reversible_row_metrics/ENTROPIC_CONDITIONAL_INFORMATION.md"
+    },
+    {
+      "source": "results/general/two_reversible_row_metrics/ENTROPIC_WORK_REPORT.md",
+      "link": "../../../proofs/general/two_reversible_row_metrics/ENTROPIC_CURL_GUARD.md"
+    },
+    {
+      "source": "results/general/two_reversible_row_metrics/ENTROPIC_WORK_REPORT.md",
+      "link": "../../../proofs/general/two_reversible_row_metrics/PROJECTIVE_BREGMAN_WORK.md"
+    },
+    {
+      "source": "results/general/two_reversible_row_metrics/ENTROPIC_WORK_REPORT.md",
+      "link": "ENTROPIC_WORK_SOURCE_MANIFEST.json"
+    }
+  ],
+  "manifest_sha256": "3c8ba6b8656cea28bba3e5b33953f6dfc498f5bfc9d2a57f010e1cf81b46d6f3"
+}

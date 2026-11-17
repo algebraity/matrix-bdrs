@@ -1,0 +1,12 @@
+{
+  "recorded_utc": "2026-11-16T20:28:13.964742+00:00",
+  "status": "PASS full independent semantic mathematical read",
+  "source_hashes": {
+    "proofs/3x3/symmetric_rank_two_convergence/PROOF.md": "77021cfbfca7ac968d2da5b804888cd74cda896a4b266d3785e665b5f4013027",
+    "proofs/general/rank_two_arc_reflection/ARC_MINIMUM_CONVERGENCE.md": "407aced8950bb2730cc3e091742687e8d32cf342d65cb32e188585f8c0796487"
+  },
+  "scope": "Full four-section physical rank2 uniform3x3 family PASS: exact positive mixed-row factorization, actual Phi, fixed profile alignment, scalar full-pair convergence and exact SAME-original K/(9a) limit; unbounded contrast. No general3x3 claim.",
+  "solver_called": false,
+  "compiler_called": false,
+  "finite_checker_replay": false
+}

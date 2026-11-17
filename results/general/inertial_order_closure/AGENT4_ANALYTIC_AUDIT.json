@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-17T00:10:54.876169+00:00",
+  "reviewer": "Agent4",
+  "proof_path": "proofs/general/inertial_order_closure/PROOF.md",
+  "proof_sha256": "e85ff00e8e9beb0c3a54e25b50b0ebd1303df03c2ceed0b49f4ac2909ad015dd",
+  "sections_read": 5,
+  "checks": [
+    "exact unprojected lift and actual output fixedness",
+    "componentwise monotone velocities and permanent maximizing coordinate",
+    "bounded monotone anchors, finite l1 total variation and full common-drift limit",
+    "same-array RA idempotence and uniform projective bounds",
+    "fixed-target global C0 error including both normalizers",
+    "compact fixed-period scaled-diameter collapse without finite-L convergence inference"
+  ],
+  "notation_delta": "Final iStar version fully reread after hash mismatch; initial10c comparison has no mathematical change",
+  "independent_derivation": ".work/agent4-unbiased-closure-finite-length.md",
+  "execution_scope": "source/hash only; no compiler/solver/numerical calibration"
+}

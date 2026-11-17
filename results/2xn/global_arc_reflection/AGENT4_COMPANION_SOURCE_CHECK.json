@@ -1,0 +1,12 @@
+{
+  "author": "agent4",
+  "utc": "2026-11-16T20:07:50.495823+00:00",
+  "status": "PASS full two companion analytic reads",
+  "source_hashes": {
+    "proofs/2xn/global_arc_reflection/FENCHEL_REDUCTION.md": "b2b955e8c0f22c065fb208a1ce679f195ae53da784c5314949ec89505436d3fe",
+    "proofs/2xn/global_arc_reflection/EFFECTIVE_INFORMATION_SPLIT.md": "7343135307545dd678857b4de678c2a1fcd607a4e91b58d669c215cde8b42cc1"
+  },
+  "replay_calls": 0,
+  "solver_calls": 0,
+  "scope": "Exact same-kernel energy-improvement and information-split identities; required global budgets unproved."
+}

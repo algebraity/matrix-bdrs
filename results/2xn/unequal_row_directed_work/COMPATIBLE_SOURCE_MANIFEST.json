@@ -1,0 +1,12 @@
+{
+  "recorded_utc": "2026-11-16T21:22:44.714602+00:00",
+  "scope": "Frozen analytic directed/compatible work core, including the historical conditional D1 and Radau sign targets and their exact compatible direct-energy counterguard. Full unequal-row convergence remains open; no new solver or Lean assertion.",
+  "files": {
+    "proofs/2xn/unequal_row_directed_work/PROOF.md": "38fc49e1c6e604833c750d091a74e2cca0c79313d64387083e05114e35708516",
+    "proofs/2xn/unequal_row_directed_work/PREDECESSOR_ENERGY_TARGET.md": "130cfe9fd905a2efeb23292d37f59c3c0491e28b2b5d53f7c3bd5562d7df47a8",
+    "proofs/2xn/unequal_row_directed_work/RADAU_PREDECESSOR_REDUCTION.md": "9f69403a90feea5000f0e6ba2dd80fb901a15c5d89e6d5bc053e30e6dfadca5e",
+    "proofs/2xn/unequal_row_directed_work/COMPATIBLE_ENERGY_OBSTRUCTION.md": "5dfcc6b6376ae4c2a1ced5709e2284c0e541fb3cc4d021e8ede2042e6b10c959",
+    "code/2xn/unequal_row_directed_work/check_compatible_energy.py": "a7fbba08d70447af6afde9f26fe44e0c60b95c02504d55a1b89e28a1c9719e55",
+    "results/2xn/unequal_row_directed_work/COMPATIBLE_EXACT_CHECK.json": "dc29c0c356b39c2e2ea867e7a2ec4dd67ac7d476251270c6660ca26648c04efd"
+  }
+}

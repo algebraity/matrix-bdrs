@@ -1,0 +1,45 @@
+{
+  "status": "PASS complete exact-binding source review and all six frozen file hashes",
+  "reviewer": "Agent4",
+  "checked_utc": "2026-11-16T22:06:49.137848+00:00",
+  "manifest": "results/2xn/global_arc_reflection/INWARD_IMPLICIT_SOURCE_MANIFEST.json",
+  "manifest_sha256": "a373cd4058f4edd44858934d66bed884240e5af4ae37ed98a06ca06e68eaff4a",
+  "files_checked": 6,
+  "checks": [
+    {
+      "path": "proofs/2xn/global_arc_reflection/INWARD_IMPLICIT_ENERGY_OBSTRUCTION.md",
+      "sha256": "4df9d15dd9ca2598339b457db271c5cea5062375555e3e95343caa0738749745",
+      "matches": true
+    },
+    {
+      "path": "code/2xn/global_arc_reflection/check_inward_implicit_obstruction.py",
+      "sha256": "cd413722e49ab12f7872c0d202d287a16f29970b9af7b50d064cafa9c296bde6",
+      "matches": true
+    },
+    {
+      "path": "results/2xn/global_arc_reflection/INWARD_IMPLICIT_EXACT_CHECK.json",
+      "sha256": "c749e10f2c6cb1d4bd38c3f1c30b4f6180afe67b7a39a8bdca51178841cf20f1",
+      "matches": true
+    },
+    {
+      "path": "proofs/2xn/global_arc_reflection/IMPLICIT_ENERGY_TARGET.md",
+      "sha256": "d16b020c90c0663553a62e6debf97e569c5b28afbb24bc6bccbee01c527a6e12",
+      "matches": true
+    },
+    {
+      "path": "proofs/2xn/global_arc_reflection/CORRELATION_AND_EXCURSION_WORK.md",
+      "sha256": "09753026c5192455a93ec5b70e72d50383fa7d1ed59ba4c79f4594e365a068e9",
+      "matches": true
+    },
+    {
+      "path": "proofs/2xn/global_arc_reflection/PROOF.md",
+      "sha256": "5cf7f8cfb15a99cd0dea169a8b159098fc4f15ad2598b1994d016f86fa0181ad",
+      "matches": true
+    }
+  ],
+  "author_started_utc": "2026-11-16T22:00:53.656146+00:00",
+  "author_stopped_utc": "2026-11-16T22:03:27.620432+00:00",
+  "own_checker_runs": 0,
+  "own_compiler_runs": 0,
+  "scope": "Exact one-model positive rational state/original binding supports the separately fully reviewed finite analytic same-implicit-energy D1 inward increase. No numerical energy evaluation, actual divergence or global-convergence claim; coordinator replay separate."
+}

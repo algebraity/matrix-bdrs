@@ -1,0 +1,10 @@
+{
+  "created_utc": "2026-11-16T20:22:17.735175+00:00",
+  "files": {
+    "proofs/2xn/arc_speed_transport_convergence/PROOF.md": "6eb669384cc9d3a3757a6f53688a8196853e990df21489d015d85b6ee19d71e6",
+    "code/2xn/arc_speed_transport_convergence/check.py": "274b5718c2c65f703ff721d3ac8eef492b6a573fe6c0a1f028413f3429d8860e",
+    "results/2xn/arc_speed_transport_convergence/EXACT_CHECK.json": "f8983703c5497aeb86228f0a5db795263e92d2267509381944ea068772d4f074",
+    "results/2xn/arc_speed_transport_convergence/REPORT.md": "6ac185ba35d27dedd198e71b278e91e302ac7f1d81e6821eecdc4e0708192803"
+  },
+  "scope": "Complete explicit sufficient convergence classes, with unrestricted two-row convergence still open."
+}

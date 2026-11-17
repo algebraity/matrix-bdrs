@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "recorded_utc": "2026-11-17T00:48:18.864259+00:00",
+  "scope": "Frozen exact dyadic actual LOG-Jacobian / adaptive complete-cover implementation and independent point controls; no positive convergence instance supplied at freeze",
+  "files": {
+    "code/general/finite_iterate_convergence_certificate/dyadic.py": "f74517fb7eafb3f5f80c157c98d82ff958404512811a4dadcc37887a6d89e1e2",
+    "code/general/finite_iterate_convergence_certificate/check_dyadic_arithmetic.py": "f415aa5c036df3f3541f0bbd7c9a3d34da367629e38b4891f76f6880a9da2d34",
+    "code/general/finite_iterate_convergence_certificate/interval_graph.py": "712b95bc6eea8bc38e420d37e435ae47e2a44c8426a6ba8cdf7be8ff8ed53582",
+    "code/general/finite_iterate_convergence_certificate/certificate.py": "5ad481129037f571810c09ac051c09065f4ba9a606659c73bdaae828e69d1432",
+    "code/general/finite_iterate_convergence_certificate/run_candidate.py": "25ff242852673656d2c7b7d2de2c1417198d53e73c6328cd272c7f05096f1ff7",
+    "code/general/finite_iterate_convergence_certificate/check_interval_graph.py": "e2b718e78f9a6eb0bdd40d67da04a150407a42d93397ab6de9d7a9b8e8da38e6",
+    "results/general/finite_iterate_convergence_certificate/MATH_SOURCE_MANIFEST.json": "270cb082072d4b66cb90cc75d2bb32187080cc3e0c738b7e7f87deda3226fd01",
+    "proofs/general/finite_iterate_convergence_certificate/PROOF.md": "5349e18ca2fb622294ed9c1135debd3c739311e0cbd583b8e9bba1f293ee8849",
+    "proofs/general/finite_iterate_convergence_certificate/DYADIC_INFINITY_ROUTE.md": "27357a72c1e5fc797b95629888cb7fb452f55fe1bee0cbe38432672e3e55ab71",
+    "proofs/general/finite_iterate_convergence_certificate/ADAPTIVE_COVER_ROUTE.md": "8e56ff2b0300f23bb98159df22261f20a9ca84e75d823facf141440bb4fd270d",
+    "proofs/general/finite_iterate_convergence_certificate/CALIBRATION_ROUTE.md": "6a89a0750d9908366858e6caf84336446394fa17c117885323ab1f31f817b4e2"
+  },
+  "full_source_reviews": {
+    "ROOT_IMPLEMENTATION_SOURCE_AUDIT.json": "b72eeade219079cb1974bd33ea65628874d3849893264e9dadb0096f1cebd0ad",
+    "AGENT2_IMPLEMENTATION_SOURCE_AUDIT.json": "23e88b210564a3bf6cf86a7cbf3a02ccd5e4208e02d25599465924f00f59d965",
+    "AGENT4_INTERVAL_IMPLEMENTATION_SOURCE_AUDIT.json": "dc1b599103f0b1212eacf44d04dd9241c1ebcc5bcdefb9a1e208302b665d3be2"
+  },
+  "arithmetic_control_receipt": "ARITHMETIC_CONTROLS.json",
+  "mathematical_manifest_sha256": "270cb082072d4b66cb90cc75d2bb32187080cc3e0c738b7e7f87deda3226fd01",
+  "complete_physical_Lean_client": false
+}

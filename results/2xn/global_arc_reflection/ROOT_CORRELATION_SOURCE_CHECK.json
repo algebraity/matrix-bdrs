@@ -1,0 +1,51 @@
+{
+  "reviewed_utc": "2026-11-16T21:54:19.972246+00:00",
+  "reviewer": "root",
+  "status": "PASS full exact checker source review, complete six-section proof review and independent exact replay",
+  "source_manifest_sha256": "7cb8732d19497516160eb14b63f844918f5ef0d218a894553f54c71f172caef1",
+  "all_five_frozen_hashes_match": {
+    "proofs/2xn/global_arc_reflection/CORRELATION_AND_EXCURSION_WORK.md": true,
+    "code/2xn/global_arc_reflection/check_correlation_work.py": true,
+    "results/2xn/global_arc_reflection/CORRELATION_EXACT_CHECK.json": true,
+    "proofs/2xn/global_arc_reflection/PROOF.md": true,
+    "proofs/2xn/global_arc_reflection/IMPLICIT_ENERGY_TARGET.md": true
+  },
+  "full_proof_review": "ROOT_CORRELATION_WORK_AUDIT.json",
+  "checker_sha256": "7f713edff3e92a64849323d2d25764a5292cfb7ac5ba8f3df74610088ec62340",
+  "independent_replay": "ROOT_CORRELATION_EXACT_REPLAY.json",
+  "started_utc": "2026-11-16T21:52:43.303119+00:00",
+  "stopped_utc": "2026-11-16T21:52:43.588558+00:00",
+  "actual_tool_exit_code": 0,
+  "all_non_time_author_fields_match": {
+    "source_hashes": true,
+    "scope": true,
+    "quadrature_calls": true,
+    "status": true,
+    "universal_identities": true,
+    "counts": true,
+    "numerical_root_solves": true,
+    "solver_calls": true,
+    "trajectory_or_energy_sign_tests": true,
+    "models": true,
+    "arithmetic": true,
+    "sympy_version": true
+  },
+  "universal_identities": 4,
+  "counts": {
+    "ordered_same_model_controls": 36,
+    "correlation_derivative_controls": 72,
+    "triple_determinants": 264,
+    "literal_positive_scalar_bindings": 72,
+    "two_class_equality_guards": 12
+  },
+  "source_semantics": [
+    "Four universal cleared rational identities verify the positive response determinant/denominator, actual log derivative and oriented cross-Gram divided difference.",
+    "Fixed declared2/3/5class curves retain one finite measure and exact matched inputs in both directions; strict correlation tests apply only to these distinct supports.",
+    "Actual rho is reconstructed from the same output, original positive row chart and kernel; two direct scalar bindings match the output.",
+    "Squared product Dprime*a_lag is independently rederived from the raw endpoint lag quotient and arc speeds, with every positive factor retained.",
+    "No energy/transcendental/trajectory sign is evaluated and no universal inference is drawn from controls. The full analytic proof supplies global outward/crossing work laws; inward cumulative payment remains open."
+  ],
+  "solver_calls": 0,
+  "new_energy_evaluations": 0,
+  "specialized_lean": "In progress separately; not supplied by these exact controls."
+}

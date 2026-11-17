@@ -1,0 +1,20 @@
+{
+  "recorded_utc": "2026-11-17T00:31:03.926579+00:00",
+  "reviewer": "Agent3",
+  "status": "PASS FULL SIX-SECTION BEFORE-CODE MATHEMATICAL AND SEMANTIC REVIEW",
+  "source": "proofs/general/finite_iterate_convergence_certificate/ADAPTIVE_COVER_ROUTE.md",
+  "sha256": "8e56ff2b0300f23bb98159df22261f20a9ca84e75d823facf141440bb4fd270d",
+  "checks": [
+    "All free source inputs are positive raw K/target/profile variables; exact relative widths, source-order tie break and exact rational midpoints remain independent of p-bit evaluation.",
+    "Closed midpoint children have exact union equal parent and remain positive nondegenerate. Any accepted finite FULL tree therefore covers all root points and boundaries; an unfinished branch or empty intersection cannot be skipped.",
+    "Maximal relative-width split reduces its coordinate to at most half, so within s splits EVERY branch maximum halves. s includes ALL nondegenerate parameter and state inputs; absolute mesh bound with rootU is correct, including s0 separate point case.",
+    "Finite depthH gives at most2^(H+1)-1 nodes. Missing depth, operational node/time/memory budget, invalid data, arithmetic failure or interrupted stack all stay INCONCLUSIVE/invalid, never PASS or convergence failure.",
+    "Companion product identity uses OLD blocks: newtop=B*(2Wtop-Wbottom), newbottom=oldWtop. Correct ordered M-product and2k^3 versus4k^3 scalar count; enclosure equivalence does not assert interval equality or automatic tighter bounds.",
+    "Fixed finite factored graph retains O(mesh+2^-p) consistency. True uniform margin1/3 plus sufficiently large p,H and budget yields finite accepting tree; fixed p or mere norm1/2 boundary has no completeness claim.",
+    "Fair enumeration must refine M,precision,depth and parameter-box/delta/budgets. Generic tree includes parameter coordinates; a state-only mask needs explicit outer shrinking control rather than an unsupported fixed-width dependency claim.",
+    "Replay reconstructs every decision, both children and every physical interval product; no supplied leaf summary, digest or coverage flag is trusted. No implementation/certificate/numerical instance has been supplied."
+  ],
+  "compiler_runs": 0,
+  "solver_runs": 0,
+  "calibration_runs": 0
+}

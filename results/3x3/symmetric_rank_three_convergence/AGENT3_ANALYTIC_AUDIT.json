@@ -1,0 +1,13 @@
+{
+  "recorded_utc": "2026-11-16T20:28:13.965027+00:00",
+  "status": "PASS full independent semantic mathematical read",
+  "source_hashes": {
+    "proofs/3x3/symmetric_rank_three_convergence/PROOF.md": "2a8e3bff5157696526c6bef467bbeca5330f6d5b2c9dcf9572eb93490b1a85c2",
+    "proofs/3x3/symmetric_rank_two_convergence/PROOF.md": "77021cfbfca7ac968d2da5b804888cd74cda896a4b266d3785e665b5f4013027",
+    "proofs/general/rank_two_arc_reflection/ARC_MINIMUM_CONVERGENCE.md": "407aced8950bb2730cc3e091742687e8d32cf342d65cb32e188585f8c0796487"
+  },
+  "scope": "Full six-section genuine-rank3 qualitative class theorem PASS: full-pair rank2 source, fixed compact absorbing pair box, exact full4D commonQ local contraction including zero source mode, finite-cover uniform entry and parameter continuity, same-original limit, exact rank/contrast. Positive epsilon threshold exists but is not effective; no numeric experiment or specialized Lean theorem.",
+  "solver_called": false,
+  "compiler_called": false,
+  "finite_checker_replay": false
+}

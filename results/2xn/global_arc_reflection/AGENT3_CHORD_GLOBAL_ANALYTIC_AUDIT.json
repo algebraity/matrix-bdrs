@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T22:28:18.934680+00:00",
+  "reviewer": "Agent3 independent complete eight-section analytic read/challenge",
+  "proof": "proofs/2xn/global_arc_reflection/CHORD_ENERGY_GLOBAL_CONVERGENCE.md",
+  "sha256": "582a64a130970961f1be8cb1727b40401a8ae2b20fd90868c45e68dfe45ebb4e",
+  "method": "Mathematical proof and all domain/orientation/strictness/original-input implications checked in full. No numerical calibration, solver, new Lean source or new compilation.",
+  "checks": [
+    "Finite endpoint representation is the SAME positive finite kernel; original c normalization cancels and all target ratios rho>0 are retained. Constant-ratio branch is separate.",
+    "Endpoint covariance yields a positive symmetric unit-tangent kernel; its actual global order toward either argument follows the compiled correlation identities and symmetry.",
+    "Cross-Gram Schur complement is the 2x2 covariance determinant. Both evaluation determinants have the same negative sign for increasing parameters, so TP2 holds, including repeated support values/parameters and two-class rank deficiency.",
+    "Independent simplification: after clearing four affine denominators, the cross-Gram factors through the 3x3 positive Hankel moment matrix; each row coefficient determinant is X1*X2*(X1-X2). This gives the same TP2 sign.",
+    "The required global physical inequality Dprime(R)*K(R,D(R))<1 is already represented by the newly compiled actual arcSlope_correlation_bound with its explicitly coarser same-parameter kappa0. It does not assert Dprime<=1.",
+    "The NEW projected chord force and NEW squared chord kinetic match in the exact fixed-current derivative. Both differ from the old implicit arc energy in the inward obstruction.",
+    "TP2 rows z<=R and columns r<=s give exactly the needed orientation in inequality15 without the old output-between-inputs condition. Correlation monotonicity and reflection length compare the two finite integrals.",
+    "Turn and from-rest comparisons use inverse order over the entire valid potential interval; strictness follows positive kernel/injectivity, including output equality and zero incoming speed.",
+    "The two nonturn cases exhaust fixed-current positive speeds; their threshold IVT stays between zero and the given finite actual lag, so all lags and potential evaluations remain in the proper range.",
+    "Coordinate reversal reverses both kernel orders, retaining TP2, positivity and physical coupling without a same-map reciprocal assumption.",
+    "Compact-tail strict descent forces whole-history convergence, including aperiodic histories; no maximum period, recurrence classification, unproved compensation or asymptotic regularity is assumed.",
+    "The original scalar/profile bridge retains SAME input and arbitrary positive auxiliary start. Restoring common target total gives explicit positive factors and both ORIGINAL marginals."
+  ],
+  "semantic_boundary": "Complete unrestricted positive finite-column two-row convergence is proved analytically by this new chord energy, including arbitrary positive equal-total marginals and starts; at-most-two-column convergence is a separately already proved orientation. Specialized finite calibration and full Lean/original binding are still pending. No machine-checked unrestricted theorem, README change, solver verdict or statement about general three-row convergence is inferred."
+}

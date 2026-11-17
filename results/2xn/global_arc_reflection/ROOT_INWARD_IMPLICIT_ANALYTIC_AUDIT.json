@@ -1,0 +1,24 @@
+{
+  "reviewed_utc": "2026-11-16T22:03:02.071148+00:00",
+  "reviewer": "root",
+  "status": "PASS full independent analytic mathematical review",
+  "source": "proofs/2xn/global_arc_reflection/INWARD_IMPLICIT_ENERGY_OBSTRUCTION.md",
+  "source_sha256": "4df9d15dd9ca2598339b457db271c5cea5062375555e3e95343caa0738749745",
+  "sections_fully_read": 8,
+  "semantic_checks": [
+    "Exact positive n8192/u2^n parameters give o,y in one absorbing interval and a genuine first-image pair (x,y)=G(y,o).",
+    "Every positive numerator/denominator weight supports the coarse rational x/z bounds and strict y<x<z.",
+    "Centered weighted norm is contractive and1-Lipschitz; the three logistic-step tails give the global integral error6 and uniform arc primitive error6.",
+    "Physical force bounds hold throughout the stated raw window. Both inverse bracket arguments remain in that window on the ENTIRE potential integration path; their actual ordinary diagonal images strictly bracket every output t.",
+    "The constructed positive-row inverse equals the SAME extended inverse, so the potential is exactly the established implicit potential, without a static/reference replacement.",
+    "Actual g error\u226414, potential errors7L+3L/8+5L/8=8L, and kinetic error169L/40+370\u22648L all check with L>=100.",
+    "Exact ideal potential\u221219L\u00b2/3200 and kinetic17L\u00b2/2560 yield9L\u00b2/12800\u221216L>L>40000 for L>40000.",
+    "Two literal positive original updates and the gauge translation preserve the same potential and kinetic changes. Low-column probability proves z<fixedpoint; both velocities are inward on one side.",
+    "This refutes universal pointwise SAME implicit-energy descent, not convergence. Outward/crossing/turn laws and the balanced formal theorem remain valid. Genuine cumulative excursion payment stays open."
+  ],
+  "new_energy_evaluations": 0,
+  "new_solver_calls": 0,
+  "new_log_or_integral_evaluations": 0,
+  "specialized_lean_status": "Separate/pending; not supplied by this analytic source review.",
+  "exact_binding_status": "Author single exact binding receipt pending; no root calibration or energy evaluation performed."
+}

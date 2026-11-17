@@ -1,0 +1,78 @@
+{
+  "recorded_utc": "2026-11-16T21:28:46.234327+00:00",
+  "status": "MATHEMATICAL_SUPERSESSION; owned execution terminal and consumed",
+  "scope": "Specified physical reciprocal balanced2x3 anti-period8 query only; complete convergence theorem covers its entire physical family, all times and all positive original starts.",
+  "owner_session": 11256,
+  "owner_tool_exit_code": 130,
+  "owner_tool_response_consumed": true,
+  "terminal_evidence": "Owned write_stdin Ctrl-C returned actual exit130 earlier this turn, after all formal and independent applicability gates. The exact UTC of that tool response was not separately captured.",
+  "runtime_final_json_exists": false,
+  "per_child_exit_code": null,
+  "per_child_cleanup_receipt_claimed": false,
+  "solver_verdict": null,
+  "captured_stdout_bytes": 0,
+  "last_status_is_stale": true,
+  "last_runtime_status": {
+    "stage": "running",
+    "started_utc": "2026-11-16T17:27:12.511564+00:00",
+    "updated_utc": "2026-11-16T21:17:06.367439+00:00",
+    "requested_jobs": 1,
+    "actual_live_workers": 1,
+    "jobs": [
+      {
+        "job": "symmetric_2x3_antiphase_p8",
+        "live": true,
+        "retry": 0,
+        "stage": "solving",
+        "pid": 4,
+        "updated_utc": "2026-11-16T17:27:12.668667+00:00"
+      }
+    ],
+    "uninterrupted_budget_seconds": 14400
+  },
+  "last_worker_status": {
+    "stage": "solving",
+    "started_utc": "2026-11-16T17:27:12.602719+00:00",
+    "updated_utc": "2026-11-16T17:27:12.668667+00:00",
+    "job": "symmetric_2x3_antiphase_p8",
+    "group": "sufficient_symmetric_2x3_physical_eight_cycle",
+    "retry": 0,
+    "pid": 4,
+    "input_kind": "smt2",
+    "scope": "Sufficient balanced reciprocal-symmetric2x3 anti-period8 physical-witness family only. SAT requires independent exact/interval actual-phase and original-start certification. UNSAT remains unverified without checked proof and does not classify general2row/3x3 or aperiodic behavior.",
+    "source_manifest_sha256": "b036cb8a1493fd9666255ed80d475b9242b7b5cf4b697deef8b31977aee1c6fa",
+    "variables": 5,
+    "solve_started_utc": "2026-11-16T17:27:12.668647+00:00",
+    "solver": "Z3",
+    "version": "5.4.1.0",
+    "backend": "native_nlsat_cnf",
+    "seed": 17,
+    "threads": 1,
+    "solver_memory_mb": 2048,
+    "address_space_mb": 3072,
+    "assertions": 13,
+    "input_sha256": "89d63ab334fd97e11b9d5d4f341a2513ed5a88a628d8b1fdfe9937941237cdc8",
+    "uninterrupted_timeout_ms": 14399844,
+    "check_calls": 1,
+    "forwarded_AST_identical": true,
+    "timeout_strategy": "ONE check call; no timeout retry or search-resume claim"
+  },
+  "query_manifest_sha256": "b036cb8a1493fd9666255ed80d475b9242b7b5cf4b697deef8b31977aee1c6fa",
+  "query_input_sha256": "89d63ab334fd97e11b9d5d4f341a2513ed5a88a628d8b1fdfe9937941237cdc8",
+  "formal_source_manifest": "LEAN_SOURCE_MANIFEST.json",
+  "formal_source_manifest_sha256": "72af7a18426c096c5286d832ec7cb5ec75da8cc22653b550e46868d34df17da6",
+  "formal_root_audit": "ROOT_LEAN_AUDIT.json",
+  "independent_full_rebuilds": [
+    "ROOT_REBUILD.json",
+    "AGENT3_REBUILD.json"
+  ],
+  "query_applicability_proof": "proofs/2x3/arc_minimum_convergence/ANTI_EIGHT_APPLICABILITY.md",
+  "query_binding_checks": [
+    "ANTI_EIGHT_BINDING_CHECK.json",
+    "AGENT3_ANTI_EIGHT_BINDING_CHECK.json"
+  ],
+  "no_namespace_pid_kill": true,
+  "no_query_restart": true,
+  "precision": "Exact real analytic/Lean argument; exact arithmetic literal query binding. No numerical convergence test.",
+  "limits": "This is not an SMT UNSAT verdict or a claim of a child exit status. General unequal-row2xn and general3x3 remain open."
+}

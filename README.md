@@ -9,13 +9,17 @@ The Bregman Douglas-Rachford splitting method (BDRS), used as a matrix scaling a
 | Rows \ Columns | 2 | 3 | 4 | 5 | 6 | 7+ |
 | :-- | :-: | :-: | :-: | :-: | :-: | :-: |
 | 1 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 2 | ✅ | ❔ | ❔ | ❔ | ❔ | ❔ |
+| 2 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | 3 | ✅ | ❔ | ❔ | ❔ | ❔ | ❔ |
 | 4 | ✅ | ❔ | ❔ | ❔ | ❔ | ❔ |
 | 5 | ✅ | ❔ | ❌† | ❌† | ❌† | ❌† |
 | 6 | ✅ | ❔ | ❌† | ❌† | ❌† | ❌† |
 | 7 | ✅ | ❔ | ❌† | ❌ | ❌ | ❌ |
 | 8+ | ✅ | ❔ | ❌† | ❌ | ❌ | ❌ |
+
+### At most two rows or columns
+
+Every positive matrix with at most two rows or at most two columns converges for all positive equal-total marginals and positive starts. The two-row theorem is `BDRS.GlobalArc.original_two_row_converges` in [OriginalTwoRowConvergence.lean](lean/2xn/global_arc_reflection/OriginalTwoRowConvergence.lean); its [proof and verification](results/2xn/global_arc_reflection/CHORD_GLOBAL_REPORT.md) use a strictly decreasing chord energy and compactness to cover periodic and aperiodic histories. The [two-column theorem](lean/mx2/implicit_energy_extension/VERIFICATION.md) is independent.
 
 ### Six columns, seven rows
 

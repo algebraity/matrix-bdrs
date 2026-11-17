@@ -1,0 +1,19 @@
+{
+  "status": "PASS full five-section independent analytic proof",
+  "agent": "/root/agent4_literature",
+  "recorded_utc": "2026-11-16T21:05:59.400041+00:00",
+  "proof_sha256": "38fc49e1c6e604833c750d091a74e2cca0c79313d64387083e05114e35708516",
+  "proof": "proofs/2xn/unequal_row_directed_work/PROOF.md",
+  "sections_read": 5,
+  "checks": [
+    "Exact shifted physical response and unchanged strict force envelope",
+    "Entire feasible shifted interval and strict exterior improvements",
+    "Negative shift derivative from the exact probability variance",
+    "Finite feasible balanced Y0 supplied by IVT before invoking balanced theorem",
+    "Correct ell*d<=0 orientation, zero step, fixed pair and separate constant ratios",
+    "Opposite-direction cumulative payment remains unproved"
+  ],
+  "numerical_tests": 0,
+  "solver_calls": 0,
+  "compiler_calls": 0
+}

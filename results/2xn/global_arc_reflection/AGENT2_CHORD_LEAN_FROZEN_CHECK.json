@@ -1,0 +1,31 @@
+{
+  "recorded_utc": "2026-11-16T22:59:24.283572+00:00",
+  "reviewer": "Agent2",
+  "status": "PASS full13final-body semantic read and complete frozen closure gate",
+  "manifest_sha256": "26a2170fecbc88d0baa4973f6e09474677a8aac2b58b22fa64953ce75cb17ae1",
+  "files_checked": 85,
+  "lean_modules": 72,
+  "new_sources_read": 13,
+  "new_source_lines": 1491,
+  "inherited_unchanged": 59,
+  "actual_import_edges_verified": 102,
+  "top_theorems_count": 20,
+  "forbidden_proof_token_or_custom_axiom_scan": "PASS",
+  "new_source_hashes": {
+    "lean/2xn/global_arc_reflection/ChordContinuity.lean": "545fdd54b07a9ea60b44d346cad4e8d136aa511fd67327551fc4036d5aad38f1",
+    "lean/2xn/global_arc_reflection/ChordCurve.lean": "10a6773d0717e3180e6f7e790e81d197c3f637bdd040ef57255b2be94cec0b9a",
+    "lean/2xn/global_arc_reflection/ChordFiniteCalculus.lean": "239ea3269f6c312a90e36a55211f7f65decb3c811e05a768752d2bf40f0605ab",
+    "lean/2xn/global_arc_reflection/ChordGlobalDescent.lean": "6133f214a228a1fe5ecab06867ad9a2156095e9b0fcf87d8a9572ce150c5d4dc",
+    "lean/2xn/global_arc_reflection/ChordKernelWork.lean": "43f9529e4602c482012ecb73da24a578fe2e111a1a5cd01531ce588a8b6569e4",
+    "lean/2xn/global_arc_reflection/ChordPhysicalAbsorber.lean": "d5cd8a27f73e74abc98ce55dc910ce0b375c10ebb5bef7ad205ad2505ac39f54",
+    "lean/2xn/global_arc_reflection/ChordPotential.lean": "d5b2782b86827584ea3236b16aef42829b6dd4886aef112a21dc012a10a66a5c",
+    "lean/2xn/global_arc_reflection/ChordScalarConvergence.lean": "c91d7feae99b4bec0fd0c335f838b855058cb303bd608ac82739ba4ca4067f8a",
+    "lean/2xn/global_arc_reflection/ChordSpeedDescent.lean": "24e4f0a2e8ca6ea25520fb7451a798c69225f2b6d251e5efb71d7a0aa262d2db",
+    "lean/2xn/global_arc_reflection/ChordTP2Algebra.lean": "1c6ee829af5704fa80f181d2b234f4f39b1ea5a7d91be53b154c2a766849d922",
+    "lean/2xn/global_arc_reflection/ChordTP2Moments.lean": "1f3c77418c4d9dc30cfd96e94d4c9c0ece5b594e1b87d6d6bdb0cb685bf4d8d5",
+    "lean/2xn/global_arc_reflection/ChordTurnPayments.lean": "254d03299aa51da20fc2fe10dfcd9ac95ff4286b57d261d7a3767465f7155ff2",
+    "lean/2xn/global_arc_reflection/OriginalTwoRowConvergence.lean": "112fe77c24250565c822e51760d4653b2917d08c79655036182c5f94a4a66442"
+  },
+  "compiler_runs_by_reviewer": 0,
+  "scope": "Unconditional SAME-original positive2xn convergence with arbitrary positive equal-total marginals/start; no balance/contrast/symmetry/convergence/forcing/budget premise. Constant/repeated ratios andn1 included. No generalmixed-rank2/rank3 formal conclusion."
+}

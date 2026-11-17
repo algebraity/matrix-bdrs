@@ -33,3 +33,5 @@ periodic profiles. No specialized Lean or query-AST binding is claimed.
 The all-time original-update implication uses the previously established
 [general realization](../../../proofs/general/projective_cycle_realization/PROOF.md).
 All earlier frozen sources and all currently running queries are unchanged.
+
+The later [complete aligned-family convergence theorem](../arc_minimum_convergence/REPORT.md) now covers this physical family at every period. Full specialized Lean verification, independent literal query binding and mathematical supersession are recorded [here](../arc_minimum_convergence/ANTI_EIGHT_SUPERSESSION.md). The owned execution returned actual exit130 on interruption; no solver UNSAT verdict or per-child cleanup receipt is claimed. The original derivation above remains a valid conditional implication.

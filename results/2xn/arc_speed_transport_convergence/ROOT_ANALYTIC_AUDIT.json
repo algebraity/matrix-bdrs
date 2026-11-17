@@ -1,0 +1,13 @@
+{
+  "reviewed_utc": "2026-11-16T20:20:15.865429+00:00",
+  "reviewer": "root",
+  "status": "PASS",
+  "kind": "Full analytic text review, not machine verification",
+  "scope": "Full analytic PASS: global speed-transport criterion, endpoint variance bounds for arbitrary width/rho, off-anchor output localization, explicit R_star and open three-class criterion, geometric energy and same-original completion. Unrestricted two-row convergence remains open.",
+  "files": {
+    "proofs/2xn/arc_speed_transport_convergence/PROOF.md": {
+      "sha256": "6eb669384cc9d3a3757a6f53688a8196853e990df21489d015d85b6ee19d71e6",
+      "sections_fully_read": 6
+    }
+  }
+}

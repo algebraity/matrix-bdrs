@@ -1,0 +1,13 @@
+{
+  "reviewed_utc": "2026-11-16T20:25:03.362923+00:00",
+  "reviewer": "root",
+  "status": "PASS",
+  "scope": "Full six-section analytic construction and entire checker source PASS. Exact replay20:21:06.461111\u2013.475615 verifies finite graph and all16recurrences without solver invocation. All seven frozen files match. Smooth interpolation/flat patch preserves restoring sign and local attraction; no physical BDRS kernel or matrix failure asserted.",
+  "kind": "Full text/source review plus exact replay; specialized Lean remains separate",
+  "files": {
+    "proofs/2xn/generic_damped_oscillator_guard/PROOF.md": "612173cbe1c1090b21a92b66dc5c6cc6f1e0bdeb103947ef8afe99b789d35697",
+    "code/2xn/generic_damped_oscillator_guard/check.py": "198299f882f5e9fe8b48e40e244d7af2a6bdedeb52623a177a8cf0f3690b9e5b",
+    "results/2xn/generic_damped_oscillator_guard/ROOT_EXACT_REPLAY.json": "06a32c45554e632fb5bcd3820b9753011aca4229c54685ef7f3e67fba54a5e09",
+    "results/2xn/generic_damped_oscillator_guard/SOURCE_MANIFEST.json": "8daab0520f4a3ecde8437b8ce732b64826fede75a67d5d0c4347728d3cf99113"
+  }
+}

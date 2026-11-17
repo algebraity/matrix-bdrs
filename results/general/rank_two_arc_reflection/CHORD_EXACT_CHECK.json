@@ -1,0 +1,63 @@
+{
+  "status": "PASS exact general-rank-two mixed-response and SAME-original binding",
+  "started_utc": "2026-11-16T22:56:19.188730+00:00",
+  "stopped_utc": "2026-11-16T22:56:19.439372+00:00",
+  "arithmetic": "Exact symbolic rational identities and unbounded Fraction; no approximate transcendental arithmetic",
+  "sympy_version": "1.14.0",
+  "models": 3,
+  "model_shapes": [
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      4,
+      4
+    ]
+  ],
+  "original_target_totals": [
+    "1",
+    "3",
+    "7"
+  ],
+  "universal_identities": [
+    "row affine denominator lambda factorization",
+    "row lower-endpoint response",
+    "row upper-endpoint response",
+    "literal mixed quotient output",
+    "independent mixed log-output derivative",
+    "coarser strict response rate",
+    "last response bound positive remainder",
+    "physical two-by-two rank minor"
+  ],
+  "counts": {
+    "fixed_profiles_and_both_original_marginals": 3,
+    "exact_rank_two_minors": 3,
+    "mixed_chi_controls": 21,
+    "independent_Phi_derivative_controls": 21,
+    "global_endpoint_and_normalized_product_controls": 12,
+    "literal_column_map_and_gauge_controls": 12,
+    "raw_beta_mean_derivative_controls": 12,
+    "extended_nonphysical_input_chart_guards": 7,
+    "positive_profile_transition_controls": 4,
+    "literal_original_updates": 2,
+    "same_original_two_profile_prefixes": 1,
+    "rank_one_literal_update_guards": 1
+  },
+  "solver_calls": 0,
+  "quadrature_calls": 0,
+  "numerical_root_solves": 0,
+  "energy_or_trajectory_searches": 0,
+  "source_hashes": {
+    "proofs/general/rank_two_arc_reflection/CHORD_GLOBAL_CONVERGENCE.md": "c769cd100024b83d3ee815b57239c538d4719df473ccad8002d1d2f22aa045de",
+    "proofs/general/rank_two_arc_reflection/CHORD_BINDING_ROUTE.md": "c2501f28a140d976ed6ee4c909ada04f515a7b7cfd2261815b05aee5f91014a7",
+    "code/general/rank_two_arc_reflection/check_chord_global.py": "7bd53aa5abd8c3f004b7e3dc6a967765d1e639a41004682be4a2532e795c18b0",
+    "proofs/general/rank_two_arc_reflection/PROOF.md": "285f44ab8b190cb77e54f81533fd2db59569b7d7ca69d793dbcb0c33841367f1",
+    "proofs/2xn/global_arc_reflection/CHORD_ENERGY_GLOBAL_CONVERGENCE.md": "5b53d553d7bbe857000ea9549ea763da257b8036d7d6a3d7cdced8189f31d85e"
+  },
+  "scope": "One declared finite algebra and original-binding calibration for the complete analytic all-positive rank<=2 chord theorem. Global mixed derivative/correlation, true extended input, fixed profile, column gauge and bounded two-update prefix are checked. No energy sign evaluation, substitute for universal proof/future Lean, or rank3 conclusion."
+}

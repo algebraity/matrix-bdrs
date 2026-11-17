@@ -1,0 +1,20 @@
+{
+  "recorded_utc": "2026-11-16T22:32:47.000930+00:00",
+  "reviewer": "root",
+  "status": "PASS",
+  "proof": "proofs/2xn/global_arc_reflection/CHORD_TP2_BINDING_ROUTE.md",
+  "sha256": "f2874fd8893cdfe86e00bd4f8bf0b051df522e2f03b935eedffde2b086691123",
+  "full_sections_read": 8,
+  "before_implementation": true,
+  "checks": [
+    "Four common positive affine denominators; exact coefficient matrices and normalized Schur covariance determinant.",
+    "Coefficient det X1*X2*(X1-X2); raw TP2 covariance determinant equals positive ordered parameter factor times unnormalized Hankel Gram.",
+    "Finite triple Vandermonde formula, repeated classes and exactly two classes included.",
+    "Lag endpoint solved from actual matched mean; same positive tilt and exact endpoint-probability mean match.",
+    "Positive raw physical inverse and same rho solve; permits newly covered inward S>R and reverse direction.",
+    "Cleared kernel-weighted inequality has correct TP2 order and square-root cancellation; no unweighted inward product bound asserted.",
+    "Independent raw endpoint log-lag derivative uses G_t/(A+yB)^2 and literal ordinary response; matches arc normalized product after squaring.",
+    "Small declared exact controls only; no energy integration/search or solver verdict."
+  ],
+  "scope": "Equivalent algebra and finite binding route for global chord proof; no finite controls substituted for universal strict work or compactness proof."
+}

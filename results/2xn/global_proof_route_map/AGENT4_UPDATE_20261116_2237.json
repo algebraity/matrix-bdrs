@@ -1,0 +1,14 @@
+{
+  "recorded_utc": "2026-11-16T22:37:34.036718+00:00",
+  "author": "Agent4",
+  "status": "PASS",
+  "file": "results/2xn/global_proof_route_map/REPORT.md",
+  "sha256": "f7e47ede4e580d20b4e568f134e79430225df306cb30f1e8800160b56d4ed598",
+  "previous_sha256": "8c11f329e7dccb61dc6b0c650abe9a2afff7e4523b63aa339ec7e4c23eec97eb",
+  "previous_bytes_preserved": ".work/agent4-global-route-map-initial-8c11f329.md",
+  "local_links_checked": 63,
+  "missing_links": [],
+  "scope": "Navigator update: complete reviewed analytic all-rho chord theorem, full specialized formal closure pending; earlier route obstructions remain valid; general3row/col open.",
+  "scientific_source_mutations": 0,
+  "readme_mutations": 0
+}

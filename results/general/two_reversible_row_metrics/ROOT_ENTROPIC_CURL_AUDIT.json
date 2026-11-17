@@ -1,0 +1,12 @@
+{
+  "reviewed_utc": "2026-11-16T21:04:39.801210+00:00",
+  "reviewer": "root",
+  "status": "PASS full analytic source review",
+  "source": "proofs/general/two_reversible_row_metrics/ENTROPIC_CURL_GUARD.md",
+  "source_sha256": "72e6713c8dc947c39ac646aa3ca0ea49a54cad814c16d9fd2ff31eadd4deb383",
+  "sections_fully_read": 3,
+  "scope": "Full exact physical covariance/eigenbasis and noncommutator arithmetic PASS; actual initial v1 yields outputQ2 as stated. Scalar inverse-map force lacks an automatic Euclidean gradient on the two-dimensional column plane. No energy, adapted-metric or convergence impossibility claimed.",
+  "solver_calls": 0,
+  "numerical_tests": 0,
+  "machine_checked": false
+}

@@ -1,0 +1,53 @@
+{
+  "schema": "finite analytic source manifest v1",
+  "created_utc": "2026-11-16T20:21:01.565188+00:00",
+  "author": "/root/agent4_literature",
+  "scope": "Complete analytic aligned rank-two convergence and its explicit uniform symmetric 3x3 unbounded-contrast application; specialized Lean binding separate.",
+  "files": [
+    {
+      "path": "proofs/general/rank_two_arc_reflection/PROOF.md",
+      "sha256": "285f44ab8b190cb77e54f81533fd2db59569b7d7ca69d793dbcb0c33841367f1",
+      "bytes": 9675
+    },
+    {
+      "path": "proofs/general/rank_two_arc_reflection/ARC_MINIMUM_CONVERGENCE.md",
+      "sha256": "407aced8950bb2730cc3e091742687e8d32cf342d65cb32e188585f8c0796487",
+      "bytes": 9604
+    },
+    {
+      "path": "proofs/3x3/symmetric_rank_two_convergence/PROOF.md",
+      "sha256": "77021cfbfca7ac968d2da5b804888cd74cda896a4b266d3785e665b5f4013027",
+      "bytes": 4781
+    },
+    {
+      "path": "proofs/2x3/arc_minimum_convergence/PROOF.md",
+      "sha256": "4545e70c8fc84603e6cc1a442480b81dce0915e581126144a5470e59f5a01775",
+      "bytes": 10794
+    },
+    {
+      "path": "proofs/2xn/global_arc_reflection/PROOF.md",
+      "sha256": "5cf7f8cfb15a99cd0dea169a8b159098fc4f15ad2598b1994d016f86fa0181ad",
+      "bytes": 10261
+    },
+    {
+      "path": "code/general/rank_two_arc_reflection/check_arc_minimum.py",
+      "sha256": "310ce3f27c2d2c5fc4c83cf280654b6c31df6b8c1f75b476dd40cbbb3e8665bd",
+      "bytes": 13558
+    },
+    {
+      "path": "results/3x3/symmetric_rank_two_convergence/exact_check.json",
+      "sha256": "8b9912921808ad7881560a0dc7c2c1767261141505db5aa657311b6c703664f0",
+      "bytes": 4662
+    },
+    {
+      "path": "results/general/rank_two_arc_reflection/CONVERGENCE_REPORT.md",
+      "sha256": "24d860199a4181a63e5acfe266f7150a1f66640b7aa01323550364abd48ffe69",
+      "bytes": 2670
+    },
+    {
+      "path": "results/3x3/symmetric_rank_two_convergence/REPORT.md",
+      "sha256": "d744fa834d8fdf7aa860c593261d200a4e0901251b9149312f7f9c8e98d8bb1c",
+      "bytes": 1808
+    }
+  ]
+}

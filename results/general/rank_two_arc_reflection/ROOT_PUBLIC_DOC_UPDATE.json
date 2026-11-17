@@ -1,0 +1,23 @@
+{
+  "recorded_utc": "2026-11-16T23:44:32.574617+00:00",
+  "status": "PASS",
+  "scope": "Public promotion of fully formal general ordinary-rank-at-most-two theorem; README preserved",
+  "changed_document_hashes": {
+    "PROBLEM.md": "14f9484f68532fca23a87f7aaf93b25006ad352de2fdf76054eab5be968de62c",
+    "results/general/research_status/REPORT.md": "dd10f3464e64ea3f1a368e806efecf007e9793668a056143e60c63f454942de9",
+    "results/general/rank_two_arc_reflection/CHORD_GLOBAL_REPORT.md": "5e319d6c35d25cd44160401eeed3bac2635ccc2ef89984398d31e9eee05ce752",
+    "results/general/rank_two_arc_reflection/ROOT_CHORD_LEAN_AUDIT.md": "cf0dc3890eb89d27fbdbc4b790600f46e71f20a167d5dd8ddbf26329e64275a3"
+  },
+  "local_links_resolved": 253,
+  "frozen_hash_checks": 198,
+  "manifests": {
+    "results/general/rank_two_arc_reflection/CHORD_LEAN_SOURCE_MANIFEST.json": "3254f594d69ad1a3b8f7b23b7048f521597a743af40faac2dade5ba7c0ba1e65",
+    "results/2xn/global_arc_reflection/CHORD_LEAN_SOURCE_MANIFEST.json": "26a2170fecbc88d0baa4973f6e09474677a8aac2b58b22fa64953ce75cb17ae1",
+    "results/3x3/biased_tropical_six_witness/QUERY_SOURCE_MANIFEST.json": "d87d75e505bde1aeab31bfb96edebdc2b63e37798cd872a3d14096278028375c"
+  },
+  "README_sha256": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "README_preserved_from_completed_two_row_update": true,
+  "formal_final_gates": "results/general/rank_two_arc_reflection/ROOT_CHORD_FINAL_GATES.json",
+  "rank_three_status": "OPEN",
+  "original_goal": "ACTIVE"
+}

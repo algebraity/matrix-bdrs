@@ -1,0 +1,29 @@
+{
+  "status": "PASS full six-section correlation and excursion-work analytic/checker-source review",
+  "recorded_utc": "2026-11-16T21:58:03.291626+00:00",
+  "manifest": "results/2xn/global_arc_reflection/CORRELATION_SOURCE_MANIFEST.json",
+  "manifest_sha256": "7cb8732d19497516160eb14b63f844918f5ef0d218a894553f54c71f172caef1",
+  "source_hash_checks": {
+    "proofs/2xn/global_arc_reflection/CORRELATION_AND_EXCURSION_WORK.md": true,
+    "code/2xn/global_arc_reflection/check_correlation_work.py": true,
+    "results/2xn/global_arc_reflection/CORRELATION_EXACT_CHECK.json": true,
+    "proofs/2xn/global_arc_reflection/PROOF.md": true,
+    "proofs/2xn/global_arc_reflection/IMPLICIT_ENERGY_TARGET.md": true
+  },
+  "new_before_use_route": "proofs/2xn/global_arc_reflection/CORRELATION_HANKEL_ROUTE.md",
+  "route_sha256": "7d7fbb41c0f2d7db689b0eb68c8e195d1b0ee651b96bf526418c7ba3c96341a5",
+  "checks": [
+    "Actual inverse-mean log odds and same fractional-linear response with arbitrary positive rho",
+    "Cross-moment determinant sign via finite Mobius/Vandermonde identity including repeated nodes and endpoint probabilities",
+    "Correlation positivity and monotonicity toward base, strict3class/two-class guards",
+    "Actual sharpened tilted covariance lag bound and between-input correlation comparison",
+    "Darcprime times actual lag derivative bounded by the same physical kappa, without a separate diagonal-contraction hypothesis",
+    "Implicit inverse potential domain J and admissible speed paths between actual q,r in J",
+    "Exact fixed-current speed variation sign for both incoming orientations",
+    "Outward IVT threshold baseline and fixed-point crossing baseline remain strict without oddness/reciprocal assumptions",
+    "Only inward same-side same-sign payment remains open; direct E_G guards concern another energy"
+  ],
+  "hankel_route": "With z=c/(sigma-(sigma-1)Q), Cov(P,Q)=sigma*minor(m), K=sigma*(sigma-1)*hankel(m). The mass-zero residual identity is explicit; frozen GramMoments positivity handles all finite/repeated supports. Squared-correlation derivative avoids fractional real powers.",
+  "scope": "General finite positive two-row models and arbitrary positive target row ratio, actual same-kernel structural/work laws only. No inward compensation, full-excursion sign or unrestricted unequal-row convergence. Specialized Lean closure pending.",
+  "exact_replay": "AGENT3_CORRELATION_EXACT_REPLAY.json"
+}

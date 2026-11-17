@@ -1,0 +1,31 @@
+{
+  "schema": "agent4-pure-analytic-source-manifest-v1",
+  "utc": "2026-11-16T23:29:16.782469+00:00",
+  "scope": "Biased actual physical limit and conditional effective finite-L/original continuation; no supplied orbit or solver result",
+  "sources": [
+    {
+      "path": "proofs/general/biased_tropical_limit/PROOF.md",
+      "sha256": "5e0bb7fb61a5ca577e231299bf79d86f2656e1c4662b234b9335f954f51cfc37",
+      "bytes": 11926,
+      "lines": 281
+    },
+    {
+      "path": "proofs/general/biased_tropical_limit/C1_STRICT_BRANCHES.md",
+      "sha256": "ee0357f94a3c85a683eb098725007ca894de2e3e793b7425a66315971d626684",
+      "bytes": 9018,
+      "lines": 199
+    },
+    {
+      "path": "proofs/general/biased_tropical_limit/EFFECTIVE_THRESHOLD.md",
+      "sha256": "692e048af54ee6d7cdc9577894c195e3827ede8520852d73e1e22ee6fd382b18",
+      "bytes": 11398,
+      "lines": 251
+    }
+  ],
+  "source_count": 3,
+  "code_files": 0,
+  "compiler_runs": 0,
+  "solver_runs": 0,
+  "numerical_calibration_runs": 0,
+  "status": "DERIVATIONS_FROZEN; ACTUAL_WITNESS_UNSUPPLIED"
+}

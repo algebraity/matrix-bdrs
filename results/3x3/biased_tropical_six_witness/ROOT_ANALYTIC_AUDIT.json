@@ -1,0 +1,23 @@
+{
+  "recorded_utc": "2026-11-16T23:31:25.932578+00:00",
+  "reviewer": "root",
+  "status": "PASS full before-builder/query mathematical gate",
+  "proof": "proofs/3x3/biased_tropical_six_witness/PROOF.md",
+  "sha256": "f37c3987bcc769b01c472d1b94a774d4072230d1c7b022e08fe61cb147395b28",
+  "full_sections_read": 8,
+  "checks": [
+    "Actual normalized positive3x3kernel/targets and fixed anchored second-order column recurrence; raw output scalar remains free.",
+    "Compatible row cost gauge lastcolumn0 and column conjugacy fixing phaseq1=0; target max0 normalization and homogeneous strictmargin1 do not discard unequal targets.",
+    "58real/108Boolean formula uses SAME actual nested maxima/minima with unit gaps, at-least-one groups imply unique selectors, and12cyclic quotient equations.",
+    "All15pairwise phase-separation clauses and5unique-leading determinant inequalities are constructive sufficient guards only.",
+    "Two actual flat-stage clauses force identical copied input coordinate across all outputs, so quotient Jacobians0 and pairreturnexactzero at base(q0,q5).",
+    "General integer4x4return strict Schur-stability impliesnilpotence; present query uses stronger zero-return sufficient mechanism.",
+    "Literal fixed p6/eta1 substitution into reviewed effective paper gives exact two square-root power thresholds and u>=10, with no suppliedorbit or chosenfiniteu claimed.",
+    "Rational exponent-denominator clearing gives finite rational powers-of-two data; ORIGINAL rational center input M=K_L diag(exp(Lq0)), auxiliary exp(L(q0-q5)) is in actual contraction basin.",
+    "K-only start at(q1,q0) has separately stated five-step entry obligation; periodicreal-root start is distinct.",
+    "True scalar lift retains arbitrary positive lambda_t recurrence and does not impose product-one/unnormalized periodicity.",
+    "Actual continuous diagonal-scaling matrix map has six distinct phase limits when column directions differ; positiveK entry cancellation justifies original nonconvergence conditional on an exact verified witness and finiteL certification."
+  ],
+  "builder_assertion_convention": "Grouping each selected inner/outer equality and2gaps into one Implies(And(...)) gives186 assertions:8normalization+36at-least-one+108branchimplications+12recurrence+15separation+5rank+2flat. Alternative factoring may change count only, not formula.",
+  "scope": "ONE constructive sufficient-family exact QF_LRA guidance request. SAT needs independent Fraction replay and finiteL/original certification; UNSAT would not settle all limiting or finite cycles, other periods, or convergence. No actual solver/candidate yet."
+}

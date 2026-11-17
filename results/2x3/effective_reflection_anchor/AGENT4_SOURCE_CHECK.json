@@ -1,0 +1,14 @@
+{
+  "status": "PASS complete analytic/source read",
+  "agent": "/root/agent4_literature",
+  "recorded_utc": "2026-11-16T20:21:56.615659+00:00",
+  "sections_read": 5,
+  "source_hashes": {
+    "proofs/2x3/effective_reflection_anchor/PROOF.md": "8cebc08dfcc81ac3456f35ade3a96865e35bc17013d0d41285a2b539f9a1bbcc",
+    "code/2x3/effective_reflection_anchor/check.py": "5ee7e35d6167c8fed83ff41db288394e84c7092be035710a099dfc62311172ba",
+    "results/2x3/effective_reflection_anchor/SOURCE_MANIFEST.json": "4994c5d7e04c13ede58afc50515641cc7aad87b2976b3f8fcbc916bd968f98e2"
+  },
+  "own_replay": false,
+  "solver_calls": 0,
+  "compiler_calls": 0
+}

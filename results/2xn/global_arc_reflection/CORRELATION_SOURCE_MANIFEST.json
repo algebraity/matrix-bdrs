@@ -1,0 +1,11 @@
+{
+  "recorded_utc": "2026-11-16T21:51:49.982905+00:00",
+  "scope": "Frozen same-kernel correlation/outward/crossing implicit work packet, not inward compensation or global unequal-row convergence.",
+  "files": {
+    "proofs/2xn/global_arc_reflection/CORRELATION_AND_EXCURSION_WORK.md": "09753026c5192455a93ec5b70e72d50383fa7d1ed59ba4c79f4594e365a068e9",
+    "code/2xn/global_arc_reflection/check_correlation_work.py": "7f713edff3e92a64849323d2d25764a5292cfb7ac5ba8f3df74610088ec62340",
+    "results/2xn/global_arc_reflection/CORRELATION_EXACT_CHECK.json": "b3ce8959188910280adddb77544d6ee0f35ac21a4873b22504f553a9d9fc1b78",
+    "proofs/2xn/global_arc_reflection/PROOF.md": "5cf7f8cfb15a99cd0dea169a8b159098fc4f15ad2598b1994d016f86fa0181ad",
+    "proofs/2xn/global_arc_reflection/IMPLICIT_ENERGY_TARGET.md": "d16b020c90c0663553a62e6debf97e569c5b28afbb24bc6bccbee01c527a6e12"
+  }
+}

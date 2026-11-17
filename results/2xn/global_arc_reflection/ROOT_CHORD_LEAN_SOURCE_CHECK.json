@@ -1,0 +1,59 @@
+{
+  "recorded_utc": "2026-11-16T23:00:22.721604+00:00",
+  "reviewer": "root",
+  "status": "PASS complete source and semantic gate",
+  "manifest": "results/2xn/global_arc_reflection/CHORD_LEAN_SOURCE_MANIFEST.json",
+  "manifest_sha256": "26a2170fecbc88d0baa4973f6e09474677a8aac2b58b22fa64953ce75cb17ae1",
+  "all85_frozen_hashes_match": true,
+  "full_new_bodies_read": {
+    "lean/2xn/global_arc_reflection/ChordContinuity.lean": "545fdd54b07a9ea60b44d346cad4e8d136aa511fd67327551fc4036d5aad38f1",
+    "lean/2xn/global_arc_reflection/ChordCurve.lean": "10a6773d0717e3180e6f7e790e81d197c3f637bdd040ef57255b2be94cec0b9a",
+    "lean/2xn/global_arc_reflection/ChordFiniteCalculus.lean": "239ea3269f6c312a90e36a55211f7f65decb3c811e05a768752d2bf40f0605ab",
+    "lean/2xn/global_arc_reflection/ChordGlobalDescent.lean": "6133f214a228a1fe5ecab06867ad9a2156095e9b0fcf87d8a9572ce150c5d4dc",
+    "lean/2xn/global_arc_reflection/ChordKernelWork.lean": "43f9529e4602c482012ecb73da24a578fe2e111a1a5cd01531ce588a8b6569e4",
+    "lean/2xn/global_arc_reflection/ChordPhysicalAbsorber.lean": "d5cd8a27f73e74abc98ce55dc910ce0b375c10ebb5bef7ad205ad2505ac39f54",
+    "lean/2xn/global_arc_reflection/ChordPotential.lean": "d5b2782b86827584ea3236b16aef42829b6dd4886aef112a21dc012a10a66a5c",
+    "lean/2xn/global_arc_reflection/ChordScalarConvergence.lean": "c91d7feae99b4bec0fd0c335f838b855058cb303bd608ac82739ba4ca4067f8a",
+    "lean/2xn/global_arc_reflection/ChordSpeedDescent.lean": "24e4f0a2e8ca6ea25520fb7451a798c69225f2b6d251e5efb71d7a0aa262d2db",
+    "lean/2xn/global_arc_reflection/ChordTP2Algebra.lean": "1c6ee829af5704fa80f181d2b234f4f39b1ea5a7d91be53b154c2a766849d922",
+    "lean/2xn/global_arc_reflection/ChordTP2Moments.lean": "1f3c77418c4d9dc30cfd96e94d4c9c0ece5b594e1b87d6d6bdb0cb685bf4d8d5",
+    "lean/2xn/global_arc_reflection/ChordTurnPayments.lean": "254d03299aa51da20fc2fe10dfcd9ac95ff4286b57d261d7a3767465f7155ff2",
+    "lean/2xn/global_arc_reflection/OriginalTwoRowConvergence.lean": "112fe77c24250565c822e51760d4653b2917d08c79655036182c5f94a4a66442"
+  },
+  "full_new_lines": 1491,
+  "dependency_modules": 72,
+  "topological_edges_checked": 102,
+  "all59_inherited_sources_unchanged": true,
+  "canonical_driver_fully_read_and_exact_order": true,
+  "top_theorems_count": 20,
+  "checks": [
+    "Full exact four-denominator Hankel/normalized actual TP2 with endpoints and repeated classes.",
+    "Actual finite centered column-log curve, positive tangent kernel, injectivity and weighted finite chord calculus.",
+    "Global physical diagonal-times-kernel and lag-kernel bounds, both ordered kernel transports and length comparisons.",
+    "Matching NEW projected-chord potential and squared-chord kinetic, inverse only on true open range.",
+    "Strict rest/turn payment and both signed full nonturn-speed integrations, finite actual IVT thresholds, exhaustive every-nonfixed-pair strict loss.",
+    "Continuous energy/map on the J-times-J subtype, avoiding total-inverse continuity outside its valid range.",
+    "Derived raw positive compact output image and actual n+4 tail, subtype compact history, aperiodic whole-history convergence.",
+    "Derived physical positive fixed scalar and continuous literal inverse; all finite nonempty positive scalar histories converge with exact mass-normalization cancellation.",
+    "Constant ratios and one column use the previously frozen literal Bernoulli scalar identity, not positive-variance formulas.",
+    "Final original_two_row_converges takes only positive originalK/r/c/v and equal TOTALS; actual original_scalar_spec feeds newly proved scalar convergence into frozen positive-factor/both-marginal transfer.",
+    "No balance, contrast, symmetry, velocity, forcing, work budget, scalar convergence or reachability assumption remains in the final actual-original top.",
+    "Generic mixed-row/ranktwo theorem is not identified with pureRowParameters formal result."
+  ],
+  "independent_canonical_cold": {
+    "owned_session": 89010,
+    "receipt": "ROOT_CHORD_LEAN_REBUILD.json",
+    "started_utc": "2026-11-16T22:58:34.190677+00:00",
+    "stopped_utc": "2026-11-16T23:03:15.733526+00:00",
+    "actual_tool_exit_code": 0,
+    "terminal_consumed_by_owner": true,
+    "state": "TERMINAL actualEXIT0 consumed"
+  },
+  "peer_gates": {
+    "Agent2": "AGENT2_CHORD_LEAN_FROZEN_CHECK.json",
+    "Agent4": "AGENT4_CHORD_LEAN_FROZEN_CHECK.json"
+  },
+  "final_machine_promotion": "PASS complete unrestricted positive2xn theorem",
+  "all_full_gates_closed": true,
+  "final_gate_recorded_utc": "2026-11-16T23:05:16.027958+00:00"
+}

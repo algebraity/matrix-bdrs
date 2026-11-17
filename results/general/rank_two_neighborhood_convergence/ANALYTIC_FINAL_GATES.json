@@ -1,0 +1,37 @@
+{
+  "recorded_utc": "2026-11-17T00:05:45.454833+00:00",
+  "status": "PASS COMPLETE ANALYTIC THEOREM; SPECIALIZED LEAN PENDING",
+  "proof_sha256": "c851c8119524d4dd66123787112d303a3eccd65d92eb7cec3e772feba9972f30",
+  "full_sections": 8,
+  "full_lines": 303,
+  "source_hashes": {
+    "proofs/general/rank_two_neighborhood_convergence/PROOF.md": "c851c8119524d4dd66123787112d303a3eccd65d92eb7cec3e772feba9972f30",
+    "proofs/general/rank_two_arc_reflection/CHORD_GLOBAL_CONVERGENCE.md": "c769cd100024b83d3ee815b57239c538d4719df473ccad8002d1d2f22aa045de",
+    "results/general/rank_two_arc_reflection/CHORD_LEAN_SOURCE_MANIFEST.json": "3254f594d69ad1a3b8f7b23b7048f521597a743af40faac2dade5ba7c0ba1e65",
+    "proofs/general/global_convergence_openness/PROOF.md": "a4c37cf57e971186359d8fcad8d26417112b369fa7dca3e15f084ff483f41889",
+    "proofs/general/local_convergence/PROOF.md": "41fc182def36d9bafeb5a5fdf7a595fda5644627290bc9c43f36b02f181bca99"
+  },
+  "full_independent_reviews": {
+    "Agent2": {
+      "receipt": "AGENT2_ANALYTIC_AUDIT.json",
+      "recorded_utc": "2026-11-17T00:00:19.644903+00:00",
+      "sha256": "6f5c1390ecde378e3546db1ceafe71e91ea324f48fa5c32f5a613830796801a2"
+    },
+    "Agent3": {
+      "receipt": "AGENT3_ANALYTIC_AUDIT.json",
+      "recorded_utc": "2026-11-17T00:03:17.272421+00:00",
+      "sha256": "348b7f88e8fad385575a3ef72874e43614474b0b71ea5cb0a491fbee530defff"
+    },
+    "Agent4": {
+      "receipt": "AGENT4_ANALYTIC_AUDIT.json",
+      "recorded_utc": "2026-11-17T00:01:41.350950+00:00",
+      "sha256": "53301b8d7f2462906e8bf92fe3265d2b775be3ed0d7ffdb2adc75e323cecdcda"
+    }
+  },
+  "scope": "Joint-parameter open all-start convergence near EVERY positive ordinary-rank<=2 matrix; compact uniform near-rank2 Frobenius/smallest-singular-value criterion for three-row/column shapes; no explicit radius or universal rank3 convergence",
+  "numerical_radius_supplied": false,
+  "period_solver_interval": "Not applicable; exact analytic argument",
+  "specialized_Lean": "Pending separate before-code route and complete verification",
+  "README_changed": false,
+  "original_goal": "ACTIVE; general rank3 remains open"
+}

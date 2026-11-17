@@ -1,0 +1,7 @@
+# Conditional return-certificate layer formally verified
+
+Recorded UTC: 2026-11-17T00:01:51.049139+00:00. This is a reusable abstract certificate, **not a positive-matrix counterexample**. Under explicit finite local C0/C1 hypotheses for one map, affine comparison factors with zero ordered return, cyclic centers and error budgets, it derives actual prefix domains, a half-radius return self-map, contraction, a unique return fixed point in the ball and attraction from every point of that ball, including its prescribed center.
+
+The complete four-module closure, 418 source lines and 11 frozen files, passed all root/Agent2/Agent4 full source reviews. Two independent canonical builds from empty project caches passed: Agent3, 2026-11-16T23:57:33.740594+00:00–2026-11-16T23:57:48.107034+00:00, and root, 2026-11-17T00:00:29.195998+00:00–2026-11-17T00:00:44.558283+00:00. Both actual processes exited 0 and were consumed by their owners. All 12 named theorem reports use exactly the standard three axioms. See the [final evidence](ROOT_ABSTRACT_FINAL_GATES.json), [source review](ROOT_ABSTRACT_LEAN_AUDIT.md) and [precise formal semantics](../../../proofs/general/biased_tropical_limit/ABSTRACT_VERIFICATION.md).
+
+The actual finite positive softmax/C1 estimates, a physical witness, phase/rank preservation, rational data and SAME-original initialization remain separate pending clients. None is supplied by the raw sufficient-family UNSAT. No new solver, numerical test, finite periodic exclusion, README edit or general rank-three theorem is part of this result.

@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-16T23:39:13.059637+00:00",
+  "reviewer": "Agent4",
+  "source": "code/3x3/biased_tropical_six_witness/check_witness.py",
+  "sha256": "df4d1395234f962cefe38fc4777dad884d29284e89bc7c51e718d53c287e35dc",
+  "review": "Complete independent exact mathematical-replay source read plus final producer-metadata delta",
+  "function_count": 21,
+  "imports": [
+    "__future__",
+    "argparse",
+    "datetime",
+    "fractions",
+    "hashlib",
+    "itertools",
+    "json",
+    "math",
+    "pathlib",
+    "re",
+    "sys",
+    "typing"
+  ],
+  "float_literal_count": 0,
+  "solver_search_or_subprocess_calls": 0,
+  "producer_consumer_interface": "Core witness fields plus only known optional scope/query_sha256/solver_version, nonempty strings and lowercase64hex hash; metadata propagated and explicitly externally authenticated",
+  "mathematical_scope": "Every supplied exact normalized physical six-word clause, actual nested extrema, anchored recurrence, all6 distinct directions, dominant identity permutation, two flat stages, J5\u2026J0=0, exact finite-power/radius/rank recipe and rational original return-center basin start",
+  "payload_execution_by_agent4": false,
+  "mock_pass_witness_supplied": false,
+  "solver_calls_by_agent4": 0,
+  "finite_entry_or_energy_evaluation_by_agent4": false,
+  "actual_cycle_or_counterexample_supplied": false
+}

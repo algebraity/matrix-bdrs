@@ -1,0 +1,91 @@
+{
+  "status": "PASS exact compatible direct-energy obstruction binding",
+  "started_utc": "2026-11-16T21:26:10.990244+00:00",
+  "stopped_utc": "2026-11-16T21:26:10.991457+00:00",
+  "arithmetic": "Unbounded exact Fraction and integers; no transcendental evaluation",
+  "matrix_size": [
+    2,
+    2
+  ],
+  "period_searched": null,
+  "solver_calls": 0,
+  "quadrature_calls": 0,
+  "numerical_root_solves": 0,
+  "parameters": {
+    "E": 256,
+    "B": 4294967296,
+    "L": 1329227995784915872903807060280344576,
+    "rho": "3823975851017775655712387145059208482792241314984921303363990148020259146665295873/26959946667150639794669891926706394474496242923164950931999035523073",
+    "ratios": [
+      "1",
+      "1329227995784915872903807060280344576"
+    ],
+    "columns": [
+      "1/4294967297",
+      "4294967296/4294967297"
+    ],
+    "rows": [
+      "3823975851017775655712387145059208482792241314984921303363990148020259146665295873/3823975851017802615659054295699003152684168021379395799606913312971191145700818946",
+      "26959946667150639794669891926706394474496242923164950931999035523073/3823975851017802615659054295699003152684168021379395799606913312971191145700818946"
+    ]
+  },
+  "history": {
+    "older": "1",
+    "previous": "1/256",
+    "current": "1",
+    "next": "1736389790595624570518527299101430150439566876503084845208925533535799628605252800545723147339256069267870574185882263783767730272479094013739298980611752193/818347664215999844810666295392976493580357306918451488348786960817481871164008901709676880172190604294263246318874322130123913123708778126223414952193",
+    "D1_strict_membership": true,
+    "unique_positive_predecessor_recovered": true
+  },
+  "integer_relations": {
+    "large pole versus all incoming scales": true,
+    "large pole versus incoming ratio": true,
+    "large pole versus endpoint mass": true,
+    "middle endpoint bound": true,
+    "strict full-line force coefficients": true,
+    "incoming ratio domain": true,
+    "rho denominator universal bound": true,
+    "rho upper literal margin": true
+  },
+  "universal_force_gap_coefficients": [
+    5708990770823839524233143859351236467526467585,
+    1329227995784915854457062986570792960
+  ],
+  "analytic_energy_lower_bound": "64/9",
+  "energy_gap_strictly_greater_than": 7,
+  "original": {
+    "matrix": [
+      [
+        "1/1103806595329",
+        "22300745198530623141535718272648361505980416/22300745203722920000070545901178862130167809"
+      ],
+      [
+        "256/1103806595329",
+        "4294967296/22300745203722920000070545901178862130167809"
+      ]
+    ],
+    "auxiliary": [
+      "512/257",
+      "1329227995784915872903807060280344577/5192296858534827628530496329220097"
+    ],
+    "literal_steps": [
+      {
+        "cumulative_row_ratio": "1",
+        "exact_column_targets": true,
+        "positive_factors": true
+      },
+      {
+        "cumulative_row_ratio": "1736389790595624570518527299101430150439566876503084845208925533535799628605252800545723147339256069267870574185882263783767730272479094013739298980611752193/818347664215999844810666295392976493580357306918451488348786960817481871164008901709676880172190604294263246318874322130123913123708778126223414952193",
+        "exact_column_targets": true,
+        "positive_factors": true
+      }
+    ]
+  },
+  "source_hashes": {
+    "proofs/2xn/unequal_row_directed_work/COMPATIBLE_ENERGY_OBSTRUCTION.md": "5dfcc6b6376ae4c2a1ced5709e2284c0e541fb3cc4d021e8ede2042e6b10c959",
+    "code/2xn/unequal_row_directed_work/check_compatible_energy.py": "a7fbba08d70447af6afde9f26fe44e0c60b95c02504d55a1b89e28a1c9719e55",
+    "proofs/2xn/unequal_row_directed_work/PREDECESSOR_ENERGY_TARGET.md": "130cfe9fd905a2efeb23292d37f59c3c0491e28b2b5d53f7c3bd5562d7df47a8",
+    "proofs/2xn/unequal_row_directed_work/PROOF.md": "38fc49e1c6e604833c750d091a74e2cca0c79313d64387083e05114e35708516"
+  },
+  "scope": "Supports the preceding complete analytic direct E_G increase >7 at a genuine D1 pair after one valid original update. Not a numerical integral, energy approximation, cycle or divergence witness; two-column actual convergence is unaffected."
+}

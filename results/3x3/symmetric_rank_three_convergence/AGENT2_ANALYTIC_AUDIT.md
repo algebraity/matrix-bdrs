@@ -1,0 +1,15 @@
+# Agent2 full rank-three robustness audit
+
+All six sections independently read: **PASS**, 2026-11-16 20:27 UTC. The [proof](../../../proofs/3x3/symmetric_rank_three_convergence/PROOF.md) is pinned at SHA256 `2a8e3bff5157696526c6bef467bbeca5330f6d5b2c9dcf9572eb93490b1a85c2`. No simulation, parameter search, numerical cover, solver, compiler or duplicate calibration was run in this review.
+
+The source theorem needed for robustness is correctly proved for EVERY positive column pair, beyond original deterministic seeds: the rank-two column map sends an arbitrary positive input onto the profile curve, so two iterations place both directions on it. The actual all-profile-pair arc energy then gives global attraction on the whole four-dimensional normalized pair space at epsilon0. This is not inferred from matrix convergence alone.
+
+The fixed mean-zero log gauge and actual cumulative pair map are correct. Uniform entry bounds on the positive kernels give one compact absorbing pair set after two steps, invariant for all parameters in the stated closed interval. The ordinary normalized map fixes zero for all those parameters. Direct differentiation gives the displayed symmetric `K^T K/s^2` operator on the SAME mean-zero space, with exact eigenvalues and fixed eigenvectors.
+
+I checked both exact `19/20` quadratic endpoint matrices and their determinants. Matrix convexity gives the common full four-dimensional derivative contraction at the fixed point, including the zero-mode rank-two endpoint. Joint derivative continuity over the compact parameter interval then gives one common invariant attracting ball, with strict margin. No varying metric or merely pointwise eigenvalue argument is substituted for that norm estimate.
+
+The finite-cover argument upgrades every-point source attraction to uniform finite-time entry into this invariant ball on the common compact pair set. Continuity of a FINITE iterate transfers that entry to a positive parameter neighborhood. This proves convergence for every positive source pair, and hence every positive original start, for all sufficiently small nonnegative epsilon. It includes aperiodic histories without a periodic-orbit theorem, graph assumption or invalid global-stability openness shortcut.
+
+The deterministic original cumulative seeds, projective direction limit and SAME-original continuous matrix formula are correctly indexed. The exact limit is `K_epsilon/[3(3a+epsilon)]`, with both marginals uniform and positive factors. The nonzero eigenvalues prove genuine rank three for the stated positive epsilon range; its entry bounds and attained corner ratio give exactly `M^2/(1+epsilon)^2`, so contrast is unbounded across the family.
+
+The positive epsilon interval is QUALITATIVE and depends on fixed `M`; no computable endpoint, explicit positive rational epsilon example or complete Lean binding is supplied. This is a global all-start family theorem, not unrestricted positive `3×3`, `3×n`, `m×3` or two-row convergence. Independent exact identities/calibration and specialized formalization remain separate gates. No live query or README was changed by this review.

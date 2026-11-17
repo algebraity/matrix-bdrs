@@ -1,0 +1,12 @@
+{
+  "recorded_utc": "2026-11-16T22:04:52.558685+00:00",
+  "scope": "Frozen finite SAME implicit arc-energy obstruction on a compatible inward positive2x3 step. No failure of convergence, full-excursion compensation or balanced-row theorem is claimed.",
+  "files": {
+    "proofs/2xn/global_arc_reflection/INWARD_IMPLICIT_ENERGY_OBSTRUCTION.md": "4df9d15dd9ca2598339b457db271c5cea5062375555e3e95343caa0738749745",
+    "code/2xn/global_arc_reflection/check_inward_implicit_obstruction.py": "cd413722e49ab12f7872c0d202d287a16f29970b9af7b50d064cafa9c296bde6",
+    "results/2xn/global_arc_reflection/INWARD_IMPLICIT_EXACT_CHECK.json": "c749e10f2c6cb1d4bd38c3f1c30b4f6180afe67b7a39a8bdca51178841cf20f1",
+    "proofs/2xn/global_arc_reflection/IMPLICIT_ENERGY_TARGET.md": "d16b020c90c0663553a62e6debf97e569c5b28afbb24bc6bccbee01c527a6e12",
+    "proofs/2xn/global_arc_reflection/CORRELATION_AND_EXCURSION_WORK.md": "09753026c5192455a93ec5b70e72d50383fa7d1ed59ba4c79f4594e365a068e9",
+    "proofs/2xn/global_arc_reflection/PROOF.md": "5cf7f8cfb15a99cd0dea169a8b159098fc4f15ad2598b1994d016f86fa0181ad"
+  }
+}

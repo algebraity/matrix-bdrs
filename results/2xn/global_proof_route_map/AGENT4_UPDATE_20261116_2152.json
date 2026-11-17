@@ -1,0 +1,7 @@
+{
+  "status": "PASS navigation refresh and all local links",
+  "updated_utc": "2026-11-16T21:50:55.215369+00:00",
+  "sha256": "7214961d02e3bae93c8bfe2a5b63b24c56221434db40697feb1ea5f2a5790784",
+  "local_links_checked": 52,
+  "scope": "Root-requested navigation refresh: balanced43/54 formal closure, all-rho implicit-arc outward/crossing losses, remaining inward same-side budget, and inherited current-probability D1 guard. No frozen theorem source or README modified."
+}

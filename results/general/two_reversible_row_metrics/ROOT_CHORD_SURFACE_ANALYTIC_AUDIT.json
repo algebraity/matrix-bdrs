@@ -1,0 +1,19 @@
+{
+  "recorded_utc": "2026-11-16T22:34:10.557048+00:00",
+  "reviewer": "root",
+  "status": "PASS",
+  "proof": "proofs/general/two_reversible_row_metrics/CHORD_SURFACE_INTEGRABILITY_GUARD.md",
+  "sha256": "6cea63ef5b14ce792fe4f42d0c3045763d6f85b0ec75efa66fc28f694324ddf7",
+  "full_sections_read": 5,
+  "before_specialized_implementation": true,
+  "checks": [
+    "Centered log positive-column extension has actual plane chart for invertible3x3; local physical positive row factors exist.",
+    "Literal surface diagonal D(Y)=C-T(C-Y) derived from ordinary map; prescribed chord form equals one-third actual entropic inverse-force form in uniform metric.",
+    "Independent hand arithmetic confirms A, entropy Hessian, Psi Hessian and determinant500/927; inverse-force derivative has skew -sqrt3/6.",
+    "One-form exterior coefficient sqrt3/18 is nonzero in a fixed orthonormal basis; any smooth coordinate pullback preserves nonclosedness.",
+    "Same original first output has positive row factor and inverse row a_pre; all relevant domains have physical neighborhoods.",
+    "Only direct fixed-metric chord potential is obstructed, not actual algorithm convergence or another metric/correction/cumulative payment."
+  ],
+  "new_experiment": false,
+  "new_solver_verdict": false
+}

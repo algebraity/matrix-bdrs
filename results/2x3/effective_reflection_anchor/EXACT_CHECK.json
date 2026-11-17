@@ -1,0 +1,35 @@
+{
+  "status": "PASS exact three-class reflection-anchor controls",
+  "author": "agent2",
+  "started_utc": "2026-11-16T20:07:33.729066+00:00",
+  "stopped_utc": "2026-11-16T20:07:45.007292+00:00",
+  "universal_symbolic_identities": [
+    "positive square mixing deficit",
+    "exact inverse-mean arithmetic mixture",
+    "fixed anchor ordinary odds",
+    "same physical next endpoint",
+    "positive output determinant"
+  ],
+  "counts": {
+    "models": 5,
+    "state_pairs": 65,
+    "strict_mixtures": 45,
+    "diagonal_guards": 20,
+    "anchor_guards": 11,
+    "both_threshold_sides": [
+      35,
+      19
+    ],
+    "same_physical_output_controls": 65
+  },
+  "source_hashes": {
+    "code/2x3/effective_reflection_anchor/check.py": "5ee7e35d6167c8fed83ff41db288394e84c7092be035710a099dfc62311172ba",
+    "proofs/2x3/effective_reflection_anchor/PROOF.md": "8cebc08dfcc81ac3456f35ade3a96865e35bc17013d0d41285a2b539f9a1bbcc"
+  },
+  "arithmetic": "Exact symbolic rational identities and unbounded Fraction positive factors; no approximate inverse, root or logarithm",
+  "sympy_version": "1.14.0",
+  "solver_calls": 0,
+  "compiler_calls": 0,
+  "quadrature_calls": 0,
+  "scope": "Three-class fixed-anchor and actual SAME-kernel output identities. No global branch budget, energy descent, convergence, period or query assertion."
+}

@@ -1,0 +1,11 @@
+# Agent4 exact witness-checker source gate
+
+PASS on final df4d1395. The full mathematical replay was read, then the final metadata-interface delta was checked against the frozen producer. No checker payload, mock successful witness, solver, numerical trajectory or enormous physical entry was evaluated by Agent4.
+
+The independent standard-library Fraction code rejects non-exact rational values, JSON floating/nonfinite numbers, duplicate keys, malformed shapes and non-Boolean selectors. It reconstructs every nested physical maximum/minimum, tests uniqueness and all unit gaps, and binds the supplied m/d/selectors to those actual values. It checks all12 anchored cyclic equations, all15 direction separations, all5 dominant-permutation inequalities and both specified flat stages. The physical delta order is separately checked.
+
+The actual quotient B and pair J matrices use the stated current/previous order. The product is exactly J5…J0, the first two stages multiply to zero, and both zero-return/nilpotence postchecks use integer arithmetic. The finite recipe substitutes the reviewed conservative radius, correct separation cap, both return-value/derivative power thresholds and the determinant bound. Its common denominator begins at2, so the half-exponent comparison is integral. The resulting original matrix exponents use a_ij+q0_j and auxiliary exponents q0_j-q5_j, exactly the rational return-center basin start. No rationality of the unknown continued cycle is claimed.
+
+The initial checker failed closed on the producer's extra scope/query/solver metadata. The final version accepts only those three known optional nonempty string fields, validates lowercase64hex syntax for the declared query hash, and preserves every declared value in the report. Authentication to the actual frozen query is explicitly the external query/source-pin gate, not an invented consequence of syntax validation. The producer's complete SAT export now meets this interface.
+
+All mathematical constraints are replayed directly, without importing the production builder or a solver. A PASS would certify one supplied sufficient-family physical witness and its exact finite-scale recipe. No actual witness has yet been supplied, and this source gate alone proves neither feasibility nor nonconvergence.

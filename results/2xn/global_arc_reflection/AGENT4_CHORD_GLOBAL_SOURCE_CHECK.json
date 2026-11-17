@@ -1,0 +1,27 @@
+{
+  "recorded_utc": "2026-11-16T22:30:39.402619+00:00",
+  "author": "Agent4",
+  "status": "PASS",
+  "proof": "proofs/2xn/global_arc_reflection/CHORD_ENERGY_GLOBAL_CONVERGENCE.md",
+  "proof_sha256": "5b53d553d7bbe857000ea9549ea763da257b8036d7d6a3d7cdced8189f31d85e",
+  "sections_fully_read": 8,
+  "specialized_checker_runs": 0,
+  "compiler_runs": 0,
+  "numerical_runs": 0,
+  "conclusion": "Complete analytic all-start convergence for every positive finite two-row model; specialized implementation/formal binding separate.",
+  "guards_checked": [
+    "constant and repeated ratio classes",
+    "positive full inverse range",
+    "finite TP2 covariance proof",
+    "same-kernel derivative normalization",
+    "nonturn global speed comparison",
+    "strict rest/turn payment",
+    "finite IVT threshold only",
+    "coordinate reversal without physical reciprocity",
+    "compact all-time Lyapunov proof",
+    "same original input/start and unnormalized marginals"
+  ],
+  "prior_proof_sha256": "582a64a130970961f1be8cb1727b40401a8ae2b20fd90868c45e68dfe45ebb4e",
+  "revision_review": "Full diff read; endpoint preimages made explicit, no substantive mathematical change.",
+  "prior_audit_archive": ".work/agent4-chord-global-audit-initial-582a"
+}

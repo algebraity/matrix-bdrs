@@ -1,0 +1,17 @@
+{
+  "status": "PASS metadata review of two independently authored whole43 cold rebuild receipts",
+  "reviewer": "Agent4",
+  "reviewed_utc": "2026-11-16T21:56:39.295743+00:00",
+  "manifest_sha256": "51c4b3285c6c72f214e0b568209d4d1356db9a903d5cba9417a637292dff8f4a",
+  "root_receipt_sha256": "846b438b9e1bba0f953686c637176c79246ee6da0cf5245ac16640e71dce8275",
+  "agent3_receipt_sha256": "e1294da2770975316db81163a1b7911fd9eda39c93a09a8aaefde12c59d3512d",
+  "module_count": 43,
+  "file_count": 54,
+  "top_count": 16,
+  "root_started_utc": "2026-11-16T21:46:16.212191+00:00",
+  "root_stopped_utc": "2026-11-16T21:48:53.679993+00:00",
+  "agent3_started_utc": "2026-11-16T21:45:52.569310+00:00",
+  "agent3_stopped_utc": "2026-11-16T21:48:30.855408+00:00",
+  "own_compiler_runs": 0,
+  "scope": "Confirms receipt source binding, canonical driver, all43 exits0 and16 standard-axiom tops. Actual rebuild executions are Root and Agent3, separately from Agent4 full semantic/source audit."
+}

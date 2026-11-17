@@ -60,6 +60,12 @@ timeline at the time they were seen.
 | 19:45:22–19:46:07 | Coordinator checks of the 11×4, 6×5 B_scaled, 7×4 low-contrast, 6×4 A and B certificates (team checkers PASS; stability test: only 6×4 A is attracting). Promoted the 6×5, 7×4 and 6×4 examples to `results/<shape>/continuation_six_cycle/` with generated reports and `check.sh` scripts, all run from the repository root. |
 | 19:47:09–19:47:20 | Coordinator re-ran the team's `check.py` at 330 digits on all 31 certificate files the agents produced: 31 of 31 PASS. |
 | 19:47 | Round-1 summary written (sections 3–7). |
+| 21:04 | Round-2 continuation agent finished: no shape below 5×4, but 34 further point certificates, including failures with largest cross-ratio below 2^64 (8×6, 16×6, 32×6). |
+| 21:05:16–21:05:39 | Coordinator re-ran the team's `check.py` at 330 digits on all 34 round-2 certificates (34 of 34 PASS), and the 140-digit literal replay and the interval stability test on ten of them; results agree with the agent's manifest. |
+| 21:06:25 | Promoted six of them to `results/` with generated reports and `check.sh` scripts (8×6, 16×6, 32×6 low cross-ratio; 6×4 attracting; 6×4 and 6×5 low contrast), all run from the repository root. |
+| 21:33 | Round-2 tropical agent finished: no tropical cycle below 5×4, nothing new certified; 4×4 at period six undecided. Details in section 8.3. |
+| 21:34:16 | Host check: the team's 37 solver processes are no longer running (load average 3). |
+| 21:35 | Coordinator launched the agent's resumable 64-part exhaustive search for a strict tropical 4×4 period-six cycle (`round2_tropical/jobs_A_full.txt`, 20 processes, 20,000 s cap per part, output `logs/exA_full.jsonl`). No agent attached; the result is reported when it exits. |
 
 ## 3. Agents
 
@@ -212,11 +218,125 @@ None of these excludes a real cycle at the shape concerned.
 3. The README legend distinguishes ❌ (Lean) from ❌† (interval certificate); it should be
    revisited when a Lean binding exists.
 
-## 8. Round 2 (in progress)
+## 8. Round 2
 
-Launched 19:44, deadline 21:45, two agents with up to 8 processes each.
+Launched 19:44, two agents with up to 8 processes each.
 
-| Agent | Directory | Task |
-| --- | --- | --- |
-| Tropical decision | `round2_tropical/` | Make the from-scratch 5×4 control succeed, then decide tropical period-p cycles at 4×4, 4×5, 3×4, 4×3, three columns at any row count and 3×3, including the order-one pattern family; lift and certify anything feasible |
-| Finite-contrast continuation | `round2_continuation/` | Proper pseudo-arclength and fold continuation for row and column kills from the low-contrast cycles; feedback-controlled adiabatic kills on the attracting cycles; the period-12 branch; a survey for exact row merges |
+| Agent | Directory | Task | State |
+| --- | --- | --- | --- |
+| Finite-contrast continuation | `round2_continuation/` | Pseudo-arclength and fold continuation for row and column kills from the low-contrast cycles; kills on attracting cycles; the period-12 branch; a survey for exact row merges | finished 21:04 |
+| Tropical decision | `round2_tropical/` | Make the from-scratch 5×4 control succeed, then decide tropical period-p cycles at 4×4, 4×5, 3×4, 4×3, three columns at any row count and 3×3; lift and certify anything feasible | finished 21:33 |
+
+### 8.1 Continuation agent: the shape frontier did not move
+
+No 4×n, no m×3, no 4×4. In the low-contrast regime every chain stops where round 1 stopped:
+six rows at four columns for order-one cycles, five rows at five columns. About 60 further
+row-kill runs (long kills up to 700 s, analytic-gradient kills on every row, basin hopping on
+the cycle manifold, split-a-column-then-kill) gave no kill. Column kills from 11×4, 10×4, 9×4,
+7×4 and the 5×5 all reach stationary points; every column has a role. A row survey found
+near-mergeable row pairs only in the many-row four-column seeds, none in any 5×5, 5×4, 6×4,
+6×5 or 7×4 cycle (smallest variation 9.1 nats). The agent's float64 reading of the 6×4 stall:
+two heavy rows share the heavy column in fixed proportion at four phases, and at the one phase
+where one leaves the other is the sole holder, so neither can be removed. None of this
+excludes smaller shapes; the agent's conclusion is that a smaller shape needs a new core
+pattern rather than more continuation.
+
+### 8.2 Continuation agent: lower cross-ratios (new)
+
+Contrast descent applied to the team's compact models as numerical starting points, with row
+splitting to gain freedom, gave failures whose **largest cross-ratio is below the 2^64 of the
+Lean-certified 24×6 example**. These are new rational models with point certificates, not the
+team's Lean-certified matrices.
+
+| Shape | Report | Largest cross-ratio | Cycle row error | Attracting | sha256 (first 12) |
+| :-- | :-- | --: | --: | :-- | :-- |
+| 32×6 | [results/32x6/low_cross_ratio_six_cycle](../../32x6/low_cross_ratio_six_cycle/REPORT.md) | 2^53.48 | 1.23 | no (near a fold) | 75f31f39 |
+| 16×6 | [results/16x6/low_cross_ratio_six_cycle](../../16x6/low_cross_ratio_six_cycle/REPORT.md) | 2^53.88 | 1.25 | certified, ρ < 0.928 | ea76bf56 |
+| 8×6 | [results/8x6/low_cross_ratio_six_cycle](../../8x6/low_cross_ratio_six_cycle/REPORT.md) | 2^58.00 | 0.87 | certified, ρ < 0.858 | c041702c |
+
+All entries of these matrices lie within about 13 decimal orders (smallest marginals about
+1e-10 for rows, 1e-4 for columns). Each family stops at a fold: 8×6 at 2^57.4, 16×6 and 32×6
+near 2^53.5; more rows lowered the floor by a few powers of two. The 12×6, 18×6 and 24×6
+models were not tried.
+
+Lowest certified cross-ratio per shape after round 2 (period six unless stated; all in
+`round2_continuation/MANIFEST.md`, starred ones promoted to `results/`):
+
+| Shape | Largest cross-ratio | Cycle row error | Attracting |
+| :-- | --: | --: | :-- |
+| 5×5 | 2^219.9 | 0.86 | no |
+| 5×5 (row error 1.9989) | 2^341.8 | 2.0 | certified, ρ < 0.995 |
+| 5×5, period 12 | 2^328.3 | 1.57 | certified (agent's run), ρ ≤ 0.587 |
+| 5×5, period 24 | 2^333.7 | 1.63 | certified (agent's run), ρ ≤ 0.801 |
+| 6×4 * | 2^230.8 | 0.88 | no |
+| 6×4 * | 2^304.1 | 1.19 | certified, ρ < 0.878 |
+| 7×4 | 2^192.0 | 1.95 | no |
+| 8×4 | 2^160.0 | 2.00 | no |
+| 10×4 | 2^142.7 | 1.83 | certified (agent's run), ρ ≤ 0.9985 |
+| 6×5 * | 2^94.5 | 0.87 | no |
+| 7×5 | 2^85.0 | 1.99 | no |
+| 8×5, 9×5 | 2^79.9, 2^79.1 | 1.91, 1.73 | no |
+| 10×5, 12×5 | 2^73.7, 2^72.7 | 1.77, 1.94 | no |
+| 10×6 | 2^77.9 | 1.86 | no |
+
+The period-12 and period-24 cycles are the first certified cycles of period other than six in
+this project (66 of 66 and 276 of 276 phase pairs separated).
+
+### 8.3 Tropical decision agent
+
+Without an SMT solver for this account, the agent wrote a disjunctive branch-and-bound on
+scipy's HiGHS LP binding (`round2_tropical/bb2.py`) for the unrestricted m×n tropical map, with
+parameters in the box |K|, |ρ|, |γ| ≤ 4 in units of the largest velocity difference.
+
+**The from-scratch control failed.** Twelve from-scratch runs at 5×4, period six (240,000 to
+860,000 LPs each) did not find the known cycle. Seeded and partially fixed versions did
+(for example all 24 column owners free with the 30 row dominances fixed: found after 270,884
+LPs). So only completed exhaustive runs carry information; time-limited runs carry none.
+
+Exhausted with no cycle (floating-point LP verdicts, not proofs; "tied" means dominance margin
+zero, that is, no non-constant tropical orbit of period dividing p in the box; "strict" means
+margin 0.0005):
+
+| Shape | Period | Kind | LPs |
+| :-- | :-: | :-- | --: |
+| 3×3 | 4, 5, 6 | tied | 20,897; 190,475; 1,567,844 |
+| 3×3 | 7 | strict | 723,938 |
+| 3×4 | 4 | tied | 581,565 |
+| 3×4 | 5, 6 | strict | 1,081,045; 5,113,100 |
+| 4×3 | 4 | tied | 429,667 |
+| 4×3 | 5, 6 | strict | 898,330; 5,700,225 |
+| 4×4 | 4 | strict | 4,747,361 |
+| three columns, any row count | 4 | tied | 77,261 |
+| 2×3 | 6, 8 | tied | 9,634; 138,870 |
+| 2×4 | 6 | tied | 201,755 |
+
+These concern the infinite-contrast limit inside a bounded box. They do not exclude real
+cycles at finite contrast or with essential ties of the kind the 7×6 example has, and they are
+not certificates.
+
+Not decided: 4×4 at periods 5 to 8 (period six: 4 of 64 parts ran 14–20 minutes without
+finishing; the coordinator's full run is in the timeline); 4×5 at period six; 3×4 and 4×3 at
+period seven and above; three columns at any row count at periods five and six; 3×3 at period
+eight.
+
+Seeded searches at four rows, all without a cycle: 4×4 within two pattern changes of 35
+5×4-minus-a-row seeds (175 jobs, 64 neighbourhoods exhausted); 4×5 within two changes of
+5×5-minus-a-row seeds (44 of 75 jobs, 6 exhausted); others time-capped and uninformative.
+Forward simulation of the tropical map does not find even the super-attracting 5×5 pattern
+reliably (6% of starts at state noise 5e-4), and found nothing in 200,000 runs after deleting
+a row or column.
+
+A structural remark by the agent, unreviewed: with y = −b the tropical reduced map is
+y_{k+1} = P(2y_k − y_{k−1}) − γ, where P is the ρ-weighted tropical projection onto the
+max-plus cone spanned by the rows of K, a reflect–project–translate iteration.
+
+## 9. State at 21:36 UTC and open leads
+
+* Smallest certified failing shape: 5×4 (unchanged since 18:10). Lowest certified largest
+  cross-ratio: 2^53.5 at 32×6, 2^53.9 attracting at 16×6.
+* Running: the exhaustive tropical 4×4 period-six search (section 2, 21:35).
+* Leads not yet taken: contrast descent with row splitting on the 12×6, 18×6 and 24×6 models
+  (the continuation agent expects cross-ratios below 2^53); a real SMT solver for the pattern
+  queries (needs z3 or cvc5 for this account); a reduced model for the order-one 6×4 design at
+  4×4; exhaustive tropical runs at 4×4 periods 5, 7, 8 and three columns at any row count at
+  periods 5 and 6.

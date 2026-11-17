@@ -1,0 +1,72 @@
+{
+  "status": "PASS local proof/report links",
+  "checked_utc": "2026-11-16T20:21:01.568393+00:00",
+  "count": 16,
+  "links": [
+    {
+      "source": "proofs/general/rank_two_arc_reflection/PROOF.md",
+      "link": "../../2xn/global_arc_reflection/PROOF.md"
+    },
+    {
+      "source": "proofs/general/rank_two_arc_reflection/ARC_MINIMUM_CONVERGENCE.md",
+      "link": "../../2x3/arc_minimum_convergence/PROOF.md"
+    },
+    {
+      "source": "proofs/general/rank_two_arc_reflection/ARC_MINIMUM_CONVERGENCE.md",
+      "link": "PROOF.md"
+    },
+    {
+      "source": "proofs/general/rank_two_arc_reflection/ARC_MINIMUM_CONVERGENCE.md",
+      "link": "PROOF.md"
+    },
+    {
+      "source": "proofs/3x3/symmetric_rank_two_convergence/PROOF.md",
+      "link": "../../general/rank_two_arc_reflection/ARC_MINIMUM_CONVERGENCE.md"
+    },
+    {
+      "source": "proofs/2x3/arc_minimum_convergence/PROOF.md",
+      "link": "../../2xn/global_arc_reflection/PROOF.md"
+    },
+    {
+      "source": "proofs/2x3/arc_minimum_convergence/PROOF.md",
+      "link": "../../../lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean"
+    },
+    {
+      "source": "results/general/rank_two_arc_reflection/CONVERGENCE_REPORT.md",
+      "link": "../../../proofs/general/rank_two_arc_reflection/ARC_MINIMUM_CONVERGENCE.md"
+    },
+    {
+      "source": "results/general/rank_two_arc_reflection/CONVERGENCE_REPORT.md",
+      "link": "../../../proofs/3x3/symmetric_rank_two_convergence/PROOF.md"
+    },
+    {
+      "source": "results/general/rank_two_arc_reflection/CONVERGENCE_REPORT.md",
+      "link": "../../3x3/symmetric_rank_two_convergence/exact_check.json"
+    },
+    {
+      "source": "results/general/rank_two_arc_reflection/CONVERGENCE_REPORT.md",
+      "link": "../../3x3/symmetric_rank_two_convergence/SOURCE_MANIFEST.json"
+    },
+    {
+      "source": "results/3x3/symmetric_rank_two_convergence/REPORT.md",
+      "link": "../../../proofs/3x3/symmetric_rank_two_convergence/PROOF.md"
+    },
+    {
+      "source": "results/3x3/symmetric_rank_two_convergence/REPORT.md",
+      "link": "../../../proofs/general/rank_two_arc_reflection/ARC_MINIMUM_CONVERGENCE.md"
+    },
+    {
+      "source": "results/3x3/symmetric_rank_two_convergence/REPORT.md",
+      "link": "exact_check.json"
+    },
+    {
+      "source": "results/3x3/symmetric_rank_two_convergence/REPORT.md",
+      "link": "../../general/rank_two_arc_reflection/CONVERGENCE_REPORT.md"
+    },
+    {
+      "source": "results/3x3/symmetric_rank_two_convergence/REPORT.md",
+      "link": "SOURCE_MANIFEST.json"
+    }
+  ],
+  "manifest_sha256": "b230395eb275a5379d365ac1e1ee31a1cd2bd1117904c8e804dcb2e5523feda2"
+}

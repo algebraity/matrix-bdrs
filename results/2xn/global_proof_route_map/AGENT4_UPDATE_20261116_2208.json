@@ -1,0 +1,7 @@
+{
+  "status": "PASS navigation refresh and local-link check",
+  "updated_utc": "2026-11-16T22:07:42.954666+00:00",
+  "sha256": "8c11f329e7dccb61dc6b0c650abe9a2afff7e4523b63aa339ec7e4c23eec97eb",
+  "local_links_checked": 57,
+  "scope": "Adds finite analytic same-implicit-energy inward D1 obstruction, inherited two-column E1 D1 corollary, and actual general-row transport target. Navigation only, no frozen scientific source or README edited."
+}

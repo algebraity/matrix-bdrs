@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T23:00:28.033811+00:00",
+  "reviewer": "Agent3 independent complete five-section analytic review during own cold rebuild",
+  "source": "proofs/general/two_reversible_row_metrics/CHORD_SURFACE_INTEGRABILITY_GUARD.md",
+  "sha256": "6cea63ef5b14ce792fe4f42d0c3045763d6f85b0ec75efa66fc28f694324ddf7",
+  "method": "Full mathematical derivation and all displayed exact matrices/derivative factors checked independently; no numerical run, solver or compiler.",
+  "checks": [
+    "The actual positive full-column chart gives D(Y)=C-T(C-Y); the matching surface chord embedding is identity in the fixed centered column-log plane.",
+    "The simultaneous coordinate/force sign change identifiesOmega=(1/3)g(x)dotdx with the SAME actual inverse entropic force, not a replacement reference model.",
+    "Independently reconstructed F Hessian in fixed orthonormal plane basis givesA=(1/100)[[27,-sqrt3],[-sqrt3,23]], and restricted H Hessian isdiag(10/3,25/9).",
+    "The exact Psi Hessian, determinant500/927 and inverse matrices match; multiplying H Hessian byPsiHessianInverse gives the displayed nonsymmetric Dg.",
+    "Exterior derivative coefficient ispositive sqrt3/18 after weightedmetricfactor1/3, so the one-form cannot be a local C1 gradient with this smooth derivative.",
+    "K determinant9/50, p=(.3,.3,.4), Q2=c/p, positiveapre=(7/18,7/18,2/9), Ktransposeapre=c and its actualrowoutputa0=r all check exactly. Positivity/localinverse persist on a genuine physical neighborhood."
+  ],
+  "scope": "Only the direct fixed-metric matching-chord SURFACE force fails local integrability for this positive uniform-target rank3 model. No energy increase, divergence, no-other-metric theorem or general rank3 nonconvergence follows. Scalar two-row/rank2 chord constructions are unaffected; new specialized formal binding remains outside current two-row Lean task."
+}

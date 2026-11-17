@@ -1,0 +1,19 @@
+{
+  "recorded_utc": "2026-11-16T20:10:18.366418+00:00",
+  "status": "PASS full seven-section independent semantic mathematical read",
+  "source_sha256": "4545e70c8fc84603e6cc1a442480b81dce0915e581126144a5470e59f5a01775",
+  "source": "proofs/2x3/arc_minimum_convergence/PROOF.md",
+  "checks": [
+    "Normalized Kbar column forms and SAME-original seed scope",
+    "Global endpoint-Hilbert slope0<Sprime<=1-l/b from actual positive row averages",
+    "Exact three-class arc-speed variance and U-shaped minimum",
+    "Balanced-at-minimum alignment and Darc slope bound",
+    "Inverse domain full actual absorbing interval",
+    "Strong inverse potential and damped implicit geometric contraction without forcing premise",
+    "Reciprocal M/eta family root, class grouping and SAME-original all-start limit transfer"
+  ],
+  "scope": "Actual all-start convergence for exactly-three-class arc-minimum-aligned positive two-row models, including all M>1 eta>0 reciprocal three-class models and grouped copies. Unrestricted2xn remains open. Scalar arc-pair energy rate only.",
+  "solver_called": false,
+  "compiler_called": false,
+  "finite_checker_replay": false
+}

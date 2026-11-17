@@ -1,0 +1,393 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T21:12:08.763071+00:00",
+  "stopped_utc": "2026-11-16T21:14:59.484351+00:00",
+  "manifest_sha256": "72af7a18426c096c5286d832ec7cb5ec75da8cc22653b550e46868d34df17da6",
+  "files_checked": 50,
+  "all_main_and_copied_hashes_match": true,
+  "fresh_project_cache": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean",
+  "external_mathlib_cache_reused": true,
+  "entrypoint": "code/2x3/arc_minimum_convergence/check_lean.sh",
+  "canonical_whole_driver_run": true,
+  "custom_import_closure_checked": 44,
+  "ordered_modules": [
+    "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean",
+    "lean/2xn/conditional_kappa_sign/GramMoments.lean",
+    "lean/2xn/global_arc_reflection/ArcModel.lean",
+    "lean/2xn/conditional_kappa_sign/PowerMoments.lean",
+    "lean/2xn/global_arc_reflection/ArcDifferentiation.lean",
+    "lean/2xn/global_arc_reflection/ArcRowResponse.lean",
+    "lean/2x3/arc_minimum_convergence/HilbertDiagonal.lean",
+    "lean/2xn/global_arc_reflection/ArcRealLine.lean",
+    "lean/2xn/global_arc_reflection/ArcHilbertArc.lean",
+    "lean/2x3/arc_minimum_convergence/ThreeMasses.lean",
+    "lean/2x3/arc_minimum_convergence/ThreeSpeed.lean",
+    "lean/2xn/global_arc_reflection/ArcMeanInverse.lean",
+    "lean/2xn/global_arc_reflection/ArcMatch.lean",
+    "lean/2xn/global_arc_reflection/ArcEffectiveInput.lean",
+    "lean/2xn/global_arc_reflection/ArcCoordinates.lean",
+    "lean/2xn/global_arc_reflection/ArcSOSAlgebra.lean",
+    "lean/2xn/global_arc_reflection/ArcCovarianceTools.lean",
+    "lean/2xn/global_arc_reflection/ArcSOSGap.lean",
+    "lean/2xn/global_arc_reflection/ArcPhysicalCovariance.lean",
+    "lean/2xn/global_arc_reflection/ArcReflection.lean",
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+    "lean/general/dynamics/Cycle.lean",
+    "lean/2xn/threshold_jump_energy/ForcedOutputEnergy.lean",
+    "lean/2xn/threshold_jump_energy/PullbackOutputPotential.lean",
+    "lean/2x3/arc_minimum_convergence/DampedPullback.lean",
+    "lean/2x3/arc_minimum_convergence/FactorizedConvergence.lean",
+    "lean/2x3/arc_minimum_convergence/ArcMinimumDiagonal.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean",
+    "lean/2xn/row_ratio_reduction/RowRatio.lean",
+    "lean/2x3/arc_minimum_convergence/PhysicalScalarChart.lean",
+    "lean/2x3/arc_minimum_convergence/PhysicalScalarConvergence.lean",
+    "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean",
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+    "lean/2x2/implicit_energy/ScalarBridge.lean",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+    "lean/2xn/no_period_four/TwoRowProperties.lean",
+    "lean/2xn/no_period_four/TwoRowDiagonal.lean",
+    "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean",
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean",
+    "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean",
+    "lean/2xn/scalar_convergence_transfer/TwoRowConvergenceTransfer.lean",
+    "lean/2x3/arc_minimum_convergence/OriginalArcMinimum.lean",
+    "lean/2x3/arc_minimum_convergence/ReciprocalArcMinimum.lean"
+  ],
+  "ordered_module_exit_codes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "module_objects": [
+    {
+      "source": "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/HankelAlgebra.olean",
+      "bytes": 799328
+    },
+    {
+      "source": "lean/2xn/conditional_kappa_sign/GramMoments.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/GramMoments.olean",
+      "bytes": 619672
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ArcModel.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/ArcModel.olean",
+      "bytes": 802512
+    },
+    {
+      "source": "lean/2xn/conditional_kappa_sign/PowerMoments.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/PowerMoments.olean",
+      "bytes": 458472
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ArcDifferentiation.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/ArcDifferentiation.olean",
+      "bytes": 641480
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ArcRowResponse.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/ArcRowResponse.olean",
+      "bytes": 459792
+    },
+    {
+      "source": "lean/2x3/arc_minimum_convergence/HilbertDiagonal.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/HilbertDiagonal.olean",
+      "bytes": 456688
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ArcRealLine.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/ArcRealLine.olean",
+      "bytes": 280808
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ArcHilbertArc.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/ArcHilbertArc.olean",
+      "bytes": 127416
+    },
+    {
+      "source": "lean/2x3/arc_minimum_convergence/ThreeMasses.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/ThreeMasses.olean",
+      "bytes": 661104
+    },
+    {
+      "source": "lean/2x3/arc_minimum_convergence/ThreeSpeed.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/ThreeSpeed.olean",
+      "bytes": 587936
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ArcMeanInverse.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/ArcMeanInverse.olean",
+      "bytes": 324064
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ArcMatch.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/ArcMatch.olean",
+      "bytes": 502688
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ArcEffectiveInput.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/ArcEffectiveInput.olean",
+      "bytes": 353304
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ArcCoordinates.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/ArcCoordinates.olean",
+      "bytes": 347112
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ArcSOSAlgebra.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/ArcSOSAlgebra.olean",
+      "bytes": 586568
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ArcCovarianceTools.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/ArcCovarianceTools.olean",
+      "bytes": 339984
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ArcSOSGap.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/ArcSOSGap.olean",
+      "bytes": 622120
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ArcPhysicalCovariance.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/ArcPhysicalCovariance.olean",
+      "bytes": 516248
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ArcReflection.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/ArcReflection.olean",
+      "bytes": 332552
+    },
+    {
+      "source": "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/ImplicitEnergy.olean",
+      "bytes": 879488
+    },
+    {
+      "source": "lean/general/dynamics/Cycle.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/Cycle.olean",
+      "bytes": 257632
+    },
+    {
+      "source": "lean/2xn/threshold_jump_energy/ForcedOutputEnergy.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/ForcedOutputEnergy.olean",
+      "bytes": 1282304
+    },
+    {
+      "source": "lean/2xn/threshold_jump_energy/PullbackOutputPotential.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/PullbackOutputPotential.olean",
+      "bytes": 513944
+    },
+    {
+      "source": "lean/2x3/arc_minimum_convergence/DampedPullback.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/DampedPullback.olean",
+      "bytes": 618328
+    },
+    {
+      "source": "lean/2x3/arc_minimum_convergence/FactorizedConvergence.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/FactorizedConvergence.olean",
+      "bytes": 43400
+    },
+    {
+      "source": "lean/2x3/arc_minimum_convergence/ArcMinimumDiagonal.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/ArcMinimumDiagonal.olean",
+      "bytes": 250232
+    },
+    {
+      "source": "lean/general/dynamics/Dynamics.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/Dynamics.olean",
+      "bytes": 249920
+    },
+    {
+      "source": "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/ProjectiveReduction.olean",
+      "bytes": 859224
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/RowRatio.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/RowRatio.olean",
+      "bytes": 461688
+    },
+    {
+      "source": "lean/2x3/arc_minimum_convergence/PhysicalScalarChart.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/PhysicalScalarChart.olean",
+      "bytes": 830232
+    },
+    {
+      "source": "lean/2x3/arc_minimum_convergence/PhysicalScalarConvergence.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/PhysicalScalarConvergence.olean",
+      "bytes": 123720
+    },
+    {
+      "source": "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/OneSidedOrder.olean",
+      "bytes": 191344
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/ColumnEquations.olean",
+      "bytes": 474712
+    },
+    {
+      "source": "lean/2x2/implicit_energy/ScalarBridge.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/ScalarBridge.olean",
+      "bytes": 375496
+    },
+    {
+      "source": "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/TwoColumn.olean",
+      "bytes": 886768
+    },
+    {
+      "source": "lean/2xn/no_period_four/TwoRowProperties.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/TwoRowProperties.olean",
+      "bytes": 336224
+    },
+    {
+      "source": "lean/2xn/no_period_four/TwoRowDiagonal.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/TwoRowDiagonal.olean",
+      "bytes": 470784
+    },
+    {
+      "source": "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/PhysicalOneSided.olean",
+      "bytes": 336032
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/TwoRowOriginal.olean",
+      "bytes": 167096
+    },
+    {
+      "source": "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/OriginalOneSided.olean",
+      "bytes": 328848
+    },
+    {
+      "source": "lean/2xn/scalar_convergence_transfer/TwoRowConvergenceTransfer.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/TwoRowConvergenceTransfer.olean",
+      "bytes": 305336
+    },
+    {
+      "source": "lean/2x3/arc_minimum_convergence/OriginalArcMinimum.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/OriginalArcMinimum.olean",
+      "bytes": 122640
+    },
+    {
+      "source": "lean/2x3/arc_minimum_convergence/ReciprocalArcMinimum.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold-isolated/.work/lean/ReciprocalArcMinimum.olean",
+      "bytes": 580512
+    }
+  ],
+  "top_axiom_lists": {
+    "BDRS.GlobalArc.Model.hilbertArc_surjective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.GlobalArc.Model.meanOdds_surjective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.GlobalArc.Model.actual_covariance_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.GlobalArc.Model.reflection_damped": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ArcMinimum.ThreeSupport.actual_speed_transport": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ArcMinimum.damped_geometric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ArcMinimum.ThreeSupport.arcSlope_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ArcMinimum.ThreeSupport.actual_pair_history_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ArcMinimum.ThreeSupport.physical_history_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ArcMinimum.original_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ArcMinimum.reciprocal_rate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ArcMinimum.reciprocal_original_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "all_reported_axiom_lists_checked": 122,
+  "errors": [],
+  "log": "/hdd/math/matrix-bdrs/.work/root-arc-minimum-cold.log",
+  "scope": "Complete all-positive-start convergence of the SAME original positive two-row matrix for the finite aligned three-class family, with arbitrary positive equal-total marginals satisfying the explicit finite balance and arc-minimum alignment equations, repeated ratios within the three nonempty groups allowed. Returns positive scaling factors and both prescribed marginals. Entire actual positive-column chart, onto real arc, actual mean inverse, finite covariance/SOS reflection, actual diagonal contraction, inverse-free geometric energy and deterministic original history are proved. The fully discharged reciprocal client covers all real M>1, eta>0 with ratios(1/M,1,M), c=(1,eta,1)/(2+eta), r=(1/2,1/2), arbitrary column permutation/gauges and original start. Weak theta in[0,1] suffices. General formal rate is kappa_alt; reciprocal rate is1-1/M^2. No assumed scalar convergence, vanishing forcing or local basin. No unrestricted two-row or three-row convergence, separate original matrix-norm rate, solver verdict, literal production-query binding or README claim."
+}

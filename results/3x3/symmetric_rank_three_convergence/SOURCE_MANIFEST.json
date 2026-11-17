@@ -1,0 +1,43 @@
+{
+  "schema": "analytic source manifest v1",
+  "created_utc": "2026-11-16T20:27:20.110626+00:00",
+  "author": "/root/agent4_literature",
+  "scope": "Complete qualitative small-positive-parameter full-rank 3x3 all-start convergence family; no effective epsilon or unrestricted convergence theorem. No numerical calibration or specialized Lean binding is included in this source freeze.",
+  "files": [
+    {
+      "path": "proofs/3x3/symmetric_rank_three_convergence/PROOF.md",
+      "sha256": "2a8e3bff5157696526c6bef467bbeca5330f6d5b2c9dcf9572eb93490b1a85c2",
+      "bytes": 11206
+    },
+    {
+      "path": "results/3x3/symmetric_rank_three_convergence/REPORT.md",
+      "sha256": "9d93b0d19c0857927425990d84e81d1f780578fd0498717f7f53a22edf91023c",
+      "bytes": 2399
+    },
+    {
+      "path": "proofs/3x3/symmetric_rank_two_convergence/PROOF.md",
+      "sha256": "77021cfbfca7ac968d2da5b804888cd74cda896a4b266d3785e665b5f4013027",
+      "bytes": 4781
+    },
+    {
+      "path": "proofs/general/rank_two_arc_reflection/ARC_MINIMUM_CONVERGENCE.md",
+      "sha256": "407aced8950bb2730cc3e091742687e8d32cf342d65cb32e188585f8c0796487",
+      "bytes": 9604
+    },
+    {
+      "path": "proofs/general/rank_two_arc_reflection/PROOF.md",
+      "sha256": "285f44ab8b190cb77e54f81533fd2db59569b7d7ca69d793dbcb0c33841367f1",
+      "bytes": 9675
+    },
+    {
+      "path": "proofs/2x3/arc_minimum_convergence/PROOF.md",
+      "sha256": "4545e70c8fc84603e6cc1a442480b81dce0915e581126144a5470e59f5a01775",
+      "bytes": 10794
+    },
+    {
+      "path": "proofs/2xn/global_arc_reflection/PROOF.md",
+      "sha256": "5cf7f8cfb15a99cd0dea169a8b159098fc4f15ad2598b1994d016f86fa0181ad",
+      "bytes": 10261
+    }
+  ]
+}

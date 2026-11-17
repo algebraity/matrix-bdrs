@@ -1,0 +1,12 @@
+{
+  "reviewed_utc": "2026-11-16T21:01:21.185913+00:00",
+  "reviewer": "root",
+  "status": "PASS full analytic review",
+  "source": "proofs/2xn/unequal_row_directed_work/PROOF.md",
+  "source_sha256": "38fc49e1c6e604833c750d091a74e2cca0c79313d64387083e05114e35708516",
+  "sections_fully_read": 5,
+  "scope": "Full actual shifted response, feasible-domain comparison and every ell*d<=0 strict work step PASS. Opposite-direction cumulative compensation and unequal-row convergence are unproved.",
+  "solver_calls": 0,
+  "numerical_tests": 0,
+  "machine_checked": false
+}

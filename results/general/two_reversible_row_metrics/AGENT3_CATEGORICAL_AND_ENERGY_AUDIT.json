@@ -1,0 +1,38 @@
+{
+  "status": "PASS full five-section categorical derivation and full five-section current-probability energy guard analytic review",
+  "started_utc": "2026-11-16T21:47:33.320698+00:00",
+  "stopped_utc": "2026-11-16T21:47:33.321348+00:00",
+  "arithmetic": "Independent unbounded Fraction finite structural controls and two literal original updates; no log/integral/energy evaluation, solver or search",
+  "source_hashes": {
+    "proofs/general/two_reversible_row_metrics/CATEGORICAL_MOMENTUM.md": "72850688d3390038e8da0186d0c34a7b808aa612046f46202e45a72742fd5e2a",
+    "proofs/general/two_reversible_row_metrics/CURRENT_PROBABILITY_ENERGY_GUARD.md": "046831730fafd5869995bc05bb3288a6f3be2291b8d436af2c349f85c3bf6d03"
+  },
+  "categorical_checks": [
+    "Actual H denominator/current posterior Gram identity",
+    "Reversible column-stochastic A with OWN stationary p",
+    "Exact KL chain-rule lag loss and strict equality guard",
+    "Physical oriented-crossratio lower mass1/Gamma and Gamma1 branch",
+    "One common alpha exactly valid for two rows and invalid in displayed three-row example",
+    "Force and changing-measure charges retained; cumulative payment explicitly UNPROVED"
+  ],
+  "independent_three_row_probabilities": [
+    "13/36",
+    "37/108",
+    "8/27"
+  ],
+  "independent_three_alpha_ratios": [
+    "459/481",
+    "27/52",
+    "123/148"
+  ],
+  "current_energy_checks": [
+    "Exact old Jensen plus reversed-F divergence identity and complete same-model work accounting",
+    "Inherited directed plateau DeltaE_mu>1/2 plus outgoing nonnegative correction and incoming<64epsilon gives DeltaE>49/100",
+    "Independent rational predecessor, sameD1interval and F(y,o)=1",
+    "Both literal original matrix updates preserve columns and produce claimed cumulative row ratios"
+  ],
+  "predecessor": "58459811264345275329447573632308713357407294587/279612680992033984872494765322726078478909009092034763",
+  "outgoing": "176261384499813813281463119/2176066477230038058428007",
+  "literal_original_updates": 2,
+  "scope": "Finite information/energy structure and a rejected one-step energy only. No new global3row/3column convergence, current-energy descent, cumulative budget, physical divergence or formal client."
+}

@@ -1,0 +1,29 @@
+{
+  "recorded_utc": "2026-11-16T23:25:07.311646+00:00",
+  "reviewer": "Agent3",
+  "status": "PASS FULL INDEPENDENT PAPER-ONLY MATHEMATICAL AUDIT",
+  "files_sha256": {
+    "proofs/general/biased_tropical_limit/PROOF.md": "5e0bb7fb61a5ca577e231299bf79d86f2656e1c4662b234b9335f954f51cfc37",
+    "proofs/general/biased_tropical_limit/C1_STRICT_BRANCHES.md": "ee0357f94a3c85a683eb098725007ca894de2e3e793b7425a66315971d626684"
+  },
+  "sections_read": {
+    "PROOF.md": 8,
+    "C1_STRICT_BRANCHES.md": 6
+  },
+  "checks": [
+    "Full main8sections and C1 companion6sections read mathematically, with original finite positive K/r/c and fixed projective gauge retained.",
+    "Exact normalized finite-L formula includes row/column target normalizers; uniform absolute and sharper projective log(m*n)/L errors have correct constants and tie scope.",
+    "Actual cumulative seed and second-order map are literal original dynamics; arbitrary pair realization changes only the explicitly declared original column-gauged input.",
+    "Order/homogeneity imply oscillation nonexpansiveness; both finite and limiting pair output sets are projectively bounded. Fixed finite-horizon transfer is not an infinite-time argument.",
+    "Unbiased closure/idempotence and its nonattracting-cycle limitation are restricted to zero biases; explicit biased full-rank3 control disproves projective idempotence only.",
+    "Actual finite derivative is posterior Gram/diag(nu), hence stochastic and similar PSD; deterministic strict-cell nontrivial selector edges strictly decrease the SAMEdelta, excluding physical selector cycles.",
+    "Uniform strict row/outer gaps imply C0 constant(m+n-2)/L, full derivative rowerror2(m*n-1), anchored derivativeerror4(m*n-1), and finite pair-return derivative p*6^(p-1)*12(m*n-1), all times exp(-Ldelta).",
+    "Actual itinerary persistence is established by global finite-horizon control BEFORE strict-branch estimates are used on perturbed prefixes.",
+    "Nilpotent/zero limiting return plus actual strict itinerary gives a conditional Banach continuation for sufficiently largeL. Nonconstant/least period and any specified finite-L rational certificate are separate obligations.",
+    "Integer stable return must be nilpotent by nonzero characteristic-root product versus nonzero integer constant; two genuine consecutive flat stages suffice for zero return but are not freely inserted."
+  ],
+  "compiler_runs": 0,
+  "solver_runs": 0,
+  "numerical_replays": 0,
+  "scope": "Exact actual biased limit, finite uniform C0/C1 and CONDITIONAL strict nilpotent-return continuation. No admissible tropical orbit exists by this record; no SAT/UNSAT, finite-L cycle, divergence, general convergence, new restricted convergence theorem or production authorization is inferred."
+}

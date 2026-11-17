@@ -1,0 +1,36 @@
+{
+  "actual_finite_certificate_supplied": false,
+  "all_eight_sections_fully_read": true,
+  "checked": [
+    "Independent unnormalized target weights and exact physical total normalization",
+    "Rational positive-profile map versus its distinct actual anchored LOG Jacobian",
+    "All iterate states and ordered derivatives retain column target weights",
+    "Positive rational absorbing rectangle and convex logarithmic image",
+    "Exact closed-cell coverage, positive denominators and literal symmetric Sylvester test",
+    "Finite-power contraction implies ONE-step fixed point and convergence of every residue and entire history",
+    "Global all-pairs plus uniform local stability yields q^k L^N derivative bound on entire absorber",
+    "Rational SPD approximation gives 5/48 bound and strict parameter margin",
+    "Uniform finite-expression interval refinement on compact positive domains is complete",
+    "Fair dovetailed rational enumeration terminates under the deliberate all-pairs convergence premise",
+    "SAME original matrix, arbitrary positive auxiliary start and BOTH prescribed marginals"
+  ],
+  "compiler_invoked": false,
+  "effective_open_cover_interpretation": "Use the interiors of accepted rational parameter boxes; Section6 supplies such an interior box around every globally convergent real base. Degenerate accepted boxes do not contribute an open interior.",
+  "interval_checker_executed": false,
+  "mathematical_gap_found": false,
+  "new_rank3_instance_proved": false,
+  "proof_sha256": "5349e18ca2fb622294ed9c1135debd3c739311e0cbd583b8e9bba1f293ee8849",
+  "recorded_utc": "2026-11-17T00:12:11.312386+00:00",
+  "reviewer": "Agent2",
+  "solver_invoked": false,
+  "source_hash_checks": {
+    "lean/general/projective_reduction/ProjectiveReduction.lean": true,
+    "proofs/general/finite_iterate_convergence_certificate/PROOF.md": true,
+    "proofs/general/local_convergence/PROOF.md": true,
+    "proofs/general/rank_two_arc_reflection/CHORD_GLOBAL_CONVERGENCE.md": true,
+    "proofs/general/rank_two_neighborhood_convergence/PROOF.md": true,
+    "results/general/rank_two_arc_reflection/CHORD_LEAN_SOURCE_MANIFEST.json": true
+  },
+  "status": "PASS",
+  "universal_rank3_convergence_claimed": false
+}

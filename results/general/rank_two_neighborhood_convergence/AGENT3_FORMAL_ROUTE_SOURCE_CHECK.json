@@ -1,0 +1,45 @@
+{
+  "recorded_utc": "2026-11-17T00:12:51.726134+00:00",
+  "status": "PASS COMPLETE BEFORE-CODE ROUTE AND THREE INDEPENDENT REVIEW RECEIPTS",
+  "source": "proofs/general/rank_two_neighborhood_convergence/FORMAL_ROUTE.md",
+  "sha256": "b091da952e8ca282daf7f18778585a67b56fcffe6c59320889aa6cc0cdb6a6bb",
+  "sections": 9,
+  "lines": 504,
+  "analytic_sources": {
+    "proofs/general/rank_two_neighborhood_convergence/PROOF.md": "c851c8119524d4dd66123787112d303a3eccd65d92eb7cec3e772feba9972f30",
+    "proofs/general/finite_iterate_convergence_certificate/PROOF.md": "5349e18ca2fb622294ed9c1135debd3c739311e0cbd583b8e9bba1f293ee8849"
+  },
+  "local_links": [
+    {
+      "label": "analytic neighborhood theorem",
+      "target": "PROOF.md",
+      "exists": true
+    },
+    {
+      "label": "finite-iterate certificate proof",
+      "target": "../finite_iterate_convergence_certificate/PROOF.md",
+      "exists": true
+    }
+  ],
+  "lean_implementation_started": false,
+  "compiler_runs": 0,
+  "solver_runs": 0,
+  "certificate_constructed": false,
+  "reconciled_utc": "2026-11-17T00:16:29.758656+00:00",
+  "independent_reviews": {
+    "ROOT_FORMAL_ROUTE_AUDIT.json": {
+      "sha256": "3974f1f97338a897ef061e95bf24b5c4502f77e659e961985ba5df10deb15a07",
+      "status": "PASS ROOT FULL ROUTE REVIEW"
+    },
+    "AGENT2_FORMAL_ROUTE_AUDIT.json": {
+      "sha256": "e962bbf40dbfadcd083500833f232ae18de8aa757d53324d31f5b39a528f2acb",
+      "status": "PASS"
+    },
+    "AGENT4_FORMAL_ROUTE_AUDIT.json": {
+      "sha256": "1930443d403112caf6a1fe6d1fb78f86fc7200c48fdd72e98a997bea39d040ac",
+      "status": "PASS"
+    }
+  },
+  "root_pending_A2_note": "Historical as of root review 00:15:57. A2 authoritative matching full-route PASS was persisted at 00:16:05 and is now read/reconciled.",
+  "dyadic_arithmetic_companion_gate": "SEPARATE PENDING FULL WRITTEN SOURCE/REVIEWS"
+}

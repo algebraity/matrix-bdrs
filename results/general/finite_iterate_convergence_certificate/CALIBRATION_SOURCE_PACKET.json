@@ -1,0 +1,47 @@
+{
+  "recorded_utc": "2026-11-17T00:20:05.298372+00:00",
+  "status": "COMPLETE BEFORE-CODE TARGET; FULL REVIEWS PENDING",
+  "path": "proofs/general/finite_iterate_convergence_certificate/CALIBRATION_ROUTE.md",
+  "sha256": "6a89a0750d9908366858e6caf84336446394fa17c117885323ab1f31f817b4e2",
+  "sections": 5,
+  "lines": 146,
+  "base_kernel": [
+    [
+      "1",
+      "11/2",
+      "10"
+    ],
+    [
+      "11/2",
+      "11/2",
+      "11/2"
+    ],
+    [
+      "10",
+      "11/2",
+      "1"
+    ]
+  ],
+  "parameter_box": "Independent diagonal increments 0<=d0,d1,d2<=delta with 0<delta<=1/2; all off-diagonal entries fixed",
+  "targets": "r=c=(1/3,1/3,1/3)",
+  "anchor": 2,
+  "current_profile_bounds": [
+    [
+      "1/10",
+      "10"
+    ],
+    [
+      "2/11",
+      "20/11"
+    ],
+    [
+      "1",
+      "1"
+    ]
+  ],
+  "same_previous_bounds": true,
+  "actual_certificate_supplied": false,
+  "diagonal_tube_size_supplied": false,
+  "dyadic_infinity_client": "Full companion before-code proof pending",
+  "README_changed": false
+}

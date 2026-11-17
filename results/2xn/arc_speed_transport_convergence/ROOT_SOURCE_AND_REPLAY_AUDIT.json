@@ -1,0 +1,12 @@
+{
+  "reviewed_utc": "2026-11-16T20:25:03.362923+00:00",
+  "reviewer": "root",
+  "status": "PASS",
+  "scope": "Complete checker source PASS and independent exact replay20:23:05.317998\u2013.463919. All four frozen files match. All32models/282whole-chart bounds/18genuinelyoffanchor controls pass; theorem is the complete analytic sufficient-class argument, not a finite sample conclusion.",
+  "kind": "Full text/source review plus exact replay; specialized Lean remains separate",
+  "files": {
+    "code/2xn/arc_speed_transport_convergence/check.py": "274b5718c2c65f703ff721d3ac8eef492b6a573fe6c0a1f028413f3429d8860e",
+    "results/2xn/arc_speed_transport_convergence/ROOT_EXACT_REPLAY.json": "62f938ac663453b4b1d3074dcc1d617c2ede598c58ee3253cee168642360a774",
+    "results/2xn/arc_speed_transport_convergence/SOURCE_MANIFEST.json": "f545eb568f4fb85d16c8cd985b156de596e14347dce11eeca622dd5638f9729f"
+  }
+}

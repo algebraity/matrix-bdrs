@@ -1,0 +1,12 @@
+{
+  "reviewed_utc": "2026-11-16T21:01:21.185913+00:00",
+  "reviewer": "root",
+  "status": "PASS full analytic review",
+  "source": "proofs/general/two_reversible_row_metrics/ENTROPIC_CONDITIONAL_INFORMATION.md",
+  "source_sha256": "1314d90ebdd65eeb6ec97558fb6c6f4ebd75051120b0e58a0e2019671de15cf0",
+  "sections_fully_read": 3,
+  "scope": "Full SAME-kernel conditional-information identity and literal old-aux/cumulative time binding PASS. Four-term conditional-KL transport budget remains unproved.",
+  "solver_calls": 0,
+  "numerical_tests": 0,
+  "machine_checked": false
+}

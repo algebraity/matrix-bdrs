@@ -1,0 +1,60 @@
+{
+  "status": "PASS SOURCE ONLY",
+  "utc": "2026-11-17T00:44:38.980803+00:00",
+  "reviewer": "Agent4",
+  "new_bodies_fully_read": 4,
+  "new_lines": 645,
+  "lines": {
+    "interval_graph.py": 111,
+    "certificate.py": 220,
+    "run_candidate.py": 194,
+    "check_interval_graph.py": 120
+  },
+  "source_hashes": {
+    "code/general/finite_iterate_convergence_certificate/interval_graph.py": "712b95bc6eea8bc38e420d37e435ae47e2a44c8426a6ba8cdf7be8ff8ed53582",
+    "code/general/finite_iterate_convergence_certificate/certificate.py": "5ad481129037f571810c09ac051c09065f4ba9a606659c73bdaae828e69d1432",
+    "code/general/finite_iterate_convergence_certificate/run_candidate.py": "25ff242852673656d2c7b7d2de2c1417198d53e73c6328cd272c7f05096f1ff7",
+    "code/general/finite_iterate_convergence_certificate/check_interval_graph.py": "e2b718e78f9a6eb0bdd40d67da04a150407a42d93397ab6de9d7a9b8e8da38e6",
+    "code/general/finite_iterate_convergence_certificate/dyadic.py": "f74517fb7eafb3f5f80c157c98d82ff958404512811a4dadcc37887a6d89e1e2",
+    "results/general/finite_iterate_convergence_certificate/MATH_SOURCE_MANIFEST.json": "270cb082072d4b66cb90cc75d2bb32187080cc3e0c738b7e7f87deda3226fd01",
+    "proofs/general/finite_iterate_convergence_certificate/PROOF.md": "5349e18ca2fb622294ed9c1135debd3c739311e0cbd583b8e9bba1f293ee8849",
+    "proofs/general/finite_iterate_convergence_certificate/DYADIC_INFINITY_ROUTE.md": "27357a72c1e5fc797b95629888cb7fb452f55fe1bee0cbe38432672e3e55ab71",
+    "proofs/general/finite_iterate_convergence_certificate/ADAPTIVE_COVER_ROUTE.md": "8e56ff2b0300f23bb98159df22261f20a9ca84e75d823facf141440bb4fd270d",
+    "proofs/general/finite_iterate_convergence_certificate/CALIBRATION_ROUTE.md": "6a89a0750d9908366858e6caf84336446394fa17c117885323ab1f31f817b4e2"
+  },
+  "checks": {
+    "interval_graph.py": [
+      "all physical positive denominators retain guards; exact anchor one",
+      "pi/alpha/P caps only on proved probability expressions",
+      "anchored LOG block is P[j,h]-P[anchor,h]",
+      "CURRENT-first factored product uses BOTH OLD blocks and left multiplication",
+      "literal raw-target ratio update and independently proven D cap; all M factors and only M-1 state updates"
+    ],
+    "certificate.py": [
+      "strict exact schema/integer/positive rational type/dimension validation and exact global output-bound inequalities",
+      "root includes ALL independent positive parameters and both free profile copies",
+      "exact relative-width first-tie midpoint splitting; both closed children, left-first",
+      "PASS only after stack empty/full binary accounting/every leaf norm acceptance",
+      "guard/depth/node/time failures cannot skip a leaf or produce PASS; diagnostic digest not a cover proof"
+    ],
+    "run_candidate.py": [
+      "literal fixed target box/independent diagonal parameters and exact c/r normalized physical interpretation",
+      "hard math manifest/allfile pins verified before and after; required implementation files enforced",
+      "exact spec hash/duplicate JSON and float/NaN rejection",
+      "artifacts restricted to .work, exclusive runtime ownership, terminal result reuse forbidden",
+      "postrun source/spec failure prevents result promotion; live/progress/inconclusive vs PASS scope explicit"
+    ],
+    "check_interval_graph.py": [
+      "expected derivative differentiates raw K^T(r/Kz) denominators directly",
+      "dense exact Fraction ordered products avoid production posterior/factored formulas",
+      "actual normalized raw state prefix and all inputs inside independently proved D",
+      "rank2/rank3, unequal raw total and two-column controls; 1/2/3 iterates and64/128bit bounds",
+      "fine-precision width check is a control assertion; no complete cover or convergence instance claimed"
+    ]
+  },
+  "scope": "Source/math gate only, prior to execution. No module import/control run/interval cell/cover/trajectory/solver/compiler executed by Agent4. Production physical Lean and independent exact replay remain separate.",
+  "operational_notes": [
+    "The internal Recipe/interval API requires validated Recipe.from_payload input; the CLI supplies it.",
+    "Operational time checks are between nodes, as explicitly reported; a hard external stop or unexpected exception cannot yield a completed PASS."
+  ]
+}

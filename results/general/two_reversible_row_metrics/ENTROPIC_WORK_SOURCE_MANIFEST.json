@@ -1,0 +1,43 @@
+{
+  "schema": "analytic work-target source manifest v1",
+  "created_utc": "2026-11-16T21:03:38.735022+00:00",
+  "author": "/root/agent4_literature",
+  "scope": "Exact general full-rank three-column mirror/conditional-information work identities and the explicit UNPROVED cumulative curvature budget; no global convergence claim, numeric test or specialized formal binding.",
+  "files": [
+    {
+      "path": "proofs/general/two_reversible_row_metrics/ENTROPIC_COLUMN_WORK.md",
+      "sha256": "10b98fb6cb7d93c2d7bf299c8a20f43088e71beae9953cb961fcebef33074645",
+      "bytes": 10085
+    },
+    {
+      "path": "proofs/general/two_reversible_row_metrics/ENTROPIC_CONDITIONAL_INFORMATION.md",
+      "sha256": "1314d90ebdd65eeb6ec97558fb6c6f4ebd75051120b0e58a0e2019671de15cf0",
+      "bytes": 3854
+    },
+    {
+      "path": "proofs/general/two_reversible_row_metrics/ENTROPIC_CURL_GUARD.md",
+      "sha256": "72e6713c8dc947c39ac646aa3ca0ea49a54cad814c16d9fd2ff31eadd4deb383",
+      "bytes": 3538
+    },
+    {
+      "path": "proofs/general/two_reversible_row_metrics/PROJECTIVE_BREGMAN_WORK.md",
+      "sha256": "bf6a8844b2dabd9446a8eb2e6046975ba1513dc8a0ad834f8a4732e1b8dcdc8f",
+      "bytes": 10473
+    },
+    {
+      "path": "proofs/general/two_reversible_row_metrics/ROW_BREGMAN_ENERGY_TARGET.md",
+      "sha256": "75f06c0345da4fabefe882ac130c222f0db188bb37281bc2450430f07fe10670",
+      "bytes": 9357
+    },
+    {
+      "path": "proofs/general/two_reversible_row_metrics/PROOF.md",
+      "sha256": "d2036558b3787c616e795e58a611c4a157cb961ca2e1e90be3ae25846063f151",
+      "bytes": 8845
+    },
+    {
+      "path": "results/general/two_reversible_row_metrics/ENTROPIC_WORK_REPORT.md",
+      "sha256": "94cb75b6a060ad39ed41f5c9bd2088686a09a725b15dc1c7ac6e21535c7b3473",
+      "bytes": 3162
+    }
+  ]
+}

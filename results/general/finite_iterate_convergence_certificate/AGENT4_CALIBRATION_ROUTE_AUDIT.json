@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-17T00:21:19.945408+00:00",
+  "reviewer": "Agent4",
+  "path": "proofs/general/finite_iterate_convergence_certificate/CALIBRATION_ROUTE.md",
+  "sha256": "6a89a0750d9908366858e6caf84336446394fa17c117885323ab1f31f817b4e2",
+  "sections_read": 5,
+  "lines_read": 146,
+  "checks": [
+    "literal independent three-diagonal positive box and exact rank-two base",
+    "actual uniform targets and exact fixed four-dimensional positive-profile absorber",
+    "current-first anchored LOG infinity norm and optional exact positive Q tensor",
+    "equal-diagonal exact eigenvectors/rank3/limit and maximal contrast100/(1+e)^2",
+    "state-only cover existence requires shrinking whole parameter box as well as state mesh/precision"
+  ],
+  "execution": "Source/hash and hand algebra review only; no interval implementation, compiler, solver, trajectory or actual certificate run",
+  "scope": "Before-code conditional certificate route; no positive delta or new full-rank convergence instance supplied"
+}

@@ -1,0 +1,10 @@
+{
+  "created_utc": "2026-11-16T20:08:02.931347+00:00",
+  "files": {
+    "proofs/2x3/effective_reflection_anchor/PROOF.md": "8cebc08dfcc81ac3456f35ade3a96865e35bc17013d0d41285a2b539f9a1bbcc",
+    "code/2x3/effective_reflection_anchor/check.py": "5ee7e35d6167c8fed83ff41db288394e84c7092be035710a099dfc62311172ba",
+    "results/2x3/effective_reflection_anchor/EXACT_CHECK.json": "a96ed969e1eac10225b0e8394c3ef84dffcd691be18672da8791891ca0135c55",
+    "results/2x3/effective_reflection_anchor/REPORT.md": "126f599b95aa22962462dc8b51ac9d91a4415657f5e4a145f7b69b236782abb1"
+  },
+  "scope": "Exact three-class fixed-anchor formula; no global convergence asserted by this packet."
+}

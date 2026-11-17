@@ -1,0 +1,28 @@
+{
+  "status": "PASS ALL BEFORE-CODE FULL ROUTE GATES",
+  "recorded_utc": "2026-11-17T00:16:38.986816+00:00",
+  "route_sha256": "b091da952e8ca282daf7f18778585a67b56fcffe6c59320889aa6cc0cdb6a6bb",
+  "sections": 9,
+  "lines": 504,
+  "full_reviews": {
+    "root": {
+      "receipt": "ROOT_FORMAL_ROUTE_AUDIT.json",
+      "receipt_sha256": "3974f1f97338a897ef061e95bf24b5c4502f77e659e961985ba5df10deb15a07",
+      "recorded_utc": "2026-11-17T00:15:57.995415+00:00"
+    },
+    "Agent2": {
+      "receipt": "AGENT2_FORMAL_ROUTE_AUDIT.json",
+      "receipt_sha256": "e962bbf40dbfadcd083500833f232ae18de8aa757d53324d31f5b39a528f2acb",
+      "recorded_utc": "2026-11-17T00:16:05.083081+00:00"
+    },
+    "Agent4": {
+      "receipt": "AGENT4_FORMAL_ROUTE_AUDIT.json",
+      "receipt_sha256": "1930443d403112caf6a1fe6d1fb78f86fc7200c48fdd72e98a997bea39d040ac",
+      "recorded_utc": "2026-11-17T00:13:54.081588+00:00"
+    }
+  },
+  "all_prior_source_hash_checks": 196,
+  "new_physical_Lean_complete": false,
+  "authorized_next": "Implement actual all-pairs/physical C1/local modal/compact-neighborhood/original clients per route. Dyadic infinity-norm checker variant remains a separate before-code companion.",
+  "README_changed": false
+}

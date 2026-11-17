@@ -1,0 +1,11 @@
+# Agent4 full compatible direct-energy obstruction audit
+
+**PASS** for all six sections of `COMPATIBLE_ENERGY_OBSTRUCTION.md` and the complete source of `check_compatible_energy.py`. This is an independent analytic and source review. I did not execute the checker, a numerical integral, a search, a solver or a compiler. The existing exact receipt is authored by Agent2.
+
+I recomputed the two raw scalar quotients. The chosen rho gives `F(1/E,1)=1` exactly, and the stated numerator and denominator give `F(1,1/E)=z`. Every finite comparison in Sections 2–4 is valid: the denominator bound uses `289/128+16/128=305/128`, the literal upper margin is 62971, and the two bounds on `(L+E)/(L+1)^2` imply `2^20<z<2^22` and `0<log(rho/B)<16log2`. The force odds minus `B*X` has the two strictly positive coefficients stated in the proof. Integration on the entire segment from 1 to z gives the strict energy lower bound `16(log2)^2>64/9>7` without transcendental approximation.
+
+The predecessor is genuine. Both older 1 and previous `1/E` lie strictly in the same absorbing interval; hence the chosen current pair belongs to `D1=G(I^2)`. For the literal initialization, the row factor `diag(y,1)` makes the initial column sums exactly c. The first cumulative row vector relative to Kbar is `r/[Kbar(q(y)^2/q(1))]`; its ratio is 1 and its column output is proportional to q(1). The next cumulative row ratio is z. Passing to the original matrix's own canonical ratios translates every raw log state and the potential's fixed point by the same constant, so this energy difference is unchanged.
+
+The checker independently implements the raw positive quotient and two literal matrix updates with cumulative row/column factors. Its exact rational comparisons, recovered predecessor, universal force coefficients and analytic lower margin support the preceding proof. It does not pretend to evaluate an integral.
+
+The result rejects the one-step direct E_G descent target on D1, using a two-column model already known to converge. It establishes no divergent orbit and affects neither the balanced-row global theorem nor the conditional compactness argument. It calls for a cumulative or excursion work argument, not a sequence of deeper-image tests. Full source fingerprints and receipt provenance are pinned separately.

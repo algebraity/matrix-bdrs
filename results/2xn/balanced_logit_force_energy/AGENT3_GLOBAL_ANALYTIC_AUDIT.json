@@ -1,0 +1,34 @@
+{
+  "status": "PASS full eight-section analytic and complete checker-source review",
+  "recorded_utc": "2026-11-16T21:11:50.089990+00:00",
+  "source_manifest": "results/2xn/balanced_logit_force_energy/SOURCE_MANIFEST.json",
+  "source_manifest_sha256": "d75c68960591e30f02503067b37d48bf1a7d0bc7ac51431dcadaedaf92783f9a",
+  "frozen_source_hash_checks": {
+    "proofs/2xn/balanced_logit_force_energy/GLOBAL_CONVERGENCE.md": true,
+    "proofs/2xn/balanced_logit_energy/PROOF.md": true,
+    "proofs/2xn/balanced_logit_force_energy/CALCULUS_REDUCTION.md": true,
+    "proofs/2xn/balanced_logit_force_energy/SMALL_DISPLACEMENT.md": true,
+    "code/2xn/balanced_logit_force_energy/check.py": true,
+    "results/2xn/balanced_logit_force_energy/EXACT_CHECK.json": true
+  },
+  "proof_sha256": "83a99e2599fc10fab255c6f66e43d5397673ace57d888808f06aecbbb94fa209",
+  "reviewed_dependencies": [
+    "proofs/2xn/balanced_logit_energy/PROOF.md",
+    "proofs/2xn/balanced_logit_force_energy/CALCULUS_REDUCTION.md",
+    "proofs/2xn/balanced_logit_force_energy/SMALL_DISPLACEMENT.md"
+  ],
+  "semantic_checks": [
+    "Actual balanced scalar map and logistic mixture retain the same finite positive column weights and current slope.",
+    "Strict finite weighted Cauchy gaps give the strict same-measure curvature envelope; constant ratios handled separately.",
+    "The feasible-G interval and exterior derivative signs reduce the minimization to0<G<H<Y without a boundary-attainment assumption.",
+    "The exact G0=log(1-alpha+alpha exp H) is feasible; its y,z,A,tau formulas and every positive denominator/sign are consistent.",
+    "The logarithm comparison yields f_G(G0,H)<0, strict ordered convexity yields a unique stationary global minimum between G0 and H.",
+    "Implicit smoothness is local at a strictly positive f_GG and patches by uniqueness; envelope derivative Mprime/2>Gstar>ell follows from the strict Bernoulli variance identity.",
+    "The explicit lower square bound and comparison f(H,H)=H^2 prove M(H)->0 as Hdown0; no unproved infimum continuity is used.",
+    "Actual E_G strict descent includes d0/vnonzero and the fixed pair case, and compactness proves convergence of the whole scalar history, including aperiodic histories.",
+    "Positive normalization, finite original prefix, scale-invariant original matrix formula and balanced equilibrium restore the SAME original K/start and both marginals."
+  ],
+  "scope": "Every strictly positive finite2xn matrix and every positive original auxiliary start, arbitrary positive column targets, equal positive target row masses and arbitrary contrast. Unequal rows and three-row/column convergence remain separate. This receipt is a full analytic/source gate, not a completed specialized Lean theorem or solver verdict.",
+  "implementation_status": "Aligned family44-module formal closure is separately frozen/rebuilding; complete balanced-all-n specialized Lean binding is the next target.",
+  "exact_replay": "AGENT3_EXACT_REPLAY.json"
+}

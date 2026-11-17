@@ -1,0 +1,17 @@
+{
+  "reviewed_utc": "2026-11-16T20:20:15.865429+00:00",
+  "reviewer": "root",
+  "status": "PASS",
+  "kind": "Full analytic text review, not machine verification",
+  "scope": "Full analytic PASS: positive actual extreme-row factorization, gauge seeds, mixed-row response, entire-chart diagonal bound, aligned arc energy and direct general-shape original completion. No all-rank-two or rank-three convergence claim.",
+  "files": {
+    "proofs/general/rank_two_arc_reflection/PROOF.md": {
+      "sha256": "285f44ab8b190cb77e54f81533fd2db59569b7d7ca69d793dbcb0c33841367f1",
+      "sections_fully_read": 6
+    },
+    "proofs/general/rank_two_arc_reflection/ARC_MINIMUM_CONVERGENCE.md": {
+      "sha256": "407aced8950bb2730cc3e091742687e8d32cf342d65cb32e188585f8c0796487",
+      "sections_fully_read": 6
+    }
+  }
+}

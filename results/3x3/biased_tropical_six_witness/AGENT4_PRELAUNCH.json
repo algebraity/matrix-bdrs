@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "reviewer": "Agent4",
+  "started_utc": "2026-11-16T23:36:46.808712+00:00",
+  "stopped_utc": "2026-11-16T23:36:46.890753+00:00",
+  "scope": "Full builder read plus independent stdlib-only emitted AST/physical formula audit; no solver invocation",
+  "source_hashes": {
+    "/hdd/math/matrix-bdrs/code/3x3/biased_tropical_six_witness/query.py": "4a6bcbd49d76ab97adfff3e4581340b4729f723436cff016dc8aebfa9b17ec38",
+    "/hdd/math/matrix-bdrs/.work/biased-tropical-six-query-20261116/initial.smt2": "c271b86f4cd7b63ad7c4f737d14b7e6c0d2738f1cc025bf31da9e9ed6045823a",
+    "/hdd/math/matrix-bdrs/results/3x3/biased_tropical_six_witness/SOURCE_MANIFEST.json": "38e7bbe16b34a27af5c8a3006659cc7d422e69dd19f5257a740aeb3f41ee2e09"
+  },
+  "math_file_pins_matched": 5,
+  "real_declarations": 58,
+  "boolean_declarations": 108,
+  "assertions": 186,
+  "assertion_groups": {
+    "normalization": 8,
+    "branch_group": 36,
+    "branch_implication": 108,
+    "recurrence": 12,
+    "separation": 15,
+    "rank": 5,
+    "flat": 2
+  },
+  "all_186_grouped_boolean_linear_formulas_match": true,
+  "linear_arithmetic_only": true,
+  "all_normalized_linear_coefficients_exact": true,
+  "canonical_formula_sha256": "56cbefbbb2cbf019fb3e6eb3b9201556a3884f3d4fb0fa39d15c365db240608d",
+  "allowed_SMTLIB_command_counts": {
+    "set-logic": 1,
+    "set-option": 1,
+    "set-info": 1,
+    "declare-fun": 166,
+    "assert": 186,
+    "check-sat": 1
+  },
+  "solver_constructions_by_auditor": 0,
+  "solver_checks_by_auditor": 0,
+  "z3_or_production_builder_imports_by_auditor": 0,
+  "SMTLIB_check_sat_is_parsed_text_only": true,
+  "auditor_path": "/hdd/math/matrix-bdrs/.work/agent4-biased-tropical-ast-audit.py",
+  "auditor_sha256": "134159683565f0ecb297e293e0dc1bb4967706b85c292ff38e10e15d9502e833",
+  "actual_witness_supplied": false,
+  "finite_L_or_original_counterexample_claim": false
+}

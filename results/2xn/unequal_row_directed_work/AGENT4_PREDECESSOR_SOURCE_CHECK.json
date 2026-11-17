@@ -1,0 +1,20 @@
+{
+  "status": "PASS full five-section independent analytic proof plus final normalization delta",
+  "agent": "/root/agent4_literature",
+  "recorded_utc": "2026-11-16T21:14:38.716079+00:00",
+  "proof": "proofs/2xn/unequal_row_directed_work/PREDECESSOR_ENERGY_TARGET.md",
+  "proof_sha256": "130cfe9fd905a2efeb23292d37f59c3c0491e28b2b5d53f7c3bd5562d7df47a8",
+  "initial_preserved_proof_sha256": "05b6b23e62ab881fb3be14834bac6331076a21f624baa803c527cd4a218ef354",
+  "checks": [
+    "Positive predecessor inverse and both equivalent strips with positive factors",
+    "Exact closed compact forward-invariant D1 and all finite-prefix indices",
+    "Direct logit-force drift differs from OUTPUT energy",
+    "Correct lag derivative and oriented curvature remainder for either velocity sign",
+    "Exact reversal/rest dissipation and original common-mass completion",
+    "Only compatible same-sign ell*d>0 case remains an UNPROVED pointwise target"
+  ],
+  "final_delta": "Only explicit restoration of ORIGINAL unnormalized r,c at the final equilibrium equation; all drift and dynamical arguments unchanged.",
+  "numerical_tests": 0,
+  "solver_calls": 0,
+  "compiler_calls": 0
+}

@@ -1,0 +1,14 @@
+{
+  "recorded_utc": "2026-11-16T21:39:57.749688+00:00",
+  "scope": "Eight-file analytic/inherited-certificate and exact finite-binding core for U+K_p one-step D1 energy obstruction. No new directed energy calculation, divergence, formal source closure or convergence claim.",
+  "files": {
+    "proofs/general/two_reversible_row_metrics/CURRENT_PROBABILITY_ENERGY_GUARD.md": "046831730fafd5869995bc05bb3288a6f3be2291b8d436af2c349f85c3bf6d03",
+    "code/general/two_reversible_row_metrics/check_current_probability_guard.py": "1e8e0a28a30b71ad9fbbda73d252e3034044f9d59bdb5fb09cc6f922b3156072",
+    "results/general/two_reversible_row_metrics/CURRENT_PROBABILITY_EXACT_BINDING.json": "d885d46a54c7f930730e3ec001e6ca4da1efa9f168f8a9f9767bccdfa9e4a937",
+    "results/general/two_reversible_row_metrics/CURRENT_PROBABILITY_ENERGY_REPORT.md": "e90dc84184364cd10cebdca1e6581f4d43eb72e5c81f228737d2f3cb1977ecce",
+    "proofs/general/two_reversible_row_metrics/CATEGORICAL_MOMENTUM.md": "72850688d3390038e8da0186d0c34a7b808aa612046f46202e45a72742fd5e2a",
+    "proofs/2xn/plateau_energy_obstructions/PROOF.md": "f2262cacde8898c2838786f1b62b7d5f651ff436cc570b3364eed862bc83f5af",
+    "code/2xn/plateau_energy_obstructions/check.py": "7d8f9870a4518fd25fa5c9f9eff6cddbda9459a19d238ac780ab7df01f41fda4",
+    "results/2xn/plateau_energy_obstructions/certificate.json": "a2713d75001eb725cf858d556ea662e0128149102e6892dca544c52a647c6754"
+  }
+}

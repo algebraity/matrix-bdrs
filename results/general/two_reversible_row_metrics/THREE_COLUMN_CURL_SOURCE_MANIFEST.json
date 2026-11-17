@@ -1,0 +1,14 @@
+{
+  "recorded_utc": "2026-11-16T22:42:38.269574+00:00",
+  "author": "Agent4",
+  "scope": "Analytic actual m-by-3 determinant/curl reduction and unproved cumulative endpoint/area target; no algorithmic counterexample or new convergence theorem.",
+  "files": {
+    "proofs/general/two_reversible_row_metrics/THREE_COLUMN_CURL_REDUCTION.md": "cf3cee6fcf793c9280a5fff0cff38d1833f9a13b6380053501acaf5ad25e286b",
+    "proofs/general/two_reversible_row_metrics/ENTROPIC_COLUMN_WORK.md": "10b98fb6cb7d93c2d7bf299c8a20f43088e71beae9953cb961fcebef33074645",
+    "proofs/general/two_reversible_row_metrics/ENTROPIC_CURL_GUARD.md": "72e6713c8dc947c39ac646aa3ca0ea49a54cad814c16d9fd2ff31eadd4deb383",
+    "results/general/two_reversible_row_metrics/THREE_COLUMN_CURL_REPORT.md": "5a6fbefa8eb54ff9b62035b890ec79e98bd2c78dd0ccf44d3749753bb25445d6"
+  },
+  "new_code_files": 0,
+  "new_executions": 0,
+  "new_compiler_runs": 0
+}

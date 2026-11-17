@@ -1,0 +1,18 @@
+{
+  "status": "PASS full analytic and checker-source review; checker not executed by Agent4",
+  "reviewer": "Agent4",
+  "reviewed_utc": "2026-11-16T21:19:02.407020+00:00",
+  "source_hashes": {
+    "proofs/2xn/unequal_row_directed_work/COMPATIBLE_ENERGY_OBSTRUCTION.md": "5dfcc6b6376ae4c2a1ced5709e2284c0e541fb3cc4d021e8ede2042e6b10c959",
+    "code/2xn/unequal_row_directed_work/check_compatible_energy.py": "a7fbba08d70447af6afde9f26fe44e0c60b95c02504d55a1b89e28a1c9719e55",
+    "proofs/2xn/unequal_row_directed_work/RADAU_PREDECESSOR_REDUCTION.md": "9f69403a90feea5000f0e6ba2dd80fb901a15c5d89e6d5bc053e30e6dfadca5e",
+    "proofs/2xn/unequal_row_directed_work/PREDECESSOR_ENERGY_TARGET.md": "130cfe9fd905a2efeb23292d37f59c3c0491e28b2b5d53f7c3bd5562d7df47a8",
+    "proofs/2xn/unequal_row_directed_work/PROOF.md": "38fc49e1c6e604833c750d091a74e2cca0c79313d64387083e05114e35708516",
+    "results/2xn/unequal_row_directed_work/COMPATIBLE_EXACT_CHECK.json": "dc29c0c356b39c2e2ea867e7a2ec4dd67ac7d476251270c6660ca26648c04efd"
+  },
+  "author_receipt": "Agent2, 2026-11-16T21:16:30.863157+00:00 to 2026-11-16T21:16:30.864367+00:00",
+  "own_checker_runs": 0,
+  "solver_calls": 0,
+  "compiler_calls": 0,
+  "scope": "Direct E_G increase >7 on genuine D1 after a literal positive original update, followed by the stated second update. No divergence or balanced-theorem counterexample. Radau algebra remains valid; its final sign assertion was not proved."
+}

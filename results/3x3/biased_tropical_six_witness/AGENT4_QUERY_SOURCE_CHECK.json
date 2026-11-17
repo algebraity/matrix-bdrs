@@ -1,0 +1,77 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-16T23:40:41.282517+00:00",
+  "manifest_path": "results/3x3/biased_tropical_six_witness/QUERY_SOURCE_MANIFEST.json",
+  "manifest_sha256": "d87d75e505bde1aeab31bfb96edebdc2b63e37798cd872a3d14096278028375c",
+  "file_count": 13,
+  "files": [
+    {
+      "path": ".work/biased-tropical-six-query-20261116/emit.json",
+      "sha256": "ac185b33f0cd95dd785e1a2b2fdb02889577bbadc9b15b2d126c7a5749ed34d2",
+      "pass": true
+    },
+    {
+      "path": ".work/biased-tropical-six-query-20261116/initial.smt2",
+      "sha256": "c271b86f4cd7b63ad7c4f737d14b7e6c0d2738f1cc025bf31da9e9ed6045823a",
+      "pass": true
+    },
+    {
+      "path": "code/3x3/biased_tropical_six_witness/check_witness.py",
+      "sha256": "df4d1395234f962cefe38fc4777dad884d29284e89bc7c51e718d53c287e35dc",
+      "pass": true
+    },
+    {
+      "path": "code/3x3/biased_tropical_six_witness/query.py",
+      "sha256": "4a6bcbd49d76ab97adfff3e4581340b4729f723436cff016dc8aebfa9b17ec38",
+      "pass": true
+    },
+    {
+      "path": "proofs/3x3/biased_tropical_six_witness/PROOF.md",
+      "sha256": "f37c3987bcc769b01c472d1b94a774d4072230d1c7b022e08fe61cb147395b28",
+      "pass": true
+    },
+    {
+      "path": "proofs/general/biased_tropical_limit/C1_STRICT_BRANCHES.md",
+      "sha256": "ee0357f94a3c85a683eb098725007ca894de2e3e793b7425a66315971d626684",
+      "pass": true
+    },
+    {
+      "path": "proofs/general/biased_tropical_limit/EFFECTIVE_THRESHOLD.md",
+      "sha256": "692e048af54ee6d7cdc9577894c195e3827ede8520852d73e1e22ee6fd382b18",
+      "pass": true
+    },
+    {
+      "path": "proofs/general/biased_tropical_limit/PROOF.md",
+      "sha256": "5e0bb7fb61a5ca577e231299bf79d86f2656e1c4662b234b9335f954f51cfc37",
+      "pass": true
+    },
+    {
+      "path": "results/3x3/biased_tropical_six_witness/AGENT4_CHECKER_SOURCE_AUDIT.json",
+      "sha256": "f6ad0aabc285afc4213fab71db42326c9f66adeff3a127a740c5f3c2b3098223",
+      "pass": true
+    },
+    {
+      "path": "results/3x3/biased_tropical_six_witness/AGENT4_PRELAUNCH.json",
+      "sha256": "0762585009e3c20767709d063966200e78624176d39b80ad252e16f9826297c1",
+      "pass": true
+    },
+    {
+      "path": "results/3x3/biased_tropical_six_witness/REPORT.md",
+      "sha256": "13716e8f3ff1b55158dc1782fe0150acf2c42cecfbc7da22cb3f60680167d697",
+      "pass": true
+    },
+    {
+      "path": "results/3x3/biased_tropical_six_witness/ROOT_QUERY_SOURCE_AUDIT.json",
+      "sha256": "7b0df63139ad8e461e5268e7eca310eda31cc06f22b8a2a30166c8ca47e1eaa3",
+      "pass": true
+    },
+    {
+      "path": "results/3x3/biased_tropical_six_witness/SOURCE_MANIFEST.json",
+      "sha256": "38e7bbe16b34a27af5c8a3006659cc7d422e69dd19f5257a740aeb3f41ee2e09",
+      "pass": true
+    }
+  ],
+  "scope": "Final frozen mathematical/builder/checker/emitted-input packet binding only; full prior source/AST gates separately saved",
+  "solver_or_checker_invocations_by_agent4": 0,
+  "actual_witness_supplied": false
+}

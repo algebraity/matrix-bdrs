@@ -1,0 +1,8 @@
+{
+  "reviewed_utc": "2026-11-16T21:27:03.268998+00:00",
+  "reviewer": "root",
+  "status": "PASS full eight-section mathematical route review",
+  "source": "proofs/2xn/balanced_logit_force_energy/FORMAL_GLOBAL_ROUTE.md",
+  "sha256": "37ff6800c9be713c7177055f8cc8c9515b0e19ec277fb5a6a8184e1bb2d58b66",
+  "scope": "Correct same-kernel scalar budget, feasible domains, explicit comparison point, local IFT minimum route, weak physical envelope sufficient by strict scalar budget, compact strict-descent and SAME-original transfer. A later compact-minimum alternative is being reviewed separately. Implementation of the all-n balanced theorem remains pending."
+}

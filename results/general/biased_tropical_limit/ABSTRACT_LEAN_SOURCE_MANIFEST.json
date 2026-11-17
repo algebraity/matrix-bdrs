@@ -1,0 +1,70 @@
+{
+  "recorded_utc": "2026-11-16T23:57:20.844338+00:00",
+  "scope": "CONDITIONAL ABSTRACT AFFINE-RETURN CERTIFICATE ONLY. For a complete real normed space and explicit finite local actual-function/derivative error hypotheses on known phase balls, a cyclic affine comparison with literal ZERO ordered operator product and explicit prefix/value/derivative numeric budgets DERIVES actual prefix membership, return half-radius self-map, return derivative norm<=1/2, convex-MVT return contraction, a unique return fixed point IN the initial ball and attraction of EVERY initial-ball p-return history including the prescribed exact center. Self-map/contraction/attraction are not assumed fields. Exact geometric-error and p*6^(p-1) derivative-error formulas plus sufficient effective scalar power/radius budgets are proven. No tropical or positive-matrix witness is instantiated; actual softmax/C1 derivations, phase/least-period/rank preservation, dyadic physical data and SAME-original center binding remain SEPARATE PENDING specialized clients. No original matrix convergence/nonconvergence, rank3 result, SAT/UNSAT proof, solver query, numerical run or README edit is claimed. The sole sufficient-family query has no checked proof or witness; its raw unverified UNSAT does not discharge these hypotheses.",
+  "implementation_route": "64040301 full before-code route, allroot/A2/A4 math/API gates before implementation. Only its abstract prefix/operator/convex-return/Banach/effective-scalar layers are in this new closure. No physical finite-sum or original client is silently imported.",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "new_sources": [
+    "lean/general/biased_tropical_limit/AffineReturnPrefix.lean",
+    "lean/general/biased_tropical_limit/AffineReturnDerivative.lean",
+    "lean/general/biased_tropical_limit/ReturnBallContinuation.lean",
+    "lean/general/biased_tropical_limit/EffectiveReturnBudgets.lean"
+  ],
+  "new_source_line_count": 418,
+  "dependency_order": [
+    "lean/general/biased_tropical_limit/AffineReturnPrefix.lean",
+    "lean/general/biased_tropical_limit/AffineReturnDerivative.lean",
+    "lean/general/biased_tropical_limit/ReturnBallContinuation.lean",
+    "lean/general/biased_tropical_limit/EffectiveReturnBudgets.lean"
+  ],
+  "local_import_closure": true,
+  "local_import_edges": [
+    [
+      "lean/general/biased_tropical_limit/AffineReturnDerivative.lean",
+      "lean/general/biased_tropical_limit/AffineReturnPrefix.lean"
+    ],
+    [
+      "lean/general/biased_tropical_limit/ReturnBallContinuation.lean",
+      "lean/general/biased_tropical_limit/AffineReturnDerivative.lean"
+    ],
+    [
+      "lean/general/biased_tropical_limit/EffectiveReturnBudgets.lean",
+      "lean/general/biased_tropical_limit/ReturnBallContinuation.lean"
+    ]
+  ],
+  "top_theorems": [
+    "BDRS.TropicalCertificate.PrefixData.prefix_distance",
+    "BDRS.TropicalCertificate.PrefixData.affine_comparison",
+    "BDRS.TropicalCertificate.PrefixData.return_distance",
+    "BDRS.TropicalCertificate.operatorPrefix_difference",
+    "BDRS.TropicalCertificate.DerivativeData.iterate_derivative",
+    "BDRS.TropicalCertificate.DerivativeData.return_derivative_norm",
+    "BDRS.TropicalCertificate.DerivativeData.return_lipschitz",
+    "BDRS.TropicalCertificate.DerivativeData.exists_unique_return_center_attractor",
+    "BDRS.TropicalCertificate.DerivativeData.center_return_attraction",
+    "BDRS.TropicalCertificate.prefix_budget_six",
+    "BDRS.TropicalCertificate.value_budget_of_power",
+    "BDRS.TropicalCertificate.derivative_budget_of_power"
+  ],
+  "old_reference_manifests": {
+    "results/general/rank_two_arc_reflection/CHORD_LEAN_SOURCE_MANIFEST.json": "3254f594d69ad1a3b8f7b23b7048f521597a743af40faac2dade5ba7c0ba1e65",
+    "results/2xn/global_arc_reflection/CHORD_LEAN_SOURCE_MANIFEST.json": "26a2170fecbc88d0baa4973f6e09474677a8aac2b58b22fa64953ce75cb17ae1"
+  },
+  "old100_and85_reference_files_unchanged": true,
+  "files": {
+    "code/general/biased_tropical_limit/check_abstract_lean.sh": "22ea133d2fd830a108dfd82ebbd7cf22030dd72fba66f397f87c23807137e50a",
+    "code/general/lean/check.sh": "130172884add6046fbc2183a354c23bca6c0520d85d2d5b73d5e824f501446ff",
+    "lean/general/biased_tropical_limit/AffineReturnDerivative.lean": "ed8daa7340b540f034cecf806f90765965cb489abf4fb1003474ac17cc319827",
+    "lean/general/biased_tropical_limit/AffineReturnPrefix.lean": "ef9c807127aa15f9396391d83477a779f585afa09e8d0fdee1e5d140834f2b48",
+    "lean/general/biased_tropical_limit/EffectiveReturnBudgets.lean": "8943e5be0b5c0e33697d285bdb9405b388fa55e22bf592f62bd9fbafd12b5d7a",
+    "lean/general/biased_tropical_limit/ReturnBallContinuation.lean": "3244b9f38453968b182b5e32983763402fe40ddc98e206951ae5d07971d79575",
+    "proofs/3x3/biased_tropical_six_witness/PROOF.md": "f37c3987bcc769b01c472d1b94a774d4072230d1c7b022e08fe61cb147395b28",
+    "proofs/general/biased_tropical_limit/C1_STRICT_BRANCHES.md": "ee0357f94a3c85a683eb098725007ca894de2e3e793b7425a66315971d626684",
+    "proofs/general/biased_tropical_limit/EFFECTIVE_THRESHOLD.md": "692e048af54ee6d7cdc9577894c195e3827ede8520852d73e1e22ee6fd382b18",
+    "proofs/general/biased_tropical_limit/FORMAL_CONTINUATION_ROUTE.md": "640403014b42ea3de4288b623fdcae3635e274ec618ccb500334f14f4a6fa6a1",
+    "proofs/general/biased_tropical_limit/PROOF.md": "5e0bb7fb61a5ca577e231299bf79d86f2656e1c4662b234b9335f954f51cfc37"
+  }
+}

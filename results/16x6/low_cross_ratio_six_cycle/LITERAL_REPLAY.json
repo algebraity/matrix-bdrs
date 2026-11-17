@@ -1,0 +1,32 @@
+{
+ "file": "results/16x6/low_cross_ratio_six_cycle/interval_certificate.json",
+ "shape": [
+  16,
+  6
+ ],
+ "period": 6,
+ "dps": 140,
+ "exact_positive": true,
+ "exact_marginal_sums_one": true,
+ "exact_rank": 6,
+ "exact_rows_pairwise_nonproportional": true,
+ "log2_max_cross_ratio": 53.8811036519521,
+ "min_r": "9.32e-10",
+ "min_c": "0.000195",
+ "newton_iterations": 0,
+ "newton_residual": "1.05e-140",
+ "state_shift_from_certificate_centre_log": "0.0",
+ "return_error_log_last_period": "1.71e-140",
+ "min_phase_separation_log_entries": "11.4178",
+ "min_phase_separation_abs_entries": "0.00661",
+ "L1_row_marginal_error_by_phase": [
+  "0.169",
+  "0.041",
+  "0.291",
+  "0.29",
+  "1.25",
+  "0.982"
+ ],
+ "max_L1_column_marginal_error": "3.94e-141",
+ "oscillation": "macroscopic"
+}

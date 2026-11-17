@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "recorded_utc": "2026-11-17T00:32:13.961432+00:00",
+  "scope": "Immutable full before-code interval-certificate mathematics; all required independent full reviews closed",
+  "files": {
+    "proofs/general/finite_iterate_convergence_certificate/PROOF.md": "5349e18ca2fb622294ed9c1135debd3c739311e0cbd583b8e9bba1f293ee8849",
+    "proofs/general/finite_iterate_convergence_certificate/DYADIC_INFINITY_ROUTE.md": "27357a72c1e5fc797b95629888cb7fb452f55fe1bee0cbe38432672e3e55ab71",
+    "proofs/general/finite_iterate_convergence_certificate/ADAPTIVE_COVER_ROUTE.md": "8e56ff2b0300f23bb98159df22261f20a9ca84e75d823facf141440bb4fd270d",
+    "proofs/general/finite_iterate_convergence_certificate/CALIBRATION_ROUTE.md": "6a89a0750d9908366858e6caf84336446394fa17c117885323ab1f31f817b4e2"
+  },
+  "actual_convergence_instance_supplied": false,
+  "specialized_Lean_complete": false
+}

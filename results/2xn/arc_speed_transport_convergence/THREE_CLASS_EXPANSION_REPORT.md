@@ -1,0 +1,9 @@
+# Genuine three-class arc-expansion guard
+
+The complete [appendix](../../../proofs/2xn/arc_speed_transport_convergence/THREE_CLASS_EXPANSION.md) proves that the SAME ordinary diagonal's arc derivative is unbounded across positive three-class models. The exact asymptotic is `epsilon*D_arc'^2 -> 1/4`. It also gives one explicit rational control with squared derivative greater than two, using only small rational inequalities. This is a derivative/potential-curvature obstruction, not energy growth or failure of the actual iteration.
+
+At `epsilon=1/16`, the ratios are `(1/256,1,256)`, column probabilities `(1/16,15/32,15/32)`, target row ratio `521146369/73031348224`, positive ordinary input `256` and ordinary output `1/16`. The latter lies inside the full positive absorbing interval and strictly between the balancing fixed point and arc minimum. Therefore the SAME extended implicit potential is nonconvex at a point in its actual scalar domain. No membership of the input pair in a later image is asserted.
+
+The single-control [checker](../../../code/2xn/arc_speed_transport_convergence/check_three_class_expansion.py) passed at **2026-11-16 20:24:32.487075-.488220 UTC**; [exact receipt](THREE_CLASS_EXPANSION_CHECK.json). It independently differentiates the raw positive quotient and compares the rational squared derivative with the variance formula. Arithmetic is unbounded exact `Fraction`; there was one prescribed epsilon, no search, root solving, logarithm/square-root approximation, quadrature, solver or compiler.
+
+The appendix prevents mistaking the sufficient transport criterion for all positive `2×3` data. It leaves the actual reflection damping and the unresolved SAME-kernel compensation task intact. Full peer review remains separate. The earlier sufficient-class source manifest is unchanged.

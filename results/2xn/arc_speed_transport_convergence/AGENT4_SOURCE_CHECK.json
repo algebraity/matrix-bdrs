@@ -1,0 +1,12 @@
+{
+  "status": "PASS complete analytic/source read",
+  "agent": "/root/agent4_literature",
+  "recorded_utc": "2026-11-16T20:21:56.615659+00:00",
+  "sections_read": 6,
+  "source_hashes": {
+    "proofs/2xn/arc_speed_transport_convergence/PROOF.md": "6eb669384cc9d3a3757a6f53688a8196853e990df21489d015d85b6ee19d71e6"
+  },
+  "own_replay": false,
+  "solver_calls": 0,
+  "compiler_calls": 0
+}

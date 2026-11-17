@@ -1,0 +1,28 @@
+{
+  "recorded_utc": "2026-11-17T00:48:18.864259+00:00",
+  "status": "PASS ROOT FULL SOURCE REVIEW BEFORE FIRST MATRIX EVALUATION",
+  "code_hashes": {
+    "code/general/finite_iterate_convergence_certificate/dyadic.py": "f74517fb7eafb3f5f80c157c98d82ff958404512811a4dadcc37887a6d89e1e2",
+    "code/general/finite_iterate_convergence_certificate/check_dyadic_arithmetic.py": "f415aa5c036df3f3541f0bbd7c9a3d34da367629e38b4891f76f6880a9da2d34",
+    "code/general/finite_iterate_convergence_certificate/interval_graph.py": "712b95bc6eea8bc38e420d37e435ae47e2a44c8426a6ba8cdf7be8ff8ed53582",
+    "code/general/finite_iterate_convergence_certificate/certificate.py": "5ad481129037f571810c09ac051c09065f4ba9a606659c73bdaae828e69d1432",
+    "code/general/finite_iterate_convergence_certificate/run_candidate.py": "25ff242852673656d2c7b7d2de2c1417198d53e73c6328cd272c7f05096f1ff7",
+    "code/general/finite_iterate_convergence_certificate/check_interval_graph.py": "e2b718e78f9a6eb0bdd40d67da04a150407a42d93397ab6de9d7a9b8e8da38e6"
+  },
+  "new_full_bodies_read": 4,
+  "new_lines": 645,
+  "all_code_lines_including_primitive_controls": 900,
+  "checks": [
+    "Validated exact positive source bounds and global weighted-average output comparisons precede every probability/profile cap.",
+    "Actual LOG derivative uses pi/alpha/P and target-dependent exact normalized prefixes; factored OLD-block product retains left-to-right time order.",
+    "Strict schema rejects unknown/float/Boolean numeric substitutes; actual anchor is never a free coordinate.",
+    "Exact all-input maximal-relative midpoint and BOTH closed children construct a complete finite cover; unresolved depth/budget/guard branches never PASS.",
+    "CLI freezes mathematical/code/spec inputs before start and rechecks after execution; exclusive runtime guard prevents accidental duplicate checks.",
+    "Independent exact Fraction control differentiates raw column denominators and multiplies dense matrices, with point-only scope."
+  ],
+  "primitive_controls": "Already passed once, exact arithmetic only",
+  "matrix_controls_executions_before_this_freeze": 0,
+  "convergence_candidates_checked_before_this_freeze": 0,
+  "actual_global_certificate_supplied": false,
+  "full_physical_Lean_client": false
+}

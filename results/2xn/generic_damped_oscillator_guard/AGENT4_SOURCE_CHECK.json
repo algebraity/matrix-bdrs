@@ -1,0 +1,19 @@
+{
+  "author": "agent4",
+  "utc": "2026-11-16T20:07:50.495461+00:00",
+  "status": "PASS complete generic guard proof/checker/provenance read",
+  "manifest_sha256": "8daab0520f4a3ecde8437b8ce732b64826fede75a67d5d0c4347728d3cf99113",
+  "source_hashes": {
+    "proofs/2xn/generic_damped_oscillator_guard/PROOF.md": "612173cbe1c1090b21a92b66dc5c6cc6f1e0bdeb103947ef8afe99b789d35697",
+    "code/2xn/generic_damped_oscillator_guard/check.py": "198299f882f5e9fe8b48e40e244d7af2a6bdedeb52623a177a8cf0f3690b9e5b",
+    "results/2xn/generic_damped_oscillator_guard/CURATED_INPUT.json": "c1cadfab28279efeb5c992ccdf19796db99873506e9d564300276cf1b5303765",
+    "results/2xn/generic_damped_oscillator_guard/SAT_PROPOSAL.json": "7950ebac10a5362b3cbada347511ec6dca60e53701ed76b728d2167dc0303b63",
+    "results/2xn/generic_damped_oscillator_guard/PROPOSAL_SOURCE.py": "87cc7ce3151dd520b4a57e8d6bf202873366431c5f46397e9c2a626a17161541",
+    "results/2xn/generic_damped_oscillator_guard/exact_check.json": "cb4b475e8c551828df3354de1a09ca7a017d38665097d5bbb5371cca258499db",
+    "results/2xn/generic_damped_oscillator_guard/REPORT.md": "1cf14e18fae2500becc3b4f5f985455d6c21fd939c2c3fc0dddd364b842273b4"
+  },
+  "replay_calls": 0,
+  "solver_calls": 0,
+  "compiler_calls": 0,
+  "scope": "Abstract smooth scalar oscillator only. No physical BDRS model, query or nonconvergence claim."
+}

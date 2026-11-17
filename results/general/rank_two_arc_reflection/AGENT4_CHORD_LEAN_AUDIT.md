@@ -1,0 +1,13 @@
+# Agent4 final rank-at-most-two formal source audit
+
+PASS. Manifest3254f594 pins100 files and an89-module/133-local-import closure. All16 new bodies (2062 lines) were fully read; all100 pins match. All85 files of the completed26a2170f two-row reference remain byte unchanged. The driver order exactly equals the closed dependency order, all20 advertised declarations and axiom-report requests are present, and no new placeholder/axiom declaration is inserted. This is a source gate; Agent4 ran no compiler, solver or calibration. Root and Agent3 own independent cold-build receipts.
+
+The actual ordinary rank bound derives the positive rank-one split or an attained nonnegative two-generator factorization through normalized-row extrema and vanishing three-by-three minors, including repeated selections and small shapes. The two extra inherited RankOne/MatrixBridge bodies were also read in full for this gate. The final top covers single rows/columns and arbitrary positive equal-total original targets/start.
+
+Rows.toResponse proves all mixed finite-row fields, strict covariance, positive chi and its uniform rate bound from the original row masses and positive attained endpoint rows. No pure-two-row rho/m response is substituted. chartOnlyParameters.rho1 is used solely for the shared low/width profile-coordinate algebra. The new Response namespace retains global SAME-curve TP2 and weighted slope coupling, matching projected-chord potential, both signed speed orientations, strict turns/rest and entire-pair descent.
+
+The inverse is used only on its true range; compact descent is on the range subtype pair. The physical mean, actual output interval and compact image are derived before convergence is applied. The scalar fixed point and continuous positive chart inverse are derived, without an outside scalar/velocity/energy-budget premise.
+
+The literal original profile formula retains the common scale and original column total C. The two-profile prefix, homogeneous mean cancellation, normalized original Q limit and R1_original completion yield positive row/column scaling factors and BOTH original unnormalized marginals for the SAME K and initial v. The final Matrix.rank≤2 top discharges the factorization and all physical constructor hypotheses itself. There is no supplied-factor premise or scope expansion to rank at least three.
+
+Only two bodies changed after the initial full16 preread. MixedOriginalConvergence now makes the normalized-Q pointwise rewrite explicit; RankTwoConvergence extracts its already-proved Nonempty factor by Classical.choice. Both complete final bodies were reread, and their theorem statements and mathematical hypotheses are unchanged. No universal rate or literal auxiliary/cumulative scalar convergence is claimed.

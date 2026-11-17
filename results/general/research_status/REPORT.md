@@ -6,7 +6,7 @@ agent-specific ledgers reconstruct the chronology. This page is a current
 navigation aid; individual result reports contain exact parameter, solver,
 arithmetic, timing and verification metadata. No claim of literature priority.
 
-## Current investigation, 2026-11-16 20:00 UTC
+## Current investigation, 2026-11-17 00:06 UTC
 
 Following the user's **18:18 UTC** direction, this team focuses on
 **2×n, 3×3, 3×n and m×3**, pursuing convergence proofs or
@@ -16,22 +16,60 @@ counterexample reductions and reports examples down to 5×4. The proposed
 page distinguishes this team's completed Lean theorems from externally
 maintained interval examples.
 
-Every positive **m×2** matrix converges. Universal positive **2×n**,
-**3×3**, **3×n** and **m×3** convergence remains open. The
-[extension report](../../2xn/two_column_extension_request/REPORT.md)
-explains why the direct transpose changes the scalar history dependence.
+Every positive **m×2** matrix converges with a complete formal proof.
+A new [matching chord-energy theorem](../../2xn/global_arc_reflection/CHORD_GLOBAL_REPORT.md)
+now proves that **every positive2×n matrix converges**,
+for arbitrary positive equal-total marginals and every positive original
+start. All independent full mathematical reviews pass on the final
+eight-section proof5b53d553. It proves strict actual-step loss and
+compact all-time convergence, including aperiodic histories. Its complete
+specialized Lean theorem26a2170f now has all full source gates and two
+independent canonical72-module empty-project-cache builds, passed
+23:02:18 and23:03:15UTC. All85frozen files match; all20named tops
+use exactly the standard three axioms. Positive factors and BOTH
+original prescribed marginals are included. The user-authorized
+README two-row entry and shape map are updated.
 
-The new [universal two-row period-six exclusion](../../2xn/no_period_six/REPORT.md)
-has a complete independently rebuilt **28-module, 39-file Lean proof**.
-The root empty-cache run passed **18:56:23 UTC**, and Agent3's separate
-empty-cache run passed **18:56:04 UTC**. Every nonconstant positive
-physical scalar six-word, projective six-profile and actual matrix tail
-of period six is excluded, for arbitrary positive row and column masses
-and repeated phases. The temporal proof changes to the genuinely
-different physical row-dual model where needed; it assumes no single-map
-reciprocal symmetry or auxiliary periodicity. Earlier period-two through
-period-five exclusions leave periods seven and above and aperiodic
-failure open. No solver UNSAT verdict follows automatically.
+The earlier [balanced global theorem](../../2xn/balanced_logit_force_energy/REPORT.md)
+already has its own complete43-module formal closure, with54frozen
+files,16standard-axiom tops, full independent source reviews and two
+independent empty-project-cache rebuilds passed21:48:30 and21:48:53UTC.
+It covers every positive2×n input/start and column target when the
+prescribed row masses are equal. That completed formal theorem is
+distinct from the new unrestricted chord result.
+
+A further [rank-two chord theorem](../rank_two_arc_reflection/CHORD_GLOBAL_REPORT.md)
+now proves with complete analytic and Lean verification that **every strictly positive finite matrix
+of rank at most two converges**, for arbitrary positive equal-total
+targets and original positive starts. All three independent full
+mathematical reviews pass on proofc769cd10. It derives the mixed-row
+global diagonal-correlation bound and completes both original marginals.
+Its independent exact/source/replay gates pass. The specialized
+mixed-row 89-module theorem has all full source gates and two independent
+whole builds from empty project caches, completed 23:38:36 and 23:41:45 UTC.
+All 100 frozen files and 85 prior two-row references match, and all 20 named
+tops use exactly the standard three axioms. Ordinary rank at most two
+derives the positive factorization within the final theorem; no scalar
+limit or energy-budget premise remains.
+This covers the entire rank-two part of3×3,3×n andm×3. Their remaining
+general convergence question is the **rank-three case**, which is open.
+The new [rank-two neighborhood theorem](../rank_two_neighborhood_convergence/REPORT.md)
+now gives a joint open region of all-positive-pairs and original-start
+convergence around EVERY positive ordinary-rank-at-most-two base and
+positive target pair. All three full analytic reviews pass. It includes
+genuine rank-three perturbations, arbitrary positive starts and both
+original marginals. Compact entry/target bounds give a uniform qualitative
+Frobenius/smallest-singular-value threshold. No numerical radius or
+unrestricted rank-three theorem is supplied; complete specialized Lean
+verification of this perturbation client remains pending.
+The [extension report](../../2xn/two_column_extension_request/REPORT.md)
+explains why transposing the two-column argument changes the history.
+The new balanced theorem instead proves strict descent of a direct
+logit-force potential plus raw-log kinetic energy. Its constrained
+minimum is located by an elementary logarithmic bound; an exact
+probability variance then closes the all-displacement inequality.
+Compactness and the literal cumulative factors complete convergence.
+No maximum-period or vanishing-forcing hypothesis is needed.
 
 A separate complete, independently rebuilt [global two-row convergence theorem](../../2xn/quadratic_crossratio_convergence/REPORT.md)
 covers every positive matrix with largest cross-ratio **at most 676/25
@@ -43,7 +81,7 @@ physical derivative controls pass. Two independent full 24-module
 empty-cache Lean rebuilds passed **19:07:52** and **19:07:57 UTC**,
 matching all 31 frozen files and ten final theorem reports. This is
 an actual all-start convergence theorem on its stated contrast class;
-unrestricted 2×n remains open.
+the broader chord theorem above has its own complete formal verification.
 
 Claude's [eventually one-sided convergence lemma](../../2xn/one_sided_orbit_convergence/REPORT.md)
 is fully formal for the same original input/start, with positive limit
@@ -57,7 +95,8 @@ A direct [compact-image energy target](../../2xn/output_energy_image_descent/REP
 was tested and refuted by an exact positive2×5 example: the same output
 energy rises by more than1/6 after a valid prior update. The no-quadrature
 proof and independent exact replay prevent importing pointwise descent
-into the global argument. Unconditional velocity decay remains unproved. Complete analytic energy,
+into the global argument. These earlier tools alone do not prove
+unconditional velocity decay. Complete analytic energy,
 conditional-information, paid-turn and opposite-transition inequalities
 now isolate the persistent-crossing branch-work gap. None alone closes it.
 
@@ -68,10 +107,85 @@ moment match and covariance sum-of-squares prove the effective reflection
 is nonexpansive, strictly away from equal states with at least three
 ratio classes. All three independent analytic reviews and exact source
 checks pass. This strengthens the earlier local cubic calculation but
-leaves the diagonal/metric coupling unresolved. The new extended
-implicit-energy target has exact dissipation at turns and rest; the
-same-sign negative-curvature comparison remains open. No convergence
-or period exclusion is inferred from attenuation alone.
+does not itself settle diagonal/metric coupling. Its supporting
+correlation and old implicit outward/crossing-work laws now have a
+complete56-module formal closure, with67frozen files and independent
+empty-cache rebuilds passed22:25:35 and22:29:35UTC. The old implicit
+arc energy has a certified inward increase; the new global chord proof
+changes both its potential and kinetic. No convergence is inferred
+from input attenuation alone.
+
+A new complete analytic [all-start convergence theorem](../../2x3/arc_minimum_convergence/REPORT.md)
+now covers the balanced reciprocal genuine three-class family
+`k=(1/M,1,M), c=(1,eta,1)/(2+eta)` for every real M>1,eta>0,
+and a larger arc-minimum-aligned class. Cross-ratios M² are unbounded.
+All three full mathematical reviews and independent exact controls pass;
+the complete SAME-original44-module Lean proof has passed two independent
+empty-cache builds at21:13:28 and21:14:59UTC, with all50frozen files
+matching and full independent source reviews. This is actual
+convergence for every positive start in its stated family, with both
+marginals and positive limit factors, not an individual period exclusion.
+The literal anti-period-eight input has now been matched byte for byte
+with its pinned builder and the all-start theorem's physical family,
+including the reciprocal change of mass convention and the same original
+column-gauged input/start. After complete formal/applicability gates,
+that query was mathematically superseded and its owner consumed an
+actual exit130; no final child-by-child completion receipt or solver
+UNSAT verdict is asserted. The unrestricted chord result above is a
+separate new theorem; no restricted-class README entry is made.
+
+The complete analytic [speed-transport extension](../../2xn/arc_speed_transport_convergence/REPORT.md)
+gives explicit arbitrary-width endpoint-mass criteria and a genuine open
+off-anchor three-class convergence neighborhood. These include unbounded
+contrast and every positive original start. Root's independent exact
+replay passed **20:23:05 UTC**, with all four frozen files matching.
+The inequalities are sufficient; the remaining general task is to pay
+localized negative implicit-potential curvature with the same actual
+reflection loss if that older energy is retained. The new chord theorem
+uses a different matching force and kinetic instead.
+
+The complete analytic [rank-two 3×3 family theorem](../../3x3/symmetric_rank_two_convergence/REPORT.md)
+proves all-positive-original-start convergence of the uniform-marginal
+family `[[1,a,M],[a,a,a],[M,a,1]]`, `a=(M+1)/2`, for every real M>1.
+Its rank is exactly two, its contrast is M² and its matrix limit is
+`K_M/(9a)`. The [mixed-row extension](../rank_two_arc_reflection/CONVERGENCE_REPORT.md)
+retains the actual response and all original cumulative factors. Full
+analytic/source reviews and two exact controls pass; root's replay
+finished **20:20:59 UTC**, and all nine frozen files match.
+Specialized Lean is separate. No all-rank-two or general rank-three
+convergence theorem is inferred from this family.
+
+
+The [full-rank perturbation theorem](../../3x3/symmetric_rank_three_convergence/REPORT.md)
+now gives each M>1 a qualitative positive epsilon interval of
+all-start convergence for `K_M+epsilon*I`, with exact rank three,
+uniform marginals and unbounded contrast. The source rank-two family
+attracts every normalized pair; a common absorbing compact and a
+common full4D local contraction ball give uniform finite entry, which
+persists under a small perturbation. All three full analytic reviews
+pass. The [symbolic addendum](../../3x3/symmetric_rank_three_convergence/SYMBOLIC_ADDENDUM.md)
+records sixteen exact actual-Jacobian/common-norm identities and an
+independent replay. No effective epsilon or specialized Lean theorem
+is asserted. This remains a sufficient class within the general goal.
+
+The human's period-bound concern directs the main effort: there is no
+proved maximum period, and finite exclusions cannot prove convergence
+or eliminate aperiodic failure. Direct global contraction, energy and
+compact trapping arguments are now the priority. The following period
+result is a supporting completed lemma, with no further period series.
+
+The new [universal two-row period-six exclusion](../../2xn/no_period_six/REPORT.md)
+has a complete independently rebuilt **28-module, 39-file Lean proof**.
+The root empty-cache run passed **18:56:23 UTC**, and Agent3's separate
+empty-cache run passed **18:56:04 UTC**. Every nonconstant positive
+physical scalar six-word, projective six-profile and actual matrix tail
+of period six is excluded, for arbitrary positive row and column masses
+and repeated phases. The temporal proof changes to the genuinely
+different physical row-dual model where needed; it assumes no single-map
+reciprocal symmetry or auxiliary periodicity. These period-two through
+period-six exclusions alone do not address higher periods or aperiodic
+failure. No solver UNSAT verdict follows automatically.
+
 
 For three rows or columns, the [actual row-pair derivative](../two_reversible_row_metrics/REPORT.md)
 contains two positive reversible stochastic factors with different
@@ -81,16 +195,38 @@ transfer a planar proof are not automatic; no global three-row theorem
 is asserted. Three-column low-degree scalar-defect structure and explicit
 local-basin/finite-cover routes are also being investigated.
 
-At **19:09 UTC**, all **37** existing solver searches remained live:
-36 in the [corrected uninterrupted campaign](../uninterrupted_smt_campaign/REPORT.md),
-including the user's twenty additional 3×3 shards, and one audited
-reciprocal-balanced two-row anti-period-eight query. Their source files
-and inputs remain frozen. Each fresh worker performs one check using the
-remaining four-hour campaign budget; retries follow terminal memory
-failures only. The earlier short-timeout UNKNOWN attempts were separate
-searches, as the [installed-version audit](../z3_timeout_resume_audit/REPORT.md)
-showed. No certified two-row/3×3 witness or proof-checked general UNSAT
-has been reported.
+The [four-hour36-worker search](../uninterrupted_smt_campaign/COMPLETION_REPORT.md)
+is now complete, with all36workers terminal at **20:32:23 UTC** and
+owned controller92804consumed with exit0. Eighteen final calls returned
+explicit timeout UNKNOWN; eighteen were terminated by the controller
+at its shared budget without a solver answer. Sixty fresh attempts
+include24explicit out-of-memory retries, each with one check. No SAT
+or UNSAT indication occurred. The [per-attempt audit](../uninterrupted_smt_campaign/COMPLETION_AUDIT.json)
+checks all frozen source and original input hashes. This finite unresolved
+search gives no convergence conclusion. The distinct reciprocal
+anti-eight worker was subsequently mathematically superseded after its
+complete formal/applicability gates; its owner consumed actual exit130.
+No final per-child completion receipt or solver UNSAT is claimed, and
+no replacement period series is launched here.
+
+The balanced raw-log force inequality is now closed at ALL real
+displacements by the new theorem above. For unequal row targets the
+[directed work law](../../../proofs/2xn/unequal_row_directed_work/PROOF.md)
+proves descent for every jump with log(rho) times displacement<=0.
+An [exact analytic all-pair guard](../../../proofs/2xn/unequal_logit_force_energy_obstruction/PROOF.md)
+shows energy increase>1/5 in the other direction, at a valid positive
+original initialization that has no positive scalar predecessor.
+Thus an energy estimate on the actual later pair image is a precise
+remaining target, with no claim that compatibility restores descent.
+No image-depth or period series is proposed.
+
+For full-column-rank three-column data the [entropic dual work law](../../../proofs/general/two_reversible_row_metrics/ENTROPIC_COLUMN_WORK.md)
+and its [actual conditional-information interpretation](../../../proofs/general/two_reversible_row_metrics/ENTROPIC_CONDITIONAL_INFORMATION.md)
+isolate the remaining cumulative curvature budget. Its automatic
+Euclidean inverse-potential shortcut is ruled out by a fixed physical
+noncommutator; an adapted metric or work estimate remains possible.
+The same-kernel general work bounds are unproved. The original
+unrestricted2xn/3x3/3xn/mx3 objectives remain active.
 
 This team's complete small failing point theorem remains the weighted
 [7×5 example](../../7x5/compact_state_six_cycle/REPORT.md), independently
@@ -106,6 +242,8 @@ reserved for the user's requested full universal 2×n proof.
 
 | Result | Scope | Evidence |
 | --- | --- | --- |
+| Unrestricted global two-row convergence | Every positive2×n matrix, arbitrary finite nonempty column count, positive equal-total target marginals and original start; both ORIGINAL margins and positive factors, all periodic/aperiodic histories | [Complete72-module theorem, all85pins and two independent cold rebuilds](../../2xn/global_arc_reflection/CHORD_GLOBAL_REPORT.md) |
+| Balanced-target global two-row convergence | Every positive2×n matrix, arbitrary finite column count, positive column targets and original start; equal prescribed row masses; both original marginals and positive factors | [Complete43-module theorem, all54pins and two independent cold rebuilds](../../2xn/balanced_logit_force_energy/REPORT.md) |
 | Two-row global contrast convergence | Every positive2×n matrix with largest cross-ratio<=676/25, arbitrary positive equal-total marginals and every positive start; positive limiting factors/both marginals, scalar log-energy factor(99/100)^n | [Complete24-module theorem and two independent cold rebuilds](../../2xn/quadratic_crossratio_convergence/REPORT.md) |
 | Universal two-row period-six exclusion | Every positive finite-column two-row physical model; any nonconstant scalar/projective six-profile or original six-periodic matrix tail, including time zero, is excluded | [Complete28-module Lean proof and two independent cold rebuilds](../../2xn/no_period_six/REPORT.md) |
 | Two-column convergence | Every positive m×2 matrix; all positive equal-total marginals and initializations | [Complete Lean theorem](../../../lean/mx2/implicit_energy_extension/VERIFICATION.md) |
@@ -163,6 +301,14 @@ reserved for the user's requested full universal 2×n proof.
 
 ## Complete analytic results with full Lean work still pending
 
+* **[All positive rank-at-most-two convergence](../rank_two_arc_reflection/CHORD_GLOBAL_REPORT.md)**:
+  arbitrary finite shapes, positive equal-total target marginals and
+  every positive original auxiliary start. The actual mixed-row response
+  satisfies the derived global diagonal-times-correlation bound,
+  so the matching chord proof applies. All three full mathematical
+  reviews and independent exact/source/replay gates pass; full specialized
+  mixed-row Lean remains separate and pending.
+  No general rank-three conclusion follows.
 * The [hybrid3×3 family](../../3x3/hybrid_column_dominant_family/REPORT.md)
   has a separate fully reviewed degree-seven identity proving that BOTH
   earlier sufficient tests fail at T=T0(L), uniform r, for every real L≥4.
@@ -407,10 +553,11 @@ The priority is a direct global energy, complete-excursion or trapping
 argument. Existing exclusions remain useful structural and solver
 restrictions, with no new higher-period exclusion series planned.
 
-[Current two-row extension request](../../2xn/two_column_extension_request/REPORT.md): the exact scalar-proof obstruction and new Bernoulli-momentum proof work are documented separately. No universal two-row theorem is claimed.
+[Original two-row extension request](../../2xn/two_column_extension_request/REPORT.md): the obstruction to a direct transpose argument is documented separately. The new matching chord theorem now supplies the complete unrestricted analytic and independently rebuilt Lean proof.
 
-Universal all-start convergence remains open for general 2×n, 3×3 and m×3
-matrices. General period-four exclusion for three columns is also open.
+Universal all-start convergence remains open for general3×3,3×n andm×3
+matrices. The unrestricted2×n proof is fully machine verified.
+General period-four exclusion for three columns is also open.
 Claude's separate four-column interval examples are externally maintained;
 this team is now assigned the two-row and three-row/column frontier.
 Five-column failure has the complete independently rebuilt compact-model

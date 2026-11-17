@@ -1,0 +1,18 @@
+{
+  "reviewed_utc": "2026-11-16T22:03:02.071148+00:00",
+  "reviewer": "root",
+  "status": "PASS full independent analytic mathematical review",
+  "source": "proofs/general/two_reversible_row_metrics/PROJECTION_TRANSPORT_CORRELATION.md",
+  "source_sha256": "c5629fb61d70f5a52ac69327b053d5a56295af46ebf10589fe1fb140164de0e4",
+  "sections_fully_read": 5,
+  "semantic_checks": [
+    "B has identical row/column formulas at the actual tilted/row-projected coupling; its centered covariance expansion retains every actual marginal.",
+    "Physical cross-ratio summation gives R_ij>=r_i m_j/Gamma. The row Gram is reversible in r, with its own derived gap; weighted Cauchy gives the displayed Pearson-product angle bound.",
+    "Actual h/a=r/(Zq) yields Enew=cE/m exactly, Znew=ZB and Jnew\u2212Jold=logB\u2212KL(c||m), with scalar gauges cancelling.",
+    "Both proper-potential and Jensen transport balances are exact. Pearson-to-reverse-KL/product payment remains unproved, so no global convergence or pointwise total energy sign follows."
+  ],
+  "new_energy_evaluations": 0,
+  "new_solver_calls": 0,
+  "new_log_or_integral_evaluations": 0,
+  "specialized_lean_status": "Separate/pending; not supplied by this analytic source review."
+}

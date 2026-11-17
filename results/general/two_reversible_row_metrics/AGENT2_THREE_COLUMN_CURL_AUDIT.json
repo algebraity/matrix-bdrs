@@ -1,0 +1,17 @@
+{
+  "recorded_utc": "2026-11-16T22:44:04.910315+00:00",
+  "reviewer": "Agent2",
+  "status": "PASS full7section analytic read",
+  "source_sha256": "cf3cee6fcf793c9280a5fff0cff38d1833f9a13b6380053501acaf5ad25e286b",
+  "checks": [
+    "singleorthonormalplane andactualprobabilityinverse",
+    "Cdet3productp andposteriortripleGramdet",
+    "exact2x2commutatorcurlwithpositivedenominators",
+    "epsilonfamilydet6tepsilon/Bdet4tsquaredepssquare/curlsignsandpositiveboundarylimit",
+    "radialprimitive/Stokesorientation andendpoint+area energyidentity",
+    "actualtrajectoryconditionalbudget explicitunproved",
+    "column-onlyscope/no transpose orconvergencecounterclaim"
+  ],
+  "numerical_runs": 0,
+  "scope": "Exactgeneralpositivefull-columnrank mby3 reduction; cumulative signedarea/endpoint payment remains unproved."
+}

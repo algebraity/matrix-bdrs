@@ -1,0 +1,24 @@
+{
+  "reviewed_utc": "2026-11-16T21:35:25.970942+00:00",
+  "reviewer": "root",
+  "status": "PASS full five-section analytic semantic review",
+  "source": "proofs/general/two_reversible_row_metrics/CATEGORICAL_MOMENTUM.md",
+  "source_sha256": "72850688d3390038e8da0186d0c34a7b808aa612046f46202e45a72742fd5e2a",
+  "manifest_sha256": "789ef974cc2544772a994061ef7b52fb558956b930832cbfba4fdae0bbeb32ec",
+  "frozen_hashes_match": {
+    "proofs/general/two_reversible_row_metrics/CATEGORICAL_MOMENTUM.md": true,
+    "results/general/two_reversible_row_metrics/CATEGORICAL_REPORT.md": true
+  },
+  "semantic_checks": [
+    "Literal row recurrence H(a,b) gives actual d=logr-log(M exp(-v)); all posteriors/Gram entries are from the same K and current a.",
+    "A=M diag(1/p) is column stochastic and reversible at current p, not target r. Input pi/output q orientation and joint conditional-information chain rule are correct.",
+    "Strict positive Gram entries make equality in fixed-current lag damping possible only at projective rest.",
+    "Posterior likelihood ratios yield M_ih>=p_i p_h/Gamma; stationary residual channel and Jensen give uniform factor1-1/Gamma, including Gamma1 separately.",
+    "Binary Gram has exactly one scalar alpha; all three explicit3x3 off-diagonal fractions and their unequal normalized ratios check by direct exact arithmetic.",
+    "Force log-moment identity, measure-transport identity and telescoping finite-step inequality retain the actual changing p.",
+    "The cumulative work budget is explicitly unproved. Conditional summability, projective rest, p->r and SAME-original compact-limit implication are mathematically valid with the finite prefix retained.",
+    "Known higher-shape failures prevent asserting a dimension-free payment. No total-energy sign, general convergence, solver cut or full formal verification follows."
+  ],
+  "precision": "Exact finite real algebra and Jensen/conditional KL; no numerical estimate or solver used in this review.",
+  "full_specialized_lean": "Pending; not supplied by this analytic gate."
+}

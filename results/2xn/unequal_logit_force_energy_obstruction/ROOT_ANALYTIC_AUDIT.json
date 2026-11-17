@@ -1,0 +1,12 @@
+{
+  "reviewed_utc": "2026-11-16T21:04:39.801210+00:00",
+  "reviewer": "root",
+  "status": "PASS full analytic source review",
+  "source": "proofs/2xn/unequal_logit_force_energy_obstruction/PROOF.md",
+  "source_sha256": "e7a56a8592703150eda3fd34951966f9b72c024d9e24eacb881940e5f3d3d03f",
+  "sections_fully_read": 5,
+  "scope": "Complete exact analytic guard PASS: finite rho2^20/L2^40, literal outgoing state and logarithmic integral lower bound give energy gain>1/5; positive ORIGINAL initialization, all individual states in absorbing interval, but no positive predecessor. Rejects all-pair unequal E_G descent only, not a later-image target or actual convergence.",
+  "solver_calls": 0,
+  "numerical_tests": 0,
+  "machine_checked": false
+}

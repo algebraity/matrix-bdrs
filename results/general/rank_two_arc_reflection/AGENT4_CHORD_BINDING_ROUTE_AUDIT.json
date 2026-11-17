@@ -1,0 +1,19 @@
+{
+  "recorded_utc": "2026-11-16T22:50:16.643252+00:00",
+  "author": "Agent4",
+  "status": "PASS",
+  "proof": "proofs/general/rank_two_arc_reflection/CHORD_BINDING_ROUTE.md",
+  "sha256": "c2501f28a140d976ed6ee4c909ada04f515a7b7cfd2261815b05aee5f91014a7",
+  "fully_read_sections": 6,
+  "checks": [
+    "retained original gauge and W/U scalar factor",
+    "same mixed expectation covariance and raw Phi derivative",
+    "global product without output-between assumption",
+    "independent raw mean derivative including X/Hc squared normalization",
+    "fixed positive a target construction and U=W",
+    "two literal original updates and actual cumulative column seeds",
+    "rank-one original guard separate from divided-width expressions"
+  ],
+  "new_execution_count": 0,
+  "scope": "Before-use finite algebra/original-binding route for reviewed rank<=2 theorem, not a completed new implementation or full formal proof."
+}

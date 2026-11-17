@@ -1,0 +1,24 @@
+{
+  "recorded_utc": "2026-11-17T00:03:17.272421+00:00",
+  "reviewer": "Agent3",
+  "status": "PASS FULL EIGHT-SECTION MATHEMATICAL REVIEW",
+  "source": "proofs/general/rank_two_neighborhood_convergence/PROOF.md",
+  "sha256": "c851c8119524d4dd66123787112d303a3eccd65d92eb7cec3e772feba9972f30",
+  "sections_read": 8,
+  "checks": [
+    "ALLpairspremisegenuinelyderived: arbitrarypositiveQcur/Qprev gives ORIGINAL rank<=2 matrixKdiagQcur/startQcur/Qprev; exactcolumnconjugacy yieldssamephysicalKpair.",
+    "Positivematrixconvergence recoversall normalizedcolumnratios bycancelingONEactualrow andpositiveK; noassumedauxiliaryscalarlimit. Strictquotientobjective J(x)=sumrlog(Kexpx)-c dotx hasHessian sumr Var_pi(v)>0 onnonconstantdirections, soits fixedpositivecolumn directionisunique acrossallseeds.",
+    "JointparameterdomainispositivityandPROBABILITYsimplexes. Commonoutputbounds \u00b1log16 retainfixedanchor; D^2compactforwardinvariant andabsorbsarbitrarypairsaftertwoactualoutputs.",
+    "Balancedactualordinaryderivative diag(c)^-1P^Tdiag(r)^-1P hasselfadjointPSD projectivespectrum[0,1). Fixedzero-safe quadraticE0+d||y||\u00b2 ispositiveand contracts actualpairlinearization includingzero modes with d<=(rho-mu)(1-mu).",
+    "IFT invertibility stateI-D F followsstrictstability; fixedstarbranch andderivativecontinuity givecommonlocalball/norm/contraction underjointmatrix+targetperturbation. Relativeaffineparametercharts dischargeprobabilityconstraints.",
+    "Compactfinitecoverentry usesALLbasepairs, thenlocalinvariance permitsmaxentryN. JointcontinuityoncompactB uniformizesparameterentry; everyperturbedstartabsorbsandconvergeswithoutuniformbaseconvergencepremise.",
+    "Originalr/c commonmass restored correctly: Sunchanged, nextmatrixscale/factorsmultiplybyC afterfiniteprefix; bothoriginalmargins/SAMEK/v retained.",
+    "Compactrank<=2 positivebox+targetlowerbounds liesinsidetherelativejointparameteropenconvergenceset; auniformtuberadius exists. Frobeniusdistance<epsilon<alpha/2 preservesstrictpositiveKhat andcompactbounds.",
+    "m-by3minunit||Kv|| construction Khat=K-(Kv)v^T hasrank<=2 andFrobdistance=sigma; dual3-by-n usesK^T unit3vector, avoidingincorrectminoverlarge-domain kernel.",
+    "Rank3nearbyconstruction requiresBOTHshapedimensions>=3 asprecedingparagraph states: nonzero2minor plus thirdrow/colentryupdate givesdet=t*minor andrankexact3. Rank1viaone rank2thenrank3update. Unboundedcontrastisqualitativeexistence, noexplicitradius."
+  ],
+  "compiler_runs": 0,
+  "solver_runs": 0,
+  "numerical_runs": 0,
+  "scope": "Completeanalytic allstartjointneighborhoodandcompactuniformnear-rank2criterion; fullrank3pointsonshapeswithbothdimensions>=3. No computedradius, fullspecializedLeancertificate orunrestrictedrank3theoremclaimed."
+}

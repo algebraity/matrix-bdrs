@@ -1,0 +1,47 @@
+{
+  "status": "PASS exact inherited-certificate and D1/original binding",
+  "started_utc": "2026-11-16T21:41:18.952114+00:00",
+  "stopped_utc": "2026-11-16T21:41:18.953378+00:00",
+  "arithmetic": "Unbounded exact integer/Fraction only",
+  "fixed_models": 1,
+  "literal_original_updates": 2,
+  "numerical_energy_evaluations": 0,
+  "logarithm_evaluations": 0,
+  "quadrature_calls": 0,
+  "solver_calls": 0,
+  "parameter_trials": 0,
+  "inherited_energy_receipt": "results/2xn/plateau_energy_obstructions/certificate.json",
+  "inherited_receipt_authorship": "Earlier Agent4 author run 2026-11-16T14:52:41.428449+00:00; no directed replay here",
+  "history": {
+    "older": "58459811264345275329447573632308713357407294587/279612680992033984872494765322726078478909009092034763",
+    "previous": "1/729",
+    "current": "1",
+    "next": "176261384499813813281463119/2176066477230038058428007",
+    "D1_strict_membership": true
+  },
+  "new_analytic_energy_lower_bound": "8589934591/17179869184",
+  "energy_gain_strictly_greater_than": "49/100",
+  "original_input": [
+    [
+      "1/3206175906594820",
+      "824633720832/1099511628505"
+    ],
+    [
+      "200385994162176/801543976648705",
+      "2187/4398046514020"
+    ]
+  ],
+  "original_start": [
+    "279612680992033636083068440246293388064814033580610115/279612680992033984872494765322726078478909009092034763",
+    "42617387772709098441988312356062931511819513249995/279612680992033984872494765322726078478909009092034763"
+  ],
+  "source_hashes": {
+    "proofs/general/two_reversible_row_metrics/CURRENT_PROBABILITY_ENERGY_GUARD.md": "046831730fafd5869995bc05bb3288a6f3be2291b8d436af2c349f85c3bf6d03",
+    "code/general/two_reversible_row_metrics/check_current_probability_guard.py": "1e8e0a28a30b71ad9fbbda73d252e3034044f9d59bdb5fb09cc6f922b3156072",
+    "proofs/general/two_reversible_row_metrics/CATEGORICAL_MOMENTUM.md": "72850688d3390038e8da0186d0c34a7b808aa612046f46202e45a72742fd5e2a",
+    "proofs/2xn/plateau_energy_obstructions/PROOF.md": "f2262cacde8898c2838786f1b62b7d5f651ff436cc570b3364eed862bc83f5af",
+    "code/2xn/plateau_energy_obstructions/check.py": "7d8f9870a4518fd25fa5c9f9eff6cddbda9459a19d238ac780ab7df01f41fda4",
+    "results/2xn/plateau_energy_obstructions/certificate.json": "a2713d75001eb725cf858d556ea662e0128149102e6892dca544c52a647c6754"
+  },
+  "scope": "Supports the complete analytic U+K_p counterguard on genuine D1 using an inherited audited energy certificate. No new numerical energy evaluation, divergent orbit or convergence claim."
+}

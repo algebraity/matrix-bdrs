@@ -1,0 +1,41 @@
+{
+  "recorded_utc": "2026-11-16T22:57:49.745424+00:00",
+  "reviewer": "root",
+  "status": "PASS",
+  "manifest": "results/general/rank_two_arc_reflection/CHORD_SOURCE_MANIFEST.json",
+  "manifest_sha256": "326a0710a18a254d0d270f332512fe859b4d2c262e4d3f375c88c7879c5a7621",
+  "all6_frozen_hashes_match": true,
+  "full_checker_source_read": "code/general/rank_two_arc_reflection/check_chord_global.py",
+  "checker_sha256": "7bd53aa5abd8c3f004b7e3dc6a967765d1e639a41004682be4a2532e795c18b0",
+  "before_use_mathematics": "Full c769 theorem all3 independent reviews and c250 binding route full root/A3/A4 reviews closed before implementation.",
+  "independent_replay": "ROOT_CHORD_EXACT_REPLAY.json",
+  "started_utc": "2026-11-16T22:57:23.889495+00:00",
+  "stopped_utc": "2026-11-16T22:57:24.029590+00:00",
+  "actual_tool_exit_code": 0,
+  "terminal_consumed": true,
+  "all_non_time_author_fields_equal": true,
+  "checks": [
+    "Literal ranktwo factor supplies positive physical matrix with nonzero endpoint-row2x2minor and exact original target totals1,3,7.",
+    "Eight symbolic rational identities, positive lambda tilt and derivative normalization, coarser strict response rate and literal mixed U/V derivatives are correct.",
+    "Global same endpoint probabilities/covariance and raw affine-mean derivative bind new diagonal-times-correlation inequality without square roots or output-order premise.",
+    "Positive column gauge and raw same-kernel column updates retain W/U and all original scaling factors.",
+    "Fixed profiles constructed from positive row factors prove U=W, exact row/column target sums and same original gauged input.",
+    "Exactly two literal original matrix updates reproduce the cumulative-column seeds/output profiles and positive auxiliary; independent rankone guard avoids divided-width formulas.",
+    "Declared finite models/lists only, no energy/transcendental integration, root, parameter search or solver; all controls are finite binding, not the universal convergence proof."
+  ],
+  "counts": {
+    "fixed_profiles_and_both_original_marginals": 3,
+    "exact_rank_two_minors": 3,
+    "mixed_chi_controls": 21,
+    "independent_Phi_derivative_controls": 21,
+    "global_endpoint_and_normalized_product_controls": 12,
+    "literal_column_map_and_gauge_controls": 12,
+    "raw_beta_mean_derivative_controls": 12,
+    "extended_nonphysical_input_chart_guards": 7,
+    "positive_profile_transition_controls": 4,
+    "literal_original_updates": 2,
+    "same_original_two_profile_prefixes": 1,
+    "rank_one_literal_update_guards": 1
+  },
+  "scope": "All analytic/source/exact root gates for the all-positive rank<=2 theorem. Full specialized ranktwo Lean remains pending and is not identified with the pure-two-row RowParameters proof."
+}

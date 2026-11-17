@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-17T00:28:19.008005+00:00",
+  "reviewer": "Agent4",
+  "source": "code/general/finite_iterate_convergence_certificate/dyadic.py",
+  "sha256": "f74517fb7eafb3f5f80c157c98d82ff958404512811a4dadcc37887a6d89e1e2",
+  "lines_fully_read": 120,
+  "checks": [
+    "strict nonnegative integer precision and exact Fraction endpoint construction",
+    "signed ceil_div/floor rounding with positive scale",
+    "signed integer scalar multiplication and product endpoint bounds",
+    "exact zero/one shortcuts only at fixed denominator",
+    "positive reciprocal lower guard; div evaluates guard before zero-numerator shortcut",
+    "nonempty intersections and optional probability range enclosure",
+    "exact maximum absolute endpoint row norm and integer2*R<=S acceptance"
+  ],
+  "input_invariant": "Internal arithmetic assumes well-formed integer interval tuples at the same scale. Future external schema/caller must validate input types, l<=u, dimensions and provenance of D/probability intersections; this module alone is not a certificate verifier.",
+  "module_imported_or_executed": false,
+  "compiler_solver_or_interval_control_runs": 0,
+  "scope": "Complete source/math gate for the internal primitives only; exact independent Fraction controls owned by root still separate"
+}

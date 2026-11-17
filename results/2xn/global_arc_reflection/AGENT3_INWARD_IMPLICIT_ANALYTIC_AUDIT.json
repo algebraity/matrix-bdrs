@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T22:26:45.629894+00:00",
+  "reviewer": "Agent3",
+  "source": "proofs/2xn/global_arc_reflection/INWARD_IMPLICIT_ENERGY_OBSTRUCTION.md",
+  "sha256": "4df9d15dd9ca2598339b457db271c5cea5062375555e3e95343caa0738749745",
+  "method": "Complete independent eight-section mathematical read only; no duplicate checker replay, root solve, quadrature or compiler. Root/A4 exact/source replays remain separately authored.",
+  "checks": [
+    "All raw finite rational data are positive, predecessor lies inside the SAME absorbing interval, and x=F(y,o),z=F(x,y) is a compatible first-image pair.",
+    "Uniform logistic-to-step speed discrepancy has entire-line integral at most6; this proves the actual arc error at every state.",
+    "Positive-row diagonal inverse is proved across the full integration path by exact finite brackets and matches the extended inverse by uniqueness.",
+    "Potential error7L+3L/8+5L/8=8L and kinetic error169L/40+370<=8L are valid at L>40000.",
+    "Ideal coefficients17/2560-19/3200=9/12800 and finite margin9L\u00b2/12800-16L>L>40000 are correct.",
+    "The two literal original updates retain SAME kernel/row-ratio translation and energy differences.",
+    "The target probability bounds put both steps strictly inward on the same fixed-point side without approximating the fixed point."
+  ],
+  "scope": "Refutes pointwise nonincrease of the OLD implicit arc energy on a genuine unequal-row positive2x3 D1 inward step. No failure of convergence or refutation of directional work/full-excursion payment/new chord-energy proposal is inferred."
+}

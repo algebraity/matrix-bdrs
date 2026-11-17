@@ -1,0 +1,17 @@
+{
+  "status": "PASS full six-section alternative scalar-budget proof review",
+  "recorded_utc": "2026-11-16T21:28:26.764452+00:00",
+  "proof": "proofs/2xn/balanced_logit_force_energy/COMPACT_MINIMUM_ROUTE.md",
+  "proof_sha256": "349ef523b7e710a6a8914afe063677d1819d516e9dcbbda6bca986a4a1291aca",
+  "scope": "The same strict balanced scalar budget, via one closed compact negative-minimum argument. Uses only previously proved explicit logistic/feasible derivatives, comparison point and elementary compactness/local variation. No chosen minimizer differentiation or IFT, no final scalar budget assumed. All physical/original/global scope remains the frozen83 theorem.",
+  "checks": [
+    "The feasible exterior interval moves improve every nonpositive exterior value into0<G<H<Y.",
+    "Negative coercivity includes the chosen triple in the explicit bounded closed Cset.",
+    "H0,GH,Ycap boundaries have nonnegative or strictly positive objective; G0 boundary has a feasible improving right motion.",
+    "Interior G Fermat gives C0 and strict C comparison gives G>ell(H).",
+    "The exact strict mixture variance identity gives positive H partial and an admissible improving LEFT motion even at Hbar.",
+    "After weak nonnegativity the same local G/H motions exclude equality for H>0.",
+    "Reversal and H0 guards match the actual scalar budget; no unequal-row extension or source mutation follows."
+  ],
+  "implementation_choice": "Use this alternative for the new specialized scalar proof, preserving GLOBAL_CONVERGENCE83 and FORMAL_GLOBAL_ROUTE37ff unchanged."
+}

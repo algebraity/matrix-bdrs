@@ -1,0 +1,45 @@
+{
+  "status": "PASS entire six-file analytic core hash closure",
+  "reviewer": "Agent4",
+  "checked_utc": "2026-11-16T21:24:13.607567+00:00",
+  "manifest": "results/2xn/unequal_row_directed_work/COMPATIBLE_SOURCE_MANIFEST.json",
+  "manifest_sha256": "cd8c39d0f5572b84efea454cb309f52b41e879d5d07bec9ff48df6f58fb5fdb0",
+  "files_checked": 6,
+  "checks": [
+    {
+      "path": "proofs/2xn/unequal_row_directed_work/PROOF.md",
+      "sha256": "38fc49e1c6e604833c750d091a74e2cca0c79313d64387083e05114e35708516",
+      "matches": true
+    },
+    {
+      "path": "proofs/2xn/unequal_row_directed_work/PREDECESSOR_ENERGY_TARGET.md",
+      "sha256": "130cfe9fd905a2efeb23292d37f59c3c0491e28b2b5d53f7c3bd5562d7df47a8",
+      "matches": true
+    },
+    {
+      "path": "proofs/2xn/unequal_row_directed_work/RADAU_PREDECESSOR_REDUCTION.md",
+      "sha256": "9f69403a90feea5000f0e6ba2dd80fb901a15c5d89e6d5bc053e30e6dfadca5e",
+      "matches": true
+    },
+    {
+      "path": "proofs/2xn/unequal_row_directed_work/COMPATIBLE_ENERGY_OBSTRUCTION.md",
+      "sha256": "5dfcc6b6376ae4c2a1ced5709e2284c0e541fb3cc4d021e8ede2042e6b10c959",
+      "matches": true
+    },
+    {
+      "path": "code/2xn/unequal_row_directed_work/check_compatible_energy.py",
+      "sha256": "a7fbba08d70447af6afde9f26fe44e0c60b95c02504d55a1b89e28a1c9719e55",
+      "matches": true
+    },
+    {
+      "path": "results/2xn/unequal_row_directed_work/COMPATIBLE_EXACT_CHECK.json",
+      "sha256": "dc29c0c356b39c2e2ea867e7a2ec4dd67ac7d476251270c6660ca26648c04efd",
+      "matches": true
+    }
+  ],
+  "own_new_checker_runs": 0,
+  "solver_calls": 0,
+  "compiler_calls": 0,
+  "scope": "Frozen analytic directed/compatible work core, including the historical conditional D1 and Radau sign targets and their exact compatible direct-energy counterguard. Full unequal-row convergence remains open; no new solver or Lean assertion.",
+  "review_provenance": "Full paper and complete checker-source reads already saved separately. Balanced checker had one independent Agent4 replay; compatible checker execution belongs to Agent2 and was not duplicated."
+}

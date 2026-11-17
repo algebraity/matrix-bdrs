@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "manifest_sha256": "72af7a18426c096c5286d832ec7cb5ec75da8cc22653b550e46868d34df17da6",
+  "files": 50,
+  "lean_modules": 44,
+  "new_bodies": 24,
+  "new_lines": 2859,
+  "dependency_order_checked": true,
+  "errors": [],
+  "no_compiler_run": true
+}

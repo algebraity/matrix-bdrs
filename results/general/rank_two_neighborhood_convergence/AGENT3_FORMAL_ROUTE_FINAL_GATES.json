@@ -1,0 +1,24 @@
+{
+  "recorded_utc": "2026-11-17T00:16:29.758821+00:00",
+  "status": "PASS ALL THREE FULL MATHEMATICAL ROUTE GATES",
+  "source": "proofs/general/rank_two_neighborhood_convergence/FORMAL_ROUTE.md",
+  "sha256": "b091da952e8ca282daf7f18778585a67b56fcffe6c59320889aa6cc0cdb6a6bb",
+  "evidence": {
+    "ROOT_FORMAL_ROUTE_AUDIT.json": {
+      "sha256": "3974f1f97338a897ef061e95bf24b5c4502f77e659e961985ba5df10deb15a07",
+      "status": "PASS ROOT FULL ROUTE REVIEW"
+    },
+    "AGENT2_FORMAL_ROUTE_AUDIT.json": {
+      "sha256": "e962bbf40dbfadcd083500833f232ae18de8aa757d53324d31f5b39a528f2acb",
+      "status": "PASS"
+    },
+    "AGENT4_FORMAL_ROUTE_AUDIT.json": {
+      "sha256": "1930443d403112caf6a1fe6d1fb78f86fc7200c48fdd72e98a997bea39d040ac",
+      "status": "PASS"
+    }
+  },
+  "new_Lean_started": false,
+  "owned_compilers": 0,
+  "dyadic_arithmetic_implementation_authorized": false,
+  "scope": "Complete b091 generic/physical neighborhood and reviewed5349 rational finite-power route. Practical dyadic infinity-row-sum companion remains separate pending source/review."
+}

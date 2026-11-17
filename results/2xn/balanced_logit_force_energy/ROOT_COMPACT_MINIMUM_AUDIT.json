@@ -1,0 +1,18 @@
+{
+  "reviewed_utc": "2026-11-16T21:28:46.234327+00:00",
+  "reviewer": "root",
+  "status": "PASS full six-section independent mathematical review",
+  "source": "proofs/2xn/balanced_logit_force_energy/COMPACT_MINIMUM_ROUTE.md",
+  "source_sha256": "349ef523b7e710a6a8914afe063677d1819d516e9dcbbda6bca986a4a1291aca",
+  "checks": [
+    "Explicit derivatives, open feasible domain and comparison-point sign use only prior frozen analytic Sections2\u20134.",
+    "Exterior improvement takes a hypothetical negative triple to the ordered domain.",
+    "Objective coercivity places it in one bounded closed triple set with Ycap=Hbar+Kbar+1.",
+    "At a negative compact minimum, H=0, G=H, Y=Ycap and G=0 are excluded without open-domain compactness.",
+    "G-Fermat gives C=0; strict C_G and C(H,ell(H))<0 give G>ell(H).",
+    "Exact mixture variance gives partial_H objective>0. A small leftward H motion is admissible even at H=Hbar, contradicting minimality.",
+    "After weak nonnegativity, the same local G/H motions exclude equality.",
+    "The route proves the same scalar budget without chosen-minimum differentiability/IFT. Physical envelope, compact aperiodic completion and original-client gates remain required."
+  ],
+  "full_balanced_lean_status": "Pending; no compiler or universal formal gate inferred from this paper review."
+}

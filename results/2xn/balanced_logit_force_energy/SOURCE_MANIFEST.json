@@ -1,0 +1,12 @@
+{
+  "recorded_utc": "2026-11-16T21:00:14.918992+00:00",
+  "scope": "Complete analytic balanced-row all-positive2xn convergence core, all positive column targets/starts and contrasts. Unequal row targets and full specialized Lean remain separate. These six source files freeze the new core, not a claim of a complete Lean dependency closure.",
+  "files": {
+    "proofs/2xn/balanced_logit_force_energy/GLOBAL_CONVERGENCE.md": "83a99e2599fc10fab255c6f66e43d5397673ace57d888808f06aecbbb94fa209",
+    "proofs/2xn/balanced_logit_energy/PROOF.md": "a2b9a76c4c5d600f695f8ac738173996614fadd835f425ee1385db7213f3145c",
+    "proofs/2xn/balanced_logit_force_energy/CALCULUS_REDUCTION.md": "ac9709c24b87a80ee02927bd2b250eaaefa479e8e11195ac21700866c13ae16e",
+    "proofs/2xn/balanced_logit_force_energy/SMALL_DISPLACEMENT.md": "dc28f0a1fac96b9e9beaac532b40f3c040f96f8400d6f629b84a8b80537d3050",
+    "code/2xn/balanced_logit_force_energy/check.py": "71aa55c39736082e74596abed6c00266fe4319acee94d2041acadb6e9a5a1095",
+    "results/2xn/balanced_logit_force_energy/EXACT_CHECK.json": "93b0355bb35975e18b161e4db4032114aba991f0d43e51290dd503f18fdb6d16"
+  }
+}

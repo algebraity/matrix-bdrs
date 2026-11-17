@@ -1,0 +1,21 @@
+{
+  "recorded_utc": "2026-11-17T00:15:57.995415+00:00",
+  "status": "PASS ROOT FULL ROUTE REVIEW",
+  "reviewer": "root",
+  "source": "proofs/general/rank_two_neighborhood_convergence/FORMAL_ROUTE.md",
+  "source_sha256": "b091da952e8ca282daf7f18778585a67b56fcffe6c59320889aa6cc0cdb6a6bb",
+  "sections_fully_read": 9,
+  "lines": 504,
+  "semantic_checks": [
+    "Exact column-gauge/original matrix ratio supplies all-pairs attraction; positive max-ratio argument supplies unique direction.",
+    "Actual joint physical C1, Gram/variance and zero-safe modal fixed norm are explicit new proof obligations.",
+    "Fixed-center Banach self-map plus base finite cover transfers global attraction without an IFT or assumed uniform entry.",
+    "R1_original retains same K/start and both original unnormalized targets.",
+    "Uniform compact rank2 tube, correct three-row/column singular corrections and rank3 entry perturbations are separate derived clients.",
+    "Actual-state finite derivative product and complete rational interval cover give whole-history finite-power soundness/completeness."
+  ],
+  "other_peer_evidence": "A4 full b091 receipt present; A2 full b091 route receipt not found as of this audit, requested explicitly. c851/5349 A2 analytic gates do not substitute for a full formal-route review.",
+  "new_Lean_authorized_by_this_receipt_alone": false,
+  "new_dyadic_infinity_variant": "Separate complete before-code companion under preparation.",
+  "compiler_or_solver_invoked": false
+}

@@ -1,0 +1,554 @@
+{
+  "recorded_utc": "2026-11-16T22:21:43.795955+00:00",
+  "scope": "General SAME finite-measure endpoint Pearson correlation is ordered toward its base state, including repeated ratio classes and endpoint probabilities0/1. The actual matched reflection obeys its derived Pearson bound. For arbitrary positive row parameters, the SAME actual ordered diagonal/lag derivative product is positive and at most the explicit correlationRate=(AD-BC)/(AD+BC)<1 whenever the actual output is between the matched input and lag. This rate is coarser than the sharp square-root rate in0975. The actual global diagonal has a derived unique restoring fixed point, an open order-convex range and its actual inverse-force integral potential. Exact positive/negative finite-speed work, compensated interval decay, and strict outward/fixed-point-crossing losses are proved for this SAME implicit energy. Literal physical-scalar and SAME original K/start/r/c history clients discharge normalization and the finite interval prefix. A finite-extrema constructor covers every positive nonconstant finite two-row kernel, arbitrary positive target row ratio, column targets and starts. No symmetry/contrast/balance/three-support restriction, independent contraction/energy/velocity/budget premise, equal-total assumption, or universal scalar-convergence hypothesis is used in these functional work statements. Constant-ratio kernels are outside the positive-variance arc definition; their prior convergence result is unchanged. Strict rich-support correlation MVT and two-class equality clients are not explicit final tops. Turn/rest classification, inward same-side work payment, full-excursion/global unequal-row convergence, solver verdicts, runtime edits and README claims are excluded.",
+  "implementation_route": "Frozen0975 theorem via approved direct-Hankel7d7f route; separate elementary coarser same-parameter diagonal rate. Generic range inverse is instantiated on the actual physical diagonal. Both speed orientations use one signed coordinate; original prefix is derived from the deterministic SAME original scalar history.",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "new_sources": [
+    "lean/2xn/global_arc_reflection/ActualCorrelation.lean",
+    "lean/2xn/global_arc_reflection/CorrelationAlgebra.lean",
+    "lean/2xn/global_arc_reflection/CorrelationDiagonal.lean",
+    "lean/2xn/global_arc_reflection/CorrelationMoments.lean",
+    "lean/2xn/global_arc_reflection/CorrelationMonotonicity.lean",
+    "lean/2xn/global_arc_reflection/CorrelationReflection.lean",
+    "lean/2xn/global_arc_reflection/EndpointCovarianceCalculus.lean",
+    "lean/2xn/global_arc_reflection/EndpointProbability.lean",
+    "lean/2xn/global_arc_reflection/GeneralCorrelationWork.lean",
+    "lean/2xn/global_arc_reflection/ImplicitSpeedWork.lean",
+    "lean/2xn/global_arc_reflection/ImplicitWorkOrder.lean",
+    "lean/2xn/global_arc_reflection/MonotoneRangeInverse.lean",
+    "lean/2xn/global_arc_reflection/OriginalCorrelationWork.lean",
+    "lean/2xn/global_arc_reflection/PhysicalCorrelationWork.lean",
+    "lean/2xn/global_arc_reflection/PhysicalImplicitGeometry.lean"
+  ],
+  "new_source_line_count": 1869,
+  "dependency_order": [
+    "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean",
+    "lean/2xn/conditional_kappa_sign/GramMoments.lean",
+    "lean/2xn/global_arc_reflection/ArcModel.lean",
+    "lean/2xn/conditional_kappa_sign/PowerMoments.lean",
+    "lean/2xn/global_arc_reflection/ArcDifferentiation.lean",
+    "lean/2xn/global_arc_reflection/ArcRealLine.lean",
+    "lean/2xn/global_arc_reflection/ArcHilbertArc.lean",
+    "lean/2xn/global_arc_reflection/ArcMeanInverse.lean",
+    "lean/2xn/global_arc_reflection/ArcCovarianceTools.lean",
+    "lean/2xn/global_arc_reflection/EndpointProbability.lean",
+    "lean/2xn/global_arc_reflection/CorrelationAlgebra.lean",
+    "lean/2xn/global_arc_reflection/CorrelationMoments.lean",
+    "lean/2xn/global_arc_reflection/ActualCorrelation.lean",
+    "lean/2xn/global_arc_reflection/EndpointCovarianceCalculus.lean",
+    "lean/2xn/global_arc_reflection/CorrelationMonotonicity.lean",
+    "lean/2xn/global_arc_reflection/ArcMatch.lean",
+    "lean/2xn/global_arc_reflection/ArcEffectiveInput.lean",
+    "lean/2xn/global_arc_reflection/ArcCoordinates.lean",
+    "lean/2xn/global_arc_reflection/ArcSOSAlgebra.lean",
+    "lean/2xn/global_arc_reflection/ArcSOSGap.lean",
+    "lean/2xn/global_arc_reflection/ArcPhysicalCovariance.lean",
+    "lean/2xn/global_arc_reflection/ArcReflection.lean",
+    "lean/2xn/global_arc_reflection/CorrelationReflection.lean",
+    "lean/2xn/global_arc_reflection/ArcRowResponse.lean",
+    "lean/2x3/arc_minimum_convergence/HilbertDiagonal.lean",
+    "lean/2x3/arc_minimum_convergence/ThreeMasses.lean",
+    "lean/2x3/arc_minimum_convergence/ThreeSpeed.lean",
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+    "lean/general/dynamics/Cycle.lean",
+    "lean/2xn/threshold_jump_energy/ForcedOutputEnergy.lean",
+    "lean/2xn/threshold_jump_energy/PullbackOutputPotential.lean",
+    "lean/2x3/arc_minimum_convergence/DampedPullback.lean",
+    "lean/2x3/arc_minimum_convergence/FactorizedConvergence.lean",
+    "lean/2x3/arc_minimum_convergence/ArcMinimumDiagonal.lean",
+    "lean/2xn/global_arc_reflection/CorrelationDiagonal.lean",
+    "lean/2xn/global_arc_reflection/MonotoneRangeInverse.lean",
+    "lean/2xn/global_arc_reflection/PhysicalImplicitGeometry.lean",
+    "lean/2xn/global_arc_reflection/ImplicitSpeedWork.lean",
+    "lean/2xn/global_arc_reflection/ImplicitWorkOrder.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean",
+    "lean/2xn/row_ratio_reduction/RowRatio.lean",
+    "lean/2x3/arc_minimum_convergence/PhysicalScalarChart.lean",
+    "lean/2xn/global_arc_reflection/PhysicalCorrelationWork.lean",
+    "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean",
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+    "lean/2x2/implicit_energy/ScalarBridge.lean",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+    "lean/2xn/no_period_four/TwoRowProperties.lean",
+    "lean/2xn/no_period_four/TwoRowDiagonal.lean",
+    "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean",
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean",
+    "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean",
+    "lean/2xn/scalar_convergence_transfer/TwoRowConvergenceTransfer.lean",
+    "lean/2xn/global_arc_reflection/OriginalCorrelationWork.lean",
+    "lean/2xn/global_arc_reflection/GeneralCorrelationWork.lean"
+  ],
+  "local_import_closure": [
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+    "lean/2x2/implicit_energy/ScalarBridge.lean",
+    "lean/2x3/arc_minimum_convergence/ArcMinimumDiagonal.lean",
+    "lean/2x3/arc_minimum_convergence/DampedPullback.lean",
+    "lean/2x3/arc_minimum_convergence/FactorizedConvergence.lean",
+    "lean/2x3/arc_minimum_convergence/HilbertDiagonal.lean",
+    "lean/2x3/arc_minimum_convergence/PhysicalScalarChart.lean",
+    "lean/2x3/arc_minimum_convergence/ThreeMasses.lean",
+    "lean/2x3/arc_minimum_convergence/ThreeSpeed.lean",
+    "lean/2xn/conditional_kappa_sign/GramMoments.lean",
+    "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean",
+    "lean/2xn/conditional_kappa_sign/PowerMoments.lean",
+    "lean/2xn/global_arc_reflection/ActualCorrelation.lean",
+    "lean/2xn/global_arc_reflection/ArcCoordinates.lean",
+    "lean/2xn/global_arc_reflection/ArcCovarianceTools.lean",
+    "lean/2xn/global_arc_reflection/ArcDifferentiation.lean",
+    "lean/2xn/global_arc_reflection/ArcEffectiveInput.lean",
+    "lean/2xn/global_arc_reflection/ArcHilbertArc.lean",
+    "lean/2xn/global_arc_reflection/ArcMatch.lean",
+    "lean/2xn/global_arc_reflection/ArcMeanInverse.lean",
+    "lean/2xn/global_arc_reflection/ArcModel.lean",
+    "lean/2xn/global_arc_reflection/ArcPhysicalCovariance.lean",
+    "lean/2xn/global_arc_reflection/ArcRealLine.lean",
+    "lean/2xn/global_arc_reflection/ArcReflection.lean",
+    "lean/2xn/global_arc_reflection/ArcRowResponse.lean",
+    "lean/2xn/global_arc_reflection/ArcSOSAlgebra.lean",
+    "lean/2xn/global_arc_reflection/ArcSOSGap.lean",
+    "lean/2xn/global_arc_reflection/CorrelationAlgebra.lean",
+    "lean/2xn/global_arc_reflection/CorrelationDiagonal.lean",
+    "lean/2xn/global_arc_reflection/CorrelationMoments.lean",
+    "lean/2xn/global_arc_reflection/CorrelationMonotonicity.lean",
+    "lean/2xn/global_arc_reflection/CorrelationReflection.lean",
+    "lean/2xn/global_arc_reflection/EndpointCovarianceCalculus.lean",
+    "lean/2xn/global_arc_reflection/EndpointProbability.lean",
+    "lean/2xn/global_arc_reflection/GeneralCorrelationWork.lean",
+    "lean/2xn/global_arc_reflection/ImplicitSpeedWork.lean",
+    "lean/2xn/global_arc_reflection/ImplicitWorkOrder.lean",
+    "lean/2xn/global_arc_reflection/MonotoneRangeInverse.lean",
+    "lean/2xn/global_arc_reflection/OriginalCorrelationWork.lean",
+    "lean/2xn/global_arc_reflection/PhysicalCorrelationWork.lean",
+    "lean/2xn/global_arc_reflection/PhysicalImplicitGeometry.lean",
+    "lean/2xn/no_period_four/TwoRowDiagonal.lean",
+    "lean/2xn/no_period_four/TwoRowProperties.lean",
+    "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean",
+    "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean",
+    "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean",
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+    "lean/2xn/row_ratio_reduction/RowRatio.lean",
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean",
+    "lean/2xn/scalar_convergence_transfer/TwoRowConvergenceTransfer.lean",
+    "lean/2xn/threshold_jump_energy/ForcedOutputEnergy.lean",
+    "lean/2xn/threshold_jump_energy/PullbackOutputPotential.lean",
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean"
+  ],
+  "local_import_edges": [
+    [
+      "lean/2xn/global_arc_reflection/GeneralCorrelationWork.lean",
+      "lean/2xn/global_arc_reflection/OriginalCorrelationWork.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/OriginalCorrelationWork.lean",
+      "lean/2xn/global_arc_reflection/PhysicalCorrelationWork.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/PhysicalCorrelationWork.lean",
+      "lean/2xn/global_arc_reflection/ImplicitWorkOrder.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ImplicitWorkOrder.lean",
+      "lean/2xn/global_arc_reflection/ImplicitSpeedWork.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ImplicitSpeedWork.lean",
+      "lean/2xn/global_arc_reflection/PhysicalImplicitGeometry.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/PhysicalImplicitGeometry.lean",
+      "lean/2xn/global_arc_reflection/CorrelationDiagonal.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/CorrelationDiagonal.lean",
+      "lean/2xn/global_arc_reflection/CorrelationReflection.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/CorrelationReflection.lean",
+      "lean/2xn/global_arc_reflection/CorrelationMonotonicity.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/CorrelationMonotonicity.lean",
+      "lean/2xn/global_arc_reflection/EndpointCovarianceCalculus.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/EndpointCovarianceCalculus.lean",
+      "lean/2xn/global_arc_reflection/ActualCorrelation.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ActualCorrelation.lean",
+      "lean/2xn/global_arc_reflection/EndpointProbability.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/EndpointProbability.lean",
+      "lean/2xn/global_arc_reflection/ArcHilbertArc.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcHilbertArc.lean",
+      "lean/2xn/global_arc_reflection/ArcDifferentiation.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcDifferentiation.lean",
+      "lean/2xn/global_arc_reflection/ArcModel.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcModel.lean",
+      "lean/2xn/conditional_kappa_sign/GramMoments.lean"
+    ],
+    [
+      "lean/2xn/conditional_kappa_sign/GramMoments.lean",
+      "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcDifferentiation.lean",
+      "lean/2xn/conditional_kappa_sign/PowerMoments.lean"
+    ],
+    [
+      "lean/2xn/conditional_kappa_sign/PowerMoments.lean",
+      "lean/2xn/conditional_kappa_sign/GramMoments.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcHilbertArc.lean",
+      "lean/2xn/global_arc_reflection/ArcRealLine.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/EndpointProbability.lean",
+      "lean/2xn/global_arc_reflection/ArcMeanInverse.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcMeanInverse.lean",
+      "lean/2xn/global_arc_reflection/ArcDifferentiation.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcMeanInverse.lean",
+      "lean/2xn/global_arc_reflection/ArcRealLine.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/EndpointProbability.lean",
+      "lean/2xn/global_arc_reflection/ArcCovarianceTools.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcCovarianceTools.lean",
+      "lean/2xn/global_arc_reflection/ArcModel.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ActualCorrelation.lean",
+      "lean/2xn/global_arc_reflection/CorrelationMoments.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/CorrelationMoments.lean",
+      "lean/2xn/global_arc_reflection/CorrelationAlgebra.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/CorrelationAlgebra.lean",
+      "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/CorrelationMoments.lean",
+      "lean/2xn/conditional_kappa_sign/GramMoments.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/CorrelationMoments.lean",
+      "lean/2xn/global_arc_reflection/ArcCovarianceTools.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/CorrelationReflection.lean",
+      "lean/2xn/global_arc_reflection/ArcReflection.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcReflection.lean",
+      "lean/2xn/global_arc_reflection/ArcCoordinates.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcCoordinates.lean",
+      "lean/2xn/global_arc_reflection/ArcEffectiveInput.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcEffectiveInput.lean",
+      "lean/2xn/global_arc_reflection/ArcMeanInverse.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcEffectiveInput.lean",
+      "lean/2xn/global_arc_reflection/ArcMatch.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcMatch.lean",
+      "lean/2xn/global_arc_reflection/ArcDifferentiation.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcCoordinates.lean",
+      "lean/2xn/global_arc_reflection/ArcHilbertArc.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcReflection.lean",
+      "lean/2xn/global_arc_reflection/ArcPhysicalCovariance.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcPhysicalCovariance.lean",
+      "lean/2xn/global_arc_reflection/ArcSOSGap.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcSOSGap.lean",
+      "lean/2xn/global_arc_reflection/ArcSOSAlgebra.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcSOSGap.lean",
+      "lean/2xn/global_arc_reflection/ArcCovarianceTools.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcPhysicalCovariance.lean",
+      "lean/2xn/global_arc_reflection/ArcEffectiveInput.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/CorrelationDiagonal.lean",
+      "lean/2x3/arc_minimum_convergence/ArcMinimumDiagonal.lean"
+    ],
+    [
+      "lean/2x3/arc_minimum_convergence/ArcMinimumDiagonal.lean",
+      "lean/2x3/arc_minimum_convergence/HilbertDiagonal.lean"
+    ],
+    [
+      "lean/2x3/arc_minimum_convergence/HilbertDiagonal.lean",
+      "lean/2xn/global_arc_reflection/ArcRowResponse.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcRowResponse.lean",
+      "lean/2xn/global_arc_reflection/ArcDifferentiation.lean"
+    ],
+    [
+      "lean/2x3/arc_minimum_convergence/ArcMinimumDiagonal.lean",
+      "lean/2x3/arc_minimum_convergence/ThreeSpeed.lean"
+    ],
+    [
+      "lean/2x3/arc_minimum_convergence/ThreeSpeed.lean",
+      "lean/2x3/arc_minimum_convergence/ThreeMasses.lean"
+    ],
+    [
+      "lean/2x3/arc_minimum_convergence/ThreeMasses.lean",
+      "lean/2xn/global_arc_reflection/ArcHilbertArc.lean"
+    ],
+    [
+      "lean/2x3/arc_minimum_convergence/ArcMinimumDiagonal.lean",
+      "lean/2xn/global_arc_reflection/ArcReflection.lean"
+    ],
+    [
+      "lean/2x3/arc_minimum_convergence/ArcMinimumDiagonal.lean",
+      "lean/2x3/arc_minimum_convergence/FactorizedConvergence.lean"
+    ],
+    [
+      "lean/2x3/arc_minimum_convergence/FactorizedConvergence.lean",
+      "lean/2x3/arc_minimum_convergence/DampedPullback.lean"
+    ],
+    [
+      "lean/2x3/arc_minimum_convergence/DampedPullback.lean",
+      "lean/2xn/threshold_jump_energy/PullbackOutputPotential.lean"
+    ],
+    [
+      "lean/2xn/threshold_jump_energy/PullbackOutputPotential.lean",
+      "lean/2xn/threshold_jump_energy/ForcedOutputEnergy.lean"
+    ],
+    [
+      "lean/2xn/threshold_jump_energy/ForcedOutputEnergy.lean",
+      "lean/2x2/implicit_energy/ImplicitEnergy.lean"
+    ],
+    [
+      "lean/2xn/threshold_jump_energy/ForcedOutputEnergy.lean",
+      "lean/general/dynamics/Cycle.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/PhysicalImplicitGeometry.lean",
+      "lean/2xn/global_arc_reflection/MonotoneRangeInverse.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/MonotoneRangeInverse.lean",
+      "lean/2xn/global_arc_reflection/ArcRealLine.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/PhysicalCorrelationWork.lean",
+      "lean/2x3/arc_minimum_convergence/PhysicalScalarChart.lean"
+    ],
+    [
+      "lean/2x3/arc_minimum_convergence/PhysicalScalarChart.lean",
+      "lean/2xn/global_arc_reflection/ArcRowResponse.lean"
+    ],
+    [
+      "lean/2x3/arc_minimum_convergence/PhysicalScalarChart.lean",
+      "lean/2xn/global_arc_reflection/ArcMatch.lean"
+    ],
+    [
+      "lean/2x3/arc_minimum_convergence/PhysicalScalarChart.lean",
+      "lean/2xn/row_ratio_reduction/RowRatio.lean"
+    ],
+    [
+      "lean/2xn/row_ratio_reduction/RowRatio.lean",
+      "lean/general/projective_reduction/ProjectiveReduction.lean"
+    ],
+    [
+      "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "lean/general/dynamics/Dynamics.lean"
+    ],
+    [
+      "lean/general/dynamics/Dynamics.lean",
+      "lean/general/dynamics/Cycle.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/OriginalCorrelationWork.lean",
+      "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean"
+    ],
+    [
+      "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean",
+      "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean"
+    ],
+    [
+      "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean",
+      "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean"
+    ],
+    [
+      "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean",
+      "lean/general/dynamics/Cycle.lean"
+    ],
+    [
+      "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean",
+      "lean/2xn/no_period_four/TwoRowDiagonal.lean"
+    ],
+    [
+      "lean/2xn/no_period_four/TwoRowDiagonal.lean",
+      "lean/2xn/no_period_four/TwoRowProperties.lean"
+    ],
+    [
+      "lean/2xn/no_period_four/TwoRowProperties.lean",
+      "lean/2xn/row_ratio_reduction/ColumnEquations.lean"
+    ],
+    [
+      "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+      "lean/2xn/row_ratio_reduction/RowRatio.lean"
+    ],
+    [
+      "lean/2xn/no_period_four/TwoRowProperties.lean",
+      "lean/mx2/implicit_energy_extension/TwoColumn.lean"
+    ],
+    [
+      "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+      "lean/2x2/implicit_energy/ScalarBridge.lean"
+    ],
+    [
+      "lean/2x2/implicit_energy/ScalarBridge.lean",
+      "lean/2x2/implicit_energy/ImplicitEnergy.lean"
+    ],
+    [
+      "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean",
+      "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean"
+    ],
+    [
+      "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean",
+      "lean/2xn/row_ratio_reduction/RowRatio.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/OriginalCorrelationWork.lean",
+      "lean/2xn/scalar_convergence_transfer/TwoRowConvergenceTransfer.lean"
+    ],
+    [
+      "lean/2xn/scalar_convergence_transfer/TwoRowConvergenceTransfer.lean",
+      "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean"
+    ]
+  ],
+  "top_theorems": [
+    "BDRS.GlobalArc.Model.endpointCov_pos",
+    "BDRS.GlobalArc.Model.endpointNumerator_sign",
+    "BDRS.GlobalArc.Model.correlation_between",
+    "BDRS.GlobalArc.Model.reflection_lag_correlation_between",
+    "BDRS.GlobalArc.RowParameters.correlationRate_bounds",
+    "BDRS.GlobalArc.Model.actual_ordered_coupled_slope",
+    "BDRS.GlobalArc.Model.implicitStar_fixed",
+    "BDRS.GlobalArc.Model.implicitPotential_derivative",
+    "BDRS.GlobalArc.Model.implicitPotential_pos",
+    "BDRS.GlobalArc.Model.speedWork_derivative",
+    "BDRS.GlobalArc.Model.speedWork_interval_bound",
+    "BDRS.GlobalArc.Model.actual_implicit_energy_outward",
+    "BDRS.GlobalArc.Model.actual_implicit_energy_crossing",
+    "BDRS.GlobalArc.Model.physicalArc_scalarMap",
+    "BDRS.GlobalArc.Model.originalWorkArc_spec",
+    "BDRS.GlobalArc.Model.original_outward_implicit_work",
+    "BDRS.GlobalArc.Model.original_crossing_implicit_work",
+    "BDRS.GlobalArc.positive_endpoint_model_exists",
+    "BDRS.GlobalArc.original_general_directional_work"
+  ],
+  "old_reference_manifest": "results/2x3/arc_minimum_convergence/LEAN_SOURCE_MANIFEST.json",
+  "old_sources_unchanged_from_reference": 41,
+  "files": {
+    "code/2xn/global_arc_reflection/check_correlation_lean.sh": "132da80e45323aeda495eb70170feef9b44c61e2742c7bb342987b18f6f856b9",
+    "code/2xn/global_arc_reflection/check_correlation_work.py": "7f713edff3e92a64849323d2d25764a5292cfb7ac5ba8f3df74610088ec62340",
+    "code/general/lean/check.sh": "130172884add6046fbc2183a354c23bca6c0520d85d2d5b73d5e824f501446ff",
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean": "955493351a6f89eb2a462336a6e566fb86e0416a164a3117021b84a0c3e2d3df",
+    "lean/2x2/implicit_energy/ScalarBridge.lean": "df3c13c90e41e7b8ea1ac691a5fe4e6df20b8719cd31ae93518ff090d0ab410b",
+    "lean/2x3/arc_minimum_convergence/ArcMinimumDiagonal.lean": "fb7372d58cac5724aec7146452101686be0f855dd6249a1c2101ed8d54cedaaa",
+    "lean/2x3/arc_minimum_convergence/DampedPullback.lean": "48b51b6f5189a68c2b54b99fe23e64486241fc77510430d8f5446bd596eb1ed8",
+    "lean/2x3/arc_minimum_convergence/FactorizedConvergence.lean": "12566ab82664ac7502acf405cdff13a6c441d638d99735ae8ef091bbe56b9e42",
+    "lean/2x3/arc_minimum_convergence/HilbertDiagonal.lean": "811dad121b99cdfc3033daa3dfaf8070620a90844b0bceee3b766691745c7225",
+    "lean/2x3/arc_minimum_convergence/PhysicalScalarChart.lean": "6b75132be96ba4d8d6c69fdccbaaab76a0b3e82660a1059d87b0d7e4698e056c",
+    "lean/2x3/arc_minimum_convergence/ThreeMasses.lean": "a8a6b08e914d91b679f3664152d52d25c9ca8d1836085fbca9ccf606ff763ea2",
+    "lean/2x3/arc_minimum_convergence/ThreeSpeed.lean": "e56b82c1d9039f2b167cdb93c20ece8df5cd07a6a519437f569a6cfb30c776e8",
+    "lean/2xn/conditional_kappa_sign/GramMoments.lean": "a47aa90f38f3389c7ff382227159c7cdf8f01d263fb714bad9dd4d9091ea5492",
+    "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean": "7f856817709de5779ef7fabf2cea67533420e71dccc6d3340f9fec3408c8f19f",
+    "lean/2xn/conditional_kappa_sign/PowerMoments.lean": "7f5318c8ddb2d8d19f809c51f22003ee0e69c4cb60471a76bfa5072d5c1cfaa6",
+    "lean/2xn/global_arc_reflection/ActualCorrelation.lean": "4a686bd9fc3e662dbe41e308da5888189299b8055275de85b88fc2bb293158c7",
+    "lean/2xn/global_arc_reflection/ArcCoordinates.lean": "1ae3bfdaad902928f19786323d6303fba4e22f60823db5d0a7c1daac04f2740e",
+    "lean/2xn/global_arc_reflection/ArcCovarianceTools.lean": "36917206fcf42fc260861c3a844026631bfe36f8d16b5acda4e5b93eecf8a470",
+    "lean/2xn/global_arc_reflection/ArcDifferentiation.lean": "c2c00b26b11e0d19ffbbdbf15e5485684b544883dfee120998880f1d06dab3e7",
+    "lean/2xn/global_arc_reflection/ArcEffectiveInput.lean": "0c80e449c5563ad06fac641bf7d97c728553a11f923d91c398f499f64852063b",
+    "lean/2xn/global_arc_reflection/ArcHilbertArc.lean": "d113e1d31c941ecabe41e9a09d9133a888bb92fc44506f5722204a8d5180a0fb",
+    "lean/2xn/global_arc_reflection/ArcMatch.lean": "cd037cfc4db683b0e0ace56256e5ca07b9f08bb812127636445e3eab69473713",
+    "lean/2xn/global_arc_reflection/ArcMeanInverse.lean": "e604e39fa6c4769f6b12b5875cd802c5d5f3c029eb8cb5d8994bdccd2f26cd64",
+    "lean/2xn/global_arc_reflection/ArcModel.lean": "dfc7cb3d8325d7a7557955e1b910e53ffbf9b70d4e090a40d8f73c976aad850c",
+    "lean/2xn/global_arc_reflection/ArcPhysicalCovariance.lean": "500874c428dac406094f9a92ea0d22103cddca89d8f856b0b70238761daf8577",
+    "lean/2xn/global_arc_reflection/ArcRealLine.lean": "4df4679a9190a75b86d4406379686249543388d84d70ac0b94ee031dc7663deb",
+    "lean/2xn/global_arc_reflection/ArcReflection.lean": "64fca9ad8d49352bfd29fb687cec9ee39d143d3b9f1b4a740084a74f66b1bef6",
+    "lean/2xn/global_arc_reflection/ArcRowResponse.lean": "bfbf215f0a814530f0106dce50141ce97fa93e8957dc260464af4ff1660b1a65",
+    "lean/2xn/global_arc_reflection/ArcSOSAlgebra.lean": "85207d673069b6bc79928427321ed2dddcc0188acd8f817d060036a99f4773c4",
+    "lean/2xn/global_arc_reflection/ArcSOSGap.lean": "e34911755691b1fdf4a83abf5eb2aea2d5327a53722d6b4aeeb5075a927ecbfa",
+    "lean/2xn/global_arc_reflection/CorrelationAlgebra.lean": "2d659ab0883f34fb308939db700dea7917a4800603d7ae7a184eeec7cdc1fb13",
+    "lean/2xn/global_arc_reflection/CorrelationDiagonal.lean": "d54b79564a7012880b9625a117cdeca8c8299e9252f723cee1b4e31fd7d0dc50",
+    "lean/2xn/global_arc_reflection/CorrelationMoments.lean": "9738615929d3c8f1edd40b260ce3f0f7c81aa68448f4104accd3ed4ef9a4ccfa",
+    "lean/2xn/global_arc_reflection/CorrelationMonotonicity.lean": "af3690e111ef162c510b95fabfa51f19147d5235c024cdf35f0f82b36cace8a4",
+    "lean/2xn/global_arc_reflection/CorrelationReflection.lean": "74d8c65cd8dd2fc4c56eb9cb414526abfac4264b1e8a105914a41f0cc7d3919a",
+    "lean/2xn/global_arc_reflection/EndpointCovarianceCalculus.lean": "fdcd6852b75141792d02a228fe4a4e7c8be7c65bf970923b164be97aa07a3e81",
+    "lean/2xn/global_arc_reflection/EndpointProbability.lean": "eabed8997f030cc959486e447d2adeda2c1a27a5e3ab692e34410a341f8b2e1f",
+    "lean/2xn/global_arc_reflection/GeneralCorrelationWork.lean": "cfdf7574cce7fbe64ae0f65e4263552d468edcbc0e2ff8aa1b188ee359f2a5d5",
+    "lean/2xn/global_arc_reflection/ImplicitSpeedWork.lean": "c349b69483bb5dd1b9fc254856371978cb94b84b06b0dd44c6ab03207d5e21cc",
+    "lean/2xn/global_arc_reflection/ImplicitWorkOrder.lean": "3c26e750474949f05eca3b84f2d826c3201d1408cc0dbccac9871bcda06d9185",
+    "lean/2xn/global_arc_reflection/MonotoneRangeInverse.lean": "b3f4468e042bbcbce71f85b73da0a12cbe58f0b0a25770e77a30488d70c8de70",
+    "lean/2xn/global_arc_reflection/OriginalCorrelationWork.lean": "f58f3222058f044c0ef981d65963dab0f4a5e249703c5d1653b4f0c3d579c380",
+    "lean/2xn/global_arc_reflection/PhysicalCorrelationWork.lean": "93612cc2f8565e3935467221187e55a801030f08ac4a484640d17f13140a9e46",
+    "lean/2xn/global_arc_reflection/PhysicalImplicitGeometry.lean": "706a355d5ac0e6fbcff39186c3bd2edd44ae9483b1320daa98efdcba03c10f8a",
+    "lean/2xn/no_period_four/TwoRowDiagonal.lean": "aaae90fca81c6609b45ba2cae86813d83d46e9125c52ab98dde87251867f0f79",
+    "lean/2xn/no_period_four/TwoRowProperties.lean": "295169b1b4828aee094285ab4913c599252a673b06268e3350f21276beede445",
+    "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean": "19224f555f01120daa8681d85161690be4515c7d56e9227f91ed10310df5541d",
+    "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean": "2d238f2091a28c0160509e591660956e0f7927b4978b2039bb4eed461bcf31af",
+    "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean": "8981f62843e44b6b768e732d6cf16992d4ff8197dc6848b26ad1aa3303fbd008",
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean": "b40d6dd469ee6258e08fdb4827d63a14be9f72242f601a2c03eadf2fe3042e0c",
+    "lean/2xn/row_ratio_reduction/RowRatio.lean": "344fe151fa37a2011ca77ae1a87bf6752d767006929fca8f16d0a2257f20968a",
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean": "71ab7e2a9daeef0466a8027c2c6ef3ce28c89334a63e2b0f9ca7ba88bcc61b91",
+    "lean/2xn/scalar_convergence_transfer/TwoRowConvergenceTransfer.lean": "4978cb0d667874fc5797a16f5f534c69e96d0b042a7126a2fa9db321329f0738",
+    "lean/2xn/threshold_jump_energy/ForcedOutputEnergy.lean": "e5ebf813fa7390ad24331da40179a7cbaf6362fbcb89764dab60174f902b1072",
+    "lean/2xn/threshold_jump_energy/PullbackOutputPotential.lean": "df30debc651329fae8d4bcbd682c9a980d4a8e2659d89b3fe97c3ad7afc8e795",
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean": "121ab3dbec004fd5d0a01ee8d644cfd2b8154b5f95d2eab15ba893b4beb5fa33",
+    "proofs/2xn/global_arc_reflection/CORRELATION_AND_EXCURSION_WORK.md": "09753026c5192455a93ec5b70e72d50383fa7d1ed59ba4c79f4594e365a068e9",
+    "proofs/2xn/global_arc_reflection/CORRELATION_DIAGONAL_RATE.md": "4ed4437980141c89f3fec50dbb9c92ffa88592245253b58f684a66e4590fe576",
+    "proofs/2xn/global_arc_reflection/CORRELATION_HANKEL_ROUTE.md": "7d7fbb41c0f2d7db689b0eb68c8e195d1b0ee651b96bf526418c7ba3c96341a5",
+    "proofs/2xn/global_arc_reflection/IMPLICIT_ENERGY_TARGET.md": "d16b020c90c0663553a62e6debf97e569c5b28afbb24bc6bccbee01c527a6e12",
+    "proofs/2xn/global_arc_reflection/PROOF.md": "5cf7f8cfb15a99cd0dea169a8b159098fc4f15ad2598b1994d016f86fa0181ad",
+    "results/2x3/arc_minimum_convergence/LEAN_SOURCE_MANIFEST.json": "72af7a18426c096c5286d832ec7cb5ec75da8cc22653b550e46868d34df17da6",
+    "results/2xn/global_arc_reflection/CORRELATION_EXACT_CHECK.json": "b3ce8959188910280adddb77544d6ee0f35ac21a4873b22504f553a9d9fc1b78",
+    "results/2xn/global_arc_reflection/CORRELATION_SOURCE_MANIFEST.json": "7cb8732d19497516160eb14b63f844918f5ef0d218a894553f54c71f172caef1"
+  }
+}

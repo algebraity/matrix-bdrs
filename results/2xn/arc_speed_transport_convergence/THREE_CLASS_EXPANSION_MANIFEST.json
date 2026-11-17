@@ -1,0 +1,10 @@
+{
+  "created_utc": "2026-11-16T20:24:46.040675+00:00",
+  "files": {
+    "proofs/2xn/arc_speed_transport_convergence/THREE_CLASS_EXPANSION.md": "2565c789017a74babaabdeef0d6a75d0d6e36d18b9a51cfc9410ca8133bca2ec",
+    "code/2xn/arc_speed_transport_convergence/check_three_class_expansion.py": "fa7b2868c21c12d112bffd5aea252c7be2dacc2b445a9cbbf05b8e6d5a03ef2f",
+    "results/2xn/arc_speed_transport_convergence/THREE_CLASS_EXPANSION_CHECK.json": "184ac8199ec7e2d4a9ef50a5ebf4a2d184258e40ffeed0dc4fbc890d39c1e024",
+    "results/2xn/arc_speed_transport_convergence/THREE_CLASS_EXPANSION_REPORT.md": "0f8c0e90e1177a0645b1bb66167875a0ef39376a87e9e05edf0a8c3f09fc5e89"
+  },
+  "scope": "One exact3class diagonal expansion guard plus unbounded analytic family; no energy increase or divergence."
+}

@@ -1,0 +1,114 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-17T00:00:29.195998+00:00",
+  "stopped_utc": "2026-11-17T00:00:44.558283+00:00",
+  "manifest_sha256": "405b3169d25a1fdc5d3fdc473524f8c33ecf9773d4d456a33cb0c74c6cc10aee",
+  "files_checked": 11,
+  "all_main_and_copied_hashes_match": true,
+  "fresh_project_cache": "/hdd/math/matrix-bdrs/.work/root-tropical-abstract-cold-isolated/.work/lean",
+  "external_mathlib_cache_reused": true,
+  "entrypoint": "code/general/biased_tropical_limit/check_abstract_lean.sh",
+  "canonical_whole_driver_run": true,
+  "custom_import_closure_checked": 4,
+  "ordered_modules": [
+    "lean/general/biased_tropical_limit/AffineReturnPrefix.lean",
+    "lean/general/biased_tropical_limit/AffineReturnDerivative.lean",
+    "lean/general/biased_tropical_limit/ReturnBallContinuation.lean",
+    "lean/general/biased_tropical_limit/EffectiveReturnBudgets.lean"
+  ],
+  "ordered_module_exit_codes": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "module_objects": [
+    {
+      "source": "lean/general/biased_tropical_limit/AffineReturnPrefix.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-tropical-abstract-cold-isolated/.work/lean/AffineReturnPrefix.olean",
+      "bytes": 644568
+    },
+    {
+      "source": "lean/general/biased_tropical_limit/AffineReturnDerivative.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-tropical-abstract-cold-isolated/.work/lean/AffineReturnDerivative.olean",
+      "bytes": 464832
+    },
+    {
+      "source": "lean/general/biased_tropical_limit/ReturnBallContinuation.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-tropical-abstract-cold-isolated/.work/lean/ReturnBallContinuation.olean",
+      "bytes": 189328
+    },
+    {
+      "source": "lean/general/biased_tropical_limit/EffectiveReturnBudgets.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-tropical-abstract-cold-isolated/.work/lean/EffectiveReturnBudgets.olean",
+      "bytes": 372136
+    }
+  ],
+  "top_axiom_lists": {
+    "BDRS.TropicalCertificate.PrefixData.prefix_distance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TropicalCertificate.PrefixData.affine_comparison": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TropicalCertificate.PrefixData.return_distance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TropicalCertificate.operatorPrefix_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TropicalCertificate.DerivativeData.iterate_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TropicalCertificate.DerivativeData.return_derivative_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TropicalCertificate.DerivativeData.return_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TropicalCertificate.DerivativeData.exists_unique_return_center_attractor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TropicalCertificate.DerivativeData.center_return_attraction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TropicalCertificate.prefix_budget_six": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TropicalCertificate.value_budget_of_power": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TropicalCertificate.derivative_budget_of_power": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "all_top_axiom_lists_exact_standard_three": true,
+  "all_reported_axiom_lists_checked": 12,
+  "errors": [],
+  "log": "/hdd/math/matrix-bdrs/.work/root-tropical-abstract-cold.log",
+  "scope": "CONDITIONAL ABSTRACT AFFINE-RETURN CERTIFICATE ONLY. For a complete real normed space and explicit finite local actual-function/derivative error hypotheses on known phase balls, a cyclic affine comparison with literal ZERO ordered operator product and explicit prefix/value/derivative numeric budgets DERIVES actual prefix membership, return half-radius self-map, return derivative norm<=1/2, convex-MVT return contraction, a unique return fixed point IN the initial ball and attraction of EVERY initial-ball p-return history including the prescribed exact center. Self-map/contraction/attraction are not assumed fields. Exact geometric-error and p*6^(p-1) derivative-error formulas plus sufficient effective scalar power/radius budgets are proven. No tropical or positive-matrix witness is instantiated; actual softmax/C1 derivations, phase/least-period/rank preservation, dyadic physical data and SAME-original center binding remain SEPARATE PENDING specialized clients. No original matrix convergence/nonconvergence, rank3 result, SAT/UNSAT proof, solver query, numerical run or README edit is claimed. The sole sufficient-family query has no checked proof or witness; its raw unverified UNSAT does not discharge these hypotheses."
+}

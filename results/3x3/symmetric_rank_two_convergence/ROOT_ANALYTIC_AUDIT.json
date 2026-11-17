@@ -1,0 +1,13 @@
+{
+  "reviewed_utc": "2026-11-16T20:20:15.865429+00:00",
+  "reviewer": "root",
+  "status": "PASS",
+  "kind": "Full analytic text review, not machine verification",
+  "scope": "Full analytic PASS: explicit mixed-row factorization and response, exact rank two and contrast M^2, true alignment at x_star=1, every positive original start, limit K_M/(9a). Specialized Lean and exact source controls are separate.",
+  "files": {
+    "proofs/3x3/symmetric_rank_two_convergence/PROOF.md": {
+      "sha256": "77021cfbfca7ac968d2da5b804888cd74cda896a4b266d3785e665b5f4013027",
+      "sections_fully_read": 4
+    }
+  }
+}

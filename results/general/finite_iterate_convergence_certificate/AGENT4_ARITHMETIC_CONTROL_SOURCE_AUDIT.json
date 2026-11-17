@@ -1,0 +1,25 @@
+{
+  "status": "PASS SOURCE ONLY",
+  "utc": "2026-11-17T00:31:02.502729+00:00",
+  "reviewer": "Agent4",
+  "source": "code/general/finite_iterate_convergence_certificate/check_dyadic_arithmetic.py",
+  "sha256": "f415aa5c036df3f3541f0bbd7c9a3d34da367629e38b4891f76f6880a9da2d34",
+  "lines_read": 135,
+  "checks": [
+    "independent Fraction endpoint formula controls for signed casts/bounds/neg/add/sub/scale/products/reciprocals",
+    "tightness less than one dyadic unit only where one endpoint rounding occurs",
+    "division uses containment without an invalid one-unit tightness assertion",
+    "negative and zero lower reciprocal guards tested for BOTH zero and nonzero numerators",
+    "valid intersections/probability clips checked; empty cases must raise",
+    "exact integer max-row threshold at/beside1/2 including bits0 and largebits",
+    "finite control loops and precision cap; no input matrix/profile/trajectory or certificate evaluated",
+    "repo root/source provenance paths correct; all three actual source hashes reported"
+  ],
+  "source_pins": {
+    "code/general/finite_iterate_convergence_certificate/check_dyadic_arithmetic.py": "f415aa5c036df3f3541f0bbd7c9a3d34da367629e38b4891f76f6880a9da2d34",
+    "code/general/finite_iterate_convergence_certificate/dyadic.py": "f74517fb7eafb3f5f80c157c98d82ff958404512811a4dadcc37887a6d89e1e2",
+    "proofs/general/finite_iterate_convergence_certificate/DYADIC_INFINITY_ROUTE.md": "27357a72c1e5fc797b95629888cb7fb452f55fe1bee0cbe38432672e3e55ab71"
+  },
+  "execution_by_agent4": false,
+  "scope": "Full source gate for arithmetic-control driver only. Root owns one independent Fraction control execution; no matrix convergence certificate supplied."
+}

@@ -1,0 +1,23 @@
+{
+  "recorded_utc": "2026-11-16T22:44:12.588128+00:00",
+  "author": "Agent4",
+  "status": "PASS",
+  "proof": "proofs/general/rank_two_arc_reflection/CHORD_GLOBAL_CONVERGENCE.md",
+  "proof_sha256": "c769cd100024b83d3ee815b57239c538d4719df473ccad8002d1d2f22aa045de",
+  "full_sections_read": 8,
+  "new_code_runs": 0,
+  "new_compiler_runs": 0,
+  "conclusion": "Complete analytic all-start convergence for all strictly positive finite matrices of rank at most two with positive equal-total targets; full specialized implementation/formal gates separate.",
+  "checks": [
+    "positive attained extreme-row factorization",
+    "exact original column-gauge seeds and auxiliary start",
+    "same positive profile scalar recurrence",
+    "strict mixed-row response and uniform chi<=Delta/high",
+    "same tangent kernel TP2 and global diagonal product",
+    "all-pair chord work with true inverse domain",
+    "physical compact absorber",
+    "fixed parameter U=W and both original target margins",
+    "literal original scale-invariant M(w) completion",
+    "rank-one branch separate from positive-width arc"
+  ]
+}

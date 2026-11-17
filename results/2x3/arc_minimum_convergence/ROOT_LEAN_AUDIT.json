@@ -1,0 +1,60 @@
+{
+  "reviewed_utc": "2026-11-16T21:16:58.953503+00:00",
+  "reviewer": "root",
+  "status": "PASS full actual-source semantic gate and canonical independent cold replay",
+  "source_manifest_sha256": "72af7a18426c096c5286d832ec7cb5ec75da8cc22653b550e46868d34df17da6",
+  "new_bodies_fully_read": [
+    "lean/2xn/global_arc_reflection/ArcModel.lean",
+    "lean/2xn/global_arc_reflection/ArcDifferentiation.lean",
+    "lean/2xn/global_arc_reflection/ArcRowResponse.lean",
+    "lean/2x3/arc_minimum_convergence/HilbertDiagonal.lean",
+    "lean/2xn/global_arc_reflection/ArcRealLine.lean",
+    "lean/2xn/global_arc_reflection/ArcHilbertArc.lean",
+    "lean/2x3/arc_minimum_convergence/ThreeMasses.lean",
+    "lean/2x3/arc_minimum_convergence/ThreeSpeed.lean",
+    "lean/2xn/global_arc_reflection/ArcMeanInverse.lean",
+    "lean/2xn/global_arc_reflection/ArcMatch.lean",
+    "lean/2xn/global_arc_reflection/ArcEffectiveInput.lean",
+    "lean/2xn/global_arc_reflection/ArcCoordinates.lean",
+    "lean/2xn/global_arc_reflection/ArcSOSAlgebra.lean",
+    "lean/2xn/global_arc_reflection/ArcCovarianceTools.lean",
+    "lean/2xn/global_arc_reflection/ArcSOSGap.lean",
+    "lean/2xn/global_arc_reflection/ArcPhysicalCovariance.lean",
+    "lean/2xn/global_arc_reflection/ArcReflection.lean",
+    "lean/2x3/arc_minimum_convergence/DampedPullback.lean",
+    "lean/2x3/arc_minimum_convergence/FactorizedConvergence.lean",
+    "lean/2x3/arc_minimum_convergence/ArcMinimumDiagonal.lean",
+    "lean/2x3/arc_minimum_convergence/PhysicalScalarChart.lean",
+    "lean/2x3/arc_minimum_convergence/PhysicalScalarConvergence.lean",
+    "lean/2x3/arc_minimum_convergence/OriginalArcMinimum.lean",
+    "lean/2x3/arc_minimum_convergence/ReciprocalArcMinimum.lean"
+  ],
+  "new_lines_fully_read": 2859,
+  "additional_full_bodies_read": [
+    "lean/2xn/threshold_jump_energy/ForcedOutputEnergy.lean",
+    "lean/2xn/threshold_jump_energy/PullbackOutputPotential.lean"
+  ],
+  "all_fifty_main_hashes_match": true,
+  "actual_import_closure": 44,
+  "independent_root_rebuild": "results/2x3/arc_minimum_convergence/ROOT_REBUILD.json",
+  "root_started_utc": "2026-11-16T21:12:08.763071+00:00",
+  "root_stopped_utc": "2026-11-16T21:14:59.484351+00:00",
+  "root_session_id": 84523,
+  "root_session_terminal_consumed_exit_code": 0,
+  "scope": "Complete all-positive-start convergence of the SAME original positive two-row matrix for the finite aligned three-class family, with arbitrary positive equal-total marginals satisfying the explicit finite balance and arc-minimum alignment equations, repeated ratios within the three nonempty groups allowed. Returns positive scaling factors and both prescribed marginals. Entire actual positive-column chart, onto real arc, actual mean inverse, finite covariance/SOS reflection, actual diagonal contraction, inverse-free geometric energy and deterministic original history are proved. The fully discharged reciprocal client covers all real M>1, eta>0 with ratios(1/M,1,M), c=(1,eta,1)/(2+eta), r=(1/2,1/2), arbitrary column permutation/gauges and original start. Weak theta in[0,1] suffices. General formal rate is kappa_alt; reciprocal rate is1-1/M^2. No assumed scalar convergence, vanishing forcing or local basin. No unrestricted two-row or three-row convergence, separate original matrix-norm rate, solver verdict, literal production-query binding or README claim.",
+  "semantic_checks": [
+    "Positive endpoint0/1 actual finite model; zero-safe differentiation; global ordinary-mean and arc onto/inverses are constructed.",
+    "Actual positive tilt normalization/common mean, covariance SOS/Cauchy and actual reflected-input weak damping are derived, not hypotheses.",
+    "Actual grouped three-class variance/minimum, Hilbert derivative rate and speed transport yield actual arc diagonal contraction.",
+    "Generic pullback energy requires no unproved forcing or velocity decay; exact two-image reindexing keeps the entire actual history.",
+    "Physical scalar chart, balancing/alignment and mass scaling bind the SAME K/r/c/v; no conditional universal hscalar theorem is invoked.",
+    "Fully discharged reciprocal Fin3 client allows all realM>1/eta>0, arbitrary column permutation and positive original column gauges.",
+    "General formal rate is kappa_alt, reciprocal rate1-1/M^2; no separate matrix-norm geometric rate or new balanced-all-n formal theorem inferred."
+  ],
+  "only_axioms_allowed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "named_top_reports_checked": 12
+}

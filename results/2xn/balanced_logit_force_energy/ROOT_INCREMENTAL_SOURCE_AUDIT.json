@@ -1,0 +1,149 @@
+{
+  "reviewed_utc": "2026-11-16T21:44:41.376607+00:00",
+  "reviewer": "root",
+  "status": "PASS full body read of all21new modules; final frozen/cold gates pending",
+  "files": {
+    "lean/2xn/balanced_logit_force_energy/ScalarBudget.lean": {
+      "sha256": "44493a3bb78868bb07bda109cfa7524afbf511bf0cff0dcdbb337b42ad85f4f6",
+      "lines": 84,
+      "full_body_read": true,
+      "semantic_status": "PASS preliminary actual-source review"
+    },
+    "lean/2xn/balanced_logit_force_energy/CompactMinimum.lean": {
+      "sha256": "4e912d80774d4ad4ff1646720c7ad915e95cfd88b10d0301b46969b4434c2233",
+      "lines": 121,
+      "full_body_read": true,
+      "semantic_status": "PASS preliminary actual-source review"
+    },
+    "lean/2xn/balanced_logit_force_energy/ObjectiveCalculus.lean": {
+      "sha256": "6a65646bae50b0c615ac283cca8535f6f4c46a15d2bc51c49db3bde412199993",
+      "lines": 143,
+      "full_body_read": true,
+      "semantic_status": "PASS preliminary actual-source review"
+    },
+    "lean/2xn/balanced_logit_force_energy/CompactDomain.lean": {
+      "sha256": "7343a828b481d27e0e733a1fe6a4a35d8e47e954cd243b6597514a6edd96e269",
+      "lines": 115,
+      "full_body_read": true,
+      "semantic_status": "PASS preliminary actual-source review"
+    },
+    "lean/2xn/balanced_logit_force_energy/ExteriorImprovement.lean": {
+      "sha256": "53cb062a430520b35cd6f7693fc86ac635b25c51312fc5af5ca05842aa396bc0",
+      "lines": 73,
+      "full_body_read": true,
+      "semantic_status": "PASS preliminary actual-source review"
+    },
+    "lean/2xn/balanced_logit_force_energy/PhysicalMixture.lean": {
+      "sha256": "52527c12a062a73e231f966e03c1118451fe4cc008f07a0e6442da0f9d4b1219",
+      "lines": 82,
+      "full_body_read": true,
+      "semantic_status": "PASS preliminary actual-source review"
+    },
+    "lean/2xn/balanced_logit_force_energy/PhysicalForce.lean": {
+      "sha256": "28734f2d9c6db577c12dd8b38ea81e3f15076eb38c9f67c5b533cd0494409838",
+      "lines": 106,
+      "full_body_read": true,
+      "semantic_status": "PASS preliminary actual-source review"
+    },
+    "lean/2xn/balanced_logit_force_energy/FeasibleLogistic.lean": {
+      "sha256": "1f1c4af7e7569c0debd2719d487dae8e6a611d33177c08c213072147d4a402ed",
+      "lines": 151,
+      "full_body_read": true,
+      "semantic_status": "PASS preliminary actual-source review"
+    },
+    "lean/2xn/balanced_logit_force_energy/BudgetCalculus.lean": {
+      "sha256": "91c812fdf4b4bb031f158487f38e72f41f2539ce987da1c0a02f0692b1c48949",
+      "lines": 135,
+      "full_body_read": true,
+      "semantic_status": "PASS preliminary actual-source review"
+    },
+    "lean/2xn/balanced_logit_force_energy/LogisticBasics.lean": {
+      "sha256": "fc73a3cda4697cf998e1d0f0c997a3e1ba32b52650b8cd90bdc5d22e3f0a7479",
+      "lines": 119,
+      "full_body_read": true,
+      "semantic_status": "PASS preliminary actual-source review"
+    },
+    "lean/2xn/balanced_logit_force_energy/SoftplusPotential.lean": {
+      "sha256": "0e76893147be28654632736050f51d0ed06acac55988bd31462d034e5fc716ca",
+      "lines": 65,
+      "full_body_read": true,
+      "semantic_status": "PASS preliminary actual-source review"
+    },
+    "lean/2xn/balanced_logit_force_energy/LogComparison.lean": {
+      "sha256": "3b0ff7beb9b19bd9f2c57eb2b3aca8847c6362db48c3e05fbab85d6b7d02cfed",
+      "lines": 76,
+      "full_body_read": true,
+      "semantic_status": "PASS preliminary actual-source review"
+    },
+    "lean/2xn/balanced_logit_force_energy/ComparisonAlgebra.lean": {
+      "sha256": "f6ab6c8a654c75d111cef5cb421e86bb7b6f57bcf8b86f556a45603896af86ac",
+      "lines": 108,
+      "full_body_read": true,
+      "semantic_status": "PASS preliminary actual-source review"
+    },
+    "lean/2xn/balanced_logit_force_energy/ComparisonBinding.lean": {
+      "sha256": "9b9733c4764730db1d2715257d1d1e52d53e268a37710174982831579f90fc8e",
+      "lines": 99,
+      "full_body_read": true,
+      "semantic_status": "PASS preliminary actual-source review"
+    },
+    "lean/2xn/balanced_logit_force_energy/LocalVariations.lean": {
+      "sha256": "87aed6aec54e4744e0e155b457f0def5a79e4221a0c2005a2454ec71f46e9533",
+      "lines": 46,
+      "full_body_read": true,
+      "semantic_status": "PASS preliminary actual-source review"
+    },
+    "lean/2xn/balanced_logit_force_energy/FeasibleNeighborhoods.lean": {
+      "sha256": "340615ddbf4d5d7778bfa399720b51d5a20dd6c01dce6df2b30db95f247573a1",
+      "lines": 27,
+      "full_body_read": true,
+      "semantic_status": "PASS preliminary actual-source review"
+    },
+    "lean/2xn/balanced_logit_force_energy/PhysicalEnvelope.lean": {
+      "sha256": "ddf76386c4ccd2240c4f778ae2a920b44292f9b53ed530c38d32b71e26af2d23",
+      "lines": 146,
+      "full_body_read": true,
+      "semantic_status": "PASS preliminary actual-source review"
+    },
+    "lean/2xn/balanced_logit_force_energy/PhysicalEnergy.lean": {
+      "sha256": "8873825901949ddc9f4d7b26995eb7d02ce8416f50bdaf3f334d909bbee14e45",
+      "lines": 103,
+      "full_body_read": true,
+      "semantic_status": "PASS preliminary actual-source review"
+    },
+    "lean/2xn/balanced_logit_force_energy/CompactDescent.lean": {
+      "sha256": "69a2e283b689f205762a42bece001df3823e3b5031809131a4351efb2ed10a9c",
+      "lines": 48,
+      "full_body_read": true,
+      "semantic_status": "PASS preliminary actual-source review"
+    },
+    "lean/2xn/balanced_logit_force_energy/PhysicalConvergence.lean": {
+      "sha256": "016f05e254bccf79b5fc5bef830f85bfad0f28aa3b822649a9aceba06fca405b",
+      "lines": 94,
+      "full_body_read": true,
+      "semantic_status": "PASS preliminary actual-source review"
+    },
+    "lean/2xn/balanced_logit_force_energy/OriginalBalancedConvergence.lean": {
+      "sha256": "3107c7489c58585444f07c1860f34ad448ee0c450ca4d5772e26a8df412be8b4",
+      "lines": 67,
+      "full_body_read": true,
+      "semantic_status": "PASS preliminary actual-source review"
+    }
+  },
+  "snapshot": ".work/root-balanced-source-review-20261116",
+  "semantic_checks": [
+    "Exact logistic/logit guards and derivatives, positive softplus integral and comparison-point rational/log inequalities.",
+    "Open inverse domain, ordered derivatives, exterior improvement and one closed compact triple minimum without chosen-minimizer IFT.",
+    "Negative minimum and equality contradictions use admissible local motions; strict scalar budget covers all signs and zero displacement.",
+    "Physical finite probability/slope/curvature and actual output mixture bind the same k,c; weak physical elasticity is sufficient by the strict scalar budget.",
+    "Both oriented physical envelopes are derived from actual same-measure elasticity; strict budget gives strict pair-energy descent away from the unique fixed pair.",
+    "Generic continuous compact strict-descent theorem covers unique cluster points and entire aperiodic history, not only cycles.",
+    "Actual positive scalar output bounds absorb every finite-prefix history; constants/one column and tied ratios are discharged.",
+    "Original balanced top quantifies the SAME arbitrary positive K/v and finite positive c, normalizes only the scalar analysis, and returns positive scaling factors and both unnormalized original marginals. Literal-half corollary discharges all target-row hypotheses."
+  ],
+  "remaining": [
+    "Final complete frozen source/import closure and all copied/main hash checks.",
+    "Independent semantic/source gates and root/Agent3 canonical empty-project-cache builds."
+  ],
+  "no_final_machine_checked_promotion": true
+}

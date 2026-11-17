@@ -1,0 +1,19 @@
+{
+  "reviewed_utc": "2026-11-16T22:03:02.071148+00:00",
+  "reviewer": "root",
+  "status": "PASS full independent analytic mathematical review",
+  "source": "proofs/2xn/global_arc_reflection/CORRELATION_HANKEL_ROUTE.md",
+  "source_sha256": "7d7fbb41c0f2d7db689b0eb68c8e195d1b0ee651b96bf526418c7ba3c96341a5",
+  "sections_fully_read": 6,
+  "semantic_checks": [
+    "Weight denominator d=(1-Q)sigma+Q is positive including Q0/1. Transformed z is positive and unnormalized; all moment/mass identities retain that distinction.",
+    "Cov=sigma*minor and K=sigma(sigma\u22121)*Hankel follow from the explicit mass residual; the stated3x3 T factor/determinant is correct.",
+    "Existing GramMoments APIs require positive weights and distinct real support, allowing zero endpoint positions; strictness is by distinct classes, not cardinality.",
+    "Squared-correlation derivative and denominator signs give global order. Actual covariance, response and speed bindings retain the same finite measure.",
+    "Both finite-speed paths, inverse domain, outward/crossing baselines and final semantic limits match0975. No full inward or all-step sign is imported."
+  ],
+  "new_energy_evaluations": 0,
+  "new_solver_calls": 0,
+  "new_log_or_integral_evaluations": 0,
+  "specialized_lean_status": "Separate/pending; not supplied by this analytic source review."
+}

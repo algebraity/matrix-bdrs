@@ -1,0 +1,1237 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T21:45:52.569310+00:00",
+  "stopped_utc": "2026-11-16T21:48:30.855408+00:00",
+  "exit_code": 0,
+  "manifest_sha256": "51c4b3285c6c72f214e0b568209d4d1356db9a903d5cba9417a637292dff8f4a",
+  "manifest_hash_checks": {
+    "main": true,
+    "copy": true
+  },
+  "canonical_whole_driver_run": true,
+  "private_cache_empty_before": true,
+  "method": "Fresh private copy, empty project olean cache, complete unchanged canonical 43-module driver. Shared installed Mathlib dependencies are read-only. Every main/copied frozen source/packet hash, compiler order/exit, nonempty object and named top axiom report checked.",
+  "module_count": 43,
+  "file_count": 54,
+  "pre_source_hash_checks": {
+    "code/2xn/balanced_logit_force_energy/check.py": true,
+    "code/2xn/balanced_logit_force_energy/check_lean.sh": true,
+    "code/general/lean/check.sh": true,
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean": true,
+    "lean/2x2/implicit_energy/ScalarBridge.lean": true,
+    "lean/2xn/balanced_logit_force_energy/BudgetCalculus.lean": true,
+    "lean/2xn/balanced_logit_force_energy/CompactDescent.lean": true,
+    "lean/2xn/balanced_logit_force_energy/CompactDomain.lean": true,
+    "lean/2xn/balanced_logit_force_energy/CompactMinimum.lean": true,
+    "lean/2xn/balanced_logit_force_energy/ComparisonAlgebra.lean": true,
+    "lean/2xn/balanced_logit_force_energy/ComparisonBinding.lean": true,
+    "lean/2xn/balanced_logit_force_energy/ExteriorImprovement.lean": true,
+    "lean/2xn/balanced_logit_force_energy/FeasibleLogistic.lean": true,
+    "lean/2xn/balanced_logit_force_energy/FeasibleNeighborhoods.lean": true,
+    "lean/2xn/balanced_logit_force_energy/LocalVariations.lean": true,
+    "lean/2xn/balanced_logit_force_energy/LogComparison.lean": true,
+    "lean/2xn/balanced_logit_force_energy/LogisticBasics.lean": true,
+    "lean/2xn/balanced_logit_force_energy/ObjectiveCalculus.lean": true,
+    "lean/2xn/balanced_logit_force_energy/OriginalBalancedConvergence.lean": true,
+    "lean/2xn/balanced_logit_force_energy/PhysicalConvergence.lean": true,
+    "lean/2xn/balanced_logit_force_energy/PhysicalEnergy.lean": true,
+    "lean/2xn/balanced_logit_force_energy/PhysicalEnvelope.lean": true,
+    "lean/2xn/balanced_logit_force_energy/PhysicalForce.lean": true,
+    "lean/2xn/balanced_logit_force_energy/PhysicalMixture.lean": true,
+    "lean/2xn/balanced_logit_force_energy/ScalarBudget.lean": true,
+    "lean/2xn/balanced_logit_force_energy/SoftplusPotential.lean": true,
+    "lean/2xn/bernoulli_entropy_control/ActualElasticity.lean": true,
+    "lean/2xn/bernoulli_entropy_control/ElasticityMoments.lean": true,
+    "lean/2xn/bernoulli_momentum/BernoulliDegenerate.lean": true,
+    "lean/2xn/bernoulli_momentum/BernoulliLogMomentum.lean": true,
+    "lean/2xn/bernoulli_momentum/BernoulliMixture.lean": true,
+    "lean/2xn/bernoulli_momentum/BernoulliMoments.lean": true,
+    "lean/2xn/bernoulli_momentum/BernoulliResponse.lean": true,
+    "lean/2xn/no_period_four/TwoRowDiagonal.lean": true,
+    "lean/2xn/no_period_four/TwoRowProperties.lean": true,
+    "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean": true,
+    "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean": true,
+    "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean": true,
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean": true,
+    "lean/2xn/row_ratio_reduction/RowRatio.lean": true,
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean": true,
+    "lean/2xn/scalar_convergence_transfer/TwoRowConvergenceTransfer.lean": true,
+    "lean/general/dynamics/Cycle.lean": true,
+    "lean/general/dynamics/Dynamics.lean": true,
+    "lean/general/projective_reduction/ProjectiveReduction.lean": true,
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean": true,
+    "proofs/2xn/balanced_logit_energy/PROOF.md": true,
+    "proofs/2xn/balanced_logit_force_energy/CALCULUS_REDUCTION.md": true,
+    "proofs/2xn/balanced_logit_force_energy/COMPACT_MINIMUM_ROUTE.md": true,
+    "proofs/2xn/balanced_logit_force_energy/FORMAL_GLOBAL_ROUTE.md": true,
+    "proofs/2xn/balanced_logit_force_energy/GLOBAL_CONVERGENCE.md": true,
+    "proofs/2xn/balanced_logit_force_energy/SMALL_DISPLACEMENT.md": true,
+    "results/2xn/balanced_logit_force_energy/EXACT_CHECK.json": true,
+    "results/2xn/balanced_logit_force_energy/SOURCE_MANIFEST.json": true
+  },
+  "source_hash_checks": {
+    "code/2xn/balanced_logit_force_energy/check.py": true,
+    "code/2xn/balanced_logit_force_energy/check_lean.sh": true,
+    "code/general/lean/check.sh": true,
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean": true,
+    "lean/2x2/implicit_energy/ScalarBridge.lean": true,
+    "lean/2xn/balanced_logit_force_energy/BudgetCalculus.lean": true,
+    "lean/2xn/balanced_logit_force_energy/CompactDescent.lean": true,
+    "lean/2xn/balanced_logit_force_energy/CompactDomain.lean": true,
+    "lean/2xn/balanced_logit_force_energy/CompactMinimum.lean": true,
+    "lean/2xn/balanced_logit_force_energy/ComparisonAlgebra.lean": true,
+    "lean/2xn/balanced_logit_force_energy/ComparisonBinding.lean": true,
+    "lean/2xn/balanced_logit_force_energy/ExteriorImprovement.lean": true,
+    "lean/2xn/balanced_logit_force_energy/FeasibleLogistic.lean": true,
+    "lean/2xn/balanced_logit_force_energy/FeasibleNeighborhoods.lean": true,
+    "lean/2xn/balanced_logit_force_energy/LocalVariations.lean": true,
+    "lean/2xn/balanced_logit_force_energy/LogComparison.lean": true,
+    "lean/2xn/balanced_logit_force_energy/LogisticBasics.lean": true,
+    "lean/2xn/balanced_logit_force_energy/ObjectiveCalculus.lean": true,
+    "lean/2xn/balanced_logit_force_energy/OriginalBalancedConvergence.lean": true,
+    "lean/2xn/balanced_logit_force_energy/PhysicalConvergence.lean": true,
+    "lean/2xn/balanced_logit_force_energy/PhysicalEnergy.lean": true,
+    "lean/2xn/balanced_logit_force_energy/PhysicalEnvelope.lean": true,
+    "lean/2xn/balanced_logit_force_energy/PhysicalForce.lean": true,
+    "lean/2xn/balanced_logit_force_energy/PhysicalMixture.lean": true,
+    "lean/2xn/balanced_logit_force_energy/ScalarBudget.lean": true,
+    "lean/2xn/balanced_logit_force_energy/SoftplusPotential.lean": true,
+    "lean/2xn/bernoulli_entropy_control/ActualElasticity.lean": true,
+    "lean/2xn/bernoulli_entropy_control/ElasticityMoments.lean": true,
+    "lean/2xn/bernoulli_momentum/BernoulliDegenerate.lean": true,
+    "lean/2xn/bernoulli_momentum/BernoulliLogMomentum.lean": true,
+    "lean/2xn/bernoulli_momentum/BernoulliMixture.lean": true,
+    "lean/2xn/bernoulli_momentum/BernoulliMoments.lean": true,
+    "lean/2xn/bernoulli_momentum/BernoulliResponse.lean": true,
+    "lean/2xn/no_period_four/TwoRowDiagonal.lean": true,
+    "lean/2xn/no_period_four/TwoRowProperties.lean": true,
+    "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean": true,
+    "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean": true,
+    "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean": true,
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean": true,
+    "lean/2xn/row_ratio_reduction/RowRatio.lean": true,
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean": true,
+    "lean/2xn/scalar_convergence_transfer/TwoRowConvergenceTransfer.lean": true,
+    "lean/general/dynamics/Cycle.lean": true,
+    "lean/general/dynamics/Dynamics.lean": true,
+    "lean/general/projective_reduction/ProjectiveReduction.lean": true,
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean": true,
+    "proofs/2xn/balanced_logit_energy/PROOF.md": true,
+    "proofs/2xn/balanced_logit_force_energy/CALCULUS_REDUCTION.md": true,
+    "proofs/2xn/balanced_logit_force_energy/COMPACT_MINIMUM_ROUTE.md": true,
+    "proofs/2xn/balanced_logit_force_energy/FORMAL_GLOBAL_ROUTE.md": true,
+    "proofs/2xn/balanced_logit_force_energy/GLOBAL_CONVERGENCE.md": true,
+    "proofs/2xn/balanced_logit_force_energy/SMALL_DISPLACEMENT.md": true,
+    "results/2xn/balanced_logit_force_energy/EXACT_CHECK.json": true,
+    "results/2xn/balanced_logit_force_energy/SOURCE_MANIFEST.json": true
+  },
+  "copied_hash_checks": {
+    "code/2xn/balanced_logit_force_energy/check.py": true,
+    "code/2xn/balanced_logit_force_energy/check_lean.sh": true,
+    "code/general/lean/check.sh": true,
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean": true,
+    "lean/2x2/implicit_energy/ScalarBridge.lean": true,
+    "lean/2xn/balanced_logit_force_energy/BudgetCalculus.lean": true,
+    "lean/2xn/balanced_logit_force_energy/CompactDescent.lean": true,
+    "lean/2xn/balanced_logit_force_energy/CompactDomain.lean": true,
+    "lean/2xn/balanced_logit_force_energy/CompactMinimum.lean": true,
+    "lean/2xn/balanced_logit_force_energy/ComparisonAlgebra.lean": true,
+    "lean/2xn/balanced_logit_force_energy/ComparisonBinding.lean": true,
+    "lean/2xn/balanced_logit_force_energy/ExteriorImprovement.lean": true,
+    "lean/2xn/balanced_logit_force_energy/FeasibleLogistic.lean": true,
+    "lean/2xn/balanced_logit_force_energy/FeasibleNeighborhoods.lean": true,
+    "lean/2xn/balanced_logit_force_energy/LocalVariations.lean": true,
+    "lean/2xn/balanced_logit_force_energy/LogComparison.lean": true,
+    "lean/2xn/balanced_logit_force_energy/LogisticBasics.lean": true,
+    "lean/2xn/balanced_logit_force_energy/ObjectiveCalculus.lean": true,
+    "lean/2xn/balanced_logit_force_energy/OriginalBalancedConvergence.lean": true,
+    "lean/2xn/balanced_logit_force_energy/PhysicalConvergence.lean": true,
+    "lean/2xn/balanced_logit_force_energy/PhysicalEnergy.lean": true,
+    "lean/2xn/balanced_logit_force_energy/PhysicalEnvelope.lean": true,
+    "lean/2xn/balanced_logit_force_energy/PhysicalForce.lean": true,
+    "lean/2xn/balanced_logit_force_energy/PhysicalMixture.lean": true,
+    "lean/2xn/balanced_logit_force_energy/ScalarBudget.lean": true,
+    "lean/2xn/balanced_logit_force_energy/SoftplusPotential.lean": true,
+    "lean/2xn/bernoulli_entropy_control/ActualElasticity.lean": true,
+    "lean/2xn/bernoulli_entropy_control/ElasticityMoments.lean": true,
+    "lean/2xn/bernoulli_momentum/BernoulliDegenerate.lean": true,
+    "lean/2xn/bernoulli_momentum/BernoulliLogMomentum.lean": true,
+    "lean/2xn/bernoulli_momentum/BernoulliMixture.lean": true,
+    "lean/2xn/bernoulli_momentum/BernoulliMoments.lean": true,
+    "lean/2xn/bernoulli_momentum/BernoulliResponse.lean": true,
+    "lean/2xn/no_period_four/TwoRowDiagonal.lean": true,
+    "lean/2xn/no_period_four/TwoRowProperties.lean": true,
+    "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean": true,
+    "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean": true,
+    "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean": true,
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean": true,
+    "lean/2xn/row_ratio_reduction/RowRatio.lean": true,
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean": true,
+    "lean/2xn/scalar_convergence_transfer/TwoRowConvergenceTransfer.lean": true,
+    "lean/general/dynamics/Cycle.lean": true,
+    "lean/general/dynamics/Dynamics.lean": true,
+    "lean/general/projective_reduction/ProjectiveReduction.lean": true,
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean": true,
+    "proofs/2xn/balanced_logit_energy/PROOF.md": true,
+    "proofs/2xn/balanced_logit_force_energy/CALCULUS_REDUCTION.md": true,
+    "proofs/2xn/balanced_logit_force_energy/COMPACT_MINIMUM_ROUTE.md": true,
+    "proofs/2xn/balanced_logit_force_energy/FORMAL_GLOBAL_ROUTE.md": true,
+    "proofs/2xn/balanced_logit_force_energy/GLOBAL_CONVERGENCE.md": true,
+    "proofs/2xn/balanced_logit_force_energy/SMALL_DISPLACEMENT.md": true,
+    "results/2xn/balanced_logit_force_energy/EXACT_CHECK.json": true,
+    "results/2xn/balanced_logit_force_energy/SOURCE_MANIFEST.json": true
+  },
+  "ordered_modules": [
+    "lean/2xn/balanced_logit_force_energy/LogisticBasics.lean",
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean",
+    "lean/2xn/row_ratio_reduction/RowRatio.lean",
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+    "lean/2x2/implicit_energy/ScalarBridge.lean",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+    "lean/2xn/no_period_four/TwoRowProperties.lean",
+    "lean/2xn/bernoulli_momentum/BernoulliMoments.lean",
+    "lean/2xn/bernoulli_momentum/BernoulliMixture.lean",
+    "lean/2xn/bernoulli_momentum/BernoulliDegenerate.lean",
+    "lean/2xn/bernoulli_momentum/BernoulliLogMomentum.lean",
+    "lean/2xn/bernoulli_momentum/BernoulliResponse.lean",
+    "lean/2xn/bernoulli_entropy_control/ElasticityMoments.lean",
+    "lean/2xn/bernoulli_entropy_control/ActualElasticity.lean",
+    "lean/2xn/balanced_logit_force_energy/PhysicalForce.lean",
+    "lean/2xn/balanced_logit_force_energy/SoftplusPotential.lean",
+    "lean/2xn/balanced_logit_force_energy/PhysicalEnvelope.lean",
+    "lean/2xn/balanced_logit_force_energy/LogComparison.lean",
+    "lean/2xn/balanced_logit_force_energy/ComparisonAlgebra.lean",
+    "lean/2xn/balanced_logit_force_energy/FeasibleLogistic.lean",
+    "lean/2xn/balanced_logit_force_energy/BudgetCalculus.lean",
+    "lean/2xn/balanced_logit_force_energy/ComparisonBinding.lean",
+    "lean/2xn/balanced_logit_force_energy/LocalVariations.lean",
+    "lean/2xn/balanced_logit_force_energy/ObjectiveCalculus.lean",
+    "lean/2xn/balanced_logit_force_energy/CompactDomain.lean",
+    "lean/2xn/balanced_logit_force_energy/FeasibleNeighborhoods.lean",
+    "lean/2xn/balanced_logit_force_energy/ExteriorImprovement.lean",
+    "lean/2xn/balanced_logit_force_energy/CompactMinimum.lean",
+    "lean/2xn/balanced_logit_force_energy/ScalarBudget.lean",
+    "lean/2xn/balanced_logit_force_energy/PhysicalMixture.lean",
+    "lean/2xn/no_period_four/TwoRowDiagonal.lean",
+    "lean/2xn/balanced_logit_force_energy/PhysicalEnergy.lean",
+    "lean/2xn/balanced_logit_force_energy/CompactDescent.lean",
+    "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean",
+    "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean",
+    "lean/2xn/balanced_logit_force_energy/PhysicalConvergence.lean",
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean",
+    "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean",
+    "lean/2xn/scalar_convergence_transfer/TwoRowConvergenceTransfer.lean",
+    "lean/2xn/balanced_logit_force_energy/OriginalBalancedConvergence.lean"
+  ],
+  "ordered_compiler_exits": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "objects": [
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/LogisticBasics.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/LogisticBasics.olean",
+      "bytes": 431032,
+      "sha256": "3a584926e2ae739766b00ebc0cadc02639461903be57b33c3cdf8311ccfee3e8"
+    },
+    {
+      "source": "lean/general/dynamics/Cycle.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/Cycle.olean",
+      "bytes": 257632,
+      "sha256": "61d873b90cbbec8d3e206db89355d2b291ad1bfb5651e662802c7eb227faef1a"
+    },
+    {
+      "source": "lean/general/dynamics/Dynamics.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/Dynamics.olean",
+      "bytes": 249920,
+      "sha256": "dab06c5e1f452590b3d5ae900276239e5ede618c8e587c6d78b9baf9e732f0a9"
+    },
+    {
+      "source": "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/ProjectiveReduction.olean",
+      "bytes": 859224,
+      "sha256": "cecaa73ee626b1f59674e46e74f443b621b86b86a54766d58badc2ed0b872b15"
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/RowRatio.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/RowRatio.olean",
+      "bytes": 461688,
+      "sha256": "169936452e6ff04d714819124cf5300ecf51a89919525956d830bcec993ff252"
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/ColumnEquations.olean",
+      "bytes": 474712,
+      "sha256": "83a38e3a37e22ca86b417495143467aebf38bce70bbd6b867da6edb021df0203"
+    },
+    {
+      "source": "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/ImplicitEnergy.olean",
+      "bytes": 879488,
+      "sha256": "70ebb673ed1ffc13c49866eff8ebf811d1fff10ba3b4cfc393cdaa3cafb6088f"
+    },
+    {
+      "source": "lean/2x2/implicit_energy/ScalarBridge.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/ScalarBridge.olean",
+      "bytes": 375496,
+      "sha256": "adce24b3655529a3847048b6e6ec7db63401c91001c28b9d690d5c5bbde0099d"
+    },
+    {
+      "source": "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/TwoColumn.olean",
+      "bytes": 886768,
+      "sha256": "4cca85d9a5ee35478344cfbc8bef842dc9290b11254240ad4042e4f1636cb2f1"
+    },
+    {
+      "source": "lean/2xn/no_period_four/TwoRowProperties.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/TwoRowProperties.olean",
+      "bytes": 336224,
+      "sha256": "bafb03b3ed9cd7a51d475145b47e70cf6a162e19e1eef16ca1746ec09ac683c6"
+    },
+    {
+      "source": "lean/2xn/bernoulli_momentum/BernoulliMoments.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/BernoulliMoments.olean",
+      "bytes": 381552,
+      "sha256": "5d63fa432eaf0f3bb753e2ce79f7d722027ae2dea3ca43c5c3dc05270b3fa68c"
+    },
+    {
+      "source": "lean/2xn/bernoulli_momentum/BernoulliMixture.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/BernoulliMixture.olean",
+      "bytes": 590304,
+      "sha256": "a7360feaf823fdc0e8ae3b39ef25f8a8382f43c491eb8f722f0176c77fd841e3"
+    },
+    {
+      "source": "lean/2xn/bernoulli_momentum/BernoulliDegenerate.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/BernoulliDegenerate.olean",
+      "bytes": 255624,
+      "sha256": "a641f760ea4eb25d14748b34f501766583a7f218d5467d1b8fb918146f2e62ec"
+    },
+    {
+      "source": "lean/2xn/bernoulli_momentum/BernoulliLogMomentum.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/BernoulliLogMomentum.olean",
+      "bytes": 405696,
+      "sha256": "52edc591cdcdd96f970d3230f3901b559321f83fa1fb04a06b61b2342c23747d"
+    },
+    {
+      "source": "lean/2xn/bernoulli_momentum/BernoulliResponse.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/BernoulliResponse.olean",
+      "bytes": 499600,
+      "sha256": "80c0262f655aff68cfeb47778e0007fa507740592b4cb5ed58c4e7d5810184b0"
+    },
+    {
+      "source": "lean/2xn/bernoulli_entropy_control/ElasticityMoments.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/ElasticityMoments.olean",
+      "bytes": 576224,
+      "sha256": "60cb3a3b6128ac76844817e88cdbdd04558a16bc29552f8dd68f7b2a04e6a366"
+    },
+    {
+      "source": "lean/2xn/bernoulli_entropy_control/ActualElasticity.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/ActualElasticity.olean",
+      "bytes": 545760,
+      "sha256": "cb117e5643300fb3a84f147b42632286e1372ce79125cf9706175e878193d71f"
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/PhysicalForce.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/PhysicalForce.olean",
+      "bytes": 283960,
+      "sha256": "7aedb7f0a9aca9d5e863e0e2273499cbd11424f4a396a349c9b351ae5b3ea37c"
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/SoftplusPotential.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/SoftplusPotential.olean",
+      "bytes": 183864,
+      "sha256": "f4dedfed8bd52c87ac3b292d7ef9467100bbb51db343ccc7c2a90320df22c061"
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/PhysicalEnvelope.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/PhysicalEnvelope.olean",
+      "bytes": 392536,
+      "sha256": "7e7913add295ad693cc4efca204f293b8523c45ad74f2b40cc048aca75dc5772"
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/LogComparison.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/LogComparison.olean",
+      "bytes": 766928,
+      "sha256": "38aa9df03a66a0d833d534740404ae40136605496bb2b8f478d6b382746d58b4"
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/ComparisonAlgebra.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/ComparisonAlgebra.olean",
+      "bytes": 644144,
+      "sha256": "db45d535bb7ed9f9c0fde0d0ef0b6f79094f274dbd0e8815b7775a4613dbd623"
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/FeasibleLogistic.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/FeasibleLogistic.olean",
+      "bytes": 542616,
+      "sha256": "964b9bf68faac2471ca1cba8526a9f73f7e9de92d313a5d2e59e0e8056c61806"
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/BudgetCalculus.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/BudgetCalculus.olean",
+      "bytes": 488912,
+      "sha256": "5489fba178b74d45362f331080cb257ba0871dd5cc7a4fd2a2220f79187e8be8"
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/ComparisonBinding.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/ComparisonBinding.olean",
+      "bytes": 457336,
+      "sha256": "c723d15d11bbaf3fad325bbf6a8cb957e9816d38b069a8e39027cd1475259192"
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/LocalVariations.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/LocalVariations.olean",
+      "bytes": 97464,
+      "sha256": "737a8c6588b2a3efe1c83e82a30ab0cbbb08dbd1a28a6051bb881dd805b6f5f0"
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/ObjectiveCalculus.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/ObjectiveCalculus.olean",
+      "bytes": 609232,
+      "sha256": "c1227c651ed08e39f7b69f2fd9b9a21233be236a9deb7ce0f0cfb35ccf9cc655"
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/CompactDomain.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/CompactDomain.olean",
+      "bytes": 400016,
+      "sha256": "ab42a7ce881e768d6d87e6b0f0abd3466efcdc20cd281d431389a79ff72d3758"
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/FeasibleNeighborhoods.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/FeasibleNeighborhoods.olean",
+      "bytes": 25472,
+      "sha256": "8c0b78d12ff9f03b0f1d27422fc8f9daf9bd50d33282cc5f1c87c4e405f4d7f3"
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/ExteriorImprovement.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/ExteriorImprovement.olean",
+      "bytes": 159608,
+      "sha256": "9eef92d990c3e2491a7d7f624bd68add5556c125694b5c9a132b675fee963005"
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/CompactMinimum.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/CompactMinimum.olean",
+      "bytes": 230848,
+      "sha256": "697069b4658facdcafbd71317dcede729f8c5c1b62c76aa6754a6feac7fa7f95"
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/ScalarBudget.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/ScalarBudget.olean",
+      "bytes": 339464,
+      "sha256": "d7a6e307b64e2ffbc01c2bdb6f27df0784cdf9292ef06ce8a8b03f84400e5bfe"
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/PhysicalMixture.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/PhysicalMixture.olean",
+      "bytes": 180400,
+      "sha256": "98f75a560d8a04d53077a042fa0d6a55c47e0ff79b19802868bcb7f84ca41b6b"
+    },
+    {
+      "source": "lean/2xn/no_period_four/TwoRowDiagonal.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/TwoRowDiagonal.olean",
+      "bytes": 470784,
+      "sha256": "933a83cf12144d02152817c62c5d3b3d5772751933dd71b8c03c6fa8d8bde4d3"
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/PhysicalEnergy.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/PhysicalEnergy.olean",
+      "bytes": 321712,
+      "sha256": "755a376b6d17739871d048d3eae02c2e8b397b7abd90a21e04d4ad906ec3c7e3"
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/CompactDescent.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/CompactDescent.olean",
+      "bytes": 81200,
+      "sha256": "28c31d4a4dec189b76c68ef76238eba170c52eaa74faa21a1c7cdd74d49b905b"
+    },
+    {
+      "source": "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/OneSidedOrder.olean",
+      "bytes": 191344,
+      "sha256": "8d6718a1ecb2e92052a05e0ab1db18213f3691e654542021f3c932be9d96b242"
+    },
+    {
+      "source": "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/PhysicalOneSided.olean",
+      "bytes": 336032,
+      "sha256": "10b0efd9177be002aa1209f75aa87b91c55bd946cc7fa19e776c69f299ca3828"
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/PhysicalConvergence.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/PhysicalConvergence.olean",
+      "bytes": 106848,
+      "sha256": "00e3d75f6f018834ab9985ba0431a61f3b66a4c9a526e1e8c8ec5f57c2cd1f4f"
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/TwoRowOriginal.olean",
+      "bytes": 167096,
+      "sha256": "640090f4fce2c90b5ba4c78559fbac0be08ac2b6500bdf71e67819da702d6f4f"
+    },
+    {
+      "source": "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/OriginalOneSided.olean",
+      "bytes": 328848,
+      "sha256": "08cfad270f4ff4f698b2e8080b07d03f7114b75f7057cce7008d13e3a0662fbd"
+    },
+    {
+      "source": "lean/2xn/scalar_convergence_transfer/TwoRowConvergenceTransfer.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/TwoRowConvergenceTransfer.olean",
+      "bytes": 305336,
+      "sha256": "8123be29b40c13625817c820f8493a2fdb8786804f3ffd2523a6780151861780"
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/OriginalBalancedConvergence.lean",
+      "object": ".work/agent3-balanced-global-cold-isolated/.work/lean/OriginalBalancedConvergence.olean",
+      "bytes": 145920,
+      "sha256": "2158a22d162aa9a0fe30c42285e43c639a9bfe5fa53115584c968e2f964b16a1"
+    }
+  ],
+  "axioms": {
+    "BDRS.BalancedForce.logistic_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.logit_logistic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.logistic_logit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.logisticSlope_strictAnti": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveReduction.R1_original": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveReduction.R2_original": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveReduction.R3_orbit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveReduction.R3_start": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveReduction.original_has_recurrence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.scalarMap_eq_iff_column_equation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.scalarMap_eq_iff_cleared_equation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.no_positive_column_mixture_of_coefficients": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.scalar_orbit_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoColumn.sigma_orbit_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.scalarMap_previous_antitone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.scalarMap_previous_product_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Bernoulli.probability_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Bernoulli.fraction_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Bernoulli.probability_mixture": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Bernoulli.rational_momentum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Bernoulli.variance_zero_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Bernoulli.fraction_zero_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Bernoulli.scalarMap_constant_ratios": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Bernoulli.velocity_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Bernoulli.logarithmic_momentum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Bernoulli.probability_log_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Bernoulli.logit_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Bernoulli.diagonalLog_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Elasticity.cauchy_moment_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Elasticity.slope_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Elasticity.slope_quarter_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Elasticity.actual_damping": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Elasticity.actual_damping_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Elasticity.actual_damping_derivative_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.Elasticity.actual_damping_derivative_quarter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.force_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.forceCurvature_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.forceSlope_logit_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.forceSlope_transport": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.ell_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.J_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.J_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.force_forward_envelope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.force_backward_envelope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.potential_increment_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.log_lower_tangent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.log_zMin_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.comparisonZ_gaps": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.comparison_cross_excess": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.comparison_A_log": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.comparison_log_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.mixture_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.feasible_between": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.second_G_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.second_H_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.inverseSlope_G_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.inverseSlope_H_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.stationary_G_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.stationary_H_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.budget_G_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.budget_H_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.stationaryGSlope_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.stationary_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.second_probability_comparison": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.feasible_comparison": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.inverseSlope_comparison": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.stationary_comparison_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.exists_left_improves": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.exists_right_improves": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.J_strict_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.stationary_root_above_ell": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.mixture_variance_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.objective_H_positive_at_stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.compactDomain_compact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.negative_below_cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.exists_negative_compact_minimum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.feasible_G_nhds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.feasible_H_nhds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.chart_left_to_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.chart_exterior_right_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.negative_ordered_chart": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.negative_minimum_Gpos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.negative_minimum_stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.negative_compact_minimum_impossible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.chartObjective_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.chartObjective_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.objective_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.scalar_budget_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.displacement_budget_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.displacement_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.actual_displacement_mixture": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.actual_displacement_budget_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.scalarMap_diagonal_squeeze": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.potential_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.pairEnergy_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.pairEnergy_nonincrease": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.compact_descent_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.OneSided.eventually_one_sided_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.OneSided.scalarMap_uniform_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.OneSided.scalar_converges_of_eventually_one_sided": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.log_history_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.scalar_history_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.original_has_two_row_scalar_recurrence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.scalar_recurrence_of_column_recurrence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.OneSided.original_scalar_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.OneSided.original_converges_of_actual_scalar_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.OneSided.original_converges_of_eventually_one_sided": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.OneSided.original_has_one_sided_convergence_threshold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.OneSided.nonconvergence_forces_both_sides": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.scalarMap_mass_scaling": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.TwoRow.original_converges_of_scalar_convergence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.original_converges_balanced": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.original_converges_balanced_half": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "axiom_subset_checks": {
+    "BDRS.BalancedForce.logistic_derivative": true,
+    "BDRS.BalancedForce.logit_logistic": true,
+    "BDRS.BalancedForce.logistic_logit": true,
+    "BDRS.BalancedForce.logisticSlope_strictAnti": true,
+    "BDRS.ProjectiveReduction.R1_original": true,
+    "BDRS.ProjectiveReduction.R2_original": true,
+    "BDRS.ProjectiveReduction.R3_orbit": true,
+    "BDRS.ProjectiveReduction.R3_start": true,
+    "BDRS.ProjectiveReduction.original_has_recurrence": true,
+    "BDRS.TwoRow.scalarMap_eq_iff_column_equation": true,
+    "BDRS.TwoRow.scalarMap_eq_iff_cleared_equation": true,
+    "BDRS.TwoRow.no_positive_column_mixture_of_coefficients": true,
+    "BDRS.scalar_orbit_converges": true,
+    "BDRS.TwoColumn.sigma_orbit_converges": true,
+    "BDRS.TwoRow.scalarMap_previous_antitone": true,
+    "BDRS.TwoRow.scalarMap_previous_product_strict": true,
+    "BDRS.TwoRow.Bernoulli.probability_bounds": true,
+    "BDRS.TwoRow.Bernoulli.fraction_bounds": true,
+    "BDRS.TwoRow.Bernoulli.probability_mixture": true,
+    "BDRS.TwoRow.Bernoulli.rational_momentum": true,
+    "BDRS.TwoRow.Bernoulli.variance_zero_iff": true,
+    "BDRS.TwoRow.Bernoulli.fraction_zero_iff": true,
+    "BDRS.TwoRow.Bernoulli.scalarMap_constant_ratios": true,
+    "BDRS.TwoRow.Bernoulli.velocity_derivative": true,
+    "BDRS.TwoRow.Bernoulli.logarithmic_momentum": true,
+    "BDRS.TwoRow.Bernoulli.probability_log_derivative": true,
+    "BDRS.TwoRow.Bernoulli.logit_derivative": true,
+    "BDRS.TwoRow.Bernoulli.diagonalLog_derivative": true,
+    "BDRS.TwoRow.Elasticity.cauchy_moment_bounds": true,
+    "BDRS.TwoRow.Elasticity.slope_bound": true,
+    "BDRS.TwoRow.Elasticity.slope_quarter_bound": true,
+    "BDRS.TwoRow.Elasticity.actual_damping": true,
+    "BDRS.TwoRow.Elasticity.actual_damping_derivative": true,
+    "BDRS.TwoRow.Elasticity.actual_damping_derivative_bound": true,
+    "BDRS.TwoRow.Elasticity.actual_damping_derivative_quarter": true,
+    "BDRS.BalancedForce.force_derivative": true,
+    "BDRS.BalancedForce.forceCurvature_bound": true,
+    "BDRS.BalancedForce.forceSlope_logit_lipschitz": true,
+    "BDRS.BalancedForce.forceSlope_transport": true,
+    "BDRS.BalancedForce.ell_derivative": true,
+    "BDRS.BalancedForce.J_derivative": true,
+    "BDRS.BalancedForce.J_nonneg": true,
+    "BDRS.BalancedForce.force_forward_envelope": true,
+    "BDRS.BalancedForce.force_backward_envelope": true,
+    "BDRS.BalancedForce.potential_increment_bound": true,
+    "BDRS.BalancedForce.log_lower_tangent": true,
+    "BDRS.BalancedForce.log_zMin_lower": true,
+    "BDRS.BalancedForce.comparisonZ_gaps": true,
+    "BDRS.BalancedForce.comparison_cross_excess": true,
+    "BDRS.BalancedForce.comparison_A_log": true,
+    "BDRS.BalancedForce.comparison_log_budget": true,
+    "BDRS.BalancedForce.mixture_identity": true,
+    "BDRS.BalancedForce.feasible_between": true,
+    "BDRS.BalancedForce.second_G_derivative": true,
+    "BDRS.BalancedForce.second_H_derivative": true,
+    "BDRS.BalancedForce.inverseSlope_G_derivative": true,
+    "BDRS.BalancedForce.inverseSlope_H_derivative": true,
+    "BDRS.BalancedForce.stationary_G_derivative": true,
+    "BDRS.BalancedForce.stationary_H_derivative": true,
+    "BDRS.BalancedForce.budget_G_derivative": true,
+    "BDRS.BalancedForce.budget_H_derivative": true,
+    "BDRS.BalancedForce.stationaryGSlope_pos": true,
+    "BDRS.BalancedForce.stationary_strict": true,
+    "BDRS.BalancedForce.second_probability_comparison": true,
+    "BDRS.BalancedForce.feasible_comparison": true,
+    "BDRS.BalancedForce.inverseSlope_comparison": true,
+    "BDRS.BalancedForce.stationary_comparison_neg": true,
+    "BDRS.BalancedForce.exists_left_improves": true,
+    "BDRS.BalancedForce.exists_right_improves": true,
+    "BDRS.BalancedForce.J_strict_upper": true,
+    "BDRS.BalancedForce.stationary_root_above_ell": true,
+    "BDRS.BalancedForce.mixture_variance_identity": true,
+    "BDRS.BalancedForce.objective_H_positive_at_stationary": true,
+    "BDRS.BalancedForce.compactDomain_compact": true,
+    "BDRS.BalancedForce.negative_below_cap": true,
+    "BDRS.BalancedForce.exists_negative_compact_minimum": true,
+    "BDRS.BalancedForce.feasible_G_nhds": true,
+    "BDRS.BalancedForce.feasible_H_nhds": true,
+    "BDRS.BalancedForce.chart_left_to_zero": true,
+    "BDRS.BalancedForce.chart_exterior_right_positive": true,
+    "BDRS.BalancedForce.negative_ordered_chart": true,
+    "BDRS.BalancedForce.negative_minimum_Gpos": true,
+    "BDRS.BalancedForce.negative_minimum_stationary": true,
+    "BDRS.BalancedForce.negative_compact_minimum_impossible": true,
+    "BDRS.BalancedForce.chartObjective_nonneg": true,
+    "BDRS.BalancedForce.chartObjective_pos": true,
+    "BDRS.BalancedForce.objective_pos": true,
+    "BDRS.BalancedForce.scalar_budget_strict": true,
+    "BDRS.BalancedForce.displacement_budget_strict": true,
+    "BDRS.BalancedForce.displacement_budget": true,
+    "BDRS.BalancedForce.actual_displacement_mixture": true,
+    "BDRS.BalancedForce.actual_displacement_budget_strict": true,
+    "BDRS.TwoRow.scalarMap_diagonal_squeeze": true,
+    "BDRS.BalancedForce.potential_nonneg": true,
+    "BDRS.BalancedForce.pairEnergy_strict": true,
+    "BDRS.BalancedForce.pairEnergy_nonincrease": true,
+    "BDRS.BalancedForce.compact_descent_converges": true,
+    "BDRS.OneSided.eventually_one_sided_converges": true,
+    "BDRS.TwoRow.OneSided.scalarMap_uniform_bounds": true,
+    "BDRS.TwoRow.OneSided.scalar_converges_of_eventually_one_sided": true,
+    "BDRS.BalancedForce.log_history_converges": true,
+    "BDRS.BalancedForce.scalar_history_converges": true,
+    "BDRS.TwoRow.original_has_two_row_scalar_recurrence": true,
+    "BDRS.TwoRow.scalar_recurrence_of_column_recurrence": true,
+    "BDRS.TwoRow.OneSided.original_scalar_spec": true,
+    "BDRS.TwoRow.OneSided.original_converges_of_actual_scalar_limit": true,
+    "BDRS.TwoRow.OneSided.original_converges_of_eventually_one_sided": true,
+    "BDRS.TwoRow.OneSided.original_has_one_sided_convergence_threshold": true,
+    "BDRS.TwoRow.OneSided.nonconvergence_forces_both_sides": true,
+    "BDRS.TwoRow.scalarMap_mass_scaling": true,
+    "BDRS.TwoRow.original_converges_of_scalar_convergence": true,
+    "BDRS.BalancedForce.original_converges_balanced": true,
+    "BDRS.BalancedForce.original_converges_balanced_half": true
+  },
+  "top_theorem_checks": {
+    "BDRS.BalancedForce.stationary_comparison_neg": true,
+    "BDRS.BalancedForce.chartObjective_pos": true,
+    "BDRS.BalancedForce.objective_pos": true,
+    "BDRS.BalancedForce.displacement_budget_strict": true,
+    "BDRS.BalancedForce.forceSlope_transport": true,
+    "BDRS.BalancedForce.actual_displacement_mixture": true,
+    "BDRS.BalancedForce.actual_displacement_budget_strict": true,
+    "BDRS.BalancedForce.potential_increment_bound": true,
+    "BDRS.BalancedForce.pairEnergy_strict": true,
+    "BDRS.BalancedForce.pairEnergy_nonincrease": true,
+    "BDRS.BalancedForce.compact_descent_converges": true,
+    "BDRS.BalancedForce.log_history_converges": true,
+    "BDRS.BalancedForce.scalar_history_converges": true,
+    "BDRS.BalancedForce.original_converges_balanced": true,
+    "BDRS.BalancedForce.original_converges_balanced_half": true,
+    "BDRS.BalancedForce.negative_compact_minimum_impossible": true
+  },
+  "log": ".work/agent3-balanced-global-cold.log",
+  "private_cache": ".work/agent3-balanced-global-cold-isolated",
+  "scope": "Complete convergence of every positive original two-row matrix/start with arbitrary finite nonempty column type, arbitrary positive column targets and contrast, and balanced positive target row masses. The SAME original K and auxiliary start v are retained; the limit is a positive row/column scaling of K with BOTH ORIGINAL prescribed marginals. Constant/repeated ratios, one-column inputs, unnormalized positive column masses and aperiodic histories are included. Universal strict scalar budget, exact physical logistic mixture, weak same-measure curvature envelope, actual strict pair-energy descent, derived compact absorbing square and whole-history convergence are all proved. No universal scalar-convergence, velocity/defect decay, local-basin, summability, energy-budget, symmetry or contrast premise. Unequal target row masses, general three-row/column convergence and a uniform rate remain outside scope. No solver verdict, runtime/query mutation or README claim."
+}

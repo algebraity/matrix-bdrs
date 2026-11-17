@@ -1,0 +1,18 @@
+{
+  "status": "PASS full four-section analytic proof, entire checker and frozen-source gate plus independent single-control replay",
+  "executing_agent": "/root/agent4_literature",
+  "recorded_utc": "2026-11-16T20:30:33.343982+00:00",
+  "source_hashes": {
+    "code/2xn/arc_speed_transport_convergence/check_three_class_expansion.py": "fa7b2868c21c12d112bffd5aea252c7be2dacc2b445a9cbbf05b8e6d5a03ef2f",
+    "proofs/2xn/arc_speed_transport_convergence/THREE_CLASS_EXPANSION.md": "2565c789017a74babaabdeef0d6a75d0d6e36d18b9a51cfc9410ca8133bca2ec"
+  },
+  "manifest_sha256": "47398ae64b5f741c4fbc22175fb77969493e57c1adf210051785607fa1419a28",
+  "replay_started_utc": "2026-11-16T20:30:17.002651+00:00",
+  "replay_stopped_utc": "2026-11-16T20:30:17.003624+00:00",
+  "replay_sha256": "4b72871604e6d4a48d7d94f854a38144af08250ac0c32e31df9def796289e69a",
+  "execution_attribution": "The checker retains its source author agent2 in the output; this separately named replay was executed by Agent4.",
+  "author_receipt_nontime_fields_match": true,
+  "solver_calls": 0,
+  "compiler_calls": 0,
+  "quadrature_calls": 0
+}

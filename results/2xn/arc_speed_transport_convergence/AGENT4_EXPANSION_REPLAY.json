@@ -1,0 +1,33 @@
+{
+  "status": "PASS ONE exact positive three-class diagonal-arc expansion control",
+  "author": "agent2",
+  "started_utc": "2026-11-16T20:30:17.002651+00:00",
+  "stopped_utc": "2026-11-16T20:30:17.003624+00:00",
+  "epsilon": "1/16",
+  "ratios": [
+    "1/256",
+    "1",
+    "256"
+  ],
+  "c": [
+    "1/16",
+    "15/32",
+    "15/32"
+  ],
+  "rho": "521146369/73031348224",
+  "input": "256",
+  "ordinary_output": "1/16",
+  "arc_derivative_squared": "14044603790871431997376278128994140625/5014784306039427651218977486072164001",
+  "proved_lower_bound": "2",
+  "physical_arc_minimum": "3838/497",
+  "source_hashes": {
+    "code/2xn/arc_speed_transport_convergence/check_three_class_expansion.py": "fa7b2868c21c12d112bffd5aea252c7be2dacc2b445a9cbbf05b8e6d5a03ef2f",
+    "proofs/2xn/arc_speed_transport_convergence/THREE_CLASS_EXPANSION.md": "2565c789017a74babaabdeef0d6a75d0d6e36d18b9a51cfc9410ca8133bca2ec"
+  },
+  "arithmetic": "Unbounded exact Fraction positive moments and independently differentiated raw quotient; no square roots approximated",
+  "solver_calls": 0,
+  "compiler_calls": 0,
+  "quadrature_calls": 0,
+  "parameter_trials": 1,
+  "scope": "Confirms nonconvex extended implicit potential for a genuine3class physical model. No actual pair-image membership, energy increase, periodic orbit, failure of convergence or unrestricted claim."
+}

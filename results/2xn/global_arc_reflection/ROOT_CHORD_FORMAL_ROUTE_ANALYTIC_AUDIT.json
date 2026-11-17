@@ -1,0 +1,21 @@
+{
+  "recorded_utc": "2026-11-16T22:34:10.556814+00:00",
+  "reviewer": "root",
+  "status": "PASS",
+  "proof": "proofs/2xn/global_arc_reflection/CHORD_FORMAL_ROUTE.md",
+  "sha256": "ec910e588fbcd43dc6abef69857c446b95a10c43275ebc023d8cd6d085c03e9b",
+  "full_sections_read": 8,
+  "before_specialized_implementation": true,
+  "checks": [
+    "Actual finite model and unconditional global diagonal-correlation product reused.",
+    "Four-common-denominator coefficient-matrix product and normalized Schur covariance determinant exactly match TP2; unnormalized positive Hankel Gram.",
+    "Actual coordinatewise centered logarithms, weighted projection, unit tangent kernel and chord derivatives; zero chord implies equal arc via attained endpoint-coordinate difference.",
+    "Both potential and kinetic change; actual inverse only on true open range.",
+    "Global TP2 nonturn speed work includes inward output beyond matched input; no old output-between restriction.",
+    "Strict rest/turn/finite-threshold speed cases and reversed arc coordinates are exhaustive.",
+    "Compact absorber inside true output range and J-by-J subtype avoid any globally continuous inverse extension assumption.",
+    "Derived physical positive fixed scalar and actual original convergence transfer retain same input/start and both original equal-total targets."
+  ],
+  "new_experiment": false,
+  "new_solver_verdict": false
+}

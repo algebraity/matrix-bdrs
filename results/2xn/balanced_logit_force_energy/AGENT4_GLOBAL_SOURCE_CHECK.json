@@ -1,0 +1,28 @@
+{
+  "status": "PASS full eight-section independent analytic proof and complete stated reductions",
+  "agent": "/root/agent4_literature",
+  "recorded_utc": "2026-11-16T20:54:54.835674+00:00",
+  "source_hashes": {
+    "proofs/2xn/balanced_logit_force_energy/GLOBAL_CONVERGENCE.md": "83a99e2599fc10fab255c6f66e43d5397673ace57d888808f06aecbbb94fa209",
+    "proofs/2xn/balanced_logit_energy/PROOF.md": "7cec6d26e4aea915daa006f69b6d60a01b2ee16acd9c47a8bf9cbec522cbbd6d",
+    "proofs/2xn/balanced_logit_force_energy/CALCULUS_REDUCTION.md": "ac9709c24b87a80ee02927bd2b250eaaefa479e8e11195ac21700866c13ae16e",
+    "proofs/2xn/balanced_logit_force_energy/SMALL_DISPLACEMENT.md": "dc28f0a1fac96b9e9beaac532b40f3c040f96f8400d6f629b84a8b80537d3050"
+  },
+  "global_sections_read": 8,
+  "prior_complete_reductions_read": true,
+  "checks": [
+    "Exact physical response, force/slope dependence and strict finite-kernel envelope",
+    "Entire feasible domain, exterior derivative signs and strict ordered-region convexity",
+    "Independent derivation of Y0=R+alpha(R^2-1)/2 and k0=A/z",
+    "Exact ratio A/(R-z), positive tau factorization and logarithmic inequalities locating the global minimum",
+    "Smooth minimizing root, variance identity and Mprime/2>Gstar>Jprime",
+    "Strict positive H0 sandwich and mean-value finish for every displacement",
+    "All-time strict actual energy descent and compact accumulation-point argument including aperiodic histories",
+    "Deterministic same-original Q seeds, arbitrary positive column targets, constant-ratio branch and original common mass"
+  ],
+  "scope": "Every strictly positive two-by-n finite-column original BDRS model, arbitrary contrast and positive original auxiliary start, with target row masses equal to half the positive common marginal total. Unequal row targets are not included.",
+  "implementation_calibration_performed": false,
+  "solver_calls": 0,
+  "compiler_calls": 0,
+  "numerical_tests": 0
+}

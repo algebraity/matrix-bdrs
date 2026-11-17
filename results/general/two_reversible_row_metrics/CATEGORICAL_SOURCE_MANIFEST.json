@@ -1,0 +1,8 @@
+{
+  "recorded_utc": "2026-11-16T21:31:22.833809+00:00",
+  "scope": "Pure analytic current-posterior information damping and explicit unproved force/measure-work budget. No total-energy sign, general convergence or implementation/calibration claim. Two-file source freeze, not a full dependency or formal closure.",
+  "files": {
+    "proofs/general/two_reversible_row_metrics/CATEGORICAL_MOMENTUM.md": "72850688d3390038e8da0186d0c34a7b808aa612046f46202e45a72742fd5e2a",
+    "results/general/two_reversible_row_metrics/CATEGORICAL_REPORT.md": "1a2d6f35158c9b2f418d5133ed19a1ff61fcc704f14d14f43ef2903ace93d61f"
+  }
+}

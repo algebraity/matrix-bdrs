@@ -1,0 +1,20 @@
+{
+  "recorded_utc": "2026-11-17T00:03:17.272139+00:00",
+  "reviewer": "Agent3",
+  "status": "PASS FULL SIX-SECTION MATHEMATICAL REVIEW",
+  "source": "proofs/general/biased_tropical_limit/STRICT_ROW_PRIORITY.md",
+  "sha256": "1e8a2d00f17e2dd128e6c3dceee698d0c3ce6d8eb05758951795ed9ca2d1c5b1",
+  "sections_read": 6,
+  "checks": [
+    "Singleactualsameinput posterior channels P andT stochastic; r_iT_ik=r_kT_ki and weightedPSD quadratic identity exact forunscaledpositive r too.",
+    "Uniformdownward transition suppression usesfixedtargetratio exp(L(rho_k-rho_i)) and stochasticreverseentry<=1, hence valid evenLdependentinputs.",
+    "Strict R=O composedH nonselfedge givesrho_R>rho_i and quantitativegap>=eta, usingattainedrowwinner anduniqueactualouterminimum.",
+    "Leadingrows have R(i)=i, pairwisedistinctH, fixedcolumnvertices. rank quotient=rank fullP-1 becauseconstantdirection fixedandinimage, so rankfloor s-1 andstrictflatstage requiresuniqueleadingrow.",
+    "Squareequalrho strictH bijective/Oinverse forces Dinf(z)=z+gamma onEVERYstrictcell. Anyentirelystrict periodic anchoredhistory thenhasconstantvelocityandzeroaverage, soisdirectionconstant; ties/open-ties/finiteLleftoutside.",
+    "SamecurrentchannelsareNOTactualcross-timeinertialderivativeproducts; noframepayment/globalconvergence/noqueryUNSATcertificate inferred."
+  ],
+  "compiler_runs": 0,
+  "solver_runs": 0,
+  "numerical_runs": 0,
+  "scope": "Actualfiniteposterior andstrictlimiting-cell structure only; fulltrajectorypayment/globalrank3 remainsopen; no querychange orperiodseries."
+}

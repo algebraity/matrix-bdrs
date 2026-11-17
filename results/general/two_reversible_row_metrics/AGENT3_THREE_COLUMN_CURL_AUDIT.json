@@ -1,0 +1,21 @@
+{
+  "status": "PASS FULL SEVEN-SECTION MATHEMATICAL PEER REVIEW",
+  "recorded_utc": "2026-11-16T23:35:34.629409+00:00",
+  "reviewer": "Agent3",
+  "source": "proofs/general/two_reversible_row_metrics/THREE_COLUMN_CURL_REDUCTION.md",
+  "sha256": "cf3cee6fcf793c9280a5fff0cff38d1833f9a13b6380053501acaf5ad25e286b",
+  "sections_read": 7,
+  "checks": [
+    "SAME orthonormal simplex coordinates and actual posteriorA=C-B; full physical columnrank gives strict B on E, while positive withinrowvariances give strict A.",
+    "Entropy tangent Hessian C^-1 anddetC=3productp; GramSchur detB=3detM and weightedtriplesquare determinant formula have correctfactor3.",
+    "G=A^-1-C^-1=A^-1BC^-1 is symmetricpositive despite noncommutingfactorization; detG=detB/(detA detC).",
+    "Exterior derivative sign/order: omega=(D G)12-(D G)21, explicit two-by-two numerator e(b0-b1)-(c0-f0)h; not a determinant or a signed positiveGram factor.",
+    "Entire physicalepsilon calibration derivedbyhand: detK=6t eps, allpositive, B entries/det4t\u00b2eps\u00b2, curls at1/40and1/20 haveoppositesigns; limitdetA2139/20000,detC27/250,curl250sqrt3/57753 anddetG->0 agree.",
+    "Radialprimitive and orientedtriangle sign give U(w)-U(p)=line-Area; exactEnd charge andactual mirrorrecurrence yieldDeltaE=-force\u00b2/2-End-Area.",
+    "Only explicit UNPROVED all-time chargebudget16 would implyforce-square summability andsame-original fulltrajectory convergence; compactbounds/Gram positivityalone do notabsorb charges. Entropicenergycomparison differsbyboundedboundaryterm only."
+  ],
+  "compiler_runs": 0,
+  "solver_runs": 0,
+  "numerical_tests": 0,
+  "scope": "Exact full-column-rank m-by3 determinant/curl/actual trajectory work reduction only; no cumulative payment bound, convergence/counterexample, new energy sign test, transpose claim or formal-client promotion."
+}

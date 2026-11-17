@@ -1,0 +1,49 @@
+{
+  "recorded_utc": "2026-11-16T22:38:16.904334+00:00",
+  "reviewer": "root",
+  "status": "PASS",
+  "manifest": "results/2xn/global_arc_reflection/CHORD_SOURCE_MANIFEST.json",
+  "manifest_sha256": "6eee8984a9b01b51a97fa2df21909a814ddc56a181ac0f027ee88ca3cffb94c1",
+  "files_checked": 7,
+  "all_hashes_match": true,
+  "complete_checker_source_read": "code/2xn/global_arc_reflection/check_chord_energy.py",
+  "checker_sha256": "b895a87d1a6c53720d9dc8b534c98b128d3bb700f19a9c03fb4e1eb3831d1921",
+  "full_mathematical_gates": [
+    "ROOT_CHORD_GLOBAL_ANALYTIC_AUDIT.json",
+    "ROOT_CHORD_TP2_BINDING_ANALYTIC_AUDIT.json",
+    "ROOT_CHORD_FORMAL_ROUTE_ANALYTIC_AUDIT.json"
+  ],
+  "independent_replay": "ROOT_CHORD_EXACT_REPLAY.json",
+  "replay_started_utc": "2026-11-16T22:38:00.314199+00:00",
+  "replay_stopped_utc": "2026-11-16T22:38:00.595916+00:00",
+  "actual_tool_exit_code": 0,
+  "terminal_consumed": true,
+  "all_non_time_author_fields_equal": true,
+  "checks": [
+    "Universal symbolic coefficient, normalized Schur, positive physical rho solution, raw lag derivative and matching projected-force cancellation identities use exact rational algebra.",
+    "Finite TP2 controls reconstruct the cross moment through the exact Hankel Gram and independently sum all Vandermonde triples.",
+    "Matched reflection is constructed from the literal original finite moment mean; actual positive tilt preserves the same endpoint-probability mean.",
+    "Both inward output beyond matched input and between-input output retain the kernel factors in the cleared inequality; every square-root removal has positive factors.",
+    "Raw endpoint lag derivative and actual scalar quotient bindings are checked independently from the normalized derivative formula.",
+    "Literal positive original updates use explicit row/column formulas and matrix profile, with all masses and factors positive.",
+    "Declared finite supports and lists have no success sampling, root solving, approximate transcendental or energy evaluation."
+  ],
+  "counts": {
+    "TP2_quadruples": 24,
+    "Hankel_triple_terms": 90,
+    "strict_TP2_controls": 12,
+    "zero_minor_guards": 12,
+    "matched_same_model_controls": 96,
+    "raw_positive_scalar_bindings": 192,
+    "new_weighted_speed_controls": 96,
+    "raw_derivative_square_controls": 96,
+    "inward_beyond_matched_output_controls": 48,
+    "between_current_and_matched_output_controls": 48,
+    "positive_speed_controls": 48,
+    "negative_speed_controls": 48,
+    "two_class_reflection_equalities": 24,
+    "literal_original_updates": 4,
+    "constant_ratio_guards": 8
+  },
+  "scope": "Full analytic/source/exact finite binding gates for unrestricted2xn chord theorem. Complete specialized Lean and same-original final formal closure still pending; finite controls do not replace universal mathematics."
+}

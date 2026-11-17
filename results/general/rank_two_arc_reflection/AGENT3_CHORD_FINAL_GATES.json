@@ -1,0 +1,56 @@
+{
+  "status": "PASS COMPLETE UNCONDITIONAL ALL-POSITIVE ORDINARY RANK<=2 FORMAL CERTIFICATION",
+  "recorded_utc": "2026-11-16T23:46:36.506353+00:00",
+  "manifest_sha256": "3254f594d69ad1a3b8f7b23b7048f521597a743af40faac2dade5ba7c0ba1e65",
+  "scope": "Unconditional convergence for EVERY strictly positive ORIGINAL finite matrix K of ordinary Matrix.rank<=2, on arbitrary finite NONEMPTY row/column types, EVERY positive prescribed row/column marginal pair of EQUAL total and EVERY positive ORIGINAL auxiliary start v. The limit is a positive row/column scaling of the SAME K with BOTH ORIGINAL prescribed marginals. The rank hypothesis itself derives either a positive rank-one product or a two-generator attained positive factorization by normalized-row extrema and vanishing3x3 minors, including repeated selection maps/small shapes. Genuine mixed finite-row response, positive chi and uniform bound Delta/high, generic actual TP2/chord work, true inverse range subtype, actual compact positive absorber, entire scalar history, originalQ profile/gauge prefix and R1_original are all DERIVED. No supplied factorization, scalar convergence, velocity/forcing/energy-budget/basin/symmetry/balance/contrast/periodicity/rich-support hypothesis remains. One row/column, constants/repeated column-ratio classes and nonunit equal totals are included. No uniform rate or literal auxiliary/cumulative factor convergence is claimed. Ordinary rank>=3 remains outside this theorem. No solver, search, numerical candidate, production input/runtime mutation or README edit is made.",
+  "all100_current_frozen_files_held": true,
+  "all85_prior_frozen_files_held": true,
+  "owned_compilers": 0,
+  "own_cold": {
+    "owner": "Agent3",
+    "handle": 86250,
+    "actual_exit_code": 0,
+    "consumed": true,
+    "start": "2026-11-16T23:33:01.562418+00:00",
+    "stop": "2026-11-16T23:38:36.108431+00:00",
+    "modules": 89,
+    "files": 100,
+    "axiom_reports": 268,
+    "tops_exact_standard_three": 20
+  },
+  "root_independent_cold": {
+    "owner": "root",
+    "handle": 21621,
+    "actual_exit_code": 0,
+    "authoritatively_consumed_by_owner": true,
+    "start": "2026-11-16T23:36:08.669771+00:00",
+    "stop": "2026-11-16T23:41:45.121810+00:00",
+    "modules": 89,
+    "files": 100,
+    "axiom_reports": 268,
+    "tops_exact_standard_three": 20
+  },
+  "full_source_gates": [
+    "root",
+    "Agent2",
+    "Agent4"
+  ],
+  "new_bodies": 16,
+  "new_lines": 2062,
+  "local_import_edges": 133,
+  "final_theorem": "BDRS.RankTwoArc.original_rank_at_most_two_converges",
+  "evidence_sha256": {
+    "AGENT3_CHORD_LEAN_REBUILD.json": "c48f7de8fd26299f3fcae9bcccde35751c5a706d3674bf6a549f43e966213f56",
+    "ROOT_CHORD_LEAN_REBUILD.json": "6ed50829803e3ede20086cb51d01314a1921df36e879033dffee1843234d75ba",
+    "AGENT2_CHORD_LEAN_AUDIT.md": "f38a7c0828db0cd712895b8c4eee37397b033080b2655ded20081feaf05df0aa",
+    "AGENT2_CHORD_LEAN_FROZEN_CHECK.json": "ea4e04524a7636e21128fd0786d615ff50d1aae1e4a3f4bdba99190834e6de50",
+    "AGENT4_CHORD_LEAN_AUDIT.md": "2efebf5ca962e299d133be502cd1eeefbd2cf69717a79fc3fae61ddb12107a65",
+    "AGENT4_CHORD_LEAN_FROZEN_CHECK.json": "4e6bffb21fbc712eeb2835aa19abcea244d1937115fd012448e171c2c3632d06",
+    "ROOT_CHORD_LEAN_AUDIT.md": "cf0dc3890eb89d27fbdbc4b790600f46e71f20a167d5dd8ddbf26329e64275a3",
+    "ROOT_CHORD_LEAN_SOURCE_CHECK.json": "afd264cc8b90f7a2b3b4d7e0fb7be70cb2a11e3e43343681991d9d042b2e1077",
+    "ROOT_CHORD_FINAL_GATES.json": "a08eb42fdc530f37422f257f50e9f07c663ff1d04ed9e12926882248839c2e91"
+  },
+  "public_report_owner": "root",
+  "README_changed_by_Agent3": false,
+  "ordinary_rank_three_general_claim": false
+}

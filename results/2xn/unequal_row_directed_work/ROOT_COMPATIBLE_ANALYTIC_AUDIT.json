@@ -1,0 +1,56 @@
+{
+  "reviewed_utc": "2026-11-16T21:27:03.268998+00:00",
+  "reviewer": "root",
+  "status": "PASS full proof and exact checker source reviews; independent exact replay",
+  "manifest_sha256": "cd8c39d0f5572b84efea454cb309f52b41e879d5d07bec9ff48df6f58fb5fdb0",
+  "files_match": {
+    "proofs/2xn/unequal_row_directed_work/PROOF.md": true,
+    "proofs/2xn/unequal_row_directed_work/PREDECESSOR_ENERGY_TARGET.md": true,
+    "proofs/2xn/unequal_row_directed_work/RADAU_PREDECESSOR_REDUCTION.md": true,
+    "proofs/2xn/unequal_row_directed_work/COMPATIBLE_ENERGY_OBSTRUCTION.md": true,
+    "code/2xn/unequal_row_directed_work/check_compatible_energy.py": true,
+    "results/2xn/unequal_row_directed_work/COMPATIBLE_EXACT_CHECK.json": true
+  },
+  "full_mathematical_reads": {
+    "proofs/2xn/unequal_row_directed_work/PROOF.md": 5,
+    "proofs/2xn/unequal_row_directed_work/PREDECESSOR_ENERGY_TARGET.md": 5,
+    "proofs/2xn/unequal_row_directed_work/RADAU_PREDECESSOR_REDUCTION.md": 6,
+    "proofs/2xn/unequal_row_directed_work/COMPATIBLE_ENERGY_OBSTRUCTION.md": 6
+  },
+  "semantic_checks": [
+    "Directed ell*d<=0 descent remains valid; turning or resting steps pay by the exact Bregman remainder identity.",
+    "Positive predecessor is derived from the same physical finite moments; D1 is the true first image of the absorbing square.",
+    "Radau/Hermite majorization and necessary predecessor bound are valid reductions; a remaining pointwise sign is not assumed.",
+    "Exact E=2^8, B=2^32, L=2^120 and rational rho give older1, previous1/256, current1 and genuine strict D1 membership.",
+    "Universal force-polynomial gap, exact next-state bounds and elementary logarithmic inequalities give energy increase>64/9>7 without numerical transcendental evaluation.",
+    "Two independent literal original updates preserve positivity and prescribed column targets, and give the same cumulative row ratios.",
+    "This refutes one-step direct E_G descent on D1, not convergence. It is a positive2x2 input covered by established two-column convergence.",
+    "No D2/D3 image-depth campaign or cycle/solver assertion follows. Genuine full-excursion compensation remains open."
+  ],
+  "checker_source_fully_read": true,
+  "checker_sha256": "a7fbba08d70447af6afde9f26fe44e0c60b95c02504d55a1b89e28a1c9719e55",
+  "independent_replay": "ROOT_COMPATIBLE_EXACT_REPLAY.json",
+  "replay_started_utc": "2026-11-16T21:26:10.990244+00:00",
+  "replay_stopped_utc": "2026-11-16T21:26:10.991457+00:00",
+  "replay_exit_code": 0,
+  "all_non_time_fields_match_author": {
+    "quadrature_calls": true,
+    "energy_gap_strictly_greater_than": true,
+    "solver_calls": true,
+    "matrix_size": true,
+    "arithmetic": true,
+    "period_searched": true,
+    "integer_relations": true,
+    "history": true,
+    "parameters": true,
+    "scope": true,
+    "status": true,
+    "analytic_energy_lower_bound": true,
+    "original": true,
+    "source_hashes": true,
+    "numerical_root_solves": true,
+    "universal_force_gap_coefficients": true
+  },
+  "arithmetic": "Unbounded Fraction and integers; no approximate transcendental values, solver, root or quadrature",
+  "specialized_lean_status": "Pending; not claimed by this analytic audit."
+}

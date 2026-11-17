@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-16T23:48:57.216469+00:00",
+  "reviewer": "root",
+  "source": "proofs/general/biased_tropical_limit/FORMAL_CONTINUATION_ROUTE.md",
+  "sha256": "640403014b42ea3de4288b623fdcae3635e274ec618ccb500334f14f4a6fa6a1",
+  "sections_read": 8,
+  "lines": 312,
+  "scope": "Complete before-code conditional continuation route; no physical witness, feasibility result or rank-three convergence claim",
+  "semantic_checks": [
+    "SAME full positive column map, fixed anchor and current-first (q0,q5) pair retain both marginal normalizers until anchor cancellation.",
+    "Actual strict nested gaps are 6-Lipschitz in pair sup norm; phase-ball validity is proved before each local softmax/C1 application.",
+    "Affine comparison centers close and ordered derivative product is zero; actual prefix induction precedes the contraction claim and gives the half-radius return self-map.",
+    "Constant affine derivatives remove evaluation-point error; ordered product telescope yields the stated p*6^(p-1)*e1 bound.",
+    "Convex MVT and complete nonempty closed-ball contraction supply unique return fixed point and attraction from the exact center.",
+    "Actual phase separation, determinant dominance and dyadic denominator clearing are explicit independent hypotheses; no rational cycle point is asserted.",
+    "Original K_L diag(Qcur), auxiliary Qcur/Qprev and R3_orbit give the SAME original basin start; continuous positive scaling yields distinct matrix phase limits.",
+    "First abstract certificate is only a reusable conditional layer until actual finite sums/C1 and original binding are proved; unverified UNSAT supplies no premise."
+  ],
+  "installed_APIs_read": [
+    "Mathlib/Analysis/Calculus/MeanValue.lean:445",
+    "Mathlib/Topology/MetricSpace/Contracting.lean:276",
+    "Mathlib/Topology/MetricSpace/Contracting.lean:302"
+  ],
+  "compiler_invoked": false,
+  "solver_invoked": false,
+  "witness_checker_invoked": false
+}

@@ -1,0 +1,27 @@
+{
+  "status": "PASS complete paper-only reads",
+  "recorded_utc": "2026-11-16T20:47:32.167692+00:00",
+  "records": [
+    {
+      "proof": "proofs/2xn/balanced_logit_energy/PROOF.md",
+      "sha256": "7cec6d26e4aea915daa006f69b6d60a01b2ee16acd9c47a8bf9cbec522cbbd6d",
+      "sections_read": 6,
+      "audit_file": "results/2xn/balanced_logit_energy/AGENT4_ANALYTIC_AUDIT.md"
+    },
+    {
+      "proof": "proofs/2xn/balanced_logit_force_energy/CALCULUS_REDUCTION.md",
+      "sha256": "ac9709c24b87a80ee02927bd2b250eaaefa479e8e11195ac21700866c13ae16e",
+      "sections_read": 4,
+      "audit_file": "results/2xn/balanced_logit_force_energy/AGENT4_CALCULUS_AUDIT.md"
+    },
+    {
+      "proof": "proofs/2xn/balanced_logit_force_energy/SMALL_DISPLACEMENT.md",
+      "sha256": "dc28f0a1fac96b9e9beaac532b40f3c040f96f8400d6f629b84a8b80537d3050",
+      "sections_read": 4,
+      "audit_file": "results/2xn/balanced_logit_force_energy/AGENT4_SMALL_DISPLACEMENT_AUDIT.md"
+    }
+  ],
+  "solver_calls": 0,
+  "compiler_calls": 0,
+  "numerical_tests": 0
+}

@@ -1,0 +1,22 @@
+{
+  "recorded_utc": "2026-11-16T23:58:58.095229+00:00",
+  "status": "COMPLETE ANALYTIC WRITEUP; INDEPENDENT FULL REVIEWS PENDING",
+  "proof": "proofs/general/rank_two_neighborhood_convergence/PROOF.md",
+  "proof_sha256": "c851c8119524d4dd66123787112d303a3eccd65d92eb7cec3e772feba9972f30",
+  "sections": 8,
+  "lines": 303,
+  "source_hashes": {
+    "proofs/general/rank_two_neighborhood_convergence/PROOF.md": "c851c8119524d4dd66123787112d303a3eccd65d92eb7cec3e772feba9972f30",
+    "proofs/general/rank_two_arc_reflection/CHORD_GLOBAL_CONVERGENCE.md": "c769cd100024b83d3ee815b57239c538d4719df473ccad8002d1d2f22aa045de",
+    "results/general/rank_two_arc_reflection/CHORD_LEAN_SOURCE_MANIFEST.json": "3254f594d69ad1a3b8f7b23b7048f521597a743af40faac2dade5ba7c0ba1e65",
+    "proofs/general/global_convergence_openness/PROOF.md": "a4c37cf57e971186359d8fcad8d26417112b369fa7dca3e15f084ff483f41889",
+    "proofs/general/local_convergence/PROOF.md": "41fc182def36d9bafeb5a5fdf7a595fda5644627290bc9c43f36b02f181bca99"
+  },
+  "period": "Not applicable",
+  "solver": "None",
+  "precision": "Exact real arithmetic; qualitative finite-dimensional compactness, smooth local stability and finite-cover entry",
+  "scope": "Joint-parameter open all-start convergence near EVERY positive ordinary-rank<=2 matrix; compact uniform near-rank2 Frobenius/smallest-singular-value criterion for three-row/column shapes; no explicit radius or universal rank3 convergence",
+  "code_started": false,
+  "specialized_Lean_verified": false,
+  "README_changed": false
+}

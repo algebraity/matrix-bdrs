@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-16T23:06:53.525757+00:00",
+  "purpose": "Navigation update after complete unrestricted two-row formal closure",
+  "report": "results/2xn/global_proof_route_map/REPORT.md",
+  "sha256": "31b1db4496e84a6be7d5f16791b53b1ee60bbf4d1192a6c746179e24995124dc",
+  "chord_manifest_sha256": "26a2170fecbc88d0baa4973f6e09474677a8aac2b58b22fa64953ce75cb17ae1",
+  "modules": 72,
+  "files": 85,
+  "new_bodies": 13,
+  "top_theorems": 20,
+  "independent_cold_end_utc": [
+    "2026-11-16T23:02:18.212654+00:00",
+    "2026-11-16T23:03:15.733526+00:00"
+  ],
+  "local_links_checked": 64,
+  "missing_local_links": [],
+  "scientific_source_changes": false,
+  "compiler_or_replay_by_agent4": false
+}

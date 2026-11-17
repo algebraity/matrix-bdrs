@@ -1,0 +1,94 @@
+{
+  "status": "PRELIMINARY_FULL_BODY_PASS",
+  "utc": "2026-11-16T23:30:26.357164+00:00",
+  "reviewer": "Agent4",
+  "new_bodies_read": 16,
+  "new_lines": 2058,
+  "sources": [
+    {
+      "path": "lean/general/rank_two_arc_reflection/MixedArcResponse.lean",
+      "sha256": "a891dae54ddb4de168c37d78448a64a8432d95bbc5e0eef91c1ec547445cb6cb",
+      "lines": 220
+    },
+    {
+      "path": "lean/general/rank_two_arc_reflection/MixedArcSpeed.lean",
+      "sha256": "f0f5eb2e378888831d994af4be5330ffc00afa95af0cf3aa4876634bbeac826a",
+      "lines": 61
+    },
+    {
+      "path": "lean/general/rank_two_arc_reflection/MixedChordCompact.lean",
+      "sha256": "d7965473cc7bc035b73590d45adc9f8f527d28874b17e563632166e8d5452460",
+      "lines": 105
+    },
+    {
+      "path": "lean/general/rank_two_arc_reflection/MixedChordGlobalDescent.lean",
+      "sha256": "71325d7f7b51f14e7f6440068b605b07a1d74767558feb1a1863198df3d0df6d",
+      "lines": 59
+    },
+    {
+      "path": "lean/general/rank_two_arc_reflection/MixedChordKernelWork.lean",
+      "sha256": "7953941451c5700851bafc4e583d2b4c57e52e7d03b6b777a2d6a4334b008e3d",
+      "lines": 92
+    },
+    {
+      "path": "lean/general/rank_two_arc_reflection/MixedChordPotential.lean",
+      "sha256": "6374699b8a3f1bfbef2d9b97997b487f082ce9df8b72fa813626cae7b04e9f46",
+      "lines": 119
+    },
+    {
+      "path": "lean/general/rank_two_arc_reflection/MixedChordSpeedDescent.lean",
+      "sha256": "4ed61e9b869beafab542e380237e7d1d584164c64fcd52ad58af54858b61f07b",
+      "lines": 147
+    },
+    {
+      "path": "lean/general/rank_two_arc_reflection/MixedChordTurnPayments.lean",
+      "sha256": "1c2bfeb538bd099cd9fdf059e45b95c3ad62a83dc06a7e1643dd304a9e3ab1a6",
+      "lines": 136
+    },
+    {
+      "path": "lean/general/rank_two_arc_reflection/MixedOriginalConvergence.lean",
+      "sha256": "0438d5bfce659d3dbe1fc4bdf68ae21b07683e4b1c1be8164137a328a12836aa",
+      "lines": 123
+    },
+    {
+      "path": "lean/general/rank_two_arc_reflection/MixedPhysicalMap.lean",
+      "sha256": "ba2c2ec7344316d3168a1bb7d9aa1b5e18a11d797989b2c98fba03f461d74865",
+      "lines": 179
+    },
+    {
+      "path": "lean/general/rank_two_arc_reflection/MixedProfile.lean",
+      "sha256": "d61a2174579d7c540912162e7d81bdec3da4fa79299b9c01f8629ebbd2d08486",
+      "lines": 95
+    },
+    {
+      "path": "lean/general/rank_two_arc_reflection/MixedRowResponse.lean",
+      "sha256": "3db678c24a67fcd0746d754ec1ff9d1a7526bfd67e946705ee81bd40e9d8a2b8",
+      "lines": 273
+    },
+    {
+      "path": "lean/general/rank_two_arc_reflection/MixedRows.lean",
+      "sha256": "d5278438374f8e82dc3ce5aa175475f90612a111c46992f9bbf89c3ed0cacb08",
+      "lines": 160
+    },
+    {
+      "path": "lean/general/rank_two_arc_reflection/MixedScalarConvergence.lean",
+      "sha256": "1bca33225a7b9cc8a90fddf616259f9bfeaccccd46fc107b588526bcdc49b846",
+      "lines": 90
+    },
+    {
+      "path": "lean/general/rank_two_arc_reflection/RankTwoConvergence.lean",
+      "sha256": "bdd9d325ada7de1a57c171ed9418c5c989d6da9124fa50619597dbd50e9bb4e6",
+      "lines": 64
+    },
+    {
+      "path": "lean/general/rank_two_arc_reflection/RankTwoFactorization.lean",
+      "sha256": "57ac438ff449467e5c209329171b604d760e605d43d921b84cc328c785b0ec36",
+      "lines": 135
+    }
+  ],
+  "scope": "All16 current complete bodies, including actual mixed response/profile and unconditional original Matrix.rank\u22642 top; final frozen manifest and any compile deltas still to be checked",
+  "compiler_runs": 0,
+  "solver_runs": 0,
+  "calibration_runs": 0,
+  "new_theorem_compiler_claim": false
+}

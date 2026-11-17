@@ -1,0 +1,282 @@
+{
+  "stage": "all_owned_workers_terminal",
+  "updated_utc": "2026-11-16T20:32:23.020376+00:00",
+  "started_utc": "2026-11-16T16:32:16.911101+00:00",
+  "actual_live_workers": 0,
+  "requested_jobs": 36,
+  "stop_reason": "time_budget",
+  "terminal_jobs": [
+    {
+      "job": "matrix_shard_16",
+      "live": false,
+      "retry": 0,
+      "exit_code": 0,
+      "stage": "BUDGET_FINISHED_UNKNOWN",
+      "reported_stage": "BUDGET_FINISHED_UNKNOWN",
+      "updated_utc": "2026-11-16T20:32:17.145623+00:00"
+    },
+    {
+      "job": "saved_query_24492",
+      "live": false,
+      "retry": 0,
+      "exit_code": 0,
+      "stage": "BUDGET_FINISHED_UNKNOWN",
+      "reported_stage": "BUDGET_FINISHED_UNKNOWN",
+      "updated_utc": "2026-11-16T20:32:17.492912+00:00"
+    },
+    {
+      "job": "saved_query_53391",
+      "live": false,
+      "retry": 0,
+      "exit_code": 0,
+      "stage": "BUDGET_FINISHED_UNKNOWN",
+      "reported_stage": "BUDGET_FINISHED_UNKNOWN",
+      "updated_utc": "2026-11-16T20:32:17.489739+00:00"
+    },
+    {
+      "job": "saved_query_73952",
+      "live": false,
+      "retry": 0,
+      "exit_code": 0,
+      "stage": "BUDGET_FINISHED_UNKNOWN",
+      "reported_stage": "BUDGET_FINISHED_UNKNOWN",
+      "updated_utc": "2026-11-16T20:32:17.278133+00:00"
+    },
+    {
+      "job": "saved_query_29532",
+      "live": false,
+      "retry": 0,
+      "exit_code": 0,
+      "stage": "BUDGET_FINISHED_UNKNOWN",
+      "reported_stage": "BUDGET_FINISHED_UNKNOWN",
+      "updated_utc": "2026-11-16T20:32:17.517379+00:00"
+    },
+    {
+      "job": "saved_query_99938",
+      "live": false,
+      "retry": 2,
+      "exit_code": 0,
+      "stage": "BUDGET_FINISHED_UNKNOWN",
+      "reported_stage": "BUDGET_FINISHED_UNKNOWN",
+      "updated_utc": "2026-11-16T20:32:17.440854+00:00"
+    },
+    {
+      "job": "saved_query_95847",
+      "live": false,
+      "retry": 1,
+      "exit_code": 0,
+      "stage": "BUDGET_FINISHED_UNKNOWN",
+      "reported_stage": "BUDGET_FINISHED_UNKNOWN",
+      "updated_utc": "2026-11-16T20:32:17.519374+00:00"
+    },
+    {
+      "job": "matrix_shard_01",
+      "live": false,
+      "retry": 4,
+      "exit_code": 0,
+      "stage": "BUDGET_FINISHED_UNKNOWN",
+      "reported_stage": "BUDGET_FINISHED_UNKNOWN",
+      "updated_utc": "2026-11-16T20:32:17.551494+00:00"
+    },
+    {
+      "job": "matrix_shard_10",
+      "live": false,
+      "retry": 4,
+      "exit_code": 0,
+      "stage": "BUDGET_FINISHED_UNKNOWN",
+      "reported_stage": "BUDGET_FINISHED_UNKNOWN",
+      "updated_utc": "2026-11-16T20:32:17.384504+00:00"
+    },
+    {
+      "job": "matrix_shard_19",
+      "live": false,
+      "retry": 4,
+      "exit_code": 0,
+      "stage": "BUDGET_FINISHED_UNKNOWN",
+      "reported_stage": "BUDGET_FINISHED_UNKNOWN",
+      "updated_utc": "2026-11-16T20:32:17.336089+00:00"
+    },
+    {
+      "job": "matrix_shard_04",
+      "live": false,
+      "retry": 5,
+      "exit_code": 0,
+      "stage": "BUDGET_FINISHED_UNKNOWN",
+      "reported_stage": "BUDGET_FINISHED_UNKNOWN",
+      "updated_utc": "2026-11-16T20:32:17.340210+00:00"
+    },
+    {
+      "job": "matrix_shard_13",
+      "live": false,
+      "retry": 0,
+      "exit_code": 0,
+      "stage": "BUDGET_FINISHED_UNKNOWN",
+      "reported_stage": "BUDGET_FINISHED_UNKNOWN",
+      "updated_utc": "2026-11-16T20:32:18.159346+00:00"
+    },
+    {
+      "job": "saved_query_11084",
+      "live": false,
+      "retry": 0,
+      "exit_code": 0,
+      "stage": "BUDGET_FINISHED_UNKNOWN",
+      "reported_stage": "BUDGET_FINISHED_UNKNOWN",
+      "updated_utc": "2026-11-16T20:32:18.041248+00:00"
+    },
+    {
+      "job": "saved_query_7742",
+      "live": false,
+      "retry": 0,
+      "exit_code": 0,
+      "stage": "BUDGET_FINISHED_UNKNOWN",
+      "reported_stage": "BUDGET_FINISHED_UNKNOWN",
+      "updated_utc": "2026-11-16T20:32:17.909288+00:00"
+    },
+    {
+      "job": "saved_query_27678",
+      "live": false,
+      "retry": 0,
+      "exit_code": 0,
+      "stage": "BUDGET_FINISHED_UNKNOWN",
+      "reported_stage": "BUDGET_FINISHED_UNKNOWN",
+      "updated_utc": "2026-11-16T20:32:18.198848+00:00"
+    },
+    {
+      "job": "matrix_recurrence_control_0",
+      "live": false,
+      "retry": 4,
+      "exit_code": 0,
+      "stage": "BUDGET_FINISHED_UNKNOWN",
+      "reported_stage": "BUDGET_FINISHED_UNKNOWN",
+      "updated_utc": "2026-11-16T20:32:18.277977+00:00"
+    },
+    {
+      "job": "saved_query_35934",
+      "live": false,
+      "retry": 0,
+      "exit_code": 0,
+      "stage": "BUDGET_FINISHED_UNKNOWN",
+      "reported_stage": "BUDGET_FINISHED_UNKNOWN",
+      "updated_utc": "2026-11-16T20:32:19.000685+00:00"
+    },
+    {
+      "job": "matrix_recurrence_control_2",
+      "live": false,
+      "retry": 0,
+      "exit_code": 0,
+      "stage": "BUDGET_FINISHED_UNKNOWN",
+      "reported_stage": "BUDGET_FINISHED_UNKNOWN",
+      "updated_utc": "2026-11-16T20:32:21.668410+00:00"
+    }
+  ],
+  "cleanup_owned_jobs": [
+    {
+      "job": "matrix_shard_00",
+      "pid": 3,
+      "exit_code": -15,
+      "termination_requested": true
+    },
+    {
+      "job": "matrix_shard_02",
+      "pid": 5,
+      "exit_code": -15,
+      "termination_requested": true
+    },
+    {
+      "job": "matrix_shard_03",
+      "pid": 6,
+      "exit_code": -15,
+      "termination_requested": true
+    },
+    {
+      "job": "matrix_shard_05",
+      "pid": 8,
+      "exit_code": -15,
+      "termination_requested": true
+    },
+    {
+      "job": "matrix_shard_06",
+      "pid": 9,
+      "exit_code": -15,
+      "termination_requested": true
+    },
+    {
+      "job": "matrix_shard_07",
+      "pid": 10,
+      "exit_code": -15,
+      "termination_requested": true
+    },
+    {
+      "job": "matrix_shard_08",
+      "pid": 11,
+      "exit_code": -15,
+      "termination_requested": true
+    },
+    {
+      "job": "matrix_shard_09",
+      "pid": 12,
+      "exit_code": -15,
+      "termination_requested": true
+    },
+    {
+      "job": "matrix_shard_11",
+      "pid": 14,
+      "exit_code": -15,
+      "termination_requested": true
+    },
+    {
+      "job": "matrix_shard_12",
+      "pid": 15,
+      "exit_code": -15,
+      "termination_requested": true
+    },
+    {
+      "job": "matrix_shard_14",
+      "pid": 17,
+      "exit_code": -15,
+      "termination_requested": true
+    },
+    {
+      "job": "matrix_shard_15",
+      "pid": 18,
+      "exit_code": -15,
+      "termination_requested": true
+    },
+    {
+      "job": "matrix_shard_17",
+      "pid": 20,
+      "exit_code": -15,
+      "termination_requested": true
+    },
+    {
+      "job": "matrix_shard_18",
+      "pid": 21,
+      "exit_code": -15,
+      "termination_requested": true
+    },
+    {
+      "job": "saved_query_67434",
+      "pid": 25,
+      "exit_code": -15,
+      "termination_requested": true
+    },
+    {
+      "job": "saved_query_69718",
+      "pid": 29,
+      "exit_code": -15,
+      "termination_requested": true
+    },
+    {
+      "job": "saved_query_70470",
+      "pid": 37,
+      "exit_code": -15,
+      "termination_requested": true
+    },
+    {
+      "job": "saved_query_65321",
+      "pid": 38,
+      "exit_code": -15,
+      "termination_requested": true
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "status": "PASS proposed eight-section formal route; implementation and rebuild pending",
+  "reviewer": "Agent4",
+  "reviewed_utc": "2026-11-16T21:19:02.407020+00:00",
+  "source_hashes": {
+    "proofs/2xn/balanced_logit_force_energy/FORMAL_GLOBAL_ROUTE.md": "37ff6800c9be713c7177055f8cc8c9515b0e19ec277fb5a6a8184e1bb2d58b66",
+    "proofs/2xn/balanced_logit_force_energy/GLOBAL_CONVERGENCE.md": "83a99e2599fc10fab255c6f66e43d5397673ace57d888808f06aecbbb94fa209",
+    "proofs/2xn/balanced_logit_energy/PROOF.md": "a2b9a76c4c5d600f695f8ac738173996614fadd835f425ee1385db7213f3145c"
+  },
+  "own_checker_runs": 0,
+  "compiler_calls": 0,
+  "scope": "All positive finite two-row matrices with balanced row targets; arbitrary positive column marginals, contrast and original start. Not unequal targets or a completed specialized Lean theorem."
+}

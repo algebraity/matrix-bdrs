@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-17T00:00:52.984361+00:00",
+  "reviewer": "root",
+  "source": "proofs/general/biased_tropical_limit/STRICT_ROW_PRIORITY.md",
+  "source_sha256": "1e8a2d00f17e2dd128e6c3dceee698d0c3ce6d8eb05758951795ed9ca2d1c5b1",
+  "sections_read": 6,
+  "scope": "Full finite posterior and strict row-priority proof review; no specialized code or trajectory payment",
+  "checks": [
+    "Two same-input channels are stochastic; row T is fixed-r reversible and positive semidefinite by a finite square expansion.",
+    "Detailed balance and Tki<=1 prove the uniform all-input exponential suppression toward smaller row bias.",
+    "Actual O(H(i)) nonself edges ascend the SAME fixed rho; quantitative outer gap gives rho increase>=eta.",
+    "Leading rows fix themselves and have distinct inner winners; quotient image dimension is rank(P)-1, giving rank>=s-1.",
+    "Square equal-rho entirely strict periodic histories of ANY period are constant by summing the exact affine recurrence.",
+    "No same-current row order is composed across distinct time frames; tied cells and unequal biases remain unresolved."
+  ],
+  "solver_or_compiler_invoked": false,
+  "general_rank_three_convergence": false,
+  "verified_UNSAT": false
+}

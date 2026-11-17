@@ -1,0 +1,12 @@
+{
+  "status": "PASS source provenance delta; complete balanced global analytic gate retained",
+  "agent": "/root/agent4_literature",
+  "recorded_utc": "2026-11-16T20:58:34.230196+00:00",
+  "old_archived_reduction_sha256": "7cec6d26e4aea915daa006f69b6d60a01b2ee16acd9c47a8bf9cbec522cbbd6d",
+  "corrected_reduction_sha256": "a2b9a76c4c5d600f695f8ac738173996614fadd835f425ee1385db7213f3145c",
+  "unchanged_global_proof_sha256": "83a99e2599fc10fab255c6f66e43d5397673ace57d888808f06aecbbb94fa209",
+  "delta_read": "Opening paragraph only: label rho1000 unbalanced E_G indication NON-DIRECTED guidance with no saved source/certificate, and link the subsequent full balanced proof. All mathematical sections unchanged.",
+  "certified_unbalanced_energy_obstruction_claimed": false,
+  "new_test_performed": false,
+  "preserves_initial_audit": true
+}

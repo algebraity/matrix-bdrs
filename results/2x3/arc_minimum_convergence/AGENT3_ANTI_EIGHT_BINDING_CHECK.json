@@ -1,0 +1,34 @@
+{
+  "status": "PASS literal frozen anti-eight query applicability controls",
+  "started_utc": "2026-11-16T21:13:03.975497+00:00",
+  "stopped_utc": "2026-11-16T21:13:04.028450+00:00",
+  "query_manifest_sha256": "b036cb8a1493fd9666255ed80d475b9242b7b5cf4b697deef8b31977aee1c6fa",
+  "query_input_sha256": "89d63ab334fd97e11b9d5d4f341a2513ed5a88a628d8b1fdfe9937941237cdc8",
+  "all_manifest_source_hashes_match": true,
+  "literal_regenerated_input_bytes_equal": true,
+  "variables": 5,
+  "assertions": 13,
+  "symbolic_identities": [
+    "outer column mass conventions coincide",
+    "middle column mass conventions coincide",
+    "query column masses sum to one",
+    "positive original column scaling preserves physical ratio"
+  ],
+  "mass_map": "eta_theorem=1/eta_query>0",
+  "same_original_input": "K_input=K*diag(phi(a))",
+  "same_original_auxiliary_start": "phi(a)/phi(1/d)",
+  "solver_check_calls": 0,
+  "solver_verdict": null,
+  "z3_version_used_only_for_arithmetic_emission": "5.4.1",
+  "sympy_version": "1.14.0",
+  "source_hashes": {
+    "proofs/2x3/arc_minimum_convergence/ANTI_EIGHT_APPLICABILITY.md": "f25e244168578148bdeaa5e11cb855ee701052bc8eac79ee7e43981d8ef81e99",
+    "proofs/2x3/arc_minimum_convergence/PROOF.md": "4545e70c8fc84603e6cc1a442480b81dce0915e581126144a5470e59f5a01775",
+    "proofs/2x3/symmetric_antiperiodic_eight/PROOF.md": "8a5faa23e453d0f7b15bf05da331dd3b38268b76fbb19ddacdcb42fe14681bfc",
+    "proofs/2x3/symmetric_antiperiodic_eight/EMITTER_SPEC.md": "f6e1a9098621262d1ca491d8e006fb090771f497c0355185e555fddbdea3c1a9",
+    "code/2x3/arc_minimum_convergence/check_anti_eight_binding.py": "584a25c4a0aead8c5db4aeffe4134e58beec37377b5b6bd0ca617125e3826b79",
+    "code/2x3/symmetric_antiperiodic_eight/build.py": "8f57b2890993b4a2cb8f79f4b1a21bf68d51803c835ef7222b1e642d137d0edb",
+    "code/2x3/symmetric_antiperiodic_eight/polynomials.py": "a8b4199be98734001b7cf84c1250215817e037b869e6800a02ec9ac34e006111"
+  },
+  "scope": "Literal applicability of complete analytic all-start convergence to the specified physical query. Full specialized Lean and independent semantic review remain separate before retirement. No runtime file is written and no solver UNSAT verdict is claimed."
+}

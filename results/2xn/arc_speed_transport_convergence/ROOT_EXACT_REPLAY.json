@@ -1,0 +1,608 @@
+{
+  "status": "PASS exact arc-speed transport sufficient-class controls",
+  "author": "agent2",
+  "started_utc": "2026-11-16T20:23:05.317998+00:00",
+  "stopped_utc": "2026-11-16T20:23:05.463919+00:00",
+  "counts": {
+    "models": 32,
+    "endpoint_models": 11,
+    "two_class_guards": 3,
+    "genuine_off_anchor_models": 18,
+    "global_input_controls": 282,
+    "variance_bounds": 564,
+    "speed_transport_bounds": 282,
+    "squared_arc_derivative_bounds": 282,
+    "output_localization_controls": 156,
+    "speed_increase_controls": 42,
+    "zero_root_solves": 0
+  },
+  "parameters": [
+    {
+      "type": "endpoint",
+      "ratios": [
+        "1/3",
+        "8/21",
+        "1/2",
+        "11/18",
+        "2/3"
+      ],
+      "c": [
+        "3/8",
+        "1/24",
+        "1/12",
+        "1/8",
+        "3/8"
+      ],
+      "rho": "1/9",
+      "balanced_scalar": null,
+      "speed_ratio_bound_squared": "16/9",
+      "energy_factor_squared_bound": "4/9"
+    },
+    {
+      "type": "endpoint",
+      "ratios": [
+        "1/3",
+        "8/21",
+        "1/2",
+        "11/18",
+        "2/3"
+      ],
+      "c": [
+        "3/8",
+        "1/24",
+        "1/12",
+        "1/8",
+        "3/8"
+      ],
+      "rho": "1",
+      "balanced_scalar": null,
+      "speed_ratio_bound_squared": "16/9",
+      "energy_factor_squared_bound": "4/9"
+    },
+    {
+      "type": "endpoint",
+      "ratios": [
+        "1/3",
+        "8/21",
+        "1/2",
+        "11/18",
+        "2/3"
+      ],
+      "c": [
+        "3/8",
+        "1/24",
+        "1/12",
+        "1/8",
+        "3/8"
+      ],
+      "rho": "37",
+      "balanced_scalar": null,
+      "speed_ratio_bound_squared": "16/9",
+      "energy_factor_squared_bound": "4/9"
+    },
+    {
+      "type": "endpoint",
+      "ratios": [
+        "1/3",
+        "23/21",
+        "3",
+        "43/9",
+        "17/3"
+      ],
+      "c": [
+        "33/68",
+        "1/204",
+        "1/102",
+        "1/68",
+        "33/68"
+      ],
+      "rho": "1/9",
+      "balanced_scalar": null,
+      "speed_ratio_bound_squared": "1156/1089",
+      "energy_factor_squared_bound": "1024/1089"
+    },
+    {
+      "type": "endpoint",
+      "ratios": [
+        "1/3",
+        "23/21",
+        "3",
+        "43/9",
+        "17/3"
+      ],
+      "c": [
+        "33/68",
+        "1/204",
+        "1/102",
+        "1/68",
+        "33/68"
+      ],
+      "rho": "1",
+      "balanced_scalar": null,
+      "speed_ratio_bound_squared": "1156/1089",
+      "energy_factor_squared_bound": "1024/1089"
+    },
+    {
+      "type": "endpoint",
+      "ratios": [
+        "1/3",
+        "23/21",
+        "3",
+        "43/9",
+        "17/3"
+      ],
+      "c": [
+        "33/68",
+        "1/204",
+        "1/102",
+        "1/68",
+        "33/68"
+      ],
+      "rho": "37",
+      "balanced_scalar": null,
+      "speed_ratio_bound_squared": "1156/1089",
+      "energy_factor_squared_bound": "1024/1089"
+    },
+    {
+      "type": "endpoint",
+      "ratios": [
+        "1/3",
+        "1099511627782/21",
+        "1099511627777/6",
+        "610839793209/2",
+        "1099511627776/3"
+      ],
+      "c": [
+        "2199023255551/4398046511104",
+        "1/13194139533312",
+        "1/6597069766656",
+        "1/4398046511104",
+        "2199023255551/4398046511104"
+      ],
+      "rho": "1/9",
+      "balanced_scalar": null,
+      "speed_ratio_bound_squared": "4835703278458516698824704/4835703278454118652313601",
+      "energy_factor_squared_bound": "4835703278449720605802500/4835703278454118652313601"
+    },
+    {
+      "type": "endpoint",
+      "ratios": [
+        "1/3",
+        "1099511627782/21",
+        "1099511627777/6",
+        "610839793209/2",
+        "1099511627776/3"
+      ],
+      "c": [
+        "2199023255551/4398046511104",
+        "1/13194139533312",
+        "1/6597069766656",
+        "1/4398046511104",
+        "2199023255551/4398046511104"
+      ],
+      "rho": "1",
+      "balanced_scalar": null,
+      "speed_ratio_bound_squared": "4835703278458516698824704/4835703278454118652313601",
+      "energy_factor_squared_bound": "4835703278449720605802500/4835703278454118652313601"
+    },
+    {
+      "type": "endpoint",
+      "ratios": [
+        "1/3",
+        "1099511627782/21",
+        "1099511627777/6",
+        "610839793209/2",
+        "1099511627776/3"
+      ],
+      "c": [
+        "2199023255551/4398046511104",
+        "1/13194139533312",
+        "1/6597069766656",
+        "1/4398046511104",
+        "2199023255551/4398046511104"
+      ],
+      "rho": "37",
+      "balanced_scalar": null,
+      "speed_ratio_bound_squared": "4835703278458516698824704/4835703278454118652313601",
+      "energy_factor_squared_bound": "4835703278449720605802500/4835703278454118652313601"
+    },
+    {
+      "type": "endpoint",
+      "ratios": [
+        "2",
+        "24/11",
+        "18/5",
+        "4"
+      ],
+      "c": [
+        "199/1400",
+        "1/600",
+        "1/300",
+        "597/700"
+      ],
+      "rho": "5/2",
+      "balanced_scalar": null,
+      "speed_ratio_bound_squared": "983905/950424",
+      "energy_factor_squared_bound": "983905/3801696"
+    },
+    {
+      "type": "endpoint",
+      "ratios": [
+        "2",
+        "214/11",
+        "778/5",
+        "194"
+      ],
+      "c": [
+        "9699/67900",
+        "1/29100",
+        "1/14550",
+        "29097/33950"
+      ],
+      "rho": "5/2",
+      "balanced_scalar": null,
+      "speed_ratio_bound_squared": "2259323905/2257694424",
+      "energy_factor_squared_bound": "289193459840/295036761603"
+    },
+    {
+      "type": "two_class",
+      "ratios": [
+        "1",
+        "2"
+      ],
+      "c": [
+        "1/13",
+        "12/13"
+      ],
+      "rho": "3",
+      "balanced_scalar": null,
+      "speed_ratio_bound_squared": "1",
+      "energy_factor_squared_bound": "1/4"
+    },
+    {
+      "type": "two_class",
+      "ratios": [
+        "1",
+        "99"
+      ],
+      "c": [
+        "1/13",
+        "12/13"
+      ],
+      "rho": "3",
+      "balanced_scalar": null,
+      "speed_ratio_bound_squared": "1",
+      "energy_factor_squared_bound": "9604/9801"
+    },
+    {
+      "type": "two_class",
+      "ratios": [
+        "1",
+        "1208925819614629174706176"
+      ],
+      "c": [
+        "1/13",
+        "12/13"
+      ],
+      "rho": "3",
+      "balanced_scalar": null,
+      "speed_ratio_bound_squared": "1",
+      "energy_factor_squared_bound": "1461501637330902918203682414864643790397583130625/1461501637330902918203684832716283019655932542976"
+    },
+    {
+      "type": "off_anchor",
+      "ratios": [
+        "1/2",
+        "1",
+        "2"
+      ],
+      "c": [
+        "4/9",
+        "1/9",
+        "4/9"
+      ],
+      "rho": "859792997/861734800",
+      "balanced_scalar": "399/400",
+      "speed_ratio_bound_squared": "51710482/51710481",
+      "energy_factor_squared_bound": "25855241/45964872"
+    },
+    {
+      "type": "off_anchor",
+      "ratios": [
+        "1/2",
+        "1",
+        "2"
+      ],
+      "c": [
+        "4/9",
+        "1/9",
+        "4/9"
+      ],
+      "rho": "2604659009/2598804400",
+      "balanced_scalar": "401/400",
+      "speed_ratio_bound_squared": "51969682/51969681",
+      "energy_factor_squared_bound": "25984841/46195272"
+    },
+    {
+      "type": "off_anchor",
+      "ratios": [
+        "1/2",
+        "1",
+        "2"
+      ],
+      "c": [
+        "1/9",
+        "7/9",
+        "1/9"
+      ],
+      "rho": "859713197/861814600",
+      "balanced_scalar": "399/400",
+      "speed_ratio_bound_squared": "51710488/51710481",
+      "energy_factor_squared_bound": "6463811/11491218"
+    },
+    {
+      "type": "off_anchor",
+      "ratios": [
+        "1/2",
+        "1",
+        "2"
+      ],
+      "c": [
+        "1/9",
+        "7/9",
+        "1/9"
+      ],
+      "rho": "2604899609/2598563800",
+      "balanced_scalar": "401/400",
+      "speed_ratio_bound_squared": "51969688/51969681",
+      "energy_factor_squared_bound": "6496211/11548818"
+    },
+    {
+      "type": "off_anchor",
+      "ratios": [
+        "1/10",
+        "1",
+        "10"
+      ],
+      "c": [
+        "4/9",
+        "1/9",
+        "4/9"
+      ],
+      "rho": "12097940094999/12098430046000",
+      "balanced_scalar": "9999/10000",
+      "speed_ratio_bound_squared": "48395160130/48395160121",
+      "energy_factor_squared_bound": "392000797053/399960001000"
+    },
+    {
+      "type": "off_anchor",
+      "ratios": [
+        "1/10",
+        "1",
+        "10"
+      ],
+      "c": [
+        "4/9",
+        "1/9",
+        "4/9"
+      ],
+      "rho": "448224447963/448206298000",
+      "balanced_scalar": "10001/10000",
+      "speed_ratio_bound_squared": "5378315570/5378315569",
+      "energy_factor_squared_bound": "43564356117/44448889000"
+    },
+    {
+      "type": "off_anchor",
+      "ratios": [
+        "1/10",
+        "1",
+        "10"
+      ],
+      "c": [
+        "1/9",
+        "7/9",
+        "1/9"
+      ],
+      "rho": "1728238588857/1728385717000",
+      "balanced_scalar": "9999/10000",
+      "speed_ratio_bound_squared": "6913594312/6913594303",
+      "energy_factor_squared_bound": "70000142409/71421428750"
+    },
+    {
+      "type": "off_anchor",
+      "ratios": [
+        "1/10",
+        "1",
+        "10"
+      ],
+      "c": [
+        "1/9",
+        "7/9",
+        "1/9"
+      ],
+      "rho": "448234448963/448196297000",
+      "balanced_scalar": "10001/10000",
+      "speed_ratio_bound_squared": "5378315576/5378315569",
+      "energy_factor_squared_bound": "54455445207/55561111250"
+    },
+    {
+      "type": "off_anchor",
+      "ratios": [
+        "1/1048576",
+        "1",
+        "1048576"
+      ],
+      "c": [
+        "4/9",
+        "1/9",
+        "4/9"
+      ],
+      "rho": "1393799233365403447709516487547340700275703807999/1393799233365404856255853940033663816242403737600",
+      "balanced_scalar": "109951162777599/109951162777600",
+      "speed_ratio_bound_squared": "53169221243492526636038803820520130448954/53169221243492526636038803820397962723329",
+      "energy_factor_squared_bound": "29230032746564623398643167698993272686646591531108125/29230032746617792518474539671755542541513909377957888"
+    },
+    {
+      "type": "off_anchor",
+      "ratios": [
+        "1/1048576",
+        "1",
+        "1048576"
+      ],
+      "c": [
+        "4/9",
+        "1/9",
+        "4/9"
+      ],
+      "rho": "1393799233365442885846396370693042260337491968001/1393799233365441477300058918181097835748497817600",
+      "balanced_scalar": "109951162777601/109951162777600",
+      "speed_ratio_bound_squared": "53169221243493493778539170810840152772154/53169221243493493778539170810717985046529",
+      "energy_factor_squared_bound": "3247781416285017232204608966466864279800796506123125/3247781416290924912185872626456078229370891279532032"
+    },
+    {
+      "type": "off_anchor",
+      "ratios": [
+        "1/1048576",
+        "1",
+        "1048576"
+      ],
+      "c": [
+        "1/9",
+        "7/9",
+        "1/9"
+      ],
+      "rho": "199114176195057031745082175491732219132341686857/199114176195058440249970742734125568941673676800",
+      "balanced_scalar": "109951162777599/109951162777600",
+      "speed_ratio_bound_squared": "7595603034784646662291257688750448114672/7595603034784646662291257688628280389047",
+      "energy_factor_squared_bound": "521964870474368274975770851774932971832589180989375/521964870475317723544188208424206116812748381749248"
+    },
+    {
+      "type": "off_anchor",
+      "ratios": [
+        "1/1048576",
+        "1",
+        "1048576"
+      ],
+      "c": [
+        "1/9",
+        "7/9",
+        "1/9"
+      ],
+      "rho": "1393799233365447111340337629875118713725779968001/1393799233365437251806117658999021382360209817600",
+      "balanced_scalar": "109951162777601/109951162777600",
+      "speed_ratio_bound_squared": "53169221243493493778539170811573159125904/53169221243493493778539170810717985046529",
+      "energy_factor_squared_bound": "405972677035627154025576120813954892419244043880625/405972677036365614023234078307009778671361409941504"
+    },
+    {
+      "type": "off_anchor",
+      "ratios": [
+        "1/4",
+        "19/6",
+        "9"
+      ],
+      "c": [
+        "1/10",
+        "7/10",
+        "1/5"
+      ],
+      "rho": "40199099805943/33860091232000",
+      "balanced_scalar": "3599/9600",
+      "speed_ratio_bound_squared": "79356062253/79356061805",
+      "energy_factor_squared_bound": "6480745083995/6856363739952"
+    },
+    {
+      "type": "off_anchor",
+      "ratios": [
+        "1/4",
+        "19/6",
+        "9"
+      ],
+      "c": [
+        "1/10",
+        "7/10",
+        "1/5"
+      ],
+      "rho": "40239305566057/33877509472000",
+      "balanced_scalar": "3601/9600",
+      "speed_ratio_bound_squared": "79403942253/79403941805",
+      "energy_factor_squared_bound": "6484655283995/6860500571952"
+    },
+    {
+      "type": "off_anchor",
+      "ratios": [
+        "1",
+        "3",
+        "25"
+      ],
+      "c": [
+        "1/4",
+        "1/2",
+        "1/4"
+      ],
+      "rho": "346035459/161537360",
+      "balanced_scalar": "357/500",
+      "speed_ratio_bound_squared": "177698953/177698952",
+      "energy_factor_squared_bound": "1421591624/1542525625"
+    },
+    {
+      "type": "off_anchor",
+      "ratios": [
+        "1",
+        "3",
+        "25"
+      ],
+      "c": [
+        "1/4",
+        "1/2",
+        "1/4"
+      ],
+      "rho": "118909902443/55472694480",
+      "balanced_scalar": "2501/3500",
+      "speed_ratio_bound_squared": "8716752697/8716752648",
+      "energy_factor_squared_bound": "69734021576/75666255625"
+    },
+    {
+      "type": "off_anchor",
+      "ratios": [
+        "1/2",
+        "7/2",
+        "19/2"
+      ],
+      "c": [
+        "1/8",
+        "5/8",
+        "1/4"
+      ],
+      "rho": "363523731768/259778227625",
+      "balanced_scalar": "1899/4750",
+      "speed_ratio_bound_squared": "8312333709/8312333584",
+      "energy_factor_squared_bound": "673299030429/750188105956"
+    },
+    {
+      "type": "off_anchor",
+      "ratios": [
+        "1/2",
+        "7/2",
+        "19/2"
+      ],
+      "c": [
+        "1/8",
+        "5/8",
+        "1/4"
+      ],
+      "rho": "364252476782/260061802625",
+      "balanced_scalar": "1901/4750",
+      "speed_ratio_bound_squared": "8322548109/8322547984",
+      "energy_factor_squared_bound": "674126396829/751109955556"
+    }
+  ],
+  "source_hashes": {
+    "code/2xn/arc_speed_transport_convergence/check.py": "274b5718c2c65f703ff721d3ac8eef492b6a573fe6c0a1f028413f3429d8860e",
+    "proofs/2xn/arc_speed_transport_convergence/PROOF.md": "6eb669384cc9d3a3757a6f53688a8196853e990df21489d015d85b6ee19d71e6"
+  },
+  "arithmetic": "Unbounded exact Fraction probabilities, variances, physical positive updates and squared real-rate bounds",
+  "solver_calls": 0,
+  "compiler_calls": 0,
+  "quadrature_calls": 0,
+  "scope": "Finite controls after the full analytic sufficient theorem. Genuine off-anchor and arbitrary-column endpoint-mass classes only; no unrestricted convergence, energy-sign experiment, period or query assertion."
+}

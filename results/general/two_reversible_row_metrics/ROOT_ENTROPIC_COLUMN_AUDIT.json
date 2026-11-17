@@ -1,0 +1,11 @@
+{
+  "reviewed_utc": "2026-11-16T20:44:29.731953+00:00",
+  "reviewer": "root",
+  "status": "PASS full six-section analytic review",
+  "source": "proofs/general/two_reversible_row_metrics/ENTROPIC_COLUMN_WORK.md",
+  "sha256": "10b98fb6cb7d93c2d7bf299c8a20f43088e71beae9953cb961fcebef33074645",
+  "scope": "Actual full-column-rank m-by3 same-kernel dual domains, strict covariance and mirror curvature, exact implicit physical recurrence, signed work identity and conditional cumulative-budget-to-same-original convergence. The budget itself is unproved; no general convergence claim.",
+  "numerical_tests": 0,
+  "solver_calls": 0,
+  "machine_checked": false
+}

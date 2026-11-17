@@ -1,0 +1,61 @@
+{
+  "all_four_bodies_fully_read": true,
+  "compiler_invoked": false,
+  "custom_axiom_or_hole_scan": {
+    "lean/general/biased_tropical_limit/AffineReturnDerivative.lean": [],
+    "lean/general/biased_tropical_limit/AffineReturnPrefix.lean": [],
+    "lean/general/biased_tropical_limit/EffectiveReturnBudgets.lean": [],
+    "lean/general/biased_tropical_limit/ReturnBallContinuation.lean": []
+  },
+  "failures": [],
+  "file_count": 11,
+  "file_hash_checks": {
+    "code/general/biased_tropical_limit/check_abstract_lean.sh": true,
+    "code/general/lean/check.sh": true,
+    "lean/general/biased_tropical_limit/AffineReturnDerivative.lean": true,
+    "lean/general/biased_tropical_limit/AffineReturnPrefix.lean": true,
+    "lean/general/biased_tropical_limit/EffectiveReturnBudgets.lean": true,
+    "lean/general/biased_tropical_limit/ReturnBallContinuation.lean": true,
+    "proofs/3x3/biased_tropical_six_witness/PROOF.md": true,
+    "proofs/general/biased_tropical_limit/C1_STRICT_BRANCHES.md": true,
+    "proofs/general/biased_tropical_limit/EFFECTIVE_THRESHOLD.md": true,
+    "proofs/general/biased_tropical_limit/FORMAL_CONTINUATION_ROUTE.md": true,
+    "proofs/general/biased_tropical_limit/PROOF.md": true
+  },
+  "least_period_or_rank_preservation_claimed": false,
+  "local_import_edges": [
+    [
+      "lean/general/biased_tropical_limit/AffineReturnDerivative.lean",
+      "lean/general/biased_tropical_limit/AffineReturnPrefix.lean"
+    ],
+    [
+      "lean/general/biased_tropical_limit/ReturnBallContinuation.lean",
+      "lean/general/biased_tropical_limit/AffineReturnDerivative.lean"
+    ],
+    [
+      "lean/general/biased_tropical_limit/EffectiveReturnBudgets.lean",
+      "lean/general/biased_tropical_limit/ReturnBallContinuation.lean"
+    ]
+  ],
+  "manifest_sha256": "405b3169d25a1fdc5d3fdc473524f8c33ecf9773d4d456a33cb0c74c6cc10aee",
+  "mathematical_review": "Finite local C0/C1 and explicit affine-zero-return data derive prefix domain, half-radius self-map, derivative bound, convex return contraction and unique IN-ball fixed point attracting all ball p-return histories. Contraction is not assumed as a field.",
+  "old_reference_checks": {
+    "results/2xn/global_arc_reflection/CHORD_LEAN_SOURCE_MANIFEST.json": {
+      "all_match": true,
+      "count": 85
+    },
+    "results/general/rank_two_arc_reflection/CHORD_LEAN_SOURCE_MANIFEST.json": {
+      "all_match": true,
+      "count": 100
+    }
+  },
+  "physical_witness_instantiated": false,
+  "recorded_utc": "2026-11-16T23:58:34.451334+00:00",
+  "runner_order_exact": true,
+  "same_original_binding_implemented_in_this_component": false,
+  "scope": "CONDITIONAL ABSTRACT affine-return layer only; full four-body analytic/source gate, no compiler or physical specialization",
+  "solver_invoked": false,
+  "source_lines": 418,
+  "status": "PASS",
+  "top_count": 12
+}

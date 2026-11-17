@@ -1,0 +1,12 @@
+{
+  "reviewed_utc": "2026-11-16T20:25:03.362923+00:00",
+  "reviewer": "root",
+  "status": "PASS",
+  "scope": "Complete checker source PASS and independent exact replay20:20:59.314775\u2013.607662; all nine frozen source files match. All analytic proofs were separately fully read. Twenty original updates and all cumulative factors agree, including the nonunit-total repeated-class fixture. Source manifest b230395e.",
+  "kind": "Full text/source review plus exact replay; specialized Lean remains separate",
+  "files": {
+    "code/general/rank_two_arc_reflection/check_arc_minimum.py": "310ce3f27c2d2c5fc4c83cf280654b6c31df6b8c1f75b476dd40cbbb3e8665bd",
+    "results/3x3/symmetric_rank_two_convergence/ROOT_EXACT_REPLAY.json": "d67b1e38fb39e0e0b057fb5f0bb3339cd8f810782fa2efd1510335f8d3e0454b",
+    "results/3x3/symmetric_rank_two_convergence/SOURCE_MANIFEST.json": "b230395eb275a5379d365ac1e1ee31a1cd2bd1117904c8e804dcb2e5523feda2"
+  }
+}

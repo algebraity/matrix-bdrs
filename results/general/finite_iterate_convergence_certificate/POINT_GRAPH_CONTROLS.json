@@ -1,0 +1,191 @@
+{
+  "status": "PASS POINT DERIVATIVE CONTROLS ONLY",
+  "started_utc": "2026-11-17T00:48:21.955263+00:00",
+  "stopped_utc": "2026-11-17T00:48:22.002876+00:00",
+  "checks": [
+    {
+      "model": "rank2_3x3",
+      "iterate_length": 1,
+      "precision_bits": 64,
+      "entries": 16,
+      "maximum_width": "183/9223372036854775808"
+    },
+    {
+      "model": "rank2_3x3",
+      "iterate_length": 1,
+      "precision_bits": 128,
+      "entries": 16,
+      "maximum_width": "87/85070591730234615865843651857942052864"
+    },
+    {
+      "model": "rank2_3x3",
+      "iterate_length": 2,
+      "precision_bits": 64,
+      "entries": 16,
+      "maximum_width": "445/9223372036854775808"
+    },
+    {
+      "model": "rank2_3x3",
+      "iterate_length": 2,
+      "precision_bits": 128,
+      "entries": 16,
+      "maximum_width": "211/85070591730234615865843651857942052864"
+    },
+    {
+      "model": "rank2_3x3",
+      "iterate_length": 3,
+      "precision_bits": 64,
+      "entries": 16,
+      "maximum_width": "2523/9223372036854775808"
+    },
+    {
+      "model": "rank2_3x3",
+      "iterate_length": 3,
+      "precision_bits": 128,
+      "entries": 16,
+      "maximum_width": "4721/340282366920938463463374607431768211456"
+    },
+    {
+      "model": "rank3_3x3",
+      "iterate_length": 1,
+      "precision_bits": 64,
+      "entries": 16,
+      "maximum_width": "187/9223372036854775808"
+    },
+    {
+      "model": "rank3_3x3",
+      "iterate_length": 1,
+      "precision_bits": 128,
+      "entries": 16,
+      "maximum_width": "89/85070591730234615865843651857942052864"
+    },
+    {
+      "model": "rank3_3x3",
+      "iterate_length": 2,
+      "precision_bits": 64,
+      "entries": 16,
+      "maximum_width": "891/18446744073709551616"
+    },
+    {
+      "model": "rank3_3x3",
+      "iterate_length": 2,
+      "precision_bits": 128,
+      "entries": 16,
+      "maximum_width": "105/42535295865117307932921825928971026432"
+    },
+    {
+      "model": "rank3_3x3",
+      "iterate_length": 3,
+      "precision_bits": 64,
+      "entries": 16,
+      "maximum_width": "4981/18446744073709551616"
+    },
+    {
+      "model": "rank3_3x3",
+      "iterate_length": 3,
+      "precision_bits": 128,
+      "entries": 16,
+      "maximum_width": "2345/170141183460469231731687303715884105728"
+    },
+    {
+      "model": "unequal_raw_mass_2x3",
+      "iterate_length": 1,
+      "precision_bits": 64,
+      "entries": 16,
+      "maximum_width": "37/9223372036854775808"
+    },
+    {
+      "model": "unequal_raw_mass_2x3",
+      "iterate_length": 1,
+      "precision_bits": 128,
+      "entries": 16,
+      "maximum_width": "19/85070591730234615865843651857942052864"
+    },
+    {
+      "model": "unequal_raw_mass_2x3",
+      "iterate_length": 2,
+      "precision_bits": 64,
+      "entries": 16,
+      "maximum_width": "95/4611686018427387904"
+    },
+    {
+      "model": "unequal_raw_mass_2x3",
+      "iterate_length": 2,
+      "precision_bits": 128,
+      "entries": 16,
+      "maximum_width": "385/340282366920938463463374607431768211456"
+    },
+    {
+      "model": "unequal_raw_mass_2x3",
+      "iterate_length": 3,
+      "precision_bits": 64,
+      "entries": 16,
+      "maximum_width": "781/18446744073709551616"
+    },
+    {
+      "model": "unequal_raw_mass_2x3",
+      "iterate_length": 3,
+      "precision_bits": 128,
+      "entries": 16,
+      "maximum_width": "781/340282366920938463463374607431768211456"
+    },
+    {
+      "model": "three_rows_two_columns",
+      "iterate_length": 1,
+      "precision_bits": 64,
+      "entries": 4,
+      "maximum_width": "31/4611686018427387904"
+    },
+    {
+      "model": "three_rows_two_columns",
+      "iterate_length": 1,
+      "precision_bits": 128,
+      "entries": 4,
+      "maximum_width": "61/170141183460469231731687303715884105728"
+    },
+    {
+      "model": "three_rows_two_columns",
+      "iterate_length": 2,
+      "precision_bits": 64,
+      "entries": 4,
+      "maximum_width": "321/18446744073709551616"
+    },
+    {
+      "model": "three_rows_two_columns",
+      "iterate_length": 2,
+      "precision_bits": 128,
+      "entries": 4,
+      "maximum_width": "21/21267647932558653966460912964485513216"
+    },
+    {
+      "model": "three_rows_two_columns",
+      "iterate_length": 3,
+      "precision_bits": 64,
+      "entries": 4,
+      "maximum_width": "101/2305843009213693952"
+    },
+    {
+      "model": "three_rows_two_columns",
+      "iterate_length": 3,
+      "precision_bits": 128,
+      "entries": 4,
+      "maximum_width": "839/340282366920938463463374607431768211456"
+    }
+  ],
+  "exact_fraction_expectations": true,
+  "complete_cover_evaluated": false,
+  "convergence_instance_claimed": false,
+  "source_hashes": {
+    "code/general/finite_iterate_convergence_certificate/dyadic.py": "f74517fb7eafb3f5f80c157c98d82ff958404512811a4dadcc37887a6d89e1e2",
+    "code/general/finite_iterate_convergence_certificate/interval_graph.py": "712b95bc6eea8bc38e420d37e435ae47e2a44c8426a6ba8cdf7be8ff8ed53582",
+    "code/general/finite_iterate_convergence_certificate/certificate.py": "5ad481129037f571810c09ac051c09065f4ba9a606659c73bdaae828e69d1432",
+    "code/general/finite_iterate_convergence_certificate/check_interval_graph.py": "e2b718e78f9a6eb0bdd40d67da04a150407a42d93397ab6de9d7a9b8e8da38e6"
+  },
+  "owner": "root",
+  "actual_tool_exit_code": 0,
+  "terminal_consumed_by_owner": true,
+  "tool_chunk_id": "ef0d9b",
+  "executions": 1,
+  "implementation_manifest_sha256": "f548e26fb39721b0db0b00de9f64c7a238a42aca3c4a9b2495469501962df8ff",
+  "all_source_pins_hold_after_execution": true
+}

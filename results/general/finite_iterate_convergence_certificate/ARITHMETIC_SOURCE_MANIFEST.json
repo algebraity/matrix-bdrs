@@ -1,0 +1,11 @@
+{
+  "recorded_utc": "2026-11-17T00:32:13.961432+00:00",
+  "files": {
+    "code/general/finite_iterate_convergence_certificate/dyadic.py": "f74517fb7eafb3f5f80c157c98d82ff958404512811a4dadcc37887a6d89e1e2",
+    "code/general/finite_iterate_convergence_certificate/check_dyadic_arithmetic.py": "f415aa5c036df3f3541f0bbd7c9a3d34da367629e38b4891f76f6880a9da2d34",
+    "proofs/general/finite_iterate_convergence_certificate/DYADIC_INFINITY_ROUTE.md": "27357a72c1e5fc797b95629888cb7fb452f55fe1bee0cbe38432672e3e55ab71",
+    "results/general/finite_iterate_convergence_certificate/ROOT_ARITHMETIC_SOURCE_AUDIT.json": "bd8d7a3d831452d94b6b93c558c699e7906ef1fc8b6172d23457a2edec85866a",
+    "results/general/finite_iterate_convergence_certificate/AGENT4_DYADIC_SOURCE_AUDIT.json": "5f0a31f2f2b9a51b8c9e769e3150649fc65c2deb794af41b390c92790094d37e",
+    "results/general/finite_iterate_convergence_certificate/AGENT4_ARITHMETIC_CONTROL_SOURCE_AUDIT.json": "d30e4a57c8f486360c717f73732c10077db7237746eadeb6a459b7a5732afb35"
+  }
+}

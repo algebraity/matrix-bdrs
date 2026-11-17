@@ -1,0 +1,5 @@
+# Agent4 full three-class arc-expansion guard audit
+
+**PASS** for all four sections, the entire exact checker, and every frozen manifest hash. I checked the physical quotient derivative, arc-coordinate invariance, the positive three-class asymptotic limit `epsilon*Dprime^2 -> 1/4`, all exact epsilon=`1/16` lower bounds, and the distinction between input arc points and the output potential domain. The output lies in the physical absorbing interval and between the balancing point and the arc minimum. This proves possible nonconvexity for general three-class data; it does not prove energy increase, an actual pair-image obstruction, a periodic point or failure of convergence.
+
+Agent4 independently executed the single exact control at 2026-11-16T20:30:17.002651+00:00–2026-11-16T20:30:17.003624+00:00. Every non-time field matches the author receipt. No sweep, approximate logarithm, square root, quadrature, root solve, solver or compiler was used. The replay retains the source's author field; independent execution attribution is explicit in `AGENT4_EXPANSION_SOURCE_CHECK.json`.

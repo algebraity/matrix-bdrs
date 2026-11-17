@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-17T00:01:41.350950+00:00",
+  "reviewer": "Agent4",
+  "proof_path": "proofs/general/rank_two_neighborhood_convergence/PROOF.md",
+  "proof_sha256": "c851c8119524d4dd66123787112d303a3eccd65d92eb7cec3e772feba9972f30",
+  "sections_read": 8,
+  "lines_read": 303,
+  "references": [
+    {
+      "path": "proofs/general/rank_two_arc_reflection/CHORD_GLOBAL_CONVERGENCE.md",
+      "sha256": "c769cd100024b83d3ee815b57239c538d4719df473ccad8002d1d2f22aa045de"
+    },
+    {
+      "path": "proofs/general/global_convergence_openness/PROOF.md",
+      "sha256": "a4c37cf57e971186359d8fcad8d26417112b369fa7dca3e15f084ff483f41889"
+    },
+    {
+      "path": "proofs/general/local_convergence/PROOF.md",
+      "sha256": "41fc182def36d9bafeb5a5fdf7a595fda5644627290bc9c43f36b02f181bca99"
+    }
+  ],
+  "local_links_resolve": [
+    "proofs/general/rank_two_arc_reflection/CHORD_GLOBAL_CONVERGENCE.md",
+    "proofs/general/global_convergence_openness/PROOF.md",
+    "proofs/general/local_convergence/PROOF.md",
+    "proofs/3x3/symmetric_rank_three_convergence/PROOF.md"
+  ],
+  "checks": [
+    "All eight sections/303 lines fully read",
+    "Arbitrary positive pair realized by SAME rank-two original M0=K0 diag(Qcur), v0=Qcur/Qprev",
+    "Positive matrix limit implies normalized column direction limit by exact row-ratio reconstruction",
+    "Single anchored space and fixed local norm persist through joint target perturbations",
+    "Zero spectral modes covered by d||previous||\u00b2 term; modal identity and both local inequalities rederived",
+    "Common positive finite-log compact absorber contains all nearby outputs and all pairs after two steps",
+    "Finite-cover entry times replaced by maximum only after local invariance; parameter transfer uniform on absorber",
+    "Restoration retains SAME K and original auxiliary start and both unnormalized equal-total targets",
+    "Compact rank-two parameter set and Euclidean tube argument give qualitative uniform distance threshold",
+    "Smallest-singular-value rank-two approximation and positive genuine-rank-three entry perturbations checked"
+  ],
+  "scope": "Analytic qualitative all-positive-pair global convergence in a joint neighborhood of every positive rank<=2 base, including compact-uniform singular-value corollary; no effective radius, specialized Lean or universal rank-three claim",
+  "compiler_solver_numerical_calibration_runs": 0
+}

@@ -1,0 +1,45 @@
+{
+  "status": "PASS entire six-file analytic core hash closure",
+  "reviewer": "Agent4",
+  "checked_utc": "2026-11-16T21:24:13.607099+00:00",
+  "manifest": "results/2xn/balanced_logit_force_energy/SOURCE_MANIFEST.json",
+  "manifest_sha256": "d75c68960591e30f02503067b37d48bf1a7d0bc7ac51431dcadaedaf92783f9a",
+  "files_checked": 6,
+  "checks": [
+    {
+      "path": "proofs/2xn/balanced_logit_force_energy/GLOBAL_CONVERGENCE.md",
+      "sha256": "83a99e2599fc10fab255c6f66e43d5397673ace57d888808f06aecbbb94fa209",
+      "matches": true
+    },
+    {
+      "path": "proofs/2xn/balanced_logit_energy/PROOF.md",
+      "sha256": "a2b9a76c4c5d600f695f8ac738173996614fadd835f425ee1385db7213f3145c",
+      "matches": true
+    },
+    {
+      "path": "proofs/2xn/balanced_logit_force_energy/CALCULUS_REDUCTION.md",
+      "sha256": "ac9709c24b87a80ee02927bd2b250eaaefa479e8e11195ac21700866c13ae16e",
+      "matches": true
+    },
+    {
+      "path": "proofs/2xn/balanced_logit_force_energy/SMALL_DISPLACEMENT.md",
+      "sha256": "dc28f0a1fac96b9e9beaac532b40f3c040f96f8400d6f629b84a8b80537d3050",
+      "matches": true
+    },
+    {
+      "path": "code/2xn/balanced_logit_force_energy/check.py",
+      "sha256": "71aa55c39736082e74596abed6c00266fe4319acee94d2041acadb6e9a5a1095",
+      "matches": true
+    },
+    {
+      "path": "results/2xn/balanced_logit_force_energy/EXACT_CHECK.json",
+      "sha256": "93b0355bb35975e18b161e4db4032114aba991f0d43e51290dd503f18fdb6d16",
+      "matches": true
+    }
+  ],
+  "own_new_checker_runs": 0,
+  "solver_calls": 0,
+  "compiler_calls": 0,
+  "scope": "Complete analytic balanced-row all-positive2xn convergence core, all positive column targets/starts and contrasts. Unequal row targets and full specialized Lean remain separate. These six source files freeze the new core, not a claim of a complete Lean dependency closure.",
+  "review_provenance": "Full paper and complete checker-source reads already saved separately. Balanced checker had one independent Agent4 replay; compatible checker execution belongs to Agent2 and was not duplicated."
+}

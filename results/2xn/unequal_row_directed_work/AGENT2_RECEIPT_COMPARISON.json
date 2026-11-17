@@ -1,0 +1,11 @@
+{
+  "status": "PASS all nontime fields match",
+  "author_receipt": "COMPATIBLE_EXACT_CHECK.json",
+  "independent_receipt": "ROOT_COMPATIBLE_EXACT_REPLAY.json",
+  "execution_attribution": "Agent2 authored the initial exact run; coordinator independently executed the replay. This comparison only read their JSON files.",
+  "receipt_sha256": {
+    "COMPATIBLE_EXACT_CHECK.json": "dc29c0c356b39c2e2ea867e7a2ec4dd67ac7d476251270c6660ca26648c04efd",
+    "ROOT_COMPATIBLE_EXACT_REPLAY.json": "5eca1cca1a64d0d5865445ff600dcd0d37a71315503409a9f2220db528db187b"
+  },
+  "new_checker_execution": false
+}

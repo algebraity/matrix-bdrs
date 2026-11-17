@@ -1,0 +1,13 @@
+{
+  "recorded_utc": "2026-11-16T23:45:32.693193+00:00",
+  "status": "FULL BEFORE-CODE FORMAL ROUTE READY FOR INDEPENDENT MATHEMATICAL GATES",
+  "reviewer": "Agent3",
+  "source": "proofs/general/biased_tropical_limit/FORMAL_CONTINUATION_ROUTE.md",
+  "sha256": "640403014b42ea3de4288b623fdcae3635e274ec618ccb500334f14f4a6fa6a1",
+  "sections": 8,
+  "lines": 312,
+  "old100_and85_unchanged": true,
+  "compiler_runs": 0,
+  "solver_runs": 0,
+  "scope": "Abstract finite-return continuation certificate plus planned actual biased strictbranch/C1/effective finiteL/rank/separation/SAMEoriginalcenter derivations. Entire implication remains conditionalon an exact physically admissible strict zero-return witness; none is asserted. The root single two-flat-six guidance run ended without a checked proof or witness; that does not discharge any certificate premise."
+}

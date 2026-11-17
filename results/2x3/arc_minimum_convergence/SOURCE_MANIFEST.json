@@ -1,0 +1,9 @@
+{
+  "recorded_utc": "2026-11-16T20:15:31.176138+00:00",
+  "scope": "Complete analytic all-positive-start SAME-original convergence for arc-minimum-alignedthreeclassdata, includingALLM>1/eta>0balancedreciprocal2x3 andclasscopies. SpecializedfullLeanpending; notgeneral2x3/2xn.",
+  "files": {
+    "proofs/2x3/arc_minimum_convergence/PROOF.md": "4545e70c8fc84603e6cc1a442480b81dce0915e581126144a5470e59f5a01775",
+    "code/2x3/arc_minimum_convergence/check.py": "d3ab449a99b6d2de8091a2cbb089c2d2769b295befe5960d51418d2670a426f0",
+    "results/2x3/arc_minimum_convergence/exact_check.json": "e521599d47bcdcd8d3c69d87d4daef83ae113fa68dc571d75df06e8ed1bce627"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-17T00:30:29.830217+00:00",
+  "reviewer": "Agent4",
+  "path": "proofs/general/finite_iterate_convergence_certificate/ADAPTIVE_COVER_ROUTE.md",
+  "sha256": "8e56ff2b0300f23bb98159df22261f20a9ca84e75d823facf141440bb4fd270d",
+  "sections_read": 6,
+  "lines_read": 229,
+  "preread_sha256": "6c86fe69238f07fd5a6fe8d8446b83b4afd7463b2ef25e2d2b2860300830b062",
+  "final_delta": "Removed two literal prose plus artifacts; clarified excluded parameter uncertainty needs independent control and shrinking outer box is sufficient, not logically mandatory",
+  "checks": [
+    "positive exact control endpoints and deterministic maximal relative-width tie-break",
+    "both exact midpoint children cover closed parent without rounding gaps",
+    "maximum relative width halves within s splits for ALL nondegenerate root coordinates",
+    "complete finite tree allleaves acceptance and inconclusive missing branch semantics",
+    "exact B*(2Wtop-Wbottom) current-first multiplication using OLD source blocks",
+    "fixed graph arithmetic consistency and fair precision/depth/iterate/parameter refinement",
+    "external schema/replay cannot trust supplied leaves or digest as coverage"
+  ],
+  "execution_scope": "full source/hand math only; no compiler, solver, interval evaluation, adaptive cover code or actual certificate run"
+}

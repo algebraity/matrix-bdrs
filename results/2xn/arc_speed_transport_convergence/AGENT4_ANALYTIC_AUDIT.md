@@ -1,0 +1,8 @@
+# Agent4 independent analytic audit
+
+Full six-section independent analytic read: **PASS**. The same physical endpoint-coordinate contraction and exact global arc reflection give complete geometric energy decay whenever the explicit speed-transport factor times the endpoint contraction is below one. I checked the lower endpoint-pair variance, both global variance upper bounds, the arbitrary-column-count unbounded-contrast endpoint-mass family, and all strong-convexity energy inequalities. The three-class localization correctly bounds the OUTPUT location of possible speed increase and hence the output domain of possibly negative implicit curvature. The off-anchor strict condition and its open neighborhood follow from the continuous strictly monotone balanced equation. It is a sufficient family theorem, not unrestricted convergence. No checker, solver, compiler, quadrature or orbit experiment was executed for this audit.
+
+Recorded 2026-11-16T20:21:56.615659+00:00. Source fingerprints are in `AGENT4_SOURCE_CHECK.json`.
+
+
+The final complete checker `274b5718` has now also been read in full. Agent4 independently replayed it at 2026-11-16T20:26:09.170751+00:00–2026-11-16T20:26:09.303402+00:00; all non-time fields match the original receipt. Counts: 32 models, 18 genuinely off-anchor, 282 whole-chart bounds, 564 variance bounds, 156 output-localization controls and 42 strict speed-increase instances. The copied checker author field remains `agent2`; the independent execution attribution is explicit in `AGENT4_REPLAY_CHECK.json`. No solver, compiler, approximate logarithm, root solve or quadrature was used.

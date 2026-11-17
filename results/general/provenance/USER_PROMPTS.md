@@ -82,3 +82,9 @@ Verbatim human prompt.
 Verbatim human prompt; observation/archive time recorded during active work.
 
 > Why is it useful to show that certain periods are impossible? Do you have a maximimum possible period size? If not, is this useless, as you can just keep proving periods are impossible forever without proving that nothing converges?
+
+## Prompt archived 2026-11-16T20:31:23.910758+00:00
+
+Verbatim human prompt; first observed before the 20:28:28 UTC clock read. Exact delivery time unavailable.
+
+> What is the purpose of what you're doing?

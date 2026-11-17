@@ -1,0 +1,14 @@
+# Agent2 full entropic column-work and physical-information audit
+
+Full independent mathematical reads: **PASS**, 2026-11-16 20:48 UTC.
+
+- Six-section [entropic dual work](../../../proofs/general/two_reversible_row_metrics/ENTROPIC_COLUMN_WORK.md), SHA256 `10b98fb6cb7d93c2d7bf299c8a20f43088e71beae9953cb961fcebef33074645`.
+- Three-section [physical conditional information](../../../proofs/general/two_reversible_row_metrics/ENTROPIC_CONDITIONAL_INFORMATION.md), SHA256 `1314d90ebdd65eeb6ec97558fb6c6f4ebd75051120b0e58a0e2019671de15cf0`.
+
+The actual positive row-projection column marginal is the gradient of the stated log-sum potential. The global simplex inverse is justified by its strictly positive tangent Hessian, the coercive finite-dimensional minimization and the local inverse derivative. The exact between-row covariance is strictly positive under full column rank. Its inverse-order consequence gives the stated strictly convex SAME-kernel mirror potential; the entropy inverse is correct on the fixed mean-zero tangent plane. No assertion of convexity or full surjectivity of the mirror-gradient image is needed.
+
+The factorization of the actual column map, the implicit mirror recurrence and all finite-prefix indices are consistent with the deterministic original cumulative-column history. The divergence orientations in the exact energy law and four-term curvature work are correct. The abstract exponential-potential guard does not satisfy the physical recurrence and is correctly used only to rule out a convexity-alone argument. The proposed cumulative curvature budget would imply summable successive KL, vanishing mirror velocities, the unique entropy critical point and SAME-original convergence, including aperiodic histories. The budget remains unproved.
+
+The conditional-information companion exactly identifies the dual divergence with column-conditional KL of positive row-normalized couplings. Its coupling ratios, physical gradient and chain rule give all displayed orientations. The actual intermediate includes the OLD auxiliary column vector, and its column correction is exactly the actual next matrix. Original unnormalized marginal totals are restored explicitly. The four conditional information terms have different first-argument weights; ordinary data processing supplies no claimed comparison between them.
+
+I find no justified identification of this energy with the earlier rejected two-row `V0+J`: its coordinates are actual intermediate COLUMN marginals and it assumes full COLUMN rank; the old two-row/many-column coordinates and row potential do not specialize to it without a separate dynamical argument. In particular no transposition imports an old energy test or convergence theorem. This audit supplies no pointwise descent, global work budget, full small-shape convergence, implementation calibration or Lean binding, and ran no solver, compiler, quadrature or numerical experiment.

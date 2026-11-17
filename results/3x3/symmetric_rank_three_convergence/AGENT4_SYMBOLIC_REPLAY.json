@@ -1,0 +1,40 @@
+{
+  "status": "PASS exact symbolic fixed-map and common-norm identities",
+  "started_utc": "2026-11-16T20:32:26.381673+00:00",
+  "stopped_utc": "2026-11-16T20:32:26.943490+00:00",
+  "arithmetic": "Exact SymPy rational functions; no floating arithmetic or intervals",
+  "sympy_version": "1.14.0",
+  "identities": [
+    "all row sums",
+    "all column sums",
+    "first mean-zero eigenvector",
+    "second mean-zero eigenvector",
+    "rank-three determinant factor",
+    "orthogonal mean-zero basis",
+    "actual column fixed vector",
+    "actual fixed column-map derivative",
+    "projective Jacobian first eigenvalue",
+    "projective Jacobian second eigenvalue",
+    "original limiting row marginals",
+    "original limiting column marginals",
+    "attained opposite-corner cross-ratio",
+    "zero eigenvalue quadratic gap",
+    "four-ninths quadratic gap",
+    "entire-interval quadratic convexity identity"
+  ],
+  "positive_quadratic_determinants": {
+    "Q": "9",
+    "first_gap_numerator": "1729",
+    "second_gap_numerator": "496449"
+  },
+  "source_hashes": {
+    "code/3x3/symmetric_rank_three_convergence/check_algebra.py": "4397f4b6232989ff28bf2e77e8c36f6dfa25520a9519f4598b34e4ecdada3c12",
+    "proofs/3x3/symmetric_rank_three_convergence/PROOF.md": "2a8e3bff5157696526c6bef467bbeca5330f6d5b2c9dcf9572eb93490b1a85c2",
+    "results/3x3/symmetric_rank_three_convergence/SOURCE_MANIFEST.json": "4e68c8091f6e8054c77db6fd067f6d0c1a51960b243b6c97a7a990f818f719f1"
+  },
+  "solver_calls": 0,
+  "compiler_calls": 0,
+  "trajectory_steps": 0,
+  "effective_epsilon_computed": false,
+  "scope": "Algebra supporting the complete qualitative rank-three analytic proof. Global entry and positive epsilon existence are the written compactness argument, not symbolic sample evidence. No unrestricted3x3 or machine-checked theorem asserted."
+}

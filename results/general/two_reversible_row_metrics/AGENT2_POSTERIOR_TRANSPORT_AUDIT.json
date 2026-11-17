@@ -1,0 +1,13 @@
+{
+  "recorded_utc": "2026-11-16T22:31:06.748373+00:00",
+  "reviewer": "Agent2",
+  "status": "PASS full paper-only analytic/source reads",
+  "papers": {
+    "proofs/general/two_reversible_row_metrics/POSTERIOR_CHAIN_AND_WORK.md": "b3396054a0326021e88fc6d346642ce831a53e0447826bd2389c4d7b44501fb1",
+    "proofs/general/two_reversible_row_metrics/CURRENT_PROBABILITY_ENERGY_GUARD.md": "046831730fafd5869995bc05bb3288a6f3be2291b8d436af2c349f85c3bf6d03",
+    "proofs/general/two_reversible_row_metrics/PROJECTION_TRANSPORT_CORRELATION.md": "c5629fb61d70f5a52ac69327b053d5a56295af46ebf10589fe1fb140164de0e4",
+    "proofs/general/two_reversible_row_metrics/PLATEAU_JENSEN_COROLLARY.md": "baf74396bbd145f68244eb46aada7e7ff66df452b2d790550c5c9c17be53e771"
+  },
+  "numerical_runs": 0,
+  "scope": "Exact same-current posterior/actual-projection work and inherited genuine-D1 energy obstructions. No general three-row/column cumulative budget is inferred."
+}

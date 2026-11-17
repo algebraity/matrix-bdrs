@@ -1,0 +1,13 @@
+{
+  "recorded_utc": "2026-11-16T22:37:36.676476+00:00",
+  "scope": "Analytic unrestricted positive2xn chord-force convergence proof plus its one declared exact TP2/physical-binding calibration. Full specialized Lean closure remains separate. No energy integration, numerical sign, solver/period search or generalrank3 conclusion.",
+  "files": {
+    "proofs/2xn/global_arc_reflection/CHORD_ENERGY_GLOBAL_CONVERGENCE.md": "5b53d553d7bbe857000ea9549ea763da257b8036d7d6a3d7cdced8189f31d85e",
+    "proofs/2xn/global_arc_reflection/CHORD_TP2_BINDING_ROUTE.md": "f2874fd8893cdfe86e00bd4f8bf0b051df522e2f03b935eedffde2b086691123",
+    "code/2xn/global_arc_reflection/check_chord_energy.py": "b895a87d1a6c53720d9dc8b534c98b128d3bb700f19a9c03fb4e1eb3831d1921",
+    "proofs/2xn/global_arc_reflection/PROOF.md": "5cf7f8cfb15a99cd0dea169a8b159098fc4f15ad2598b1994d016f86fa0181ad",
+    "proofs/2xn/global_arc_reflection/CORRELATION_AND_EXCURSION_WORK.md": "09753026c5192455a93ec5b70e72d50383fa7d1ed59ba4c79f4594e365a068e9",
+    "proofs/2xn/global_arc_reflection/IMPLICIT_ENERGY_TARGET.md": "d16b020c90c0663553a62e6debf97e569c5b28afbb24bc6bccbee01c527a6e12",
+    "results/2xn/global_arc_reflection/CHORD_EXACT_CHECK.json": "6ec8e8f6f2f4da7aa4d8c830239006524c248374f46ed4bbfb74bb6e603538f2"
+  }
+}

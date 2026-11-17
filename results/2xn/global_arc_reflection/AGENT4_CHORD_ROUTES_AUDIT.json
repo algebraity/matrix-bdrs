@@ -1,0 +1,27 @@
+{
+  "recorded_utc": "2026-11-16T22:34:32.756799+00:00",
+  "author": "Agent4",
+  "status": "PASS",
+  "files": {
+    "proofs/2xn/global_arc_reflection/CHORD_TP2_BINDING_ROUTE.md": "f2874fd8893cdfe86e00bd4f8bf0b051df522e2f03b935eedffde2b086691123",
+    "proofs/2xn/global_arc_reflection/CHORD_FORMAL_ROUTE.md": "ec910e588fbcd43dc6abef69857c446b95a10c43275ebc023d8cd6d085c03e9b"
+  },
+  "fully_read_sections_per_file": 8,
+  "scope": "Before-use algebraic calibration and formal route only; no completed implementation/Lean proof inferred.",
+  "checks": [
+    "four positive common denominators and unnormalized Hankel weights",
+    "coefficient matrix determinants and covariance Schur complement",
+    "repeats/two-class/constant guards",
+    "exact matched-lag rational solve",
+    "same physical target output and all endpoint domains",
+    "square-root-free weighted speed inequality including inward S>R",
+    "independent raw log derivative normalization",
+    "finite coordinate centered curve derivatives and positive chords",
+    "actual inverse range and generic work clients",
+    "both velocity orientations without physical symmetry",
+    "compact descent on J times J subtype",
+    "same original history and original common mass restoration"
+  ],
+  "new_runs": 0,
+  "compiler_runs": 0
+}

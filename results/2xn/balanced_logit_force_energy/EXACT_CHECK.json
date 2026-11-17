@@ -1,0 +1,43 @@
+{
+  "status": "PASS exact balanced-global algebra and SAME-original controls",
+  "started_utc": "2026-11-16T20:58:40.525200+00:00",
+  "stopped_utc": "2026-11-16T20:58:41.503683+00:00",
+  "arithmetic": "Exact SymPy rational identities and unbounded Fraction; no approximate log, square root, integral, fixed point or solver",
+  "sympy_version": "1.14.0",
+  "universal_identities": [
+    "exact ordinary mean inversion",
+    "actual inverse derivative in G",
+    "actual inverse derivative in H",
+    "strict convexity derivative of k",
+    "explicit comparison mean Y0",
+    "comparison denominator identity",
+    "comparison k=A/z",
+    "strict z below R",
+    "strict z above zmin",
+    "exact A over reflection gap",
+    "positive excess in A lower bound",
+    "zmin in tau coordinates",
+    "logarithm lower-bound derivative",
+    "tau lower-bound factorization",
+    "strict variance in the envelope derivative",
+    "physical curvature first Cauchy gap",
+    "physical curvature second Cauchy gap"
+  ],
+  "counts": {
+    "models": 6,
+    "physical_moment_and_force_controls": 18,
+    "literal_original_and_cumulative_updates": 16,
+    "actual_scalar_prefix_identities": 4
+  },
+  "source_hashes": {
+    "code/2xn/balanced_logit_force_energy/check.py": "71aa55c39736082e74596abed6c00266fe4319acee94d2041acadb6e9a5a1095",
+    "proofs/2xn/balanced_logit_force_energy/GLOBAL_CONVERGENCE.md": "83a99e2599fc10fab255c6f66e43d5397673ace57d888808f06aecbbb94fa209",
+    "proofs/2xn/balanced_logit_energy/PROOF.md": "a2b9a76c4c5d600f695f8ac738173996614fadd835f425ee1385db7213f3145c",
+    "proofs/2xn/balanced_logit_force_energy/CALCULUS_REDUCTION.md": "ac9709c24b87a80ee02927bd2b250eaaefa479e8e11195ac21700866c13ae16e",
+    "proofs/2xn/balanced_logit_force_energy/SMALL_DISPLACEMENT.md": "dc28f0a1fac96b9e9beaac532b40f3c040f96f8400d6f629b84a8b80537d3050"
+  },
+  "solver_calls": 0,
+  "numerical_root_solves": 0,
+  "quadrature_calls": 0,
+  "scope": "Supports the preceding complete analytic all-positive-matrix/start theorem with balanced row targets, arbitrary positive column targets and all contrasts. No finite-sample convergence inference, unequal-row theorem or specialized Lean promotion."
+}

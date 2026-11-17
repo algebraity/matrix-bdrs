@@ -1,0 +1,146 @@
+{
+  "status": "PASS exact finite inward implicit-energy obstruction binding",
+  "started_utc": "2026-11-16T22:00:53.656146+00:00",
+  "stopped_utc": "2026-11-16T22:03:27.620432+00:00",
+  "matrix_size": [
+    2,
+    3
+  ],
+  "period_searched": null,
+  "arithmetic": "Exact unbounded integers/Fraction; no transcendental evaluation",
+  "parameters": {
+    "n": 8192,
+    "u": "2^n",
+    "L": "8*n*log(2)",
+    "ratios": [
+      "u^-8",
+      "1",
+      "u^8"
+    ],
+    "columns": [
+      "1/2",
+      "2/5",
+      "1/10"
+    ],
+    "rho": "u",
+    "rows": [
+      "u/(1+u)",
+      "1/(1+u)"
+    ],
+    "older": "u^-5",
+    "previous": "u^-4"
+  },
+  "history": {
+    "current": {
+      "numerator_bits": 188417,
+      "denominator_bits": 204798,
+      "sha256_length_prefixed_positive_binary": "6a29670cd85d811f57e694780496da499bfb99886de316b9e7b057cfe980f4c3"
+    },
+    "next": {
+      "numerator_bits": 991230,
+      "denominator_bits": 983037,
+      "sha256_length_prefixed_positive_binary": "f31e41457cb3ab74be3088b7b4c2763643c5a7819c8eea1ec0a4f3f23041c2b9"
+    },
+    "strict_D1_membership": true,
+    "unique_predecessor_recovered": true,
+    "same_side_inward_without_fixedpoint_approximation": true
+  },
+  "analytic_coefficients": {
+    "arc_speed_lower_plateau": "3/10",
+    "arc_speed_upper_plateau": "1/2",
+    "potential_L_squared": "-19/3200",
+    "kinetic_L_squared": "17/2560",
+    "net_L_squared": "9/12800",
+    "potential_error_at_most": "8L",
+    "kinetic_error_at_most": "8L",
+    "L_strict_lower_bound": "131072/3",
+    "energy_gain_strictly_greater_than": "L > 40000"
+  },
+  "original": {
+    "matrix": [
+      [
+        {
+          "numerator_bits": 1,
+          "denominator_bits": 98306,
+          "sha256_length_prefixed_positive_binary": "766c7879d4cbda4133c993bb3e197b33efdee8202bb5d12340a98d7ac35b3dac"
+        },
+        {
+          "numerator_bits": 2,
+          "denominator_bits": 32771,
+          "sha256_length_prefixed_positive_binary": "1ed5c121359a6ccfac09b5a4f25cc4c220778b7ba75f9bf36a69bb72eb01a721"
+        },
+        {
+          "numerator_bits": 32768,
+          "denominator_bits": 32771,
+          "sha256_length_prefixed_positive_binary": "7c73da37d03d0c6fd7fd68da2c7022b0838959a80bf28af2a07e65efc958333d"
+        }
+      ],
+      [
+        {
+          "numerator_bits": 98304,
+          "denominator_bits": 98305,
+          "sha256_length_prefixed_positive_binary": "46387aea591eeccfa8e69232a8870c02e68ab739fe38729bcdf148d8ebdc0a04"
+        },
+        {
+          "numerator_bits": 32770,
+          "denominator_bits": 32771,
+          "sha256_length_prefixed_positive_binary": "010aa962f30bbd162da9df4008b26ab7f16c787d8c9de53540fb7dff531e3421"
+        },
+        {
+          "numerator_bits": 1,
+          "denominator_bits": 32772,
+          "sha256_length_prefixed_positive_binary": "b2f222d5da1f2d326e5a203e2bcf3d92899439cc016d1f28c4d7ccd7f964fc40"
+        }
+      ]
+    ],
+    "auxiliary": [
+      {
+        "numerator_bits": 106497,
+        "denominator_bits": 106497,
+        "sha256_length_prefixed_positive_binary": "ef9798274f70a8518f1053fd5da75a8bad7c224ea3268819016029042f75ff98"
+      },
+      {
+        "numerator_bits": 40961,
+        "denominator_bits": 40961,
+        "sha256_length_prefixed_positive_binary": "374a07dce118efed09af793ea4ddfd81695887dcd50ecb7aad1aea9ed35714b3"
+      },
+      {
+        "numerator_bits": 24577,
+        "denominator_bits": 32769,
+        "sha256_length_prefixed_positive_binary": "7277cc147af5d82eee2153d244d2b7a618b25a5d47a7d22c160465e7a0611e8b"
+      }
+    ],
+    "literal_steps": [
+      {
+        "cumulative_row_ratio": {
+          "numerator_bits": 188417,
+          "denominator_bits": 204798,
+          "sha256_length_prefixed_positive_binary": "6a29670cd85d811f57e694780496da499bfb99886de316b9e7b057cfe980f4c3"
+        },
+        "positive_factors_and_entries": true,
+        "exact_column_targets": true
+      },
+      {
+        "cumulative_row_ratio": {
+          "numerator_bits": 991230,
+          "denominator_bits": 983037,
+          "sha256_length_prefixed_positive_binary": "f31e41457cb3ab74be3088b7b4c2763643c5a7819c8eea1ec0a4f3f23041c2b9"
+        },
+        "positive_factors_and_entries": true,
+        "exact_column_targets": true
+      }
+    ]
+  },
+  "source_hashes": {
+    "proofs/2xn/global_arc_reflection/INWARD_IMPLICIT_ENERGY_OBSTRUCTION.md": "4df9d15dd9ca2598339b457db271c5cea5062375555e3e95343caa0738749745",
+    "code/2xn/global_arc_reflection/check_inward_implicit_obstruction.py": "cd413722e49ab12f7872c0d202d287a16f29970b9af7b50d064cafa9c296bde6",
+    "proofs/2xn/global_arc_reflection/IMPLICIT_ENERGY_TARGET.md": "d16b020c90c0663553a62e6debf97e569c5b28afbb24bc6bccbee01c527a6e12",
+    "proofs/2xn/global_arc_reflection/CORRELATION_AND_EXCURSION_WORK.md": "09753026c5192455a93ec5b70e72d50383fa7d1ed59ba4c79f4594e365a068e9"
+  },
+  "solver_calls": 0,
+  "numerical_root_solves": 0,
+  "quadrature_calls": 0,
+  "numerical_log_or_sqrt_calls": 0,
+  "parameter_trials": 0,
+  "scope": "Exact algebra/state/original binding for the preceding complete analytic implicit arc-energy increase on a compatible inward D1 step. Uniform logistic/arc/inverse bounds are proved in the source, not numerically integrated. No periodic point, divergent orbit or failure of full-excursion compensation is claimed."
+}

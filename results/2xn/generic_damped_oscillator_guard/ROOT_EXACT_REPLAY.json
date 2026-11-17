@@ -1,0 +1,186 @@
+{
+  "status": "PASS exact finite generic oscillator realization checks",
+  "started_utc": "2026-11-16T20:21:06.461111+00:00",
+  "stopped_utc": "2026-11-16T20:21:06.475615+00:00",
+  "arithmetic": "Unbounded exact Fraction; no floating point or intervals",
+  "matrix_size": null,
+  "model": "Generic real scalar pair map, no physical BDRS kernel",
+  "period_of_exact_constructed_orbit": 16,
+  "theta": "99/100",
+  "positive_word": [
+    "1",
+    "10643/10000",
+    "1327/1250",
+    "10561/10000",
+    "10479/10000",
+    "1037/1000",
+    "1273/1250",
+    "7/2500"
+  ],
+  "positive_inputs_in_word_order": [
+    "250661/250000",
+    "498193/250000",
+    "1127957/1000000",
+    "1058927/1000000",
+    "210131/200000",
+    "519891/500000",
+    "1026209/1000000",
+    "499993/500000"
+  ],
+  "sorted_graph_knots": [
+    {
+      "input": "499993/500000",
+      "output": "7/2500"
+    },
+    {
+      "input": "250661/250000",
+      "output": "1"
+    },
+    {
+      "input": "1026209/1000000",
+      "output": "1273/1250"
+    },
+    {
+      "input": "519891/500000",
+      "output": "1037/1000"
+    },
+    {
+      "input": "210131/200000",
+      "output": "10479/10000"
+    },
+    {
+      "input": "1058927/1000000",
+      "output": "10561/10000"
+    },
+    {
+      "input": "1127957/1000000",
+      "output": "1327/1250"
+    },
+    {
+      "input": "498193/250000",
+      "output": "10643/10000"
+    }
+  ],
+  "pairwise_order_comparisons": 256,
+  "exact_recurrence_checks": 32,
+  "piecewise_control_points": 87,
+  "all_smaller_periods_rejected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "minimum_positive_restoring_gap": "661/250000",
+  "epsilon_for_smooth_construction": "175/499993",
+  "smooth_anchor": [
+    "499993/1000000",
+    "7/40000"
+  ],
+  "minimum_anchor_and_graph_gap": "661/250000",
+  "smooth_intervals": [
+    {
+      "left_input": "499993/1000000",
+      "right_input": "499993/500000",
+      "rise": "21/8000",
+      "slope": "2625/499993",
+      "smoothing_delta": "661/21000",
+      "uniform_interpolation_error_bound": "661/2000000"
+    },
+    {
+      "left_input": "499993/500000",
+      "right_input": "250661/250000",
+      "rise": "2493/2500",
+      "slope": "166200/443",
+      "smoothing_delta": "661/7977600",
+      "uniform_interpolation_error_bound": "661/2000000"
+    },
+    {
+      "left_input": "250661/250000",
+      "right_input": "1026209/1000000",
+      "rise": "23/1250",
+      "slope": "3680/4713",
+      "smoothing_delta": "661/147200",
+      "uniform_interpolation_error_bound": "661/2000000"
+    },
+    {
+      "left_input": "1026209/1000000",
+      "right_input": "519891/500000",
+      "rise": "93/5000",
+      "slope": "18600/13573",
+      "smoothing_delta": "661/148800",
+      "uniform_interpolation_error_bound": "661/2000000"
+    },
+    {
+      "left_input": "519891/500000",
+      "right_input": "210131/200000",
+      "rise": "109/10000",
+      "slope": "10900/10873",
+      "smoothing_delta": "661/87200",
+      "uniform_interpolation_error_bound": "661/2000000"
+    },
+    {
+      "left_input": "210131/200000",
+      "right_input": "1058927/1000000",
+      "rise": "41/5000",
+      "slope": "1025/1034",
+      "smoothing_delta": "661/65600",
+      "uniform_interpolation_error_bound": "661/2000000"
+    },
+    {
+      "left_input": "1058927/1000000",
+      "right_input": "1127957/1000000",
+      "rise": "11/2000",
+      "slope": "550/6903",
+      "smoothing_delta": "661/44000",
+      "uniform_interpolation_error_bound": "661/2000000"
+    },
+    {
+      "left_input": "1127957/1000000",
+      "right_input": "498193/250000",
+      "rise": "27/10000",
+      "slope": "540/172963",
+      "smoothing_delta": "661/21600",
+      "uniform_interpolation_error_bound": "661/2000000"
+    }
+  ],
+  "minimum_absolute_cycle_velocity": "27/10000",
+  "reflection_bump_radius": "27/20000",
+  "smooth_reflection_derivative_lower_bound": "93/100",
+  "local_jacobian_discriminants": {
+    "99/100": "-5541981935/3999888000784",
+    "1": "-349872600/249993000049"
+  },
+  "smooth_realization_status": "Explicit analytic integral/bump construction in proof; finite rational parameters audited here",
+  "solver_called_by_this_checker": false,
+  "solver_variables": 0,
+  "solver_assertions": 0,
+  "proposal_provenance": {
+    "solver": "Z3",
+    "version": "5.4.1",
+    "logic": "QF_LRA",
+    "variables": 8,
+    "assertions": 45,
+    "started_utc": "2026-11-16T19:52:32.450537+00:00",
+    "stopped_utc": "2026-11-16T19:52:32.497435+00:00",
+    "verdict": "SAT proposal only; graph and realization checked separately"
+  },
+  "source_hashes": {
+    "proofs/2xn/generic_damped_oscillator_guard/PROOF.md": "612173cbe1c1090b21a92b66dc5c6cc6f1e0bdeb103947ef8afe99b789d35697",
+    "code/2xn/generic_damped_oscillator_guard/check.py": "198299f882f5e9fe8b48e40e244d7af2a6bdedeb52623a177a8cf0f3690b9e5b",
+    "results/2xn/generic_damped_oscillator_guard/CURATED_INPUT.json": "c1cadfab28279efeb5c992ccdf19796db99873506e9d564300276cf1b5303765",
+    "results/2xn/generic_damped_oscillator_guard/SAT_PROPOSAL.json": "7950ebac10a5362b3cbada347511ec6dca60e53701ed76b728d2167dc0303b63",
+    "results/2xn/generic_damped_oscillator_guard/PROPOSAL_SOURCE.py": "87cc7ce3151dd520b4a57e8d6bf202873366431c5f46397e9c2a626a17161541"
+  },
+  "scope": "Generic insufficiency of separate restoring-diagonal and damped-reflection assumptions. No positive matrix, physical orbit, BDRS nonconvergence theorem, query mutation or global convergence conclusion."
+}

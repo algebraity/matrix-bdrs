@@ -1,0 +1,26 @@
+{
+  "recorded_utc": "2026-11-16T22:41:52.122138+00:00",
+  "author": "Agent4",
+  "status": "PASS",
+  "manifest": "results/2xn/global_arc_reflection/CHORD_SOURCE_MANIFEST.json",
+  "manifest_sha256": "6eee8984a9b01b51a97fa2df21909a814ddc56a181ac0f027ee88ca3cffb94c1",
+  "file_hashes": {
+    "proofs/2xn/global_arc_reflection/CHORD_ENERGY_GLOBAL_CONVERGENCE.md": true,
+    "proofs/2xn/global_arc_reflection/CHORD_TP2_BINDING_ROUTE.md": true,
+    "code/2xn/global_arc_reflection/check_chord_energy.py": true,
+    "proofs/2xn/global_arc_reflection/PROOF.md": true,
+    "proofs/2xn/global_arc_reflection/CORRELATION_AND_EXCURSION_WORK.md": true,
+    "proofs/2xn/global_arc_reflection/IMPLICIT_ENERGY_TARGET.md": true,
+    "results/2xn/global_arc_reflection/CHORD_EXACT_CHECK.json": true
+  },
+  "author_receipt_source_hashes_match": true,
+  "full_checker_source_read": true,
+  "checker_sha256": "b895a87d1a6c53720d9dc8b534c98b128d3bb700f19a9c03fb4e1eb3831d1921",
+  "author_execution": {
+    "started_utc": "2026-11-16T22:37:18.663119+00:00",
+    "stopped_utc": "2026-11-16T22:37:18.946163+00:00"
+  },
+  "agent4_checker_executions": 0,
+  "agent4_compiler_executions": 0,
+  "scope": "Full source/frozen audit of exact declared TP2 and SAME-physical controls only. Universal analytic and future formal gates separate."
+}

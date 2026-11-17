@@ -1,0 +1,28 @@
+{
+  "recorded_utc": "2026-11-16T22:52:31.807598+00:00",
+  "reviewer": "root",
+  "status": "PASS preliminary complete mathematical source read",
+  "files_fully_read": {
+    "lean/2xn/global_arc_reflection/ChordContinuity.lean": "a7b0746e0e131967b39a77f0ee0fdc07dbed4becd4b91b90a6bd6671d9719497",
+    "lean/2xn/global_arc_reflection/ChordCurve.lean": "10a6773d0717e3180e6f7e790e81d197c3f637bdd040ef57255b2be94cec0b9a",
+    "lean/2xn/global_arc_reflection/ChordFiniteCalculus.lean": "239ea3269f6c312a90e36a55211f7f65decb3c811e05a768752d2bf40f0605ab",
+    "lean/2xn/global_arc_reflection/ChordGlobalDescent.lean": "6133f214a228a1fe5ecab06867ad9a2156095e9b0fcf87d8a9572ce150c5d4dc",
+    "lean/2xn/global_arc_reflection/ChordKernelWork.lean": "43f9529e4602c482012ecb73da24a578fe2e111a1a5cd01531ce588a8b6569e4",
+    "lean/2xn/global_arc_reflection/ChordPotential.lean": "d5b2782b86827584ea3236b16aef42829b6dd4886aef112a21dc012a10a66a5c",
+    "lean/2xn/global_arc_reflection/ChordSpeedDescent.lean": "24e4f0a2e8ca6ea25520fb7451a798c69225f2b6d251e5efb71d7a0aa262d2db",
+    "lean/2xn/global_arc_reflection/ChordTP2Algebra.lean": "1c6ee829af5704fa80f181d2b234f4f39b1ea5a7d91be53b154c2a766849d922",
+    "lean/2xn/global_arc_reflection/ChordTP2Moments.lean": "1f3c77418c4d9dc30cfd96e94d4c9c0ece5b594e1b87d6d6bdb0cb685bf4d8d5",
+    "lean/2xn/global_arc_reflection/ChordTurnPayments.lean": "254d03299aa51da20fc2fe10dfcd9ac95ff4286b57d261d7a3767465f7155ff2"
+  },
+  "snapshot_line_count": 1218,
+  "snapshots": ".work/root-chord-source-preliminary",
+  "earlier_diff_fully_reviewed": [
+    "ChordFiniteCalculus fun_sum names, explicit sum continuity and reversed argument; no statement change",
+    "ChordPotential explicit typed composition and bounded heartbeats; no statement change",
+    "ChordSpeedDescent dsimp-only elaboration; no statement change"
+  ],
+  "scope": "Ten complete new module bodies. Actual finite TP2, same centered curve/kernel, weighted finite chord calculus, both integrated kernel transports, new force/potential, strict rest/turn/both-speed/all-pair loss, and correct J\u00d7J subtype continuity/generic compact completion match approved math.",
+  "additional_domain_check": "Strict pair theorem requires only current q in true inverse range; arbitrary real lag is legitimate because its incoming term uses only global chord, never a lag potential. Continuity/compact completion is correctly on the J\u00d7J subtype.",
+  "compilation_evidence": "Agent3 reports all first9 modules incrementally Std3 and owns the sole current continuity compile. Root has started zero new compilers.",
+  "limits": "No final source freeze/canonical full rebuild yet. The generic compact-history client still requires actual compact-tail membership/recurrence; derived physical absorber, positive raw fixedscalar and SAME original all-positive arbitrary-row-target completion remain pending."
+}

@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-17T00:03:34.760759+00:00",
+  "reviewer": "Agent4",
+  "proof_path": "proofs/general/biased_tropical_limit/STRICT_ROW_PRIORITY.md",
+  "sha256": "1e8a2d00f17e2dd128e6c3dceee698d0c3ce6d8eb05758951795ed9ca2d1c5b1",
+  "sections_read": 6,
+  "lines_read": 177,
+  "checks": [
+    "finite detailed balance and stochastic positivity",
+    "uniform all-input downward-bias bound",
+    "actual strict-selector rho ascent and unit-gap refinement",
+    "leading-row fixed vertices/quotient rank floor",
+    "square equal-bias actual affine formula and entire strict all-period consequence",
+    "ties and cross-time finite-L work remain excluded"
+  ],
+  "compiler_solver_numerical_runs": 0
+}

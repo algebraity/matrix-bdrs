@@ -1,0 +1,17 @@
+{
+  "recorded_utc": "2026-11-17T00:15:57.995415+00:00",
+  "status": "PASS",
+  "reviewer": "root",
+  "source": "proofs/general/inertial_order_closure/PROOF.md",
+  "source_sha256": "e85ff00e8e9beb0c3a54e25b50b0ebd1303df03c2ceed0b49f4ac2909ad015dd",
+  "sections_fully_read": 5,
+  "checks": [
+    "Order/translation implies sup nonexpansiveness and continuity.",
+    "Idempotence fixes every actual output; one initial maximizing velocity coordinate stays maximal forever.",
+    "The same anchor makes positions monotone/bounded and gives finite total variation and closure-fixed limit.",
+    "Actual unbiased RA derives all hypotheses for arbitrary finite shape.",
+    "Fixed positive targets give uniform O(1/L) full map error and fixed-period scaled-diameter collapse only."
+  ],
+  "finite_positive_L_convergence_claimed": false,
+  "compiler_or_solver_invoked": false
+}

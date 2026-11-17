@@ -1,0 +1,36 @@
+{
+  "recorded_utc": "2026-11-17T00:20:05.298372+00:00",
+  "status": "PASS COMPLETE ANALYTIC FINITE-CERTIFICATE THEOREM; NO INSTANCE SUPPLIED",
+  "proof_sha256": "5349e18ca2fb622294ed9c1135debd3c739311e0cbd583b8e9bba1f293ee8849",
+  "sections": 8,
+  "lines": 344,
+  "source_hashes": {
+    "proofs/general/finite_iterate_convergence_certificate/PROOF.md": "5349e18ca2fb622294ed9c1135debd3c739311e0cbd583b8e9bba1f293ee8849",
+    "proofs/general/local_convergence/PROOF.md": "41fc182def36d9bafeb5a5fdf7a595fda5644627290bc9c43f36b02f181bca99",
+    "proofs/general/rank_two_neighborhood_convergence/PROOF.md": "c851c8119524d4dd66123787112d303a3eccd65d92eb7cec3e772feba9972f30",
+    "proofs/general/rank_two_arc_reflection/CHORD_GLOBAL_CONVERGENCE.md": "c769cd100024b83d3ee815b57239c538d4719df473ccad8002d1d2f22aa045de",
+    "results/general/rank_two_arc_reflection/CHORD_LEAN_SOURCE_MANIFEST.json": "3254f594d69ad1a3b8f7b23b7048f521597a743af40faac2dade5ba7c0ba1e65",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8"
+  },
+  "full_reviews": {
+    "Agent2": {
+      "receipt": "AGENT2_ANALYTIC_AUDIT.json",
+      "recorded_utc": "2026-11-17T00:12:11.312386+00:00",
+      "receipt_sha256": "d341fa9fed89ac9bf6db6017c10821a15636b4135710eca8081276af80f3e9f5"
+    },
+    "Agent3": {
+      "receipt": "AGENT3_ANALYTIC_AUDIT.json",
+      "recorded_utc": "2026-11-17T00:11:01.977004+00:00",
+      "receipt_sha256": "9bfaa4185abd36147394db59536fbcffd9b8faf36e72d896054c29f09830891e"
+    },
+    "Agent4": {
+      "receipt": "AGENT4_ANALYTIC_AUDIT.json",
+      "recorded_utc": "2026-11-17T00:11:11.780690+00:00",
+      "receipt_sha256": "a8a69560e252a893a2fa300675d375044fc00c2c1a286c093d6737c8998a1310"
+    }
+  },
+  "code_or_Lean_client": "Pending separate before-code route/source/physical verification gates",
+  "actual_certificate_supplied": false,
+  "general_rank3_convergence": "OPEN",
+  "README_changed": false
+}

@@ -1,0 +1,21 @@
+{
+  "recorded_utc": "2026-11-16T23:18:26.176627+00:00",
+  "reviewer": "root",
+  "status": "PASS full before-use mathematical review",
+  "proof": "proofs/general/biased_tropical_limit/PROOF.md",
+  "sha256": "5e0bb7fb61a5ca577e231299bf79d86f2656e1c4662b234b9335f954f51cfc37",
+  "full_sections_read": 8,
+  "checks": [
+    "Normalized strictly positive exponential kernel and target families retain arbitrary relative marginal exponents and equal totals.",
+    "Exact row/outer softmax normalizers give D_L=D_infty+(logR-logC-logt_j)/L, with t_j in[1/n,m].",
+    "Uniform absolute error log(mn)/L and sharper oscillation/centered-gauge error log(mn)/L, with common marginal normalizers canceled.",
+    "Literal cumulative-column recurrence and positive original column gauge realize arbitrary finite log-pair seeds with the same physical matrix/start after its exact finite profile prefix.",
+    "Both maps isotone and additively homogeneous, so oscillation nonexpansivity and exact compact image bounds hold; finite-horizon error recursion does not imply infinite-time orbit persistence.",
+    "Unbiased map is an extensive idempotent closure; its velocity monotonicity excludes ambient attracting isolated nonconstant cycles only under zero biases.",
+    "Explicit diagonal0/off-10 scores and unequal row exponents give non-idempotent fullrank3 strictly positive physical family; no cycle or divergence claimed.",
+    "Exact Jacobian is diag(nu)^-1 times positive row-posterior Gram, hence stochastic with nonnegative real spectrum.",
+    "Strict selector graph has no nontrivial directed cycle because every nontrivial edge strictly decreases the SAME delta_j; this constrains actual affine itineraries, not switching stability."
+  ],
+  "new_solver_or_experiment": false,
+  "scope": "Exact biased tropical model, uniform finite-L approximation and physical branch admissibility. No actual periodic orbit, finite-L nonconvergence, convergence theorem or authorized production solver assertion is inferred from this audit alone."
+}

@@ -1,0 +1,5 @@
+# Agent4 complete compatible-pair/turn audit
+
+**PASS** for all five sections and the final normalization clarification. The positive-predecessor inverse, both logarithmic/current-probability strip formulas and their positive clearing factors are exact. The compact set D1 is the closed image of the absorbing square, has the stated closed description and is forward invariant; mere coordinate membership is not substituted for it.
+
+I checked the strict lag derivative, its positive average for either sign of incoming velocity, and the oriented triangular integral. They give the exact direct-energy work law and pay every reversal/rest, with all zero and constant-ratio guards. The remaining compatible same-sign target is explicitly unproved. Its conditional compactness and original-matrix completion are complete, and the final source now explicitly restores original unnormalized marginals at the equilibrium equation. No numerical control, solver or compiler was run. Source fingerprints are recorded in `AGENT4_PREDECESSOR_SOURCE_CHECK.json`.

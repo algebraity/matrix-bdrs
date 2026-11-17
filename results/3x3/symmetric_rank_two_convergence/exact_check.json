@@ -1,0 +1,130 @@
+{
+  "status": "PASS exact rank-two aligned convergence controls",
+  "started_utc": "2026-11-16T20:20:06.556732+00:00",
+  "stopped_utc": "2026-11-16T20:20:06.792933+00:00",
+  "symbolic_identities": [
+    "mixed-row Phi quotient derivative",
+    "endpoint logarithmic derivative",
+    "explicit mixed three-row response",
+    "explicit row dependence",
+    "explicit endpoint minor",
+    "explicit reciprocal class beta",
+    "explicit fixed endpoint chart",
+    "explicit balancing profile entry zero",
+    "explicit balancing profile entry one",
+    "explicit balancing profile entry two",
+    "explicit original limit scale"
+  ],
+  "counts": {
+    "fixed_original_limits": 8,
+    "entire_chart_inputs": 56,
+    "two_independent_derivative_formulas": 56,
+    "same_arc_speed_and_slope_bounds": 56,
+    "literal_original_updates": 20,
+    "exact_original_cumulative_completions": 20,
+    "mixed_row_scalar_prefix_checks": 4,
+    "symmetric_exact_rank_limit_and_contrast": 6
+  },
+  "models": [
+    {
+      "name": "uniform_symmetric_3x3",
+      "rows": 3,
+      "columns": 3,
+      "M": "11/10",
+      "marginal_total": "1",
+      "balanced_scalar": "1",
+      "fixed_endpoint_coordinate": "11/10",
+      "energy_rate_bound": "21/121",
+      "literal_original_prefix_steps": 3
+    },
+    {
+      "name": "uniform_symmetric_3x3",
+      "rows": 3,
+      "columns": 3,
+      "M": "2",
+      "marginal_total": "1",
+      "balanced_scalar": "1",
+      "fixed_endpoint_coordinate": "2",
+      "energy_rate_bound": "3/4",
+      "literal_original_prefix_steps": 3
+    },
+    {
+      "name": "uniform_symmetric_3x3",
+      "rows": 3,
+      "columns": 3,
+      "M": "26/5",
+      "marginal_total": "1",
+      "balanced_scalar": "1",
+      "fixed_endpoint_coordinate": "26/5",
+      "energy_rate_bound": "651/676",
+      "literal_original_prefix_steps": 3
+    },
+    {
+      "name": "uniform_symmetric_3x3",
+      "rows": 3,
+      "columns": 3,
+      "M": "10",
+      "marginal_total": "1",
+      "balanced_scalar": "1",
+      "fixed_endpoint_coordinate": "10",
+      "energy_rate_bound": "99/100",
+      "literal_original_prefix_steps": 3
+    },
+    {
+      "name": "uniform_symmetric_3x3",
+      "rows": 3,
+      "columns": 3,
+      "M": "256",
+      "marginal_total": "1",
+      "balanced_scalar": "1",
+      "fixed_endpoint_coordinate": "256",
+      "energy_rate_bound": "65535/65536",
+      "literal_original_prefix_steps": 2
+    },
+    {
+      "name": "uniform_symmetric_3x3",
+      "rows": 3,
+      "columns": 3,
+      "M": "1208925819614629174706176",
+      "marginal_total": "1",
+      "balanced_scalar": "1",
+      "fixed_endpoint_coordinate": "1208925819614629174706176",
+      "energy_rate_bound": "1461501637330902918203684832716283019655932542975/1461501637330902918203684832716283019655932542976",
+      "literal_original_prefix_steps": 2
+    },
+    {
+      "name": "asymmetric_aligned",
+      "rows": 5,
+      "columns": 3,
+      "M": null,
+      "marginal_total": "1",
+      "balanced_scalar": "3/8",
+      "fixed_endpoint_coordinate": "4",
+      "energy_rate_bound": "35/36",
+      "literal_original_prefix_steps": 2
+    },
+    {
+      "name": "asymmetric_aligned_repeated",
+      "rows": 5,
+      "columns": 6,
+      "M": null,
+      "marginal_total": "7/3",
+      "balanced_scalar": "3/8",
+      "fixed_endpoint_coordinate": "4",
+      "energy_rate_bound": "35/36",
+      "literal_original_prefix_steps": 2
+    }
+  ],
+  "source_hashes": {
+    "code/general/rank_two_arc_reflection/check_arc_minimum.py": "310ce3f27c2d2c5fc4c83cf280654b6c31df6b8c1f75b476dd40cbbb3e8665bd",
+    "proofs/general/rank_two_arc_reflection/PROOF.md": "285f44ab8b190cb77e54f81533fd2db59569b7d7ca69d793dbcb0c33841367f1",
+    "proofs/general/rank_two_arc_reflection/ARC_MINIMUM_CONVERGENCE.md": "407aced8950bb2730cc3e091742687e8d32cf342d65cb32e188585f8c0796487",
+    "proofs/3x3/symmetric_rank_two_convergence/PROOF.md": "77021cfbfca7ac968d2da5b804888cd74cda896a4b266d3785e665b5f4013027",
+    "proofs/2x3/arc_minimum_convergence/PROOF.md": "4545e70c8fc84603e6cc1a442480b81dce0915e581126144a5470e59f5a01775",
+    "proofs/2xn/global_arc_reflection/PROOF.md": "5cf7f8cfb15a99cd0dea169a8b159098fc4f15ad2598b1994d016f86fa0181ad"
+  },
+  "arithmetic": "Exact SymPy rational identities and Fraction finite physical controls; no approximate logs, square roots, quadrature, root solving or orbit search.",
+  "solver_calls": 0,
+  "compiler_calls": 0,
+  "scope": "Supports the written complete aligned rank-two theorem and unbounded uniform symmetric 3x3 family. Convergence follows from the analytic energy proof, not these finite controls. No all-rank-two or rank-three convergence claim."
+}

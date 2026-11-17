@@ -1,0 +1,28 @@
+{
+  "recorded_utc": "2026-11-16T22:31:04.487274+00:00",
+  "reviewer": "root",
+  "status": "PASS",
+  "proof": "proofs/2xn/global_arc_reflection/CHORD_ENERGY_GLOBAL_CONVERGENCE.md",
+  "sha256": "5b53d553d7bbe857000ea9549ea763da257b8036d7d6a3d7cdced8189f31d85e",
+  "full_sections_read": 8,
+  "initial_source_fully_read": "582a64a130970961f1be8cb1727b40401a8ae2b20fd90868c45e68dfe45ebb4e",
+  "final_diff_fully_read": "only explicit endpoint preimages w_i=h_inverse(u_i), z_i=h_inverse(v_i) in TP2 section; mathematics unchanged",
+  "scope": "All strictly positive original two-row finite-column matrices, arbitrary positive equal-total marginals and all positive original auxiliary starts, same original input and both unnormalized prescribed margins. Constant ratio and one-column branch included.",
+  "checks": [
+    "Endpoint centered log-column curve unit tangent and SAME positive Pearson kernel; X injectivity.",
+    "Finite TP2 Schur/cross-Gram determinant sign, actual arc-to-endpoint preimages, repeated/two-class weak equality cases.",
+    "Global lag-correlation bound and Dprime times output correlation bound with derived strict physical rate; no ordered-output restriction or assumed standalone arc contraction.",
+    "Exact matching projected-CHORD force and CHORD kinetic speed derivative, domains throughout finite lag-speed segment.",
+    "TP2 ordered integral comparison and correlation monotonicity prove strict global nonturn speed loss, including same-side inward output beyond matched input.",
+    "Strict rest loss in both directions, turn/outgoing-rest incoming-chord loss, finite actual-speed IVT threshold without lag surjectivity.",
+    "Negative incoming velocity by reversing arc coordinate and induced force/potential/kernel; no reciprocal physical symmetry assumed.",
+    "Actual compact subinterval inside inverse range; continuous loss forces entire pair trajectory to unique fixed pair, including aperiodic histories.",
+    "Original mass normalization cancels scalar recurrence; original matrix profile converges, explicit positive factors and both target marginals; original initialization prefix retained."
+  ],
+  "limitations": [
+    "Analytic gate only; specialized implementation/calibration and complete Lean/original binding still separate pending gates.",
+    "New force and kinetic both differ from old implicit arc energy. Old certified arc-energy increase remains valid and does not contradict this theorem.",
+    "No unrestricted three-row/column convergence theorem inferred; no solver verdict or period bound."
+  ],
+  "implementation_before_review": false
+}

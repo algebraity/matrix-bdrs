@@ -1,0 +1,9 @@
+{
+  "status": "PASS final navigation clarification and all local links",
+  "updated_utc": "2026-11-16T21:51:15.008670+00:00",
+  "sha256": "82deef79dffa1c05055444dc870c54ebeb511c7a4e47083db16c7fc0bf7432d4",
+  "local_links_checked": 52,
+  "prior_update_record": "AGENT4_UPDATE_20261116_2152.json",
+  "clarification": "The inherited mu-weighted plateau fixture is the SAME pair whose D1 predecessor is now proved in the current-probability guard. The original interval packet is not retroactively credited with that proof.",
+  "scope": "Navigation only; frozen theorem sources and README untouched."
+}

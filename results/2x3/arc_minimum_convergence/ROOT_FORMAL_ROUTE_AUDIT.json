@@ -1,0 +1,13 @@
+{
+  "reviewed_utc": "2026-11-16T20:20:15.865429+00:00",
+  "reviewer": "root",
+  "status": "PASS",
+  "kind": "Full analytic text review, not machine verification",
+  "scope": "Full analytic review of the implementation route PASS, including global mean/arc inverses, actual SOS reflection, kappa_alt, aligned physical slope, inverse-free pullback energy and original-history reindexing. Full specialized Lean closure remains incomplete; individual compiled primitives are not the final theorem.",
+  "files": {
+    "proofs/2x3/arc_minimum_convergence/FORMAL_ROUTE.md": {
+      "sha256": "d9cc5cda95b88a061d178494c4946461c4fab7ab5743ce2ccb084dbcc2b5f345",
+      "sections_fully_read": 7
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "recorded_utc": "2026-11-16T22:44:20.410630+00:00",
+  "reviewer": "root",
+  "status": "PASS",
+  "proof": "proofs/general/two_reversible_row_metrics/THREE_COLUMN_CURL_REDUCTION.md",
+  "sha256": "cf3cee6fcf793c9280a5fff0cff38d1833f9a13b6380053501acaf5ad25e286b",
+  "full_sections_read": 7,
+  "manifest_sha256": "9477ddcf1ebb3e53c8ac04d4221bfffdbd7428e2a4b2794f246b9a5828b8f703",
+  "all4_source_pins_match": true,
+  "checks": [
+    "Same physical posterior probabilities and fixed orthonormal tangent plane; positive A,C,B for full column rank.",
+    "Three-simplex determinant detC=3p1p2p3, detB=3detM, weighted triple minors and exact three-row detK squared factor.",
+    "Noncommuting inverse identity G=Ainverse-Cinverse and detG=detB/(detA detC).",
+    "Pulled-back exterior derivative orientation equals (DG)12-(DG)21; direct2x2 inverse gives linear B numerator e(B11-B22)-(C11-C22)B12.",
+    "Hand-checked uniformly positive epsilon family: detK=6tepsilon, B components, detB=4t\u00b2epsilon\u00b2, opposite rational curl signs, limits detA=2139/20000 and curl=250sqrt3/57753.",
+    "Radial simplex primitive and oriented Stokes triangle sign give exact endpoint/area/implicit kinetic drift. Positive simplex segment/triangle domains avoid assuming output chart convexity.",
+    "Explicit actual-tail inequality16 is sufficient for force-square summability and whole-history convergence, but is unproved. Compactness and determinant positivity do not establish it.",
+    "New mechanical representation differs from earlier entropic work by a bounded compact-tail boundary; no extra paid loss is claimed."
+  ],
+  "new_experiment_or_solver": false,
+  "scope": "Exact physical rank-three three-column work reduction and the explicit remaining inequality, not convergence, algorithm divergence or a new energy-sign guard."
+}

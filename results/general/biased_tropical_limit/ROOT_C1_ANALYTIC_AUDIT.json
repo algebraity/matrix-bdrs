@@ -1,0 +1,20 @@
+{
+  "recorded_utc": "2026-11-16T23:23:11.557256+00:00",
+  "reviewer": "root",
+  "status": "PASS complete before-use mathematical review",
+  "proof": "proofs/general/biased_tropical_limit/C1_STRICT_BRANCHES.md",
+  "sha256": "ee0357f94a3c85a683eb098725007ca894de2e3e793b7425a66315971d626684",
+  "full_sections_read": 6,
+  "checks": [
+    "Strict actual nested branches have simultaneous positive row/outer margins on the whole input neighborhood; anchor gauge is fixed.",
+    "Exact row sums and winning outer term prove t_j lower1/(1+(n-1)eps), upper1+(m-1)eps and anchored C0 error(m+n-2)eps/L.",
+    "Actual posterior derivative diag(nu)^-1 M and row/column conditional loser masses give full row-l1 error2(mn-1)eps and anchored induced-infinity error4(mn-1)eps.",
+    "Global C0 finite-horizon transfer establishes actual itinerary persistence before strict branch estimates are used, avoiding a circular hypothesis.",
+    "Pair maps have max-norm derivative bound6; one-step derivative difference12(mn-1)eps and telescoping product give p*6^(p-1)*12(mn-1)eps.",
+    "A supplied strict cycle with ZERO return derivative has an affine constant return on a valid starting ball; finite-L return is an invariant contraction and yields actual positive cycle, with nonconstancy/least-period still needing the supplied phase separation.",
+    "Original column gauge realizes the exact finite-L periodic pair, not merely the limiting seed.",
+    "Two consecutive quotient-zero stages produce square-zero pair derivatives and exact zero full return, only when all physical branch constraints also hold.",
+    "Integer-return strict Schur stability implies nilpotence via the nonzero constant term/product of roots; generic nonzero nilpotent continuation is an extension discussion, while proved main conditional transfer uses zero return."
+  ],
+  "scope": "Conditional strict-cycle finite-L continuation and exact uniform C1 estimates. No orbit supplied, no solver or numerical experiment run, no convergence/counterexample claim."
+}

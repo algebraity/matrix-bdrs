@@ -1,0 +1,21 @@
+{
+  "recorded_utc": "2026-11-16T23:27:41.748014+00:00",
+  "reviewer": "root",
+  "status": "PASS complete before-use mathematical review",
+  "proof": "proofs/general/biased_tropical_limit/EFFECTIVE_THRESHOLD.md",
+  "sha256": "692e048af54ee6d7cdc9577894c195e3827ede8520852d73e1e22ee6fd382b18",
+  "full_sections_read": 7,
+  "checks": [
+    "Supplied strict physical limiting orbit, actual zero return matrix, fixed anchor and a small PAIR ball are explicit hypotheses.",
+    "All nested gaps are6-Lipschitz in pair max norm; both actual/limit pair maps are globally6-Lipschitz.",
+    "r<=eta/(24*6^p), delta=eta/2 and first exact power threshold give one-step strict error e0*S_p<=r/2 using log2>1/2.",
+    "Inductive actual-prefix persistence is proved before each local estimate is used: center distance<=eta/16, so every gap>=5eta/8>delta.",
+    "Limit return constant on the whole ball; actual return lands in half-radius subball and derivative norm<=1/2 by the second power threshold.",
+    "Additional rational phase-separation radius cap excludes every proper divisor of the return period.",
+    "Unique leading permutation gap of the SAME physical3x3kernel and u^eta_rank>=10 give determinant dominance and full rank, preserved by positive gauges.",
+    "Rational scores/phases/gaps admit u=2^(NM) with integer exponent checks; no rational cycle-point assertion is made.",
+    "Explicit ORIGINAL rational input M=K_L diag(Q_current_center) and multiplier Q_current_center/Q_previous_center start exactly at the return center and approach the continued nonconstant cycle.",
+    "Continuous actual matrix phase limits retain the column phase directions. Cancelling strictly positiveK entries in equal diagonal scalings proves those phase matrices cannot all coincide."
+  ],
+  "scope": "Effective conditional finite-L counterexample construction from a supplied checked strict zero-return witness. No witness or solver query yet; no actual nonconvergence claim."
+}

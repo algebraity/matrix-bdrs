@@ -1,0 +1,12 @@
+{
+  "recorded_utc": "2026-11-16T20:28:13.964260+00:00",
+  "status": "PASS full independent semantic mathematical read",
+  "source_hashes": {
+    "proofs/general/rank_two_arc_reflection/ARC_MINIMUM_CONVERGENCE.md": "407aced8950bb2730cc3e091742687e8d32cf342d65cb32e188585f8c0796487",
+    "proofs/general/rank_two_arc_reflection/PROOF.md": "285f44ab8b190cb77e54f81533fd2db59569b7d7ca69d793dbcb0c33841367f1"
+  },
+  "scope": "Full mixed-row aligned-class all-start convergence PASS: actual Phi=V/U and convex physical row averages, global arc reflection, speed minimum, strong implicit potential and SAME-general-shape original completion. No rho/m substitution or unrestricted-rank claim.",
+  "solver_called": false,
+  "compiler_called": false,
+  "finite_checker_replay": false
+}

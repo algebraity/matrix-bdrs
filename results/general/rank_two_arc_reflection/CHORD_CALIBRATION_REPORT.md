@@ -1,0 +1,11 @@
+# Exact mixed-row and original-input chord binding
+
+Author Agent2 execution PASS2026-11-16 22:56:19.188730--22:56:19.439372 UTC, actual EXIT0. One minimal declared calibration, with no intermediate execution failure. All paper and before-code route peer gates closed before implementation.
+
+Exact SymPy1.14.0 rational algebra and unbounded Fraction arithmetic check8universal identities and3declared ordinary-rank2 models of shapes2x3,3x3,4x4 with original common totals1,3,7. Pure and mixed rows, zero factor coefficients, nonuniform original targets and repeated column ratios are retained. Positive fixed profiles are constructed algebraically from declareda_star; no fixed root is computed.
+
+The21mixedchi controls and21independentPhiPrime controls match. All12global endpoint/normalized diagonal-correlation products,12raw beta-mean derivatives and12literal column-map/gauge identities pass, including7extended input-chart guards. Three fixed profiles have exact BOTH original marginals and explicit original factors. Four positive profile-transition controls, exactly TWO literal original updates from the SAME K/positive auxiliary, their gauged cumulative-column seeds and one separate rank-one literal-update guard all pass.
+
+No energy, logarithm, square root, integral, numerical root, solver, orbit/period search or parameter campaign is evaluated. The universal theorem is the independently reviewedc769 proof and the separately reviewed5b53 generic chord mechanism; this finite check is a binding gate rather than their replacement. Root owns one independent replay and full checker-source gate; Agent4 owns source-only review. The complete new Lean closure remains a separate gate, and no rank3 conclusion is inferred.
+
+Root's ONE independent exact replay passed22:57:23.889495--22:57:24.029590 UTC, actual EXIT0. Its complete source gate verifies all6frozen manifest pins and equality of every non-time author field. Agent4's full checker-source/frozen gate also passed without duplicate execution. The independent receipts are `ROOT_CHORD_EXACT_REPLAY.json`, `ROOT_CHORD_SOURCE_CHECK.json` and `AGENT4_CHORD_CALIBRATION_AUDIT.md`/`AGENT4_CHORD_CALIBRATION_SOURCE_CHECK.json`. No further author replay was run.

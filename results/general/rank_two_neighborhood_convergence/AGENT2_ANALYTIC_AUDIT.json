@@ -1,0 +1,31 @@
+{
+  "all_eight_sections_fully_read": true,
+  "checked": [
+    "Actual all-pairs rank2 initialization via K0 diag(Qcur), with positive original auxiliary Qcur/Qprev",
+    "Actual matrix-row ratio reconstruction of cumulative directions and uniqueness by strict quotient convexity",
+    "Joint positive target perturbations in one fixed anchor and fixed local quadratic norm, including zero modes",
+    "Common compact absorber, local branch and uniform finite-cover entry before parameter transfer",
+    "SAME original K/r/c/v and original nonunit total restoration",
+    "Compact uniform tube near positive rank<=2 parameters",
+    "Unit-vector rank2 approximation and exact Frobenius/smallest-singular-value identities",
+    "Positive single-entry rank3 perturbations and rank1-to-rank2 reduction"
+  ],
+  "compiler_invoked": false,
+  "complete_specialized_Lean_claimed": false,
+  "earlier_openness_and_universal_local_proofs_fully_read": true,
+  "mathematical_gap_found": false,
+  "numeric_radius_claimed": false,
+  "proof_sha256": "c851c8119524d4dd66123787112d303a3eccd65d92eb7cec3e772feba9972f30",
+  "recorded_utc": "2026-11-17T00:00:19.644903+00:00",
+  "reviewer": "Agent2",
+  "solver_invoked": false,
+  "source_hash_checks": {
+    "proofs/general/global_convergence_openness/PROOF.md": true,
+    "proofs/general/local_convergence/PROOF.md": true,
+    "proofs/general/rank_two_arc_reflection/CHORD_GLOBAL_CONVERGENCE.md": true,
+    "proofs/general/rank_two_neighborhood_convergence/PROOF.md": true,
+    "results/general/rank_two_arc_reflection/CHORD_LEAN_SOURCE_MANIFEST.json": true
+  },
+  "status": "PASS",
+  "unrestricted_rank3_convergence_claimed": false
+}

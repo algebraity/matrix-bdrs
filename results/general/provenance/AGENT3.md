@@ -5696,3 +5696,879 @@
 - 2026-11-16 19:22:35 UTC: Started Lean module: -R lean/2xn/conditional_kappa_sign -o .work/lean/ConditionalSignClients.olean lean/2xn/conditional_kappa_sign/ConditionalSignClients.lean
 
 - 2026-11-16 19:22:41 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 20:11:02 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ArcSOSAlgebra.olean lean/2xn/global_arc_reflection/ArcSOSAlgebra.lean
+
+- 2026-11-16 20:11:07 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 20:12:59 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ArcSOSAlgebra.olean lean/2xn/global_arc_reflection/ArcSOSAlgebra.lean
+
+- 2026-11-16 20:13:05 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 20:14:35 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ArcModel.olean lean/2xn/global_arc_reflection/ArcModel.lean
+
+- 2026-11-16 20:14:46 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 20:16:00 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ArcModel.olean lean/2xn/global_arc_reflection/ArcModel.lean
+
+- 2026-11-16 20:16:08 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 20:17:10 UTC: Started Lean module: -R lean/2x3/arc_minimum_convergence -o .work/lean/DampedPullback.olean lean/2x3/arc_minimum_convergence/DampedPullback.lean
+
+- 2026-11-16 20:17:17 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 20:18:16 UTC: Started Lean module: -R lean/2x3/arc_minimum_convergence -o .work/lean/DampedPullback.olean lean/2x3/arc_minimum_convergence/DampedPullback.lean
+
+- 2026-11-16 20:18:22 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 20:19:05 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ArcModel.olean lean/2xn/global_arc_reflection/ArcModel.lean
+
+- 2026-11-16 20:19:15 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 20:20:41 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ArcModel.olean lean/2xn/global_arc_reflection/ArcModel.lean
+
+- 2026-11-16 20:20:53 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 20:21:41 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ArcRealLine.olean lean/2xn/global_arc_reflection/ArcRealLine.lean
+
+- 2026-11-16 20:21:46 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 20:22:57 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ArcRealLine.olean lean/2xn/global_arc_reflection/ArcRealLine.lean
+
+- 2026-11-16 20:23:03 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 20:24:25 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ArcRealLine.olean lean/2xn/global_arc_reflection/ArcRealLine.lean
+
+- 2026-11-16 20:24:32 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 20:25:22 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ArcDifferentiation.olean lean/2xn/global_arc_reflection/ArcDifferentiation.lean
+
+- 2026-11-16 20:25:30 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 20:26:31 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ArcDifferentiation.olean lean/2xn/global_arc_reflection/ArcDifferentiation.lean
+
+- 2026-11-16 20:26:39 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 20:29:04 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ArcDifferentiation.olean lean/2xn/global_arc_reflection/ArcDifferentiation.lean
+
+- 2026-11-16 20:29:12 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 20:30:10 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ArcHilbertArc.olean lean/2xn/global_arc_reflection/ArcHilbertArc.lean
+
+- 2026-11-16 20:30:15 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 20:30:45 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ArcMeanInverse.olean lean/2xn/global_arc_reflection/ArcMeanInverse.lean
+
+- 2026-11-16 20:30:51 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 20:33:13 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ArcMeanInverse.olean lean/2xn/global_arc_reflection/ArcMeanInverse.lean
+
+- 2026-11-16 20:33:17 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 20:34:20 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ArcMatch.olean lean/2xn/global_arc_reflection/ArcMatch.lean
+
+- 2026-11-16 20:34:24 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 20:35:37 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ArcMatch.olean lean/2xn/global_arc_reflection/ArcMatch.lean
+
+- 2026-11-16 20:35:41 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 20:36:45 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ArcEffectiveInput.olean lean/2xn/global_arc_reflection/ArcEffectiveInput.lean
+
+- 2026-11-16 20:36:48 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 20:37:55 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ArcCovarianceTools.olean lean/2xn/global_arc_reflection/ArcCovarianceTools.lean
+
+- 2026-11-16 20:37:58 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 20:39:22 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ArcCovarianceTools.olean lean/2xn/global_arc_reflection/ArcCovarianceTools.lean
+
+- 2026-11-16 20:39:25 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 20:40:41 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ArcSOSGap.olean lean/2xn/global_arc_reflection/ArcSOSGap.lean
+
+- 2026-11-16 20:40:45 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 20:42:19 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ArcSOSGap.olean lean/2xn/global_arc_reflection/ArcSOSGap.lean
+
+- 2026-11-16 20:42:23 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 20:44:47 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ArcRowResponse.olean lean/2xn/global_arc_reflection/ArcRowResponse.lean
+
+- 2026-11-16 20:44:51 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 20:44:51 UTC: Started Lean module: -R lean/2x3/arc_minimum_convergence -o .work/lean/FactorizedConvergence.olean lean/2x3/arc_minimum_convergence/FactorizedConvergence.lean
+
+- 2026-11-16 20:44:53 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 20:44:53 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ArcCoordinates.olean lean/2xn/global_arc_reflection/ArcCoordinates.lean
+
+- 2026-11-16 20:44:57 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 20:46:54 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ArcCoordinates.olean lean/2xn/global_arc_reflection/ArcCoordinates.lean
+
+- 2026-11-16 20:46:57 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 20:46:57 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ArcPhysicalCovariance.olean lean/2xn/global_arc_reflection/ArcPhysicalCovariance.lean
+
+- 2026-11-16 20:47:01 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 20:47:01 UTC: Started Lean module: -R lean/2x3/arc_minimum_convergence -o .work/lean/HilbertDiagonal.olean lean/2x3/arc_minimum_convergence/HilbertDiagonal.lean
+
+- 2026-11-16 20:47:05 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 20:49:35 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ArcDifferentiation.olean lean/2xn/global_arc_reflection/ArcDifferentiation.lean
+
+- 2026-11-16 20:49:40 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 20:49:40 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ArcReflection.olean lean/2xn/global_arc_reflection/ArcReflection.lean
+
+- 2026-11-16 20:49:43 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 20:51:19 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ArcReflection.olean lean/2xn/global_arc_reflection/ArcReflection.lean
+
+- 2026-11-16 20:51:23 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 20:51:23 UTC: Started Lean module: -R lean/2x3/arc_minimum_convergence -o .work/lean/HilbertDiagonal.olean lean/2x3/arc_minimum_convergence/HilbertDiagonal.lean
+
+- 2026-11-16 20:51:28 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 20:54:24 UTC: Started Lean module: -R lean/2x3/arc_minimum_convergence -o .work/lean/HilbertDiagonal.olean lean/2x3/arc_minimum_convergence/HilbertDiagonal.lean
+
+- 2026-11-16 20:54:28 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 20:54:28 UTC: Started Lean module: -R lean/2x3/arc_minimum_convergence -o .work/lean/ThreeMasses.olean lean/2x3/arc_minimum_convergence/ThreeMasses.lean
+
+- 2026-11-16 20:54:32 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 21:00:36 UTC: Started Lean module: -R lean/2x3/arc_minimum_convergence -o .work/lean/ThreeMasses.olean lean/2x3/arc_minimum_convergence/ThreeMasses.lean
+
+- 2026-11-16 21:00:39 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 21:00:39 UTC: Started Lean module: -R lean/2x3/arc_minimum_convergence -o .work/lean/ThreeSpeed.olean lean/2x3/arc_minimum_convergence/ThreeSpeed.lean
+
+- 2026-11-16 21:00:43 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 21:02:24 UTC: Started Lean module: -R lean/2x3/arc_minimum_convergence -o .work/lean/ThreeSpeed.olean lean/2x3/arc_minimum_convergence/ThreeSpeed.lean
+
+- 2026-11-16 21:02:28 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 21:03:32 UTC: Started Lean module: -R lean/2x3/arc_minimum_convergence -o .work/lean/ThreeSpeed.olean lean/2x3/arc_minimum_convergence/ThreeSpeed.lean
+
+- 2026-11-16 21:03:36 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 21:04:54 UTC: Started Lean module: -R lean/2x3/arc_minimum_convergence -o .work/lean/ThreeSpeed.olean lean/2x3/arc_minimum_convergence/ThreeSpeed.lean
+
+- 2026-11-16 21:04:58 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 21:04:58 UTC: Started Lean module: -R lean/2x3/arc_minimum_convergence -o .work/lean/ArcMinimumDiagonal.olean lean/2x3/arc_minimum_convergence/ArcMinimumDiagonal.lean
+
+- 2026-11-16 21:05:01 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 21:05:01 UTC: Started Lean module: -R lean/2x3/arc_minimum_convergence -o .work/lean/PhysicalScalarChart.olean lean/2x3/arc_minimum_convergence/PhysicalScalarChart.lean
+
+- 2026-11-16 21:05:08 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 21:06:27 UTC: Started Lean module: -R lean/2x3/arc_minimum_convergence -o .work/lean/PhysicalScalarChart.olean lean/2x3/arc_minimum_convergence/PhysicalScalarChart.lean
+
+- 2026-11-16 21:06:33 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 21:06:33 UTC: Started Lean module: -R lean/2x3/arc_minimum_convergence -o .work/lean/PhysicalScalarConvergence.olean lean/2x3/arc_minimum_convergence/PhysicalScalarConvergence.lean
+
+- 2026-11-16 21:06:36 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 21:08:22 UTC: Started Lean module: -R lean/2x3/arc_minimum_convergence -o .work/lean/PhysicalScalarConvergence.olean lean/2x3/arc_minimum_convergence/PhysicalScalarConvergence.lean
+
+- 2026-11-16 21:08:25 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 21:08:25 UTC: Started Lean module: -R lean/2x3/arc_minimum_convergence -o .work/lean/OriginalArcMinimum.olean lean/2x3/arc_minimum_convergence/OriginalArcMinimum.lean
+
+- 2026-11-16 21:08:28 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 21:08:28 UTC: Started Lean module: -R lean/2x3/arc_minimum_convergence -o .work/lean/ReciprocalArcMinimum.olean lean/2x3/arc_minimum_convergence/ReciprocalArcMinimum.lean
+
+- 2026-11-16 21:08:32 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 21:08:45 UTC: Started Lean module: -R lean/2x3/arc_minimum_convergence -o .work/lean/ReciprocalArcMinimum.olean lean/2x3/arc_minimum_convergence/ReciprocalArcMinimum.lean
+
+- 2026-11-16 21:08:50 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 21:16:08 UTC: Started Lean module: -R lean/2xn/balanced_logit_force_energy -o .work/lean/LogisticBasics.olean lean/2xn/balanced_logit_force_energy/LogisticBasics.lean
+
+- 2026-11-16 21:16:11 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 21:16:32 UTC: Started Lean module: -R lean/2xn/balanced_logit_force_energy -o .work/lean/LogisticBasics.olean lean/2xn/balanced_logit_force_energy/LogisticBasics.lean
+
+- 2026-11-16 21:16:35 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 21:17:24 UTC: Started Lean module: -R lean/2xn/balanced_logit_force_energy -o .work/lean/SoftplusPotential.olean lean/2xn/balanced_logit_force_energy/SoftplusPotential.lean
+
+- 2026-11-16 21:17:27 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 21:18:49 UTC: Started Lean module: -R lean/2xn/balanced_logit_force_energy -o .work/lean/FeasibleLogistic.olean lean/2xn/balanced_logit_force_energy/FeasibleLogistic.lean
+
+- 2026-11-16 21:18:53 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 21:19:31 UTC: Started Lean module: -R lean/2xn/balanced_logit_force_energy -o .work/lean/FeasibleLogistic.olean lean/2xn/balanced_logit_force_energy/FeasibleLogistic.lean
+
+- 2026-11-16 21:19:35 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 21:20:10 UTC: Started Lean module: -R lean/2xn/balanced_logit_force_energy -o .work/lean/LogComparison.olean lean/2xn/balanced_logit_force_energy/LogComparison.lean
+
+- 2026-11-16 21:20:14 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 21:21:21 UTC: Started Lean module: -R lean/2xn/balanced_logit_force_energy -o .work/lean/LogComparison.olean lean/2xn/balanced_logit_force_energy/LogComparison.lean
+
+- 2026-11-16 21:21:25 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 21:22:15 UTC: Started Lean module: -R lean/2xn/balanced_logit_force_energy -o .work/lean/LogComparison.olean lean/2xn/balanced_logit_force_energy/LogComparison.lean
+
+- 2026-11-16 21:22:18 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 21:23:29 UTC: Started Lean module: -R lean/2xn/balanced_logit_force_energy -o .work/lean/LogComparison.olean lean/2xn/balanced_logit_force_energy/LogComparison.lean
+
+- 2026-11-16 21:23:33 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 21:23:33 UTC: Started Lean module: -R lean/2xn/balanced_logit_force_energy -o .work/lean/BudgetCalculus.olean lean/2xn/balanced_logit_force_energy/BudgetCalculus.lean
+
+- 2026-11-16 21:23:37 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 21:24:09 UTC: Started Lean module: -R lean/2xn/balanced_logit_force_energy -o .work/lean/BudgetCalculus.olean lean/2xn/balanced_logit_force_energy/BudgetCalculus.lean
+
+- 2026-11-16 21:24:13 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 21:24:13 UTC: Started Lean module: -R lean/2xn/balanced_logit_force_energy -o .work/lean/ComparisonAlgebra.olean lean/2xn/balanced_logit_force_energy/ComparisonAlgebra.lean
+
+- 2026-11-16 21:24:17 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 21:25:04 UTC: Started Lean module: -R lean/2xn/balanced_logit_force_energy -o .work/lean/ComparisonAlgebra.olean lean/2xn/balanced_logit_force_energy/ComparisonAlgebra.lean
+
+- 2026-11-16 21:25:08 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 21:25:08 UTC: Started Lean module: -R lean/2xn/balanced_logit_force_energy -o .work/lean/ComparisonBinding.olean lean/2xn/balanced_logit_force_energy/ComparisonBinding.lean
+
+- 2026-11-16 21:25:11 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 21:26:36 UTC: Started Lean module: -R lean/2xn/balanced_logit_force_energy -o .work/lean/PhysicalForce.olean lean/2xn/balanced_logit_force_energy/PhysicalForce.lean
+
+- 2026-11-16 21:26:39 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 21:28:26 UTC: Started Lean module: -R lean/2xn/balanced_logit_force_energy -o .work/lean/LocalVariations.olean lean/2xn/balanced_logit_force_energy/LocalVariations.lean
+
+- 2026-11-16 21:28:29 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 21:29:17 UTC: Started Lean module: -R lean/2xn/balanced_logit_force_energy -o .work/lean/LocalVariations.olean lean/2xn/balanced_logit_force_energy/LocalVariations.lean
+
+- 2026-11-16 21:29:19 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 21:30:14 UTC: Started Lean module: -R lean/2xn/balanced_logit_force_energy -o .work/lean/ObjectiveCalculus.olean lean/2xn/balanced_logit_force_energy/ObjectiveCalculus.lean
+
+- 2026-11-16 21:30:18 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 21:31:05 UTC: Started Lean module: -R lean/2xn/balanced_logit_force_energy -o .work/lean/ObjectiveCalculus.olean lean/2xn/balanced_logit_force_energy/ObjectiveCalculus.lean
+
+- 2026-11-16 21:31:09 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 21:32:21 UTC: Started Lean module: -R lean/2xn/balanced_logit_force_energy -o .work/lean/FeasibleNeighborhoods.olean lean/2xn/balanced_logit_force_energy/FeasibleNeighborhoods.lean
+
+- 2026-11-16 21:32:23 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 21:32:23 UTC: Started Lean module: -R lean/2xn/balanced_logit_force_energy -o .work/lean/CompactDomain.olean lean/2xn/balanced_logit_force_energy/CompactDomain.lean
+
+- 2026-11-16 21:32:27 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 21:33:39 UTC: Started Lean module: -R lean/2xn/balanced_logit_force_energy -o .work/lean/ExteriorImprovement.olean lean/2xn/balanced_logit_force_energy/ExteriorImprovement.lean
+
+- 2026-11-16 21:33:42 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 21:34:54 UTC: Started Lean module: -R lean/2xn/balanced_logit_force_energy -o .work/lean/ExteriorImprovement.olean lean/2xn/balanced_logit_force_energy/ExteriorImprovement.lean
+
+- 2026-11-16 21:34:57 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 21:34:57 UTC: Started Lean module: -R lean/2xn/balanced_logit_force_energy -o .work/lean/CompactMinimum.olean lean/2xn/balanced_logit_force_energy/CompactMinimum.lean
+
+- 2026-11-16 21:35:00 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 21:35:33 UTC: Started Lean module: -R lean/2xn/balanced_logit_force_energy -o .work/lean/ScalarBudget.olean lean/2xn/balanced_logit_force_energy/ScalarBudget.lean
+
+- 2026-11-16 21:35:37 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 21:36:46 UTC: Started Lean module: -R lean/2xn/balanced_logit_force_energy -o .work/lean/PhysicalMixture.olean lean/2xn/balanced_logit_force_energy/PhysicalMixture.lean
+
+- 2026-11-16 21:36:49 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 21:38:21 UTC: Started Lean module: -R lean/2xn/balanced_logit_force_energy -o .work/lean/PhysicalEnvelope.olean lean/2xn/balanced_logit_force_energy/PhysicalEnvelope.lean
+
+- 2026-11-16 21:38:25 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 21:40:27 UTC: Started Lean module: -R lean/2xn/balanced_logit_force_energy -o .work/lean/CompactDescent.olean lean/2xn/balanced_logit_force_energy/CompactDescent.lean
+
+- 2026-11-16 21:40:30 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 21:40:30 UTC: Started Lean module: -R lean/2xn/balanced_logit_force_energy -o .work/lean/PhysicalEnergy.olean lean/2xn/balanced_logit_force_energy/PhysicalEnergy.lean
+
+- 2026-11-16 21:40:33 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 21:40:54 UTC: Started Lean module: -R lean/2xn/balanced_logit_force_energy -o .work/lean/PhysicalEnergy.olean lean/2xn/balanced_logit_force_energy/PhysicalEnergy.lean
+
+- 2026-11-16 21:40:57 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 21:42:09 UTC: Started Lean module: -R lean/2xn/balanced_logit_force_energy -o .work/lean/PhysicalConvergence.olean lean/2xn/balanced_logit_force_energy/PhysicalConvergence.lean
+
+- 2026-11-16 21:42:12 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 21:43:07 UTC: Started Lean module: -R lean/2xn/balanced_logit_force_energy -o .work/lean/PhysicalConvergence.olean lean/2xn/balanced_logit_force_energy/PhysicalConvergence.lean
+
+- 2026-11-16 21:43:09 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 21:43:09 UTC: Started Lean module: -R lean/2xn/balanced_logit_force_energy -o .work/lean/OriginalBalancedConvergence.olean lean/2xn/balanced_logit_force_energy/OriginalBalancedConvergence.lean
+
+- 2026-11-16 21:43:12 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 21:58:39 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/CorrelationAlgebra.olean lean/2xn/global_arc_reflection/CorrelationAlgebra.lean
+
+- 2026-11-16 21:58:42 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 22:00:02 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/CorrelationMoments.olean lean/2xn/global_arc_reflection/CorrelationMoments.lean
+
+- 2026-11-16 22:00:05 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 22:01:36 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/CorrelationMoments.olean lean/2xn/global_arc_reflection/CorrelationMoments.lean
+
+- 2026-11-16 22:01:39 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 22:03:02 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/EndpointProbability.olean lean/2xn/global_arc_reflection/EndpointProbability.lean
+
+- 2026-11-16 22:03:06 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 22:04:23 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/EndpointProbability.olean lean/2xn/global_arc_reflection/EndpointProbability.lean
+
+- 2026-11-16 22:04:27 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 22:04:27 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ActualCorrelation.olean lean/2xn/global_arc_reflection/ActualCorrelation.lean
+
+- 2026-11-16 22:04:30 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 22:05:20 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ActualCorrelation.olean lean/2xn/global_arc_reflection/ActualCorrelation.lean
+
+- 2026-11-16 22:05:24 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 22:06:20 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/EndpointCovarianceCalculus.olean lean/2xn/global_arc_reflection/EndpointCovarianceCalculus.lean
+
+- 2026-11-16 22:06:24 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 22:07:14 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/EndpointCovarianceCalculus.olean lean/2xn/global_arc_reflection/EndpointCovarianceCalculus.lean
+
+- 2026-11-16 22:07:18 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 22:07:18 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/CorrelationMonotonicity.olean lean/2xn/global_arc_reflection/CorrelationMonotonicity.lean
+
+- 2026-11-16 22:07:21 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 22:10:13 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/CorrelationReflection.olean lean/2xn/global_arc_reflection/CorrelationReflection.lean
+
+- 2026-11-16 22:10:17 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 22:11:11 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/CorrelationDiagonal.olean lean/2xn/global_arc_reflection/CorrelationDiagonal.lean
+
+- 2026-11-16 22:11:16 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 22:11:49 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/CorrelationDiagonal.olean lean/2xn/global_arc_reflection/CorrelationDiagonal.lean
+
+- 2026-11-16 22:11:54 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 22:12:29 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/MonotoneRangeInverse.olean lean/2xn/global_arc_reflection/MonotoneRangeInverse.lean
+
+- 2026-11-16 22:12:32 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 22:12:51 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/MonotoneRangeInverse.olean lean/2xn/global_arc_reflection/MonotoneRangeInverse.lean
+
+- 2026-11-16 22:12:54 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 22:14:08 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/PhysicalImplicitGeometry.olean lean/2xn/global_arc_reflection/PhysicalImplicitGeometry.lean
+
+- 2026-11-16 22:14:12 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 22:14:52 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/PhysicalImplicitGeometry.olean lean/2xn/global_arc_reflection/PhysicalImplicitGeometry.lean
+
+- 2026-11-16 22:14:56 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 22:15:43 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/PhysicalImplicitGeometry.olean lean/2xn/global_arc_reflection/PhysicalImplicitGeometry.lean
+
+- 2026-11-16 22:15:46 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 22:15:46 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ImplicitSpeedWork.olean lean/2xn/global_arc_reflection/ImplicitSpeedWork.lean
+
+- 2026-11-16 22:15:50 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 22:16:13 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ImplicitSpeedWork.olean lean/2xn/global_arc_reflection/ImplicitSpeedWork.lean
+
+- 2026-11-16 22:16:17 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 22:17:10 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ImplicitSpeedWork.olean lean/2xn/global_arc_reflection/ImplicitSpeedWork.lean
+
+- 2026-11-16 22:17:14 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 22:17:14 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ImplicitWorkOrder.olean lean/2xn/global_arc_reflection/ImplicitWorkOrder.lean
+
+- 2026-11-16 22:17:20 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 22:18:15 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/PhysicalCorrelationWork.olean lean/2xn/global_arc_reflection/PhysicalCorrelationWork.lean
+
+- 2026-11-16 22:18:19 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 22:19:06 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/PhysicalCorrelationWork.olean lean/2xn/global_arc_reflection/PhysicalCorrelationWork.lean
+
+- 2026-11-16 22:19:09 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 22:19:09 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/OriginalCorrelationWork.olean lean/2xn/global_arc_reflection/OriginalCorrelationWork.lean
+
+- 2026-11-16 22:19:12 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 22:20:03 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/GeneralCorrelationWork.olean lean/2xn/global_arc_reflection/GeneralCorrelationWork.lean
+
+- 2026-11-16 22:20:06 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 22:20:27 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/GeneralCorrelationWork.olean lean/2xn/global_arc_reflection/GeneralCorrelationWork.lean
+
+- 2026-11-16 22:20:30 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 22:35:16 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ChordTP2Algebra.olean lean/2xn/global_arc_reflection/ChordTP2Algebra.lean
+
+- 2026-11-16 22:35:25 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 22:36:48 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ChordTP2Algebra.olean lean/2xn/global_arc_reflection/ChordTP2Algebra.lean
+
+- 2026-11-16 22:36:53 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 22:38:07 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ChordTP2Algebra.olean lean/2xn/global_arc_reflection/ChordTP2Algebra.lean
+
+- 2026-11-16 22:38:11 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 22:38:50 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ChordTP2Algebra.olean lean/2xn/global_arc_reflection/ChordTP2Algebra.lean
+
+- 2026-11-16 22:38:54 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 22:40:01 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ChordTP2Algebra.olean lean/2xn/global_arc_reflection/ChordTP2Algebra.lean
+
+- 2026-11-16 22:40:05 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 22:40:05 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ChordTP2Moments.olean lean/2xn/global_arc_reflection/ChordTP2Moments.lean
+
+- 2026-11-16 22:40:09 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 22:40:45 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ChordTP2Moments.olean lean/2xn/global_arc_reflection/ChordTP2Moments.lean
+
+- 2026-11-16 22:40:49 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 22:40:49 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ChordCurve.olean lean/2xn/global_arc_reflection/ChordCurve.lean
+
+- 2026-11-16 22:40:52 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 22:42:00 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ChordCurve.olean lean/2xn/global_arc_reflection/ChordCurve.lean
+
+- 2026-11-16 22:42:04 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 22:42:04 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ChordFiniteCalculus.olean lean/2xn/global_arc_reflection/ChordFiniteCalculus.lean
+
+- 2026-11-16 22:44:09 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ChordFiniteCalculus.olean lean/2xn/global_arc_reflection/ChordFiniteCalculus.lean
+
+- 2026-11-16 22:45:31 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 22:45:55 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ChordFiniteCalculus.olean lean/2xn/global_arc_reflection/ChordFiniteCalculus.lean
+
+- 2026-11-16 22:47:20 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 22:47:21 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ChordFiniteCalculus.olean lean/2xn/global_arc_reflection/ChordFiniteCalculus.lean
+
+- 2026-11-16 22:47:25 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 22:47:36 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ChordFiniteCalculus.olean lean/2xn/global_arc_reflection/ChordFiniteCalculus.lean
+
+- 2026-11-16 22:47:40 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 22:47:40 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ChordKernelWork.olean lean/2xn/global_arc_reflection/ChordKernelWork.lean
+
+- 2026-11-16 22:47:44 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 22:47:44 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ChordPotential.olean lean/2xn/global_arc_reflection/ChordPotential.lean
+
+- 2026-11-16 22:50:05 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ChordPotential.olean lean/2xn/global_arc_reflection/ChordPotential.lean
+
+- 2026-11-16 22:50:09 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 22:50:09 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ChordTurnPayments.olean lean/2xn/global_arc_reflection/ChordTurnPayments.lean
+
+- 2026-11-16 22:50:13 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 22:50:34 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ChordTurnPayments.olean lean/2xn/global_arc_reflection/ChordTurnPayments.lean
+
+- 2026-11-16 22:50:38 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 22:50:38 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ChordSpeedDescent.olean lean/2xn/global_arc_reflection/ChordSpeedDescent.lean
+
+- 2026-11-16 22:50:43 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 22:51:37 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ChordSpeedDescent.olean lean/2xn/global_arc_reflection/ChordSpeedDescent.lean
+
+- 2026-11-16 22:51:42 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 22:51:42 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ChordGlobalDescent.olean lean/2xn/global_arc_reflection/ChordGlobalDescent.lean
+
+- 2026-11-16 22:51:45 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 22:51:45 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ChordContinuity.olean lean/2xn/global_arc_reflection/ChordContinuity.lean
+
+- 2026-11-16 22:51:48 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 22:52:48 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ChordContinuity.olean lean/2xn/global_arc_reflection/ChordContinuity.lean
+
+- 2026-11-16 22:52:52 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 22:53:54 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ChordPhysicalAbsorber.olean lean/2xn/global_arc_reflection/ChordPhysicalAbsorber.lean
+
+- 2026-11-16 22:53:58 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 22:54:49 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ChordPhysicalAbsorber.olean lean/2xn/global_arc_reflection/ChordPhysicalAbsorber.lean
+
+- 2026-11-16 22:54:52 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 22:55:45 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ChordPhysicalAbsorber.olean lean/2xn/global_arc_reflection/ChordPhysicalAbsorber.lean
+
+- 2026-11-16 22:55:50 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 22:55:50 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ChordScalarConvergence.olean lean/2xn/global_arc_reflection/ChordScalarConvergence.lean
+
+- 2026-11-16 22:55:53 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 22:56:18 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/ChordScalarConvergence.olean lean/2xn/global_arc_reflection/ChordScalarConvergence.lean
+
+- 2026-11-16 22:56:23 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 22:56:23 UTC: Started Lean module: -R lean/2xn/global_arc_reflection -o .work/lean/OriginalTwoRowConvergence.olean lean/2xn/global_arc_reflection/OriginalTwoRowConvergence.lean
+
+- 2026-11-16 22:56:27 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 23:12:33 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/RankTwoFactorization.olean lean/general/rank_two_arc_reflection/RankTwoFactorization.lean
+
+- 2026-11-16 23:12:34 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 23:12:41 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/RankTwoFactorization.olean lean/general/rank_two_arc_reflection/RankTwoFactorization.lean
+
+- 2026-11-16 23:12:44 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 23:13:59 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/RankTwoFactorization.olean lean/general/rank_two_arc_reflection/RankTwoFactorization.lean
+
+- 2026-11-16 23:14:03 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 23:14:59 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/MixedArcResponse.olean lean/general/rank_two_arc_reflection/MixedArcResponse.lean
+
+- 2026-11-16 23:15:04 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 23:16:39 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/MixedArcResponse.olean lean/general/rank_two_arc_reflection/MixedArcResponse.lean
+
+- 2026-11-16 23:16:43 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 23:16:56 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/MixedRows.olean lean/general/rank_two_arc_reflection/MixedRows.lean
+
+- 2026-11-16 23:16:59 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 23:18:33 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/MixedRows.olean lean/general/rank_two_arc_reflection/MixedRows.lean
+
+- 2026-11-16 23:18:37 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 23:19:22 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/MixedRows.olean lean/general/rank_two_arc_reflection/MixedRows.lean
+
+- 2026-11-16 23:19:26 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 23:19:59 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/MixedRows.olean lean/general/rank_two_arc_reflection/MixedRows.lean
+
+- 2026-11-16 23:20:03 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 23:20:44 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/MixedRowResponse.olean lean/general/rank_two_arc_reflection/MixedRowResponse.lean
+
+- 2026-11-16 23:20:49 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 23:21:48 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/MixedRowResponse.olean lean/general/rank_two_arc_reflection/MixedRowResponse.lean
+
+- 2026-11-16 23:21:54 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 23:22:51 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/MixedArcResponse.olean lean/general/rank_two_arc_reflection/MixedArcResponse.lean
+
+- 2026-11-16 23:22:56 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 23:22:56 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/MixedRows.olean lean/general/rank_two_arc_reflection/MixedRows.lean
+
+- 2026-11-16 23:23:00 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 23:23:00 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/MixedRowResponse.olean lean/general/rank_two_arc_reflection/MixedRowResponse.lean
+
+- 2026-11-16 23:23:06 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 23:23:06 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/MixedProfile.olean lean/general/rank_two_arc_reflection/MixedProfile.lean
+
+- 2026-11-16 23:23:08 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 23:23:43 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/MixedProfile.olean lean/general/rank_two_arc_reflection/MixedProfile.lean
+
+- 2026-11-16 23:23:47 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 23:24:27 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/MixedProfile.olean lean/general/rank_two_arc_reflection/MixedProfile.lean
+
+- 2026-11-16 23:24:31 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 23:24:31 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/MixedArcSpeed.olean lean/general/rank_two_arc_reflection/MixedArcSpeed.lean
+
+- 2026-11-16 23:24:34 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 23:24:34 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/MixedChordKernelWork.olean lean/general/rank_two_arc_reflection/MixedChordKernelWork.lean
+
+- 2026-11-16 23:24:37 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 23:24:38 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/MixedChordPotential.olean lean/general/rank_two_arc_reflection/MixedChordPotential.lean
+
+- 2026-11-16 23:24:41 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 23:24:41 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/MixedChordTurnPayments.olean lean/general/rank_two_arc_reflection/MixedChordTurnPayments.lean
+
+- 2026-11-16 23:24:44 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 23:24:44 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/MixedChordSpeedDescent.olean lean/general/rank_two_arc_reflection/MixedChordSpeedDescent.lean
+
+- 2026-11-16 23:24:49 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 23:24:49 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/MixedChordGlobalDescent.olean lean/general/rank_two_arc_reflection/MixedChordGlobalDescent.lean
+
+- 2026-11-16 23:24:52 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 23:24:52 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/MixedChordCompact.olean lean/general/rank_two_arc_reflection/MixedChordCompact.lean
+
+- 2026-11-16 23:24:55 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 23:24:55 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/MixedPhysicalMap.olean lean/general/rank_two_arc_reflection/MixedPhysicalMap.lean
+
+- 2026-11-16 23:24:59 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 23:25:43 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/MixedPhysicalMap.olean lean/general/rank_two_arc_reflection/MixedPhysicalMap.lean
+
+- 2026-11-16 23:25:48 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 23:26:26 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/MixedPhysicalMap.olean lean/general/rank_two_arc_reflection/MixedPhysicalMap.lean
+
+- 2026-11-16 23:26:33 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 23:27:02 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/MixedPhysicalMap.olean lean/general/rank_two_arc_reflection/MixedPhysicalMap.lean
+
+- 2026-11-16 23:27:07 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 23:27:07 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/MixedScalarConvergence.olean lean/general/rank_two_arc_reflection/MixedScalarConvergence.lean
+
+- 2026-11-16 23:27:10 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 23:28:12 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/MixedScalarConvergence.olean lean/general/rank_two_arc_reflection/MixedScalarConvergence.lean
+
+- 2026-11-16 23:28:15 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 23:29:08 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/MixedScalarConvergence.olean lean/general/rank_two_arc_reflection/MixedScalarConvergence.lean
+
+- 2026-11-16 23:29:11 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 23:29:11 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/MixedOriginalConvergence.olean lean/general/rank_two_arc_reflection/MixedOriginalConvergence.lean
+
+- 2026-11-16 23:29:14 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 23:29:28 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/MixedOriginalConvergence.olean lean/general/rank_two_arc_reflection/MixedOriginalConvergence.lean
+
+- 2026-11-16 23:29:32 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 23:29:58 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/MixedOriginalConvergence.olean lean/general/rank_two_arc_reflection/MixedOriginalConvergence.lean
+
+- 2026-11-16 23:30:02 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 23:30:46 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/MixedOriginalConvergence.olean lean/general/rank_two_arc_reflection/MixedOriginalConvergence.lean
+
+- 2026-11-16 23:30:50 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 23:30:50 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/RankTwoConvergence.olean lean/general/rank_two_arc_reflection/RankTwoConvergence.lean
+
+- 2026-11-16 23:30:53 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 23:31:38 UTC: Started Lean module: -R lean/general/rank_two_arc_reflection -o .work/lean/RankTwoConvergence.olean lean/general/rank_two_arc_reflection/RankTwoConvergence.lean
+
+- 2026-11-16 23:31:40 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 23:51:37 UTC: Started Lean module: -R lean/general/biased_tropical_limit -o .work/lean/AffineReturnPrefix.olean lean/general/biased_tropical_limit/AffineReturnPrefix.lean
+
+- 2026-11-16 23:51:40 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 23:52:53 UTC: Started Lean module: -R lean/general/biased_tropical_limit -o .work/lean/AffineReturnPrefix.olean lean/general/biased_tropical_limit/AffineReturnPrefix.lean
+
+- 2026-11-16 23:52:57 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 23:52:57 UTC: Started Lean module: -R lean/general/biased_tropical_limit -o .work/lean/AffineReturnDerivative.olean lean/general/biased_tropical_limit/AffineReturnDerivative.lean
+
+- 2026-11-16 23:53:01 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 23:54:16 UTC: Started Lean module: -R lean/general/biased_tropical_limit -o .work/lean/ReturnBallContinuation.olean lean/general/biased_tropical_limit/ReturnBallContinuation.lean
+
+- 2026-11-16 23:54:19 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 23:55:14 UTC: Started Lean module: -R lean/general/biased_tropical_limit -o .work/lean/ReturnBallContinuation.olean lean/general/biased_tropical_limit/ReturnBallContinuation.lean
+
+- 2026-11-16 23:55:17 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 23:55:42 UTC: Started Lean module: -R lean/general/biased_tropical_limit -o .work/lean/ReturnBallContinuation.olean lean/general/biased_tropical_limit/ReturnBallContinuation.lean
+
+- 2026-11-16 23:55:44 UTC: Lean module stopped, exit 0.
+
+- 2026-11-16 23:55:44 UTC: Started Lean module: -R lean/general/biased_tropical_limit -o .work/lean/EffectiveReturnBudgets.olean lean/general/biased_tropical_limit/EffectiveReturnBudgets.lean
+
+- 2026-11-16 23:55:48 UTC: Lean module stopped, exit 1.
+
+- 2026-11-16 23:56:26 UTC: Started Lean module: -R lean/general/biased_tropical_limit -o .work/lean/EffectiveReturnBudgets.olean lean/general/biased_tropical_limit/EffectiveReturnBudgets.lean
+
+- 2026-11-16 23:56:30 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 00:17:38 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate -o .work/lean/FixedPowerConvergence.olean lean/general/finite_iterate_convergence_certificate/FixedPowerConvergence.lean
+
+- 2026-11-17 00:17:40 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 00:18:10 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate -o .work/lean/FixedPowerConvergence.olean lean/general/finite_iterate_convergence_certificate/FixedPowerConvergence.lean
+
+- 2026-11-17 00:18:13 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 00:19:53 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/RankTwoAllPairs.olean lean/general/rank_two_neighborhood_convergence/RankTwoAllPairs.lean
+
+- 2026-11-17 00:19:56 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 00:20:56 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/RankTwoAllPairs.olean lean/general/rank_two_neighborhood_convergence/RankTwoAllPairs.lean
+
+- 2026-11-17 00:20:59 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 00:22:42 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/RankTwoAllPairs.olean lean/general/rank_two_neighborhood_convergence/RankTwoAllPairs.lean
+
+- 2026-11-17 00:22:46 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 00:23:40 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/RankTwoAllPairs.olean lean/general/rank_two_neighborhood_convergence/RankTwoAllPairs.lean
+
+- 2026-11-17 00:23:44 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 00:24:28 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/RankTwoAllPairs.olean lean/general/rank_two_neighborhood_convergence/RankTwoAllPairs.lean
+
+- 2026-11-17 00:24:31 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 00:25:11 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/PositiveFixedDirection.olean lean/general/rank_two_neighborhood_convergence/PositiveFixedDirection.lean
+
+- 2026-11-17 00:25:14 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 00:26:05 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/PositiveFixedDirection.olean lean/general/rank_two_neighborhood_convergence/PositiveFixedDirection.lean
+
+- 2026-11-17 00:26:08 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 00:26:45 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/AnchoredLogDynamics.olean lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean
+
+- 2026-11-17 00:26:48 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 00:27:36 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/AnchoredLogDynamics.olean lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean
+
+- 2026-11-17 00:27:39 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 00:28:02 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/RankTwoGlobalAttraction.olean lean/general/rank_two_neighborhood_convergence/RankTwoGlobalAttraction.lean
+
+- 2026-11-17 00:28:05 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 00:30:30 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/UniformAbsorber.olean lean/general/rank_two_neighborhood_convergence/UniformAbsorber.lean
+
+- 2026-11-17 00:30:33 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 00:32:54 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/PhysicalSmoothFamily.olean lean/general/rank_two_neighborhood_convergence/PhysicalSmoothFamily.lean
+
+- 2026-11-17 00:32:57 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 00:34:37 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/PhysicalSmoothFamily.olean lean/general/rank_two_neighborhood_convergence/PhysicalSmoothFamily.lean
+
+- 2026-11-17 00:34:41 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 00:36:20 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/PhysicalPairSmooth.olean lean/general/rank_two_neighborhood_convergence/PhysicalPairSmooth.lean
+
+- 2026-11-17 00:36:24 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 00:37:09 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/PhysicalPairSmooth.olean lean/general/rank_two_neighborhood_convergence/PhysicalPairSmooth.lean
+
+- 2026-11-17 00:37:13 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 00:38:22 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/PhysicalLogDerivative.olean lean/general/rank_two_neighborhood_convergence/PhysicalLogDerivative.lean
+
+- 2026-11-17 00:38:25 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 00:39:56 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/PhysicalLogDerivative.olean lean/general/rank_two_neighborhood_convergence/PhysicalLogDerivative.lean
+
+- 2026-11-17 00:39:59 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 00:41:50 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/PhysicalLogDerivative.olean lean/general/rank_two_neighborhood_convergence/PhysicalLogDerivative.lean
+
+- 2026-11-17 00:41:53 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 00:43:45 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/PhysicalLogDerivative.olean lean/general/rank_two_neighborhood_convergence/PhysicalLogDerivative.lean
+
+- 2026-11-17 00:43:48 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 00:44:44 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/PhysicalLogDerivative.olean lean/general/rank_two_neighborhood_convergence/PhysicalLogDerivative.lean
+
+- 2026-11-17 00:44:47 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 00:45:44 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/BalancedDerivative.olean lean/general/rank_two_neighborhood_convergence/BalancedDerivative.lean
+
+- 2026-11-17 00:45:47 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 00:46:31 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/ModalEnergy.olean lean/general/rank_two_neighborhood_convergence/ModalEnergy.lean
+
+- 2026-11-17 00:46:34 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 00:48:21 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/ModalEnergy.olean lean/general/rank_two_neighborhood_convergence/ModalEnergy.lean
+
+- 2026-11-17 00:48:25 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 00:49:43 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/ModalEnergy.olean lean/general/rank_two_neighborhood_convergence/ModalEnergy.lean
+
+- 2026-11-17 00:49:47 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 00:50:48 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/ModalCoordinates.olean lean/general/rank_two_neighborhood_convergence/ModalCoordinates.lean
+
+- 2026-11-17 00:50:53 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 00:52:38 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/ModalCoordinates.olean lean/general/rank_two_neighborhood_convergence/ModalCoordinates.lean
+
+- 2026-11-17 00:52:41 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 00:53:56 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/PositiveStochasticSpectrum.olean lean/general/rank_two_neighborhood_convergence/PositiveStochasticSpectrum.lean
+
+- 2026-11-17 00:53:59 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 00:55:02 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/BalancedSymmetric.olean lean/general/rank_two_neighborhood_convergence/BalancedSymmetric.lean
+
+- 2026-11-17 00:55:05 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 00:55:44 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/BalancedSymmetric.olean lean/general/rank_two_neighborhood_convergence/BalancedSymmetric.lean
+
+- 2026-11-17 00:55:47 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 00:56:50 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/BalancedSymmetric.olean lean/general/rank_two_neighborhood_convergence/BalancedSymmetric.lean
+
+- 2026-11-17 00:56:53 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 00:58:27 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/BalancedMeanZero.olean lean/general/rank_two_neighborhood_convergence/BalancedMeanZero.lean
+
+- 2026-11-17 00:58:31 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 00:59:02 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/BalancedMeanZero.olean lean/general/rank_two_neighborhood_convergence/BalancedMeanZero.lean
+
+- 2026-11-17 00:59:06 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 01:00:26 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/BalancedSpectralCoordinates.olean lean/general/rank_two_neighborhood_convergence/BalancedSpectralCoordinates.lean
+
+- 2026-11-17 01:00:31 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 01:01:22 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/WeightedAnchorCoordinates.olean lean/general/rank_two_neighborhood_convergence/WeightedAnchorCoordinates.lean
+
+- 2026-11-17 01:01:26 UTC: Lean module stopped, exit 1.

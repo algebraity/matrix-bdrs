@@ -1,0 +1,32 @@
+{
+  "status": "PASS exact correlation/work algebra and SAME-map controls",
+  "started_utc": "2026-11-16T21:51:30.410562+00:00",
+  "stopped_utc": "2026-11-16T21:51:30.697422+00:00",
+  "arithmetic": "Exact symbolic rational identities and unbounded Fraction; no approximate transcendental evaluation",
+  "universal_identities": [
+    "positive response determinant",
+    "positive denominator excess",
+    "literal logarithmic response derivative",
+    "exact cross-Gram Mobius divided difference"
+  ],
+  "models": 3,
+  "counts": {
+    "ordered_same_model_controls": 36,
+    "correlation_derivative_controls": 72,
+    "triple_determinants": 264,
+    "literal_positive_scalar_bindings": 72,
+    "two_class_equality_guards": 12
+  },
+  "sympy_version": "1.14.0",
+  "solver_calls": 0,
+  "quadrature_calls": 0,
+  "numerical_root_solves": 0,
+  "trajectory_or_energy_sign_tests": 0,
+  "source_hashes": {
+    "proofs/2xn/global_arc_reflection/CORRELATION_AND_EXCURSION_WORK.md": "09753026c5192455a93ec5b70e72d50383fa7d1ed59ba4c79f4594e365a068e9",
+    "code/2xn/global_arc_reflection/check_correlation_work.py": "7f713edff3e92a64849323d2d25764a5292cfb7ac5ba8f3df74610088ec62340",
+    "proofs/2xn/global_arc_reflection/PROOF.md": "5cf7f8cfb15a99cd0dea169a8b159098fc4f15ad2598b1994d016f86fa0181ad",
+    "proofs/2xn/global_arc_reflection/IMPLICIT_ENERGY_TARGET.md": "d16b020c90c0663553a62e6debf97e569c5b28afbb24bc6bccbee01c527a6e12"
+  },
+  "scope": "Finite algebra/binding controls for the preceding full analytic correlation monotonicity, coupled ordered lag bound and outward/crossing implicit-energy laws. No finite-sample universal inference, inward work budget or global unequal-row convergence."
+}

@@ -1,0 +1,30 @@
+{
+  "status": "PASS full checker-source review and independent exact replay; all nontime fields match author receipt",
+  "recorded_utc": "2026-11-16T20:26:23.108742+00:00",
+  "executing_agent": "/root/agent4_literature",
+  "checker_author": "agent2",
+  "note": "The replay JSON retains the source author field agent2; execution of this separately named receipt was performed by Agent4.",
+  "started_utc": "2026-11-16T20:26:09.170751+00:00",
+  "stopped_utc": "2026-11-16T20:26:09.303402+00:00",
+  "counts": {
+    "models": 32,
+    "endpoint_models": 11,
+    "two_class_guards": 3,
+    "genuine_off_anchor_models": 18,
+    "global_input_controls": 282,
+    "variance_bounds": 564,
+    "speed_transport_bounds": 282,
+    "squared_arc_derivative_bounds": 282,
+    "output_localization_controls": 156,
+    "speed_increase_controls": 42,
+    "zero_root_solves": 0
+  },
+  "source_hashes": {
+    "code/2xn/arc_speed_transport_convergence/check.py": "274b5718c2c65f703ff721d3ac8eef492b6a573fe6c0a1f028413f3429d8860e",
+    "proofs/2xn/arc_speed_transport_convergence/PROOF.md": "6eb669384cc9d3a3757a6f53688a8196853e990df21489d015d85b6ee19d71e6"
+  },
+  "replay_sha256": "28bdf7fd6c9ec384e8a0f9c331b124368734f95778e8cca45b9349e5771e63ff",
+  "manifest_sha256": "f545eb568f4fb85d16c8cd985b156de596e14347dce11eeca622dd5638f9729f",
+  "solver_calls": 0,
+  "compiler_calls": 0
+}

@@ -1,0 +1,406 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-16T21:46:16.212191+00:00",
+  "stopped_utc": "2026-11-16T21:48:53.679993+00:00",
+  "manifest_sha256": "51c4b3285c6c72f214e0b568209d4d1356db9a903d5cba9417a637292dff8f4a",
+  "files_checked": 54,
+  "all_main_and_copied_hashes_match": true,
+  "fresh_project_cache": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean",
+  "external_mathlib_cache_reused": true,
+  "entrypoint": "code/2xn/balanced_logit_force_energy/check_lean.sh",
+  "canonical_whole_driver_run": true,
+  "custom_import_closure_checked": 43,
+  "ordered_modules": [
+    "lean/2xn/balanced_logit_force_energy/LogisticBasics.lean",
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean",
+    "lean/2xn/row_ratio_reduction/RowRatio.lean",
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+    "lean/2x2/implicit_energy/ScalarBridge.lean",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+    "lean/2xn/no_period_four/TwoRowProperties.lean",
+    "lean/2xn/bernoulli_momentum/BernoulliMoments.lean",
+    "lean/2xn/bernoulli_momentum/BernoulliMixture.lean",
+    "lean/2xn/bernoulli_momentum/BernoulliDegenerate.lean",
+    "lean/2xn/bernoulli_momentum/BernoulliLogMomentum.lean",
+    "lean/2xn/bernoulli_momentum/BernoulliResponse.lean",
+    "lean/2xn/bernoulli_entropy_control/ElasticityMoments.lean",
+    "lean/2xn/bernoulli_entropy_control/ActualElasticity.lean",
+    "lean/2xn/balanced_logit_force_energy/PhysicalForce.lean",
+    "lean/2xn/balanced_logit_force_energy/SoftplusPotential.lean",
+    "lean/2xn/balanced_logit_force_energy/PhysicalEnvelope.lean",
+    "lean/2xn/balanced_logit_force_energy/LogComparison.lean",
+    "lean/2xn/balanced_logit_force_energy/ComparisonAlgebra.lean",
+    "lean/2xn/balanced_logit_force_energy/FeasibleLogistic.lean",
+    "lean/2xn/balanced_logit_force_energy/BudgetCalculus.lean",
+    "lean/2xn/balanced_logit_force_energy/ComparisonBinding.lean",
+    "lean/2xn/balanced_logit_force_energy/LocalVariations.lean",
+    "lean/2xn/balanced_logit_force_energy/ObjectiveCalculus.lean",
+    "lean/2xn/balanced_logit_force_energy/CompactDomain.lean",
+    "lean/2xn/balanced_logit_force_energy/FeasibleNeighborhoods.lean",
+    "lean/2xn/balanced_logit_force_energy/ExteriorImprovement.lean",
+    "lean/2xn/balanced_logit_force_energy/CompactMinimum.lean",
+    "lean/2xn/balanced_logit_force_energy/ScalarBudget.lean",
+    "lean/2xn/balanced_logit_force_energy/PhysicalMixture.lean",
+    "lean/2xn/no_period_four/TwoRowDiagonal.lean",
+    "lean/2xn/balanced_logit_force_energy/PhysicalEnergy.lean",
+    "lean/2xn/balanced_logit_force_energy/CompactDescent.lean",
+    "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean",
+    "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean",
+    "lean/2xn/balanced_logit_force_energy/PhysicalConvergence.lean",
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean",
+    "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean",
+    "lean/2xn/scalar_convergence_transfer/TwoRowConvergenceTransfer.lean",
+    "lean/2xn/balanced_logit_force_energy/OriginalBalancedConvergence.lean"
+  ],
+  "ordered_module_exit_codes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "module_objects": [
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/LogisticBasics.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/LogisticBasics.olean",
+      "bytes": 431032
+    },
+    {
+      "source": "lean/general/dynamics/Cycle.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/Cycle.olean",
+      "bytes": 257632
+    },
+    {
+      "source": "lean/general/dynamics/Dynamics.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/Dynamics.olean",
+      "bytes": 249920
+    },
+    {
+      "source": "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/ProjectiveReduction.olean",
+      "bytes": 859224
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/RowRatio.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/RowRatio.olean",
+      "bytes": 461688
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/ColumnEquations.olean",
+      "bytes": 474712
+    },
+    {
+      "source": "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/ImplicitEnergy.olean",
+      "bytes": 879488
+    },
+    {
+      "source": "lean/2x2/implicit_energy/ScalarBridge.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/ScalarBridge.olean",
+      "bytes": 375496
+    },
+    {
+      "source": "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/TwoColumn.olean",
+      "bytes": 886768
+    },
+    {
+      "source": "lean/2xn/no_period_four/TwoRowProperties.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/TwoRowProperties.olean",
+      "bytes": 336224
+    },
+    {
+      "source": "lean/2xn/bernoulli_momentum/BernoulliMoments.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/BernoulliMoments.olean",
+      "bytes": 381552
+    },
+    {
+      "source": "lean/2xn/bernoulli_momentum/BernoulliMixture.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/BernoulliMixture.olean",
+      "bytes": 590304
+    },
+    {
+      "source": "lean/2xn/bernoulli_momentum/BernoulliDegenerate.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/BernoulliDegenerate.olean",
+      "bytes": 255624
+    },
+    {
+      "source": "lean/2xn/bernoulli_momentum/BernoulliLogMomentum.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/BernoulliLogMomentum.olean",
+      "bytes": 405696
+    },
+    {
+      "source": "lean/2xn/bernoulli_momentum/BernoulliResponse.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/BernoulliResponse.olean",
+      "bytes": 499600
+    },
+    {
+      "source": "lean/2xn/bernoulli_entropy_control/ElasticityMoments.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/ElasticityMoments.olean",
+      "bytes": 576224
+    },
+    {
+      "source": "lean/2xn/bernoulli_entropy_control/ActualElasticity.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/ActualElasticity.olean",
+      "bytes": 545760
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/PhysicalForce.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/PhysicalForce.olean",
+      "bytes": 283960
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/SoftplusPotential.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/SoftplusPotential.olean",
+      "bytes": 183864
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/PhysicalEnvelope.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/PhysicalEnvelope.olean",
+      "bytes": 392536
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/LogComparison.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/LogComparison.olean",
+      "bytes": 766928
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/ComparisonAlgebra.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/ComparisonAlgebra.olean",
+      "bytes": 644144
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/FeasibleLogistic.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/FeasibleLogistic.olean",
+      "bytes": 542616
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/BudgetCalculus.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/BudgetCalculus.olean",
+      "bytes": 488912
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/ComparisonBinding.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/ComparisonBinding.olean",
+      "bytes": 457336
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/LocalVariations.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/LocalVariations.olean",
+      "bytes": 97464
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/ObjectiveCalculus.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/ObjectiveCalculus.olean",
+      "bytes": 609232
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/CompactDomain.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/CompactDomain.olean",
+      "bytes": 400016
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/FeasibleNeighborhoods.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/FeasibleNeighborhoods.olean",
+      "bytes": 25472
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/ExteriorImprovement.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/ExteriorImprovement.olean",
+      "bytes": 159608
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/CompactMinimum.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/CompactMinimum.olean",
+      "bytes": 230848
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/ScalarBudget.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/ScalarBudget.olean",
+      "bytes": 339464
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/PhysicalMixture.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/PhysicalMixture.olean",
+      "bytes": 180400
+    },
+    {
+      "source": "lean/2xn/no_period_four/TwoRowDiagonal.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/TwoRowDiagonal.olean",
+      "bytes": 470784
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/PhysicalEnergy.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/PhysicalEnergy.olean",
+      "bytes": 321712
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/CompactDescent.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/CompactDescent.olean",
+      "bytes": 81200
+    },
+    {
+      "source": "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/OneSidedOrder.olean",
+      "bytes": 191344
+    },
+    {
+      "source": "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/PhysicalOneSided.olean",
+      "bytes": 336032
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/PhysicalConvergence.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/PhysicalConvergence.olean",
+      "bytes": 106848
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/TwoRowOriginal.olean",
+      "bytes": 167096
+    },
+    {
+      "source": "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/OriginalOneSided.olean",
+      "bytes": 328848
+    },
+    {
+      "source": "lean/2xn/scalar_convergence_transfer/TwoRowConvergenceTransfer.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/TwoRowConvergenceTransfer.olean",
+      "bytes": 305336
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/OriginalBalancedConvergence.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold-isolated/.work/lean/OriginalBalancedConvergence.olean",
+      "bytes": 145920
+    }
+  ],
+  "top_axiom_lists": {
+    "BDRS.BalancedForce.stationary_comparison_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.chartObjective_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.objective_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.displacement_budget_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.forceSlope_transport": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.actual_displacement_mixture": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.actual_displacement_budget_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.potential_increment_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.pairEnergy_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.pairEnergy_nonincrease": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.compact_descent_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.log_history_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.scalar_history_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.original_converges_balanced": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.original_converges_balanced_half": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.negative_compact_minimum_impossible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "all_reported_axiom_lists_checked": 113,
+  "errors": [],
+  "log": "/hdd/math/matrix-bdrs/.work/root-balanced-force-cold.log",
+  "scope": "Complete convergence of every positive original two-row matrix/start with arbitrary finite nonempty column type, arbitrary positive column targets and contrast, and balanced positive target row masses. The SAME original K and auxiliary start v are retained; the limit is a positive row/column scaling of K with BOTH ORIGINAL prescribed marginals. Constant/repeated ratios, one-column inputs, unnormalized positive column masses and aperiodic histories are included. Universal strict scalar budget, exact physical logistic mixture, weak same-measure curvature envelope, actual strict pair-energy descent, derived compact absorbing square and whole-history convergence are all proved. No universal scalar-convergence, velocity/defect decay, local-basin, summability, energy-budget, symmetry or contrast premise. Unequal target row masses, general three-row/column convergence and a uniform rate remain outside scope. No solver verdict, runtime/query mutation or README claim."
+}

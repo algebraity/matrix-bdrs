@@ -1,0 +1,10 @@
+{
+  "recorded_utc": "2026-11-16T22:04:19.860773+00:00",
+  "scope": "Four-file pure analytic posterior-chain and actual projection-transport work core. Proved same-current information and strict Pearson correlation bounds; cumulative reverse-KL payment remains unproved. No implementation/calibration/formal-closure or general-convergence claim.",
+  "files": {
+    "proofs/general/two_reversible_row_metrics/CATEGORICAL_MOMENTUM.md": "72850688d3390038e8da0186d0c34a7b808aa612046f46202e45a72742fd5e2a",
+    "proofs/general/two_reversible_row_metrics/POSTERIOR_CHAIN_AND_WORK.md": "b3396054a0326021e88fc6d346642ce831a53e0447826bd2389c4d7b44501fb1",
+    "proofs/general/two_reversible_row_metrics/PROJECTION_TRANSPORT_CORRELATION.md": "c5629fb61d70f5a52ac69327b053d5a56295af46ebf10589fe1fb140164de0e4",
+    "results/general/two_reversible_row_metrics/POSTERIOR_TRANSPORT_REPORT.md": "af90bc05db798aeee875cdd1ff6e0cf826564b1719d6bc5e2ccb5d5074fb2582"
+  }
+}

@@ -1,0 +1,9 @@
+# Agent4 full balanced formal-route review
+
+**PASS as a complete proposed formal route**, after reading all eight sections against the already audited analytic global theorem and its corrected sharp-reduction dependency. This is not a completed Lean theorem or a compilation receipt.
+
+The route keeps the actual finite-measure force, slope and Bernoulli mixture together. Nonconstant ratios give `0<alpha<1`; constant ratios and a one-column carrier are reserved for the constant-map completion. Its feasible logit domain, exterior derivative signs, ordered strict convexity, explicit comparison point, positive logarithmic estimates and local implicit-root argument suffice to obtain the genuine minimum and its envelope derivative. The local implicit root must agree with the chosen root by uniqueness, so no global implicit-function hypothesis is needed.
+
+The squeeze at H=0 and the strict scalar budget close both displacement signs. In particular the existing *weak* physical elasticity envelope suffices: strictness already comes from the universal scalar inequality for nonzero H. At zero outgoing velocity the exact kinetic loss handles a nonzero incoming velocity, and simultaneous rest forces the fixed pair. The compact strict-Lyapunov completion treats every cluster pair and hence aperiodic histories, rather than relying on finite-period exclusion.
+
+The planned final client retains the same original K and start, restores original unnormalized marginals through the existing unconditional mass-scaling and actual-scalar-limit transfer, quantifies over arbitrary positive finite nonempty column carriers and repeated ratios, and contains no universal scalar-convergence premise. Unequal row targets and uniform unrestricted-contrast geometric rates remain outside its scope. Exact API elaboration, all implementation bodies, frozen hashes and independent complete rebuilds remain later gates.

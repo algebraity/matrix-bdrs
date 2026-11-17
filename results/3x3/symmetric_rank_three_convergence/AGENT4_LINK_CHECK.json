@@ -1,0 +1,28 @@
+{
+  "status": "PASS proof/report local links",
+  "recorded_utc": "2026-11-16T20:27:20.112126+00:00",
+  "count": 5,
+  "links": [
+    {
+      "source": "proofs/3x3/symmetric_rank_three_convergence/PROOF.md",
+      "link": "../symmetric_rank_two_convergence/PROOF.md"
+    },
+    {
+      "source": "proofs/3x3/symmetric_rank_three_convergence/PROOF.md",
+      "link": "../../general/rank_two_arc_reflection/ARC_MINIMUM_CONVERGENCE.md"
+    },
+    {
+      "source": "results/3x3/symmetric_rank_three_convergence/REPORT.md",
+      "link": "../../../proofs/3x3/symmetric_rank_three_convergence/PROOF.md"
+    },
+    {
+      "source": "results/3x3/symmetric_rank_three_convergence/REPORT.md",
+      "link": "../symmetric_rank_two_convergence/REPORT.md"
+    },
+    {
+      "source": "results/3x3/symmetric_rank_three_convergence/REPORT.md",
+      "link": "SOURCE_MANIFEST.json"
+    }
+  ],
+  "manifest_sha256": "4e68c8091f6e8054c77db6fd067f6d0c1a51960b243b6c97a7a990f818f719f1"
+}
