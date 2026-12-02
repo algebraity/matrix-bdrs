@@ -1,0 +1,34 @@
+{
+  "recorded_utc": "2026-11-17T14:11:54.683514+00:00",
+  "status": "EXACT_PUBLIC_PRIVATE_PROOF_AND_FULL_RECEIPT_EQUIVALENCE",
+  "source": {
+    "private": ".work/agent4-column-cluster-cyclic-neighborhood.md",
+    "public": "proofs/3xn/column_cluster_cyclic_neighborhood_convergence/PROOF.md",
+    "sha256": "7dd819ad59f285ee805d5a82c013479d1d1ffb37ca1d50c0a924874dac36adb8",
+    "lines": 386,
+    "byte_identical": true
+  },
+  "receipt_copies": {
+    "results/3xn/column_cluster_cyclic_neighborhood_convergence/ROOT_ANALYTIC_AUDIT.json": {
+      "private": ".work/root-column-cluster-cyclic-neighborhood-audit.json",
+      "sha256": "dc716d2ae59a095d58f872ac47727e7c63f8b71a402add694a7a4be79ed35b48",
+      "byte_identical": true
+    },
+    "results/3xn/column_cluster_cyclic_neighborhood_convergence/AGENT2_ANALYTIC_AUDIT.json": {
+      "private": ".work/agent2-column-cluster-cyclic-neighborhood-audit.json",
+      "sha256": "faf2cae3263c4ba772417d153d605d706bfbdebfbbcd49a373a0a51c6644200c",
+      "byte_identical": true
+    },
+    "results/3xn/column_cluster_cyclic_neighborhood_convergence/AGENT3_ANALYTIC_AUDIT.json": {
+      "private": ".work/agent3-column-cluster-cyclic-neighborhood-audit.json",
+      "sha256": "5f7d8f6cfa248cb4fc34fc9b91eb748146b1e20efa65f564f953a99a62004b9d",
+      "byte_identical": true
+    },
+    "results/3xn/column_cluster_cyclic_neighborhood_convergence/AUTHOR_BEFORE_USE_RECORD.json": {
+      "private": ".work/agent4-column-cluster-cyclic-neighborhood-source-check.json",
+      "sha256": "a6b3ec7e68b88c86e0fb8634a8891a856264d6d24be682782224e575d23ef6ac",
+      "byte_identical": true
+    }
+  },
+  "no_source_corrections": "The full reviewed386-line body is preserved exactly. Verification only clarifies that zero terms use multiplicative inequalities and ratios apply to positive sums."
+}

@@ -1,0 +1,69 @@
+{
+  "recorded_utc": "2026-11-17T13:34:19.304855+00:00",
+  "reviewer": "Root",
+  "status": "PASS_FULL_INDEPENDENT_GLOBAL_ANALYTIC_PUBLICATION_BYTES_DEPENDENCIES_AND_SEMANTIC_SCOPE_REVIEW",
+  "manifest": {
+    "path": "results/3x3/cyclic_boundary_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+    "sha256": "5dcd21f98b7dcfcb8bdfa5cc159e2ebfd6723ace74470204df5140994e300a38",
+    "entries_checked": 30
+  },
+  "new_proof_bodies": 2,
+  "new_proof_lines": 546,
+  "six_full_mathematical_gates_authenticate": true,
+  "canonical_companion_private_identical": true,
+  "prior_frozen_checks": [
+    {
+      "path": "results/general/weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "0b99faec6905966a35e29d5e2e5daced99203709885ecdbd607d2c3870132533",
+      "entries_checked": 166
+    },
+    {
+      "path": "results/3x3/directed_path_boundary_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "6e58d9fdfbc6c18026526c3ad3e898ea95f194efe96c1d371292fba46f0c1b42",
+      "entries_checked": 24
+    },
+    {
+      "path": "results/3x3/directed_path_coercive_scattering/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "8d58750eb14174c0677c83a7a5b88c647f82f157a385cab375a031be25a381ae",
+      "entries_checked": 24
+    },
+    {
+      "path": "results/3x3/directed_path_strict_endpoint_payment/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "117ef1464af3df155323fd3d12f0aefa9ae15d0728ccc51351b5b7cac56a2e61",
+      "entries_checked": 25
+    },
+    {
+      "path": "results/general/proximal_quiet_entry/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "22d02541a428d10003d3c29bcefa9edab40cad1814b9517bf617b81cd48410b8",
+      "entries_checked": 19
+    },
+    {
+      "path": "results/3x3/paired_column_synchronization_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "a04c239736f3f3c93c0c781be68f09611d56abf4c0cd2605b6914549149f5792",
+      "entries_checked": 18
+    },
+    {
+      "path": "results/3x3/positive_cyclic_phase_payment/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "66c190a547afb3a2b69413bae15a948a688bf284740cf0c0f58f844bbf2891d1",
+      "entries_checked": 46
+    },
+    {
+      "path": "results/3x3/circulant_uniform_history_absorber/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "09a15f4bcdc92c10a95374dbcb5d64250cfc4534e0b8f0389daf515012266a7f",
+      "entries_checked": 19
+    },
+    {
+      "path": "results/3x3/symmetric_complement_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "c236e12eb49d183a2246ccf8e6835fbfc7667d6e6cb4bb03395b8186bad17203",
+      "entries_checked": 16
+    }
+  ],
+  "prior_entries_with_overlap": 357,
+  "local_document_links_checked": 6,
+  "complete_report_and_verification_read": true,
+  "semantic_scope": "Genuine joint OPEN all-start positive3x3 convergence neighborhood of NONNEGATIVE I+P, nearby independent K/r/c, positiveequal-totalmarginals at ANYoriginal C, honestauxiliary/SAMEpositivefactors/BOTHmargins. Qualitative radius uniform asreverse\u21920; complete analytic only, specialized Lean pending.",
+  "nonclaims": "No arbitrary-box selfmap, uniform original entry time, unrestricted3x3/3xn/mx3/T-budget or evaluated numerical radius.",
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "own_compiler_or_math_solver_for_this_result": false,
+  "Root_current_live_processes": []
+}

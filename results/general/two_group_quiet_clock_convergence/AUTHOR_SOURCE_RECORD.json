@@ -1,0 +1,25 @@
+{
+  "recorded_utc": "2026-11-17T17:21:12.530281+00:00",
+  "author": "Root",
+  "status": "COMPLETE_BEFORE_USE_ALL_RANK_TWO_GROUP_QUIET_BLOCK_AND_ACTUAL_WITHIN_GROUP_INFORMATION_PROOF",
+  "source": {
+    "path": ".work/root-two-group-quiet-clock-block-convergence.md",
+    "sha256": "86383580f1abf7de873543f00e4e7dcf9bb560a5006e2605351ada545d803812",
+    "lines": 253,
+    "sections": 7
+  },
+  "scope": "Any positive shape/rank and fixed partition into<=2groups; vanishing within-group clock increments or one quiet block suffice for whole convergence. Within-group actual NEXT-weight conditional info lowerbounds squared clock defect. Remaining<=4row failure requires positive lower average for EACH finite partition. Automatic average bounds and universal5lowerbound OPEN.",
+  "manual_checks": [
+    "Exact zero clock increments fix group denominator ratios along one entire positive forward orbit, giving ONE fixed positive at-most-two-row compression at every visited input.",
+    "Derived actual compact absorber, unique original fixed column and open local basin do not assume rank or a supplied attraction premise.",
+    "Omega and finite quiet-block diagonal arguments use fixed finite-iterate continuity; exact compression then uses closed2row convergence and original Euler completion.",
+    "Finite seven4row/three3row partitions share Hmax/etamin; excitation times may differ.",
+    "Uniform posterior floors hold along log segments between ANY two physical row states via explicit K/r ratio bounds, without actual column marginal floor.",
+    "Anchored softmax covariance>=kappa^2 Euclidean anchored-log norm squared; integral KL and actual next group mass Rg give I_partition>=b delta_partition^2.",
+    "Conditional chain rule retains NEXT weights and treats I_partition as part of SAME existing actual information, not additional money."
+  ],
+  "independent_full_peer_gates": "PENDING",
+  "specialized_Lean": "PENDING",
+  "mathematical_program_solver_CAS_compiler_numerical_or_interval_execution": false,
+  "frozen_source_or_README_edit": false
+}

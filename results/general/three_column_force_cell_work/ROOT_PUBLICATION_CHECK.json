@@ -1,0 +1,40 @@
+{
+  "recorded_utc": "2026-11-17T14:44:23.368353+00:00",
+  "reviewer": "Root",
+  "status": "FULL_ACTUAL_FORCE_CELL_PUBLICATION_MATH_SCOPE_SOURCE_COPIES_GATES_PINS_PRIOR_FREEZES_AND_FINAL_LINKS_PASS",
+  "manifest": {
+    "path": "results/general/three_column_force_cell_work/ANALYTIC_SOURCE_MANIFEST.json",
+    "sha256": "b1e05329adb611d05217dcfc02efc2283d495ceba8dd0d17397ffe7ab9000638"
+  },
+  "source": {
+    "path": "proofs/general/three_column_force_cell_work/PROOF.md",
+    "sha256": "f4198c25202dfb401cff92d3475ac8e7502b2b1e1001fcc607f0f5ae254c46d8",
+    "lines": 178,
+    "sections": 4
+  },
+  "full_final178line_independent_mathematical_history_gate": {
+    "path": ".work/root-three-column-force-cell-work-payment-audit.json",
+    "sha256": "7f5856664e20200f501576b09ba5caa9e6e3aa682f4ff808686dec2c82efc8d0"
+  },
+  "full_REPORT_and_VERIFICATION_read": true,
+  "pinned_files_checked": 16,
+  "proof_and_five_original_receipt_copies_byte_identical": true,
+  "initial1271_to_finalf419_exact_one_prose_plus_deletion_confirmed": true,
+  "prior_manifests_checked": 28,
+  "prior_reference_entries_with_overlap_checked": 1621,
+  "all_actual_final_local_links_checked": 12,
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "scope_checks": [
+    "Everypositivefinite m-by-3/anyrank/actualprobabilitynormalizedtargets/honestn>=3; universalbinarylogodds boundw<=1/4.",
+    "SIXfixedone-sidedvelocityenergies payFULLsameJnext/2+DP plusnonnegativeD underSAME NEXT-admissiblebranch evaluatedbeforeandafteractualstep.",
+    "SelectedbranchenergyhasEXPLICITsignedS evaluatedatSAMEoldvelocity; notgloballydecreasing andforce-boundarykineticsnotidentified.",
+    "Allforce-zeroandweak-signleafcases/timeindices/conditionalKLorientationretained; noadditionalreserveorcomponenthistory.",
+    "Fixedpatternblockduration-freebudget andeventualfixedpatternconditionaloriginalconvergence derived, buteventualpatternnotassertedforallhistories.",
+    "CanonicalmasssumT=sum(S-D)+actualboundedRendpointwidth5B\u00b2/8; globalS-Dabsorptionstillunproved.",
+    "Analyticresult/specializedLeanpending/no all-startgeneraltheorem or solver/compilerclaim.",
+    "Earlier12-pin two-edgeproofkeptcorrectwithseparatesigneddenominatorclarificationexplicitlylinked."
+  ],
+  "new_mathematical_program_solver_CAS_compiler_numeric_execution": false,
+  "metadata_integrity_only": true,
+  "errors": []
+}

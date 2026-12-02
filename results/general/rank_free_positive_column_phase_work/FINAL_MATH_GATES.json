@@ -1,0 +1,39 @@
+{
+  "recorded_utc": "2026-11-17T15:30:49.042750+00:00",
+  "status": "CLOSED_ALL_THREE_FULL_INDEPENDENT_275_LINE_MATH_ACTUAL_HISTORY_PREFIX_AND_ORIGINAL_GATES",
+  "source": {
+    "path": "proofs/general/rank_free_positive_column_phase_work/PROOF.md",
+    "sha256": "08cbd607e289aad8b729d1d46fa2da7adc1a45ebc259679455779173a10aa132",
+    "lines": 275
+  },
+  "private_source": {
+    "path": ".work/agent3-positive-column-phase-work-budget.md",
+    "sha256": "08cbd607e289aad8b729d1d46fa2da7adc1a45ebc259679455779173a10aa132",
+    "lines": 275
+  },
+  "independent_reviewers": [
+    "Root",
+    "Agent2",
+    "Agent4"
+  ],
+  "full_peer_receipts": [
+    {
+      "path": "results/general/rank_free_positive_column_phase_work/ROOT_ANALYTIC_AUDIT.json",
+      "sha256": "c1ec19afe91451c22db917e04649594456d1be754733b14cc8c956f50c20efa3",
+      "lines": 28
+    },
+    {
+      "path": "results/general/rank_free_positive_column_phase_work/AGENT2_ANALYTIC_AUDIT.json",
+      "sha256": "ebef25c2a4729d217c78a013997b8416d81f279a618bd6cd45cceeb846829600",
+      "lines": 32
+    },
+    {
+      "path": "results/general/rank_free_positive_column_phase_work/AGENT4_ANALYTIC_AUDIT.json",
+      "sha256": "6851a39a77d8442a1be47a6989a03ff25f5de3f1c518a4b3000aac311b27ae6b",
+      "lines": 33
+    }
+  ],
+  "scope": "ANY finite positive K/arbitrary positive equal-total targets; honest phase with one next column >=target pays SAME KL, full Jeff/2+DP and signed T despite other changes. Exact bounded transport correction leaves LINEAR positive-column label-switch work W unproved. Eventual fixed super-target column gives SAME-original factors/BOTH margins; persistence not asserted for general histories.",
+  "mathematical_execution": "NOT_RUN",
+  "specialized_Lean": "PENDING_NOT_CLAIMED"
+}

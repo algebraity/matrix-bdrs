@@ -1,0 +1,72 @@
+{
+  "recorded_utc": "2026-11-17T11:01:43.186211+00:00",
+  "author": "Agent4",
+  "status": "ALL4_CANONICAL_BODIES_BYTEIDENTICAL_TO_FULL3PEER_REVIEWED_SOURCES_ALL12_GATES_CLOSED",
+  "model": "Literal nonnegative directed PATH K=[[1,1,0],[0,1,1],[0,0,1]],rawuniform targets one,ordinary response also bothoriginalC/3.",
+  "theorem_hypotheses": "Actual positive cumulative history, produced l>=2,r_l<=h_l<=k_l,q_l<=q0=a0^3/48,a0=1/(9*28^6).",
+  "conclusion": "Lout<=(31/32)L_l+Cstar, explicit finite support-only Cstar; corresponding actual incoming-quiet complete-collision limit.",
+  "source_map": [
+    {
+      "reviewed_private_source": ".work/agent4-path-velocity-bottleneck.md",
+      "canonical_source": "proofs/3x3/directed_path_coercive_scattering/VELOCITY_BOTTLENECK.md",
+      "sha256": "2ba8315bbbad880fecbd15cb7f4a5a61726759c59226ee0f1c34db7f9461de1d",
+      "lines": 155,
+      "byte_identical": true
+    },
+    {
+      "reviewed_private_source": ".work/agent4-path-postcross-force-control.md",
+      "canonical_source": "proofs/3x3/directed_path_coercive_scattering/POSTCROSS_FORCE_CONTROL.md",
+      "sha256": "330f165abc6607cdedc3109b9107364a7e96ab680782265e063479c7b7163f23",
+      "lines": 104,
+      "byte_identical": true
+    },
+    {
+      "reviewed_private_source": ".work/agent4-path-deep-excursion-kinetic-payment.md",
+      "canonical_source": "proofs/3x3/directed_path_coercive_scattering/DEEP_EXCURSION_PAYMENT.md",
+      "sha256": "bfd2e9dcde8781b37641e60477e12f418c48208c30899fecae7a58b25ab69654",
+      "lines": 202,
+      "byte_identical": true
+    },
+    {
+      "reviewed_private_source": ".work/agent4-path-coarse-endpoint-payment.md",
+      "canonical_source": "proofs/3x3/directed_path_coercive_scattering/PROOF.md",
+      "sha256": "bb6ef90797b0fa80deaee45aef8ae014d9e0b8c9c981bc26b7ca3e99d975cc1f",
+      "lines": 228,
+      "byte_identical": true
+    }
+  ],
+  "peer_gate_pins": {
+    "results/3x3/directed_path_coercive_scattering/ROOT_VELOCITY_BOTTLENECK_AUDIT.json": "40ce8ae25d98bd0dae8a095a2219aed1a83c4dcec0c44ab62a601ad195abfe3e",
+    "results/3x3/directed_path_coercive_scattering/ROOT_POSTCROSS_FORCE_CONTROL_AUDIT.json": "acfbaf05637dc6cea5dd440d7bf4e02ac089405b8f7008649382eb6d8b968511",
+    "results/3x3/directed_path_coercive_scattering/ROOT_DEEP_EXCURSION_PAYMENT_AUDIT.json": "b726a37d1ad79e41cd78e09dc1f9721a366a47c8443ebe8c8d65a1cf5e1e3b24",
+    "results/3x3/directed_path_coercive_scattering/ROOT_COARSE_ENDPOINT_PAYMENT_AUDIT.json": "b4982d3b46c3a720260b72f97a08504e2bcd4c133006117dc83400f91970890e",
+    "results/3x3/directed_path_coercive_scattering/AGENT2_VELOCITY_BOTTLENECK_AUDIT.json": "8bcb2d30a7ebade0540226ef71d5a03538e00c1131746ad93ceac2e8627a6e8f",
+    "results/3x3/directed_path_coercive_scattering/AGENT2_POSTCROSS_FORCE_CONTROL_AUDIT.json": "94c509f351ac073970a967f2584c5af6e419ed0d5a52d05492bc00535f39bbcc",
+    "results/3x3/directed_path_coercive_scattering/AGENT2_DEEP_EXCURSION_PAYMENT_AUDIT.json": "7b9af300de0e42a4eb21f0fd94434173278bbe0773b38daa4d525dfb64c166c2",
+    "results/3x3/directed_path_coercive_scattering/AGENT2_COARSE_ENDPOINT_PAYMENT_AUDIT.json": "61fa3869b993e1659a03410dc159d7dab508dba814315079a007b44bba6bb5e9",
+    "results/3x3/directed_path_coercive_scattering/AGENT3_VELOCITY_BOTTLENECK_AUDIT.json": "cb328cb062e1d82aaec76734ecea40fa2c9e43f04f6aa627ffebad58a47f9a91",
+    "results/3x3/directed_path_coercive_scattering/AGENT3_POSTCROSS_FORCE_CONTROL_AUDIT.json": "7b91e0c1cdbec6ac2232f597b27b460e5413fb62b572007581ecc45e4e7941ad",
+    "results/3x3/directed_path_coercive_scattering/AGENT3_DEEP_EXCURSION_PAYMENT_AUDIT.json": "1f2e43de1ddb4eb1a89b1f28734efb36f2f95490f45539d466cc0f90fec07a93",
+    "results/3x3/directed_path_coercive_scattering/AGENT3_COARSE_ENDPOINT_PAYMENT_AUDIT.json": "23548241f0c16eff4b47fd0a71d41d07d51b366dfd12f2fa13ebf7668b5d5fd2"
+  },
+  "previous_frozen_checks": [
+    {
+      "manifest": "results/3x3/directed_path_boundary_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "6e58d9fdfbc6c18026526c3ad3e898ea95f194efe96c1d371292fba46f0c1b42",
+      "entries": 24,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "0b99faec6905966a35e29d5e2e5daced99203709885ecdbd607d2c3870132533",
+      "entries": 166,
+      "mismatches": []
+    }
+  ],
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "new_Lean_or_code": false,
+  "solver": "NOT_RUN",
+  "period": "NOT_SEARCHED",
+  "numeric_symbolic_interval": "NOT_RUN",
+  "owned_live_processes": []
+}

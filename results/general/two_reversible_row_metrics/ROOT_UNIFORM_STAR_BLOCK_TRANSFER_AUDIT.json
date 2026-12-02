@@ -1,0 +1,18 @@
+{
+  "recorded_utc": "2026-11-17T03:03:12.085708+00:00",
+  "reviewer": "root",
+  "status": "PASS_FULL_ANALYTIC_SOURCE_REVIEW_BEFORE_USE",
+  "source": "proofs/general/two_reversible_row_metrics/UNIFORM_STAR_BLOCK_TRANSFER.md",
+  "sha256": "0f15b0e1e02fa85da3cb2036a82c66b8215caedff9c1c5be294dc564a9eb30d8",
+  "lines_read": 205,
+  "sections_read": 6,
+  "checks": [
+    "Exactconvexratio sublevelintervals boundactiveindices; outwardfirstdifferences andtelescoping give reciprocalquiettails6/J includingemptycontactsets/finiteblocks.",
+    "Full boundaryquietimpulses108/Jstar/72/Jfork follow literalpositiveforceweights; phase/positionerrors andgapduration remainunbounded.",
+    "Fixedrow/colgauges deriveactualKprime andsame-targetcolumnmapconjugacy. Relativeallrowmass/allcolDen bounds holduniformly for0<zlow<=M, includingzlowtending0.",
+    "PositiveordinarylogJacobianrowstochastic ->anchored2Lip/actualpair6Lip. Actualbareinput comparison plus explicitbootstrap closesfinite-prefixpersistence atallstages withoutlowinput/speedlowerbound.",
+    "Densecontact fitsM=J\u00b2 andvelocity-independentfinitehorizon. Sparsecontacts/quietpositiveflights/infiniteaccumulatederrors remainoutside result."
+  ],
+  "numeric_or_compiler_executions": 0,
+  "unrestricted_rank_three_convergence_claimed": false
+}

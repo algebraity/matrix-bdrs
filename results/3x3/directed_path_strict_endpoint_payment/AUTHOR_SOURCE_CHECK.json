@@ -1,0 +1,58 @@
+{
+  "recorded_utc": "2026-11-17T11:46:38.021366+00:00",
+  "status": "AUTHOR_FINAL_CANONICAL_SOURCE_COPY_DEPENDENCY_AND_ALL_NINE_PEER_PIN_CHECK_PASS",
+  "proof_copies": {
+    "proofs/3x3/directed_path_strict_endpoint_payment/PROOF.md": {
+      "private_source": ".work/agent4-path-enhanced-trace-barrier.md",
+      "sha256": "d06316124aba8b3873d6c0c786d36af54f6172f011a2c613adf1f3ed3e056bc1",
+      "lines": 140
+    },
+    "proofs/3x3/directed_path_strict_endpoint_payment/VANISHING_QUIET_WORK.md": {
+      "private_source": ".work/agent4-path-vanishing-quiet-work.md",
+      "sha256": "6d1c65e29b8fafc6d68f94c7a9bc3d3326bcebb42d842631a0197872b83f9ff4",
+      "lines": 141
+    },
+    "proofs/3x3/directed_path_strict_endpoint_payment/INFORMATION_FLOOR.md": {
+      "private_source": ".work/agent4-path-information-floor.md",
+      "sha256": "4d476fcff7d5fbcf84d38d378c7240a2b15eaedf50d27b1105ca783eba592653",
+      "lines": 164
+    }
+  },
+  "three_proof_bodies_total_lines": 445,
+  "independent_peer_receipts": 9,
+  "logical_dependencies": {
+    "proofs/3x3/directed_path_coercive_scattering/PROOF.md": "bb6ef90797b0fa80deaee45aef8ae014d9e0b8c9c981bc26b7ca3e99d975cc1f",
+    "proofs/3x3/directed_path_coercive_scattering/VELOCITY_BOTTLENECK.md": "2ba8315bbbad880fecbd15cb7f4a5a61726759c59226ee0f1c34db7f9461de1d",
+    "proofs/3x3/directed_path_coercive_scattering/POSTCROSS_FORCE_CONTROL.md": "330f165abc6607cdedc3109b9107364a7e96ab680782265e063479c7b7163f23",
+    "proofs/3x3/directed_path_boundary_convergence/PROOF.md": "2ece2c629b90e9dad391c1f45dd1fee3b641911a2a27cd048793887380b830c4",
+    "proofs/3x3/directed_path_boundary_convergence/FINITE_IMPULSE_COROLLARY.md": "35eb46ddf9f666f56ab51dbbffd1c387610cad58b4b60d0c7e7dc88347c1b55e",
+    "proofs/general/two_reversible_row_metrics/ACTUAL_TREE_SWITCH_KINETIC_PAYMENT.md": "e122ca353e7d00628b5cd7160225133a714323ea466f30d359d1ddb4775b7e02",
+    "proofs/general/two_reversible_row_metrics/ACTUAL_FAST_STEP_KINETIC_PAYMENT.md": "c5628cde6035a318c35697b2df9eedac542325b6a3109542eade0764a762dfa9"
+  },
+  "dependency_map": {
+    "PROOF.md": "The exact produced domain, actual weights/A/Aplus and subtraction are fully displayed; use literal PATH response and exact product law. Uniform gap conclusion uses INFORMATION_FLOOR.md. No slow-W or earlier9/8-barrier draft is a required logical premise. Root independently rederived the full displayed trace proof directly.",
+    "VANISHING_QUIET_WORK.md": "Coarse endpoint actual wall/switch/fast law, true next-edge domains and deletion-only final identity; sharpen only its monotone-D total error partition.",
+    "INFORMATION_FLOOR.md": "Closed PATH finite-impulse outgoing limits, same-history velocity bottleneck and postcross control. Last separated-endpoint section combines the new quiet-work paper."
+  },
+  "prior_frozen_manifests_held": [
+    {
+      "path": "results/3x3/directed_path_boundary_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "6e58d9fdfbc6c18026526c3ad3e898ea95f194efe96c1d371292fba46f0c1b42",
+      "entries_unchanged": 24
+    },
+    {
+      "path": "results/3x3/directed_path_coercive_scattering/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "8d58750eb14174c0677c83a7a5b88c647f82f157a385cab375a031be25a381ae",
+      "entries_unchanged": 24
+    },
+    {
+      "path": "results/general/weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "0b99faec6905966a35e29d5e2e5daced99203709885ecdbd607d2c3870132533",
+      "entries_unchanged": 166
+    }
+  ],
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "source_scope_correction": "Initial quiet wording said finite endpoints without explicitly excluding zero; final source adds strictly positive. Initial private archive and sole-diff record retained; copied clarification binds both, no insufficient initial source used.",
+  "earlier_unpublished_drafts": "3c0f74ef slow-W and e3ab64c6 9/8 activation drafts are retained privately unchanged. Their results are superseded here; the final140-line proof is independently reviewed and does not rely on their pending Root gates.",
+  "no_arithmetic_or_runtime_evidence_claimed": true
+}

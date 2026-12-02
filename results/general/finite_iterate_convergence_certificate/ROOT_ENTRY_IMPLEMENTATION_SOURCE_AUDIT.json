@@ -1,0 +1,31 @@
+{
+  "recorded_utc": "2026-11-17T01:45:01.267088+00:00",
+  "reviewer": "root",
+  "status": "PASS FULL THREE-BODY SOURCE AND MATHEMATICAL REVIEW; UNEXECUTED",
+  "new_sources_full_read": {
+    "code/general/finite_iterate_convergence_certificate/entry_certificate.py": {
+      "sha256": "90c5578146401e19b67e644d4054be9b58e68eb3b34698d3778a3f211d052327",
+      "lines": 153
+    },
+    "code/general/finite_iterate_convergence_certificate/run_entry_candidate.py": {
+      "sha256": "f7f0a2a3231f8b07ff9d09c71dbc446c5d1c219f4a3e5641c5ddc24dd826d651",
+      "lines": 140
+    },
+    "code/general/finite_iterate_convergence_certificate/check_entry_certificate.py": {
+      "sha256": "0fd2b1ee0af3e59bbcfb58a70d9ff8b3be23b33464c56e34fa446a8ea75e93e7",
+      "lines": 142
+    }
+  },
+  "new_lines": 435,
+  "checks": [
+    "Strict ENTRY method/schema fixes actual local parameter cap, terminal rationalI, all seven full source coordinates; immutable SignedRecipe reused only for common geometry validation, dummy return length never evaluated.",
+    "Literal inward integer comparisons for x,s,y,t, with reciprocal-symmetric I and no outward-enlarged-basin or positivity test on e/f.",
+    "Tests stages0throughN inclusively and makes N genuine state advances; same whole-P OLD ordinary-DG MVT STATE graph and OLD-current lag copying; no derivative RETURN product.",
+    "Each leaf entryj is an upperbound for whole leaf, full seven-coordinate exact weighted closed binary coverage and failclosed budget/guard/depth accounting remain intact.",
+    "CLI independently authenticates new mathematical manifest and all actual production dependencies/source/spec before and after; exclusive runtime and .work artifacts; no global instance before full cover/replay/physicalLean gates.",
+    "Independent exact controls bind literal I to separate Q constants, both rational boundaries and just-outside dyadics at0/4/16/64/128bits, all signed affine current/previous functions, exact original-profile entry atstages0/1/2 with short-horizon failures,24unequal parameter vertex-prefix cases, closed-tree failures and invalid cap/basin/bool schema.",
+    "All old20 code/math source pins and all new11 mathematical pins verified unchanged. All435lines plus actual frozen dependencies read; AST only, no newmodule import/control/cell/state/search execution."
+  ],
+  "actual_global_certificate": false,
+  "complete_physical_Lean_client": false
+}

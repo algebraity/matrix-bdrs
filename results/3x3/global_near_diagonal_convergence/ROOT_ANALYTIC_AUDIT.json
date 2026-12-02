@@ -1,0 +1,24 @@
+{
+  "recorded_utc": "2026-11-17T03:47:17.894813+00:00",
+  "reviewer": "root",
+  "status": "PASS_FULL_EIGHT_SECTION_UNCONDITIONAL_ANALYTIC_PROOF",
+  "source": "proofs/3x3/global_near_diagonal_convergence/PROOF.md",
+  "sha256": "fd6f8f9be2f3b377f14438e59efbdefba331bceb0756fba2e80c3ba9df0f6f8b",
+  "lines_read": 275,
+  "sections_read": 8,
+  "title_only_repin": {
+    "initial_sha256": "1f8378eb0594e174b91e4734bf0601eba7808892f779bb8e2620b3133dfdf308",
+    "all_bytes_after_first_newline_identical": true
+  },
+  "independent_checks": [
+    "QuantifiesSIXFIXEDpositivecoefficients, ONEepsilon0forall0<eps<epsilon0, ALLpositivecumulativepairs/originalauxiliaries/ANYoriginaluniformtotalC>0; nottrajectory-dependentthresholdorselectedsubsequence.",
+    "Allactualworkconditionsdischarged by e122: CURRENTbare\u0393>=log3, EVERYstepKL/2-error, allcandidateproduceddomains/edge-memory/switchcost/fastreserve derived; no suppliedwork/entry/futurevelocitycondition.",
+    "Actualterminal3e42 and detector984 proveN=ceil2048sqrt3B+1 smallforces=>FIRSToutputE<=tau; everyterminalavoidingNblock KLsum>=d\u00b2/72. Honest\u0393n>=2/detectorn>=3 prefixes retained.",
+    "IndependentlycheckedN<=CN L,d>=cd/L andd\u00b2/(288N)>=cw L^-3. Positive4th-orderexpboundgivesL\u00b3eta<=24L^-3/5 andL\u00b3eps<=24/L; ALLcoefficient/active/target/curvature/errorconditionsholdforENTIREsmall-epsinterval.",
+    "Eachavoidingblockdrops\u0393>=d\u00b2/288>0, impossibleagainstlog3lowerbound. ThusACTUALallpairfiniteentry, actualinvariantterminalandstrictcoerciveVyieldENTIREhistory/SAMEstationarydirection.",
+    "LiteraloriginalseedQ0=1/v0,Q1=1 preserved. Continuoushomogeneousoutputlimit alpha_i=(C/3)/(Kqstar)i,beta_j=qstar_j derivespositivefactorsSAMEK andBOTHoriginalC/3margins. No row/columnrenormalization changesoriginaltargets.",
+    "Fullrankforallsufficientlysmalleps andunboundedcontrasttrue; allfixednonsymmetricpatternscovered. Unequalr,c/parameterpatternsdegeneratingwitheps/unrestrictedpositive3x3/3xn/mx3notclaimed. NewfullspecializedLeanPENDING."
+  ],
+  "numeric_symbolic_or_compiler_executions": 0,
+  "complete_specialized_Lean_claimed": false
+}

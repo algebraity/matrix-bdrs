@@ -1,0 +1,77 @@
+{
+  "recorded_utc": "2026-11-17T05:03:03.520497+00:00",
+  "status": "PASS_FULL_ALL36_BODY_SEMANTIC_SOURCE_IMPORT_DRIVER_AND_PHYSICAL_ORIGINAL_SCOPE_REVIEW",
+  "manifest_sha256": "ac1b6a6f1a72969eee0f8d792f35098dbd3759ed09bab4c9ad1ab83d992bb4c5",
+  "files_checked": 68,
+  "modules_checked": 62,
+  "new_bodies_fully_read": 36,
+  "new_body_lines": 3833,
+  "actual_custom_import_edges_checked": 89,
+  "named_tops_with_print_axioms_checked": 20,
+  "all_main_hashes_match": true,
+  "all_inherited_packages_held": {
+    "results/general/finite_iterate_convergence_certificate/TERMINAL_ENTRY_LEAN_SOURCE_MANIFEST.json": {
+      "sha256": "9c9901e6d3be7fdbafd4e775415dc01393e5f47b1865d91ec4b651f9df8dab09",
+      "files_checked": 153
+    },
+    "results/general/produced_posterior_kinetic_payment/LEAN_SOURCE_MANIFEST.json": {
+      "sha256": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb",
+      "files_checked": 26
+    }
+  },
+  "new_source_body_pins": {
+    "lean/3x3/diagonal_trace_convergence/TraceAbsorber.lean": "97687b782cbcafea1da5fa391bca72cbf700d0a841e38bf5c35059c84306a135",
+    "lean/3x3/diagonal_trace_convergence/TraceActualEnergy.lean": "3b5de179d830e5f3ae993a46928d647683d708494321feb80d74b2aea24d0d92",
+    "lean/3x3/diagonal_trace_convergence/TraceCentered.lean": "874204ca4688ad4b8902c07f2a1a132e9d8ee045b97d16b24c1493417d3adb24",
+    "lean/3x3/diagonal_trace_convergence/TraceCompactTwoStep.lean": "7ba6be9dd062c956de3ffe02c00d68d83bd29b48063de20b2e5b99b01e583f28",
+    "lean/3x3/diagonal_trace_convergence/TraceCovariance.lean": "f67de370587b312abe22da7ef00349aa514e8df4db3430d2df94e0be6ecce785",
+    "lean/3x3/diagonal_trace_convergence/TraceCovarianceOperator.lean": "84ac29614c6f8647bc636eb6a0a69ea7e275f10a0f5197f5dc6b905c9fdd26aa",
+    "lean/3x3/diagonal_trace_convergence/TraceCovariancePerturbation.lean": "5b3f8efb6866abcb2bdf3379696822d66a5e3da2b82598f80e3e97f8c5d1e0d0",
+    "lean/3x3/diagonal_trace_convergence/TraceCurvature.lean": "186af4cb625f9e90c806f41d388df1ee4ba55990d6af1d72bdfbe47d44846892",
+    "lean/3x3/diagonal_trace_convergence/TraceDetection.lean": "fd8ddfc7faf79825fe05490975a83ff9371c8f3ec9b5a8a13b786260864427d8",
+    "lean/3x3/diagonal_trace_convergence/TraceEntropyFloor.lean": "37acf69a4981ca8d8fc4cdfba169cd92503f5eee6b50d4a84880b9ed04d2ff1c",
+    "lean/3x3/diagonal_trace_convergence/TraceFiniteEntry.lean": "cdd9abad090a10a92ac3cb172b0df9b5e7ddc28bbefc39cd48b643f0ca807249",
+    "lean/3x3/diagonal_trace_convergence/TraceFiniteKinematics.lean": "232bfe7da8a684b2dd63101ae02d37eab9945fdd39dc4716354ae5422945f5df",
+    "lean/3x3/diagonal_trace_convergence/TraceFlow.lean": "61848797da19c73693362a4b6af1c2ac5d46606b8554ac75e66b9c7bf8e17aec",
+    "lean/3x3/diagonal_trace_convergence/TraceForcePotential.lean": "6ff4be945c1bfe04a493eeac2fd00f950679fd08a140e94e62d27f84cce49bc1",
+    "lean/3x3/diagonal_trace_convergence/TraceGamma.lean": "7f4b975a4e9f78dc667bef9b2d603f88cd9dfdcfe952072652e9942c125c3047",
+    "lean/3x3/diagonal_trace_convergence/TraceGraph.lean": "a75150415d8b698a8b13d9c47a09460397a4cf6c264c36fd1775f9374b97bd2c",
+    "lean/3x3/diagonal_trace_convergence/TraceHessianNorm.lean": "190da8d0d2060bc9b26c882ce8fd52987577ff763c198a761ba49692cf7a742b",
+    "lean/3x3/diagonal_trace_convergence/TraceHistory.lean": "79daf620e2f1e16aee4442b9b2d8215909ef9193d24f24845eda2200766c77aa",
+    "lean/3x3/diagonal_trace_convergence/TraceHistoryConvergence.lean": "5ed7599ba7f349d2abf9ab48c28ee68784f46b8cfa0182b6573db1f23949dd62",
+    "lean/3x3/diagonal_trace_convergence/TraceInverseStorage.lean": "3849a197cfcb9aaea39a5cb22b23d82459e5dbb27d27426b7a312e89b8503a5d",
+    "lean/3x3/diagonal_trace_convergence/TraceOffAlgebra.lean": "5e9d7213505557040ee46fa6a635968f9febb85af963267b8c09f034ba27fe91",
+    "lean/3x3/diagonal_trace_convergence/TraceOriginalConvergence.lean": "dbd26426871716e640a33a699aa4ae57da6459de55ba93ae6d15ad8b1bccbf34",
+    "lean/3x3/diagonal_trace_convergence/TraceOriginalGamma.lean": "22164493e23031f746c0867ae13d9950dfd6a2d41c354789d3e2eb1918ac07e8",
+    "lean/3x3/diagonal_trace_convergence/TraceParameters.lean": "0d33d68d5a929665d2a8a92254780b99d887d1cd4fa05c794374fc95e0e90160",
+    "lean/3x3/diagonal_trace_convergence/TracePhysicalPrior.lean": "d926279dcf544431cc062b34d81888794b850622588b91616dbf37e5a32f46ff",
+    "lean/3x3/diagonal_trace_convergence/TracePotential.lean": "8a0ad8087fa2de4380c7d6ae08ffb71aa3d9ce0e97f9dd72fc44f836ec4abc20",
+    "lean/3x3/diagonal_trace_convergence/TraceProjectiveMap.lean": "877f44399ebd16f762f7a50bef9f013e111ced2083bba1bc5a4d510db86dc354",
+    "lean/3x3/diagonal_trace_convergence/TraceRowRatios.lean": "5a607781438c60920ab334a49e495591749975050e763bd73a4c4558f851e1d5",
+    "lean/3x3/diagonal_trace_convergence/TraceSmoothBounds.lean": "99319afc59e83ed5d2537437bbf17cbbbca28391d256575916b6db94e3740b8c",
+    "lean/3x3/diagonal_trace_convergence/TraceSoftmax.lean": "e8ffcda5619d56fc6c1f0161b82fe6821461cf6641b168101180895aa1c41353",
+    "lean/3x3/diagonal_trace_convergence/TraceSoftmaxTaylor.lean": "5c1827ed23f0b018125aff24963ba4f2ddc7931dbd7ca83a757a4e7128a96b3e",
+    "lean/3x3/diagonal_trace_convergence/TraceStationaryUnique.lean": "7a157ac6ff7fdc8c8e1088494bd807526256eb99d886646ee93fa2c20115e449",
+    "lean/3x3/diagonal_trace_convergence/TraceSupportVariance.lean": "417d6031e7818a02caa3291da700233147e5464828353e37c9a1c4ec55b13f55",
+    "lean/3x3/diagonal_trace_convergence/TraceTerminal.lean": "f674df8c9869427e20811c356f0aacf406a90f013965b621ad3f1a459e9251ee",
+    "lean/3x3/diagonal_trace_convergence/TraceTerminalConvergence.lean": "5ce1d468bf0cb71dc0ebc35a5dfd24e17012e5e79bb4ee9c83511de0de8f42e1",
+    "lean/3x3/diagonal_trace_convergence/TraceTruncation.lean": "b7d9cb6cad5b606b0c58ee906c09e30a6848d3f0c65950d0f1a29dbde14ea15b"
+  },
+  "canonical_driver_source_order_exact": true,
+  "actual_single_thread_compiler_helper_checked": true,
+  "new_source_axiom_sorry_or_native_findings": [],
+  "semantic_scope": {
+    "finite_input": "Exactly351 alpha/beta/chi/N/d rowNormalizedH positivity/coefficientcriterion, not runtimeentryhypothesis or newerquadraticdelta bound.",
+    "curvature_and_W": "Actual fullFrechet gradient/Hessian, physicalsameweightGram PSD/opnorm7/8, diagonalretainedposterior truncation/star classification/3L1, Banach8Lip Y andphysicalW, V<=W<=8V/support/continuity all DERIVED.",
+    "actual_terminal": "Globalactualsoftmax9/4 andinverseforce18 error, actualstepenergy paidwhenoutgoingsmall; E<=tau DERIVES33/4096 outgoing andforwardinvariance.",
+    "detector_entry": "Literalactual9beta flow, normforce=>L1mass=>rowratio/outputWtau2, boundedproducedpositionN-forcekinematics FIRSToutgoing5/4096, rawpositive3entropy d\u00b2/72. ActualGamma>=log3 andFULLKL-4chi atSAMEhistoryindices payALLfixederrorperavoidingNblock; finiteglobalentry DERIVED.",
+    "compact_complete": "Actualboth-producedQk3/Qk2 honestprefix, TWOzeroactualforces=>stationaryunique=>Ffixed; compact2stephelperDERIVESstar andWHOLEhistorylimit. No suppliedstar orfalseone-stepstrictloss.",
+    "same_original": "Finaltop constructs ownoriginalHasRecurrence fromSAMEpositiveH/C/v; rowNormalizeonlyusedtoderiveQdirection, directR1_original onH andoriginalseed producespositivefactors/BOTHmargins. No scalarconvergencepremise. LiteraloriginalGamma(C/3)sumv/Xdiag atoriginaltime>=1 fullybound."
+  },
+  "limitations": [
+    "Specializedwhole-familycoldrebuilds stillPENDING.",
+    "No unrestrictedpositive3x3/3xn/mx3 orunequaltargetclaim.",
+    "Noformal fixedpattern epsilon0 formula ornewquadraticcompanionclaim."
+  ],
+  "scope": "For EVERY strictly positive original 3x3 H, EVERY common original total C>0 and EVERY positive original auxiliary v, if the actual row-normalized Kij=Hij/Hii satisfies the explicit finite EntryCriterion, proves convergence of the SAME original matrix history to positive row/column factors of SAME H with BOTH original uniform C/3 margins. EntryCriterion uses actual six-off-entry alpha/beta, chi=beta^2/alpha, tau=1/65536, B=log(1/alpha), N=ceil(2048sqrt3 B)+1, d=min(1/[4096(N+1)],tau/1536,1/16); requires chi<1/82944, beta<=tau/1152, 4chi<=d^2/(288N). ALL physical curvature, inverse storage, local terminal, stationary uniqueness, finite force/entropy detection, actual signed trace law, finite terminal entry and whole-history convergence premises are DERIVED. No supplied graph, factorization, scalar history, energy/work/entry budget, velocity decay, future tail or equilibrium premise remains. Includes literal ORIGINAL delayed trace/diagonal/auxiliary identity and full entropy-minus-4chi payment after honest original time1, with detector using BOTH-produced prefix. No unrestricted positive3x3, arbitrary targets, quantitative fixed-pattern epsilon threshold, larger quadratic-circulation criterion, or external checker/Python/solver claim."
+}

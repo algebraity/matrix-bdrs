@@ -1,0 +1,23 @@
+{
+  "recorded_utc": "2026-11-17T04:16:42.707898+00:00",
+  "agent": "agent2_analysis",
+  "status": "FULL_THREE_SECTION_MATHEMATICAL_AND_API_PASS",
+  "source": "proofs/3x3/diagonal_trace_convergence/FLOW_ORDER_FORMAL_ROUTE.md",
+  "sha256": "d08ec2142fcbe220acbde3ffda366f41b415beafd55317794c3035d6784b49d6",
+  "sections_fully_read": 3,
+  "lines_fully_read": 90,
+  "checks": [
+    "Threshold>beta high graph has no two-cycle or directed triangle, including beta zero",
+    "All six displayed topological orders and five forbidden conjunctions independently matched to labels",
+    "Incoming-minus-outgoing divergence sign and exact total minus level-divergence identity",
+    "Backward edge bounds give7beta and hence unchanged9beta detector interface",
+    "SAME physical row probability cycle products derive every bound and divergence=mass-ones",
+    "Existing actual rowProb/rowDen positivity/sum and new literal alpha/beta parameter APIs inspected"
+  ],
+  "api_pins_at_review": {
+    "lean/3x3/diagonal_trace_convergence/TraceParameters.lean": "0d33d68d5a929665d2a8a92254780b99d887d1cd4fa05c794374fc95e0e90160",
+    "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean": "913897ef7c56dd16d8aac7d5d42b2bb465871443eb6fc7d5232f57fadd3f7164"
+  },
+  "no_code_or_compiler_or_numerical_run": true,
+  "scope": "Alternate finite ordering proof of the SAME9beta interface; no new convergence class or changed terminal constant."
+}

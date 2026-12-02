@@ -1,0 +1,31 @@
+{
+  "recorded_utc": "2026-11-17T09:37:21.730116+00:00",
+  "reviewer": "Agent3",
+  "status": "PASS_FULL_EIGHT_SECTION_338_LINE_INDEPENDENT_MATHEMATICAL_AND_SAME_ORIGINAL_REVIEW",
+  "proof": {
+    "path": "proofs/general/weighted_diagonal_complement_convergence/PROOF.md",
+    "sha256": "db3106d2c6209d3041a9a9bd4e1e4688f39d67f6eb85807e1d953d7fad83a160",
+    "lines": 338,
+    "sections": 8
+  },
+  "full_body_read": true,
+  "inherited_scalar_norm_proof": {
+    "path": "proofs/3x3/symmetric_complement_convergence/PROOF.md",
+    "sha256": "52b6b36b8a8f8ab72dfac0c9177b77d6b9488b5161022d61d916d5b66908dbdd",
+    "review": "Previously full independent Agent3 mathematics gate, unchanged source pin; scalar power/storage construction is dimension independent."
+  },
+  "checks_by_section": {
+    "1": "Literal c_j-a delta kernel and C*c row factor/TRANSPOSE denominator exact. a<c_i gives strictly positive H and d_i; same probability targets, common original C and fixed ones retained. Singleton and a0 are separate valid projective cases.",
+    "2": "For EVERY chosen pair, V comparison has correct decreasing sign. Exact w_h=z_h+k/(N-1) gives d_h=a sum(other w), and w_i/w_j<=z_i/z_j. U>=1/(X+Y+Z) for N>=3; independently hand-expanded cross-multiplied polynomial (R-1)t[2R^2+3R+2+2(R+1)t], all signs correct.",
+    "3": "Any two d_i+d_j>=1. Smallest/second-smallest/largest distinct-label selection yields output second-largest/minimum<=4/3; each rational inequality orientation and weak tie handling verified for all N>=3.",
+    "4": "Same already-proved scalar N, r11/16 and rho99/100 apply to EACH chosen coordinate gap. Sector/bootstrap uses a fixed pair even if it later ceases to be low. Finite all-pair intersection derives an actual open local basin, without supplied derivative or local attraction assumption.",
+    "5": "N>=4 intersection of two N-1 low clusters has at least two labels. N3 five-word argument uses exact global sign preservation from Section2, irrespective of sector; ABA forces all three zero, ABCAB forces the final strict wrong sign. No period bound or periodicity premise.",
+    "6": "Exact equal-pair merge has cbar_star=c_i+c_j, same a and C. Weighted means, BOTH equal denominators and full V are identical, so ordinary response/recurrence on arbitrary grouped seeds is exact, with no aggregate scalar or changed-target correction.",
+    "7": "N2 uses genuine all-positive-pair positive-kernel scalar energy, phi strictly increasing and global slope<1 (detH=-a(1-a)!=0). Produced bare bounds place later outputs strictly inside the inverse image. Fixed-model positive output ratios give an actual compact whole-history tail. Every omega point lies on the one synchronized axis; exact merged induction implies its forward orbit tends zero, so zero is in omega. Actual finite entry into the DERIVED local basin gives whole convergence, including a0/singleton endpoints.",
+    "8": "Canonical original seeds1/v,ones and homogeneous degree-zero reconstruction give SAME H limit/factors/BOTH C*c margins. Exact gauges retain arbitrary original e/v,e seeds. Explicit inverse has the correct positive P coefficient. J-diag(beta) client c_i=a/beta_i,a=1/sum1/beta requires precisely beta_i<1; uniform alpha parameter a=alpha/N is correct."
+  },
+  "scope": "Analytic ALL-history convergence for every finite strictly positive weighted complement H_ij=c_j-a*delta_ij with c positive probability and0<=a<c_i EACH, matching original targets C*c, every positive initial pair/original auxiliary; exact gauges and matching heterogeneous/uniform clients. No arbitrary independent targets/general positive-kernel conclusion.",
+  "new_Lean_compiler_solver_numeric_symbolic_execution": false,
+  "specialized_Lean": "PENDING_SEPARATE_COMPLETE_BEFORE_CODE_ROUTE_AND_SOURCE_TWO_COLD_GATES",
+  "current_positive_weighted_bundle": "b1c25102 frozen41 bytes preserved; its own canonical cold75840 is a separate owned process, not part of this analytic gate."
+}

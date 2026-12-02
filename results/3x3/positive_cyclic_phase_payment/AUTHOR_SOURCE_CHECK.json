@@ -1,0 +1,113 @@
+{
+  "recorded_utc": "2026-11-17T13:01:43.674301+00:00",
+  "author": "Agent4",
+  "status": "ALL_SEVEN_FULL_FINAL_SOURCE_AUTHOR_MATH_HISTORY_COPY_AND_SCOPE_PASS",
+  "source_map": [
+    {
+      "reviewed_private_source": ".work/agent4-path-uniform-active-core-transfer.md",
+      "canonical_source": "proofs/3x3/positive_cyclic_phase_payment/CORE_TRANSFER.md",
+      "sha256": "a97a30b64a0bb28f9973d1c9cae01204ee9c34b93a85be2316310d89b07c62a1",
+      "lines": 216,
+      "byte_identical": true
+    },
+    {
+      "reviewed_private_source": ".work/agent4-path-positive-core-interface-payment.md",
+      "canonical_source": "proofs/3x3/positive_cyclic_phase_payment/INTERFACE_PAYMENT.md",
+      "sha256": "337d7e6bf6b308079734276e76d3dd03e0b10941b9cd35bc3d2a367663bb553e",
+      "lines": 163,
+      "byte_identical": true
+    },
+    {
+      "reviewed_private_source": ".work/agent4-circulant-path-core-coordinate-binding.md",
+      "canonical_source": "proofs/3x3/positive_cyclic_phase_payment/CIRCULANT_BINDING.md",
+      "sha256": "3d775ec71bd9f34d4220323461293d6023727b9b937f6dc99c2ed8151741c6ab",
+      "lines": 125,
+      "byte_identical": true
+    },
+    {
+      "reviewed_private_source": ".work/agent4-path-actual-pair-core-entry.md",
+      "canonical_source": "proofs/3x3/positive_cyclic_phase_payment/ACTUAL_PAIR_ENTRY.md",
+      "sha256": "038ce25881258a0ed96e6820995680c02f7be3a6c68fea5212aac30c00ac7288",
+      "lines": 179,
+      "byte_identical": true
+    },
+    {
+      "reviewed_private_source": ".work/agent4-path-logarithmic-episode-dichotomy.md",
+      "canonical_source": "proofs/3x3/positive_cyclic_phase_payment/LOGARITHMIC_EPISODE.md",
+      "sha256": "60a3fa24ffd34380055d89264a25ac84610175937a7763cbd4b50ce61ec57d7f",
+      "lines": 208,
+      "byte_identical": true
+    },
+    {
+      "reviewed_private_source": ".work/agent4-circulant-episode-quiet-entry.md",
+      "canonical_source": "proofs/3x3/positive_cyclic_phase_payment/PROOF.md",
+      "sha256": "2b2a1b894804e814f71bf2625315b2621942af77cd7d1f7505956447cc7d9e66",
+      "lines": 147,
+      "byte_identical": true
+    },
+    {
+      "reviewed_private_source": ".work/agent4-actual-quiet-flight-duration.md",
+      "canonical_source": "proofs/3x3/positive_cyclic_phase_payment/ACTUAL_QUIET_FLIGHT.md",
+      "sha256": "94b68be0a5de1c6892402f654ba6a92fcd9113690e5b6c885c316e7f5d31285d",
+      "lines": 144,
+      "byte_identical": true
+    }
+  ],
+  "new_proof_lines": 1182,
+  "full_independent_peer_gates": 21,
+  "direct_dependency_pins": {
+    "proofs/3x3/directed_path_strict_endpoint_payment/PROOF.md": "d06316124aba8b3873d6c0c786d36af54f6172f011a2c613adf1f3ed3e056bc1",
+    "proofs/3x3/directed_path_strict_endpoint_payment/VANISHING_QUIET_WORK.md": "6d1c65e29b8fafc6d68f94c7a9bc3d3326bcebb42d842631a0197872b83f9ff4",
+    "proofs/3x3/directed_path_strict_endpoint_payment/INFORMATION_FLOOR.md": "4d476fcff7d5fbcf84d38d378c7240a2b15eaedf50d27b1105ca783eba592653",
+    "proofs/3x3/directed_path_boundary_convergence/PROOF.md": "2ece2c629b90e9dad391c1f45dd1fee3b641911a2a27cd048793887380b830c4",
+    "proofs/general/proximal_quiet_entry/PROOF.md": "465e4a5b57bca47d15db03b25ca2f737699219f6a2a3a7c6796ff6b97a145911",
+    "proofs/general/two_reversible_row_metrics/RANK_FREE_FIXED_TARGET_SLOW_WORK.md": "a1b46be3bf44d9abd3ac32d5b6bcc3bb73facfcd44cc96764aa50345fd108aa1",
+    "proofs/general/two_reversible_row_metrics/FIXED_TARGET_QUADRATIC_SLOW_WORK.md": "f5fdfde3700005e55bf20ab236e35d9a94c908d6e61b101916a6291e3fc0f58f",
+    "proofs/general/two_reversible_row_metrics/ENTROPIC_CONDITIONAL_INFORMATION.md": "1314d90ebdd65eeb6ec97558fb6c6f4ebd75051120b0e58a0e2019671de15cf0"
+  },
+  "logical_dependency_route": [
+    "Strict PATH trace activation and exact recurrence -> complete reference/current-domain controls.",
+    "Physical same-input kernel bias and pair6-Lipschitz bound -> closed finite positive tube.",
+    "Both endpoint static wall comparisons -> strict net contact payment without wall-produced past.",
+    "Actual pair preimage + logarithmic avoiding-prefix count -> derived EXIT-or-quiet event.",
+    "Exact original chiral gauge + current omitted-row-odds bound -> already closed target-only actual proximal entry.",
+    "Actual CURRENT quiet output -> its TRUE past force -> finite averaging and forced active visit density."
+  ],
+  "prior_frozen_manifests_held": [
+    {
+      "path": "results/general/weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "0b99faec6905966a35e29d5e2e5daced99203709885ecdbd607d2c3870132533",
+      "entries_unchanged": 166
+    },
+    {
+      "path": "results/3x3/directed_path_boundary_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "6e58d9fdfbc6c18026526c3ad3e898ea95f194efe96c1d371292fba46f0c1b42",
+      "entries_unchanged": 24
+    },
+    {
+      "path": "results/3x3/directed_path_coercive_scattering/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "8d58750eb14174c0677c83a7a5b88c647f82f157a385cab375a031be25a381ae",
+      "entries_unchanged": 24
+    },
+    {
+      "path": "results/3x3/directed_path_strict_endpoint_payment/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "117ef1464af3df155323fd3d12f0aefa9ae15d0728ccc51351b5b7cac56a2e61",
+      "entries_unchanged": 25
+    },
+    {
+      "path": "results/general/proximal_quiet_entry/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "22d02541a428d10003d3c29bcefa9edab40cad1814b9517bf617b81cd48410b8",
+      "entries_unchanged": 19
+    },
+    {
+      "path": "results/3x3/paired_column_synchronization_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "a04c239736f3f3c93c0c781be68f09611d56abf4c0cd2605b6914549149f5792",
+      "entries_unchanged": 18
+    }
+  ],
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "local_document_links_checked": 10,
+  "excluded_pending_source": ".work/agent4-circulant-uniform-history-absorber.md18bda797 is not a dependency and is not copied into this packet.",
+  "scope": "Finite actual positive contact/convergence alternatives with explicit observed-pair/kernel tolerances, and global actual quiet-duration coverage. No global contact occurrence, weak-exit sign, arbitrary-amplitude active budget or unrestricted positive small-shape convergence. Specialized Lean pending.",
+  "execution": "Exact copying/metadata hashes/local links only; no mathematical program, solver, CAS, numerical/interval, orbit, period or compiler run."
+}

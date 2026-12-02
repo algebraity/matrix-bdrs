@@ -1,0 +1,23 @@
+{
+  "recorded_utc": "2026-11-17T06:48:30.623809+00:00",
+  "owner": "root",
+  "status": "PASS_INCREMENTAL_ONLY",
+  "source": {
+    "source": "lean/3x3/symmetric_complement_convergence/ComplementClusterEntry.lean",
+    "sha256": "6bfac6fcec61b5878516041750d631a1b83ae7859f508e5e247a616d4d791531",
+    "lines_fully_read": 31
+  },
+  "terminal_consumed_compiler": {
+    "session_id": 6799,
+    "exit_code": 0,
+    "log": ".work/root-complement-cluster-entry-v1.log",
+    "diagnostics": []
+  },
+  "named_top": "BDRS.SymmetricComplement.attracted_cluster_implies_attraction",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "semantics": "Generic cluster+derived cluster attraction+open local basin imply true finite entry of original orbit and whole convergence; no compactness-only inference. Actual physical hypotheses remain client obligations."
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "agent": "Agent2",
+  "completed_at_utc": "2026-11-17 02:34:03 UTC",
+  "audit_kind": "full_independent_value_graph_trace_and_control_source_read_before_execution",
+  "verdict": "PASS",
+  "review_packet": {
+    "path": "results/general/finite_iterate_convergence_certificate/VERTEX_IMPLEMENTATION_REVIEW_PACKET.json",
+    "sha256": "6fd2dbb85fc6fc394213011ce5b2acb8cbd48a31b1e361aae30a6d0fe8e850b0"
+  },
+  "new_sources_fully_read": {
+    "code/general/finite_iterate_convergence_certificate/vertex_graph.py": {
+      "sha256": "d8bbe030ab16aeb4fe4de49ecfa64d4ab1d9829d1f73cbd1165986abf5a24371",
+      "lines": 145
+    },
+    "code/general/finite_iterate_convergence_certificate/check_vertex_graph.py": {
+      "sha256": "3318da31a3b8efeb1a68aa18df4da050bacbc5910cfc6c95963039f0ece0f19a",
+      "lines": 134
+    }
+  },
+  "source_closure": {
+    "vertex_math_manifest_sha256": "432cb0a2180e2cb1eb07115d5759f0f419c8336fb8822d29145dadb63da48ddc",
+    "all_fifteen_math_file_pins_held": true,
+    "all_three_math_review_pins_held": true,
+    "prior_cofactor_implementation_manifest_sha256": "5340daeb678368ac8168ed42bb4b97afc7d2a6d499504ea00bdeaec8c6ed7b62",
+    "all_thirty_prior_source_pins_held": true,
+    "neighborhood_manifest_sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+    "all_one_hundred_thirty_two_neighborhood_pins_held": true,
+    "new_source_hashes_and_line_counts_match_packet": true
+  },
+  "semantic_checks": [
+    "The stage first evaluates OLD actual natural values with the entire independent diagonal box, retaining all old positive-chart guards. The e/f lower tests are exact signed integer checks for the additional -1/2 monotonicity hypothesis.",
+    "All sixteen reference states are exact degenerate dyadic endpoint intervals, not centers or samples asserted sufficient without proof. Reference K0 and its range intersections are justified by213c79de.",
+    "The min lower/max upper vertex values are enlarged by the same exact global kappa squared allowance with outward signed arithmetic and positive factor division. Actual X intersects this bound, the OLD natural bound and global range.",
+    "Actual E retains its whole uncertain small-eta evaluation; the previous state is OLD current. The program computes no ordinary or logarithmic return Jacobian and performs no subdivision.",
+    "The single-box function reconstructs all three independent source intervals and the entire four-state absorber. Shared immutable endpoint tuples do not identify the independent diagonal variables; interval arithmetic encloses their full product.",
+    "The trace tests stages zero through N and performs up to N actual state advances. Every saved state list is fresh, previous trace entries remain unchanged, and an unresolved guard or horizon gives INCONCLUSIVE.",
+    "PASS means the single leaf is the ENTIRE seven-input source box, with the literal exact terminal test and safe entry bound plus two. No successful subpath, parameter sample or omitted source coordinate can yield PASS.",
+    "The CLI validates exact integer controls and local delta cap, authenticates all required production/math dependencies before and after evaluation, creates a new .work directory, hashes its exact generated recipe before and after the run and hashes the complete saved trace.",
+    "Independent replay and physical Lean binding remain explicitly false/pending. The implementation does not depend on the separately proposed explicit320-step paperd15103ed.",
+    "Written independent expectations use original-profile Fraction differentiation/composition for reference signs, all243 interior grid values,36 independent perturbation allowances,918 joint parameter/state vertices and centers,27 uncertain prefix cases, OLD lag copying and extra guard/stage-zero/invalid-control rejection.",
+    "Those controls verify finite cases only, while full enclosure soundness is supplied by the reviewed mathematical identities and interval operations. No control outcome or whole-root trace was executed by Agent2."
+  ],
+  "dependencies": "The frozen natural_stage, exact dyadic primitives, literal state_inside_terminal and source/parser/authentication helpers were previously fully read. Their production and independent-control source pins remain held.",
+  "execution_attribution": {
+    "source_text_and_stdlib_hash_reads_only": true,
+    "new_module_imports": 0,
+    "control_runs": 0,
+    "state_or_interval_evaluations": 0,
+    "whole_box_or_candidate_runs": 0,
+    "numeric_solver_or_compiler_runs": 0
+  },
+  "scope": "Before-execution full source/math gate only. No successful root trace, numerical entry time, positive global parameter radius, runtime claim, independent replay or physical formal binding is supplied."
+}

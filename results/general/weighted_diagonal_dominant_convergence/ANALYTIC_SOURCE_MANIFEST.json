@@ -1,0 +1,29 @@
+{
+  "recorded_utc": "2026-11-17T08:37:26.850136+00:00",
+  "status": "FROZEN_COMPLETE_WEIGHTED_ANALYTIC_PROOF_AND_ALL_FULL_PEER_GATES",
+  "scope": "ANY finite positive probability weights c_i,b>=0,literal generally nonsymmetric H_ij=c_j+b*delta_ij,BOTH ORIGINAL targets C*c at ANY C>0,EVERY positive original auxiliary and cumulative pair: actual limit C*c_i*H_ij/(1+b),explicit positive factors and BOTH margins. Exact positive row/column gauges and J+diag(beta_i) at matching c_i proportional1/beta_i follow. No independent arbitrary targets/general positive kernel conclusion.",
+  "new_proof_lines": 281,
+  "files": {
+    "proofs/general/weighted_diagonal_dominant_convergence/PROOF.md": "3b79d19445683f2f7e0375d567198806b888d8cc368490d72976a9d87c5b66c8",
+    "proofs/general/diagonal_dominant_symmetric_convergence/TRACE_ENTROPY_INEQUALITY.md": "18ada92a2cccb2e8c6d9f8cfc119c04b763119e428d754a73a25ead533906f59",
+    "proofs/general/diagonal_dominant_symmetric_convergence/PROOF.md": "0f21fad376061440afbd4252b3962781e085348c88842bc1b18591260746ff03",
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+    "results/general/diagonal_dominant_symmetric_convergence/ANALYTIC_SOURCE_MANIFEST.json": "f519435d9461edba05dfbb2807f0336c3213fdd29a37244a2496db63a5c41380",
+    "results/general/weighted_diagonal_dominant_convergence/AUTHOR_SOURCE_CHECK.json": "253b4af14e7c0971d7c35a29d54e354bda0971650fb3c00793ec878ae62e1890",
+    "results/general/weighted_diagonal_dominant_convergence/ROOT_ANALYTIC_AUDIT.json": "aba0e09d651cb00ffb653fd25d021445549b307e489afe44b2bcda20c4e4cde9",
+    "results/general/weighted_diagonal_dominant_convergence/AGENT3_ANALYTIC_AUDIT.json": "cc644bddc8c3b3b487b9db502d0da8b11ae4853db212904b77a4b524f950afba",
+    "results/general/weighted_diagonal_dominant_convergence/AGENT4_ANALYTIC_AUDIT.json": "36e5b30d90b55dbe50bffb44c7ae1f475ebd4380c4847b57d6a7a9b61979a6e6",
+    "results/general/weighted_diagonal_dominant_convergence/REPORT.md": "659167835c5b9285b497e1e19f1538a87365fd990da6c5a99bac5ce728aa54ce",
+    "results/general/weighted_diagonal_dominant_convergence/ANALYTIC_FINAL_GATES.json": "a8f142291007a50e50186831f3be5cab2d6cdd953898b1d80a82fa97dfb4070c"
+  },
+  "inherited_core": {
+    "manifest": "results/general/diagonal_dominant_symmetric_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+    "sha256": "f519435d9461edba05dfbb2807f0336c3213fdd29a37244a2496db63a5c41380",
+    "all_sixteen_pins_held": 16
+  },
+  "specialized_Lean": "PENDING",
+  "new_numerical_symbolic_solver_control_or_compiler_execution": false,
+  "unrestricted_positive3x3_3xn_mx3": "OPEN"
+}

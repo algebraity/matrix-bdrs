@@ -1,0 +1,22 @@
+{
+  "reviewer": "Agent4",
+  "reviewed_utc": "2026-11-17T12:37:58.769050+00:00",
+  "status": "PASS_FULL_FOUR_SECTION_MANUAL_MATHEMATICAL_ACTUAL_HISTORY_AND_ENTRY_REVIEW",
+  "source": ".work/root-rank-free-prox-quiet-entry.md",
+  "sha256": "465e4a5b57bca47d15db03b25ca2f737699219f6a2a3a7c6796ff6b97a145911",
+  "line_count": 198,
+  "checks": [
+    "Exact actual rank-free proximal objective and unique global minimizer derived from the selected Fenchel subgradient; no smooth P or output/Psi inverse.",
+    "Competitor at current position gives A_c(g)+P(next)<=A_c(v)+P(current) with the correct extrapolation and reflected argument.",
+    "Target-only covariance lower bound, global A upper bound, entire small-ball Hessian lower bound and convex-ray exterior barrier rederived.",
+    "All tau=mu^4/128 and R=mu/4 constants checked; Q small derives v<=mu/8, g<mu/4 and outgoing speed<3mu/8 BEFORE invoking slow-work.",
+    "Exact slow-work remainder orientation and coefficient yield at least mu/4 force-square payment; induction proves invariance, no future-velocity premise.",
+    "Current ordinary-output theta_i=Q_i/(Kz)_i bounds use TRUE actual previous bare and all incoming edges are bounded by the stated current ROW tests.",
+    "Both preinput bounds and offsum(z)<=epsilon/(1-N epsilon) checked including positive denominator guards.",
+    "Exact Fenchel potential expression, Fstar(c)<=0 for unit diagonal/uniform targets, and P(current)<=log(1+2epsilon)<=2epsilon rederived.",
+    "One actual pair quiet/small-velocity entry, honest n>=3, general-rank/all-shape energy part, one-column case and SAME-original common total completion checked.",
+    "Similarity gauge preserves every literal row odds and centered velocity, so the stated chiral use introduces no transformed target or fake predecessor."
+  ],
+  "scope": "A contrast-independent target-only invariant energy entry test, and an actual CURRENT quiet/small-velocity sufficient test for square uniform data. No global occurrence/phase itinerary or arbitrary-start convergence is inferred.",
+  "execution": "Manual mathematics/source and metadata hashes only; no mathematical program, CAS, numerical/interval evaluation, solver, source import or compiler."
+}

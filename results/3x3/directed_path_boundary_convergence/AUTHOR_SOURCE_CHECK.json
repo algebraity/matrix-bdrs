@@ -1,0 +1,45 @@
+{
+  "author": "Agent2",
+  "recorded_utc": "2026-11-17T07:05:52.935871+00:00",
+  "status": "COMPLETE_BEFORE_USE_MATHEMATICAL_DERIVATION_READY_FOR_INDEPENDENT_FULL_GATES",
+  "source": "proofs/3x3/directed_path_boundary_convergence/PROOF.md",
+  "sha256": "2ece2c629b90e9dad391c1f45dd1fee3b641911a2a27cd048793887380b830c4",
+  "sections": 5,
+  "lines": 303,
+  "scope": "Literal nonnegative decomposable directed path with positive diagonal, uniform targets C/3, EVERY positive cumulative pair and SAME original auxiliary. Whole matrix limit (C/3)I only; no finite positive scaling factors, positive-epsilon transfer or general positive3x3 claim.",
+  "derived_new_budget": "Actual outer velocity ordering yields exponentially decaying q_n and b_n; changing moderate wall supports then cost summable 100sqrt(b_n)/a0+32b_n. Current-bare Gamma drops by at least KL/2 minus that summable error, hence total KL finite and both path flows vanish.",
+  "author_checks": [
+    "Actual m/D/ordinary formulas and produced u/v/w/q domain with honest n>=2 prefix.",
+    "Both exact produced middle/outer velocity ratios and finite outer crossing contradiction; no bound on incoming or middle velocity assumed.",
+    "At most one active wall at the SAME bare posterior threshold by strict alpha*beta<b_n; moving thresholds do not invalidate next-edge memory.",
+    "Next wall energy law requires only positive old pair and current strong domain; all actual later profiles satisfy BOTH wall domains.",
+    "Same-past output comparison, full log-segment 8-Lipschitz estimate and next-only switch charge close an actual finite-history telescope.",
+    "Universal fast payment and cumulative/original identities extend to the path only by continuous fixed-FINITE-index positive approximants, with all limiting denominators positive. No infinite-time interchange occurs.",
+    "Literal matrix X=Pi diag(1/nu) tends to I; canonical Q0=1/v,Q1=ones binds SAME original input/auxiliary, and arbitrary common target total restores (C/3)I with BOTH margins."
+  ],
+  "dependencies": [
+    {
+      "path": "proofs/general/two_reversible_row_metrics/ACTUAL_FAST_STEP_KINETIC_PAYMENT.md",
+      "sha256": "c5628cde6035a318c35697b2df9eedac542325b6a3109542eade0764a762dfa9"
+    },
+    {
+      "path": "proofs/general/two_reversible_row_metrics/ACTUAL_TREE_SWITCH_KINETIC_PAYMENT.md",
+      "sha256": "e122ca353e7d00628b5cd7160225133a714323ea466f30d359d1ddb4775b7e02"
+    },
+    {
+      "path": "lean/general/dynamics/Cycle.lean",
+      "sha256": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f"
+    },
+    {
+      "path": "lean/general/dynamics/Dynamics.lean",
+      "sha256": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2"
+    },
+    {
+      "path": "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "sha256": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8"
+    }
+  ],
+  "peer_gates": "PENDING",
+  "compiler_solver_control_or_numerical_execution": false,
+  "source_execution": "Only proof text creation, source reading and hashes/audit serialization."
+}

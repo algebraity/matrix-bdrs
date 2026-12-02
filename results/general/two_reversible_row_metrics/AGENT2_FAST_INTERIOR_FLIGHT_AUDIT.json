@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "agent": "Agent2",
+  "completed_at_utc": "2026-11-17 03:07:39 UTC",
+  "verdict": "PASS",
+  "source": {
+    "path": "proofs/general/two_reversible_row_metrics/FAST_INTERIOR_FLIGHT_BOUND.md",
+    "sha256": "8cdee5d4a51790560bfa79a57b09df0aced7f176500ef57ea485f9f9838a879f",
+    "sections": 5,
+    "lines": 154
+  },
+  "checks": [
+    "The actual produced profile ratio is a positive weighted average of literal row ratios. The three row cases give the complete L+2A log absorber, independently of any convergence assertion.",
+    "All six quiet off/diagonal bounds give the claimed diagonal/incoming column probability bounds. The logarithm inequalities hold at M>=4, the projected Euclidean force is at most8/M and each signed coordinate-pair force is at most8/M.",
+    "At n>=3 current and previous are produced. For N=ceil8B/h and M>=16N/h, the same chosen signed pair speed remains at least h/2 throughout N hypothetical quiet updates, forcing displacement>=4B inside an interval of diameter2B. This contradiction gives the actual first nonquiet input before N quiet updates finish.",
+    "Every preceding quiet prefix has total actual velocity impulse at most8N/M. No missing long-flight accumulation is discarded, and the pair retains its fast premise until contact.",
+    "The exact nonquiet log edge inequality and the diameter-to-centered-norm implication have the correct directions. A contact edge does not place its second coordinate in the same star chart.",
+    "For fixed h and fixed coefficients, J~L^(3/4), M=J^2 and R=L^(9/10) meet the flight and reference finite-prefix requirements simultaneously. The displayed amplification controls the actual map discrepancy, not an arbitrary accumulated starting error; reference matching, sparse contacts and global coverage remain explicitly unproved."
+  ],
+  "execution_attribution": {
+    "paper_and_stdlib_hash_reads_only": true,
+    "production_control_numeric_trajectory_or_interval_evaluations": 0,
+    "solver_or_compiler_runs": 0
+  },
+  "scope": "Complete analytic gate for an actual fast quiet-flight length/impulse estimate and stated asymptotic compatibility. No global itinerary, eventual-slow conclusion or unrestricted rank-three convergence is inferred."
+}

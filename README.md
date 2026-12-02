@@ -4,7 +4,7 @@ The Bregman Douglas-Rachford splitting method (BDRS), used as a matrix scaling a
 
 ## The shape map
 
-✅ means BDRS converges for every positive matrix of that shape, for all positive marginals and starts; ❌ means a counterexample of that shape has a complete Lean proof; ❌† means a counterexample of that shape is certified by exact interval arithmetic, directly or by splitting rows and columns of the 5×4 example below, with its Lean proof pending; ❔ means open.
+✅ means BDRS converges for every positive matrix of that shape, for all positive marginals and starts; ❌ means a counterexample of that shape has a complete Lean proof; ❔ means open.
 
 | Rows \ Columns | 2 | 3 | 4 | 5 | 6 | 7+ |
 | :-- | :-: | :-: | :-: | :-: | :-: | :-: |
@@ -12,10 +12,10 @@ The Bregman Douglas-Rachford splitting method (BDRS), used as a matrix scaling a
 | 2 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | 3 | ✅ | ❔ | ❔ | ❔ | ❔ | ❔ |
 | 4 | ✅ | ❔ | ❔ | ❔ | ❔ | ❔ |
-| 5 | ✅ | ❔ | ❌† | ❌† | ❌† | ❌† |
-| 6 | ✅ | ❔ | ❌† | ❌† | ❌† | ❌† |
-| 7 | ✅ | ❔ | ❌† | ❌ | ❌ | ❌ |
-| 8+ | ✅ | ❔ | ❌† | ❌ | ❌ | ❌ |
+| 5 | ✅ | ❔ | ❌ | ❌ | ❌ | ❌ |
+| 6 | ✅ | ❔ | ❌ | ❌ | ❌ | ❌ |
+| 7 | ✅ | ❔ | ❌ | ❌ | ❌ | ❌ |
+| 8+ | ✅ | ❔ | ❌ | ❌ | ❌ | ❌ |
 
 ### At most two rows or columns
 

@@ -1,0 +1,33 @@
+{
+  "recorded_utc": "2026-11-17T14:57:04.540591+00:00",
+  "author": "Root",
+  "status": "COMPLETE_FOUR_SECTION_GUARDED_ACTUAL_RETAINED_FORCE_CELL_DERIVATION_FULL_AUTHOR_REREAD_BEFORE_USE_PEER_GATES_PENDING",
+  "source": {
+    "path": ".work/root-three-column-guarded-retained-force-cell.md",
+    "sha256": "36c1dd7d9ca50b070e4a2f3fda8589d44bc4cc01795e27dcf001379b7e0a3e9a",
+    "sections": 4,
+    "lines": 155
+  },
+  "dependencies": [
+    {
+      "path": "proofs/general/three_column_force_cell_work/PROOF.md",
+      "sha256": "f4198c25202dfb401cff92d3475ac8e7502b2b1e1001fcc607f0f5ae254c46d8"
+    },
+    {
+      "path": ".work/root-three-column-third-target-force-cell-reserve.md",
+      "sha256": "07870a8c34a51dc7173069305a9d1c73d4cce13de39fd0834188a7573a21ae11"
+    }
+  ],
+  "author_checks": [
+    "Nextactualforcefraction |fj|/|fi|<=cj/(ci+ck) derivesstrictrelativeerror/rawlogorderforBOTHsigns tau, so wronggapdw>0, notassumedunproven.",
+    "Trueactualnexttree sharedflow|fi| obeyspairtargetw<=(ci+ck)/4; retainedsharedflow|fk|=|fi|+|fj| islargerbutguardderivesretainedw<=1/4.",
+    "Retainedwrongflow-|fj| andwrongweightnonpositivekeptSIGNED; exactforce/J/powerdecompositionscheckedseparatelytauplus/tauminus, noPSDclaim.",
+    "Fornegativew=-a, midvelocityguardt>=d/2 givesD=q_w(t)-q_w(t-d)>=beta d\u00b2/8=d\u00b2/32, directtwocases. Noinvalidglobalqmonotonicityfornegativeweights.",
+    "Sharedqmonotonicity+signedscalaridentity cancelforcepowersandgiveDeltaE_old=-J/2-DP-Dshared-Dwrong; fullactualL+dw\u00b2/32paidwithSAMEfixedbranch.",
+    "Noeverycrossingguard, globalbranchpolicy, automaticadmissibletreealphaJreserveorSsumclaim. Originalmatrices/targets/history/prefixretained."
+  ],
+  "own_mathematical_program_solver_CAS_compiler_or_numeric_execution": false,
+  "metadata_hash_execution_only": true,
+  "independent_full_math_gates": "PENDING_AGENT2_AGENT3_AGENT4",
+  "scope": "Generalpositive m-by-3 oneACTUALguardedstep mayretainoldforcecell energythroughweakcrossing andpayFULLlosspluswronggapreserve; globalall-historyswitchbudgetOPEN."
+}

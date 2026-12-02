@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-17T01:36:05.990436+00:00",
+  "reviewer": "Agent4",
+  "manifest_sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+  "files_verified": 132,
+  "new_bodies_full_read": 29,
+  "new_lines_full_read": 2530,
+  "lean_modules": 123,
+  "local_edges_verified": 180,
+  "declared_tops_checked": 16,
+  "prior_manifest_entries_verified": 196,
+  "new_axioms_or_sorry_detected": false,
+  "own_compiler_runs": 0,
+  "semantic_audit": "AGENT4_LEAN_AUDIT.json"
+}

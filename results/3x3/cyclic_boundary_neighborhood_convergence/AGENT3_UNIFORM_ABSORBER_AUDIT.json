@@ -1,0 +1,27 @@
+{
+  "recorded_utc": "2026-11-17T13:26:19.730627+00:00",
+  "reviewer": "Agent3",
+  "status": "PASS_FULL_INDEPENDENT_MATHEMATICAL_ACTUAL_HISTORY_AND_ORIGINAL_SCOPE_REVIEW",
+  "source": {
+    "path": ".work/agent4-unequal-reverse-cycle-history-absorber.md",
+    "sha256": "a3871fd2db069a5a51fefd4fdcce698c4a855c80bdef9f04e48c4d17b82eea65",
+    "lines": 222
+  },
+  "dependencies": [
+    {
+      "path": ".work/agent4-circulant-uniform-history-absorber.md",
+      "sha256": "18bda7975c8d7504da0eb3c7ba4bad74dce42ab1425988458b79dcc29dfb8679",
+      "lines": 238
+    }
+  ],
+  "checks": [
+    "Every four-section/222-line body read. Independently multiplied all nine inverse cofactors and determinant; Delta>=1-t^3/2>=1/2 and each positive/negative coefficient bound are exact for independent reverses0..t^2/2.",
+    "Actual positive inverse row factors supply the physical cone and smaller-pair bound. All high-arm inequalities use only independent reverse upper bounds: D1/D2, m0/m2, SAME unique bare top, 45/128 strict shortening and top-gap bound. No physical cyclic commutation or global output order assumed.",
+    "Both true switch cases, subsequent reset and honest n>=4 concavity from238 therefore apply to the SAME unequal-response trajectory, with actual weak tie comparisons. Actual tail box is uniform in all reverses and starting pairs; entry times need not be uniform.",
+    "Exact forward-cycle diagonal gauge and all three reverse transformations checked. The coefficient guards are precisely reciprocal two-cycle products<=half forward three-cycle product; canonical transformed pair, raw velocities and current row odds retained.",
+    "Nearby-target response comparison is SAME-input and has log-error range at most2log65/63<1/8. Centering that interval bounds sorted smaller gap and ANY fixed-label signed arm; high actual arm supplies the needed raw-one signed implication without assuming unchanged output order.",
+    "Updated actual constants and decrement1/4 give Brobust=4H2bar^2+2H2bar+cbar/2. The target-perturbed history itself satisfies all hypotheses, not a followed surrogate. No active work or convergence claimed by this absorber alone."
+  ],
+  "own_solver_CAS_probe_numeric_symbolic_or_compiler_execution": false,
+  "frozen_source_or_README_edited": false
+}

@@ -1,0 +1,18 @@
+{
+  "status": "CLOSED_ALL_THREE_FULL_ANALYTIC_GATES",
+  "recorded_utc": "2026-11-17T14:36:10.387718+00:00",
+  "proof": {
+    "path": "proofs/general/three_column_two_edge_transport_correction/PROOF.md",
+    "sha256": "c4e4e8e7385e073e212626b9614106c10c2222a739d477a88d3d549928e2381d",
+    "lines": 162,
+    "sections": 3
+  },
+  "peer_receipts": {
+    "ROOT_ANALYTIC_AUDIT.json": "8a49c7f0113b494bba8729a4d549be77b0d41bb1e3d73647dd25b0bdcb0bc86a",
+    "AGENT2_ANALYTIC_AUDIT.json": "c5b5dec1a68cb3bed2bc4ca35533c9b86684de71219336ae0c21173bcd584c5d",
+    "AGENT4_ANALYTIC_AUDIT.json": "2ea4424101abe3ddfe5b805f76ab412f0fb5e736fe3d8bbe7da36f5fc86af436"
+  },
+  "paid": "Actual missing-edge signed transport has exact nonnegative kinetic endpoint correction boundedV\u00b2/4.",
+  "unpaid": "Time-varying coupled weights and ALL3 finite edge differences remain; no autonomous scalar or physical component path.",
+  "formal_status": "PENDING; no specialized Lean/compiler requested."
+}

@@ -1,0 +1,13 @@
+{
+  "recorded_utc": "2026-11-17T02:12:26.652346+00:00",
+  "reviewer": "root",
+  "status": "PASS FULL MATHEMATICAL AND SEMANTIC REVIEW",
+  "source": "proofs/general/two_reversible_row_metrics/NEAR_DIAGONAL_POSTERIOR_CONTROL.md",
+  "sha256": "f83ffddc451923d0beac436554e1e03053a4f3645ce60d82efdfa5cb6adf7baa",
+  "sections_read": 4,
+  "lines_read": 152,
+  "semantic_review": "Same-input cycle products and three-pair/one-triangle cancellations plus DAG levels yield actual weighted flow bound. Uniform force/velocity/posterior-Jacobian inequalities valid ENTIRE positive cone; no log-radius factor or changing-channel contraction assumed.",
+  "code_or_numerical_runs": 0,
+  "complete_specialized_Lean": false,
+  "universal_rank_three_convergence": false
+}

@@ -1,0 +1,18 @@
+{
+  "reviewer": "Agent4",
+  "reviewed_utc": "2026-11-17T13:25:40.337144+00:00",
+  "status": "PASS_FULL_FIVE_SECTION_MANUAL_ALL_INPUT_SECTOR_GLOBAL_HISTORY_AND_ORIGINAL_BINDING_REVIEW",
+  "source": ".work/agent2-row-involution-sector-convergence.md",
+  "sha256": "fae1f3dbe9e831c61dcaaf4456cb508d9a67a066f4f3305727ae2054a9b32b46",
+  "line_count": 231,
+  "checks": [
+    "Literal row involution swaps only columns0/1, preserves each reflected row target and the same third background; fixed rows and no representative choice handled.",
+    "Both actual half-log derivative bounds rederived, including a<b reversing halves, a=b and ties. Exact V-U squared sign retains original input gap.",
+    "Sum over ALL rows gives exactly2D0/2D1 by the true target-preserving involution, including fixed rows; individual column targets0/1 equal before their ratio cancels.",
+    "Actual global sector gain bound11/16 is derived for every input, so the previously fully reviewed m-by-3 all-pair criterion applies without a scalar/work/local/entry field.",
+    "One strictly increasing F(R) gives literal q=(1,1,R) fixed at F=d; individual row/column margins and unique common normalized limit checked.",
+    "SAME original C/auxiliary/factors and arbitrary positive gauges retain honest transformed Q0=B/v,Q1=B rather than a new vector of ones."
+  ],
+  "scope": "Concrete cross-shape global sector client for the stated reflected-row/target structure and coefficient bound. No general nonsymmetric kernel sector, arbitrary first-two targets, unrestricted three-column convergence or specialized Lean claimed.",
+  "execution": "Full text/manual mathematics and metadata hashes only; no mathematical program, source import, CAS, numerical/interval, solver or compiler."
+}

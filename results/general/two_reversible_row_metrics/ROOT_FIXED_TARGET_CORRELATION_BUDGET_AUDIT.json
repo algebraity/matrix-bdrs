@@ -1,0 +1,18 @@
+{
+  "recorded_utc": "2026-11-17T06:45:56.388520+00:00",
+  "reviewer": "root",
+  "status": "PASS_FULL_MATHEMATICAL_AND_SAME_ORIGINAL_SEMANTIC_REVIEW",
+  "source": "proofs/general/two_reversible_row_metrics/FIXED_TARGET_CONDITIONAL_CORRELATION_BUDGET.md",
+  "sha256": "a22167dd56e45d917135c3261c0474c53965947e1f7d5ee227a04998ccc463c4",
+  "lines_fully_read": 181,
+  "sections_fully_read": 5,
+  "checks": [
+    "Termwise physical cross-ratio bounds give both oriented row-denominator ratios; exact posterior likelihood ratio and global [Gamma^-1,Gamma] bounds checked on arbitrary positive inputs.",
+    "Legendre Fstar divergence is SAME row-fixed joint KL, subtracting column KL gives the stated weighted conditional divergence. Both orientations, global logGamma bound and fixed target weights are retained.",
+    "First-difference identity and signed finite-block endpoint budget checked by direct expansion. Second-difference identity cancels exactly one reverse divergence; the two remaining positive terms and endpoint2logGamma are not dropped or assumed summable.",
+    "Actual p2 prefix, original equal-total normalization, no rank premise for posterior comparison and honest retained full-rank standing scope checked. No convergence or secant-transport payment inferred."
+  ],
+  "specialized_Lean_status": "PENDING_NOT_CLAIMED",
+  "no_numerical_solver_interval_or_compiler_execution_for_this_mathematical_gate": true,
+  "general_all_start_convergence_claimed": false
+}

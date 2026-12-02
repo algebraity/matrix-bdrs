@@ -1,0 +1,22 @@
+{
+  "recorded_utc": "2026-11-17T01:59:46.559595+00:00",
+  "reviewer": "Agent3",
+  "status": "PASS FULL ANALYTIC AND SEMANTIC REVIEW",
+  "source": ".work/agent4-uniform-slow-tail-payment.md",
+  "sha256": "1b218aff9dd3cc7038132cc5e1b1b7a9be8bf7d62e0c9776e8978f48d5e732c5",
+  "sections_fully_read": 6,
+  "lines": 205,
+  "checks": [
+    "Actual V=sumlog(1+R_i) has gradientd=3nu-1 and Hessian sumactual row covariances; actual meanzero T=z-g,g=Plog(3nu), and vnext=v-g have exact SAME-kernel normalization.",
+    "Eventual velocitynorm<=h yields g<=2h, posteriorEoff<=33h, R_i<1/999<delta/4 and a fullclosed radiusrho1/10 ball in intC. C is convexcompact and contains0 ininterior; no growingposition radius entersconstants.",
+    "OnC actual HessV<=6deltaI<I/4 gives A=normsquare/2-V stronglyconvex. Compact constrained conjugate has unique maximizer and globallycontinuous Astar; interior stationarity, inverse Hessian and local convexity ofW are derived only on justified segments.",
+    "Softmax covariance norm<=1/2 gives d<=3g/2. Scalar log remainder and meanzero projection give g-d<=9g^2/4. Fixed-ball contraction derives the interior inverse at every weak-force actual output; strongmonotonicity pays errorg0-g<=3g^2, no linear tau*g term.",
+    "Entire [x,xnext] segment is controlled using the PREVIOUS bare input producingx, while currentforceerror atxnext uses its own CURRENT bare input. Thus W uses onefixedC/storage, D_W>=0 on eachstep, and exact kinetic identity yieldsDeltaE<=-g^2/4. No force-index mismatch or global unconstrained inverse assumption.",
+    "Compact actual absorbing tail and continuousW give lowerbound and sumsquareforce. Global strictconvex/coerciveV onmeanzeroplane plus d->0 gives entire z/x limit and SAME-originalpositivefactors/bothuniformmargins. Eventualslowvelocities is an EXPLICIT premise; recurrentnorm>h/osc>h/2 is only contrapositive, not eventualentry/globalconvergence."
+  ],
+  "compiler_jobs_started": 0,
+  "solver_jobs_started": 0,
+  "numeric_or_symbolic_runs": 0,
+  "specialized_Lean_claimed": false,
+  "unrestricted_global_convergence_claimed": false
+}

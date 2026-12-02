@@ -1,0 +1,33 @@
+{
+  "recorded_utc": "2026-11-17T15:26:57.957254+00:00",
+  "reviewer": "Agent4",
+  "status": "PASS_FULL_FIVE_SECTION_275_LINE_ACTUAL_FIXED_POSITIVE_COLUMN_WHOLE_PHASE_KL_CONDITIONAL_TRANSPORT_AND_LINEAR_SWITCH_REDUCTION_REVIEW",
+  "source": {
+    "path": ".work/agent3-positive-column-phase-work-budget.md",
+    "sha256": "08cbd607e289aad8b729d1d46fa2da7adc1a45ebc259679455779173a10aa132",
+    "lines": 275,
+    "sections": 5
+  },
+  "hypotheses": [
+    "ANY finite positive K on nonempty finite row/column sets; arbitrary positive equal-total original targets, commonly normalized to probability r,c.",
+    "ANY positive cumulative initial pair. First actual marginal p2; work honest n>=3, and bare/marginal uniform floor applies to p4 onward only.",
+    "For the fixed-column phase budget one label is at/above its SAME target at every NEXT marginal in the block. No other force sign/order/velocity condition is imposed."
+  ],
+  "checks": [
+    "Literal raw ratio update Rnext/R=c/pnext gives exact fixed-c-centered zeta increment -h_j-KL(c||pnext). No moving marginal mean or raw-mean boundedness is assumed. Whole fixed-positive-column phase telescopes sum(KL+h_j) to its honest endpoints.",
+    "Recomputed output-ratio bound R=max_jk (cj/ck)max_i Kik/Kij, its >=1 and canonical Q2 first produced index. Both produced profiles at n>=3 give velocity norm B and zeta range +/-2logR, yielding the phase KL allowance 4logR.",
+    "Bare spread R^3 at n>=3 yields each row posterior and actual next marginal >=kmin/(N*kmax*R^3). The rho floor epsilon and upper 1/cmin are valid with original fixed c; no early p2/p3 marginal receives the floor. Taylor/log MVT comparisons yield exact Cg,CJ constants with correct probability orientations.",
+    "Full reread of the rank-free source verified u=Pi logQ=gradPsi(actual p), convex finite conjugate P on all E, correct NEXT-oriented conditional DP, exact global softmax remainder and fixed-target quadratic polarization. No gradPsi inverse or rank assumption enters.",
+    "All A,B,C slacks are genuinely nonnegative. Re-expanded Lambda KL-D=(Jeff/2)+e.dot(vplus)-g.Cc.g/2, proving exact loss identity L=-DeltaQ+Lambda KL-D. Q is not assumed globally monotone. Positive compact output set and finite convex P derive actual Qmax and duration-free sum Jeff/2+DP on the entire fixed-column phase.",
+    "Selected positive NEXT label gives DeltaZ=W-KL-b with W evaluated at the SAME current centered velocity. Substitution derives T=Lambda W+Delta(E-Q-Lambda Z)-Lambda b-D with no missing sign or index. The potential cancels from the correction and both mass bounds give exactly B^2/2+4Lambda logR endpoint width.",
+    "Initial bookkeeping label may be arbitrary because only NEXT positivity is used; setting it equal to the fixed phase column makes every W zero. Finite label count, bounded velocities or overlapping phases do not bound the signed sum W when labels change.",
+    "Eventual fixed above-target column gives total actual KL finite, p->c, u->gradPsi(c), v->0 and bare direction->same target profile. The original total C and SAME K/auxiliary seeds reconstruct explicit positive factors with BOTH original margins. Singleton case is correctly immediate.",
+    "Result is an actual all-shapes history budget and exact reduction to LINEAR label-switch work, not an all-history label policy, unrestricted convergence theorem, new terminal/entry or mathematical/numerical/formal certificate."
+  ],
+  "dependency_pins": {
+    "proofs/general/proximal_quiet_entry/EXACT_LOGMEAN_WORK.md": "6e9f0f8f8903b21d5b6aaa9f8b18a1db4d1abfb1703a97c61c9c0aa722ba424e",
+    "proofs/general/two_reversible_row_metrics/RANK_FREE_FIXED_TARGET_SLOW_WORK.md": "a1b46be3bf44d9abd3ac32d5b6bcc3bb73facfcd44cc96764aa50345fd108aa1"
+  },
+  "execution": "Complete independent manual mathematical, original/prefix/constant and finite-block review; metadata hashing only. No mathematical program, solver/CAS, coefficient/parameter/trajectory/interval or compiler execution.",
+  "errors": []
+}

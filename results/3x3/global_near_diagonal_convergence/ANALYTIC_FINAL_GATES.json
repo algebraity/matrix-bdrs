@@ -1,0 +1,27 @@
+{
+  "recorded_utc": "2026-11-17T03:47:17.894813+00:00",
+  "status": "CLOSED_COMPLETE_UNCONDITIONAL_ANALYTIC_NEAR_DIAGONAL_CONVERGENCE",
+  "main_proof_sha256": "fd6f8f9be2f3b377f14438e59efbdefba331bceb0756fba2e80c3ba9df0f6f8b",
+  "source_manifest_sha256": "d5dd07ba0590d0c2175920e718b511cd7bc63fe9862e28f0f2c0831c98274bce",
+  "main_full_peer_reviews": {
+    "ROOT_ANALYTIC_AUDIT.json": "1d489291da446d5c9ce246dd2487ceae2fc7b39eb9d9333f418eaef23a58cee5",
+    "AGENT3_ANALYTIC_AUDIT.json": "b6dbd235f2ddf89f18fbb34ee0f0f65f707f7d61ef572211225030811974858c",
+    "AGENT4_ANALYTIC_AUDIT.json": "57d1b54e48a01ea15c9d507cc927200f7f0a5a28972d7f8b404889b99f8e2ff0"
+  },
+  "explicit_curvature_reviews": {
+    "AGENT2_EXPLICIT_CURVATURE_AUDIT.json": "86bc7d61c679bc1a01a7f077744ae8a6d29be0ebf68e06d971ae2af5b6fed911",
+    "AGENT3_EXPLICIT_CURVATURE_BOUND_AUDIT.json": "b1221570d9b4272145076c4af807a2c3c35118c9de3621b6e46f48dc90285b2b",
+    "AGENT4_EXPLICIT_CURVATURE_AUDIT.json": "50a5fe7581bbc7104da41f12f885927e2e6e88205bbdb2c672dfcbf65c589c7c"
+  },
+  "explicit_threshold_reviews": {
+    "ROOT_EXPLICIT_CONVERGENCE_THRESHOLD_AUDIT.json": "71221c2b7c2d80319ffc2993ae9a2bbf319c27a23c6add8ba5084899fca0feac",
+    "AGENT2_EXPLICIT_CONVERGENCE_THRESHOLD_AUDIT.json": "740894cac7058ad353b45d69361b5f0651a22c2216054324297682939aca3173",
+    "AGENT3_EXPLICIT_CONVERGENCE_THRESHOLD_AUDIT.json": "b3887562cba034559657e9627ba28ba951486d7812edc8425e100199a84c991d"
+  },
+  "all_canonical_ingredient_hashes_match": true,
+  "entry_work_switch_or_future_velocity_premise_remaining": false,
+  "scope": "For EVERY fixed sixpositiveaij, oneepsilon0>0, EVERY0<eps<epsilon0, ALLpositivecumulativepairs andliteraloriginalauxiliaries, BOTHuniformoriginalmarginsC/3atANYC>0; SAMEK/positivefactors/wholehistory. Explicitfiniteformulaforepsilon0 suppliedwithoutnumericalevaluation.",
+  "new_specialized_Lean_completed": false,
+  "unrestricted_positive3x3_convergence_claimed": false,
+  "numerical_or_solver_run_used": false
+}

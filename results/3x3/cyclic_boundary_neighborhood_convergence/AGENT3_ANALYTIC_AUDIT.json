@@ -1,0 +1,34 @@
+{
+  "recorded_utc": "2026-11-17T13:26:19.731028+00:00",
+  "reviewer": "Agent3",
+  "status": "PASS_FULL_INDEPENDENT_MATHEMATICAL_ACTUAL_HISTORY_AND_ORIGINAL_SCOPE_REVIEW",
+  "source": {
+    "path": "proofs/3x3/cyclic_boundary_neighborhood_convergence/PROOF.md",
+    "sha256": "1433bfff47c95b83fe6bd57f776868acaa603245f75f62267204d55d7067adf1",
+    "lines": 324
+  },
+  "dependencies": [
+    {
+      "path": "proofs/3x3/symmetric_complement_convergence/PROOF.md",
+      "sha256": "52b6b36b8a8f8ab72dfac0c9177b77d6b9488b5161022d61d916d5b66908dbdd",
+      "lines": 374
+    },
+    {
+      "path": ".work/agent4-unequal-reverse-cycle-history-absorber.md",
+      "sha256": "a3871fd2db069a5a51fefd4fdcce698c4a855c80bdef9f04e48c4d17b82eea65",
+      "lines": 222
+    }
+  ],
+  "checks": [
+    "Every seven-section/324-line body read. Exact analytic52b theorem includes nonnegative a1 ALL positive pairs; fixed ROW permutation P*(I+P)=J-I with uniform base row targets preserves the entire same-input ordinary map and arbitrary initial pair. No positive-only Lean top is used at zero entries.",
+    "Direct physical derivative at K0=I+P derived as K0^T*K0/4=(I+J)/4, hence anchored ordinary derivative I/4. Weighted current-first product norm max(normx,(2/3)normy) gives7/8, not an assumed positive-base local frame.",
+    "Finite denominator positivity gives actual joint C1 near base and a full CLOSED-ball15/16 derivative bound. Convex MVT and center drift a/64 derive true strict self-map61a/64 and unique Banach fixed pair within a/4. Equal target totals force its projective eigenvalue exactly one.",
+    "Actual-tail uniform absorber normalization independently checked: forward f_i in(.5,2), t in(.5,2), diagonal E in(1/16,16), each reverse<=1/8. For t>1 the exact Jreverse*P^2 row operation, column reversal and overall1/t scale also PERMUTE nonuniform row/column targets correctly, giving tprime=1/t and reversed coefficients<=tprime^2/2. No uniform-target row-permutation shortcut used there.",
+    "Brobust(tprime)<=Brobust(.5) and diagonal logrange<=log256 give ONE compact actual eventual-tail pair box for every nearby positive parameter and arbitrary initial pair. No arbitrary-box self-map, uniform entry time or all-input boundary image compactness asserted.",
+    "Boundary all-pair attraction plus joint continuity of EACH finite iterate gives open parameter/state entry neighborhoods. A finite cover of the fixed compact actual-tail box yields actual finite entry into the derived local basin for every history. No infinite-time continuity interchange or approximate/restarted orbit used.",
+    "All original K/r/c/v are retained. Whole anchored convergence, positive fixed column and exact original mass reconstruction give positive factors/BOTH original margins; common target scale3/C cancels from response only, final matrix uses actual original r,c. Positive diagonal gauges inherit all-pair coverage with their OWN canonical starts.",
+    "Conclusion is a genuine joint open one-sided positive neighborhood of zero-entry I+P, including nonsymmetric entries and nonuniform equal-total targets, with qualitative width independent of reverse s. It does not settle all positive kernels or general signed T; specialized Lean and numerical radius are expressly pending."
+  ],
+  "own_solver_CAS_probe_numeric_symbolic_or_compiler_execution": false,
+  "frozen_source_or_README_edited": false
+}

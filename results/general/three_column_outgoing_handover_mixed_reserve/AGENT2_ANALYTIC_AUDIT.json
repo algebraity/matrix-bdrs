@@ -1,0 +1,31 @@
+{
+  "recorded_utc": "2026-11-17T15:19:23.035785+00:00",
+  "reviewer": "Agent2",
+  "status": "FULL_FOUR_SECTION_168_LINE_ACTUAL_MIXED_OUTGOING_HANDOVER_RESERVE_MATH_HISTORY_AND_SCOPE_PASS",
+  "source": {
+    "path": ".work/agent4-outgoing-handover-mixed-reserve.md",
+    "sha256": "cfe19d081efafd3bab81738b1691a5b35c460cd5975eaa1050e17b26fba20f7f",
+    "sections": 4,
+    "lines": 168
+  },
+  "complete_dependency_read": {
+    "path": "proofs/general/three_column_turning_vertex_handover/PROOF.md",
+    "sha256": "d1a32823cc9919ad60f31d10608d6001c8671796e29c2684c27ff570aa449244",
+    "scope": "All224 lines independently reviewed in Agent2 gate5d6f1d5a; public canonical exact copy checked."
+  },
+  "read_scope": "Every168 source line read; outgoing-centered geometry, four-regime hinge bound, all-sign force work, uniform positive-phase log inequality and negative-force clock independently rederived. No mathematical execution.",
+  "checks": [
+    "1-2: SAME next marginal, uniform or nonuniform fixed original targets and actual n>=3 quantities retained. Both tau signs use exact outgoing r,x; old unshared gap a=r/2+(D-E)-3x/2, new b=r/2+3x/2, shared old r+D/newr. Force power=q*r+(3/2)Fj*x and eta agree with full224 source.",
+    "2: If x<=0, ordered D-E>=0 makes old unshared hinge at least new and force remainder favorable. If x>0, the four regimes of z relative to +/-s prove positivepart-square difference<=4s*z_++s^2. Substitution yields the displayed mixed cost (3/8)r_+X+(9/32)X^2 with no dropped linear mixed term.",
+    "2: Shared scalar minimum pays eta Jeff for all actual r. Combining exact force powers gives DeltaE<=-eta J-DP+C+(3/2)FjX and correct SAME S-D_NEW bound. Algebraic q/D is not substituted as a physical edge mass.",
+    "3: Only uniform targets/tau+ specialized. Actual order gives pi>=pj=t>=1/3 and pk>0, hence t<1/2. Concavity of u(1-t-u) on pi>=t bounds pi*pk<=t(1-2t). Centering yields gj>=one-thirdlog[t/(1-2t)]>=3Fj via explicit positive second derivative. All force-boundary cases included.",
+    "3: Actual xold=x+gj>=x. For x>0,1.5Fj*x<=0.5gj*x<=(xold^2-x^2)/4; if x<=0, zero left and monotone positivepart gives same inequality. Thus force-times-outgoing-velocity cost is paid by actual coordinate kinetic decrease on qualifying steps, not doublecounted as entropy.",
+    "3: On honest fixed-label ordered positive NEXT-force phase, actual r decreases byD and x decreases bygj. C is monotone in both positiveparts, hence nonincreasing along velocity states. Source explicitly does NOT replace sumC by its drop or remove phase-entry charges; coordinate identity telescopes only on common-phase blocks.",
+    "4: For uniform tau-, x-xold=gj=hj+K<=K, with K=-meanh=KL(uniform||pnext)>=0 and hj<=0. Negative-force coordinate may increase; no false positive-phase monotonicity or free entropyclock compensation used.",
+    "4: Other targets/signs retain explicit all-sign mixed charge only. No global policy, phase-entry sum, raw-order occurrence, pure-square bound, component history, new convergence family, solver/Lean or numerical claim inferred."
+  ],
+  "mathematical_gap_found": false,
+  "own_compiler_solver_CAS_project_import_coefficient_or_numerical_execution": false,
+  "frozen_source_or_README_edit": false,
+  "scope": "All-sign ordered actual handover with explicit mixed outgoing charge, and a truly paid coordinate-force term on uniform positive phases. Mixed phase entries and negative entropy clock remain open."
+}

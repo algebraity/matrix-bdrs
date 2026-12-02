@@ -1,0 +1,24 @@
+{
+  "recorded_utc": "2026-11-17T12:16:22.147829+00:00",
+  "reviewer": "Agent2",
+  "status": "PASS_FULL_FOUR_SECTION_179_LINE_ACTUAL_PAIR_CONSTRUCTED_REFERENCE_AND_FINITE_POSITIVE_CONTACT_WORK_TEST_ONLY",
+  "source": {
+    "path": ".work/agent4-path-actual-pair-core-entry.md",
+    "sha256": "038ce25881258a0ed96e6820995680c02f7be3a6c68fea5212aac30c00ac7288",
+    "lines": 179
+  },
+  "full_checks": [
+    "Positive actual pair plus u<1,v<1 gives positive u,v and well-defined F. Its sublevel gives eta0>16/25, u,v<9/25, velocity ratio<4 and g=1-2u-v+3uv>7/25 by the two explicit u regions.",
+    "I independently inverted all three PATH column denominators: w0=1/X,w1=(1-u)/(Xu),w2=(1-u)(1-v)/(Xuv). Their positive inverse produces exactly the displayed b0,b1,b2 and S_K0(b)=Qcur. Qolder=Qprev^2/b therefore gives a genuine base prefix with this OWN pair, without claiming it was the perturbation earlier history.",
+    "The current-only trace activation is legal after that constructed output; reference sublevel persistence and the D velocity bound are derived for every future step. No two-sided complete collision or additional produced Qprev is assumed.",
+    "Observed inward crossing plus the velocity ratio gives qcur<4epsilon,qprev>epsilon/4. Current u>2epsilon/(1+2epsilon) and bare u*h/r>ueps/4 force each core D increment>meps. Bounded D derives finite first exit and the stated N.",
+    "The sole initial previous profile has u*r/h>epsilon/8, qprev>epsilon/4 and all coordinates<2; all subsequent core profiles have stronger guards. Thus pair component ratios<=16/epsilon and bare ratio<=M0 are valid throughout the derived finite prefix.",
+    "Finite same-pair reference prediction q>=qstar yields alpha>=ustar/(4+ustar) and actual KL>=kstar. This is an explicit conditional finite test, never automatic global overlap.",
+    "Zero initial comparison error, the unchanged six-Lipschitz physical bias bootstrap and qtol<=kstar/28 derive actual F drop>=3kstar/4. Both actual endpoint wall guards are legal; total static cost864sqrt(epsilon)<kstar/4 leaves net>=kstar/2.",
+    "Exact chiral coordinate binding preserves original targets, seeds, velocities and matrices. All-start occurrence, long flights, other contacts, large amplitudes and global cyclic assembly remain explicit open obligations."
+  ],
+  "execution_boundary": {
+    "Agent2_import_control_solver_CAS_compiler_or_numeric_runs": 0,
+    "frozen_bytes_changed": []
+  }
+}

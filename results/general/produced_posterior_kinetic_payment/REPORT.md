@@ -1,0 +1,13 @@
+# Verified physical step inequalities for every positive 3×3 matrix
+
+Completed final reconciliation UTC: 2026-11-17T04:02:58.677931+00:00. **Full Lean verification is complete for these step inequalities and the finite signed ledger. This is not an unrestricted convergence theorem.**
+
+For every strictly positive 3×3 input, the ordinary produced state has raw column masses between 3/7 and 15/7. The proof derives the actual harmonic velocity identity, its extremal bounds and produced trace growth at most seven. These imply the same actual kinetic quantity loses at least the normalized column KL minus log seven. Theorems also quantify force changes and rare-column payments.
+
+The proof constructs the cumulative history from every positive original auxiliary initialization. It derives the exact relation to the original matrix and arbitrary common total C>0 with uniform original margins C/3; payment starts at original time one. The finite original ledger retains every nonfast increase. No assumed history, infinite work bound, eventual small velocity or convergence premise appears. Neither convergence nor an infinite summability conclusion follows from this package alone.
+
+The complete [before-code route](../../../proofs/general/produced_posterior_kinetic_payment/FORMAL_ROUTE.md), [formalization explanation](../../../proofs/general/produced_posterior_kinetic_payment/VERIFICATION.md), and [seven Lean bodies](../../../lean/general/produced_posterior_kinetic_payment/ProducedOriginalPayment.lean) describe the physical scope. The [frozen manifest](LEAN_SOURCE_MANIFEST.json) records 21 modules, 26 files, seven new bodies with 843 lines and 22 named top theorems. Every named top uses exactly propext, Classical.choice and Quot.sound.
+
+All three independent full mathematical source reviews passed. Agent3 and root each ran the unchanged complete canonical driver in a separate private copy with an empty project cache; installed Mathlib objects were reused read-only. The two builds completed at 03:53:22 and 03:55:53 UTC on 2026-11-17, each with 21 zero compiler exits and 50 distinct allowed axiom reports. The logs are byte-identical. All main and both private source copies, nonempty compiled objects, and all 153 prior terminal-entry plus 17 elementary source pins were rechecked. [Root final gates](ROOT_FINAL_GATES.json) and [author final gates](AGENT3_FINAL_GATES.json) retain the evidence. No extra build was run during reconciliation.
+
+The new near-diagonal convergence theorem and shorter delayed-trace criterion retain their separate analytic status; their complete specialized Lean proofs are pending. Arbitrary positive 3×3, 3×n and m×3 convergence remains open. No README change was made.

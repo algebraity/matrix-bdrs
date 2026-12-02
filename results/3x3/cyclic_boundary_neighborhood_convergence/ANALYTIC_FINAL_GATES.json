@@ -1,0 +1,59 @@
+{
+  "recorded_utc": "2026-11-17T13:28:53.722029+00:00",
+  "status": "ALL_SIX_FULL_INDEPENDENT_MATHEMATICAL_ACTUAL_HISTORY_TARGET_AND_ORIGINAL_GATES_CLOSED",
+  "sources": [
+    {
+      "reviewed_source": "proofs/3x3/cyclic_boundary_neighborhood_convergence/PROOF.md",
+      "canonical_source": "proofs/3x3/cyclic_boundary_neighborhood_convergence/PROOF.md",
+      "sha256": "1433bfff47c95b83fe6bd57f776868acaa603245f75f62267204d55d7067adf1",
+      "lines": 324,
+      "authored_in_canonical_location_before_use": true
+    },
+    {
+      "reviewed_source": ".work/agent4-unequal-reverse-cycle-history-absorber.md",
+      "canonical_source": "proofs/3x3/cyclic_boundary_neighborhood_convergence/UNIFORM_ABSORBER.md",
+      "sha256": "a3871fd2db069a5a51fefd4fdcce698c4a855c80bdef9f04e48c4d17b82eea65",
+      "lines": 222,
+      "byte_identical": true
+    }
+  ],
+  "full_independent_gates": {
+    "PROOF.md": {
+      "ROOT": {
+        "path": "results/3x3/cyclic_boundary_neighborhood_convergence/ROOT_ANALYTIC_AUDIT.json",
+        "sha256": "bb6d3ff9c0b2465beecf723bd923ffc0bcc9e9babbad529eb02fbc9febfe48c0",
+        "status": "PASS_FULL_SEVEN_SECTION_ANALYTIC_MATHEMATICAL_ACTUAL_HISTORY_TARGET_AND_ORIGINAL_REVIEW"
+      },
+      "AGENT2": {
+        "path": "results/3x3/cyclic_boundary_neighborhood_convergence/AGENT2_ANALYTIC_AUDIT.json",
+        "sha256": "cc6dc4256fa2d1222ac23fcf74bc9c035fb64a7fe774f60b5a78caebe436e649",
+        "status": "FULL_7_SECTION_324_LINE_GLOBAL_ANALYTIC_MATHEMATICAL_AND_SAME_ORIGINAL_HISTORY_PASS"
+      },
+      "AGENT3": {
+        "path": "results/3x3/cyclic_boundary_neighborhood_convergence/AGENT3_ANALYTIC_AUDIT.json",
+        "sha256": "66ecb21d4f1697741a9f9c31b6c79e8e399dd914c2ee25e385370a692c8f5284",
+        "status": "PASS_FULL_INDEPENDENT_MATHEMATICAL_ACTUAL_HISTORY_AND_ORIGINAL_SCOPE_REVIEW"
+      }
+    },
+    "UNIFORM_ABSORBER.md": {
+      "ROOT": {
+        "path": "results/3x3/cyclic_boundary_neighborhood_convergence/ROOT_UNIFORM_ABSORBER_AUDIT.json",
+        "sha256": "fba382b4f2ce173d1415faae15f1f4014dd84f993072bfc22f361de67b559cfb",
+        "status": "PASS_FULL_INDEPENDENT_MATHEMATICAL_ACTUAL_HISTORY_TARGET_AND_SCOPE_REVIEW"
+      },
+      "AGENT2": {
+        "path": "results/3x3/cyclic_boundary_neighborhood_convergence/AGENT2_UNIFORM_ABSORBER_AUDIT.json",
+        "sha256": "314405cc3b0d78df217c11d794df9866baeabc21e916f7546e1f939ddbd05c41",
+        "status": "FULL_4_SECTION_222_LINE_MATHEMATICAL_ACTUAL_HISTORY_AND_GAUGE_PASS"
+      },
+      "AGENT3": {
+        "path": "results/3x3/cyclic_boundary_neighborhood_convergence/AGENT3_UNIFORM_ABSORBER_AUDIT.json",
+        "sha256": "e6ffc6429612382b50ea0ee48c6cac27d7c60cc55ba73b98764b456009a93e7c",
+        "status": "PASS_FULL_INDEPENDENT_MATHEMATICAL_ACTUAL_HISTORY_AND_ORIGINAL_SCOPE_REVIEW"
+      }
+    }
+  },
+  "new_proof_lines": 546,
+  "specialized_Lean": "PENDING_NOT_CLAIMED",
+  "scope": "Joint positive all-start convergence neighborhood of nonnegative cyclic boundaryI+P, with nearby possibly different row/column target shapes at any common total. Not unrestricted positive small-shape convergence."
+}

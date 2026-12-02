@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "agent": "Agent2",
+  "completed_at_utc": "2026-11-17 02:10:18 UTC",
+  "audit_kind": "full_independent_prototype_and_control_source_read_before_execution",
+  "verdict": "PASS",
+  "review_packet": {
+    "path": "results/general/finite_iterate_convergence_certificate/COFACTOR_IMPLEMENTATION_REVIEW_PACKET.json",
+    "sha256": "840fd2421fb5d4773c60ef2b63e17744d98ae30edc8b5c785e29bfe144043323"
+  },
+  "new_sources_fully_read": {
+    "code/general/finite_iterate_convergence_certificate/cofactor_graph.py": {
+      "sha256": "23f969a1d4347fc9d5a17b389079d41f74831e37db3dfdd1ca1c56dd0aab3066",
+      "lines": 139
+    },
+    "code/general/finite_iterate_convergence_certificate/check_cofactor_graph.py": {
+      "sha256": "3731340389ec9fdfb4d99d2ce52625366a0dae68d6c096a8184c41c1500fb2fe",
+      "lines": 150
+    }
+  },
+  "source_closure": {
+    "cofactor_mathematical_manifest_sha256": "46fb39fab87c22b8e673ef2c98671ea0e3bb004c30a736b00cb538c7bf1c14a1",
+    "all_thirteen_math_file_pins_held": true,
+    "all_three_corrected_math_review_pins_held": true,
+    "old_entry_implementation_manifest_sha256": "438dc654bcb22975b05582163954852bde96c917b258b60837cc7b7809e0b8f7",
+    "all_twenty_six_old_entry_file_pins_held": true,
+    "neighborhood_manifest_sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+    "all_one_hundred_thirty_two_neighborhood_file_pins_held": true,
+    "new_source_hashes_and_line_counts_match_packet": true
+  },
+  "semantic_checks": [
+    "All six calibration A/M01 polynomials match corrected16f. A12 contains only d2; M01_pair12 retains its correct d1 term. The source includes an explicit independent A12/d1 regression control.",
+    "The generic pair loop includes each unordered pair once for arbitrary positive finite row count and unequal positive row weights. The coefficient has the correct negative final sign, row-weight product, A factor, D2 inverse square and both row-mass inverse squares.",
+    "The bare B0,B1 expressions retain general z2, with the exact eta correction and M10=-M01. The third partial uses B2=-(A*z0+M12*z1) with M12=eta_correction-M10, so its antisymmetric signs are correct.",
+    "Generic kernel, row-weight and input intervals have explicit positive guards. Optional eta/minor enclosures have a stated SAME-model precondition; the actual calibration caller constructs them from the proved literal source instead of trusting supplied external data.",
+    "The same actual extrapolated state and four dz derivatives chain q0,q1 into the first ordinary DG row, intersecting only the OLD full-Y first row. The old small-eta E derivative and exact lag-copy rows are unchanged.",
+    "The centered form retains the whole parameter interval at its exact signed state center and uses the refined OLD full-domain derivative. The next previous state copies OLD current. No interval-cap derivative or center derivative replaces actual DG.",
+    "Ordered products use the existing ordinary left multiplication and OLD lag rows. The final derivative factor has no extra next-state centered evaluation. No sign cap, old-bound fallback or full-cover verdict was added.",
+    "Independent generic expectations differentiate the raw D sums directly, not paired cofactors. One through four rows, unequal weights, reversed row order, nonunit z2 and all three partials are covered by the written controls.",
+    "Independent calibration endpoint minors, A12 regression and exact eta-zero/z0=z2 cancellation are separately checked in the control source.",
+    "Eighteen written physical full-composition product controls compare all 288 entries with the frozen original-profile Fraction AD. Joint uncertain-parameter/signed-state vertices, OLD-current copy and a coarse positive-denominator guard failure are also covered.",
+    "The module is only a prototype graph/control interface. It contains no authenticated full-cover runner or certificate acceptance path; those require separate reviewed integration. No written control outcome was executed or claimed by Agent2."
+  ],
+  "dependencies": "Frozen dyadic primitives, interval_sum, BASE, natural_stage, signed_centers_and_offsets, ordinary_left_product and original-profile physical_return were previously fully read and their old entry pins remain unchanged.",
+  "execution_attribution": {
+    "source_text_and_stdlib_hash_reads_only": true,
+    "production_module_imports": 0,
+    "control_or_diagnostic_runs": 0,
+    "interval_or_candidate_evaluations": 0,
+    "numeric_or_solver_runs": 0,
+    "compiler_runs": 0
+  },
+  "scope": "Before-execution source/math gate for the corrected cofactor prototype only. No passing cover, global convergence radius, performance claim, executed regression or physical Lean binding is supplied."
+}

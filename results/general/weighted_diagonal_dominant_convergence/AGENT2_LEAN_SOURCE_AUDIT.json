@@ -1,0 +1,374 @@
+{
+  "reviewer": "Agent2",
+  "recorded_utc": "2026-11-17T09:36:55.166070+00:00",
+  "status": "PASS_FULL_SEVENTEEN_BODY_ACTUAL_MATHEMATICAL_SEMANTIC_API_DRIVER_AND_FROZEN_CLOSURE_SOURCE_GATE",
+  "manifest": {
+    "path": "results/general/weighted_diagonal_dominant_convergence/LEAN_SOURCE_MANIFEST.json",
+    "sha256": "b1c251027c1e561726ef6180e0852e785e7c42f99f31a9d76761cdef050e2f17"
+  },
+  "counts": {
+    "new_bodies_fully_read": 17,
+    "new_lines": 1915,
+    "current_pins": 41,
+    "literal_modules": 28,
+    "actual_edges": 34,
+    "named_printed_tops": 45,
+    "inherited_bodies": 11,
+    "prior_reference_entries_with_overlap": 1009,
+    "actual_project_API_pins": 11,
+    "installed_API_pins": 25
+  },
+  "source_files": {
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedParameters.lean": "b0987a40fb69af66780a809f6bf4f8d3674660e7f1173c960750d138234490fe",
+    "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean": "7f856817709de5779ef7fabf2cea67533420e71dccc6d3340f9fec3408c8f19f",
+    "lean/2xn/conditional_kappa_sign/GramMoments.lean": "a47aa90f38f3389c7ff382227159c7cdf8f01d263fb714bad9dd4d9091ea5492",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteSums.lean": "e3b986216fd1f3f5f4bbdd57d86c2112e6d4e93e4a3c8525b412285986c99049",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedResponse.lean": "62a4a9359955b7d43404e5214087576fc27b6badaccf1c069be6c2c89be1fdae",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteTrace.lean": "4f9bddbbed3ab2aceebb0b6f24b1c678df235b3a0b443aba7bf58acf7f3853d3",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedHistory.lean": "c0424a9d78180d6f810626e1128b645c34bea77dbd6ec6fccc6252e56cf524bc",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedSqrtResponse.lean": "113dc4ca24580f47b39d7306fc2094348a87f6ab5bd613a9bc7dd3c7275dc6ee",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteLoss.lean": "ea85b4c78bd9e3643df8b2470812686658c757d9ae0fa503676db317898f705d",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedContinuity.lean": "ac7b58e13041b2cded2c96eaeb2d41b3d8ce03c6f3753b85562214d39b21e00d",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedCompact.lean": "78edddec8354966ff135a71b0b5edfc01c7dbeaa45370c2b2a7a796852bc9027",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedStorageLower.lean": "3be84a1bf958e4a7ebbabe1f290b7e308c8390da9ad174e0a436d3aea6f1121e",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedTrace.lean": "b233b53490f6cc9ba474b5125b47fab6757efe2049cd0468ace04b75008e67e6",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedConvergence.lean": "02aca459cde37b27ded3d2bea46bf73b9a97e6be45a18d0a392980713550e3d9",
+    "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean": "09c9634b80c26624e773315fba1256b6feda376ecbcc98d27ab31b225f9d2170",
+    "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean": "913897ef7c56dd16d8aac7d5d42b2bb465871443eb6fc7d5232f57fadd3f7164",
+    "lean/general/marginal_overlap_convergence/LogPath.lean": "213f53aa23d957572f3f86e0563bc1b67058a38c33d824284e0d903436cafb3f",
+    "lean/general/marginal_overlap_convergence/Oscillation.lean": "45be416513c57ef00931e0c0bd24d453775fd1b5b66f95fa9276f11506d70a93",
+    "lean/general/marginal_overlap_convergence/GlobalConvergence.lean": "fe116c45777b1d31f60932b340d7b57916fdaa5d7825bff72294cb873e1bbd76",
+    "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean": "994f1e0ecb38e8c5f63aee4a9444b01bdf2d74abfeeb1ec5e1cfcb5c1bbfecdf",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedAllPairs.lean": "ec329858043b8782b6fe33ce54d82ed25f3449100442a7098d165490dca13a03",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedOriginal.lean": "b67c7a83332e170f8dd4aece2501b10dfc8c7d0633290b059e4474c477a38440",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedGauge.lean": "6bab59929c1b479e5f72b186bad015f1116b8cad1afd64cb37d1f4556a71eeb6",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedRank.lean": "58ab71c4257c4db5285aa5a66c24ad07b187436353aa930ebbb670d470e78853",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedSymmetricClients.lean": "9503ef8c25956213bfef2947d2d78bc9e39c290e7ee5833321452504c6d34d2d",
+    "code/general/weighted_diagonal_dominant_convergence/check_lean.sh": "01a7e339892898da33e56aeeb35ac9b1c8e9675eabe4fd74a8c2bf672f6f45eb",
+    "code/general/lean/check.sh": "130172884add6046fbc2183a354c23bca6c0520d85d2d5b73d5e824f501446ff",
+    "proofs/general/weighted_diagonal_dominant_convergence/PROOF.md": "3b79d19445683f2f7e0375d567198806b888d8cc368490d72976a9d87c5b66c8",
+    "proofs/general/weighted_diagonal_dominant_convergence/FORMAL_ROUTE.md": "8a4d0a08174d63f8735ef56951f084d612137ae3024a9aa2a55858f042e90b58",
+    "proofs/general/diagonal_dominant_symmetric_convergence/TRACE_ENTROPY_INEQUALITY.md": "18ada92a2cccb2e8c6d9f8cfc119c04b763119e428d754a73a25ead533906f59",
+    "proofs/general/diagonal_dominant_symmetric_convergence/PROOF.md": "0f21fad376061440afbd4252b3962781e085348c88842bc1b18591260746ff03",
+    "results/general/weighted_diagonal_dominant_convergence/ANALYTIC_SOURCE_MANIFEST.json": "dd6d79e2c6749087712d78b966f1c29be1139d35f170468e6d19d1cc19d4a429",
+    "results/general/diagonal_dominant_symmetric_convergence/ANALYTIC_SOURCE_MANIFEST.json": "f519435d9461edba05dfbb2807f0336c3213fdd29a37244a2496db63a5c41380",
+    "results/general/weighted_diagonal_dominant_convergence/AGENT3_FORMAL_ROUTE_SOURCE_CHECK.json": "5b5e39a485ff6a75fdd21e849eefc6f1548a8fd3cff312dc3415b9a8b66ba912",
+    "results/general/weighted_diagonal_dominant_convergence/ROOT_FORMAL_ROUTE_FINAL_GATES.json": "6e99ffab685c5f7cd36d468551e6c945985563533bf3f26b6e24259fe1b57b37",
+    "results/general/weighted_diagonal_dominant_convergence/ROOT_FORMAL_ROUTE_AUDIT.json": "a95aa26de1188d11ef66621b63cdedf060bf8436fe66cba59e67b334f654bcfa",
+    "results/general/weighted_diagonal_dominant_convergence/AGENT2_FORMAL_ROUTE_AUDIT.json": "3ff940b23a8458df5c143009ab4f658eb5e4f632fff13737ed39bd41bc992805",
+    "results/general/weighted_diagonal_dominant_convergence/AGENT4_FORMAL_ROUTE_AUDIT.json": "946d042dab70c6a83f9cca66455bf5d4b372df6b1e96ae18f5ed7e87ceb1cb98"
+  },
+  "dependency_order_rederived": [
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedParameters.lean",
+    "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean",
+    "lean/2xn/conditional_kappa_sign/GramMoments.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteSums.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedResponse.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteTrace.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedHistory.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedSqrtResponse.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteLoss.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedContinuity.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedCompact.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedStorageLower.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedTrace.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedConvergence.lean",
+    "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean",
+    "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean",
+    "lean/general/marginal_overlap_convergence/LogPath.lean",
+    "lean/general/marginal_overlap_convergence/Oscillation.lean",
+    "lean/general/marginal_overlap_convergence/GlobalConvergence.lean",
+    "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedAllPairs.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedOriginal.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedGauge.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedRank.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedSymmetricClients.lean"
+  ],
+  "actual_local_edges_rederived": [
+    [
+      "lean/general/dynamics/Dynamics.lean",
+      "lean/general/dynamics/Cycle.lean"
+    ],
+    [
+      "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "lean/general/dynamics/Dynamics.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedParameters.lean",
+      "lean/general/projective_reduction/ProjectiveReduction.lean"
+    ],
+    [
+      "lean/2xn/conditional_kappa_sign/GramMoments.lean",
+      "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteSums.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedParameters.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteSums.lean",
+      "lean/2xn/conditional_kappa_sign/GramMoments.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedResponse.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteSums.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteTrace.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedResponse.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedHistory.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteTrace.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteLoss.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteTrace.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteLoss.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedSqrtResponse.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedContinuity.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteLoss.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedCompact.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedHistory.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedCompact.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedContinuity.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedStorageLower.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteSums.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedTrace.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedHistory.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedTrace.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteLoss.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedTrace.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedStorageLower.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedConvergence.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedCompact.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedConvergence.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedTrace.lean"
+    ],
+    [
+      "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean",
+      "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean"
+    ],
+    [
+      "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean",
+      "lean/general/dynamics/Cycle.lean"
+    ],
+    [
+      "lean/general/marginal_overlap_convergence/LogPath.lean",
+      "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean"
+    ],
+    [
+      "lean/general/marginal_overlap_convergence/Oscillation.lean",
+      "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean"
+    ],
+    [
+      "lean/general/marginal_overlap_convergence/GlobalConvergence.lean",
+      "lean/general/marginal_overlap_convergence/LogPath.lean"
+    ],
+    [
+      "lean/general/marginal_overlap_convergence/GlobalConvergence.lean",
+      "lean/general/marginal_overlap_convergence/Oscillation.lean"
+    ],
+    [
+      "lean/general/marginal_overlap_convergence/GlobalConvergence.lean",
+      "lean/general/projective_reduction/ProjectiveReduction.lean"
+    ],
+    [
+      "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean",
+      "lean/general/marginal_overlap_convergence/GlobalConvergence.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedAllPairs.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedConvergence.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedAllPairs.lean",
+      "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedOriginal.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedAllPairs.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedGauge.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedOriginal.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedRank.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedGauge.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedSymmetricClients.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedRank.lean"
+    ]
+  ],
+  "named_printed_tops_rederived": [
+    "BDRS.WeightedDiagonalDominant.weighted_all_pairs_attracted",
+    "BDRS.WeightedDiagonalDominant.history_pair_mem_tail",
+    "BDRS.WeightedDiagonalDominant.finiteLoss_continuousAt",
+    "BDRS.WeightedDiagonalDominant.history_pair_converges",
+    "BDRS.WeightedDiagonalDominant.weighted_history_profile_converges",
+    "BDRS.WeightedDiagonalDominant.response_rootDefect_bound",
+    "BDRS.WeightedDiagonalDominant.finiteLoss_nonneg",
+    "BDRS.WeightedDiagonalDominant.finiteLoss_eq_zero_iff",
+    "BDRS.WeightedDiagonalDominant.cauchy_sqrt_div",
+    "BDRS.WeightedDiagonalDominant.cauchy_ratio_product",
+    "BDRS.WeightedDiagonalDominant.log_mean_eq_constant",
+    "BDRS.WeightedDiagonalDominant.finiteTrace_lower",
+    "BDRS.WeightedDiagonalDominant.gauged_response",
+    "BDRS.WeightedDiagonalDominant.gauged_history_profile_converges",
+    "BDRS.WeightedDiagonalDominant.weighted_gauged_original_limit",
+    "BDRS.WeightedDiagonalDominant.weighted_gauged_original_converges",
+    "BDRS.WeightedDiagonalDominant.history_produced",
+    "BDRS.WeightedDiagonalDominant.historyA_as_ratio",
+    "BDRS.WeightedDiagonalDominant.history_next_ratio",
+    "BDRS.WeightedDiagonalDominant.weighted_original_limit",
+    "BDRS.WeightedDiagonalDominant.weighted_original_converges",
+    "BDRS.WeightedDiagonalDominant.kernel_pos",
+    "BDRS.WeightedDiagonalDominant.kernel_rowDen",
+    "BDRS.WeightedDiagonalDominant.weighted_kernel_rank",
+    "BDRS.WeightedDiagonalDominant.weighted_gauged_rank",
+    "BDRS.WeightedDiagonalDominant.weighted_response",
+    "BDRS.WeightedDiagonalDominant.responseRatio_mean",
+    "BDRS.WeightedDiagonalDominant.response_input_ratio",
+    "BDRS.WeightedDiagonalDominant.reciprocalMean_lower",
+    "BDRS.WeightedDiagonalDominant.sqrtResponse_hasDerivAt",
+    "BDRS.WeightedDiagonalDominant.sqrtResponseSlope_lower",
+    "BDRS.WeightedDiagonalDominant.sqrtResponse_strictMono",
+    "BDRS.WeightedDiagonalDominant.sqrtResponse_sq_gap",
+    "BDRS.WeightedDiagonalDominant.log_reciprocal_row_lower",
+    "BDRS.WeightedDiagonalDominant.mean_log_reciprocal_row_lower",
+    "BDRS.WeightedDiagonalDominant.storage_lower",
+    "BDRS.WeightedDiagonalDominant.heterogeneous_original_limit",
+    "BDRS.WeightedDiagonalDominant.heterogeneous_limit_positive_factors",
+    "BDRS.WeightedDiagonalDominant.heterogeneous_kernel_rank",
+    "BDRS.WeightedDiagonalDominant.uniform_original_limit",
+    "BDRS.WeightedDiagonalDominant.uniform_limit_positive_factors",
+    "BDRS.WeightedDiagonalDominant.uniform_kernel_rank",
+    "BDRS.WeightedDiagonalDominant.historyGamma_drift",
+    "BDRS.WeightedDiagonalDominant.historyGamma_lower",
+    "BDRS.WeightedDiagonalDominant.history_loss_tendsto_zero"
+  ],
+  "prior_frozen_checks": [
+    {
+      "manifest": "results/general/symmetric_complement_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "80a6e0440329db5ba1cb249c32a73832adaf320916f11e24ff6202b695dbd7a6",
+      "entries_checked": 153,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/3x3/symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "08a6001fc7cb630386127e5cffe2919291a57c1f05e93a979651a1d5281c4f98",
+      "entries_checked": 141,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/symmetric_complement_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "be1bda886e58d497ac9e8b56c66a17f2d4d4a90bf5faf923c16d07c9b281d841",
+      "entries_checked": 13,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/3x3/directed_path_boundary_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "6e58d9fdfbc6c18026526c3ad3e898ea95f194efe96c1d371292fba46f0c1b42",
+      "entries_checked": 24,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/3x3/diagonal_trace_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "ac1b6a6f1a72969eee0f8d792f35098dbd3759ed09bab4c9ad1ab83d992bb4c5",
+      "entries_checked": 68,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/rank_two_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+      "entries_checked": 132,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/finite_iterate_convergence_certificate/TERMINAL_ENTRY_LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c9901e6d3be7fdbafd4e775415dc01393e5f47b1865d91ec4b651f9df8dab09",
+      "entries_checked": 153,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/produced_posterior_kinetic_payment/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb",
+      "entries_checked": 26,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/three_block_symmetric_complement_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "ca79a1d36a5f1d2fe576f64a901a9227fa12e2c72347df8a43c6b0672d02ae53",
+      "entries_checked": 8,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/three_block_symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "8aef531f417cfd7bbe7685e2e9d5d66c7949e368f9e1df7805fa0cef18a042cd",
+      "entries_checked": 183,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/mxn/positive_column_splitting/LEAN_ALL_SHAPES_SOURCE_MANIFEST.json",
+      "sha256": "572df8054054e5bc4e077345cd721a9d1b2b75a8e64a5dbe1aaa18256e09bea8",
+      "entries_checked": 79,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/diagonal_dominant_symmetric_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "f519435d9461edba05dfbb2807f0336c3213fdd29a37244a2496db63a5c41380",
+      "entries_checked": 16,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/weighted_diagonal_dominant_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "dd6d79e2c6749087712d78b966f1c29be1139d35f170468e6d19d1cc19d4a429",
+      "entries_checked": 13,
+      "mismatches": []
+    }
+  ],
+  "checks": [
+    "ALL17 entire current bodies fully read (1915 lines); complete History re-read after one earlier tool output truncated its opening definitions. Both root-owned helpers fully reviewed again unchanged. Canonical driver and generic check.sh read in full; no body omitted.",
+    "WeightedParameters/FiniteSums: fixed arbitrary positive REAL probability c, b>=0; actual kernel row algebra, positive finite Gram Cauchy substitutions, ordered-pair variance and strict weighted log-Jensen equality correctly oriented. Actual global strictConcaveOn_log_Ioi API checked; the frozen route namespace typo is disclosed and does not affect the source.",
+    "WeightedResponse: literal TRANSPOSE H^T(C*c*wtilde) retains c_j and ACTUAL row factor c_i*wtilde. Raw C cancels only with positivity guards. Normalized rho has E_c rho1 by actual marginal identity; bare/response ratio and reciprocal-mean coercivity derived, with no independently selected marginal.",
+    "FiniteTrace/SqrtResponse/FiniteLoss: exact finite A/B and negative numerator/denominator direction. Fixed-V all-real derivative/coercivity from Q(V)-Q(V0) and endpoint completed square, two-order MVT, true sqrt-pair summation. Strict log-Jensen + StrictMono give UNIQUE p=z=ones without b>0/rank assumptions; singleton and b0 included.",
+    "History/Trace/StorageLower: zero-based bare_n=Q(n+1)^2/Qn, p from OLD bare_n and z from NEXT bare_(n+1), literal Q(n+2) produced formula. OLD/NEXT trace share IDENTICAL raw WZ; actual Rnext/R=1/rho gives FULL signed Gamma drift. Sharp log(1+b) lower storage derived via weak two-point log concavity + fixed Jensen for arbitrary R; no free scale/energy/work premise.",
+    "Continuity/Compact/Convergence: positivity only required at actual clusters, no global zero-safe continuity. p lower alln0; TWO-output z lower only n>=1 using bare(n+2). Fixed compact product D=sum1/c,B=1+bD,ell=B^-3 is genuine. Bounded antitone Gamma gives loss\u21920; compact unique-map-cluster with positive-cluster continuity gives WHOLE p/z then projective Q convergence.",
+    "AllPairs/Original: literal every_pair_has_positive_history and actual anchored-log recurrence derive attraction of ALL real anchored pairs. Original_has_recurrence and R1_original preserve SAME original H/aux/C; scaledOutput at ones yields explicit C*c_i H_ij/(1+b), positive factors and BOTH ORIGINAL margins. No assumed scalar/local/entry/compact/future-history/rank/budget field in final top.",
+    "Gauge: exact whole-positive-cone e^-1S(e*x) and extrapolation conjugacy retain actual U=eQ history with noncanonical base seeds. R1 at e(anchor)/e gives SAME original gauged limit and positive factors C*c_i/[(1+b)d_i],1/e_j, both original margins; no original input substituted silently.",
+    "Rank/SymmetricClients: P^2=P exact inverse yields full ordinary rank for b>0 and gauges. Heterogeneous symmetric client uses ONLY reciprocal-beta matching targets; K diag(c)=H and literal limits/factors checked. Uniform ALL-N J+b_uniform I uses b_weighted=b_uniform/N and row gauge N, arbitrary raw C/aux, b0 and singleton. No arbitrary matching-target heterogeneous or unrestricted positive-kernel theorem is inferred.",
+    "Exact closure independently reconstructed:28 literal modules,34 actual local edges, unique module basenames, final client reaches every dependency; driver order matches exactly. All45 printed names match manifest, all41 current pins/1009 inherited refs/36 project+installed API pins and README held. First metadata-only check assumed one old files field was a dictionary; corrected to its existing list schema and independently rechecked every entry. No mathematical/source mismatch found."
+  ],
+  "scope": "ANY finite nonempty label type, arbitrary positive REAL probability weights c, b>=0 and C>0: literal H_ij=c_j+b*delta_ij at BOTH ORIGINAL targets C*c, EVERY positive original auxiliary and ALL positive cumulative pairs converge. Derives exact SAME-H limit C*c_i*H_ij/(1+b), positive factors and BOTH original margins. Exact arbitrary positive row/column gauges, heterogeneous symmetric J+diag(beta_i) at matching targets proportional1/beta_i, and literal uniform J+b_uniform I on ANY finite dimension are unconditional clients. Full ordinary rank is DERIVED for b>0. No supplied scalar/energy/inverse/entry/compactness/decay/velocity/work/budget/future-history or rank-only premise. No independent arbitrary targets or unrestricted positive-kernel convergence claim.",
+  "whole_cold_status": "Separate author and root canonical whole28 cold/axiom/object gates are PENDING this source receipt. This review does not claim final whole formal certification.",
+  "execution": "Text/API read, SHA/line/dependency/declaration metadata checks and audit serialization ONLY. NO compiler, solver, project import, symbolic/numerical/control/interval/orbit/energy execution."
+}

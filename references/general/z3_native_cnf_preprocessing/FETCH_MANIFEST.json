@@ -1,0 +1,14 @@
+{
+  "fetched_utc": "2026-11-17T11:42:39.742448+00:00",
+  "repository": "Z3Prover/z3",
+  "commit": "145c0c51570a357cc558ce898ce77573ba9d4fbf",
+  "tag": "z3-5.4.1",
+  "transport": "GitHub plugin fetch raw commit URLs; read-only external operations",
+  "license": "MIT, copied unmodified from matching-tag cached source",
+  "files": {
+    "references/general/z3_native_cnf_preprocessing/source/LICENSE.txt": "e617cad2ab9347e3129c2b171e87909332174e17961c5c3412d0799469111337",
+    "references/general/z3_native_cnf_preprocessing/source/src/nlsat/tactic/goal2nlsat.cpp": "9ac51562ce9c4570eafd5226940118f4a7979a98c97371508a1f1dcef19affa6",
+    "references/general/z3_native_cnf_preprocessing/source/src/tactic/core/tseitin_cnf_tactic.cpp": "4cd47b264a355923ef4a4efb84f98b523a7d1e0ea606de40419b68b7e3ca117c"
+  },
+  "scope": "Primary implementation source for CNF preprocessing integration contract; no external convergence theorem and no reproducible binary-build claim."
+}

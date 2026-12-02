@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "agent": "Agent2",
+  "completed_at_utc": "2026-11-17 02:54:11 UTC",
+  "verdict": "PASS",
+  "source": {
+    "path": "proofs/general/two_reversible_row_metrics/UNIFORM_STAR_BLOCK_TRANSFER.md",
+    "sha256": "0f15b0e1e02fa85da3cb2036a82c66b8215caedff9c1c5be294dc564a9eb30d8",
+    "sections": 6,
+    "lines": 205
+  },
+  "checks": [
+    "Strict second differences and the minimum-index bounds give each active sublevel interval at most2J+1 indices and two channels at most4J+2. An arbitrarily long gap between the two intervals is correctly allowed.",
+    "On each quiet tail the first outward difference is nonnegative and the exact J^2+k(k-1) lower bound gives the3/J one-sided and6/J full quiet reciprocal estimates. Empty sublevels and finite-block endpoints are included.",
+    "Both raw force vectors have the stated signs. The star3/A bound and fork1/(A-1) formula, including sum w<1/4 at J>=3, justify the logarithm inequalities and complete quiet velocity budgets108/J and72/J.",
+    "The fixed positive E/D gauges give every displayed Kprime coefficient, and the exact ordinary/inertial column conjugacy retains the same original targets. No time-dependent gauge or transpose equivalence is used.",
+    "Every row-mass and reciprocal-column comparison is valid uniformly down to zero low bare inputs. High-column numerators are unchanged; low extra terms are bounded using row masses>=1. The constant B(M) includes all three needed allowances and the anchored log error is at most2epsilon B(M).",
+    "The ordinary log derivative is a stochastic row matrix before anchoring, so quotient2-Lipschitz and pair6-Lipschitz estimates hold for both literal supports. The induction uses the bound3r on extrapolated anchored logs to prove actual bare inputs<=2M before each application of the physical error bound.",
+    "The starting error r/(2*6^T) and explicit epsilon threshold give the full finite-prefix error<=r. No incoming speed or positive lower low-input bound enters this comparison. Dense-star produced ratios bound the reference bare inputs by J^2.",
+    "Sparse/single-channel contacts, long physical quiet flights, phase drift and cumulative positive-epsilon error remain explicit unclosed obligations. Finite-prefix transfer is not presented as an infinite-time convergence argument."
+  ],
+  "execution_attribution": {
+    "paper_and_stdlib_hash_reads_only": true,
+    "code_numeric_symbolic_trajectory_or_interval_evaluations": 0,
+    "solver_or_compiler_runs": 0
+  },
+  "scope": "Complete analytic gate for uniform boundary contact truncation and the conditional actual positive-epsilon dense-star finite-block transfer. No global positive-kernel tail-entry or unrestricted rank-three conclusion."
+}

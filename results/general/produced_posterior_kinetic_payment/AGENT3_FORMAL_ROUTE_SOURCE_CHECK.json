@@ -1,0 +1,61 @@
+{
+  "recorded_utc": "2026-11-17T03:21:27.477203+00:00",
+  "author": "Agent3",
+  "status": "COMPLETE BEFORE-CODE ROUTE; READY FOR FULL ROOT/A2/A4 MATHEMATICAL AND INSTALLED-API GATES",
+  "source": "proofs/general/produced_posterior_kinetic_payment/FORMAL_ROUTE.md",
+  "sha256": "99aa02dea2e72f2b8886ed89d48fe6c18a095ecd3d73eab464ffe93b724313aa",
+  "sections": 9,
+  "lines": 368,
+  "analytic_and_existing_API_sources_read": {
+    "proofs/general/two_reversible_row_metrics/PRODUCED_STATE_POSTERIOR_BOUNDS.md": "612c440aa4a5f25d1471f3013812d3df5bfef436294b554818617c1023bd7c26",
+    "proofs/general/two_reversible_row_metrics/ACTUAL_FAST_STEP_KINETIC_PAYMENT.md": "c5628cde6035a318c35697b2df9eedac542325b6a3109542eade0764a762dfa9",
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean": "913897ef7c56dd16d8aac7d5d42b2bb465871443eb6fc7d5232f57fadd3f7164",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+    "lean/general/auxiliary_log_drift/AuxiliaryLogGain.lean": "bae65ded76f1a5563305df1d1fb1a59265cddf453f084a6c201de5c503ba88a2",
+    "lean/general/auxiliary_log_drift/EntropyCoordinate.lean": "a1402d78f028cb7d97f97f1c8e8e9ce9c067549c2d3474f74d7bd6f73fc39cb1",
+    "lean/general/marginal_overlap_convergence/Oscillation.lean": "45be416513c57ef00931e0c0bd24d453775fd1b5b66f95fa9276f11506d70a93"
+  },
+  "installed_primary_Mathlib_sources_read": {
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean": "11c6334aeb0f1a4919fce9e9b4b3a4cc65d53e3f19e65b02ae79d215f07aee4d",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Monotone.lean": "cc86b11ae2a04812ea9e4c80a63d38e3ba0b9d4c3f5962bcf281439f0fc88f7b",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Pow/Real.lean": "f8a26d662fb7966fa5b45aef95c8d7cf0383c9921fa3e9ee1cd2c41561e9fbfd"
+  },
+  "all_prior_pins": [
+    {
+      "manifest": "results/general/finite_iterate_convergence_certificate/TERMINAL_ENTRY_LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c9901e6d3be7fdbafd4e775415dc01393e5f47b1865d91ec4b651f9df8dab09",
+      "files": 153,
+      "all_held": true
+    },
+    {
+      "manifest": "results/general/rank_two_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+      "files": 132,
+      "all_held": true
+    },
+    {
+      "manifest": "results/general/finite_iterate_convergence_certificate/SIGNED_IMPLEMENTATION_SOURCE_MANIFEST.json",
+      "sha256": "82b2e49c7f8278eabe86b9a95faace4b27990d41d066803f27501dd9a5dd1b70",
+      "files": 20,
+      "all_held": true
+    },
+    {
+      "manifest": "results/general/finite_iterate_convergence_certificate/ENTRY_IMPLEMENTATION_SOURCE_MANIFEST.json",
+      "sha256": "438dc654bcb22975b05582163954852bde96c917b258b60837cc7b7809e0b8f7",
+      "files": 26,
+      "all_held": true
+    }
+  ],
+  "required_scope": "ALL positive3x3 kernels/raw or C/3 common uniform targets, actual outputwindow[3/7,15/7], same harmonic velocity/productKL/logJ0 payment, arbitrary positive pair constructor and SAME-original auxiliary from honest produced prefix. No nearI/contrast/rank/channel/convergence premise.",
+  "unclosed_dynamics_not_imported": [
+    "all-step positive kinetic decrease",
+    "nonfast charge payment",
+    "persistent tree/layer itinerary",
+    "eventualsmall velocity",
+    "unrestricted3x3 convergence"
+  ],
+  "new_Lean_source_or_compiler_jobs_started": 0,
+  "production_or_numeric_imports": 0
+}

@@ -1,0 +1,18 @@
+{
+  "recorded_utc": "2026-11-17T07:17:46.085852+00:00",
+  "status": "PASS_FULL_FIVE_SECTION_303_LINE_INDEPENDENT_MATHEMATICAL_AND_SEMANTIC_REVIEW",
+  "reviewer": "Agent3",
+  "source": "proofs/3x3/directed_path_boundary_convergence/PROOF.md",
+  "sha256": "2ece2c629b90e9dad391c1f45dd1fee3b641911a2a27cd048793887380b830c4",
+  "checks": [
+    "Literal triangular nonnegative map has positive row/column denominators for all positive inputs; fixed-finite-index epsilon continuation of universal positive fast7 and original R3 is valid, without infinite-limit exchange.",
+    "All produced-domain formulas u,v,w,q and velocity identities independently checked; r strictly increases, k decreases. If no r>k crossing, bounded positive outer velocities force summedv andu finite, contradict positive nondecreasingq.",
+    "After actual crossing kn/rn<=rho<1 gives genuine exponential q and bareb decay with no middle-velocity bound. Both later actual wall domains follow from produced .5+q guards.",
+    "Arbitrary-old-pair wall storage exact decrease/productKL and same-past 8Lipschitz domain retained; no fictitious tree-generated past.",
+    "Actual nonfast posterior truncation and entropy error bounds checked. Exact NEXT-edge memory alpha/nu1 and beta/nu2+bareb pays every support switch at actual next state, with current threshold only.",
+    "Fast identity reserve pays full log28; common current-bare Gamma loss retains summable 100sqrtb/a0+32b. Nonnegative lower bound closes finite total KL on ONE fixed path history.",
+    "Compact sum3/product1 argument gives actualnu->ones, then both edges vanish and literal matrix output->I. Canonical sameK/v and arbitraryC recover BOTH margins. No positive finite factors, epsilon transfer or positive-general convergence claim."
+  ],
+  "scope": "Complete analytic literal nonnegative PATH whole-history matrix convergence; specialized Lean/numerical result not supplied.",
+  "new_code_compiler_solver_interval_or_numeric_execution_for_this_paper": false
+}

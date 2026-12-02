@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "agent": "Agent2",
+  "audit_kind": "full_independent_analytic_source_read",
+  "completed_at_utc": "2026-11-17 01:14:21 UTC",
+  "source": ".work/agent4-explicit-local-terminal-box.md",
+  "source_sha256": "bd63fc711b255b31b74091eb808c048467173437b9604ff582b580921ceb8ac8",
+  "sections_read": 6,
+  "verdict": "PASS",
+  "checks": [
+    "The same uniform-target physical map, current-first anchored-log coordinates and exact rational terminal profile box are retained.",
+    "At K0, the stochastic Gram is the constant projection plus (36/121)/2 times the endpoint eigenvector outer product, giving B0=(36/121)*[[1,0],[1/2,0]].",
+    "For a fixed physical K, each row-posterior and column-conditional derivative has l1 norm at most 2 times the anchored log velocity norm. Differentiating their product and subtracting two rows gives the uniform 8 times log-input norm bound.",
+    "Along the independent additive diagonal parameter path, the positive entries have log velocity bounded by delta0. The stated 2delta0 and 4delta0 conditional bounds give a valid 12delta0 bound for anchored B.",
+    "For the radius a=log(10001/10000), the actual bare input has norm at most 3a. The exact rational estimate 36/121+24/10000+12/32768<5/16 holds, so the top pair derivative has maximum norm below 15/16.",
+    "At the center, the exact column denominators obey (1+delta0/s)^(-1)<=D_j<=1+delta0/s, for s=33/2.",
+    "The exact identity 32delta0/s=1/16896<1/10001 and the binomial-geometric comparison imply (1+delta0/s)^32<10001/10000. Thus center log drift is strictly less than a/16.",
+    "The center drift and top derivative bound prove invariance of the entire closed log cube. The copied current block makes one step 1-Lipschitz and two steps at most 15/16-Lipschitz.",
+    "Banach and commutation identify a single one-step fixed point and convergence of both residues. No division by a zero mode or assumption about an unknown balanced center is used.",
+    "Every accepted finite-entry leaf must enclose both actual current and previous profiles in the rational terminal box at some finite time. Complete closed leaf coverage then proves all-start convergence for the same fixed parameters, with the original reconstruction unchanged."
+  ],
+  "scope": {
+    "parameter_bound": "0<=d_i<=2^-15 independently",
+    "terminal_profile_free_intervals": "[10000/10001,10001/10000] in all four free pair coordinates",
+    "proved": "explicit invariant local basin and conditional complete finite-entry certificate interface",
+    "not_supplied": [
+      "a successful global entry cover",
+      "an actual global positive-delta certificate",
+      "an implemented or formally verified new certificate graph",
+      "unrestricted rank-three convergence"
+    ]
+  },
+  "execution_attribution": {
+    "new_module_imports": 0,
+    "interval_controls": 0,
+    "candidate_cells": 0,
+    "numeric_or_solver_runs": 0,
+    "compiler_runs": 0,
+    "source_hash_and_text_reads_only": true
+  }
+}

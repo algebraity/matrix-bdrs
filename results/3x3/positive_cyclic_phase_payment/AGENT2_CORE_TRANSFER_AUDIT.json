@@ -1,0 +1,37 @@
+{
+  "recorded_utc": "2026-11-17T11:53:13.386701+00:00",
+  "reviewer": "Agent2",
+  "status": "PASS_FULL_FIVE_SECTION_216_LINE_MATHEMATICAL_ACTUAL_HISTORY_AND_FINITE_POSITIVE_KERNEL_TRANSFER_REVIEW_ONLY",
+  "source": {
+    "path": ".work/agent4-path-uniform-active-core-transfer.md",
+    "sha256": "a97a30b64a0bb28f9973d1c9cae01204ee9c34b93a85be2316310d89b07c62a1",
+    "lines": 216
+  },
+  "dependency_packet": {
+    "path": "results/3x3/directed_path_strict_endpoint_payment/ANALYTIC_SOURCE_MANIFEST.json",
+    "sha256": "117ef1464af3df155323fd3d12f0aefa9ae15d0728ccc51351b5b7cac56a2e61",
+    "all25_source_pins_held": true
+  },
+  "full_mathematical_checks": [
+    "Actual complete quiet collisions, positive finite raw endpoints and incoming sublevel are explicit; earlier-entry invariance derives Gamma_n<=G at every integer.",
+    "Trace AMGM gives (1-u)(1-v)>=eta0>16/25, both u,v<9/25, q<=c^2/eta0<81/400. Pair minimization at ratio four gives every velocity ratio<4.",
+    "Strictly increasing D and log-concave q give one finite superlevel core. Its two adjacent boundary states satisfy q>epsilon/4. Produced v<1/2 gives u>2q/(1+2q), so both actual pair components lie in the stated anchored compact positive box.",
+    "At each core transition, actual bare a=u_n^2/u_prev>u_epsilon^2, hence DeltaD>m_epsilon. Finite D range derives T<=N. Binary merging with raw nu0=1-alpha gives actual KL>=2 alpha^2/9>=k_epsilon; exact trace descent derives the full core loss.",
+    "Actual core bare component ratio is at most (4/epsilon)^3. The response log Jacobian is stochastic for the nonnegative reference with no zero row/column as well as positive perturbations, giving global anchored pair Lipschitz six.",
+    "Same-input row denominators have ratio in [1,1+3d]; column denominators have ratio in [1/(1+3d),1+6d], using the literal reference diagonal and row sums<=2. Reciprocal anchored error<=12d follows without evaluating a trajectory.",
+    "Tube bare ratio<=exp(6r0)M0<2M0 derives err_next<=6err+24 bmax M0 delta. Bootstrap uses this only after prior-step containment is established.",
+    "The declared explicit pair functional is defined on arbitrary perturbed pairs, never identified as their physical delayed trace. Its whole comparison segment has u<1/2 and v<144/325<1/2. Position sensitivities one and three plus velocity/mean bounds derive the stated seven-Lipschitz comparison.",
+    "Explicit initial error and delta bounds yield err_t<=2 qtol<=r0 for every t<=T<=N. Both endpoint errors leave at least k_epsilon/2 true loss of the SAME declared functional along the actual positive Kdelta recurrence.",
+    "Constants are uniform over the stated reference collision class and bounded perturbation arrays. Raw target rescaling C/3 cancels exactly in the ordinary map."
+  ],
+  "scope_limitations": [
+    "Finite actual core transfer only; no arbitrary positive pair is assumed reference-produced.",
+    "No derived positive-cyclic itinerary, long-flight control, storage-switch budget, large-amplitude coverage, all-start positive-kernel convergence or failure.",
+    "No interval/CAS/solver/numerical evaluation or specialized Lean claim."
+  ],
+  "execution_boundary": {
+    "Agent2_import_control_solver_CAS_compiler_or_numeric_runs": 0,
+    "owned_live_handles": [],
+    "frozen_sources_changed": []
+  }
+}

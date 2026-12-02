@@ -1,0 +1,41 @@
+{
+  "recorded_utc": "2026-11-17T15:16:19.304532+00:00",
+  "status": "PASS_EXACT_CANONICAL_AND_PRIVATE_SOURCE_EQUIVALENCE",
+  "public": {
+    "path": "proofs/general/three_column_turning_vertex_handover/PROOF.md",
+    "sha256": "d1a32823cc9919ad60f31d10608d6001c8671796e29c2684c27ff570aa449244",
+    "lines": 224
+  },
+  "private": {
+    "path": ".work/agent3-three-column-turning-vertex-handover.md",
+    "sha256": "d1a32823cc9919ad60f31d10608d6001c8671796e29c2684c27ff570aa449244",
+    "lines": 224
+  },
+  "byte_identical": true,
+  "unchanged_receipt_copies": [
+    {
+      "public": "results/general/three_column_turning_vertex_handover/AUTHOR_SOURCE_RECORD.json",
+      "private": ".work/agent3-three-column-turning-vertex-handover-author-check.json",
+      "sha256": "7bbd8c315f4a9ca0a7f83314cc8fc7cfe69c158c1ac4d70f8d42cc67b8afc178",
+      "byte_identical": true
+    },
+    {
+      "public": "results/general/three_column_turning_vertex_handover/ROOT_ANALYTIC_AUDIT.json",
+      "private": ".work/root-three-column-turning-vertex-handover-audit.json",
+      "sha256": "f82e60b98bb9deaa39b45f694aaf54222e95f18151fc7aaef6ed2db4075d8a2e",
+      "byte_identical": true
+    },
+    {
+      "public": "results/general/three_column_turning_vertex_handover/AGENT2_ANALYTIC_AUDIT.json",
+      "private": ".work/agent2-three-column-turning-vertex-handover-audit.json",
+      "sha256": "5d6f1d5a855a238ca5176abf0698a7ca5c375f6eff2a27a40d2adcb602cb51da",
+      "byte_identical": true
+    },
+    {
+      "public": "results/general/three_column_turning_vertex_handover/AGENT4_ANALYTIC_AUDIT.json",
+      "private": ".work/agent4-turning-vertex-handover-audit.json",
+      "sha256": "6024f4ebb2310ac4ad71f33acd631479d91e09a3ffd0a3f298e9f0049465dc12",
+      "byte_identical": true
+    }
+  ]
+}

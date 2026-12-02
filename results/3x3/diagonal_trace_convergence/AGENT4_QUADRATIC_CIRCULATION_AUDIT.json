@@ -1,0 +1,42 @@
+{
+  "status": "PASS_FULL_ANALYTIC_BEFORE_USE",
+  "reviewer": "Agent4",
+  "reviewed_utc": "2026-11-17T04:08:24.502277+00:00",
+  "source": "proofs/3x3/diagonal_trace_convergence/QUADRATIC_CIRCULATION_BOUND.md",
+  "sha256": "6f317b4d7b8b78c82499a555d4ba73406008a2538d1c3cf1f119fadfb8d32188",
+  "sections_read": 4,
+  "lines_read": 204,
+  "checks": [
+    "For any positive square unit-diagonal K and actual output-prefix history, positive delayed A>=sumR gives Gamma>=logp without an inverse, channel or w-ratio assumption.",
+    "The j,k entry of(O^T)^2 is sum_i Kij*Kki over i distinct fromj,k whenk!=j, and its diagonal is b_j=sum_i!=j Kij*Kji. Dividing each off coefficient by the literal Kkj produces exactly the declared theta_j upper bound timesf_j.",
+    "The exact signed circulation bracket is bounded by b_j*w_j^2+theta_j*w_j*f_j-f_j^2=(b_j+theta_j^2/4)*w_j^2-(f_j-theta_j*w_j/2)^2. Positivity of every denominator gives Anew<=(1+delta)A.",
+    "The SAME exact product entropy identity yields Gamma loss>=KL-log(1+delta)>=KL-delta. All fixed error is retained; no convergence follows in arbitrary dimension from this step law alone.",
+    "The p-1 diagonal and p-2 path counts give delta<=(p-1)beta^2+((p-2)chi)^2/4, with theta=0 atp2. Forp3 the exact bound is2beta^2+chi^2/4; for a fixed coefficient pattern delta scales EXACTLY as epsilon^2.",
+    "Inside chi<1/82944, beta<=chi gives delta<=9chi^2/4<4chi. The improved finite criterion keeps explicit curvature andbeta terminal requirements but uses the FULL KL and delta<=d^2/(144N).",
+    "Every avoiding N-block has KL sum>=d^2/72, so actual Gamma loses at leastd^2/144 per block, forcing finite terminal entry and SAME actual all-pair convergence without a supplied work/entry premise.",
+    "Original H row normalization, SAME auxiliary, (C/3)sumv/Xdiag trace, positive original factors and BOTH original uniform margins are restored with exact original prefix. No arbitrary fullrank3, rectangle or specialized Lean claim is made."
+  ],
+  "pins": [
+    {
+      "path": "proofs/3x3/diagonal_trace_convergence/QUADRATIC_CIRCULATION_BOUND.md",
+      "sha256": "6f317b4d7b8b78c82499a555d4ba73406008a2538d1c3cf1f119fadfb8d32188"
+    },
+    {
+      "path": "proofs/3x3/diagonal_trace_convergence/PROOF.md",
+      "sha256": "35135063a166b238325abe4c22277cbfcc5a14ab69ffe8005529d267045da092"
+    },
+    {
+      "path": "proofs/3x3/global_near_diagonal_convergence/EXPLICIT_CURVATURE_BOUND.md",
+      "sha256": "17ce568014c473030256fadd2f1a11beb129acca454181c6047bf5144dc14c66"
+    },
+    {
+      "path": "proofs/general/two_reversible_row_metrics/GLOBAL_ENERGY_TERMINAL_SUBLEVEL.md",
+      "sha256": "3e4297a6fe9d42dcdf981be7ddcca79f253edd54b48a09d8d5984c5927d054d1"
+    },
+    {
+      "path": "proofs/general/two_reversible_row_metrics/FINITE_BLOCK_FORCE_DETECTION.md",
+      "sha256": "984057276608de9f39e4597e377925714a271e6301c521a2b6930089221882fc"
+    }
+  ],
+  "execution": "Complete paper/source hash inspection and independent hand algebra/domain/constant checks only; no arithmetic-control, numerical, interval, compiler or solver execution."
+}

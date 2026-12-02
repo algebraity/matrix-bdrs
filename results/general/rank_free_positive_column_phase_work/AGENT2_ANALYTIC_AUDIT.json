@@ -1,0 +1,32 @@
+{
+  "recorded_utc": "2026-11-17T15:28:11.191913+00:00",
+  "reviewer": "Agent2",
+  "status": "FULL_FIVE_SECTION_275_LINE_ANY_SHAPE_ACTUAL_POSITIVE_COLUMN_PHASE_WORK_MATH_HISTORY_AND_ORIGINAL_SCOPE_PASS",
+  "source": {
+    "path": ".work/agent3-positive-column-phase-work-budget.md",
+    "sha256": "08cbd607e289aad8b729d1d46fa2da7adc1a45ebc259679455779173a10aa132",
+    "sections": 5,
+    "lines": 275
+  },
+  "dependency": {
+    "path": "proofs/general/proximal_quiet_entry/EXACT_LOGMEAN_WORK.md",
+    "sha256": "6e9f0f8f8903b21d5b6aaa9f8b18a1db4d1abfb1703a97c61c9c0aa722ba424e",
+    "scope": "Entire192-line canonical rank-free exact logmean work previously reread; actual p2/velocity n3, selected subgradient, finite convex potential and conditionalDP retained."
+  },
+  "read_scope": "All275 lines read; weighted target-centered scalarclock, all actual prefix/floor constants, quadratic error/remainders, exact bounded correction and original-factor completion independently rederived. No mathematical execution.",
+  "checks": [
+    "1: Actual raw Rnext/R=c/p_next gives weighted fixed-target zeta_next-zeta=-h_next-K_next exactly, with K=-Ec h>=0. Euclidean Pi velocity and weighted zeta agree after fixed Ec centering. A common super-target column gives nonnegative h_j andK on every NEXT marginal; no fixed cell/order/velocity assumed.",
+    "2: Ordinary output ratio is positive weighted kernel-column ratio, giving data R>=1. Only n>=3 has BOTH profiles produced, yielding velocity B and zeta bounds +/-2logR. Thus same-label finite phase sumK<=4logR, with no fabricated uniform initial allowance.",
+    "2: At actual next bare n>=3 spread<=R^3, min-normalization estimates only homogeneous marginal. Kmin/(N Kmax R^3) is a valid NEXT p4+ floor after row probabilities sum1. rho floor>=epsilon and upper1/cmin contain1. Taylor/log estimates give Cg=2U^2/(mu epsilon^2) and CJ=2U^2/epsilon with correct fixed weights; p2/p3 are not assigned this floor.",
+    "3: p=softmax_c(g); its second directional derivative has L1<=2Var<=norm(g)^2. Integrated remainder gives norme<=normg^2/2 globally. Exact polarization yields DeltaQ=e.vplus-gCc g/2-DP. Same actual output compactness bounds Qmax and velocities.",
+    "3: All actual slacks A=(CJ K-J)/2, B=(B Cg/2)K-e.vplus, C=gCc g/2 are nonnegative, so Dsum gives exact L=-DeltaQ+Lambda K-D, with Lambda=(CJ+B Cg)/2. Phase budget pays FULL J/2 plus NEXT-weighted DP once, independent of internal cell/sign/order changes or duration.",
+    "4: Selected super-target label is scalar bookkeeping only; initial j_e may be arbitrary. SAME-current linear W=v_n,newlabel-v_n,oldlabel, b=h_next,newlabel>=0 and DeltaZ=W-K-b give exact T=Lambda W+DeltaF-Lambda b-D. F potential terms cancel, and M,Cc in[0,I/2] give endpoint width B^2/2+4Lambda logR. No unjustified sumW bound from finite labels.",
+    "4-5: Fixed-label phases have W0 and duration-free signedT/physical loss allowance. Eventual super-target column gives finite actualKL, then p->c, smoothPsi implies u->gradPsi(c) and bare directions same as gradFstar(c) since target relative-entropy gradient vanishes on plane.",
+    "5: qstarpositive with actualnu(qstar)=c gives SAME original limit C*r_i*Kij*qj/(Kq)_i, positive left/right factors and BOTH original margins. Actual K/auxiliary/allpositivepair seeds/rawtotal retained; no supplied fixedpoint/localbasin/entry. N1trivial explicitly handled.",
+    "5: Nonconvergent m-by-3 tail must have EVERY individual column sub-target arbitrarily late, not merely infinitely many six-cell switches. Actual changing positive-column label work W remains open, as stated; no global persistence theorem, componenttarget reset, numerical/Lean or convergence overclaim."
+  ],
+  "mathematical_gap_found": false,
+  "own_compiler_solver_CAS_project_import_coefficient_or_numerical_execution": false,
+  "frozen_source_or_README_edit": false,
+  "scope": "ANY finite positive shape/rank/targets: full duration-free actual KL/J/DP/signedT budget on one persistent super-target-column phase and exact bounded correction to LINEAR label-switch work. Global changing-label sum remains unpaid."
+}

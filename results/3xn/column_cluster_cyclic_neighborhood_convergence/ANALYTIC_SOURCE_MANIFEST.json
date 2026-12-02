@@ -1,0 +1,169 @@
+{
+  "recorded_utc": "2026-11-17T14:12:36.351452+00:00",
+  "status": "FROZEN_COMPLETE_ANALYTIC_ALL_START_THREE_ROW_COLUMN_CLUSTER_CYCLIC_BOUNDARY_NEIGHBORHOOD",
+  "shape": "Exactly3rows and ANY fixed finite columnset partitioned into3nonemptygroups",
+  "new_proof_bodies": 1,
+  "new_proof_lines": 386,
+  "full_independent_peer_gates": 3,
+  "primary_scope": "AmbientjointOPENneighborhoodof(Kstar,ones,cstar),Kstarcolj=e_h+e_(h-1),eachcstargroupmass1. EVERYpositivephysicalK/r/c/equaloriginaltotal/ALLpositivecumulativecolumnpairsandoriginalauxiliary convergewithpositivefactorsofSAMEKandBOTHindividualmargins. Independentnearbycolumnsallowed. Uniformindividualcolumnsrequireequalgroupcardinality.",
+  "new_mechanism": "TrueGramrowrecurrence+exactcolumn-gaugeinvariance+producedsmallpairbound+SAMECURRENTtop/clippedhighinertia+uniformactualrowtailbox+boundaryC/inverseH0T+directzeroentrylocalBanach+compactfinitecover.",
+  "initialization": "Actual U0,U1 from literal original column pair; no canonicalones rowseed or reset. OriginaltotalCviaCOMMON3/Ctargetnormalizationonly.",
+  "specialized_Lean": "PENDING_NOT_CLAIMED",
+  "numerical_radius": "NOT_EVALUATED",
+  "solver_period_CAS_interval_numeric_compiler": "NOT_RUN_ANALYTIC_RESULT",
+  "files": {
+    "proofs/3xn/column_cluster_cyclic_neighborhood_convergence/PROOF.md": "7dd819ad59f285ee805d5a82c013479d1d1ffb37ca1d50c0a924874dac36adb8",
+    "results/3xn/column_cluster_cyclic_neighborhood_convergence/AGENT2_ANALYTIC_AUDIT.json": "faf2cae3263c4ba772417d153d605d706bfbdebfbbcd49a373a0a51c6644200c",
+    "results/3xn/column_cluster_cyclic_neighborhood_convergence/AGENT3_ANALYTIC_AUDIT.json": "5f7d8f6cfa248cb4fc34fc9b91eb748146b1e20efa65f564f953a99a62004b9d",
+    "results/3xn/column_cluster_cyclic_neighborhood_convergence/ANALYTIC_FINAL_GATES.json": "e3bb60b1e7e380b8eea2162448a78be6b1c5b1353a49b88a13f1e9ad0ea505ba",
+    "results/3xn/column_cluster_cyclic_neighborhood_convergence/AUTHOR_BEFORE_USE_RECORD.json": "a6b3ec7e68b88c86e0fb8634a8891a856264d6d24be682782224e575d23ef6ac",
+    "results/3xn/column_cluster_cyclic_neighborhood_convergence/AUTHOR_SOURCE_CHECK.json": "9cde34d4569ea6fc0aa3c1ce1904f7f479af56151bb041d8c1729774294966d2",
+    "results/3xn/column_cluster_cyclic_neighborhood_convergence/PUBLIC_SOURCE_EQUIVALENCE.json": "5d7ce5d6dd98ff2ebf028b29c255f3b1d77190a1b928fa85d8975750a839bb01",
+    "results/3xn/column_cluster_cyclic_neighborhood_convergence/REPORT.md": "5854a58f958fbf9b31095a87e3fc2739afa35bfb0795a6caebe30f28b1edd474",
+    "results/3xn/column_cluster_cyclic_neighborhood_convergence/ROOT_ANALYTIC_AUDIT.json": "dc716d2ae59a095d58f872ac47727e7c63f8b71a402add694a7a4be79ed35b48",
+    "results/3xn/column_cluster_cyclic_neighborhood_convergence/VERIFICATION.md": "fc273e6e4980343cd6dbffe671a043dc0c7d8769999788be26e7832ea3f5022a",
+    "proofs/mxn/row_coefficient_reduction/PROOF.md": "546cfcd8a1bb8381801a0c9a4d2e06ad8376242c8da85b4e8e7b145f4e9e66f3",
+    "proofs/3x3/cyclic_boundary_neighborhood_convergence/PROOF.md": "1433bfff47c95b83fe6bd57f776868acaa603245f75f62267204d55d7067adf1",
+    "proofs/3x3/cyclic_boundary_neighborhood_convergence/UNIFORM_ABSORBER.md": "a3871fd2db069a5a51fefd4fdcce698c4a855c80bdef9f04e48c4d17b82eea65",
+    "proofs/3x3/symmetric_complement_convergence/PROOF.md": "52b6b36b8a8f8ab72dfac0c9177b77d6b9488b5161022d61d916d5b66908dbdd",
+    "results/3x3/symmetric_complement_convergence/ANALYTIC_FINAL_GATES.json": "bf28de14184eaeae55934027c49854be5ae00c760f7b043d5fdfad85a21079f0",
+    "results/3x3/symmetric_complement_convergence/AGENT2_ANALYTIC_AUDIT.json": "8f2c6776aa456bccdbe8ac7d93b4378f569bf0b715d51174d849f9b6ba2e92e1",
+    "results/3x3/symmetric_complement_convergence/AGENT3_ANALYTIC_AUDIT.json": "95a9ba6f3d7f57ea37f9d081638d808aede12696ae30e6ec5a7103ccad463e42",
+    "results/3x3/symmetric_complement_convergence/AGENT4_ANALYTIC_AUDIT.json": "4d54aa778a92493d80ddf4d40098826387018e4c80cdd53d26ee31889b1454e5",
+    "proofs/general/projective_reduction/PROOF.md": "26775ce390c926c5d17a2fb89919eff99f3c0951ff4db8c02380430422b23c02",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8"
+  },
+  "source_aliases": {
+    "proofs/3xn/column_cluster_cyclic_neighborhood_convergence/PROOF.md": ".work/agent4-column-cluster-cyclic-neighborhood.md"
+  },
+  "prior_frozen_manifests_held": [
+    {
+      "path": "results/general/symmetric_complement_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "80a6e0440329db5ba1cb249c32a73832adaf320916f11e24ff6202b695dbd7a6",
+      "entries_checked": 153
+    },
+    {
+      "path": "results/3x3/symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "08a6001fc7cb630386127e5cffe2919291a57c1f05e93a979651a1d5281c4f98",
+      "entries_checked": 141
+    },
+    {
+      "path": "results/general/symmetric_complement_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "be1bda886e58d497ac9e8b56c66a17f2d4d4a90bf5faf923c16d07c9b281d841",
+      "entries_checked": 13
+    },
+    {
+      "path": "results/3x3/directed_path_boundary_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "6e58d9fdfbc6c18026526c3ad3e898ea95f194efe96c1d371292fba46f0c1b42",
+      "entries_checked": 24
+    },
+    {
+      "path": "results/3x3/diagonal_trace_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "ac1b6a6f1a72969eee0f8d792f35098dbd3759ed09bab4c9ad1ab83d992bb4c5",
+      "entries_checked": 68
+    },
+    {
+      "path": "results/general/rank_two_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+      "entries_checked": 132
+    },
+    {
+      "path": "results/general/finite_iterate_convergence_certificate/TERMINAL_ENTRY_LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c9901e6d3be7fdbafd4e775415dc01393e5f47b1865d91ec4b651f9df8dab09",
+      "entries_checked": 153
+    },
+    {
+      "path": "results/general/produced_posterior_kinetic_payment/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb",
+      "entries_checked": 26
+    },
+    {
+      "path": "results/general/three_block_symmetric_complement_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "ca79a1d36a5f1d2fe576f64a901a9227fa12e2c72347df8a43c6b0672d02ae53",
+      "entries_checked": 8
+    },
+    {
+      "path": "results/general/three_block_symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "8aef531f417cfd7bbe7685e2e9d5d66c7949e368f9e1df7805fa0cef18a042cd",
+      "entries_checked": 183
+    },
+    {
+      "path": "results/mxn/positive_column_splitting/LEAN_ALL_SHAPES_SOURCE_MANIFEST.json",
+      "sha256": "572df8054054e5bc4e077345cd721a9d1b2b75a8e64a5dbe1aaa18256e09bea8",
+      "entries_checked": 79
+    },
+    {
+      "path": "results/general/diagonal_dominant_symmetric_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "f519435d9461edba05dfbb2807f0336c3213fdd29a37244a2496db63a5c41380",
+      "entries_checked": 16
+    },
+    {
+      "path": "results/general/weighted_diagonal_dominant_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "dd6d79e2c6749087712d78b966f1c29be1139d35f170468e6d19d1cc19d4a429",
+      "entries_checked": 13
+    },
+    {
+      "path": "results/general/weighted_diagonal_dominant_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "b1c251027c1e561726ef6180e0852e785e7c42f99f31a9d76761cdef050e2f17",
+      "entries_checked": 41
+    },
+    {
+      "path": "results/general/weighted_diagonal_complement_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "cf04bf266ec79a059b13064c3c30c6a8ac91da1747557483ebab31c214997151",
+      "entries_checked": 14
+    },
+    {
+      "path": "results/general/weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "0b99faec6905966a35e29d5e2e5daced99203709885ecdbd607d2c3870132533",
+      "entries_checked": 166
+    },
+    {
+      "path": "results/general/proximal_quiet_entry/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "22d02541a428d10003d3c29bcefa9edab40cad1814b9517bf617b81cd48410b8",
+      "entries_checked": 19
+    },
+    {
+      "path": "results/3x3/directed_path_strict_endpoint_payment/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "117ef1464af3df155323fd3d12f0aefa9ae15d0728ccc51351b5b7cac56a2e61",
+      "entries_checked": 25
+    },
+    {
+      "path": "results/3x3/paired_column_synchronization_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "a04c239736f3f3c93c0c781be68f09611d56abf4c0cd2605b6914549149f5792",
+      "entries_checked": 18
+    },
+    {
+      "path": "results/3x3/paired_column_synchronization_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "1f75c0bc504993c4ff167d82b903ad250d08773899772feb1723fb8b93fa130b",
+      "entries_checked": 155
+    },
+    {
+      "path": "results/3x3/positive_cyclic_phase_payment/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "66c190a547afb3a2b69413bae15a948a688bf284740cf0c0f58f844bbf2891d1",
+      "entries_checked": 46
+    },
+    {
+      "path": "results/3x3/circulant_uniform_history_absorber/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "09a15f4bcdc92c10a95374dbcb5d64250cfc4534e0b8f0389daf515012266a7f",
+      "entries_checked": 19
+    },
+    {
+      "path": "results/3x3/cyclic_boundary_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "5dcd21f98b7dcfcb8bdfa5cc159e2ebfd6723ace74470204df5140994e300a38",
+      "entries_checked": 30
+    },
+    {
+      "path": "results/general/three_column_sector_clients_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "4ea0591ced17d96735fd6641b373b46682105825a9f7896d9109dc7d1fe50d18",
+      "entries_checked": 20
+    },
+    {
+      "path": "results/mx3/row_cluster_cyclic_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "b84918698119971dc7c0ecab35f04f6effaf6a81c5375bfd3c161eeb2d550fb7",
+      "entries_checked": 15
+    }
+  ],
+  "prior_reference_entries_with_overlap": 1577,
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "general_thread_goal": "ACTIVE_UNRESTRICTED_POSITIVE_3xn_mx3_3x3_OPEN"
+}

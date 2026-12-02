@@ -1,0 +1,15 @@
+{
+  "recorded_utc": "2026-11-17T05:48:12.958670+00:00",
+  "status": "FROZEN_ANALYTIC_PROOF_AND_THREE_FULL_INDEPENDENT_MATH_GATES",
+  "source_original": ".work/root-entropic-column-energy-physical-guard.md",
+  "proof_original_mtime_utc": "2026-11-17T05:40:53.026973+00:00",
+  "files": {
+    "proofs/3x3/entropic_column_energy_increase/PROOF.md": "62eb03cb5a57c19f0329f4d6a7e2fb4afc3ecdd00bad74afe19c9170129e4b10",
+    "results/3x3/entropic_column_energy_increase/AGENT2_ANALYTIC_AUDIT.json": "0d1098894d3806da793a5b41f74123f76162cc06734e5abc3be253a009909a64",
+    "results/3x3/entropic_column_energy_increase/AGENT3_ANALYTIC_AUDIT.json": "5fcbd3104fef1a4abce73e89a2235cbde5617f161b8153e7a422138c14be0e69",
+    "results/3x3/entropic_column_energy_increase/AGENT4_ANALYTIC_AUDIT.json": "1b8b7fe786727b5e0edd8af86e14563eb0e549a51945054c5e6b3269116fcb21",
+    "proofs/general/two_reversible_row_metrics/ENTROPIC_COLUMN_WORK.md": "10b98fb6cb7d93c2d7bf299c8a20f43088e71beae9953cb961fcebef33074645",
+    "proofs/general/two_reversible_row_metrics/ENTROPIC_CONDITIONAL_INFORMATION.md": "1314d90ebdd65eeb6ec97558fb6c6f4ebd75051120b0e58a0e2019671de15cf0"
+  },
+  "no_specialized_implementation_execution_or_Lean_claim": true
+}

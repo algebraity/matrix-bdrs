@@ -1,0 +1,21 @@
+{
+  "recorded_utc": "2026-11-17T02:13:05.781307+00:00",
+  "reviewer": "Agent3",
+  "status": "PASS FULL SIX-SECTION MATHEMATICAL AND SEMANTIC REVIEW",
+  "source": ".work/agent4-global-near-diagonal-curvature.md",
+  "sha256": "0dfcff243573495e24c120bf0d3422e007c5e089e2397fa56c156284966fc4e3",
+  "lines": 203,
+  "checks": [
+    "For fixed SIX positive offdiagonal coefficients, arbitrary-input posterior compactness permits no assumed Q exponents. A row with two offdiagonal limits forces the other two rows deterministic by exact ratio identities/Oepsilon and Oepsilon^2.",
+    "Otherwise every mixed row is binary on its diagonal+oneoffdiag. Three mixedrows or oppositeedges force a forbidden physical cycle product; atmost2distinct unorderededges yield pathcovariance<=3/4 by the displayed exact nonnegative square identity. All vanished-diagonal cases included.",
+    "Continuity and compact posterior subsequences upgrade all limiting patterns to a UNIFORM allinput Hessian bound7/8 for some qualitativeepsilon0; explicit Q0=epsa02,Q1=epsa12,Q2=1 gives sharp3/4 lowerlimit, valid aftermeanzerologgauge.",
+    "Global HessA in[1/8,1] gives coercive stronglyconvexA-x.z, onto/injectiveF0, smoothglobal8-Lipschitzinverse and SAMEglobalconvex W. Testing conjugate atz=x provesW>=V>=0 and physicalcoercivity.",
+    "Covariance derivative norm3/2 timesu, DdLip9/2 and Dd(0)|E=I give GLOBAL Taylorerror9g^2/4, no smallforcepremise. Actualinverseerror<=18g^2 and exactnewforce kineticidentity yieldDeltaE<=-(1/2-18|vnext|)g^2.",
+    "Every outgoingnorm<=1/72 step paysg^2/4 regardlessincomingforce/position; eventualslowtail summation+actualcompactratioabsorption yieldsentireSAMEoriginalconvergence/bothuniformmargins. Eventualslow/largevelocitypayment is EXPLICITLY OPEN. Fixed-coefficient qualitativeepsiloncondition is essential; no effectiveepsilon or allstart result is claimed."
+  ],
+  "compiler_jobs_started_by_review": 0,
+  "solver_or_numeric_runs": 0,
+  "effective_epsilon_claimed": false,
+  "eventual_slow_entry_proved": false,
+  "unconditional_global_convergence_claimed": false
+}

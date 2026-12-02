@@ -1,0 +1,12 @@
+{
+  "recorded_utc": "2026-11-17T03:24:55.149270+00:00",
+  "status": "PASS_ALL_THREE_COMPLETE_BEFORE_USE_MATH_GATES",
+  "source": "proofs/general/two_reversible_row_metrics/UNIFORM_FORK_BLOCK_TRANSFER.md",
+  "sha256": "29349da367a7a3fc1c825c276e47a0b06b2e47a0b3d7a3f51c70ed10c9d6bdc1",
+  "peer_review_hashes": {
+    "AGENT2_UNIFORM_FORK_BLOCK_TRANSFER_AUDIT.json": "f619f98aab9b43f871e8416582b6720e99b9d85d9b1ddc7ec4d296a03be345da",
+    "AGENT3_UNIFORM_FORK_BLOCK_TRANSFER_AUDIT.json": "b7c30c9619a017e33794e717471ff140f47b091b9382c6de44382a9475f78e5d",
+    "AGENT4_UNIFORM_FORK_BLOCK_TRANSFER_AUDIT.json": "79369ae7028fb07e50244626fffa60fc92251b7c6eb892e1e15b571c8b83d1a1"
+  },
+  "scope": "Uniform conditional finite-prefix or instantaneous actual-input theorem, not an all-history convergence result. No specializedcode/execution."
+}

@@ -1,0 +1,29 @@
+{
+  "recorded_utc": "2026-11-17T14:50:37.394129+00:00",
+  "reviewer": "Root",
+  "status": "FULL_FIVE_SECTION_229_LINE_WEIGHTED_FINITE_RESERVE_ACTUAL_WHOLE_HISTORY_RAW_SCALE_PREFIX_AND_SCOPE_MATHEMATICAL_PASS",
+  "source": {
+    "path": ".work/agent2-weighted-complete-mean-entropy-reserve.md",
+    "sha256": "94925af22fc7c6795a003b1139179338ca2166e2bad4a6d84a7be023ad360094",
+    "sections": 5,
+    "lines": 229
+  },
+  "direct_dependency": {
+    "path": "proofs/general/weighted_diagonal_dominant_convergence/PROOF.md",
+    "sha256": "3b79d19445683f2f7e0375d567198806b888d8cc368490d72976a9d87c5b66c8"
+  },
+  "read_scope": "All229 lines read. Independently rederived weighted monomialAMGM, exactold/newtraceWZscales, actualrho/timeindices, fullKLtelescoping, honestuniformtailandforcebounds, originalmass/gauges. Actualpublisheddependency Sections1-4 reread for (4), transposed weightedkernel and prefix. No symbolic/numericprogram orcompiler.",
+  "checks": [
+    "1: After subtractalpha E(y\u00b2), diagonalcoefsci(ci-alpha) andcross2cicj nonnegative,sum1-alpha. NormalizedmonomialweightedAMGM has exponent2ci exactly andzerosomitted. WithE rho1 givesdelta_rho<=(1-alpha)(1-G); two-termAMGM yieldsalpha+(1-alpha)G>=G^(1-alpha). N1treatedseparately.",
+    "2: LiteralH_ij=cj+bdelta,b>=0,r=c andprobabilitycomparisonEcp=Ecz=1 retained. PublishedA/B>=1-delta_z/S\u00b2 anddelta_rho>=delta_z/S\u00b2 implyA/B>=1-delta_rho inCORRECTdirection. Sameactualrho thenrefinementgiveslogratio-Elogrho>=alpha KL(c||c*rho). UniformN3G^(2/3)>=quarterproductG^(3/4), no arbitrarymixedrho substituted.",
+    "3: Actualrowfactorc*wtilde, notwtilde. Htranspose cancelscj toQn=1/[W(1+bp)]. ExactA_n=E[R(b+1/p)] givesoldtraceWZAandnexttraceWZB, SAMErawpositivefactor. ActualRnext/R=1/rho; commonoriginalC cancelsresponse. Alln>=2havehonestpreviousrow,p_n. Gamma>=logS byJensenconvexlog(b+1/p).",
+    "3: ActualGamma drop>=alpha K atEVERYn>=2 telescopesfinitepartialsum<=Gamma2-logS. K1finitepositivebaremarginaladdedwithoutfabricatedp1oruniformbound. WeightedmeanlogR increasesbyK andhasfiniteincrease, no componentwiselimit orL1centeredvelocityclaim.",
+    "4: B0=1+b/alpha boundsactualrowdenominators andproducedQratios. p_n>=1/B0 alln2; onlyn3onwardsbothQproducedgiveRratio<=B0\u00b2,barenormalizedz>=B0^-3,z<=1/alpha. HomogeneousRminnormalization estimatesGamma, doesnotresetactualtrajectory. Thusdata-onlysumKtailboundexactly2logB0+log((b+B0)/S) dividedalpha.",
+    "4: ActualV>=1/B0 andb/m>=b/B0 give rho>=S/B0^4; upperrho<=S/alpha. Taylorphi=t-1-logt hassecondderivative>=1/U\u00b2 andlogLipschitz1/L. E(rho-1)=0 andci>=alpha yieldK>=alpha L\u00b2||logrho||\u00b2/(2U\u00b2), henceTRUEcenteredforce/velocityincrementL2budget. No extra conditionalreserve orvelocityL1inferred.",
+    "5: b0tailallowance0 consistentaftertwoproducedprofiles; N1allentropy/forcezero withoutalpha<1. OriginalC andaux unchanged, probabilitymu=originalintermed/C. PositivegaugeBOTHseedconjugacypreservesactualintermediatejointbyexactcancellation. Negativeb/arbitrarythreeclocks/notliteralrho(P)mixture areexplicitlyexcludedfrominference."
+  ],
+  "mathematical_gap_found": false,
+  "mathematical_program_solver_CAS_compiler_numeric_execution": false,
+  "metadata_hash_integrity_only": true,
+  "scope": "New explicit whole-history KL and squared actualforce budget for alreadyclosedpositiveweightedcomplete-meanfamily, allb>=0/positiveweights/positivepairs; no new generalconvergencefamily or nonlinearpositive-mixtureclosure."
+}

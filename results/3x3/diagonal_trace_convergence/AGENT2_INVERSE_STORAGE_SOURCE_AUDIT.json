@@ -1,0 +1,31 @@
+{
+  "recorded_utc": "2026-11-17T04:29:58.714239+00:00",
+  "agent": "agent2_analysis",
+  "status": "FULL_165_LINE_GENERIC_SOURCE_AND_ACTUAL_BANACH_API_PASS",
+  "source": "lean/3x3/diagonal_trace_convergence/TraceInverseStorage.lean",
+  "sha256": "3849a197cfcb9aaea39a5cb22b23d82459e5dbb27d27426b7a312e89b8503a5d",
+  "lines_fully_read": 165,
+  "named_axiom_commands": [
+    "inversePoint_lipschitz",
+    "inverseStorage_bounds",
+    "inverseStorage_support",
+    "inverseStorage_continuous"
+  ],
+  "checks": [
+    "Exactly four generic fields: V>=0, globalG7/8Lipschitz, convex support and7/16upper smoothness; no hidden C1 or fixedpoint premise",
+    "Actual complete EuclideanSpace ContractingWith.fixedPoint constructsY, uniqueness supplies both inverse identities",
+    "Installed fixedPoint_lipschitz_in_map API givesY8Lip with correct denominator1-7/8",
+    "Potential continuity DERIVED by two continuous supporting squeeze functions",
+    "Actual strong maximum bound coefficient1/16 by exact norm square expansion",
+    "Gradient descent nonnegativity gives normG\u00b2<=7V/4 and completed square givesV<=W<=8V",
+    "W continuity follows derivedV continuity and Y8Lip; translated candidate proves both endpoint support orientations"
+  ],
+  "installed_api": {
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/MetricSpace/Contracting.lean": "078df008c514927dd5f581a458cf95f5d66823f5324173db816ddbd1bf4ebcc5"
+  },
+  "dependency": {
+    "lean/3x3/diagonal_trace_convergence/TraceCentered.lean": "874204ca4688ad4b8902c07f2a1a132e9d8ee045b97d16b24c1493417d3adb24"
+  },
+  "no_compiler_or_project_module_import_or_control_or_numerical_evaluation": true,
+  "scope": "Generic necessary helper only. Final actual physical client must derive all four data fields; no family convergence claim by this helper alone."
+}

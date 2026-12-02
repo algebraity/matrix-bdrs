@@ -1,0 +1,25 @@
+{
+  "recorded_utc": "2026-11-17T02:36:29.054016+00:00",
+  "reviewer": "root",
+  "status": "PASS_FULL_ANALYTIC_BEFORE_USE",
+  "source": "proofs/general/finite_iterate_convergence_certificate/EXPLICIT_DIAGONAL_ENTRY.md",
+  "sha256": "d15103ed513b1eb24a98ffabaa8aba122da25a397770ea427fdb0af155ea30f3",
+  "sections_read": 8,
+  "lines_read": 252,
+  "independent_hand_checks": [
+    "Expanded D after substitution a=U^-3,b=2/[U(U+1)] using its six terms. Multiplication by U^6(U+1)^2 gives exactly all nine H coefficients; N gives reverseH.",
+    "Independently subtracted UH-reverseH coefficientwise and reproduced (U-1)G. Expanded the displayed nonnegative decomposition of10G-H and reproduced every coefficient.",
+    "Re-expanded the chi numerator difference as2delta-117delta^2+340delta^3-500delta^4+256delta^5 and checked positive denominator and delta0 bound.",
+    "Checked actual monotonicity/reciprocity reference range, BOTH residual beta bounds and independent same-input diagonal allowance, with no substituted-parameter actual trajectory.",
+    "Checked nested two-step envelopes for both current/previous states, decreasing W recurrence/floor, exact b^4,b^8,b^160 and W160 comparisons.",
+    "Checked literal inward x/s/y/t terminal inequalities,320 updates from absorber/322 safe global updates, unchanged local cap, SAME original kernel and both arbitrary-total uniform marginals."
+  ],
+  "scope": "Explicit analytic all-input convergence for independent0<=d_i<=2^-24 in the specified3x3 family. A quantitative specialization of the completed qualitative rank-two-neighborhood theorem; not unrestricted3x3 convergence.",
+  "specialized_Lean_entry_claimed": false,
+  "production_interval_certificate_claimed": false,
+  "specialized_code_or_arithmetic_executions": 0,
+  "peer_receipts": [
+    "AGENT3_EXPLICIT_DIAGONAL_ENTRY_AUDIT.json",
+    "AGENT4_EXPLICIT_DIAGONAL_ENTRY_AUDIT.json"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "recorded_utc": "2026-11-17T06:33:19.269770+00:00",
+  "status": "PASS_TWO_ROOT_GENERIC_HELPERS_INCREMENTAL_ONLY",
+  "sources": {
+    "ComplementPairPowers": {
+      "source": "lean/3x3/symmetric_complement_convergence/ComplementPairPowers.lean",
+      "sha256": "be8d3e323864d093bd227428c00c052013791a5656c87ad81d1e9791ed071613",
+      "lines": 235
+    },
+    "ComplementPairStorage": {
+      "source": "lean/3x3/symmetric_complement_convergence/ComplementPairStorage.lean",
+      "sha256": "01ea13bbe75daae73cd60558e4eeaf142ccf134ed8275a619bb6dc65e311393b",
+      "lines": 123
+    }
+  },
+  "root_terminal_consumed_compilers": [
+    {
+      "id": 8821,
+      "exit_code": 0,
+      "scope": "initial power/boundedness subset"
+    },
+    {
+      "id": 67516,
+      "exit_code": 1,
+      "scope": "wrong left-cancellation API only, not promoted"
+    },
+    {
+      "id": 67293,
+      "exit_code": 0,
+      "scope": "complete235line power body, five Std3 tops"
+    },
+    {
+      "id": 98579,
+      "exit_code": 1,
+      "scope": "abs_add_le identifier and lexical spaces only, not promoted"
+    },
+    {
+      "id": 9631,
+      "exit_code": 0,
+      "scope": "complete123line sSup gain contraction, five Std3 tops, zero diagnostics"
+    }
+  ],
+  "root_live_execution_handles": [],
+  "no_complete_physical_theorem_or_cold_build_claim": true
+}

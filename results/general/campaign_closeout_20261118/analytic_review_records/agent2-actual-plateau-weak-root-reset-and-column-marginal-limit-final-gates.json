@@ -1,0 +1,39 @@
+{
+  "recorded_utc": "2026-11-17T23:46:31.795068+00:00",
+  "status": "ALL_THREE_FULL_FINAL_ACTUAL_CANONICAL_HISTORY_MATH_DOMAIN_REFERENCE_GATES_CLOSED_SAME_356_BYTES_NO_INITIAL_PASS",
+  "source": {
+    "path": ".work/agent2-actual-plateau-weak-root-reset-and-column-marginal-limit.md",
+    "sha256": "5e4b1ed3bea4c1313a61dd5a6239550d5f9ed42dee1490cb03e0dd6fedbff8b2",
+    "lines": 356
+  },
+  "author": {
+    "path": ".work/agent2-actual-plateau-weak-root-reset-and-column-marginal-limit-source-check.json",
+    "sha256": "674c9cdd386c951838d2833b8ff185e700cb038af16a2ac7aa3a7f545f930a3a",
+    "lines": 78
+  },
+  "canonical_revision": {
+    "path": ".work/agent2-actual-plateau-weak-root-reset-and-column-marginal-limit-canonical-revision.json",
+    "sha256": "f2807d5b2fe61a3dec0209297e6d9d35e8d544a73e261f8c7f390d45032aee57",
+    "lines": 23
+  },
+  "independent_full_gates": [
+    {
+      "path": ".work/root-actual-plateau-weak-root-reset-and-column-marginal-limit-audit.json",
+      "sha256": "e5c9145a87d761b0fe1f83df9b4d65da820b675fb295527d8815fc24cdf5f967",
+      "lines": 89
+    },
+    {
+      "path": ".work/agent3-actual-plateau-weak-root-reset-and-column-marginal-limit-audit.json",
+      "sha256": "e3526c280d006861711efc395b52a7f3a71b589166ad5fbd85b9b9d36d7c89bd",
+      "lines": 91
+    },
+    {
+      "path": ".work/agent4-actual-plateau-weak-root-reset-and-column-marginal-limit-audit.json",
+      "sha256": "ff5449f0843bd9865311a88fd27764783efd4adec620d99963dfab58bec81d85",
+      "lines": 100
+    }
+  ],
+  "full_initial_and_final_source_and_exact_archive_diff_reviewed": true,
+  "mathematical_native_execution": false,
+  "scope": "Honest positive canonical convergent history with exactlyzero weak-root Port and COLUMN PortBregman, while wholeReset/epsilon^2 has a strictlypositive next-force merit and frozenCOLUMN marginal tendsc distinctactualpnext. Excludes ONLY PortBregman-alone pointwisepayment; no refutation of sameDP, softposterior-cost or signedfiniteblock payment, weaklift/globalconvergence or minimumfive."
+}

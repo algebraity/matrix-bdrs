@@ -1,0 +1,66 @@
+{
+  "recorded_utc": "2026-11-17T14:47:06.952925+00:00",
+  "status": "ALL_TWELVE_BODY_AUTHOR_FINAL_AND_PEER_COPIES_BYTE_IDENTICAL",
+  "copies": [
+    {
+      "public": "proofs/3x3/inverse_m_trace_reductions/NORMAL_FORM.md",
+      "private": ".work/root-three-label-inverse-m-clock-normal-form.md",
+      "sha256": "0b01bc5cdc244483a07a9055d326d0add4a29e902a6430bccc279b5da260211e"
+    },
+    {
+      "public": "results/3x3/inverse_m_trace_reductions/NORMAL_FORM_AUTHOR_RECORD.json",
+      "private": ".work/root-three-label-inverse-m-clock-normal-form-author.json",
+      "sha256": "8f14a88b42572d8b1679a74b05f7279b6b172bb1f40890ef7b0dafbf0a341e2e"
+    },
+    {
+      "public": "results/3x3/inverse_m_trace_reductions/NORMAL_FORM_FINAL_GATES.json",
+      "private": ".work/root-three-label-inverse-m-clock-normal-form-final-math-gates.json",
+      "sha256": "a1e6330a79df55982293fcb177a0b4261b09d189539bd94c55dff949fe7988ff"
+    },
+    {
+      "public": "results/3x3/inverse_m_trace_reductions/NORMAL_FORM_AGENT2_AUDIT.json",
+      "private": ".work/agent2-three-label-inverse-m-clock-normal-form-audit.json",
+      "sha256": "b42d38d083a3efd1a810461c73aa8967f70e0dd95a0b97c5e416d3b82eae074d"
+    },
+    {
+      "public": "results/3x3/inverse_m_trace_reductions/NORMAL_FORM_AGENT3_AUDIT.json",
+      "private": ".work/agent3-three-label-inverse-m-clock-normal-form-audit.json",
+      "sha256": "e66a2686d6f5b140c6834083a8792be4a80498501f94f62f29e2b70ab2a9aeaa"
+    },
+    {
+      "public": "results/3x3/inverse_m_trace_reductions/NORMAL_FORM_AGENT4_AUDIT.json",
+      "private": ".work/agent4-three-label-inverse-m-clock-normal-form-audit.json",
+      "sha256": "1245be925cdf0b0c941ecf2bb37bfb40451465ec01cdf7704a37ff679ebe21f8"
+    },
+    {
+      "public": "proofs/3x3/inverse_m_trace_reductions/STATIONARY_OBSTRUCTION.md",
+      "private": ".work/root-three-label-trace-entropy-stationary-obstruction.md",
+      "sha256": "7dcf01ab507f96a4d3a10b3bcb538ce02c1773f6bad16ac3dacac6dfc323bd00"
+    },
+    {
+      "public": "results/3x3/inverse_m_trace_reductions/STATIONARY_OBSTRUCTION_AUTHOR_RECORD.json",
+      "private": ".work/root-three-label-trace-entropy-stationary-obstruction-author.json",
+      "sha256": "43c7c2a39beec384123471edd0aeb538e0121822b75763b359b48014dc2e3189"
+    },
+    {
+      "public": "results/3x3/inverse_m_trace_reductions/STATIONARY_OBSTRUCTION_FINAL_GATES.json",
+      "private": ".work/root-three-label-trace-entropy-stationary-obstruction-final-math-gates.json",
+      "sha256": "24ed31fd7bde7dc50a8b193d5302d1f3d69e751c9a4a30b05ed9148a3ab587c3"
+    },
+    {
+      "public": "results/3x3/inverse_m_trace_reductions/STATIONARY_OBSTRUCTION_AGENT2_AUDIT.json",
+      "private": ".work/agent2-three-label-trace-entropy-stationary-obstruction-audit.json",
+      "sha256": "0838c40efd0364282171afbc9a851e38b96fb125b599dfae10a5e45770b5b247"
+    },
+    {
+      "public": "results/3x3/inverse_m_trace_reductions/STATIONARY_OBSTRUCTION_AGENT3_AUDIT.json",
+      "private": ".work/agent3-three-label-trace-entropy-stationary-obstruction-audit.json",
+      "sha256": "ec3434144a70450613980b1d11fca16dc7ee848b4afc5d3fbb8deaa2e1e94925"
+    },
+    {
+      "public": "results/3x3/inverse_m_trace_reductions/STATIONARY_OBSTRUCTION_AGENT4_AUDIT.json",
+      "private": ".work/agent4-three-label-trace-entropy-stationary-obstruction-audit.json",
+      "sha256": "7e158ca9a86f815e5ca801fafc8afad80d279a608cca4fca6fc9cad3b78b58f5"
+    }
+  ]
+}

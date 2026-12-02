@@ -1,0 +1,26 @@
+{
+  "recorded_utc": "2026-11-17T07:49:00.686981+00:00",
+  "status": "CLOSED_FULL_AUTHOR_AND_THREE_INDEPENDENT_ANALYTIC_SOURCE_AND_SAME_HISTORY_GATES",
+  "manifest_sha256": "f5871da6d5da52d0a1cd41e18433fce97ba7245e57d30d5dff4a807b1c120e67",
+  "proof_sha256": "3b8427523d2ecc8c6709287694cc2386dad2f0972433105c6e169e20924f8833",
+  "all_files_rechecked": 31,
+  "prior24_unchanged": true,
+  "peer_gates": {
+    "ROOT_STRICT_VELOCITY_SCATTERING_AUDIT.json": {
+      "sha256": "a709194a165e92c931042ba15d1f7389e0b12d9b2cf050f4b74c3a33341a3297",
+      "status": "PASS_FULL_FOUR_SECTION_211_LINE_MATHEMATICAL_AND_SAME_ORIGINAL_SEMANTIC_REVIEW"
+    },
+    "AGENT2_STRICT_SCATTERING_AUDIT.json": {
+      "sha256": "846d2d05a1b99aee6687f07c2e479631949f476e3601d98855dea07f2ca95450",
+      "status": "PASS_FULL_FOUR_SECTION_MATHEMATICAL_AND_ACTUAL_HISTORY_SEMANTIC_REVIEW"
+    },
+    "AGENT4_STRICT_SCATTERING_AUDIT.json": {
+      "sha256": "edc947e447c2284f8e63b65104ee70d171da192aff61cc40a2a2a1511bc53965",
+      "status": "PASS_FULL_FOUR_SECTION_211_LINE_MATHEMATICAL_SEMANTIC_AND_SAME_HISTORY_GATE"
+    }
+  },
+  "scope": "SAME fixed nonnegative Kd,d>=0,EVERY positive cumulative pair: finite positive raw velocities with finite log-TV and strict rInf>hInf>kInf, exponential Qhat scattering and SAME-original matrix limit(C/3)I. History/d-dependent rate ONLY; weighted gauges preserve raw velocities when BOTH consecutive path interactions are present. No positive-epsilon, positive-cyclic, uniform-rate or finite-factor conclusion.",
+  "specialized_Lean": "PENDING",
+  "execution": "NONE_NEW",
+  "errors": []
+}

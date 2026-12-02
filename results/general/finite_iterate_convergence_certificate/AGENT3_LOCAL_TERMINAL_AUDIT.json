@@ -1,0 +1,21 @@
+{
+  "recorded_utc": "2026-11-17T01:33:58.556148+00:00",
+  "reviewer": "Agent3",
+  "status": "PASS FULL SIX-SECTION BEFORE-CODE MATHEMATICAL AND SEMANTIC REVIEW",
+  "source": "proofs/general/finite_iterate_convergence_certificate/LOCAL_TERMINAL_BOX.md",
+  "sha256": "bd63fc711b255b31b74091eb808c048467173437b9604ff582b580921ceb8ac8",
+  "source_lines": 177,
+  "checks": [
+    "Exact base anchored log derivative is (36/121)*[[1,0],[1/2,0]], with infinity norm36/121; actual P=posterior times row probability contains the zero projective mode.",
+    "Row probability and posterior differentiation give uniform state-change l1 bounds2eta+2eta per P row, hence8eta for anchored B; parameter log velocities give2delta+4delta, hence12delta anchored change.",
+    "For local current-first log cube radius a=log(10001/10000), input2x-y has norm<=3a. Exact36/121+24/10000+12/32768<5/16 derives actual top derivative bound15/16.",
+    "At input1, true positive Dj bounds use row sums33/2+di and independent column sums. With z=delta0/(33/2),32z=1/16896<1/10001, elementary binomial/geometric bound gives center drift<a/16.",
+    "Convex cube and mean-value derivative bound derive local invariance. F is1-Lipschitz while BOTH coordinates of F^2 have Lipschitz bound15/16; Banach/commutation proves every local history converges including zero modes.",
+    "Uniform diagonal bounddelta0=2^-15 is a LOCAL basin parameter cap only. No global cover, all-start instance, interval return-product result or numerical radius evaluation is supplied."
+  ],
+  "compiler_runs": 0,
+  "solver_runs": 0,
+  "arithmetic_control_runs": 0,
+  "numerical_evaluations": 0,
+  "actual_global_certificate_claimed": false
+}

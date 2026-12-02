@@ -1,0 +1,36 @@
+{
+  "recorded_utc": "2026-11-17T15:07:19.478872+00:00",
+  "reviewer": "Agent2",
+  "status": "FULL_FOUR_SECTION_162_LINE_ACTUAL_ORDERED_RETAINED_FORCE_CELL_MATH_HISTORY_AND_SCOPE_PASS",
+  "source": {
+    "path": ".work/agent4-ordered-retained-force-cell.md",
+    "sha256": "d7e9f303bd6a70645afdd0179c4df21774e0b027d9150fd10459cd4233fe0220",
+    "sections": 4,
+    "lines": 162
+  },
+  "previous_complete_reads": [
+    {
+      "path": "proofs/general/three_column_force_cell_work/PROOF.md",
+      "sha256": "f4198c25202dfb401cff92d3475ac8e7502b2b1e1001fcc607f0f5ae254c46d8"
+    },
+    {
+      "path": ".work/root-three-column-guarded-retained-force-cell.md",
+      "sha256": "0caf6239757ffa8e1d5e097c38e681bcecee39e67bb7c3913d832b58f8764fb5"
+    }
+  ],
+  "read_scope": "Every162 source line read; merged-target logodds and BOTH center signs, full signed force/entropy identities, wrong-flow equal-log case and retained old kinetic independently rederived. No mathematical program or evaluation.",
+  "checks": [
+    "1-2: Actual next forces have strict oldcenter and oppositek with weak crossingj. Relative log order tau(hi-hj)>=0 is exactly ordered relative-force magnitudes for both tau+ and tau-, retaining positivity p and all original target weights. No force-fraction smallness is assumed.",
+    "2: Merge ONLY target masses M=ci+cj and ck=1-M to estimate shared delta=|fk|. For tau+, relative order gives fi/ci>=delta/M, so d_s>=log(1+delta/M)-log(1-delta/ck)>=4delta. For tau-, -log(1-a) monotonic gives d_s>=log(1+delta/ck)-log(1-delta/M)>=4delta. Both integration intervals strictly inside(0,1) by positivity. This is a scalar inequality, not actual binary target replacement.",
+    "2: Full shared retained coefficient delta/d_s<=1/4 derived without falsely claiming delta<=|fi|. Thus the same fixed old shared hinge has nonnegative scalar damping for all actual velocity signs.",
+    "3: Old orientations for both tau signs reconstruct actual f with Fs=delta and signed Fw=-|fj|. Both f.vplus and J retain the negative wrong-edge terms; gap velocities shift exactly by displayed d. No retained signed tree is labeled PSD or component-generated.",
+    "3: For d_w>0, arbitrary negative weight -|fj|/d_w is controlled solely by current t_w>=d_w/2. Both t>=d and middle completed-square regimes give D_w>=d_w^2/32, no coefficient bound. For d_w=0, actual gap unchanged and defining D_w=-Fw*t_w>=0 via t_w>=0 gives the SAME exact cancellation without division byzero, including nonzero flow.",
+    "3: Summing exact scalar identities and physical potential work cancels force powers and leaves -Jeff/2-DP-Ds-Dw. It keeps same six fixed kinetic functions and next-weighted conditional loss. No third-target admissible-tree reserve imported to signed retained tree.",
+    "4: Earlier weak force-fraction guard strictly implies the new relative order. Present allowed ratio<=cj/ci and equality case follow directly, with uniform expansion from half tofullunitratio correctly stated. Velocity and order remain observed hypotheses; no automatic global retained-branch policy or bound of S-D inferred.",
+    "4: Every positive finite m-by-3 K, arbitrary equal-total original targets/C/auxiliary and actual n>=3 are retained via common normalization. No component dynamics, new local entry, all-start convergence, solver/Lean or frozen-source mutation claimed."
+  ],
+  "mathematical_gap_found": false,
+  "own_compiler_solver_CAS_project_import_coefficient_or_numerical_execution": false,
+  "frozen_source_or_README_edit": false,
+  "scope": "Actual conditional old-branch FULL loss payment across an entire ordered half-cell, with explicit current velocity guard and correct equal-log signed-flow extension. Global policy remains open."
+}

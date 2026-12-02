@@ -1,0 +1,25 @@
+{
+  "recorded_utc": "2026-11-17T12:25:54.838198+00:00",
+  "status": "PASS_FULL_THREE_SECTION_126_LINE_INDEPENDENT_ACTUAL_TIME_MARGINAL_AND_COMPONENT_ROW_INFORMATION_BUDGET_REVIEW",
+  "reviewer": "Agent3",
+  "source": {
+    "path": ".work/root-three-label-time-marginal-entropy-budget.md",
+    "sha256": "304ef32e26163e647be5bb9196ede0715e267a7c287a6560eb9f9229ee30873e",
+    "lines": 126
+  },
+  "checks": [
+    "Fullthree126linesread; exact scalarD(v,u) threepoint expansion checked andD(v,1)+D(1,u)<=Jv+Ju.",
+    "Same-sidecrossnonpositive; allopposite-sidecasescoverentire(0,3]^2 withoutlowerfloor. Each logbound and positivecompleted-square inequality independentlychecked, provingglobalfactor4.",
+    "Uniformc1/3 likelihoodratiosin(0,3); exactlinear-masscancellationgivesKL(q||p)<=4(Jeffc,p+Jeffc,q), not an unweighted entropy or targetswap.",
+    "Physicalcomponentroweta atSAME nextbareinput retains actualmarginalchainKLeta<=DP+KL(nextnu||oldnu); no component fixedrowtargets/past imposed.",
+    "Actualn>=2 preservesbothnu histories. SummingJn+Jn-1 gives2sumJn+Jinitial-Jfinal exactly, yielding16sum(.5J+DP)+4Jinitial-4Jfinal with allcoefficients correct.",
+    "OnlyallocationsinsideexistingL; no doublecount or summability. The strictcoefficient<1/16 example isconditionalon an independentlyprovedTdomination and is explicitlyNOTsupplied.",
+    "No finitequery/CAS/numerics/compiler/globalconvergence orfrozenedit."
+  ],
+  "dependencies": {
+    ".work/agent3-partition-conditional-transport-budget.md": "6b81a15ba7cfea7971db31812a5c6402ea9c153ae24b3c5c90883c01889cf9b0",
+    ".work/agent3-actual-logmean-kinetic-transport.md": "ddfdaeb743060280d31e82b1dd67186050d949aa5fef5e1fecf47f3eff924a97"
+  },
+  "own_solver_CAS_probe_numeric_symbolic_or_compiler_execution": false,
+  "frozen_files_edited": false
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Non-conservative systems with symmetrizable stiffness matrices exhibiting limit cycles",
+  "authors": [
+    "A. N. Kounadis",
+    "G. J. Simitses"
+  ],
+  "identifier": "doi:10.1016/S0020-7462(96)00070-4",
+  "primary_urls": [
+    "https://doi.org/10.1016/S0020-7462(96)00070-4",
+    "https://www.sciencedirect.com/science/article/pii/S0020746296000704"
+  ],
+  "read_scope": "Publisher-indexed abstract and bibliographic record only. Direct publisher landing-page retrieval returned 403. A secondary search hit exposed text but is not used for technical correctness.",
+  "license": "Publisher copyright; no redistribution permission established; no paper copy stored.",
+  "adoption": "No theorem or counterexample adopted; no relation to the actual BDRS recurrence proved.",
+  "recorded_utc": "2026-11-17T14:54:47.966606+00:00",
+  "reviewer": "Agent4",
+  "execution": "Read-only primary web inspection; no mathematical program, solver or compiler."
+}

@@ -1,0 +1,15 @@
+{
+  "recorded_utc": "2026-11-17T06:46:44.129112+00:00",
+  "status": "PASS_FULL_120_LINE_MATHEMATICAL_AND_ACTUAL_API_SOURCE_REVIEW",
+  "reviewer": "Agent3",
+  "source": "lean/3x3/symmetric_complement_convergence/ComplementLocalBasin.lean",
+  "sha256": "968ce2895af89912e1348ca74aa2eb6eff5ba9adbd85bd39e51e294c1b931d76",
+  "checks": [
+    "Literal same kernel, ones targets and fixed column derive actual log pair zero. No rank, energy, scalar or local-stability assumption retained.",
+    "Actual universal physical contracting frame bounds derivative at zero; conjugated state derivative continuity is instantiated on same actual physical parameters.",
+    "Shrunken closed ball lies in actual strict derivative neighborhood; convex MVT provides the SAME-ball Lipschitz constant <1.",
+    "Zero center drift, Banach self-map/attraction and in-ball uniqueness identify the derived fixed point with zero.",
+    "Open pullback through continuous linear equivalence yields attraction of ALL actual iterates from the neighborhood; no all-pairs base-attraction premise or circular generic openness theorem used."
+  ],
+  "new_compiler_or_source_edits_by_reviewer": false
+}

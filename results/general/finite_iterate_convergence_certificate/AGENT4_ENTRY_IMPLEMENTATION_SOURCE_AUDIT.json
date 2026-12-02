@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-17T01:44:04.773150+00:00",
+  "reviewer": "Agent4",
+  "files_full_read": {
+    "code/general/finite_iterate_convergence_certificate/entry_certificate.py": {
+      "sha256": "90c5578146401e19b67e644d4054be9b58e68eb3b34698d3778a3f211d052327",
+      "lines": 153
+    },
+    "code/general/finite_iterate_convergence_certificate/run_entry_candidate.py": {
+      "sha256": "f7f0a2a3231f8b07ff9d09c71dbc446c5d1c219f4a3e5641c5ddc24dd826d651",
+      "lines": 140
+    },
+    "code/general/finite_iterate_convergence_certificate/check_entry_certificate.py": {
+      "sha256": "0fd2b1ee0af3e59bbcfb58a70d9ff8b3be23b33464c56e34fa446a8ea75e93e7",
+      "lines": 142
+    }
+  },
+  "new_source_lines_full_read": 435,
+  "review_packet_sha256": "c7f79d94326d12fdce7db43469f1b5ebdd5de25cdd478c9bc51f5e1b354961a9",
+  "mathematical_manifest_sha256": "4c9efe3b19ddbba481234554227a5b92e17c64837bfc5519181716fc1bbf2252",
+  "all_eleven_math_pins_match": true,
+  "all_six_peer_math_review_pins_match": true,
+  "old_twenty_file_manifest_sha256": "82b2e49c7f8278eabe86b9a95faace4b27990d41d066803f27501dd9a5dd1b70",
+  "all_old_twenty_file_pins_held": true,
+  "canonical_local_proof_and_scratch_byte_identical": true,
+  "checks": {
+    "entry_certificate.py": [
+      "Distinct exact ENTRY schema, literal I and local delta cap; unchanged strict SignedRecipe used ONLY to validate full independent seven-input geometry with a dummy unused return length.",
+      "Exact integer inward terminal comparisons enforce I itself, not an outward enlargement; all four affine x,s,y,t checked, signed e/f not falsely constrained positive.",
+      "Stages0..N inclusive, exactly N possible STATE advances, SAME fixed uncertain parameter box, old centered-stage physical guard/MVT semantics; no derivative RETURN product.",
+      "Successful stage is certified common entry upper bound for the whole cell, not an asserted first individual hitting time.",
+      "Full signed weighted-absolute-width binary tree includes both closed children, midpoint, parameters and residual states; guard/budget/depth failures remain INCONCLUSIVE.",
+      "PASS only when stack empty/full-tree accounts; maximum accepted entry+2 is valid global absorbing-prefix bound only on PASS."
+    ],
+    "run_entry_candidate.py": [
+      "Reuses only frozen signed source-data construction and validates local cap before emission; no cell/state evaluation on emit.",
+      "Required frozen runtime dependency set includes all actual helper/validator/centered-state bodies and exact11-pin math packet.",
+      "Strict spec hash, duplicate/float/NaN rejection, exact recipe/schema, positive operational budgets, .work-only exclusive output/runtime protection.",
+      "Source/math/spec pins rechecked after computation before any terminal PASS record; independent replay and physical Lean binding explicitly separate."
+    ],
+    "check_entry_certificate.py": [
+      "Independent exact Fraction containment truth checks at both rational terminal boundaries, outward boundary casts and nearby signed integer intervals acrossfive precisions.",
+      "Terminal test includes current and previous affine profiles, with separate nonzero signed residual cases.",
+      "Independently composed original positive-profile Fraction AD map verifies declared certified entry stages0,1,2 and rejects too-short N.",
+      "Whole unequal uncertain parameter box retained for three centered state advances; all24 parameter-vertex prefixes checked and OLD-current lag-copy asserted.",
+      "Forced full-root zero-step depth/node failures verify both unresolved closed children are retained; oversize local cap, enlarged basin and bool stage recipes rejected.",
+      "Controls explicitly do not declare a passing complete cover or global convergence instance; execution remains root-owned/pending."
+    ]
+  },
+  "execution": "Full435-line source review, hand semantics/formulas and file hashes only. No module import, arithmetic/AD control, state/interval/cell/cover, trajectory, solver or compiler execution.",
+  "scope": "Before-use source gate only. No actual control result, successful complete entry cover or positive numerical GLOBAL radius inferred; local2^-15 bound remains LOCAL."
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "agent": "Agent2",
+  "completed_at_utc": "2026-11-17 02:49:51 UTC",
+  "verdict": "PASS",
+  "audit_kind": "complete independent before-execution source and mathematics audit",
+  "review_packet": {
+    "path": "results/general/finite_iterate_convergence_certificate/VERTEX_REPLAY_IMPLEMENTATION_REVIEW_PACKET.json",
+    "sha256": "e39d1c8676b1ac0d3f7c8bd986a4e4ec29a791923bb4a7321c451fde53517daa"
+  },
+  "new_sources_fully_read": {
+    "code/general/finite_iterate_convergence_certificate/replay_vertex_trace.py": {
+      "sha256": "3b4141899237feabb98eb4938333c0c89b5bb482a29d17aef064d94733a3ea3c",
+      "lines": 276
+    },
+    "code/general/finite_iterate_convergence_certificate/check_replay_vertex_trace.py": {
+      "sha256": "24b95ebc60fd5363081a1a6141e596e6c3425cdba05dfc6584fc598284fff266",
+      "lines": 79
+    }
+  },
+  "closure_checks": {
+    "math_manifest_sha256": "24c1022d1b975057e0ef954988261f4c433072cac76001c4d21a347d786eb9a4",
+    "all_sixteen_math_pins_held": true,
+    "all_three_replay_route_review_pins_held": true,
+    "prior_thirty_source_pins_held": true,
+    "prior_one_hundred_thirty_two_neighborhood_pins_held": true,
+    "all_new_hashes_and_line_counts_match_packet": true
+  },
+  "fully_checked": [
+    "The replay production body imports only Python standard-library modules. It contains its own exact Fraction interval arithmetic, literal BASE matrix, physical signed graph, exact rational reference quotient, source reconstruction and terminal predicate. No dyadic/graph/recipe/terminal production module is imported.",
+    "Signed endpoint addition, negation, four-product min/max multiplication, strictly positive reciprocal and nonempty intersection are sound. Squaring is used only after full x/s positivity guards, while e/f and eta remain genuinely signed.",
+    "The literal natural graph retains three exact independent [0,delta] parameters at every link, correct row masses, small-eta numerator and both global output range intersections. It does not replace actual E by zero or uncertain parameters by point centers.",
+    "All sixteen scalar reference endpoint values use exact fractions and the same positive signed chart. The extra residual guard, min/max reference bound and exact kappa squared allowance intersect the same actual X.",
+    "Exact signed floor/ceil root reconstruction contains all of Bdelta. Parameter metadata must equal the outward dyadic source enclosures, while the evaluated mathematical source remains the exact [0,delta]^3. The full four coordinates, three parameters and all source-bound strings are independently validated.",
+    "Every saved coordinate is a closed interval with exact integer endpoints and no bool masquerading as integer. Recipe fields, graph/version, shape, anchor, raw original targets, scale, local delta cap, one whole leaf and zero subdivisions/return products are validated. Duplicate JSON keys, binary floating numbers and nonfinite constants fail closed.",
+    "Every one of the entry links is independently recomputed from its OLD claimed rectangle. The correct inclusion is independently enclosed image subset claimed next rectangle, with exact OLD-current lag equality. Finite induction then retains every actual source point and its same fixed parameter, irrespective of the producer's PASS text.",
+    "The terminal test computes x,s,y,t anew with exact affine Fraction operations and compares inward against the exact local interval. Horizon, j+1 states and j+2 safe global index agree. A wrong/narrowed link, missing coordinate or false final claim cannot be hidden by metadata.",
+    "The CLI pins the supplied source packet and raw trace before and after replay, keeps raw output under a fresh .work directory and records actual time/hash status. The source packet must include the exact replay and mathematical-manifest dependencies. The final frozen source packet should retain the reviewed full mathematical closure, as required by the route.",
+    "All fourteen written controls were individually read: false stage-zero terminal, missing dimension, root omission, bool precision, missing parameter, reversed interval, narrowed actual link, wrong lag, entry past horizon, duplicate key, floating value, NaN, reciprocal guard and signed residual guard. No fabricated accepted cycle or accepted trace appears in the control suite.",
+    "Independent interval acceptance remains a separate actual execution; controls alone do not supply it. The returned report explicitly keeps the complete physical Lean client false and limits the conclusion to this literal independent diagonal3x3/uniform-target box."
+  ],
+  "execution_attribution": {
+    "text_and_stdlib_hash_reads_only": true,
+    "new_module_imports": 0,
+    "failure_controls_run": 0,
+    "accepted_or_rejected_trace_replays": 0,
+    "link_interval_or_reference_value_evaluations": 0,
+    "numeric_solver_or_compiler_runs": 0
+  },
+  "scope": "Complete source gate before first controls and full replay. No actual interval result, accepted trace, new radius or physical Lean refinement has been executed or claimed by Agent2."
+}

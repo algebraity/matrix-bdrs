@@ -1,0 +1,45 @@
+{
+  "recorded_utc": "2026-11-18T00:13:43Z",
+  "reviewer": "Agent3 /root/agent3_verification",
+  "status": "PASS_FULL_INDEPENDENT_MATHEMATICAL_ACTUAL_FIXED_MODEL_DOMAIN_AND_UNIT_REVIEW",
+  "source": {
+    "path": ".work/agent2-weak-binary-input-fibre-unforced-contraction.md",
+    "sha256": "74bdcebe3e816b93d220227a6e2b3201bae64f2969604be9b38473ecf13ef106",
+    "lines": 309,
+    "sections": 6,
+    "entire_body_read": true
+  },
+  "author": {
+    "path": ".work/agent2-weak-binary-input-fibre-unforced-contraction-source-check.json",
+    "sha256": "25438b848ee5df75859bef073cd215e0576b11152bdc6093ada88564e420bcba",
+    "entire_record_read": true
+  },
+  "all_four_dependencies_and_two_related_nonborrowed_units_exact": true,
+  "independent_checks": [
+    "The entire six-section body was read. It uses one FIXED positive nonproportional two-row kernel with its actual half row target, fixed positive c, genuine current and OLD positive inputs and ordinary output profiles. No model reset, changed targets or component-generated history is inserted.",
+    "Normalizing the two row factors bounds every output profile from below by betaY=cmin Lmin/Lmax for any scalar ratio. The normalized unforced input Y(xi)^2/Y(q) has floor at least betaY^3. This is a derived comparison box, not a claim that an arbitrary original box maps into itself. Its normalized current, balanced and unforced scalar coordinates have positive uniform endpoint margins.",
+    "For the exact support-positive reverse projection phat=c/[1+mu(Theta-half)], the moment equation kills the multiplier derivative of its value. The independent calculation gives d KL(c||phat)=mu E_phat Theta(1-Theta), while E_c(Theta-half)=mu E_phat(Theta-half)^2. Thus the true input-fibre derivative is exactly mu/4, not the COLUMN-chord force.",
+    "The normalized scalar G and u=d mu give the displayed implicit derivative -u_omega=positive numerator/positive denominator. Extreme normalized support and positive c keep that denominator away from zero on the compact domain, including its d=0 function extension. Consequently Pi curvature lies between a/d^2 and b/d^2 on all required FIXED-model scalar intervals. This supplies constants without a proportional Pi model-value extension.",
+    "The actual unforced input is c D(q)/D(xi)^2 and its ordinary ratio Xi has the displayed balanced fixed pair. It is not the row-ratio extrapolation Xi(2xi-q). Both exact partial derivatives were recomputed by the two conditional row laws: xi gives twice their Theta(xi) expectation difference and q gives the negative Theta(q) difference.",
+    "The elementary normalized likelihood chord bound yields TV<=tanh(d/4)<=d/4. The global logistic range is at most d/4. Hence 0<=Xi_xi<=d^2/8 and -d^2/16<=Xi_q<=0, with signs supplied by the same increasing likelihood-ratio order. Integration to the balanced pair gives the stated eplus bound and eplus^2<=d^4(e^2+l^2)/8.",
+    "The TRUE one-sided half-row Jensen is log cosh(l/2), with lower curvature j on the physical lag gap and global upper curvature 1/4. Thus the lower input and upper output energy inequalities use Pi at its own balanced minimum and the actual next pair (Xi,xi), with all constants in the correct inverse-square units.",
+    "Expanding the upper bound independently gives e^2 coefficient (9+2b)/32 and d^2 l^2 coefficient (2b+1)/32 for d<=1. The source's C=max((9+2b)/(16a),(2b+1)/(16j)) therefore proves Eout<=C d^2 Ein exactly. One fixed dstar supplies the strict half contraction, including its unique balanced zero.",
+    "The weak 431 CURRENT models meet these uniform fixed-model domains after a single smaller epsilon choice. The current model is held fixed only for this one unforced comparison; no claim that it is fixed along the actual history is made. Root's separate fixed retained-cut result is needed to exclude proportional models before using this storage on an all-rank moving family.",
+    "This is a NEW loss for Pi+Jhalf, proved in its OWN units. It does not borrow the 411 COLUMN H loss, 328 COLUMN Port Bregman, 279 CURRENT-p EVEN slot or 387 epsilon-squared crossing cost. Pi can remain order one at weak nonproportional contrast, so the source correctly prohibits a free cheap reset or crossing transfer.",
+    "Its own actual forced Port and coherent model reset are explicitly still required. No signed mean, moving-model gain, universal <=4-direction convergence or necessary-five result follows from the generic fixed binary contraction alone. No native mathematical execution was used in this review."
+  ],
+  "scope": {
+    "fixed_positive_nonproportional_two_row_half_target_models": true,
+    "uniform_weak_contrast_constants_on_honest_domains": true,
+    "actual_old_current_and_unforced_inputs": true,
+    "no_proportional_Pi_extension": true,
+    "new_storage_not_COLUMN_H": true,
+    "forced_Port_and_model_reset": "OPEN",
+    "universal_at_most_four_direction_convergence": "OPEN"
+  },
+  "source_and_old_dependencies_unchanged": true,
+  "no_mathematical_native_execution": true,
+  "metadata_hash_json_only": true,
+  "no_compiler_solver_numerical_or_foreign_process": true,
+  "README_sha256": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b"
+}

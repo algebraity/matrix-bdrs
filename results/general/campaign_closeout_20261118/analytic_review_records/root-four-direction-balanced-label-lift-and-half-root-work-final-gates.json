@@ -1,0 +1,41 @@
+{
+  "recorded_utc": "2026-11-17T23:30:46.727705+00:00",
+  "author": "Root /root",
+  "status": "ALL_THREE_FULL_INDEPENDENT_MATHEMATICAL_ORIGINAL_HISTORY_DOMAIN_AND_WORK_REFERENCE_GATES_CLOSED",
+  "source": {
+    "path": ".work/root-four-direction-balanced-label-lift-and-half-root-work.md",
+    "sha256": "febdb9c2d11e4b42a2355405bd49e5c61166feda2d5b7e6bb38bf82cf460cd59",
+    "lines": 431
+  },
+  "author_receipt": {
+    "path": ".work/root-four-direction-balanced-label-lift-and-half-root-work-source-check.json",
+    "sha256": "38647102bb9d923ad0962ab16d73edcb1edcd71339a0f2a60d9504a07f7b9bbd",
+    "lines": 77
+  },
+  "full_peer_reviews": [
+    {
+      "path": ".work/agent2-four-direction-balanced-label-lift-and-half-root-work-audit.json",
+      "sha256": "11c290b4bf34e1a7f4c50abbb7ed68e80027dfd0fe30cf9f4a061afb0cb69bca",
+      "lines": 86
+    },
+    {
+      "path": ".work/agent3-four-direction-balanced-label-lift-and-half-root-work-audit.json",
+      "sha256": "8847ba54e27c21bc60159601772e88c7560bc222a6c5282080aa5aed8028c104",
+      "lines": 92
+    },
+    {
+      "path": ".work/agent4-four-direction-balanced-label-lift-and-half-root-work-audit.json",
+      "sha256": "c5f6783c6f5adcbc69df40379d4329e3ed93e0de1ff181ad7c1c3c250f22b605",
+      "lines": 102
+    }
+  ],
+  "reconciliation": "Root fully reread all431 lines and complete author and all three complete review records. All ten direct dependency pins held and their prior full mathematical reviews retained. No revision requested or performed.",
+  "closed_component": "Exact gauged positive clone lift preserves original raw initialization, all projected matrix histories and all information. Three genuine half roots have original-force observability, exact coherent/frozen clocks with all-target DD, averaged eta<=1/90, actual harmonic OLD RMS contraction, legitimate small one-sided net force and aggregate unique zero/strict loss. Literal Port plus whole-reset failure criterion is exact.",
+  "open_obligation": "Nonpositive lower mean of SAME averaged literal Port plus WHOLE model reset. Small epsilon is not an absorption proof; storage and loss also shrink. Universal three/four-direction convergence remains open.",
+  "mathematical_native_execution": false,
+  "metadata_hash_JSON_only": true,
+  "standalone_publication": false,
+  "specialized_Lean": false,
+  "README_edited": false,
+  "universal_at_most_four_row_direction_convergence": "OPEN"
+}

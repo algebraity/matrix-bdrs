@@ -1,0 +1,53 @@
+{
+  "recorded_utc": "2026-11-17T15:03:50.886478+00:00",
+  "reviewer": "Agent3",
+  "status": "PASS_SOURCE_ONLY_PUBLICATION_COPY_SCOPE_AND_LOCAL_LINK_REVIEW",
+  "manifest": {
+    "path": "results/3x3/inverse_m_trace_reductions/ANALYTIC_SOURCE_MANIFEST.json",
+    "sha256": "4fd49b6e7d838fd56f107ebb3c8a8c42261c3f4f0c903ce7a9c97559609f3bb2",
+    "lines": 226
+  },
+  "files_authenticated": 16,
+  "proof_private_public_byte_equivalence": true,
+  "own_two_full_gates_copied_byte_identically": true,
+  "new_proof_lines": 322,
+  "local_links_checked": [
+    {
+      "from": "results/3x3/inverse_m_trace_reductions/REPORT.md",
+      "target": "../../../proofs/3x3/inverse_m_trace_reductions/NORMAL_FORM.md"
+    },
+    {
+      "from": "results/3x3/inverse_m_trace_reductions/REPORT.md",
+      "target": "../../../proofs/3x3/inverse_m_trace_reductions/STATIONARY_OBSTRUCTION.md"
+    },
+    {
+      "from": "results/3x3/inverse_m_trace_reductions/REPORT.md",
+      "target": "NORMAL_FORM_FINAL_GATES.json"
+    },
+    {
+      "from": "results/3x3/inverse_m_trace_reductions/REPORT.md",
+      "target": "STATIONARY_OBSTRUCTION_FINAL_GATES.json"
+    },
+    {
+      "from": "results/3x3/inverse_m_trace_reductions/REPORT.md",
+      "target": "VERIFICATION.md"
+    },
+    {
+      "from": "results/3x3/inverse_m_trace_reductions/REPORT.md",
+      "target": "PUBLIC_SOURCE_EQUIVALENCE.json"
+    },
+    {
+      "from": "results/3x3/inverse_m_trace_reductions/REPORT.md",
+      "target": "AUTHOR_SOURCE_CHECK.json"
+    },
+    {
+      "from": "results/3x3/inverse_m_trace_reductions/REPORT.md",
+      "target": "ANALYTIC_SOURCE_MANIFEST.json"
+    }
+  ],
+  "scope_review": "Full report and verification read. Exact normal form including weak inverse-sign boundary and fixed-P strict-failure interior stationary reduction are stated; no entropy sign, stationary exclusion, actual prior realizability, periodic orbit, solver verdict, general convergence or specialized Lean is claimed. Existing global research goal remains ACTIVE/OPEN.",
+  "README_held": true,
+  "mutation": "New standalone audit only; all16 frozen publication bytes and existing packets unchanged.",
+  "execution": "Reading, exact byte/hash and local-link metadata checks only. No mathematical program, compiler, solver, CAS or numerical evaluation.",
+  "errors": []
+}

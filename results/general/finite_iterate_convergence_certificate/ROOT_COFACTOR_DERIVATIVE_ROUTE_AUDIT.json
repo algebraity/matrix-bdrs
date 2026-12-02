@@ -1,0 +1,21 @@
+{
+  "recorded_utc": "2026-11-17T02:00:41.723387+00:00",
+  "reviewer": "root",
+  "status": "PASS FULL CORRECTED SIX-SECTION BEFORE-CODE MATHEMATICAL REVIEW",
+  "source": "proofs/general/finite_iterate_convergence_certificate/COFACTOR_DERIVATIVE_ROUTE.md",
+  "sha256": "16f498ee9320eaf6325a6cea922307706d0c9db74bf9c49286a188164844fe72",
+  "sections_read": 6,
+  "lines_read": 221,
+  "superseded_source_sha256": "764e5df30521d1859967fe626b2274e4c78003469d615a55963162daf83e8862",
+  "initial_error": "A12incorrectly included-10d1; actualminorusesK12=11/2andhasNOd1term. OldpaperandpeerPASSarepreserved/superseded; no cofactorcode/evaluation used oldtable.",
+  "only_source_delta_verified": true,
+  "checks": [
+    "Global quotient derivative pairing i,l gives negative A_il*B_il,h with both denominator squared masses and r_i*r_l; one-row/roworientation/commonweightscale cases retained.",
+    "Global midpoint-column eta identity B1=M10*(z0-1)+2*(Kl1*eta_i-Ki1*eta_l) is exact and retains cancellation. Nonuniform column targets are explicitly not silentlyidentifiedwith inverseprofile.",
+    "ALLSIX calibration minors rederivedfrom actual indexed Kentries: A01=-99/2+11d0/2,A02=-99+d0+d2+d0d2,A12=-99/2+11d2/2; M01pair01=-99/4+11d0/2+d1+d0d1,pair02=-99/2+11d0/2,pair12=-99/4-10d1.",
+    "All declared upperbounds, strict Q0negative sign, |M10|<=99/2 and |B1|<=99|z0-1|/2+24delta checked on independent0<=di<=1/2.",
+    "Allfour ordinary state-chain entries matchactual zderivatives; small-eta E row retained. IntersectOLD fullY derivative beforestate MVT/orderedproducts; no center/map/capderivative substitution.",
+    "Everypositive denominatorguard/refinement/precision/signedfull7inputcover/source/version/controlcondition retained; no efficiency, passingcover or actualnewmatrixresult supplied."
+  ],
+  "cofactor_code_or_runs": 0
+}

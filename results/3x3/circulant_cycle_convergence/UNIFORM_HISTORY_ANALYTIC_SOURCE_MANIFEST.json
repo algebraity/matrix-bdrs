@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "created_by": "Agent2",
+  "created_at_utc": "2026-11-17T06:24:49.085573+00:00",
+  "scope": "Analytic uniform complementary-history compact absorber and separate smaller actual reset source; no numerical/formal execution or convergence inference from these components alone.",
+  "files": [
+    {
+      "path": "proofs/3x3/circulant_cycle_convergence/UNIFORM_SYMMETRIC_HISTORY_ABSORBER.md",
+      "sha256": "48db093456dc0b3802164564ee039d6e959574f43db3c8870add0742a16e1d80",
+      "bytes": 10508
+    },
+    {
+      "path": "results/3x3/circulant_cycle_convergence/ROOT_UNIFORM_SYMMETRIC_HISTORY_ABSORBER_AUDIT.json",
+      "sha256": "12ba79a40c0d0ad3ca30ae9f1dc3a2d131a2bbc1dfd3bd771ff6d7d01d1b9be8",
+      "bytes": 1711
+    },
+    {
+      "path": "results/3x3/circulant_cycle_convergence/AGENT3_UNIFORM_SYMMETRIC_HISTORY_ABSORBER_AUDIT.json",
+      "sha256": "c61ce413ff709380edf58b754175970c07ccc3269982af4d83968301955d94ae",
+      "bytes": 2027
+    },
+    {
+      "path": "results/3x3/circulant_cycle_convergence/AGENT4_UNIFORM_SYMMETRIC_HISTORY_ABSORBER_AUDIT.json",
+      "sha256": "36769cb2e8b0e52ae0d3148f79b4a2aae593426b17c8e57527789a134a42d885",
+      "bytes": 2127
+    },
+    {
+      "path": "proofs/3x3/circulant_cycle_convergence/SYMMETRIC_RESET_CORE.md",
+      "sha256": "a8518a3fa64609ac37002e5ae85ea1e7d2fd416df45be07496afb4aad608e87a",
+      "bytes": 6895
+    },
+    {
+      "path": "results/3x3/circulant_cycle_convergence/AGENT3_SYMMETRIC_RESET_CORE_AUDIT.json",
+      "sha256": "25bb127931ee375a7f8b1ef3550d69ad6359bbe40427fa3918bd3b03ea89f972",
+      "bytes": 1485
+    },
+    {
+      "path": "results/3x3/circulant_cycle_convergence/AGENT4_SYMMETRIC_RESET_CORE_AUDIT.json",
+      "sha256": "015fbf4b42814098a36ed5c286d32cc7a27bb15b09fbed1ce25c9886efb3759f",
+      "bytes": 1959
+    },
+    {
+      "path": "results/3x3/circulant_cycle_convergence/UNIFORM_HISTORY_ABSORBER_REPORT.md",
+      "sha256": "f73e055a517d8b63318101b31b1336606033526c1f1ee14612d0c4fa211c0e61",
+      "bytes": 2977
+    },
+    {
+      "path": "results/3x3/circulant_cycle_convergence/ROOT_SYMMETRIC_RESET_CORE_AUDIT.json",
+      "sha256": "d50ce26d67706cab4c194edf08285d18104976d195bf8caf17a33f5154580831",
+      "bytes": 1203
+    }
+  ],
+  "gates": {
+    "absorber": [
+      "Root full mathematical/semantic PASS",
+      "Agent3 full mathematical/semantic PASS",
+      "Agent4 full mathematical/semantic PASS"
+    ],
+    "reset_core": [
+      "Root full mathematical/semantic PASS",
+      "Agent3 full mathematical/semantic PASS",
+      "Agent4 full mathematical/semantic PASS"
+    ],
+    "specialized_execution": false,
+    "compiler": false,
+    "solver": false,
+    "interval_or_control": false
+  },
+  "initial_manifest_archive": {
+    "path": ".work/agent2-uniform-history-manifest-initial-f0830f18.json",
+    "sha256": "f0830f18e697f34553cbb6c825b75593473221d48337d4a79ee5242a3d48031f"
+  }
+}

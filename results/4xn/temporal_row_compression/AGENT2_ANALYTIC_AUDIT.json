@@ -1,0 +1,23 @@
+{
+  "recorded_utc": "2026-11-17T16:15:25.617129+00:00",
+  "reviewer": "Agent2",
+  "status": "FULL_SIX_SECTION_193_LINE_CONDITIONAL_FOUR_ROW_RANK_THREE_TEMPORAL_COMPRESSION_AND_SAME_ORIGINAL_CONVERGENCE_PASS",
+  "source": {
+    "path": ".work/root-four-row-rank-three-temporal-compression.md",
+    "sha256": "7e476cb57bad2eb804c0fcf4fb0fbbbde51bcb9d6165927b419201e5209a6284",
+    "lines": 193,
+    "sections": 6
+  },
+  "read_scope": "All193 lines read; null-line equivalence, tail construction, actual recurrence induction, valid original pair realization and both original margin recovery independently rederived by hand. Uses the already closed universal positive two-row original theorem at its explicit scope.",
+  "checks": [
+    "1-2: RankK3 with four nonproportional positive rows has one fixed left-null beta, with support>=3. Exact posterior diagonal gauges give left null beta_i*(K_i dot z). Horizontal temporal rank3 is equivalent to the SAME positive proportional row-denominator scalar on that support. No one-state rank condition or free predecessor is substituted.",
+    "2-3: Eventual temporal rank3 at EVERY adjacent pair fixes all support denominator ratios on the whole tail. Lstar=sum(ri/di_ref)Ki is ONE fixed positive row with targetR, not a time-dependent fit. At each visited input its dot product is R*t, proving exact equality of D and S along the entire original tail. Retained outside rows leave at most2rows.",
+    "3-4: Starting L from the literal original tail pair Qe-1,Qe preserves all future columns and bare inputs by induction. The positive original input LdiagQe and auxiliaryQe/Qe-1 realize the pair exactly: first row denominatorLze, first column auxiliaryS_L(ze)/Qe and first matrixF_L(ze). All target totals and raw scales are retained.",
+    "4: Complete universal two-row (or rank-one) theorem applies at that valid original start and supplies a strictly positive balanced matrix limit. Taking any fixed matrix row recovers the full positive column-direction limit through row ratios. No positive direction is inferred from an arbitrary possibly boundary matrix limit.",
+    "5: Both consecutive column directions tend qstar, hence the actual bare direction does too. Original S_K continuity gives an eigen-direction; Euler and equal original totals force eigenvalue1. Original F_K then tends diag(r/(Kqstar))*Kdiagqstar, with positive factors and BOTH original r,c margins. Relative column factor for original KdiagQ1 is qstar/Q1, preserving SAME auxiliary/history.",
+    "6: Contrapositive correctly requires rank4 temporal blocks arbitrarily late on any remaining four-row/rank3 failure. The hypothesis is not asserted automatic or asymptotic. Full-rank4, rank3-three rows and noncompressible rank3-four histories remain OPEN; no five-row minimum or heavy-row requirement follows."
+  ],
+  "mathematical_gap_found": false,
+  "mathematical_program_solver_CAS_compiler_project_import_or_numerical_execution": false,
+  "frozen_source_or_README_edit": false
+}

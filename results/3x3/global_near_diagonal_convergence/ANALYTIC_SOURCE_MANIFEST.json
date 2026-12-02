@@ -1,0 +1,29 @@
+{
+  "recorded_utc": "2026-11-17T03:47:17.894813+00:00",
+  "scope": "Complete actualall-positive-startnearI3x3analyticproofplusfullyreviewedfiniteexplicitthreshold; NOTspecializedLeanclosure. Allmain/current-barework/terminal/entryconditionsderived.",
+  "files": {
+    "proofs/3x3/global_near_diagonal_convergence/PROOF.md": "fd6f8f9be2f3b377f14438e59efbdefba331bceb0756fba2e80c3ba9df0f6f8b",
+    "proofs/3x3/global_near_diagonal_convergence/EXPLICIT_CONVERGENCE_THRESHOLD.md": "f659d32b6f4b8936b7a6c31bf5f6a01909e2426ce7a82f81d2f94d7e6a75296c",
+    "proofs/3x3/global_near_diagonal_convergence/EXPLICIT_CURVATURE_BOUND.md": "17ce568014c473030256fadd2f1a11beb129acca454181c6047bf5144dc14c66",
+    "proofs/general/two_reversible_row_metrics/GLOBAL_NEAR_DIAGONAL_CURVATURE.md": "0dfcff243573495e24c120bf0d3422e007c5e089e2397fa56c156284966fc4e3",
+    "proofs/general/two_reversible_row_metrics/GLOBAL_ENERGY_TERMINAL_SUBLEVEL.md": "3e4297a6fe9d42dcdf981be7ddcca79f253edd54b48a09d8d5984c5927d054d1",
+    "proofs/general/two_reversible_row_metrics/NEAR_DIAGONAL_POSTERIOR_CONTROL.md": "f83ffddc451923d0beac436554e1e03053a4f3645ce60d82efdfa5cb6adf7baa",
+    "proofs/general/two_reversible_row_metrics/PRODUCED_STATE_POSTERIOR_BOUNDS.md": "612c440aa4a5f25d1471f3013812d3df5bfef436294b554818617c1023bd7c26",
+    "proofs/general/two_reversible_row_metrics/ACTUAL_FAST_STEP_KINETIC_PAYMENT.md": "c5628cde6035a318c35697b2df9eedac542325b6a3109542eade0764a762dfa9",
+    "proofs/general/two_reversible_row_metrics/ACTUAL_TREE_SWITCH_KINETIC_PAYMENT.md": "e122ca353e7d00628b5cd7160225133a714323ea466f30d359d1ddb4775b7e02",
+    "proofs/general/two_reversible_row_metrics/FINITE_BLOCK_FORCE_DETECTION.md": "984057276608de9f39e4597e377925714a271e6301c521a2b6930089221882fc",
+    "proofs/general/two_reversible_row_metrics/NONFAST_POSTERIOR_TREE_REDUCTION.md": "8c6125e0fe6619e24dfe2d6b4434fdcc05650422f9fad5124beb98c87de72815"
+  },
+  "full_review_hashes": {
+    "ROOT_ANALYTIC_AUDIT.json": "1d489291da446d5c9ce246dd2487ceae2fc7b39eb9d9333f418eaef23a58cee5",
+    "AGENT3_ANALYTIC_AUDIT.json": "b6dbd235f2ddf89f18fbb34ee0f0f65f707f7d61ef572211225030811974858c",
+    "AGENT4_ANALYTIC_AUDIT.json": "57d1b54e48a01ea15c9d507cc927200f7f0a5a28972d7f8b404889b99f8e2ff0",
+    "AGENT2_EXPLICIT_CURVATURE_AUDIT.json": "86bc7d61c679bc1a01a7f077744ae8a6d29be0ebf68e06d971ae2af5b6fed911",
+    "AGENT3_EXPLICIT_CURVATURE_BOUND_AUDIT.json": "b1221570d9b4272145076c4af807a2c3c35118c9de3621b6e46f48dc90285b2b",
+    "AGENT4_EXPLICIT_CURVATURE_AUDIT.json": "50a5fe7581bbc7104da41f12f885927e2e6e88205bbdb2c672dfcbf65c589c7c",
+    "ROOT_EXPLICIT_CONVERGENCE_THRESHOLD_AUDIT.json": "71221c2b7c2d80319ffc2993ae9a2bbf319c27a23c6add8ba5084899fca0feac",
+    "AGENT2_EXPLICIT_CONVERGENCE_THRESHOLD_AUDIT.json": "740894cac7058ad353b45d69361b5f0651a22c2216054324297682939aca3173",
+    "AGENT3_EXPLICIT_CONVERGENCE_THRESHOLD_AUDIT.json": "b3887562cba034559657e9627ba28ba951486d7812edc8425e100199a84c991d"
+  },
+  "specialized_Lean_completed": false
+}

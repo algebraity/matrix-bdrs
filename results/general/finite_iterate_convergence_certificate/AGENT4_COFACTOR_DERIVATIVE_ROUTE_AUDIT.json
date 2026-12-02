@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-17T01:55:32.355153+00:00",
+  "reviewer": "Agent4",
+  "proof": "proofs/general/finite_iterate_convergence_certificate/COFACTOR_DERIVATIVE_ROUTE.md",
+  "sha256": "764e5df30521d1859967fe626b2274e4c78003469d615a55963162daf83e8862",
+  "sections_full_read": 6,
+  "lines_full_read": 221,
+  "checks": [
+    "Generic same-input paired quotient derivative: ordered-pair expansion, diagonal cancellation and overall minus sign/orientation checked by hand; positive arbitrary row weights and one-row empty sum handled.",
+    "B0=M01*z1+A*z2 and B1=M10*(z0-z2)+2*z2*(Kl1*eta_i-Ki1*eta_l) derived exactly for signed eta; anchored z2=1 and separate eta0/z0=1 cancellation valid.",
+    "All six independent calibration minor polynomials, all six strict-negative upper bounds, |M10|<=99/2 and 24delta residual bound verified by hand expansion and endpoint monotonicity.",
+    "Strict Q0<0 concerns extrapolated col0 partial only; state-chain signs are not incorrectly capped.",
+    "All four ordinary state chain terms retain actual y/x^2 and t/s^2 profile factors; E derivative and exact two OLD-current lag rows remain unchanged.",
+    "New cofactor and OLD derivative enclose the SAME first-row partials on full P x Y; only their valid intersection may enter both fixed-parameter MVT and actual current ordered product.",
+    "No midpoint derivative, parameter midpoint, cap differentiation or implied 2B/-B relation; terminal-entry variant retains no derivative return product.",
+    "All pair terms/weights and positive denominators retained; failed/disjoint guards unresolved, fallback requires separate declared graph.",
+    "Finite rational strong consistency and extra-guard eventual passing preserve refinement completeness; all-input cover/original scopes and independent generic/weighted/orientation/uncertainty controls remain required."
+  ],
+  "execution": "Full paper read, hand algebra/endpoint comparisons and source hashing only. No symbolic arithmetic script, module import, control, interval, cell, cover, numerical, trajectory, solver or compiler execution.",
+  "scope": "Before-code alternate SAME-derivative enclosure only; no control outcome, speedup, passing cover or global radius."
+}

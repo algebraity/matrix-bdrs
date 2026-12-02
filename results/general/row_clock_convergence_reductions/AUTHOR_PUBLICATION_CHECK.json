@@ -1,0 +1,48 @@
+{
+  "recorded_utc": "2026-11-17T17:12:26.998490+00:00",
+  "reviewer": "Root",
+  "status": "PASS_AUTHOR_METADATA_PUBLICATION_CHECK",
+  "manifest": {
+    "path": "results/general/row_clock_convergence_reductions/ANALYTIC_SOURCE_MANIFEST.json",
+    "sha256": "ec79889423c61fa7fc0aa3224bfe3a575b5e2f9ca703e0f6254001f29d430beb"
+  },
+  "new_pins_checked": 23,
+  "exact_public_copies_checked": 13,
+  "prior_manifests_checked": 37,
+  "prior_reference_entries_with_overlap": 1772,
+  "local_links_checked": [
+    {
+      "from": "results/general/row_clock_convergence_reductions/REPORT.md",
+      "target": "../../../proofs/general/two_group_row_clock_convergence/PROOF.md"
+    },
+    {
+      "from": "results/general/row_clock_convergence_reductions/REPORT.md",
+      "target": "../../../proofs/4xn/vanishing_temporal_null_convergence/PROOF.md"
+    },
+    {
+      "from": "results/general/row_clock_convergence_reductions/REPORT.md",
+      "target": "../../4xn/temporal_row_compression/REPORT.md"
+    },
+    {
+      "from": "results/general/row_clock_convergence_reductions/REPORT.md",
+      "target": "FINAL_MATH_GATES.json"
+    },
+    {
+      "from": "results/general/row_clock_convergence_reductions/REPORT.md",
+      "target": "PUBLIC_SOURCE_EQUIVALENCE.json"
+    },
+    {
+      "from": "results/general/row_clock_convergence_reductions/REPORT.md",
+      "target": "VERIFICATION.md"
+    },
+    {
+      "from": "results/general/row_clock_convergence_reductions/REPORT.md",
+      "target": "ANALYTIC_SOURCE_MANIFEST.json"
+    }
+  ],
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "errors": [],
+  "mathematical_computation_or_native_solver_compiler_run": false,
+  "independent_publication_check": "PENDING",
+  "scope": "Publication metadata only; six full mathematical gates are separately retained. Universal five-row lower bound remains OPEN."
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "agent": "Agent2",
+  "completed_at_utc": "2026-11-17 03:53:50 UTC",
+  "verdict": "PASS",
+  "source": {
+    "path": "proofs/3x3/diagonal_trace_convergence/PROOF.md",
+    "sha256": "35135063a166b238325abe4c22277cbfcc5a14ab69ffe8005529d267045da092",
+    "sections": 6,
+    "lines": 217
+  },
+  "checked": [
+    "The finite pointwise criterion fixes an actual positive3x3 kernel with matching diagonal1. Alpha/beta/chi imply every entry belongs to[alpha,1], positive B, N,d and the exact curvature/target/error inequalities. No fixed-pattern limit, solver or supplied stability assumption is retained.",
+    "The delayed weights w_n=1/(K z_(n-1)) and D_n=K^T w_n=1/Q_n are actual from the preceding ordinary output. All three positive trace formulas agree, A>=T follows only from the literal diagonal1, and Gamma>=log3 is the same uniform entropy/AM-GM lower bound.",
+    "The next trace equals sum Rj*(1+(O^T D)j/Dj). Expanding D=w+O^T w gives the exact SIGNED defect Rj/(wjDj)*[wj*((O^T)^2w)j-((O^T w)j)^2]. The sign and squared denominator normalization were independently rederived; no false universal square loss is asserted.",
+    "For the actual weights, the past row-mass ratio gives wi/wj<=1/alpha. Nonnegative O^T has row sum<=2beta and its square row sum<=4beta^2. Dropping only the negative square then gives A_next<=A*(1+4chi), retaining a fixed positive error.",
+    "Exact actual velocity-product KL gain and positive logarithms yield Gamma_current-Gamma_next>=K-log(1+4chi)>=K-4chi at n>=2. No matrix inverse, tree support, produced-domain bound or switch-memory premise is needed.",
+    "The explicit curvature criterion is correctly specialized byepsilon=beta, amax=1, amin=alpha/beta, givingchi. The entire actual log absorber is bounded bylog1/alpha. The finite detector depends only on that radius, actual beta and the proved global curvature/terminal inequalities, so its N,d carry over without an additional asymptotic premise.",
+    "The last finite criterion pays the entire per-step4chi error. Every terminal-avoiding N-block would decrease Gamma by at leastd^2/288, contradicting its fixed lower bound. Thus actual all-pairs terminal entry and subsequent convergence are derived.",
+    "At original time t=n-1>=1, the positive diagonal scaled-output identity gives X_t,jj=(C/3)*Q_nj*w_nj and auxiliary=R_n. Hence the stated current-original-state trace is exact with its honest first-output prefix and original common total.",
+    "Positive row normalization of a general original H cancels from both the first row projection and literal column update. Entire matrix/auxiliary histories agree from that first output onward; dividing limit row factors by Hii recovers positive factors of the SAME H and both original margins.",
+    "The criterion is nonvacuous for each fixed positive pattern, sincechi decays linearly inepsilon while the detector threshold decays only by inverse powers oflog1/epsilon. The theorem does not claim arbitrary positive3x3 convergence, a practical evaluated radius or completed specialized Lean binding."
+  ],
+  "execution_attribution": {
+    "paper_and_stdlib_source_hash_reads_only": true,
+    "code_symbolic_numeric_interval_or_trajectory_evaluations": 0,
+    "solver_or_compiler_runs": 0
+  },
+  "scope": "Complete independent before-use analytic gate for the delayed physical-trace criterion and SAME-original completion. Earlier frozen sources remain untouched."
+}

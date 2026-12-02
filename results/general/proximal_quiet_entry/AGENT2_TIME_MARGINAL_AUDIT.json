@@ -1,0 +1,23 @@
+{
+  "recorded_utc": "2026-11-17T12:23:25.563751+00:00",
+  "reviewer": "Agent2",
+  "status": "PASS_FULL_THREE_SECTION_126_LINE_GLOBAL_SCALAR_AND_ACTUAL_FINITE_TIME_MARGINAL_LOSS_BUDGET_ONLY",
+  "source": {
+    "path": ".work/root-three-label-time-marginal-entropy-budget.md",
+    "sha256": "304ef32e26163e647be5bb9196ede0715e267a7c287a6560eb9f9229ee30873e",
+    "lines": 126
+  },
+  "complete_checks": [
+    "The scalar three-point identity has the displayed orientation D(v,u). Same-side cross term is nonpositive; all opposite-side cases including u near zero are covered without a positive lower bound.",
+    "For u<=1/3<v, cross<=3J(u). For 1/3<=u<1<v, log bounds and exact a^2+3b^2-3ab>=0 give cross<=3(Ju+Jv). For v<1<u, exact a^2/3+b^2-ab>=0 gives the stronger cross<=Ju+Jv. Therefore D(v,u)<=4(Ju+Jv) on all (0,3]^2.",
+    "Multiplication by uniform target c=1/3 and cancellation of probability totals yield KL(q||p)<=4(Jeff(c,p)+Jeff(c,q)) with the SAME fixed target.",
+    "Actual partition eta marginalization and the correct DP_n=D_Psi(nu_n,nu_(n-1)) retain next/old indices exactly. No intermediate KL is replaced pointwise by a single target loss.",
+    "Finite summation gives sum KLeta<=sum DP+8sum Jeff+4Jeff_initial-4Jeff_final; 16L=8Jeff+16DP proves the stated exact coefficient and preserves both time endpoints.",
+    "This allocates already counted positive loss with no duration multiple, reset row measure or additional reserve. No summability follows without the still-unpaid signed T.",
+    "A separate coefficient <1/16 cumulative T bound would indeed leave a strict absorption margin; the source does not claim that missing bound or an all-history convergence theorem."
+  ],
+  "execution_boundary": {
+    "Agent2_import_control_solver_CAS_compiler_or_numeric_runs": 0,
+    "frozen_bytes_changed": []
+  }
+}

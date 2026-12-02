@@ -1,0 +1,52 @@
+{
+  "recorded_utc": "2026-11-17T08:15:12.601554+00:00",
+  "reviewer": "Agent4",
+  "status": "PASS_FULL_SEVEN_NEW_BODY_685_LINE_SEMANTIC_AND_ACTUAL_API_SOURCE_GATE",
+  "manifest": {
+    "path": "results/general/three_block_symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+    "sha256": "8aef531f417cfd7bbe7685e2e9d5d66c7949e368f9e1df7805fa0cef18a042cd"
+  },
+  "scope": "ALL finite positive three-block complementary lifts H_ij=d_i*(J-aI)_(pi(i),tau(j))*e_j with surjective blocks,0<=a<1,C>0 and six positive block target totalsC/3: DERIVES ALL actual positive-pair attraction from genuine Q2/Q3 seeds; SAME original H/v converges to explicit positive factors/Mstar with BOTH individual original margins. Ordinary rank3 derived for a>0. ONLY AFTER derived base attraction, ambient OPEN nearby convergence neighborhoods permit arbitrary positive nearby matrices/nonuniform targets at THEIR equal total and EVERY original positive auxiliary. No supplied scalar,energy,work,entry,local,future-tail or rank-only field; no a1/general positive3x3/3xn/mx3 claim.",
+  "bodies": [
+    {
+      "source": "lean/general/three_block_symmetric_complement_convergence/ThreeBlockParameters.lean",
+      "checks": "Data contains ONLY actual structural parameters/positive gauge-target conditions/surjective Fin3 blocks/six block masses. Both original totalsC and positive SAME-H factorization are derived. No work, local, entry, scalar or rank-only convergence premise is supplied."
+    },
+    {
+      "source": "lean/general/three_block_symmetric_complement_convergence/BlockColumnAlgebra.lean",
+      "checks": "Entire149-line generic column helper re-read and unchanged at earlier6150 preread. Surjective positive fibers give G/L guards; ordinary response works for EVERY positive input, while extrapolation is restricted to positive lifted histories."
+    },
+    {
+      "source": "lean/general/three_block_symmetric_complement_convergence/ThreeBlockResponse.lean",
+      "checks": "GroupedRows is genuinely generic; original row gauges cancel in actual colDen. Both original target group functions equal literal targetsC. Exact ordinary lift/image, explicit profile3c/(Ce), fixed point, positive normalization and SAME-H output Mstar follow with derived nonzero denominators."
+    },
+    {
+      "source": "lean/general/three_block_symmetric_complement_convergence/ThreeBlockHistory.lean",
+      "checks": "Q(n+2) has produced lift shape. U_n=GQ(n+2) seeds with true Q2/Q3; recurrence uses original indexn+2, and only these produced adjacent shapes commute with extrapolation. Certified actual group ALL-pair theorem at ORIGINALC supplies group limit1. Positive profile division and finite shift give ALL individual normalized-coordinate limits; no initial block-constant auxiliary is assumed."
+    },
+    {
+      "source": "lean/general/three_block_symmetric_complement_convergence/ThreeBlockConvergence.lean",
+      "checks": "every_pair_has_positive_history realizes EVERY real anchored initial pair on SAMEH; derived history limit gives actual pair attraction. Arbitrary ORIGINALv is separately covered by original_has_recurrence and exact seed equality. R1_original with DERIVED equal totals gives explicit SAME-H Mstar, positive factors and BOTH INDIVIDUAL original margins. Structural H=D.matrix wrapper does not change a current column."
+    },
+    {
+      "source": "lean/general/three_block_symmetric_complement_convergence/ThreeBlockRank.lean",
+      "checks": "Actual matrix factors through Fin3, deriving ordinary rank<=3. Surjective representatives give selected minor determinant product(d)*(3-a)*a^2*product(e)>0 at a>0; installed rank/submatrix/determinant APIs derive rank=3. Separate algebraic leaf, not convergence assumption; a0 convergence included."
+    },
+    {
+      "source": "lean/general/three_block_symmetric_complement_convergence/ThreeBlockNeighborhood.lean",
+      "checks": "Only after actual normalized profile/fixed point/ALL-pair attraction is derived, held generic physical neighborhood API is invoked. Final ambient-open original client permits arbitrary nearby nonsymmetricH/nonuniformr,c at THEIR equal total and arbitrary positiveauxiliary, retaining SAME-H positive factors and BOTH margins. No nearby block, rank, work, local or entry premise."
+    }
+  ],
+  "actual_API_reads": "Read held generic GroupedRows, PositiveColumnSplit finite sums, ComplementTargetScale exact common-C function equality, AnchoredLogDynamics arbitrary-pair/history/limit interfaces, ProjectiveReduction canonical seed/R1, physical_neighborhood_from_allpairs and original_converges_of_all_pairs_attracted. Installed finite matrix rank/determinant signatures match their before-code route pins.",
+  "frozen_source_check": {
+    "path": "results/general/three_block_symmetric_complement_convergence/AGENT4_LEAN_FROZEN_CHECK.json",
+    "sha256": "0a1e358663a05979013492dce66fa202ecd4cd150c3dc329d11ed1166d1026bd"
+  },
+  "root_helper_preread": {
+    "path": "results/general/three_block_symmetric_complement_convergence/AGENT4_BLOCK_COLUMN_ALGEBRA_AUDIT.json",
+    "sha256": "e0462b4c62a796c8bda2dff5a1ad2460acf7cf0c7b99a30ba431eb3b7f269a17",
+    "source_unchanged": true
+  },
+  "remaining_gates": "TWO independent whole157-module empty-project-cache builds, actual object/log/axiom authentication and final formal explanatory publication remain separate Root/Agent3 obligations. This review executes and substitutes for none of them.",
+  "execution": "Complete source/API reads and exact hashes/import/top/driver metadata checks only; no compiler, solver, project import, numerical, interval/control or orbit run."
+}

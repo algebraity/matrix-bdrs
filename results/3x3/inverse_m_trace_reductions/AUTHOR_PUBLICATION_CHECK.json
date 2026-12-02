@@ -1,0 +1,19 @@
+{
+  "recorded_utc": "2026-11-17T14:47:07.032905+00:00",
+  "reviewer": "Root_author",
+  "status": "FINAL_PUBLICATION_ALL_SIX_GATES_SIXTEEN_PINS_AND_EIGHT_LINKS_PASS",
+  "manifest": {
+    "path": "results/3x3/inverse_m_trace_reductions/ANALYTIC_SOURCE_MANIFEST.json",
+    "sha256": "4fd49b6e7d838fd56f107ebb3c8a8c42261c3f4f0c903ce7a9c97559609f3bb2"
+  },
+  "files_checked": 16,
+  "exact_public_private_copies_checked": 12,
+  "full_peer_math_gates": 6,
+  "new_proof_lines": 322,
+  "prior_manifests_checked": 29,
+  "prior_reference_entries_checked_with_overlap": 1637,
+  "final_local_links_checked": 8,
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "mathematical_execution": false,
+  "scope": "Finite criterion reductions only, staticentropy andactualswitchworkremainopen. Independentpublicscopechecks mayfollow outsidefreeze."
+}

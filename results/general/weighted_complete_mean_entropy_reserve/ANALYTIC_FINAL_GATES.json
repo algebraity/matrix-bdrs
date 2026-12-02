@@ -1,0 +1,33 @@
+{
+  "recorded_utc": "2026-11-17T14:52:55.035841+00:00",
+  "status": "ALL_THREE_FULL_INDEPENDENT_FIVE_SECTION_229_LINE_MATHEMATICAL_ACTUAL_HISTORY_AND_ORIGINAL_SCOPE_GATES_CLOSED",
+  "source": {
+    "private": ".work/agent2-weighted-complete-mean-entropy-reserve.md",
+    "canonical": "proofs/general/weighted_complete_mean_entropy_reserve/PROOF.md",
+    "sha256": "94925af22fc7c6795a003b1139179338ca2166e2bad4a6d84a7be023ad360094",
+    "sections": 5,
+    "lines": 229
+  },
+  "gates": [
+    {
+      "reviewer": "Root",
+      "path": "results/general/weighted_complete_mean_entropy_reserve/ROOT_ANALYTIC_AUDIT.json",
+      "sha256": "b07c8108583a36dac55b6eb2f132fe47a684489bb1f5c304e6f2002e358f40fd",
+      "status": "FULL_FIVE_SECTION_229_LINE_WEIGHTED_FINITE_RESERVE_ACTUAL_WHOLE_HISTORY_RAW_SCALE_PREFIX_AND_SCOPE_MATHEMATICAL_PASS"
+    },
+    {
+      "reviewer": "Agent3",
+      "path": "results/general/weighted_complete_mean_entropy_reserve/AGENT3_ANALYTIC_AUDIT.json",
+      "sha256": "1fbc770d5e33d96621afd859059e32d6cf4af5a973366173a02ca0d25c285d3d",
+      "status": "PASS_FULL_FIVE_SECTION_229_LINE_MANUAL_MATH_ACTUAL_HISTORY_AND_ORIGINAL_SCOPE_REVIEW"
+    },
+    {
+      "reviewer": "Agent4",
+      "path": "results/general/weighted_complete_mean_entropy_reserve/AGENT4_ANALYTIC_AUDIT.json",
+      "sha256": "78208104c7d4b51e54164468ffa2b814a31b3d5c10ea8cb0f7b6fef3c1fc64e6",
+      "status": "PASS_FULL_FIVE_SECTION_229_LINE_ACTUAL_WEIGHTED_COMPLETE_MEAN_CUMULATIVE_RESERVE_REVIEW"
+    }
+  ],
+  "specialized_new_budget_Lean": "PENDING_NOT_CLAIMED",
+  "remaining": "Arbitrary mixed-clock actual marginal and general force-cell switch sum remain unpaid."
+}

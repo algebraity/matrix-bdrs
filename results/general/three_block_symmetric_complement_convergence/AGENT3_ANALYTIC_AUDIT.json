@@ -1,0 +1,24 @@
+{
+  "recorded_utc": "2026-11-17T06:26:01.622951+00:00",
+  "status": "PASS_FULL_SIX_SECTION_260_LINE_INDEPENDENT_MATHEMATICAL_AND_SEMANTIC_REVIEW",
+  "reviewer": "Agent3",
+  "source": "proofs/general/three_block_symmetric_complement_convergence/PROOF.md",
+  "sha256": "6aa6fe8d7601094e9ad5122d0ecac64c175b55d84c5224faf76c1af33bc5af53",
+  "sections": 6,
+  "lines": 260,
+  "checks": [
+    "Literal positive H=d_i k_(pi(i),tau(j)) e_j and all six original block masses retained; nonempty fibers supply all positive group sums.",
+    "Exact all-input row/column denominator grouping and G composed ordinary commutation independently checked; original d,e gauges cancel literally.",
+    "Forced within-block output shape L(U)=3c/(Ce) times block U is exact only after production. Extrapolation commutation proved only on produced image. Actual shifted pair U2,U3 and n>=3 recurrence are honest.",
+    "All-pair symmetric complementary theorem applied to actual shifted seeds; positive common scalar normalization, individual anchor ratios and bare directions all retained, without raw scalar convergence.",
+    "Literal R3/original seed Q0=1/v,Q1=ones, first bare v, output scale cancellation and full original matrix formula independently checked.",
+    "Explicit positive factors r/(dS),3c/(Ce) give SAME H and BOTH individual original marginals at common unnormalized C.",
+    "Selected nonzero 3x3 minor yields rank exactly three for 0<a<1; rank-one endpoint a=0 and uniform divisibility restrictions correct. General asymmetric circulant/all rank-three scope excluded."
+  ],
+  "dependency": {
+    "source": "proofs/3x3/symmetric_complement_convergence/PROOF.md",
+    "sha256": "52b6b36b8a8f8ab72dfac0c9177b77d6b9488b5161022d61d916d5b66908dbdd"
+  },
+  "scope": "Complete analytic exact three-block positive lift convergence; specialized lift Lean is not supplied. Literal 3x3 specialized Lean implementation is separately active. No unrestricted general 3xn/mx3 conclusion.",
+  "new_code_compiler_solver_interval_or_numeric_execution_for_this_paper": false
+}

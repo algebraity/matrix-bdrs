@@ -1,0 +1,21 @@
+{
+  "recorded_utc": "2026-11-17T15:01:41.313131+00:00",
+  "reviewer": "Agent3",
+  "status": "PASS_FULL_FOUR_SECTION_161_LINE_MANUAL_FINITE_MATH_AND_ACTUAL_SCOPE_REVIEW",
+  "source": {
+    "path": ".work/agent2-inverse-m-trace-quadratic-dual.md",
+    "sha256": "39f3a0781017e1867c21d53a0466e8d0548e1e7c9cf6a6eb7ca6334a7fbac898",
+    "lines": 161
+  },
+  "checks": [
+    "For symmetric positive stochastic P and positive probability z, independently derived the actual uniform-target marginal ratio rho=z*P(1/(Pz)) with sum rho=N. At an honest step, normalized prior p and normalized bare z produce the identical raw factor W*Z/N in both delayed traces, so their ratio is exactly the displayed A/B. Enlarging p to all positive comparisons is stated as sufficient and is not a physical produced-domain assertion.",
+    "Expanded every term of A-p dot R and checked symmetry moves the mixed term to p dot P(u*x). This proves weak duality for any real x and every threshold s; x>0 is used only for the exact positive attaining certificate.",
+    "On B=1, strict positive P gives a positive uniform lower bound on every Pp as a boundary coordinate tends to zero; z_i>0 forces A to infinity. The closed slice is compact and excludes p=0, proving interior attainment.",
+    "Independently differentiated A twice to obtain 2 sum(z_i/p_i)*(C(p)h)_i^2. diag(p) C diag(p) is exactly the complete weighted graph Laplacian, with kernel span(ones), so C has kernel span(p). Every nonzero B-slice tangent is outside this kernel, proving uniqueness via segment integration.",
+    "The affine first-order multiplier and degree-one Euler identity give grad A=sstar*v. Direct first derivative equals R(xstar), where xstar_i=sqrt(z_i)*(Ppstar)_i/pstar_i>0. Thus all coordinate constraints attain equality and both directions of the exact positive quadratic equivalence and attained max-min formula follow without a duality-gap assumption.",
+    "For inverse-M P, L=P^-1-I is a symmetric zero-row-sum Laplacian. Recomputed L(x^2)=2x*(Lx)-Gamma_L(x) and R(Pu)=P[x^2+Gamma_L(x)]>0. Positivity of P carries the stated stronger root test to the true dual threshold, but neither that root test nor any quarter-entropy certificate is asserted proved.",
+    "The target s=(product SAME rho)^1/4 in N=3 corresponds to one-quarter actual entropy reserve if later feasible. No static entropy sign, all-PSD transfer, physically produced counterexample, kinetic payment, orbit theorem or computation follows merely from the dual reduction."
+  ],
+  "execution": "Entire proof read and manually rederived; metadata hashing only. No solver, CAS, scalar/root evaluation, coefficient code, trajectory or compiler.",
+  "errors": []
+}

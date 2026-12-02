@@ -1,0 +1,91 @@
+{
+  "recorded_utc": "2026-11-17T23:39:17.188162+00:00",
+  "reviewer": "/root/agent3_verification",
+  "status": "FINAL_FULL_SEVEN_SECTION_356_LINE_ACTUAL_CANONICAL_PLATEAU_ZERO_PORT_POSITIVE_NORMALIZED_RESET_AND_COLUMN_MARGINAL_GUARD_MATH_HISTORY_PASS",
+  "source": {
+    "path": ".work/agent2-actual-plateau-weak-root-reset-and-column-marginal-limit.md",
+    "sha256": "5e4b1ed3bea4c1313a61dd5a6239550d5f9ed42dee1490cb03e0dd6fedbff8b2",
+    "lines": 356
+  },
+  "author": {
+    "path": ".work/agent2-actual-plateau-weak-root-reset-and-column-marginal-limit-source-check.json",
+    "sha256": "674c9cdd386c951838d2833b8ff185e700cb038af16a2ac7aa3a7f545f930a3a",
+    "lines": 78
+  },
+  "history": {
+    "initial_source": {
+      "path": ".work/agent2-actual-plateau-weak-root-reset-and-column-marginal-limit-initial-334-1cb2fedb.md",
+      "sha256": "1cb2fedb20d40beb3fc1393d20f094de8215b3e30ab1c87cff81372381cb3187",
+      "lines": 334
+    },
+    "initial_author": {
+      "path": ".work/agent2-actual-plateau-weak-root-reset-and-column-marginal-limit-initial-author-b14bd52f.json",
+      "sha256": "b14bd52f8dd36c1e5b815347584956f07079724cc6512ae17336f9a6f99ef396",
+      "lines": 62
+    },
+    "canonical_revision": {
+      "path": ".work/agent2-actual-plateau-weak-root-reset-and-column-marginal-limit-canonical-revision.json",
+      "sha256": "f2807d5b2fe61a3dec0209297e6d9d35e8d544a73e261f8c7f390d45032aee57",
+      "lines": 23
+    }
+  },
+  "initial_review_status": "CHANGES_REQUESTED_LITERAL_CANONICAL_START_NOT_EXPLICIT_NO_INITIAL_PASS_GATE",
+  "dependencies_held": [
+    {
+      "path": ".work/root-four-direction-balanced-label-lift-and-half-root-work.md",
+      "sha256": "febdb9c2d11e4b42a2355405bd49e5c61166feda2d5b7e6bb38bf82cf460cd59",
+      "lines": 431
+    },
+    {
+      "path": ".work/agent4-weak-contrast-binary-chord-convexity-and-literal-port-gain.md",
+      "sha256": "276eeb3f57c5f3c2130e7b37e5b500789045add4fa1bfada5e8b5ba9243543e9",
+      "lines": 328
+    },
+    {
+      "path": ".work/agent2-binary-chord-force-and-actual-momentum-calibration.md",
+      "sha256": "a458497b40fa12c459137f28d23dd00bfc25d850b2d4e16a052517347db67345",
+      "lines": 234
+    },
+    {
+      "path": ".work/agent4-four-row-aggregate-root-loss-and-failure-work-reduction.md",
+      "sha256": "24215108839b55874c1eca99910893a15f0f3a9e14df75be6abdb0b6675e34f2",
+      "lines": 383
+    },
+    {
+      "path": "proofs/2xn/global_arc_reflection/CHORD_ENERGY_GLOBAL_CONVERGENCE.md",
+      "sha256": "5b53d553d7bbe857000ea9549ea763da257b8036d7d6a3d7cdced8189f31d85e",
+      "lines": 411
+    },
+    {
+      "path": "proofs/general/explicit_local_basin/PROOF.md",
+      "sha256": "dee8594ee4df2459a1cc95c7119abe4cfdf437965f985c1f2d3cba0b26c3d3ce",
+      "lines": 235
+    },
+    {
+      "path": "proofs/general/local_convergence/PROOF.md",
+      "sha256": "41fc182def36d9bafeb5a5fdf7a595fda5644627290bc9c43f36b02f181bca99",
+      "lines": 238
+    }
+  ],
+  "read_scope": "Complete initial334 and complete final356 were each read in bounded chunks, plus complete final author/revision and exact prose diff. All equations1-20 and expansions independently rederived by hand. Initial source/author archives exact; final only relabels the fixed balanced reference and adds the exact canonical diagonal-gauge bridge. All seven dependencies previously fully reviewed; relevant original PROBLEM canonical reduction and local-basin interfaces reread.",
+  "checks": [
+    "Balanced reference K=(J+I)/20 has target margins1/4, four distinct positive directions and rank4. Exact inverse20I-4J and rational ordinary inverseV have positive intermediate values atones, giving a genuine local positive inverse by continuity, not a global positive inverse claim.",
+    "Four finite backward steps produce positive Q0,Q1 and exact prescribed Q4=Q5=Y after one sufficiently small originaldelta choice. Forward recurrence substitution gives z3=z4=z0,a3=a4,y3=y4,v4=0 at raw scales. No original prefix is restarted or first-output indices relabeled.",
+    "Initial ambiguity was repaired explicitly: actual canonical original matrix Korig=KdiagQ1, canonicalQ=Q/Q1, canonicalQ1=ones and positive auxiliaryQ1/Q0. The exact S conjugacy, rowfactor/joint equality, right-gauge invariance of rowposteriors/rootlikelihoods, and cancellation in column-profile differences preserve every asserted quantity. The canonical balanced matrix is K with balancing columnones/Q1.",
+    "All seeds and finite states approach the balanced state, so the actual history is in the existing original local basin for sufficiently small delta. This proves convergence of this history and its canonical matrix, not an all-start four-row theorem.",
+    "First variations were manually recomputed: a4=1-deltaH1/5,Y=1+deltaH1/25,a5=1-deltaH1/125,p5=c+6deltaH1/625. Original HessU plane eigenvalue6/25 gives H1 f(a5)=-6delta/3125. Nonzero coefficients imply actual next marginal/force nonzero for fixed sufficiently small nonzero delta.",
+    "At the true plateau old/current inputs and root outputs coincide, so every same-model unforced input equals the true nextinput. Therefore all literal rootPorts and the328 future-base COLUMN Port Bregmans are exactlyzero for every positiveepsilon, not asymptoticallyzero.",
+    "TrueBurg gives rRplus=srow andErRplus1; weightedcutmean m=EcB. Direct frozenfuture denominator algebra gives pbar_j=c_j(1-4eps\u00b2mB_j)/(1-4eps\u00b2m\u00b2), normalized byEcB=m. Thus pbar tendc while the actual fixedp5 differs; both KL limits are strictlypositive with coefficient72delta\u00b2/390625.",
+    "The current-relative rootposterior logistic formula has smootheven normalizedG_eps=B+t/4+O(eps\u00b2). Positive/negativeepsilon is only an algebraic extension. The target projection branch has strict scalar derivative atstar and uniform support; no model inverse through proportionality is presumed.",
+    "Normalized balanced tstar=-4m+O(eps\u00b2) and finite same-force integration give V_current=eps\u00b2W_l(a)+O(eps4), uniformly on one closed originalfactor neighborhood. Every physical scalar endpoint stays on its shrinking ordinary interval and its own balanced reference is retained.",
+    "The zero-contrast shift derivative is at leastcmin/4 with no division by targetmultiplier. It gives W>=2cmin m\u00b2 for either signm. At balance the derivative is exactly1/4, yielding W=2m\u00b2+O(norm(a-1)m\u00b2); at a5 its l1 coefficient is72delta\u00b2/9765625.",
+    "Frozenfuture posterior .5+eps(B-m)/(1-4eps\u00b2Bm) has c mean .5+O(eps\u00b3), and the positive physical moment derivative puts its scalar ratio O(eps\u00b3) from its fixed-model minimum. Uniform scalar Vsecond gives V_unforced=O(eps6).",
+    "Physical interval lengthd=O(eps) and posteriorrange<=d/4 make every same-model centered column-profile difference O(eps\u00b2), so the existing COLUMN kinetic is O(eps4), also at the next coherent model with its genuine old input. No model-space C2 extension is used.",
+    "The true wholeReset atn4 is eps\u00b2W_l(a5)+O(eps4). Fixing small originaldelta first makes l1 limitpositive, while Port and its Bregman remain exactlyzero. This rules out payment solely by that zero term, not payment by actual canonicalDP, posteriorreference loss, other signed steps or finite-block endpoints.",
+    "No nonconvergent history, failure of the soft lift, broad minimum-five refutation, independent loss, numerical parameter, native mathematical execution, compiler, standalone publication or frozen-source edit is adopted. Final canonical bridge is authoritative; no initial334 PASS retained."
+  ],
+  "mathematical_native_execution": false,
+  "metadata_hash_JSON_only": true,
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "universal_at_most_four_row_direction_convergence": "OPEN"
+}

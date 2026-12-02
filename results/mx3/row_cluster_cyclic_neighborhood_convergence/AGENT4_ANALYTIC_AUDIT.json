@@ -1,0 +1,35 @@
+{
+  "recorded_utc": "2026-11-17T13:51:52.392156+00:00",
+  "reviewer": "Agent4",
+  "status": "PASS_FULL_EIGHT_SECTION_342_LINE_MATHEMATICAL_ACTUAL_HISTORY_TARGET_AND_SAME_ORIGINAL_REVIEW",
+  "source": {
+    "path": ".work/root-row-cluster-cyclic-neighborhood.md",
+    "sha256": "1d0b462f32e66a8628a05ae84e03f8e6ab46b931844520c08521d75cce39a383",
+    "sections": 8,
+    "lines": 342
+  },
+  "direct_dependency_pins": {
+    "proofs/3x3/cyclic_boundary_neighborhood_convergence/PROOF.md": "1433bfff47c95b83fe6bd57f776868acaa603245f75f62267204d55d7067adf1",
+    "proofs/3x3/cyclic_boundary_neighborhood_convergence/UNIFORM_ABSORBER.md": "a3871fd2db069a5a51fefd4fdcce698c4a855c80bdef9f04e48c4d17b82eea65",
+    "proofs/3x3/circulant_uniform_history_absorber/PROOF.md": "18bda7975c8d7504da0eb3c7ba4bad74dce42ab1425988458b79dcc29dfb8679",
+    "proofs/3x3/symmetric_complement_convergence/PROOF.md": "52b6b36b8a8f8ab72dfac0c9177b77d6b9488b5161022d61d916d5b66908dbdd",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+    "results/3x3/cyclic_boundary_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json": "5dcd21f98b7dcfcb8bdfa5cc159e2ebfd6723ace74470204df5140994e300a38"
+  },
+  "full_independent_checks": [
+    "Finite surjective row grouping and positive rstar group masses1 give literal rectangular row-lift Kstar and exact total3 targets. Final theorem is ambient-open positive physical intersection, not all m-by-3.",
+    "SAME-input weighted pbar_a in[0,.5] and W_a sum r_i/m_i have W_a(H(z)z)_a=R_a. Every actual column denominator sums to H(z)^T W. This is an exact response identity with ORIGINAL targets, not an autonomous or independently selected coarse history.",
+    "Forward perturbation entrywise bounds include reverse zero entries. Actual row and column denominators yield alpha..alpha^-1 SAME target response comparison. Combined log-error range <4/1023+4/63<1/8 is exact; 34752<64449 checked algebraically.",
+    "Unequal raw-one inverse cone and high signed-arm estimates are uniform for every effective H at the input. An actual high label remains legitimately selected in the raw-one signed-arm implication, which derives its UNIQUE SAME bare top. No global order or surrogate trajectory assumed.",
+    "Both actual switch cases including ties independently checked: repeated previous/current label bounds other-pair extrapolated gap by3cbar; alternating previous/current excludes previous label and bounds new third top bycbar. Next-state reset and n>=4 same-label concavity follow exactly.",
+    "High-tail concavity from actual -1/4 shortening gives finite first low k>=4. Subsequent high excursions start l>=5 with first increment<=H2 and decreasing increments. Bound B=4H2\u00b2+2H2+cbar/2 is finite uniform over row count/masses/reverse coefficients in bands. BOTH state components enter late; box is not an arbitrary-pair selfmap.",
+    "At base exact grouping with group mass1 identifies ALL-input column map with I+P. Existing analytic52b6b36b includes a1 and EVERY pair. Direct zero-entry anchored derivativeI/4 and fixed7/8 pair norm plus joint C1 positive denominators give actual15/16 closed-ball Banach basin/center drift, without strict-positive-base local theorem.",
+    "Open row-normalization and grouped-target guards are actual ambient-open conditions at base. Fixed actual-tail D plus FINITE boundary iterates at each point and finite subcover give one joint parameter neighborhood and genuine original orbit entry; no infinite-time continuity, restart or uniform initial entry required.",
+    "Equal positive totals force projective eigenvalue1; original arbitrary auxiliary keeps canonical1/v,ones. Common3/C target normalization cancels only fromS; actual R1 completion yields SAME K factors r/(Kb),b and BOTH individual ORIGINAL margins at totalC.",
+    "Positive gauges retain arbitrary transformed pair/own original auxiliary. Equal-cardinality row groups are explicitly required for uniform INDIVIDUAL row targets at this base; no unbalanced uniform-target corollary or transposed3-by-n theorem inferred."
+  ],
+  "execution": "Complete manual analytic/source review and hashes only. NO mathematical program, numerical/interval/CAS/trajectory/solver/control/compiler or original iteration evaluation.",
+  "specialized_Lean": "NOT_CLAIMED",
+  "scope": "A genuine new all-start positive joint neighborhood of arbitrary finite m-by-3 row lifts of I+P with normalized base group row masses1, nearby independent row patterns/targets. Qualitative radius; unrestricted chiral/global small-shape work remains OPEN.",
+  "errors": []
+}

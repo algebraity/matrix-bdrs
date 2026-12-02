@@ -1,0 +1,39 @@
+{
+  "status": "CLOSED_FULL_ANALYTIC_SOURCE_PINNED_INDEPENDENT_PEER_GATES",
+  "recorded_utc": "2026-11-17T04:32:12.624352+00:00",
+  "author": "Agent4",
+  "source": "proofs/general/two_reversible_row_metrics/THREE_COLUMN_SECTOR_AND_ENDPOINT_TRANSPORT.md",
+  "source_sha256": "bd2e9981e7a51c4ac3271bc584a4ed2ef694f5761c1e29baea3897d52337a18e",
+  "sections": 6,
+  "lines": 239,
+  "independent_reviewers": [
+    "root",
+    "Agent2",
+    "Agent3"
+  ],
+  "pins": [
+    {
+      "path": "proofs/general/two_reversible_row_metrics/THREE_COLUMN_SECTOR_AND_ENDPOINT_TRANSPORT.md",
+      "sha256": "bd2e9981e7a51c4ac3271bc584a4ed2ef694f5761c1e29baea3897d52337a18e"
+    },
+    {
+      "path": "results/general/two_reversible_row_metrics/ROOT_THREE_COLUMN_SECTOR_AUDIT.json",
+      "sha256": "b9aa5470df96b8832889c26ac23ae9c9bf082d732456479329867c7908d5fa81"
+    },
+    {
+      "path": "results/general/two_reversible_row_metrics/AGENT2_THREE_COLUMN_SECTOR_AUDIT.json",
+      "sha256": "5f313f07faf959fd4947c88d86ffb405633e65d991ebbd4177e54995297b6a16"
+    },
+    {
+      "path": "results/general/two_reversible_row_metrics/AGENT3_THREE_COLUMN_SECTOR_AND_ENDPOINT_TRANSPORT_AUDIT.json",
+      "sha256": "e5b78d13a654395f3f3b18d59c341fb3352cdcb97fd6475186b51445d3bbd081"
+    }
+  ],
+  "scope": "Sharp balanced-three-state sector bound and actual m-by3 posterior pair/block endpoint estimates only. Fixed tests have an endpoint remainder; changing tests retain the explicit unpaid Abel transport. No global energy payment, convergence, numerical validation or specialized Lean result is claimed.",
+  "related_work_interface": {
+    "path": ".work/agent4-sector-work-interface.md",
+    "sha256": "237c278a2ff5c00246888544e8e3f249e00b7a4d7bfc39868ccf2a9ab9809bab",
+    "status": "Separate scratch applicability check; not part of the reviewed six-section theorem packet."
+  },
+  "executions": 0
+}

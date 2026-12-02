@@ -1,0 +1,48 @@
+{
+  "reviewer": "Agent2",
+  "reviewed_at_utc": "2026-11-17T06:04:08.051970+00:00",
+  "status": "PASS_FULL_INDEPENDENT_ANALYTIC_AND_SEMANTIC_REVIEW",
+  "source": "proofs/3x3/symmetric_complement_convergence/PROOF.md",
+  "source_sha256": "52b6b36b8a8f8ab72dfac0c9177b77d6b9488b5161022d61d916d5b66908dbdd",
+  "full_read": {
+    "sections": 8,
+    "lines": 374
+  },
+  "theorem_scope": "For every a in [0,1], K=J-aI, every positive cumulative starting pair and any uniform original target total C>0, the actual whole pair history converges to the uniform projective pair; canonical SAME-original auxiliary/matrix history converges to C*K/[3(3-a)] with both C/3 margins. a=1 is explicitly nonnegative boundary, a<1 is strictly positive. General positive3x3/3xn/mx3 remains open.",
+  "checks": [
+    "Literal same-K ordinary denominators, homogeneity, all-pair strict sign identity and original canonical seeds verified.",
+    "Independently recomputed convex Phi sector at L=log(5/2), exact 3^16*5^5<2^37 and r=11/16.",
+    "Checked exact atanh bounds c<145/504, (rho/r)C0*c<319/350<73/80<L with all rational arithmetic and strict margin.",
+    "Independently multiplied A^T P_r A=rP_r, checked positive norm and first-coordinate dual bound, genuine finite supremum norm N.",
+    "Checked ALL powers for A0 contraction: m0,1,2 separately, m>=3 via P_r and Bernoulli; convex affine gain inclusion gives same N contraction for every lambda in [0,r].",
+    "Checked sharp initial norm bound C0=11/5 at m0,1,2 and full tail, and baregap bound rho N/r.",
+    "Checked noncircular sector/tube bootstrap and exponential locking of one FIXED coordinate pair regardless of later largest-label changes.",
+    "Independently verified complete five-produced-state combinatorics including arbitrary ties: repeated maxima give low pair; ABA gives consecutive exact tie; otherwise ABCAB contradicts signed pair inertia.",
+    "Recomputed scalar axis f_s, determinant (1-s)^2(s+2)^2, strict derivative (0,1), true open inverse image J and scalar implicit energy loss on valid segments, including a=1.",
+    "Checked compact bare-input tail puts scalar outputs strictly inside J, so summing nonnegative energy gives whole exact-axis convergence without supplied fixed label/limit/periodicity.",
+    "Checked actual compact omega-limit set forward invariance, locked pair puts ALL its points on one exact axis, axis orbit tends to zero, closedness yields zero in omega, actual local entry and invariant7/8 basin finish whole history.",
+    "Checked literal scale-invariant original matrix M(z), canonical seeds and SAME input factors C/[3(3-a)] and ones with BOTH original C/3 marginals."
+  ],
+  "dependency_hashes": {
+    "proofs/3x3/circulant_cycle_convergence/UNIFORM_SYMMETRIC_HISTORY_ABSORBER.md": "48db093456dc0b3802164564ee039d6e959574f43db3c8870add0742a16e1d80",
+    "proofs/3x3/circulant_cycle_convergence/TRANSVERSE_CONTRACTION_AND_FIXED_LABEL_CONVERGENCE.md": "6b9e65e895c46379358bc436108d881e49217ac49d08b689cbfbae7c58f4aa6a",
+    "proofs/3x3/circulant_cycle_convergence/UNIFORM_SYMMETRIC_LOCAL_BASIN.md": "72b4101d08801300f231ecd91e6ad387b625293a86f13b5af746ae73e1b8604c"
+  },
+  "no_remaining_dynamical_premise": [
+    "no eventual fixed largest label",
+    "no supplied scalar limit",
+    "no assumed local entry",
+    "no unproved global energy sign",
+    "no cumulative budget premise",
+    "no periodicity or maximum-period premise"
+  ],
+  "execution_attribution": {
+    "specialized_execution": false,
+    "solver": false,
+    "compiler": false,
+    "interval_control": false,
+    "trajectory_or_energy_evaluation": false,
+    "only_stdlib_source_hash_and_audit_serialization": true
+  },
+  "formal_status": "Analytic proof gate only. No specialized Lean source, compiler, driver, cold rebuild or new formal theorem claimed."
+}

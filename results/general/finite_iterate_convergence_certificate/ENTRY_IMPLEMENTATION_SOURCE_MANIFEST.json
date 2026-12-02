@@ -1,0 +1,41 @@
+{
+  "recorded_utc": "2026-11-17T01:45:01.267088+00:00",
+  "scope": "Frozen actual seven-input signed terminal-entry complete-cover implementation and independent controls. No concrete full cover or actual global radius supplied at freeze.",
+  "files": {
+    "code/general/finite_iterate_convergence_certificate/dyadic.py": "f74517fb7eafb3f5f80c157c98d82ff958404512811a4dadcc37887a6d89e1e2",
+    "code/general/finite_iterate_convergence_certificate/check_dyadic_arithmetic.py": "f415aa5c036df3f3541f0bbd7c9a3d34da367629e38b4891f76f6880a9da2d34",
+    "code/general/finite_iterate_convergence_certificate/interval_graph.py": "712b95bc6eea8bc38e420d37e435ae47e2a44c8426a6ba8cdf7be8ff8ed53582",
+    "code/general/finite_iterate_convergence_certificate/certificate.py": "5ad481129037f571810c09ac051c09065f4ba9a606659c73bdaae828e69d1432",
+    "code/general/finite_iterate_convergence_certificate/run_candidate.py": "25ff242852673656d2c7b7d2de2c1417198d53e73c6328cd272c7f05096f1ff7",
+    "code/general/finite_iterate_convergence_certificate/check_interval_graph.py": "e2b718e78f9a6eb0bdd40d67da04a150407a42d93397ab6de9d7a9b8e8da38e6",
+    "results/general/finite_iterate_convergence_certificate/MATH_SOURCE_MANIFEST.json": "270cb082072d4b66cb90cc75d2bb32187080cc3e0c738b7e7f87deda3226fd01",
+    "proofs/general/finite_iterate_convergence_certificate/PROOF.md": "5349e18ca2fb622294ed9c1135debd3c739311e0cbd583b8e9bba1f293ee8849",
+    "proofs/general/finite_iterate_convergence_certificate/DYADIC_INFINITY_ROUTE.md": "27357a72c1e5fc797b95629888cb7fb452f55fe1bee0cbe38432672e3e55ab71",
+    "proofs/general/finite_iterate_convergence_certificate/ADAPTIVE_COVER_ROUTE.md": "8e56ff2b0300f23bb98159df22261f20a9ca84e75d823facf141440bb4fd270d",
+    "proofs/general/finite_iterate_convergence_certificate/CALIBRATION_ROUTE.md": "6a89a0750d9908366858e6caf84336446394fa17c117885323ab1f31f817b4e2",
+    "proofs/general/finite_iterate_convergence_certificate/SIGNED_RESIDUAL_CHART.md": "400d26dea43757fb3cb22d29fa27fe70bb17cf1473730c8bb7d7707d91abcf4d",
+    "proofs/general/finite_iterate_convergence_certificate/CENTERED_STATE_ENCLOSURE.md": "01d3156a8d5a28320ac765a97d9a80a67b7d73c047de5d84832d9b84e7c2ad9a",
+    "proofs/general/finite_iterate_convergence_certificate/CENTERED_SIGNED_STATE_ENCLOSURE.md": "353911f082074621baa2096dcf6eb18bb7f47897529cbc8f2ee160393da77f07",
+    "results/general/finite_iterate_convergence_certificate/SIGNED_MATH_SOURCE_MANIFEST.json": "ec199c3a1a5514b3b4110c24d87fa2ce8aa4ae0fb730e32c501300e8998446dd",
+    "results/general/finite_iterate_convergence_certificate/SIGNED_CENTERED_MATH_SOURCE_MANIFEST.json": "05cc76af9eeafdf1c28391e807476d0dea1f9e1067becf6a58e670934867fc35",
+    "code/general/finite_iterate_convergence_certificate/signed_graph.py": "97c177e4febd1b26d0e4d92e0e8b68b735d5d96359667bdee0a7d5706283c281",
+    "code/general/finite_iterate_convergence_certificate/signed_certificate.py": "ea8877076b95ebdde645e9843f3339f8798b22388956ef22d6d884ab3b352853",
+    "code/general/finite_iterate_convergence_certificate/run_signed_candidate.py": "a04b4fbd2e7e271a338a37f766af7a6fc6da208dda09c9e42515c1a519017741",
+    "code/general/finite_iterate_convergence_certificate/check_signed_graph.py": "c062b8e61a0702f31c7b8a39495231583300775715937551f143a76234179fa2",
+    "proofs/general/finite_iterate_convergence_certificate/LOCAL_TERMINAL_BOX.md": "bd63fc711b255b31b74091eb808c048467173437b9604ff582b580921ceb8ac8",
+    "proofs/general/finite_iterate_convergence_certificate/SIGNED_TERMINAL_ENTRY_ROUTE.md": "046ad536c3aa01881f988fcc0857fd2b334267c036f0dc6af449719390e62e43",
+    "results/general/finite_iterate_convergence_certificate/SIGNED_ENTRY_MATH_SOURCE_MANIFEST.json": "4c9efe3b19ddbba481234554227a5b92e17c64837bfc5519181716fc1bbf2252",
+    "code/general/finite_iterate_convergence_certificate/entry_certificate.py": "90c5578146401e19b67e644d4054be9b58e68eb3b34698d3778a3f211d052327",
+    "code/general/finite_iterate_convergence_certificate/run_entry_candidate.py": "f7f0a2a3231f8b07ff9d09c71dbc446c5d1c219f4a3e5641c5ddc24dd826d651",
+    "code/general/finite_iterate_convergence_certificate/check_entry_certificate.py": "0fd2b1ee0af3e59bbcfb58a70d9ff8b3be23b33464c56e34fa446a8ea75e93e7"
+  },
+  "full_source_reviews": {
+    "ROOT_ENTRY_IMPLEMENTATION_SOURCE_AUDIT.json": "7a1e8d08ac9dfc25a941414b147fc641609e0de16fa91e83f1209bcc9837ddf3",
+    "AGENT2_ENTRY_IMPLEMENTATION_SOURCE_AUDIT.json": "07df017acc75b69e5e00db2f8c3266aea22b5513350043907dc7b157795f716b",
+    "AGENT4_ENTRY_IMPLEMENTATION_SOURCE_AUDIT.json": "642d086e4e130094332bcb9218b5db415b7736949345a13b64060bee78bcb04c"
+  },
+  "mathematical_manifest_sha256": "4c9efe3b19ddbba481234554227a5b92e17c64837bfc5519181716fc1bbf2252",
+  "old20_source_pins_unchanged": true,
+  "actual_global_certificate": false,
+  "complete_physical_Lean_client": false
+}

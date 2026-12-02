@@ -1,0 +1,40 @@
+{
+  "recorded_utc": "2026-11-17T07:27:28.357469+00:00",
+  "reviewer": "agent4_literature",
+  "status": "PASS_FINAL_FULL_THREE_BODY_207_LINE_MATHEMATICAL_SEMANTIC_ACTUAL_API_AND_FROZEN_SOURCE_GATE",
+  "manifest": "results/general/symmetric_complement_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+  "manifest_sha256": "80a6e0440329db5ba1cb249c32a73832adaf320916f11e24ff6202b695dbd7a6",
+  "source_check": "AGENT4_LEAN_SOURCE_CHECK.json",
+  "source_check_sha256": "714815cebd81c379bd677060186c23a27fbe8104dcae7aca150182623f4ddaad",
+  "fully_read_sources": [
+    {
+      "path": "lean/general/symmetric_complement_neighborhood_convergence/ComplementNeighborhood.lean",
+      "sha256": "473a440fa027c25755de7cc489b920a67b59d3371fcb1bdde1bb4c6fe5a9a7c6",
+      "lines": 54
+    },
+    {
+      "path": "lean/general/symmetric_complement_neighborhood_convergence/ComplementTargetScale.lean",
+      "sha256": "b1078fe97a55fa96a29080b0ae0e24c7e746ef1146f7d47ab4c8784020927003",
+      "lines": 55
+    },
+    {
+      "path": "lean/general/symmetric_complement_neighborhood_convergence/PhysicalNeighborhoodFromAllPairs.lean",
+      "sha256": "c1fd832ef992d8b93310f1e1392eb15c43c41ace648147bff058a8a3e117ae97",
+      "lines": 98
+    }
+  ],
+  "scope": "Every literal Ka=J-aI,0<=a<1,C>0 has an ambient OPEN positive raw(H,r,c) parameter neighborhood attracting ALL anchored pairs. At every nearby equal-total target datum and EVERY original positive auxiliary, the SAME original H matrices converge to positive factors with BOTH original individual margins at THEIR arbitrary common total. Nearby H may be nonsymmetric/targets nonuniform. No effective radius,a1,unformalized block lift or unrestricted convergence claim.",
+  "checks": [
+    "Generic adapter explicitly takes actual positive fixed-column/ALL-pair BASE facts only; one derived physical frame, exact C1 derivative, positive parameter box, common compact two-step absorber, fixed Banach ball and finite-cover uniform entry all come from already frozen exact APIs. No rank-two call on a rank-three datum.",
+    "Global fixed frame is chosen at base once and does not change when c varies. All nearby derivative/absorber calls are on actual positive box subtypes; ambient-open set follows from actual installed subtype open-map API.",
+    "Target-scale55-line module independently preread and byte-unchanged. Both output/anchor finite log sums give literal log-column and WHOLE pair FUNCTION equality for ANY anchor before transfer of base ALL-pair convergence; exact fixed ones and original C retained.",
+    "Final ComplementNeighborhood derives positive Ka/targets,fixed ones and entire base attraction under ONLY0<=a<1,C>0. a0 included. Every conditional BASE input of the generic adapter is discharged.",
+    "Final nearby SAME-original top requires only derived membership, equality of nearby ORIGINAL target totals and positive original v. Unchanged actual OriginalNeighborhood constructs Q0=1/v,Q1=ones and proves SAME H positive factors/BOTH nonuniform margins at THEIR nearby common total. No exact raw fixed column is assigned to unequal-total nearby data.",
+    "All THREE bodies/207 lines, complete family driver and VERIFICATION fully read. All153 direct pins/142modules/215actualimports/topologicaldriverorder/7principal tops and139 inherited Lean bodies checked; all prior141/132/13/153/26 package pins unchanged.",
+    "No sorry/admit/axiom/unsafe/native_decide/run_tac bypass found. This source gate is separate from author/root independent complete canonical cold builds and final allowed-axiom/runtime reconciliation."
+  ],
+  "remaining_gates": [
+    "Author and coordinator actual distinct empty-project-cache WHOLE142 cold builds, terminal consumption and exact standard-three-axiom reconciliation."
+  ],
+  "execution": "No compiler/Lean/solver/checker/control/interval/numerical execution by this audit. No proof or frozen source edit."
+}

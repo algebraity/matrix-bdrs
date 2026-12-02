@@ -1,0 +1,35 @@
+{
+  "recorded_utc": "2026-11-17T14:08:16.490694+00:00",
+  "reviewer": "Root",
+  "status": "FULL_EIGHT_SECTION_386_LINE_INDEPENDENT_MATHEMATICAL_ACTUAL_HISTORY_TARGET_AND_ORIGINAL_SCOPE_PASS",
+  "source": {
+    "path": ".work/agent4-column-cluster-cyclic-neighborhood.md",
+    "sha256": "7dd819ad59f285ee805d5a82c013479d1d1ffb37ca1d50c0a924874dac36adb8",
+    "sections": 8,
+    "lines": 386
+  },
+  "read_scope": "All386 lines independently read in three complete chunks. Directly rederived row recurrence, comparison factors, inverse-cone inequality, selected high-arm bounds, clipped finite-excursion argument, base row attraction, local derivative and actual finite-cover/original completion. Critical row-coefficient interface, inverse-cone cofactor formula, boundary endpoint axis completion and zero-entry local contraction reread in their actual sources. No solver, CAS, compiler, symbolic coefficient computation or numerical orbit execution.",
+  "full_section_checks": [
+    "1: Actual T(a,b)=r/[Kdiag(c/(K^Ta)^2)K^Tb] and C(T)=S(C(a)^2/C(b)) follow by literal cancellation. Actual Q(n+2)=C(U_n) gives U(n+2)=T(U(n+1),U_n) using TWO true positive row seeds; no fabricated predecessor or transpose algorithm.",
+    "2: Column scaling cancels both outside factors against its squared middle denominator. Forward perturbation term ratios alpha^2..alpha^-2 imply selected log-arm factor alpha^-4. All t/v denominator positions and D1,D2<=t2+1.5D0 checked. r,c unchanged. Bernoulli and both integer cross products in(6) verified by hand.",
+    "3: Every row output is produced r/(Kz) with actual positive z. Nominal same-input grouping gives positive coarse preimage and reverse coefficients in[0,.5]. Inverse cofactor signs force median reciprocal>3/8 of maximum; hence low-pair ratio<8/3<3. Sorting under actual target/forward coordinate perturbations gives low-pair<4. Transpose/reversal used only for finite linear algebra, not dynamics.",
+    "4: Lower t0+t1 bound and upper t2 bound hold for any previous row. Selected next arm>log8192 forces x>64(y+z), hence unique CURRENT top and U>128. Uniform p/(s+px)^2<=1/(4xs) is valid including p=0. Formula(9) follows without excluding large px.",
+    "4: For produced previous b, F=X(Y+Z)/[(2X+Y+Z)sqrt(YZ)]<2 in both Y<=4Z and Y>4Z cases. The latter low-pair property forces X<Y and X<=4Z. First bracket in(9)<U^2/(2V); second<U/16. Actual response arm<12/5+5U^2/(8V)+5U/64<3 max(U^2/V,U)/4, giving the CLIPPED high rule. Previous-independent version is<12/5+5U^2/16+5U/64<U^2 for U>=2. No componentwise extrapolation falsely attributed to rows.",
+    "5: High next arm forces same current label, so switch output<=H and following state<=2H independent of predecessor. For n>=3 high output>H2 excludes both latest switches and previous n-1>=2 is produced. Thus dnext<max(d,0)-1/4. An entire high tail is impossible. At first high index l after a low, A_l<2A_prev gives d_l<A_prev<=H2 and A_l<2H2. Subsequent positive increments d_(l+j)<H2-j/4, so fewer than4H2 subsequent positive increments, each<H2, give peak<4H2^2+2H2. This sharper count justifies the stated bound even though its prose permits a looser count. Nonpositive high increments remain<-1/4; excursions finite. e<log4 gives the claimed common eventual pair box, not an arbitrary-box selfmap.",
+    "6: At base, BOTH C-induced column seeds have fixed fiber weights cstar and positive group seeds. Equal group masses make response AND extrapolation commute with grouping. Existing literal H0 ALL-column-pair attraction therefore applies. Normalized reciprocal H0^Ta tends to ones, and fixed inverse H0^-T sends ones to ones/2, proving positive row-direction convergence. No inverse positivity on all vectors asserted. B0=(I+J)/4; direct DB[v]*1=-2B0v yields current2B0, previous-B0 and anchored I/4. Pair norm bound7/8 and joint denominator positivity derive robust15/16 Banach ball and center drift, without a positive-base theorem.",
+    "7: Normalized forward/target/group guards are open at base; physical positivity ensures small reverse>=0. Exact column invariance gives SAME original actual row tail in fixed compact D. Base all-pair attraction and finite-prefix joint continuity yield a finite cover and a finite parameter intersection. Each actual nearby tail then follows its OWN deterministic finite prefix into the robust basin. At physical fixed point, a^TB(a)a=sumc and T(a,a)=lambda a give sumr/lambda=sumc, hence lambda=1. b=C(a) has both literal original margins.",
+    "8: Every actual original column pair produces honest positive U0/U1, and row convergence implies whole Q directions via C. Exact original matrix diag(U)Kdiag(C(U)) is degree zero and converges to positive factors of SAME K. Common target normalization leaves T unchanged; final factors use original r,c. Row gauge conjugates by a->D a, column gauge leaves T fixed, covering actual seeds. Arbitrary nearby independent columns allowed. Uniform individual column targets only for equal-cardinality three groups. No unrestricted shape, specialized Lean or quantitative radius claim."
+  ],
+  "dependency_pins": {
+    "proofs/mxn/row_coefficient_reduction/PROOF.md": "546cfcd8a1bb8381801a0c9a4d2e06ad8376242c8da85b4e8e7b145f4e9e66f3",
+    "proofs/3x3/symmetric_complement_convergence/PROOF.md": "52b6b36b8a8f8ab72dfac0c9177b77d6b9488b5161022d61d916d5b66908dbdd",
+    "proofs/3x3/cyclic_boundary_neighborhood_convergence/PROOF.md": "1433bfff47c95b83fe6bd57f776868acaa603245f75f62267204d55d7067adf1",
+    "proofs/3x3/cyclic_boundary_neighborhood_convergence/UNIFORM_ABSORBER.md": "a3871fd2db069a5a51fefd4fdcce698c4a855c80bdef9f04e48c4d17b82eea65",
+    "proofs/general/projective_reduction/PROOF.md": "26775ce390c926c5d17a2fb89919eff99f3c0951ff4db8c02380430422b23c02",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8"
+  },
+  "mathematical_gap_found": false,
+  "own_mathematical_or_compiler_execution": false,
+  "metadata_hash_execution_only": true,
+  "scope": "Analytic genuine all-start positive3-by-n joint neighborhoods of column lifts of I+P at fixed positive column masses1 per group and row ones; arbitrary nearby equal-total positive targets, original total/auxiliary/positive factors/both margins. General convergence remains open. Agent3 full independent gate still required before adoption."
+}

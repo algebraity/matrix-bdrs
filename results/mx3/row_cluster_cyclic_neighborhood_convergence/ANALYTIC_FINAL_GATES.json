@@ -1,0 +1,37 @@
+{
+  "recorded_utc": "2026-11-17T13:58:29.743826+00:00",
+  "status": "ALL_THREE_FULL_INDEPENDENT_EIGHT_SECTION_MATHEMATICAL_ACTUAL_HISTORY_TARGET_AND_ORIGINAL_GATES_CLOSED",
+  "source": {
+    "reviewed_private_path": ".work/root-row-cluster-cyclic-neighborhood.md",
+    "canonical_path": "proofs/mx3/row_cluster_cyclic_neighborhood_convergence/PROOF.md",
+    "sha256": "1d0b462f32e66a8628a05ae84e03f8e6ab46b931844520c08521d75cce39a383",
+    "sections": 8,
+    "lines": 342,
+    "byte_identical": true
+  },
+  "full_independent_reviews": {
+    "AGENT2_ANALYTIC_AUDIT.json": {
+      "path": "results/mx3/row_cluster_cyclic_neighborhood_convergence/AGENT2_ANALYTIC_AUDIT.json",
+      "sha256": "f33b4fa72531339a5ccfc2a1809308259e27239bcdad28c42b4565e6b6629d8d",
+      "status": "FULL_EIGHT_SECTION_342_LINE_GLOBAL_MATH_ACTUAL_HISTORY_TARGET_AND_ORIGINAL_SCOPE_PASS"
+    },
+    "AGENT3_ANALYTIC_AUDIT.json": {
+      "path": "results/mx3/row_cluster_cyclic_neighborhood_convergence/AGENT3_ANALYTIC_AUDIT.json",
+      "sha256": "3c543e8c259d6c349393cadd179a1cb85f0ecd53cbef5498d1a7808f2e1f729a",
+      "status": "PASS_FULL_MATHEMATICAL_ACTUAL_HISTORY_TARGET_AND_ORIGINAL_SCOPE_REVIEW"
+    },
+    "AGENT4_ANALYTIC_AUDIT.json": {
+      "path": "results/mx3/row_cluster_cyclic_neighborhood_convergence/AGENT4_ANALYTIC_AUDIT.json",
+      "sha256": "76059dcda304d63406435297278f873fb35ef695325c84c41142d9ed407804e2",
+      "status": "PASS_FULL_EIGHT_SECTION_342_LINE_MATHEMATICAL_ACTUAL_HISTORY_TARGET_AND_SAME_ORIGINAL_REVIEW"
+    }
+  },
+  "author_full_source_reread": {
+    "path": "results/mx3/row_cluster_cyclic_neighborhood_convergence/ROOT_AUTHOR_SOURCE_AUDIT.json",
+    "sha256": "c509d090e7c7a796b90ca0090e764a14a586c81026f1289961efa9bfccaaeeeb",
+    "status": "COMPLETE_EIGHT_SECTION_MATHEMATICAL_DERIVATION_AND_FULL_AUTHOR_REREAD_BEFORE_USE_PEER_GATES_PENDING"
+  },
+  "scope": "Joint positive all-start m-by-3 neighborhoods of rectangular row lifts ofI+P, three nonempty row groups/base positive row masses1 PERgroup, cstarones, arbitrary nearbyK/r/c/equal original total. Uniform individual row targets fit equal-cardinality groups.",
+  "specialized_Lean": "PENDING_NOT_CLAIMED",
+  "general_small_shape_goal": "ACTIVE_OPEN"
+}

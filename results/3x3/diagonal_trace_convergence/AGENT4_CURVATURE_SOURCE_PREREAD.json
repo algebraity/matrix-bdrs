@@ -1,0 +1,32 @@
+{
+  "status": "PASS_FULL_THREE_BODY_PREREAD_PENDING_FINAL_FREEZE",
+  "reviewer": "Agent4",
+  "reviewed_utc": "2026-11-17T04:30:40.190187+00:00",
+  "new_body_count": 3,
+  "pins": [
+    {
+      "path": "lean/3x3/diagonal_trace_convergence/TraceCovariancePerturbation.lean",
+      "sha256": "5b3f8efb6866abcb2bdf3379696822d66a5e3da2b82598f80e3e97f8c5d1e0d0",
+      "lines": 97
+    },
+    {
+      "path": "lean/3x3/diagonal_trace_convergence/TraceTruncation.lean",
+      "sha256": "b7d9cb6cad5b606b0c58ee906c09e30a6848d3f0c65950d0f1a29dbde14ea15b",
+      "lines": 133
+    },
+    {
+      "path": "lean/3x3/diagonal_trace_convergence/TraceCurvature.lean",
+      "sha256": "186af4cb625f9e90c806f41d388df1ee4ba55990d6af1d72bdfbe47d44846892",
+      "lines": 56
+    }
+  ],
+  "checks": [
+    "CovariancePerturbation derives actual L2 coordinate/mean/second-moment comparisons and full scalar variance difference<=3L1|x|^2 for nonnegative probability rows; no norm equivalence factor is dropped.",
+    "Truncation always retains the literal positive diagonal, derives retained mass positivity/sum1, exact discarded mass relation and exact L1 distance2*droppedmass, then<=4eta.",
+    "The active support from the literal coefficient criterion is transferred to every nonzero retained off-entry, with all local positivity/normalization fields discharged.",
+    "Curvature applies the actual source/head variance bound to the retained probabilities, sums exactly three12eta errors and derives3/4+36eta=7/8 ateta1/288 for every actual positive input.",
+    "Actual nonnegative and strict-on-mean-zero probability covariance sums are separate derived leaves. These are quadratic probability curvature bounds; the actual potential Frechet derivative and global gradient Lipschitz client are not asserted complete by these bodies alone.",
+    "All three full source bodies were read and current hashes recorded. A final full-family freeze must compare these exact pins or review any deltas; no compiler or code mutation byAgent4."
+  ],
+  "execution": "Source/hash/semantic preread only; no compiler, source import, arithmetic-control, numerical, interval or solver execution."
+}

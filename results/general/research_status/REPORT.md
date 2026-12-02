@@ -6,7 +6,217 @@ agent-specific ledgers reconstruct the chronology. This page is a current
 navigation aid; individual result reports contain exact parameter, solver,
 arithmetic, timing and verification metadata. No claim of literature priority.
 
-## Current investigation, 2026-11-17 00:06 UTC
+## Current investigation, 2026-11-17 UTC
+
+Every positive2×n, m×2 and ordinary-rank-at-most-two matrix has a complete
+Lean convergence proof, as detailed below. The all-dimensional signed
+matching-target theorem also remains fully Lean verified. Unrestricted
+positive3×3, 3×n and m×3 convergence is still open.
+
+The user's latest explicit instruction makes proving that every
+counterexample needs at least five distinct positive row directions
+the team's primary objective. A five-direction lower bound is
+equivalent to all-start convergence for every positive matrix with at
+most four rows and any finite column count; it remains open. Individual
+heavy rows can be removed by exact splitting. Moreover the existing
+audited [uniform-marginal failure theorem](../../mx5/uniform_marginal_eventual_failure/REPORT.md)
+has all rows nonproportional at arbitrarily large row counts, so a fixed
+heavy-class mass threshold is not a universal necessary condition either.
+Whether the minimum-row mechanism requires one heavy and four light
+directions remains a separate conjecture. The proof effort covers all
+periodic and aperiodic histories without assuming that architecture.
+Rank at most two is complete. Agent2 handles the rank-three cases with
+three or four rows; Agent3 handles four rows of rank four; Root develops
+tail reductions and coordinates the proof; Agent4 seeks global constraints
+on mixtures with at most four row directions. New local moment and shared
+clock identities are supporting constraints, not a convergence proof.
+
+A new [four-row temporal compression theorem](../../4xn/temporal_row_compression/REPORT.md)
+now proves whole original convergence for rank-three kernels when
+consecutive actual bare-input row posteriors eventually keep a common
+three-dimensional row span. A fixed positive replacement row then preserves
+the entire tail and reduces it to at most two rows. All three independent
+full mathematical reviews pass. The hypothesis is not automatic; any
+remaining failure in this case must produce rank-four temporal blocks
+arbitrarily late. Specialized Lean verification is pending.
+
+The [two new row-clock reductions](../row_clock_convergence_reductions/REPORT.md)
+weaken exact compression in two ways. Ratios need only settle within
+at most two fixed row groups for whole convergence, at any finite shape
+and rank. Separately, at four rows of rank three, vanishing normalized
+null transport suffices, and a model-only finite quiet block forces
+convergence. A remaining failure there must have a strictly positive
+lower average of the squared null defect and of the oriented Radon-side
+temporal information. Each proof has all three independent full reviews.
+The conditions are not automatic and specialized Lean is pending.
+The main unresolved step remains a bound on the actual cumulative
+transport, covering every positive start rather than selected periods.
+
+The stronger [all-rank quiet-clock criterion](../two_group_quiet_clock_convergence/REPORT.md)
+now requires only quiet within-group increments, without supplied ratio
+limits. A model-only finite quiet block, or a zero subsequential average
+of actual NEXT-weight within-group conditional information, suffices for
+whole convergence. Every remaining four-row failure must persistently
+excite each of its seven two-group partitions, at any rank. All three
+full reviews pass; specialized Lean is pending. The team is now examining
+two coupled two-row groups, retaining the real shared inputs and relative
+group scales. A nonpositive lower mean of the derived coupling work would
+suffice, but that estimate and the universal theorem remain open.
+
+The current coupling calculations keep both actual group scales, one
+common physical input path and the correct old-to-next entropy weights.
+A temporal normal comparison and a strict path-information allocation
+have complete analytic derivations. Their transfer to the changing chord
+work is still incomplete. A tested symmetric potential with the full
+output kinetic can increase even on a known convergent three-row history,
+so its global pointwise descent is retired. The effort continues on the
+actual average work, with the residual coefficients and signs retained.
+The timestamped ledger records the exact sources and review status;
+none of these calculations is a universal four-row convergence proof.
+
+The new [positive-column phase theorem](../rank_free_positive_column_phase_work/REPORT.md)
+controls the full accumulated error and physical conditional loss on
+any actual block where one fixed column remains at or above its target.
+It applies to every positive finite kernel and allows all other force
+signs, orders and velocities to change. All three full mathematical
+reviews and the independent publication check pass; specialized Lean
+verification is pending. Eventual persistence of one such column implies
+whole original convergence, but persistence is not proved. Changing the
+tracked column leaves an explicit linear work term whose cumulative
+sum remains open. The current effort is to bound that term using the
+actual fixed-matrix probabilities and conditional information.
+
+A new [cyclic boundary-neighborhood theorem](../../3x3/cyclic_boundary_neighborhood_convergence/REPORT.md)
+proves all-start convergence on a joint OPEN neighborhood of
+`(I+P,ones,ones)`, restricted to positive physical kernels and positive
+equal-total targets. Nearby matrices may be nonsymmetric and the row
+and column targets may differ. The region has fixed positive width as
+the reverse coefficients tend to zero. All six independent reviews of
+the complete theorem and its uniform-absorber dependency pass. This is
+an analytic theorem; specialized Lean verification is pending and the
+neighborhood radius is qualitative. It does not settle arbitrary3×3 data.
+
+The new [rectangular cyclic-neighborhood theorem](../../mx3/row_cluster_cyclic_neighborhood_convergence/REPORT.md)
+extends this mechanism to arbitrarily many rows and exactly three columns.
+At its base, three nonempty row groups each have one third of the row
+target mass. Nearby rows and targets may vary independently. All three
+full mathematical reviews pass on the complete342-line proof. Uniform
+individual row targets fit equal-cardinality groups; other groupings use
+the stated positive base row masses. This is an analytic neighborhood
+theorem, with specialized Lean verification pending.
+
+The separate [three-row cyclic-neighborhood theorem](../../3xn/column_cluster_cyclic_neighborhood_convergence/REPORT.md)
+now gives genuine joint open convergence regions with exactly three rows
+and arbitrarily many columns. It uses the actual row-factor recurrence
+and a clipped-inertia tail bound. All three independent full reviews of
+the386-line proof and the final publication check pass. Nearby columns
+and targets may vary independently; uniform individual column targets
+fit equal-cardinality groups at the base. This is an analytic theorem
+with a qualitative radius and specialized Lean verification pending.
+
+The unconditional [paired-column family theorem](../../3x3/paired_column_synchronization_convergence/FORMAL_REPORT.md)
+proves convergence from EVERY positive start for
+`K=[[a,1,1],[1,a,1],[1,1,e]]`, with `a,e>0` and
+`(|a-1|/(a+1))^2<=11/16`, including the entire interval `1/5<=a<=5`
+and every `e>0`. Positive diagonal gauges are included. Its full proof
+and the underlying arbitrary-row three-column sector criterion have all
+six independent mathematical reviews and COMPLETE specialized Lean
+verification. All final source/API gates and both independent complete
+136-module empty-project-cache builds pass. Every one of the36 named
+tops has exactly the standard three axioms; both full logs and all136
+compiled objects are byte-identical. The original auxiliary, total,
+positive factors, both margins and gauge/permutation clients are included.
+The older eighteen-file analytic packet is preserved unchanged.
+
+Two further [concrete sector clients](../three_column_sector_clients_convergence/REPORT.md)
+have complete analytic proofs and all six independent reviews: reflected
+rows with arbitrary row count, and two equal raw retentions at unequal
+matching targets. Their coefficient conditions, actual targets and
+explicit original factors are derived. Specialized Lean proofs of these
+additional clients are pending; the generic formal theorem retains its
+explicit all-input sector hypothesis.
+
+A new [complete-mean entropy budget](../weighted_complete_mean_entropy_reserve/REPORT.md)
+gives a finite whole-history actual column-KL sum and a squared-force
+budget for the already closed positive weighted complete-mean family.
+It retains matching original targets and every positive pair. All three
+full mathematical reviews and the independent publication check pass.
+This is an analytic quantitative companion with specialized Lean pending;
+it does not replace the entropy of a general mixed-clock kernel.
+
+A new [rank-free entry and work packet](../proximal_quiet_entry/REPORT.md)
+gives a target-only energy threshold whose actual occurrence implies
+whole convergence for any positive finite matrix. It also derives an
+explicit current-position/velocity test and an exact general work law.
+These analytic proofs have all nine independent reviews. They do not
+prove that every history enters the threshold; the signed kinetic-work
+term remains to be controlled.
+
+A separate [bounded transport correction](../rank_free_force_radial_transport_correction/REPORT.md)
+now controls the force-null part of that signed work on every actual
+history of any positive finite kernel. Its cumulative sum is exactly
+a bounded endpoint difference, using none of the positive losses.
+All three full independent mathematical reviews and the final source
+publication check pass. The remaining force-radial work still needs
+an absorption bound. This is an analytic component result, with
+specialized Lean verification pending and no new convergence claim.
+
+The [six-force-cell theorem](../three_column_force_cell_work/REPORT.md)
+now pays the full actual Jeffreys/conditional-information loss at every
+step of EVERY positive m-by-3 kernel, under the same fixed energy branch
+selected by the NEXT actual marginal's error signs. The selected energy
+has an explicit remaining switching charge. An eventually fixed
+admissible pattern gives whole original convergence, but pattern
+stabilization and cumulative switch absorption are not proved. All three
+full reviews and the independent publication check pass. This is an
+analytic general work theorem, with specialized Lean pending.
+
+The [reserve and crossing packet](../three_column_force_cell_reserve_and_crossing/REPORT.md)
+has nine full independent mathematical review chains on three proofs.
+It gives additional entropy damping inside admissible branches and
+observed conditions for retaining an old branch through an ordered
+crossing. The latter has its own velocity guard and retains all signed
+edge terms. No global branch policy or cumulative switch bound is proved.
+These analytic results have specialized Lean verification pending.
+
+The separate [turning-vertex handover](../three_column_turning_vertex_handover/REPORT.md)
+now pays an actual branch change together with its same damping under
+an observed outgoing-coordinate test. The retained Jeffreys share is
+greater than3/8 for all targets and15/32 for uniform targets, with the
+full conditional loss retained. Positive switch work is allowed. All
+three full mathematical reviews and the independent publication check
+pass. Persistent positive outgoing coordinates, raw-order reversals and
+a global selection policy remain open; specialized Lean is pending.
+
+The [positive cyclic phase estimates](../../3x3/positive_cyclic_phase_payment/REPORT.md)
+now construct a finite contact episode from an observed actual pair.
+Its quiet branch gives whole convergence, and sufficiently overlapping
+exits have strict net loss, including both interfaces. All seven proofs
+have complete independent analytic review. Global contact entry, weak
+exits and work over the entire repeated itinerary remain open. Their
+specialized Lean proofs are pending. The separately published
+[circulant tail bound](../../3x3/circulant_uniform_history_absorber/REPORT.md)
+is uniform as the reverse cyclic coefficient tends to zero. Its
+unequal-coefficient and nearby-target extension supplies the common
+actual-tail box used by the new global neighborhood theorem above.
+
+The last [exact three-label sufficient-inequality diagnostic](../../3x3/three_label_entropy_criterion/REPORT.md)
+ended UNKNOWN at its memory limit. It proves neither the inequality nor
+a convergence counterexample. No solver or numerical search is currently
+running. All four agents remain active on proof work and verification.
+
+The [finite three-label reductions](../../3x3/inverse_m_trace_reductions/REPORT.md)
+have all six full independent reviews. They identify the exact inverse-M
+clock domain and show that any strict finite entropy failure has an
+interior stationary witness. The entropy sign and actual produced-prior
+implication remain open; no new solver query follows from these results.
+
+The separate [exact duality and local-reserve packet](../inverse_m_trace_duality/REPORT.md)
+has nine full reviews and an independent publication check. It gives
+quadratic and scalar certificates for the finite all-prior comparison,
+and a strict local sign near uniform input for each fixed positive
+symmetric PSD comparison matrix in at least three labels. The global
+shared-entropy sign and actual entry remain open.
 
 Following the user's **18:18 UTC** direction, this team focuses on
 **2×n, 3×3, 3×n and m×3**, pursuing convergence proofs or
@@ -59,9 +269,265 @@ convergence around EVERY positive ordinary-rank-at-most-two base and
 positive target pair. All three full analytic reviews pass. It includes
 genuine rank-three perturbations, arbitrary positive starts and both
 original marginals. Compact entry/target bounds give a uniform qualitative
-Frobenius/smallest-singular-value threshold. No numerical radius or
-unrestricted rank-three theorem is supplied; complete specialized Lean
-verification of this perturbation client remains pending.
+Frobenius/smallest-singular-value threshold. The actual openness,
+qualitative coordinate-norm radius and compact-family tube now have
+complete specialized Lean verification: all 29 new source bodies/2,530
+lines and 132 frozen files pass independent full reviews; both whole
+123-module builds from empty project caches pass, completed 01:39:39
+and 01:41:21 UTC. All 16 named tops use exactly the standard three
+axioms, and every dynamical/local premise is derived. The explicit
+Frobenius/singular-value specializations remain separate analytic
+corollaries. No numerical radius or unrestricted rank-three theorem
+is supplied.
+An [explicit3×3 calibration box](../finite_iterate_convergence_certificate/REPORT.md)
+now has an independently replayed exact interval entry certificate:
+K0+diag(d), ALL independent0<=d_i<=2^-20, every positive original start
+and BOTH uniform original marginals C/3. One128-bit ENTIRE-box trace and
+one independent unrounded-Fraction replay check all113 state boxes/112
+links/all16 reference vertices per link and exact local-basin inequalities,
+with safe114-step global entry. Full source/math/failure-control/replay
+gates pass; production trace-to-Lean binding is pending. The separate
+[analytic2^-24 theorem](../finite_iterate_convergence_certificate/TERMINAL_ENTRY_REPORT.md)
+now has complete Lean verification:20new2253-line bodies/153files, all
+source gates and two independent whole142-module clean builds, completed
+03:09:49 and03:11:46UTC, with all14tops EXACT standard-three axioms.
+Every original entry/local premise and both original margins are derived. This makes
+part of the qualitative neighborhood result explicit; arbitrary positive
+rank-three convergence remains open.
+
+The new [globalnear-diagonal3×3 theorem](../../3x3/global_near_diagonal_convergence/REPORT.md)
+now has a COMPLETE analytic proof and all three full mathematical reviews.
+For any SIXFIXEDpositivea_ij, EVERY0<epsilon<epsilon0 gives convergence of
+Kii=1,Kij=epsilon*a_ij from ALLpositiveoriginalstarts, BOTHuniformoriginal
+C/3 margins and positive factors of the SAMEK. It includes nonsymmetric
+full-rank unbounded-contrast inputs. Actual all-step switched work and
+finite-block force detection DISCHARGE every entry/budget/future-velocity
+premise. A reviewed companion gives a finite symbolic threshold; it has
+not been evaluated numerically. Its shorter pointwise input criterion
+now has complete specialized Lean verification as described below. The
+family-wide formal epsilon0/nonvacuity corollary remains pending. This
+does not settle arbitrary positive3×3/3×n/m×3 convergence.
+
+The [explicit delayed-trace criterion](../../3x3/diagonal_trace_convergence/REPORT.md)
+now has complete Lean verification for arbitrary positive original H,
+every positive original auxiliary and any common total C>0 with BOTH
+uniform C/3 margins. Only the displayed finite coefficient test on
+rowNormalized(H) is assumed; all physical energy, entry, work and limit
+premises are derived. All three independent full36-body reviews and
+both complete62-module canonical empty-project-cache builds pass,
+completed05:04:52 and05:08:07UTC. All68frozenfiles and20EXACTStd3tops
+match; both150-report logs and ALL62objects are byte-identical. The
+final top retains SAME-H positive factors and BOTH margins. The
+stronger quadratic companion remains analytically reviewed, with its
+specialized Lean verification pending. No numerical radius was evaluated.
+
+The ENTIRE [symmetric complementary3×3 family](../../3x3/symmetric_complement_convergence/REPORT.md)
+K=J-aI,0<=a<1, now has complete analytic AND Lean all-positive-pair
+and original-start convergence proofs, with all three independent
+full mathematical reviews on proof52b6b36b/eightsections374lines. The
+five-produced-state argument derives one pair of nearby coordinates;
+a single norm contracts that SAME pair forever, even through later
+largest-label changes. A compact actual limit-set argument transfers
+the derived scalar-axis convergence to honest entry into the full
+local basin. Every dynamical premise is discharged. The same original
+matrix limit is C*K/[3(3-a)] with positive factors and BOTH uniform
+C/3 margins, anyC>0. All0<a<1 members have rank three and contrast is
+unbounded. The analytic theorem directly includes the nonnegative
+boundarya1 as well. Its16-file proof/gate manifest is frozen c236e12e.
+The complete formal theorem covers strictly positive0<=a<1;
+the nonnegative boundary remains analytic only. General positive
+3×3/3×n/m×3 remains open. No numerical experiment, period search
+or README change established this theorem.
+
+The complete before-code mathematical and installed-API route for this
+family passed all three independent reviews at06:23UTC. The complete
+Lean implementation and all three final full17-body/2007-line
+source/API/semantic gates have passed. The frozen141-file package
+08a6001f has134 modules,200 actual local import edges and21 named
+tops. BOTH independent whole canonical builds from empty project
+caches passed, completed07:03:53 and07:05:18UTC. Final reconciliation
+closed07:07:21UTC: all141 main and both private-copy pins,134 ordered
+zero exits/nonempty objects and EVERY364 raw axiom record (362unique)
+are checked. All21 tops use EXACTLY the standard three axioms; the
+two repeated old chord-comparison reports are identical. The two
+full logs AND ALL134 compiled objects are byte-identical. The final
+original theorem derives SAME-input positive factors and BOTH margins,
+without any supplied dynamical premise.
+
+A new [three-block lift theorem](../three_block_symmetric_complement_convergence/FORMAL_REPORT.md)
+extends the certified result to structured positive rank-three3×n and
+m×3 families. It covers arbitrary positive row/column gauges and
+individual target masses whose three block totals are each C/3.
+All three independent full mathematical reviews passed. The actual
+group recurrence starts only after two produced outputs; the proof
+derives those outputs from every positive original start and retains
+BOTH original individual target marginals. Uniform individual targets
+require three equal-size blocks on each side. Its full formal package
+8aef531f now has all three full7-body/685-line source/API/semantic
+gates and TWO independent complete157-module empty-project-cache
+builds, completed08:22:13 and08:23:07UTC. Every183 main/BOTHprivate
+pin,157 ordered zero exits/nonempty objects and all418 raw axiom
+records (416unique) were reconciled; all25 tops use EXACT standard
+three axioms. Both whole logs AND ALL157 objects are byte-identical.
+All718 listed old references plus79 additional provenance pins remain
+held. Arbitrary rank-three inputs remain outside this theorem.
+
+The new [all-dimensional J+bI theorem](../diagonal_dominant_symmetric_convergence/FORMAL_REPORT.md)
+has a complete analytic proof with all three full mathematical and
+SAME-original reviews. For every finite N,b>=0, BOTH original uniform
+targets C/N at ANY C>0 and every positive auxiliary, it proves the
+explicit limit C*K/[N(N+b)], positive factors and both margins.
+Every positive cumulative pair and exact positive row/column gauge
+copies are covered. A finite dimension-independent trace-versus-entropy
+inequality pays the actual delayed trace at EVERY step; its positive
+compact tail gives WHOLE convergence without a supplied work, local
+entry or velocity premise. This closes the ENTIRE positive s=t edge
+of the3×3 circulant family, including unbounded contrast. The16-file
+analytic packet f519435d pins both complete proofs and all reviews.
+Its specialized Lean client is now COMPLETE in the shared weighted
+closure below. Interior chiral and arbitrary positive semidefinite
+matrices are not covered.
+
+The [weighted extension](../weighted_diagonal_dominant_convergence/FORMAL_REPORT.md)
+now has all three full independent mathematical/actual-history reviews
+on proof3b79d194, six sections281lines. In every finite dimension,
+H_ij=c_j+b*delta_ij with ANY positive probability c and b>=0 converges
+from EVERY positive original start at BOTH original margins C*c,
+anyC>0. The explicit limit is C*c_i*H_ij/(1+b), with positive factors
+of SAME H and both original margins. The fixed target weights, literal
+Htranspose/c*wtilde and actual marginal ratio mu/c are retained in the
+strict weighted loss. Exact gauges and J+diag(beta_i) at the matching
+c_i proportional to1/beta_i follow. The13-file analytic packetdd6d79e2
+and earlier16-file uniform packet remain frozen. The specialized
+formal closure is now COMPLETE: manifestb1c25102 pins17new bodies,
+1,915lines,41files,28custom modules,34actual edges and45namedtops.
+All full independent source/API/math gates and BOTH whole canonical
+empty-project-cache builds passed, completed09:36:40 and09:41:04UTC.
+Both actual private ledgers, all67raw/67unique allowed axiom reports
+and all45EXACT standard-three-axiom tops were independently reconciled.
+Both whole logs AND ALL28objects are byte-identical. All1,009 prior
+references and the README remain unchanged. Arbitrary independent
+targets and the general positive three-row/column question remain open.
+
+The [weighted diagonal-complement theorem](../weighted_diagonal_complement_convergence/FORMAL_REPORT.md)
+now supplies the opposite parameter direction in EVERY finite dimension:
+H_ij=c_j-a*delta_ij,positiveprobabilityc,0<=a<min c_i,BOTHoriginalCc,
+everypositiveauxiliary and ALLpositivecumulativepairs. All three FULL
+independent reviews pass on db3106d2,eight sections338lines; its14-file
+analytic packetcf04bf26 is frozen. A universal chosen-pair envelope and
+an all-but-one4/3 output cluster give one permanently synchronized pair.
+Exact equal-pair merging preserves SAMEa and adds the target weights;
+dimension induction, compactness and a derived basin prove WHOLE-time
+convergence. Explicit SAME-original factors/BOTH margins, positive gauges,
+full rank for a>0 and matching heterogeneous depletion/uniform clients
+are included. The specialized Lean certification is now COMPLETE:
+all20new bodies/1,936lines and166frozen files have all full independent
+source/API/math gates. BOTH unchanged canonical154-module builds from
+empty project caches passed, completed10:41:21 and10:43:43UTC. Final
+reconciliation closed10:44:31UTC and independently checks BOTH actual
+private compiler ledgers, all166main/BOTHprivate pins,154orderedzero
+exits/nonemptyobjects and every425raw/423uniqueallowedaxiomreport.
+All47namedtops use EXACT standard-three axioms; BOTH full logs ANDALL154
+objects are byte-identical. All1,064older references and README held.
+The complete signed client therefore covers every positive c_j+b*delta_ij,
+c_i+b>0, at matching targets, including exact positive gauges. Literal
+uniform J+beta I is covered for EVERY beta>-1 in EVERY finite dimension,
+at BOTH original uniform targets C/N. Arbitrary positive kernels and
+independent target vectors remain outside this theorem.
+
+The [heterogeneous delayed-storage obstruction](../heterogeneous_delayed_storage_increase/REPORT.md)
+has all three full analytic/actual-history reviews and frozen19-file
+packet203ca5bb. Its genuine canonical-produced prior and exact positive
+Q0/Q1 seeds give a strict actual one-step storage increase for all
+sufficiently large M, without selecting or evaluating any finite M.
+Public byte-identical prerequisites are separately preserved. This
+retires ONE pointwise energy sign on its true prior domain, not
+convergence or a cumulative-work route; no nonconvergence is asserted.
+
+The new [joint-neighborhood corollary](../symmetric_complement_neighborhood_convergence/REPORT.md)
+has all three full mathematical reviews on proof74251d4c/five
+sections217lines. Every positive complementary or three-block base
+has an ambient open convergence neighborhood in ORIGINAL matrix and
+target coordinates. Nearby data may break symmetry, blocks and the
+base block-mass conditions. At equal original totals, EVERY positive
+original auxiliary yields SAME-input positive scaling convergence
+with BOTH individual prescribed margins. No numerical radius,
+nonnegative-boundary neighborhood or unrestricted rank-three theorem
+is supplied. Its3×3 portion now has
+[complete formal verification](../symmetric_complement_neighborhood_convergence/FORMAL_REPORT.md):
+three new bodies207lines,142 modules153files215actualedges/seven named
+tops. All three full source/API/semantic gates and BOTH independent
+whole canonical empty-project-cache builds passed, completed07:35:23
+and07:37:00UTC. Final reconciliation closed07:38:17UTC: every380 raw
+axiom record (378unique) is checked, all seven tops use EXACTLY the
+standard three axioms, and BOTH logs AND ALL142 objects are byte-identical.
+The final original theorem retains SAME nearby H/v and BOTH individual
+targets at THEIR arbitrary nearby equal total, with no supplied base
+limit, local basin, entry, rank, work or future-tail field. The13-file
+analytic packet remains frozen. Its rectangular block-lift portion now
+also has complete formal closure in the separate157-module package
+8aef531f above, including ambient nearby matrices and nonuniform
+equal-total targets that break every block symmetry.
+
+The [acyclic three-state boundary theorem](../../3x3/directed_path_boundary_convergence/REPORT.md)
+also has complete analytic verification: every nonnegative3×3 matrix
+with positive diagonal and acyclic off-diagonal support converges
+from EVERY positive original auxiliary to(C/3)I at both uniformC/3
+targets, anyC>0. All nine full independent mathematical/SAME-original
+reviews passed on the303-line path proof, corrected219-line acyclic
+extension and108-line finite-impulse corollary. The actual switched
+storage has a genuinely SUMMABLE allowance, with exact next-edge
+memory and both produced wall domains derived. The24-file analytic
+manifest6e58d9fd retains the explicit correction of residual weighted
+edge coordinates. This is a structural-zero boundary result, with
+no finite positive factors, positive cyclic transfer or specialized
+Lean claim. The general positive three-row/column problem stays open.
+
+The [exact dual-column entropy energy](../../3x3/entropic_column_energy_increase/REPORT.md)
+is now known to increase on an actual canonical positive full-rank3×3
+history. All three full independent mathematical reviews pass on the
+five-section proof62eb03cb. It retains the SAME rational kernel and
+auxiliary through four original steps; third-to-fourth energy gain is
+greater than1/12294 for every sufficiently large integer parameter.
+The rational boundary-KL lemma, rather than a numerical limit, pays
+the vanishing previous kinetic. This refutes the unrestricted pointwise
+C_n<=KL step payment. The cumulative endpoint-budget target, the distinct
+arithmetic inverse-barrier energy and actual convergence remain open.
+No finite parameter or floating-point energy was evaluated.
+
+A new [physical log-mean reserve](../logmean_conditional_reserve/REPORT.md)
+also has all three full mathematical reviews on proof0ec19bb9.
+The actual merging defect bounds conditional Hellinger distance from
+below with an explicit log-mean coefficient, and conditional Jeffreys
+divergence from above. Keeping this positive diagonal term strengthens
+the SAME actual finite-pair firmness. The endpoint metric still changes
+and the right side is extrapolated; no cumulative payment or convergence
+is inferred. Both new results are analytically reviewed, with specialized
+Lean verification not claimed. All closed formal packages remain held.
+
+The distinct [fixed-target quadratic energy](../../3x3/fixed_target_quadratic_energy_increase/REPORT.md)
+also fails pointwise decrease on a SAME-original canonical positive3×3
+history. All three full independent reviews pass on the six-section
+241-line proof786a6cf8. Its third-to-fourth original-output gain divided
+by log U tends to the exact positive constant
+2/3-(4/9)log(4099/1024). Every fixed member of that complementary family
+nevertheless converges. This rejects pointwise decrease of this precise
+quadratic energy while leaving compensated cumulative work possible.
+The reviewed [whole-history density theorem](../two_reversible_row_metrics/WHOLE_HISTORY_WORK_DENSITY_REPORT.md)
+shows that every nonconvergent positive history would require strictly
+positive lower average work; a contrary average estimate is still open.
+
+A separate [actual chiral-force calculation](../../3x3/circulant_cycle_convergence/CHIRAL_FORCE_FOCUS_REPORT.md)
+has all three full mathematical reviews on final proof78a33e54, seven
+sections370lines. The genuine local force has no regular positive C²
+scalar integrating factor. Its auxiliary rotated focus is not a BDRS
+orbit; the explicit rational example itself converges by a complete
+all-shape overlap argument. The initial two-row676/25 citation was
+rejected before use and corrected with the archived history retained.
+Neither analytic result supplies a nonconvergence example or an
+unrestricted3×3/3×n/m×3 theorem; their specialized Lean proofs remain
+separate work.
+
 The [extension report](../../2xn/two_column_extension_request/REPORT.md)
 explains why transposing the two-column argument changes the history.
 The new balanced theorem instead proves strict descent of a direct
@@ -226,7 +692,10 @@ isolate the remaining cumulative curvature budget. Its automatic
 Euclidean inverse-potential shortcut is ruled out by a fixed physical
 noncommutator; an adapted metric or work estimate remains possible.
 The same-kernel general work bounds are unproved. The original
-unrestricted2xn/3x3/3xn/mx3 objectives remain active.
+unrestricted3x3/3xn/mx3 objectives remain active; the unrestricted2xn
+objective is settled by the completed chord theorem above. The new
+physical dual-energy increase rules out pointwise descent of that
+specific E, while preserving its stated cumulative work target.
 
 This team's complete small failing point theorem remains the weighted
 [7×5 example](../../7x5/compact_state_six_cycle/REPORT.md), independently

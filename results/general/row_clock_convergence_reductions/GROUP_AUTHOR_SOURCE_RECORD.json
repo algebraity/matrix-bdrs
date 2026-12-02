@@ -1,0 +1,14 @@
+{
+  "recorded_utc": "2026-11-17T16:36:08.531548+00:00",
+  "author": "Root",
+  "status": "COMPLETE_SIX_SECTION_ACTUAL_TWO_GROUP_ASYMPTOTIC_ROW_COMPRESSION_ROBUST_FIXED_MODEL_CAPTURE_AND_ORIGINAL_CONVERGENCE_BEFORE_USE",
+  "source": {
+    "path": ".work/root-asymptotic-row-clock-partition-convergence.md",
+    "sha256": "009540ac3419e5de3433eadf0bdaae62447e636908b1fadb4237070c6b6f4723",
+    "sections": 6,
+    "lines": 230
+  },
+  "independent_full_peer_gates": "PENDING",
+  "scope": "Convergence if actual row-denominator clock ratios settle within<=2fixedgroups;3rowanysettledpair/fourrowsettledtripleortwopairsclients. No automaticclocklimits/universalminimum5 claim.",
+  "mathematical_program_solver_CAS_compiler_numerical_execution": false
+}

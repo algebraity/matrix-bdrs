@@ -1,0 +1,97 @@
+{
+  "recorded_utc": "2026-11-17T13:32:43.113724+00:00",
+  "status": "FROZEN_COMPLETE_ANALYTIC_GLOBAL_JOINT_POSITIVE_BOUNDARY_NEIGHBORHOOD_CONVERGENCE",
+  "size": "3x3",
+  "new_proof_bodies": 2,
+  "new_proof_lines": 546,
+  "full_independent_peer_gates": 6,
+  "kernel_and_targets": "Ambient open neighborhood of (I+P,ones,ones); EVERY positive physical K/r/c in it with equal totals. Original arbitrary total C via COMMON normalized target pair3r/C,3c/C.",
+  "initialization": "ALL positive cumulative pairs and every SAME original positive auxiliary, no restart.",
+  "conclusion": "All-pair and SAME-original matrix convergence with positive factors and BOTH original prescribed margins. Fixed positive reverse-to-zero circulant strip included; width qualitative.",
+  "boundary_prerequisite": "Fully reviewed analytic52b6b36b, INCLUDING a=1. No extension of strict a<1 specialized formal top.",
+  "logical_mechanism": "Derived ZERO-entry robust local basin + uniform ACTUAL unequal-reverse/near-target tail absorber + compact finite-iterate cover.",
+  "specialized_Lean": "PENDING_NOT_CLAIMED",
+  "numerical_radius": "NOT_EVALUATED",
+  "solver_period_CAS_numeric_interval_compiler": "NOT_RUN",
+  "files": {
+    "proofs/3x3/cyclic_boundary_neighborhood_convergence/PROOF.md": "1433bfff47c95b83fe6bd57f776868acaa603245f75f62267204d55d7067adf1",
+    "proofs/3x3/cyclic_boundary_neighborhood_convergence/UNIFORM_ABSORBER.md": "a3871fd2db069a5a51fefd4fdcce698c4a855c80bdef9f04e48c4d17b82eea65",
+    "results/3x3/cyclic_boundary_neighborhood_convergence/AGENT2_ANALYTIC_AUDIT.json": "cc6dc4256fa2d1222ac23fcf74bc9c035fb64a7fe774f60b5a78caebe436e649",
+    "results/3x3/cyclic_boundary_neighborhood_convergence/AGENT2_UNIFORM_ABSORBER_AUDIT.json": "314405cc3b0d78df217c11d794df9866baeabc21e916f7546e1f939ddbd05c41",
+    "results/3x3/cyclic_boundary_neighborhood_convergence/AGENT3_ANALYTIC_AUDIT.json": "66ecb21d4f1697741a9f9c31b6c79e8e399dd914c2ee25e385370a692c8f5284",
+    "results/3x3/cyclic_boundary_neighborhood_convergence/AGENT3_UNIFORM_ABSORBER_AUDIT.json": "e6ffc6429612382b50ea0ee48c6cac27d7c60cc55ba73b98764b456009a93e7c",
+    "results/3x3/cyclic_boundary_neighborhood_convergence/ANALYTIC_FINAL_GATES.json": "0f9e4f69af3e1229e423e658f862da2be1ff724338095a3b3f57e024641fb37e",
+    "results/3x3/cyclic_boundary_neighborhood_convergence/AUTHOR_SOURCE_CHECK.json": "e6f49c7a57f2e22ccd6a05c0daa209f2d999fd86b0dd391f910b87737bb8871d",
+    "results/3x3/cyclic_boundary_neighborhood_convergence/REPORT.md": "3758b21aa5dd0417180196b2cb1c55d5de2e26db5f35f84962a2941f894786b9",
+    "results/3x3/cyclic_boundary_neighborhood_convergence/ROOT_ANALYTIC_AUDIT.json": "bb6d3ff9c0b2465beecf723bd923ffc0bcc9e9babbad529eb02fbc9febfe48c0",
+    "results/3x3/cyclic_boundary_neighborhood_convergence/ROOT_UNIFORM_ABSORBER_AUDIT.json": "fba382b4f2ce173d1415faae15f1f4014dd84f993072bfc22f361de67b559cfb",
+    "results/3x3/cyclic_boundary_neighborhood_convergence/VERIFICATION.md": "76346d4d5a42d1d4d3ff5d49fb225a3aae647c435b6b4d52a085e4a347d4a607",
+    "proofs/3x3/symmetric_complement_convergence/PROOF.md": "52b6b36b8a8f8ab72dfac0c9177b77d6b9488b5161022d61d916d5b66908dbdd",
+    "results/3x3/symmetric_complement_convergence/ANALYTIC_FINAL_GATES.json": "bf28de14184eaeae55934027c49854be5ae00c760f7b043d5fdfad85a21079f0",
+    "results/3x3/symmetric_complement_convergence/AGENT2_ANALYTIC_AUDIT.json": "8f2c6776aa456bccdbe8ac7d93b4378f569bf0b715d51174d849f9b6ba2e92e1",
+    "results/3x3/symmetric_complement_convergence/AGENT3_ANALYTIC_AUDIT.json": "95a9ba6f3d7f57ea37f9d081638d808aede12696ae30e6ec5a7103ccad463e42",
+    "results/3x3/symmetric_complement_convergence/AGENT4_ANALYTIC_AUDIT.json": "4d54aa778a92493d80ddf4d40098826387018e4c80cdd53d26ee31889b1454e5",
+    "proofs/3x3/circulant_uniform_history_absorber/PROOF.md": "18bda7975c8d7504da0eb3c7ba4bad74dce42ab1425988458b79dcc29dfb8679",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+    "results/3x3/circulant_uniform_history_absorber/ROOT_PUBLICATION_CHECK.json": "9f296943da51b59f7d89720a6ca7ab0d71e873f534d7d4cca74fdae70c3e7267",
+    "results/3x3/positive_cyclic_phase_payment/ROOT_PUBLICATION_CHECK.json": "1dabcf40f74609df353779b1c4910505c8da257a439b5fa99c501c49238699f7",
+    "results/general/weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json": "0b99faec6905966a35e29d5e2e5daced99203709885ecdbd607d2c3870132533",
+    "results/3x3/directed_path_boundary_convergence/ANALYTIC_SOURCE_MANIFEST.json": "6e58d9fdfbc6c18026526c3ad3e898ea95f194efe96c1d371292fba46f0c1b42",
+    "results/3x3/directed_path_coercive_scattering/ANALYTIC_SOURCE_MANIFEST.json": "8d58750eb14174c0677c83a7a5b88c647f82f157a385cab375a031be25a381ae",
+    "results/3x3/directed_path_strict_endpoint_payment/ANALYTIC_SOURCE_MANIFEST.json": "117ef1464af3df155323fd3d12f0aefa9ae15d0728ccc51351b5b7cac56a2e61",
+    "results/general/proximal_quiet_entry/ANALYTIC_SOURCE_MANIFEST.json": "22d02541a428d10003d3c29bcefa9edab40cad1814b9517bf617b81cd48410b8",
+    "results/3x3/paired_column_synchronization_convergence/ANALYTIC_SOURCE_MANIFEST.json": "a04c239736f3f3c93c0c781be68f09611d56abf4c0cd2605b6914549149f5792",
+    "results/3x3/positive_cyclic_phase_payment/ANALYTIC_SOURCE_MANIFEST.json": "66c190a547afb3a2b69413bae15a948a688bf284740cf0c0f58f844bbf2891d1",
+    "results/3x3/circulant_uniform_history_absorber/ANALYTIC_SOURCE_MANIFEST.json": "09a15f4bcdc92c10a95374dbcb5d64250cfc4534e0b8f0389daf515012266a7f",
+    "results/3x3/symmetric_complement_convergence/ANALYTIC_SOURCE_MANIFEST.json": "c236e12eb49d183a2246ccf8e6835fbfc7667d6e6cb4bb03395b8186bad17203"
+  },
+  "prior_frozen_manifests_held": [
+    {
+      "path": "results/general/weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "0b99faec6905966a35e29d5e2e5daced99203709885ecdbd607d2c3870132533",
+      "entries_unchanged": 166
+    },
+    {
+      "path": "results/3x3/directed_path_boundary_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "6e58d9fdfbc6c18026526c3ad3e898ea95f194efe96c1d371292fba46f0c1b42",
+      "entries_unchanged": 24
+    },
+    {
+      "path": "results/3x3/directed_path_coercive_scattering/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "8d58750eb14174c0677c83a7a5b88c647f82f157a385cab375a031be25a381ae",
+      "entries_unchanged": 24
+    },
+    {
+      "path": "results/3x3/directed_path_strict_endpoint_payment/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "117ef1464af3df155323fd3d12f0aefa9ae15d0728ccc51351b5b7cac56a2e61",
+      "entries_unchanged": 25
+    },
+    {
+      "path": "results/general/proximal_quiet_entry/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "22d02541a428d10003d3c29bcefa9edab40cad1814b9517bf617b81cd48410b8",
+      "entries_unchanged": 19
+    },
+    {
+      "path": "results/3x3/paired_column_synchronization_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "a04c239736f3f3c93c0c781be68f09611d56abf4c0cd2605b6914549149f5792",
+      "entries_unchanged": 18
+    },
+    {
+      "path": "results/3x3/positive_cyclic_phase_payment/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "66c190a547afb3a2b69413bae15a948a688bf284740cf0c0f58f844bbf2891d1",
+      "entries_unchanged": 46
+    },
+    {
+      "path": "results/3x3/circulant_uniform_history_absorber/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "09a15f4bcdc92c10a95374dbcb5d64250cfc4534e0b8f0389daf515012266a7f",
+      "entries_unchanged": 19
+    },
+    {
+      "path": "results/3x3/symmetric_complement_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "c236e12eb49d183a2246ccf8e6835fbfc7667d6e6cb4bb03395b8186bad17203",
+      "entries_unchanged": 16
+    }
+  ],
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "remaining": "Unrestricted positive3x3/3xn/mx3 and complete general active/cyclic/signed transport payment remain OPEN."
+}

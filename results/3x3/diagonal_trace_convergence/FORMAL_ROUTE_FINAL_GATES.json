@@ -1,0 +1,29 @@
+{
+  "recorded_utc": "2026-11-17T04:08:32.591739+00:00",
+  "status": "CLOSED_ALL_THREE_FULL_BEFORE_CODE_MATHEMATICAL_AND_INSTALLED_API_GATES",
+  "route": "proofs/3x3/diagonal_trace_convergence/FORMAL_ROUTE.md",
+  "sha256": "8ee62c41125a161fa469fd1a58ef72573190407fbe8f5b4b18b449f1fdd63fe6",
+  "sections": 10,
+  "lines": 433,
+  "full_independent_gates": {
+    "ROOT_FORMAL_ROUTE_AUDIT.json": {
+      "sha256": "6fa8001f6d5f05e4eda813f2db238db468dcf201ab346f61b74734e79eefeec6",
+      "status": "PASS_FULL_TEN_SECTION_MATHEMATICAL_AND_INSTALLED_API_REVIEW"
+    },
+    "AGENT2_FORMAL_ROUTE_AUDIT.json": {
+      "sha256": "c76fd41d8b3b0e9e232a5626550babdd9ab28acaaf618c869e2b49ffd579f6d6",
+      "status": "FULL_TEN_SECTION_MATHEMATICAL_AND_INSTALLED_API_PASS"
+    },
+    "AGENT4_FORMAL_ROUTE_AUDIT.json": {
+      "sha256": "00e5fef2f4c969c49dbefdf70872d121b04690150c9b85e826173dfff2a00960",
+      "status": "PASS_FULL_BEFORE_CODE_MATH_AND_INSTALLED_API_GATE"
+    }
+  },
+  "pins_receipt": {
+    "path": "AGENT3_FORMAL_ROUTE_SOURCE_CHECK.json",
+    "sha256": "a2967e4e57265895bb3c303b3277d6dcf86d0feca6ab7bda25963e4d14b56ac0"
+  },
+  "all_prior153_and_de30126_pins_held": true,
+  "implementation_may_start": true,
+  "scope": "ONLY frozen351 explicit physical positive3x3 criterion, not unrestricted3x3 or new unformalized quadratic companion. Preserve all closed sources; full all-body/two independent cold-build gates remain required."
+}

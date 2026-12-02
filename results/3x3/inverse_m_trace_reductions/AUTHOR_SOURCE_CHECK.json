@@ -1,0 +1,29 @@
+{
+  "recorded_utc": "2026-11-17T14:47:06.952925+00:00",
+  "author": "Root",
+  "status": "COMPLETE_TWO_PROOFS_ALL_SIX_INDEPENDENT_FULL_GATES_AND_SOURCE_SCOPE_PUBLICATION_CHECK_PASS",
+  "proofs": [
+    {
+      "path": "proofs/3x3/inverse_m_trace_reductions/NORMAL_FORM.md",
+      "private": ".work/root-three-label-inverse-m-clock-normal-form.md",
+      "sha256": "0b01bc5cdc244483a07a9055d326d0add4a29e902a6430bccc279b5da260211e",
+      "lines": 163,
+      "sections": 6
+    },
+    {
+      "path": "proofs/3x3/inverse_m_trace_reductions/STATIONARY_OBSTRUCTION.md",
+      "private": ".work/root-three-label-trace-entropy-stationary-obstruction.md",
+      "sha256": "7dcf01ab507f96a4d3a10b3bcb538ce02c1773f6bad16ac3dacac6dfc323bd00",
+      "lines": 159,
+      "sections": 6
+    }
+  ],
+  "copies_checked": 12,
+  "full_math_peer_gates": 6,
+  "full_REPORT_and_VERIFICATION_read": true,
+  "prior_manifests_checked": 29,
+  "prior_reference_entries_with_overlap_checked": 1637,
+  "scope": "Finite uniqueN3inverseMclock normalform and fixedPnegative-stationary-witness equivalence; no entropy sign, physicalprior, periodicorbit, globalconvergence or specializedLean claim.",
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "no_mathematical_program_solver_CAS_compiler_numeric_execution": true
+}

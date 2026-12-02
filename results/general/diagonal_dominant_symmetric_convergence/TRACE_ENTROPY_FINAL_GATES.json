@@ -1,0 +1,28 @@
+{
+  "recorded_utc": "2026-11-17T08:23:13.885671+00:00",
+  "status": "CLOSED_COMPLETE_BEFORE_USE_FINITE_PROOF_AND_ALL_THREE_FULL_INDEPENDENT_MATH_ACTUAL_MARGINAL_GATES",
+  "source": "proofs/general/diagonal_dominant_symmetric_convergence/TRACE_ENTROPY_INEQUALITY.md",
+  "source_sha256": "18ada92a2cccb2e8c6d9f8cfc119c04b763119e428d754a73a25ead533906f59",
+  "sections": 6,
+  "lines": 213,
+  "peer_gates": {
+    "AGENT2_TRACE_ENTROPY_AUDIT.json": {
+      "sha256": "925a37814ddb6483bce733a5a5328fd053e3e85a024c79cf51bc5a5b1e06a54e",
+      "recorded_utc": "2026-11-17T08:21:42.689851+00:00",
+      "status": "PASS_FULL_SIX_SECTION_FINITE_ANALYTIC_SOURCE_REVIEW"
+    },
+    "AGENT3_TRACE_ENTROPY_AUDIT.json": {
+      "sha256": "67e04bf8fe51296f2b02fb4aa3e9c374ce88b083930436767c305c08fe3a39a0",
+      "recorded_utc": "2026-11-17T08:21:57.800795+00:00",
+      "status": "PASS_FULL_SIX_SECTION_FINITE_MATHEMATICAL_AND_ACTUAL_MARGINAL_REVIEW"
+    },
+    "AGENT4_TRACE_ENTROPY_AUDIT.json": {
+      "sha256": "6c86bb56f2aac78bc1252044a2b05627064f7d8b0e735e7702bcc04e86e68946",
+      "recorded_utc": "2026-11-17T08:21:18.934918+00:00",
+      "status": "PASS_FULL_SIX_SECTION_213_LINE_MATHEMATICAL_AND_LITERAL_ACTUAL_MARGINAL_GATE"
+    }
+  },
+  "scope": "ALL finite n,b>=0,independentpositivep/z: strict trace-entropy sign A/B>=GM(nu) for SAME actual J+bI raw marginal; equality ONLY BOTH uniform. Full actual \u0393/history/original convergence proof remains separate.",
+  "new_implementation_solver_or_numerical_execution": false,
+  "formal_Lean": "PENDING"
+}

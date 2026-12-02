@@ -1,0 +1,31 @@
+{
+  "recorded_utc": "2026-11-17T14:40:41.911734+00:00",
+  "reviewer": "Root",
+  "status": "FULL_FOUR_SECTION_178_LINE_ACTUAL_FORCE_CELL_FULL_LOSS_DAMPING_AND_ALL_SWITCH_WORK_MATHEMATICAL_HISTORY_SCOPE_PASS",
+  "source": {
+    "path": ".work/agent3-three-column-force-cell-work-payment.md",
+    "sha256": "f4198c25202dfb401cff92d3475ac8e7502b2b1e1001fcc607f0f5ae254c46d8",
+    "sections": 4,
+    "lines": 178
+  },
+  "read_scope": "Every178 line fully read in BOTH initial1271 and finalf419 bodies. Exact one-byte prose correction independently authenticated. All new edge bounds, scalar monotonicity, force-zero cases, full next-cell loss, exact switch decomposition, fixed-pattern convergence, uniform endpoints independently derived by hand from actual work identity and reviewed actual tree source. No mathematical code or compiler.",
+  "notation_revision": {
+    "initial_source": ".work/agent3-force-cell-work-initial-12710986.md",
+    "initial_sha256": "12710986567b2011e4371e43268d773fa7d0b8f018a446b0d87d68f1b9bac915",
+    "only_change": "Delete literal plus in finite,+p_n prose; no mathematical delta."
+  },
+  "checks": [
+    "1: Sameactualp/u/v/g/f/J/DP/n>=3 andrank-freeFenchel potential. Treeedge orientedpositive-to-negative; actualedgeflowF ispositiveleafmagnitude<=BOTH endpointforce magnitudes. Zero leaf edges weight0; targetall0 explicitlyhandled.",
+    "1: WithF>0 actuald>=log(1+F/ca)-log(1-F/cb), ca<=1-cb givesexactbinarylogoddsintegral fromcb-F tocb, integrand1/[t(1-t)]>=4. Positivep ensuresF<cb andallendpointsinterior. Thus universalw<=1/4 withoutweightmonotonicity/kernelassumption.",
+    "2: For0<=w<=b=.25, q_w(t)=max(t,0)^2/8-wt^2/2 is globallynondecreasing: derivative-wt>=0 onnegativehalf and(b-w)t>=0 onpositivehalf, continuousat0. Actualedge tplus=t-d,d>=0 givesexactkineticdifference inequality, includingzerocrossing,w0,d0.",
+    "2: ANYone ofsixfixedpatterns admissible forNEXTactualmarginal getsitsfixedpositive-to-negativeK_sigma. Actualforcework equals sumw d tplus, soaddingedgeinequalities paysFULLJnext/2+DP andexplicitD>=0 exactly. Zero-forceleafkineticdecreaseswithw0; attargetg=f0 velocitysame andFencheldifferenceholds. No independentlyselectedcomponenthistory.",
+    "3: Eselectednext-Eselectedcur=S-L-D usesS=K_nextpattern(SAMEoldv)-K_currentpattern(SAMEoldv). Allsixlabels/ties/supportchanges retained, no signclaimedforS. K<=3||v||^2/8 viaunorientedstarlaplacianeigenmax3; actualdata-derivedB/Pmaxapplyafterhonestprefix.",
+    "3: OnONEfixednext-admissiblepattern block, trueenergytelescopesALLL+D withduration-freeboundPmax+3B^2/8. Ifpatternadmissibleeventually, finite sumJ impliesp->c; actualu=gradPsi(p) continuousattarget yieldsfixedpositivecolumnprofile andSAMEoriginalcompletion/bothmargins. No suppliedeventualpattern or globalpatternstabilizationtheorem.",
+    "4: SubtractcanonicalEincrement fromselectedincrement toobtainexactsumT=sum(S-D)+Rfinal-Rinitial withR=.5vTMv-Ksigma. UniformRinterval[-3B^2/8,B^2/4] haswidth5B^2/8, giving statedunconditionalcumulativereduction. It controls within-patternnonlinearmasswork, nottotalS; boundedv/infinitelymanyswitchesdonotpayS.",
+    "4: Noactualrow/columntranspose, arbitraryPSDentropyextension, duplicateDPreserve, futurevelocityhypothesis, invariantterminal, unconstrainedscalarorbit, specializedLean or unrestrictedconvergenceclaim. Remaining obligation is genuineactualsignedswitchingworkwithnextpatternbinding."
+  ],
+  "mathematical_gap_found": false,
+  "new_mathematical_solver_CAS_compiler_program_or_numerical_execution": false,
+  "metadata_source_integrity_only": true,
+  "scope": "For everypositivefinite m-by-3 andarbitraryoriginalpositiveequal-totalr,c, fullactualstep losses paid byone ofsixfixednextforce-cell energies. Fixed-pattern tails converge. General3column signed switchwork remainsopen. Other fullgates also required before adoption."
+}

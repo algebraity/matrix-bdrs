@@ -1,0 +1,1660 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-17T05:00:41.552111+00:00",
+  "stopped_utc": "2026-11-17T05:04:52.509681+00:00",
+  "exit_code": 0,
+  "manifest_sha256": "ac1b6a6f1a72969eee0f8d792f35098dbd3759ed09bab4c9ad1ab83d992bb4c5",
+  "method": "Fresh private copy and empty project olean cache; unchanged complete canonical62 driver, one single-thread compiler at a time. Shared installed Mathlib objects read-only; no existing project objects copied. All main/copied pins, exact compiler order and exits, actual nonempty objects and named-top axiom reports checked.",
+  "canonical_whole_driver_run": true,
+  "private_cache_empty_before": true,
+  "module_count": 62,
+  "file_count": 68,
+  "raw_axiom_report_count": 150,
+  "unique_axiom_report_count": 150,
+  "pre_source_hash_checks": {
+    "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean": true,
+    "lean/general/dynamics/Cycle.lean": true,
+    "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean": true,
+    "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorBasic.lean": true,
+    "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorWindow.lean": true,
+    "lean/general/produced_posterior_kinetic_payment/ProducedHarmonic.lean": true,
+    "lean/general/marginal_overlap_convergence/LogPath.lean": true,
+    "lean/general/dynamics/Dynamics.lean": true,
+    "lean/general/projective_reduction/ProjectiveReduction.lean": true,
+    "lean/general/no_period_two/NoPeriodTwo.lean": true,
+    "lean/general/no_period_three/NoPeriodThree.lean": true,
+    "lean/general/multiplicative_cycle_constraints/MultiplicativeCycle.lean": true,
+    "lean/general/output_log_convexity/OutputLogConvexity.lean": true,
+    "lean/general/transposition_four_cycle_exclusion/OutputLogEquality.lean": true,
+    "lean/general/auxiliary_log_drift/AuxiliaryLogGain.lean": true,
+    "lean/general/produced_posterior_kinetic_payment/ProducedKineticEntropy.lean": true,
+    "lean/general/produced_posterior_kinetic_payment/ProducedHistoryPayment.lean": true,
+    "lean/general/auxiliary_log_drift/OriginalAuxiliaryGain.lean": true,
+    "lean/general/produced_posterior_kinetic_payment/ProducedOriginalPayment.lean": true,
+    "lean/general/marginal_overlap_convergence/Oscillation.lean": true,
+    "lean/general/produced_posterior_kinetic_payment/ProducedKineticBounds.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceParameters.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceCentered.lean": true,
+    "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean": true,
+    "lean/2xn/conditional_kappa_sign/GramMoments.lean": true,
+    "lean/2xn/global_arc_reflection/ArcModel.lean": true,
+    "lean/2xn/global_arc_reflection/ArcCovarianceTools.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceCovariance.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TracePotential.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceCovariancePerturbation.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceGraph.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceTruncation.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceSupportVariance.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceCurvature.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceHessianNorm.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceCovarianceOperator.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceSoftmax.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceProjectiveMap.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceEntropyFloor.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceAbsorber.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceOffAlgebra.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TracePhysicalPrior.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceGamma.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceHistory.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceFiniteKinematics.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceSoftmaxTaylor.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceInverseStorage.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceSmoothBounds.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceActualEnergy.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceRowRatios.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceFlow.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceForcePotential.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceDetection.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceFiniteEntry.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceTerminal.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceStationaryUnique.lean": true,
+    "lean/2xn/balanced_logit_force_energy/CompactDescent.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceCompactTwoStep.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceTerminalConvergence.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceHistoryConvergence.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceOriginalConvergence.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceOriginalGamma.lean": true,
+    "code/3x3/diagonal_trace_convergence/check_lean.sh": true,
+    "code/general/lean/check.sh": true,
+    "proofs/3x3/diagonal_trace_convergence/PROOF.md": true,
+    "proofs/3x3/diagonal_trace_convergence/FORMAL_ROUTE.md": true,
+    "proofs/3x3/diagonal_trace_convergence/FLOW_ORDER_FORMAL_ROUTE.md": true,
+    "proofs/3x3/diagonal_trace_convergence/FORCE_POTENTIAL_IMPLEMENTATION_ROUTE.md": true
+  },
+  "source_hash_checks": {
+    "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean": true,
+    "lean/general/dynamics/Cycle.lean": true,
+    "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean": true,
+    "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorBasic.lean": true,
+    "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorWindow.lean": true,
+    "lean/general/produced_posterior_kinetic_payment/ProducedHarmonic.lean": true,
+    "lean/general/marginal_overlap_convergence/LogPath.lean": true,
+    "lean/general/dynamics/Dynamics.lean": true,
+    "lean/general/projective_reduction/ProjectiveReduction.lean": true,
+    "lean/general/no_period_two/NoPeriodTwo.lean": true,
+    "lean/general/no_period_three/NoPeriodThree.lean": true,
+    "lean/general/multiplicative_cycle_constraints/MultiplicativeCycle.lean": true,
+    "lean/general/output_log_convexity/OutputLogConvexity.lean": true,
+    "lean/general/transposition_four_cycle_exclusion/OutputLogEquality.lean": true,
+    "lean/general/auxiliary_log_drift/AuxiliaryLogGain.lean": true,
+    "lean/general/produced_posterior_kinetic_payment/ProducedKineticEntropy.lean": true,
+    "lean/general/produced_posterior_kinetic_payment/ProducedHistoryPayment.lean": true,
+    "lean/general/auxiliary_log_drift/OriginalAuxiliaryGain.lean": true,
+    "lean/general/produced_posterior_kinetic_payment/ProducedOriginalPayment.lean": true,
+    "lean/general/marginal_overlap_convergence/Oscillation.lean": true,
+    "lean/general/produced_posterior_kinetic_payment/ProducedKineticBounds.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceParameters.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceCentered.lean": true,
+    "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean": true,
+    "lean/2xn/conditional_kappa_sign/GramMoments.lean": true,
+    "lean/2xn/global_arc_reflection/ArcModel.lean": true,
+    "lean/2xn/global_arc_reflection/ArcCovarianceTools.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceCovariance.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TracePotential.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceCovariancePerturbation.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceGraph.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceTruncation.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceSupportVariance.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceCurvature.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceHessianNorm.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceCovarianceOperator.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceSoftmax.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceProjectiveMap.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceEntropyFloor.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceAbsorber.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceOffAlgebra.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TracePhysicalPrior.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceGamma.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceHistory.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceFiniteKinematics.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceSoftmaxTaylor.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceInverseStorage.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceSmoothBounds.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceActualEnergy.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceRowRatios.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceFlow.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceForcePotential.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceDetection.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceFiniteEntry.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceTerminal.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceStationaryUnique.lean": true,
+    "lean/2xn/balanced_logit_force_energy/CompactDescent.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceCompactTwoStep.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceTerminalConvergence.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceHistoryConvergence.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceOriginalConvergence.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceOriginalGamma.lean": true,
+    "code/3x3/diagonal_trace_convergence/check_lean.sh": true,
+    "code/general/lean/check.sh": true,
+    "proofs/3x3/diagonal_trace_convergence/PROOF.md": true,
+    "proofs/3x3/diagonal_trace_convergence/FORMAL_ROUTE.md": true,
+    "proofs/3x3/diagonal_trace_convergence/FLOW_ORDER_FORMAL_ROUTE.md": true,
+    "proofs/3x3/diagonal_trace_convergence/FORCE_POTENTIAL_IMPLEMENTATION_ROUTE.md": true
+  },
+  "copied_hash_checks": {
+    "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean": true,
+    "lean/general/dynamics/Cycle.lean": true,
+    "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean": true,
+    "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorBasic.lean": true,
+    "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorWindow.lean": true,
+    "lean/general/produced_posterior_kinetic_payment/ProducedHarmonic.lean": true,
+    "lean/general/marginal_overlap_convergence/LogPath.lean": true,
+    "lean/general/dynamics/Dynamics.lean": true,
+    "lean/general/projective_reduction/ProjectiveReduction.lean": true,
+    "lean/general/no_period_two/NoPeriodTwo.lean": true,
+    "lean/general/no_period_three/NoPeriodThree.lean": true,
+    "lean/general/multiplicative_cycle_constraints/MultiplicativeCycle.lean": true,
+    "lean/general/output_log_convexity/OutputLogConvexity.lean": true,
+    "lean/general/transposition_four_cycle_exclusion/OutputLogEquality.lean": true,
+    "lean/general/auxiliary_log_drift/AuxiliaryLogGain.lean": true,
+    "lean/general/produced_posterior_kinetic_payment/ProducedKineticEntropy.lean": true,
+    "lean/general/produced_posterior_kinetic_payment/ProducedHistoryPayment.lean": true,
+    "lean/general/auxiliary_log_drift/OriginalAuxiliaryGain.lean": true,
+    "lean/general/produced_posterior_kinetic_payment/ProducedOriginalPayment.lean": true,
+    "lean/general/marginal_overlap_convergence/Oscillation.lean": true,
+    "lean/general/produced_posterior_kinetic_payment/ProducedKineticBounds.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceParameters.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceCentered.lean": true,
+    "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean": true,
+    "lean/2xn/conditional_kappa_sign/GramMoments.lean": true,
+    "lean/2xn/global_arc_reflection/ArcModel.lean": true,
+    "lean/2xn/global_arc_reflection/ArcCovarianceTools.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceCovariance.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TracePotential.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceCovariancePerturbation.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceGraph.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceTruncation.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceSupportVariance.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceCurvature.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceHessianNorm.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceCovarianceOperator.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceSoftmax.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceProjectiveMap.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceEntropyFloor.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceAbsorber.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceOffAlgebra.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TracePhysicalPrior.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceGamma.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceHistory.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceFiniteKinematics.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceSoftmaxTaylor.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceInverseStorage.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceSmoothBounds.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceActualEnergy.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceRowRatios.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceFlow.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceForcePotential.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceDetection.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceFiniteEntry.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceTerminal.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceStationaryUnique.lean": true,
+    "lean/2xn/balanced_logit_force_energy/CompactDescent.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceCompactTwoStep.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceTerminalConvergence.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceHistoryConvergence.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceOriginalConvergence.lean": true,
+    "lean/3x3/diagonal_trace_convergence/TraceOriginalGamma.lean": true,
+    "code/3x3/diagonal_trace_convergence/check_lean.sh": true,
+    "code/general/lean/check.sh": true,
+    "proofs/3x3/diagonal_trace_convergence/PROOF.md": true,
+    "proofs/3x3/diagonal_trace_convergence/FORMAL_ROUTE.md": true,
+    "proofs/3x3/diagonal_trace_convergence/FLOW_ORDER_FORMAL_ROUTE.md": true,
+    "proofs/3x3/diagonal_trace_convergence/FORCE_POTENTIAL_IMPLEMENTATION_ROUTE.md": true
+  },
+  "manifest_hash_checks": {
+    "main": true,
+    "copy": true
+  },
+  "ordered_modules": [
+    "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean",
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorBasic.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorWindow.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedHarmonic.lean",
+    "lean/general/marginal_overlap_convergence/LogPath.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean",
+    "lean/general/no_period_two/NoPeriodTwo.lean",
+    "lean/general/no_period_three/NoPeriodThree.lean",
+    "lean/general/multiplicative_cycle_constraints/MultiplicativeCycle.lean",
+    "lean/general/output_log_convexity/OutputLogConvexity.lean",
+    "lean/general/transposition_four_cycle_exclusion/OutputLogEquality.lean",
+    "lean/general/auxiliary_log_drift/AuxiliaryLogGain.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedKineticEntropy.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedHistoryPayment.lean",
+    "lean/general/auxiliary_log_drift/OriginalAuxiliaryGain.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedOriginalPayment.lean",
+    "lean/general/marginal_overlap_convergence/Oscillation.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedKineticBounds.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceParameters.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceCentered.lean",
+    "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean",
+    "lean/2xn/conditional_kappa_sign/GramMoments.lean",
+    "lean/2xn/global_arc_reflection/ArcModel.lean",
+    "lean/2xn/global_arc_reflection/ArcCovarianceTools.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceCovariance.lean",
+    "lean/3x3/diagonal_trace_convergence/TracePotential.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceCovariancePerturbation.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceGraph.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceTruncation.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceSupportVariance.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceCurvature.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceHessianNorm.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceCovarianceOperator.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceSoftmax.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceProjectiveMap.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceEntropyFloor.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceAbsorber.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceOffAlgebra.lean",
+    "lean/3x3/diagonal_trace_convergence/TracePhysicalPrior.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceGamma.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceHistory.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceFiniteKinematics.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceSoftmaxTaylor.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceInverseStorage.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceSmoothBounds.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceActualEnergy.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceRowRatios.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceFlow.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceForcePotential.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceDetection.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceFiniteEntry.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceTerminal.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceStationaryUnique.lean",
+    "lean/2xn/balanced_logit_force_energy/CompactDescent.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceCompactTwoStep.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceTerminalConvergence.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceHistoryConvergence.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceOriginalConvergence.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceOriginalGamma.lean"
+  ],
+  "ordered_compiler_exits": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "objects": [
+    {
+      "source": "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/OverlapPrimitives.olean",
+      "bytes": 398328,
+      "sha256": "43f3013ab86c5eb10986ca837f3d936dd94db5ea8ba258b6b83aac77fde4f060"
+    },
+    {
+      "source": "lean/general/dynamics/Cycle.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/Cycle.olean",
+      "bytes": 257632,
+      "sha256": "61d873b90cbbec8d3e206db89355d2b291ad1bfb5651e662802c7eb227faef1a"
+    },
+    {
+      "source": "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/PosteriorOverlap.olean",
+      "bytes": 272936,
+      "sha256": "fce96f82591b9c5058e2d54d0564768256e05cb5d7054d1cf927741fd374c59d"
+    },
+    {
+      "source": "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorBasic.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/ProducedPosteriorBasic.olean",
+      "bytes": 210432,
+      "sha256": "040fbc95485e1d59beaadba1c5ada89546b38b840bb8adbf01644a3596408c11"
+    },
+    {
+      "source": "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorWindow.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/ProducedPosteriorWindow.olean",
+      "bytes": 401464,
+      "sha256": "a6c3a4da5f496fe0627ef737056bf8e57a2a6e53169e94655d0e680fb653d82b"
+    },
+    {
+      "source": "lean/general/produced_posterior_kinetic_payment/ProducedHarmonic.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/ProducedHarmonic.olean",
+      "bytes": 296792,
+      "sha256": "3e325607ef32f818e1ed754986872141ae596ba450130245e7e722aaa723cd35"
+    },
+    {
+      "source": "lean/general/marginal_overlap_convergence/LogPath.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/LogPath.olean",
+      "bytes": 493176,
+      "sha256": "66ac2a99415214890d3aed5f85d1c8be07c8369146a1fb98a0e9bf5739798e2c"
+    },
+    {
+      "source": "lean/general/dynamics/Dynamics.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/Dynamics.olean",
+      "bytes": 249920,
+      "sha256": "dab06c5e1f452590b3d5ae900276239e5ede618c8e587c6d78b9baf9e732f0a9"
+    },
+    {
+      "source": "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/ProjectiveReduction.olean",
+      "bytes": 859224,
+      "sha256": "cecaa73ee626b1f59674e46e74f443b621b86b86a54766d58badc2ed0b872b15"
+    },
+    {
+      "source": "lean/general/no_period_two/NoPeriodTwo.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/NoPeriodTwo.olean",
+      "bytes": 559024,
+      "sha256": "e899f5defd9b4841f583a9f74a2e9557326d8ac6e827026358820f1e75642a5d"
+    },
+    {
+      "source": "lean/general/no_period_three/NoPeriodThree.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/NoPeriodThree.olean",
+      "bytes": 1080024,
+      "sha256": "56618a8e4bc95c5c8ae303c5833fb0b0248af94af0bc5c51c2a6ef95076ea252"
+    },
+    {
+      "source": "lean/general/multiplicative_cycle_constraints/MultiplicativeCycle.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/MultiplicativeCycle.olean",
+      "bytes": 379200,
+      "sha256": "d09751299c158d07d92f7da693ea69c5c03f4425f7cc1b9d716440f138b70015"
+    },
+    {
+      "source": "lean/general/output_log_convexity/OutputLogConvexity.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/OutputLogConvexity.olean",
+      "bytes": 572152,
+      "sha256": "af1fa6f0a65e87475ee4ec68be34f05b35dba7ce17d598b3f998c6a30cc31ce9"
+    },
+    {
+      "source": "lean/general/transposition_four_cycle_exclusion/OutputLogEquality.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/OutputLogEquality.olean",
+      "bytes": 401800,
+      "sha256": "ecfd0fcb5ec4683b0825e5b70cd61b8583e141d1c06a356c8cb6d0d2c49e3024"
+    },
+    {
+      "source": "lean/general/auxiliary_log_drift/AuxiliaryLogGain.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/AuxiliaryLogGain.olean",
+      "bytes": 287952,
+      "sha256": "bf3dcb06a2a6d94f61a62c78a802156fae84b1bb534efff710bc3a7fdc85c083"
+    },
+    {
+      "source": "lean/general/produced_posterior_kinetic_payment/ProducedKineticEntropy.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/ProducedKineticEntropy.olean",
+      "bytes": 462840,
+      "sha256": "c67ec7695eacb18a0f19d27648f7f2d8db69e806bdd0de514d9dcc6650ad08c3"
+    },
+    {
+      "source": "lean/general/produced_posterior_kinetic_payment/ProducedHistoryPayment.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/ProducedHistoryPayment.olean",
+      "bytes": 43336,
+      "sha256": "0d993b70fdca209584e7d49bb2ad23d680d4d78d4a1ee5292349986117c877d6"
+    },
+    {
+      "source": "lean/general/auxiliary_log_drift/OriginalAuxiliaryGain.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/OriginalAuxiliaryGain.olean",
+      "bytes": 60024,
+      "sha256": "8354a01a67b5668392b7b5a8fb75b718ac8735d8939cd2ab776312dfe04b8809"
+    },
+    {
+      "source": "lean/general/produced_posterior_kinetic_payment/ProducedOriginalPayment.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/ProducedOriginalPayment.olean",
+      "bytes": 301584,
+      "sha256": "fd3232d834dbb8ebb38a6952e37ce7b7fea0dc4616e704e7c048ccca3681b7f3"
+    },
+    {
+      "source": "lean/general/marginal_overlap_convergence/Oscillation.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/Oscillation.olean",
+      "bytes": 264680,
+      "sha256": "fddbed53ad4b184528dbfacc986d52a47706af93fe98b9e2460a2c6b17b8c1d7"
+    },
+    {
+      "source": "lean/general/produced_posterior_kinetic_payment/ProducedKineticBounds.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/ProducedKineticBounds.olean",
+      "bytes": 503040,
+      "sha256": "c317bd9d5b2581ee843bb667f0f471cd3e0533f8f9cdb3ea35d369145e7f67f4"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceParameters.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TraceParameters.olean",
+      "bytes": 306992,
+      "sha256": "e24ba297afd68b83a9d5a5d8b8f2d5c6d5966a799aebd1ebca380175b73478e7"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceCentered.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TraceCentered.olean",
+      "bytes": 600048,
+      "sha256": "0af4464669c7920a0c9a418d298f260d531794fb8e446d5278f529861d8f3c41"
+    },
+    {
+      "source": "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/HankelAlgebra.olean",
+      "bytes": 799328,
+      "sha256": "847c7485bfa239dd8e044d982e1f2991c42d7971ff94886e747e2767f543b334"
+    },
+    {
+      "source": "lean/2xn/conditional_kappa_sign/GramMoments.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/GramMoments.olean",
+      "bytes": 619672,
+      "sha256": "1b3dfd100a17949c7d44c3488e8aad43ff40acca843688341c17d4cee9210b73"
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ArcModel.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/ArcModel.olean",
+      "bytes": 802512,
+      "sha256": "b1058e5e383616bcbf237692894b036a6c2d62d65cb8cf274e720aa0470091dd"
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ArcCovarianceTools.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/ArcCovarianceTools.olean",
+      "bytes": 339984,
+      "sha256": "8b9b204cfbfbb0cbb82b5e528713fa48dfcf1ba5e793da05c7aebd9bfdb34d40"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceCovariance.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TraceCovariance.olean",
+      "bytes": 791456,
+      "sha256": "056de245150cdbee7d908db3d28fbeb5babd90b6202d04961197bd32e44b5cbd"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TracePotential.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TracePotential.olean",
+      "bytes": 604016,
+      "sha256": "f99ba1bbca850e094cb354ea925232c1752d966e10b99633f3347a5faf158e7d"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceCovariancePerturbation.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TraceCovariancePerturbation.olean",
+      "bytes": 276640,
+      "sha256": "935ac126b6594f91d1e3b295a7cbb6c5f3a8722e884e4fb8b684a27aa77cb8c9"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceGraph.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TraceGraph.olean",
+      "bytes": 717352,
+      "sha256": "d55283dd274c1a8fe3e83bdec265eae025f8db75634c9fdc5359a271c9b37fbf"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceTruncation.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TraceTruncation.olean",
+      "bytes": 293208,
+      "sha256": "4594360cfa1c4f574ea407cf10fda498f3ca3fc40abde0769175d9333611f9c2"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceSupportVariance.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TraceSupportVariance.olean",
+      "bytes": 1202520,
+      "sha256": "883b094ed176d561b4aec712848689e3c4f2ca2b85f2411867074ab95230e668"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceCurvature.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TraceCurvature.olean",
+      "bytes": 228376,
+      "sha256": "62a4dc0ad4715a8b0759d51a62ca06a03f0daa3b363c460d457e3824ead7abcd"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceHessianNorm.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TraceHessianNorm.olean",
+      "bytes": 216448,
+      "sha256": "6809b3d5619daa40d0ebb48aa8b5c58fd75daadad3dbd428cfaa713e1874b1ed"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceCovarianceOperator.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TraceCovarianceOperator.olean",
+      "bytes": 331800,
+      "sha256": "e49d5e1152fd4e969ade950d456a46e45ecfc7775ebe4e1ee79847287ae86ecf"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceSoftmax.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TraceSoftmax.olean",
+      "bytes": 410096,
+      "sha256": "c315a43612843ed23d2ff39bdd41e05af8fc64d70dd86dcfd803edfe0ba5dd07"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceProjectiveMap.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TraceProjectiveMap.olean",
+      "bytes": 184160,
+      "sha256": "b1a4658d069f886f2efc3da046ef6577769b62f07ded33c24a4b238a1644bbfb"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceEntropyFloor.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TraceEntropyFloor.olean",
+      "bytes": 1130088,
+      "sha256": "2a2f4f6714c09be520057c8bbc700f3e559fb46965e53cb52e59f141944035d6"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceAbsorber.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TraceAbsorber.olean",
+      "bytes": 194752,
+      "sha256": "06a7abd513458177c8b645b97132b236dd295d8a67ca898afdceee13f9fb2273"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceOffAlgebra.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TraceOffAlgebra.olean",
+      "bytes": 457520,
+      "sha256": "637817d3dcd9c3152262141eee6fa30a4accfcd92b285a3719fd459df488359e"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TracePhysicalPrior.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TracePhysicalPrior.olean",
+      "bytes": 257544,
+      "sha256": "27d3b38b8ce0f10adde8ff15697534c46ef35404ff92ec5af1981d80fbecf0a7"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceGamma.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TraceGamma.olean",
+      "bytes": 232032,
+      "sha256": "5d083398d348f4664cd5d93f340ada6a9288efbd39893ac2e4e5f98a8ca94594"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceHistory.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TraceHistory.olean",
+      "bytes": 81232,
+      "sha256": "b88dc75778fc71bcc81bfea53110b7ccd64062067a7f390554c938c77e2c63a7"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceFiniteKinematics.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TraceFiniteKinematics.olean",
+      "bytes": 356520,
+      "sha256": "ad333c984d8b53af0962a51f3b5e7d20af7ca1f8290d534673d93aa8b722ff69"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceSoftmaxTaylor.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TraceSoftmaxTaylor.olean",
+      "bytes": 205088,
+      "sha256": "cf186c17ff368cf2831ff965dad8db5265ca7a70f7dfa38e929138d09aaee970"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceInverseStorage.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TraceInverseStorage.olean",
+      "bytes": 657920,
+      "sha256": "f3a338184e0c0618d3fa7900fc542b3c245fcb20d03a499d737b4f270d27d635"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceSmoothBounds.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TraceSmoothBounds.olean",
+      "bytes": 341408,
+      "sha256": "4cbcebba8e3f1dc81e3a873246e305305dc581addb05069a4e144b152a83ba8a"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceActualEnergy.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TraceActualEnergy.olean",
+      "bytes": 454616,
+      "sha256": "bc96b65f2d5d05f499c58a727d43ceb7cd6005d4cf8973a39cd9a63d972623ea"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceRowRatios.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TraceRowRatios.olean",
+      "bytes": 510832,
+      "sha256": "09f0ffc12f5a917c0a11ac9a34a7cff2a08e6d4408056d0df8587cece4868b42"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceFlow.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TraceFlow.olean",
+      "bytes": 1179656,
+      "sha256": "da57b02c061c35933fd95517b0310c0e2b31bff724bd7c9adcb222c2f947e581"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceForcePotential.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TraceForcePotential.olean",
+      "bytes": 570368,
+      "sha256": "a0579270b54321d14692511624bc6dacb0a5878d81dd7b1a8a0357bb54f0fb0d"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceDetection.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TraceDetection.olean",
+      "bytes": 285776,
+      "sha256": "5c058bdce00cbeaec2e6d5ed2cb82871865dfc1ce1765578e1ee0488311fb1fc"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceFiniteEntry.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TraceFiniteEntry.olean",
+      "bytes": 358400,
+      "sha256": "74aa3be6525fb750cbf430efb6274fc61b5b5470542571055fc453a1f88c9593"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceTerminal.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TraceTerminal.olean",
+      "bytes": 575928,
+      "sha256": "ca74a17b1c4ed99298c1e3cfc279007fb9e0359bf4f4cc006615bd376cbcee82"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceStationaryUnique.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TraceStationaryUnique.olean",
+      "bytes": 77952,
+      "sha256": "5e68f61ac9aa2fb5efd2f12713a3eb93eb5c1efaeb5d4bdb41f08a82fe550122"
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/CompactDescent.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/CompactDescent.olean",
+      "bytes": 81200,
+      "sha256": "28c31d4a4dec189b76c68ef76238eba170c52eaa74faa21a1c7cdd74d49b905b"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceCompactTwoStep.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TraceCompactTwoStep.olean",
+      "bytes": 116536,
+      "sha256": "ac0b2039b0c48aae57ef7ef09a0c12959b2a5a5a33a54013e43d3253547055e0"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceTerminalConvergence.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TraceTerminalConvergence.olean",
+      "bytes": 332968,
+      "sha256": "e9d7ab76285555b13482b799ca83b884157331afcc2e50d3cee2b0b50bac47bb"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceHistoryConvergence.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TraceHistoryConvergence.olean",
+      "bytes": 42056,
+      "sha256": "fcb213d91d8024bd8ff5d6bdbde0a90109c9002157f2e494c505d3db64ea7326"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceOriginalConvergence.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TraceOriginalConvergence.olean",
+      "bytes": 144336,
+      "sha256": "93a07295236ece5c89a4228f022620aadfb27051ca043027be9a8728c4fb21ac"
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceOriginalGamma.lean",
+      "object": ".work/agent3-diagonal-trace-cold-isolated/.work/lean/TraceOriginalGamma.olean",
+      "bytes": 169528,
+      "sha256": "fe3c1828000dcfc93027e9e1f73739211758a37b672c11173ad27552b8a27758"
+    }
+  ],
+  "axioms": {
+    "BDRS.OverlapPrimitives.common_row_difference_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.OverlapPrimitives.inertial_error_tendsto_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.OverlapPrimitives.inertial_error_geometric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.PosteriorOverlap.posterior_jacobian_difference_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.actual_next_posterior": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.actual_output_mass_window": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.actual_output_mass_ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.actual_harmonic_velocity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.actual_produced_trace_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.PosteriorOverlap.logMap_difference_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveReduction.R1_original": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveReduction.R2_original": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveReduction.R3_orbit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveReduction.R3_start": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProjectiveReduction.original_has_recurrence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.NoPeriodTwo.no_projective_two_cycle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.NoPeriodThree.no_projective_three_cycle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.MultiplicativeCycle.orbit_data_permutation_constraint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.MultiplicativeCycle.multiplicative_permutation_constraint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.MultiplicativeCycle.orbit_data_ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.OutputLogConvexity.output_log_data_support": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.OutputLogConvexity.output_log_orbit_support": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.OutputLogConvexity.output_support_dominates_input": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.OutputLogConvexity.output_log_support": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.OutputLogEquality.output_log_equality_ratios": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.OutputLogEquality.equal_potential_equality_outputs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.AuxiliaryLogDrift.original_step_log_gain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.AuxiliaryLogDrift.original_step_log_mean_nondec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.AuxiliaryLogDrift.original_step_log_mean_eq_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.kineticLog_eq_logJ0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.kineticLog_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.actual_product_KL_gain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.actual_produced_kinetic_payment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.actual_constructed_history_window": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.actual_constructed_history_payment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.AuxiliaryLogDrift.original_orbit_log_gain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.AuxiliaryLogDrift.original_orbit_log_mean_monotone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.AuxiliaryLogDrift.original_orbit_log_mean_eq_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.original_mass_from_history": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.originalKL_from_history": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.actual_original_has_produced_history": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.actual_original_uniform_kinetic_payment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.actual_original_fast_loss": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.Oscillation.normalized_inertial_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.actual_original_KL_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.actual_output_mass_log_osc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.harmonic_velocity_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.actual_produced_force_payment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.actual_produced_rare_column_payment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.actual_original_finite_ledger": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.criterion_entry_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.ordinary_rowNormalized": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.centered_norm_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.centeredLog_bare": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.centeredLog_ordinary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ConditionalMoments.three_minor_identities": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ConditionalMoments.quotient_numerator_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ConditionalMoments.quadratic_product_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ConditionalMoments.gram_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ConditionalMoments.minor_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ConditionalMoments.hankel_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ConditionalMoments.hankel_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.GlobalArc.Model.L_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.GlobalArc.Model.G_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.GlobalArc.Model.M_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.GlobalArc.Model.endpoint_variance_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.GlobalArc.Model.endpoint_variance_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.GlobalArc.covariance_centered": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.GlobalArc.weighted_cauchy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.GlobalArc.covariance_cauchy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.covariance_inner": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.variance_pos_mean_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.variance_le_half": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_potential_hasGradientAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_gradient_hasFDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.potential_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.variance_perturbation_abs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.three_label_star": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_active_star": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.criterion_active_star": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_retained_row_l1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.criterion_retained_support": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.star_support_variance_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_probability_curvature": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_probability_curvature_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_hessian_norm_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_gradient_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.covariance_difference_operator_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.covariance_operator_norm_half": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.softmax_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.softmaxDerivative_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.centeredSoftmax_centeredLog": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actualOutput_centeredLog": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actualForce_gradient_relation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_centered_history": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.entropy_of_loggap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.exists_loggap_of_force": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.entropy_floor_of_force": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_output_centered_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_history_in_positions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.exact_signed_trace_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.offSquared_coarse_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_prior_ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_trace_growth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_gamma_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_gamma_work": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_gamma_payment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_history_gamma_payment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.tailPair_recurrence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.tailGamma_payment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.tail_force_entropy_floor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.finite_small_force_velocity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.detection_velocity_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.centeredSoftmax_remainder": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.inversePoint_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.inverseStorage_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.inverseStorage_support": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.inverseStorage_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_potential_support": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_potential_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_inverse_storage_data": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_inverse_force_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_energy_step_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_slow_step_payment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.rowOffRatio_le_exp_potential": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.rowOffRatio_add_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_column_window_of_row_ratios": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.three_flow_mass_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_off_flow_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.small_force_mass_l1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.row_ratio_total_le_twice_off": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_small_force_storage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_small_block_entry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_avoiding_block_entropy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.finite_payment_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_finite_terminal_entry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_terminal_outgoing_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_terminal_step_payment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_terminal_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_gradient_zero_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.BalancedForce.compact_descent_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.compact_two_step_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_terminal_strict_two_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_terminal_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_history_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.normalize_eq_exp_centeredLog": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_uniform_original_converges_of_entry_criterion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.original_trace_from_history": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.original_gamma_from_history": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_original_delayed_trace_payment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "axiom_subset_checks": {
+    "BDRS.OverlapPrimitives.common_row_difference_bound": true,
+    "BDRS.OverlapPrimitives.inertial_error_tendsto_zero": true,
+    "BDRS.OverlapPrimitives.inertial_error_geometric": true,
+    "BDRS.PosteriorOverlap.posterior_jacobian_difference_bound": true,
+    "BDRS.ProducedPosterior.actual_next_posterior": true,
+    "BDRS.ProducedPosterior.actual_output_mass_window": true,
+    "BDRS.ProducedPosterior.actual_output_mass_ratio": true,
+    "BDRS.ProducedPosterior.actual_harmonic_velocity": true,
+    "BDRS.ProducedPosterior.actual_produced_trace_bound": true,
+    "BDRS.PosteriorOverlap.logMap_difference_bound": true,
+    "BDRS.ProjectiveReduction.R1_original": true,
+    "BDRS.ProjectiveReduction.R2_original": true,
+    "BDRS.ProjectiveReduction.R3_orbit": true,
+    "BDRS.ProjectiveReduction.R3_start": true,
+    "BDRS.ProjectiveReduction.original_has_recurrence": true,
+    "BDRS.NoPeriodTwo.no_projective_two_cycle": true,
+    "BDRS.NoPeriodThree.no_projective_three_cycle": true,
+    "BDRS.MultiplicativeCycle.orbit_data_permutation_constraint": true,
+    "BDRS.MultiplicativeCycle.multiplicative_permutation_constraint": true,
+    "BDRS.MultiplicativeCycle.orbit_data_ratio": true,
+    "BDRS.OutputLogConvexity.output_log_data_support": true,
+    "BDRS.OutputLogConvexity.output_log_orbit_support": true,
+    "BDRS.OutputLogConvexity.output_support_dominates_input": true,
+    "BDRS.OutputLogConvexity.output_log_support": true,
+    "BDRS.OutputLogEquality.output_log_equality_ratios": true,
+    "BDRS.OutputLogEquality.equal_potential_equality_outputs": true,
+    "BDRS.AuxiliaryLogDrift.original_step_log_gain": true,
+    "BDRS.AuxiliaryLogDrift.original_step_log_mean_nondec": true,
+    "BDRS.AuxiliaryLogDrift.original_step_log_mean_eq_iff": true,
+    "BDRS.ProducedPosterior.kineticLog_eq_logJ0": true,
+    "BDRS.ProducedPosterior.kineticLog_lower": true,
+    "BDRS.ProducedPosterior.actual_product_KL_gain": true,
+    "BDRS.ProducedPosterior.actual_produced_kinetic_payment": true,
+    "BDRS.ProducedPosterior.actual_constructed_history_window": true,
+    "BDRS.ProducedPosterior.actual_constructed_history_payment": true,
+    "BDRS.AuxiliaryLogDrift.original_orbit_log_gain": true,
+    "BDRS.AuxiliaryLogDrift.original_orbit_log_mean_monotone": true,
+    "BDRS.AuxiliaryLogDrift.original_orbit_log_mean_eq_iff": true,
+    "BDRS.ProducedPosterior.original_mass_from_history": true,
+    "BDRS.ProducedPosterior.originalKL_from_history": true,
+    "BDRS.ProducedPosterior.actual_original_has_produced_history": true,
+    "BDRS.ProducedPosterior.actual_original_uniform_kinetic_payment": true,
+    "BDRS.ProducedPosterior.actual_original_fast_loss": true,
+    "BDRS.Oscillation.normalized_inertial_converges": true,
+    "BDRS.ProducedPosterior.actual_original_KL_nonneg": true,
+    "BDRS.ProducedPosterior.actual_output_mass_log_osc": true,
+    "BDRS.ProducedPosterior.harmonic_velocity_lower": true,
+    "BDRS.ProducedPosterior.actual_produced_force_payment": true,
+    "BDRS.ProducedPosterior.actual_produced_rare_column_payment": true,
+    "BDRS.ProducedPosterior.actual_original_finite_ledger": true,
+    "BDRS.DiagonalTrace.criterion_entry_bounds": true,
+    "BDRS.DiagonalTrace.ordinary_rowNormalized": true,
+    "BDRS.DiagonalTrace.centered_norm_le": true,
+    "BDRS.DiagonalTrace.centeredLog_bare": true,
+    "BDRS.DiagonalTrace.centeredLog_ordinary": true,
+    "BDRS.ConditionalMoments.three_minor_identities": true,
+    "BDRS.ConditionalMoments.quotient_numerator_identity": true,
+    "BDRS.ConditionalMoments.quadratic_product_identity": true,
+    "BDRS.ConditionalMoments.gram_posSemidef": true,
+    "BDRS.ConditionalMoments.minor_pos": true,
+    "BDRS.ConditionalMoments.hankel_nonneg": true,
+    "BDRS.ConditionalMoments.hankel_pos": true,
+    "BDRS.GlobalArc.Model.L_pos": true,
+    "BDRS.GlobalArc.Model.G_pos": true,
+    "BDRS.GlobalArc.Model.M_bounds": true,
+    "BDRS.GlobalArc.Model.endpoint_variance_bound": true,
+    "BDRS.GlobalArc.Model.endpoint_variance_lower": true,
+    "BDRS.GlobalArc.covariance_centered": true,
+    "BDRS.GlobalArc.weighted_cauchy": true,
+    "BDRS.GlobalArc.covariance_cauchy": true,
+    "BDRS.DiagonalTrace.covariance_inner": true,
+    "BDRS.DiagonalTrace.variance_pos_mean_zero": true,
+    "BDRS.DiagonalTrace.variance_le_half": true,
+    "BDRS.DiagonalTrace.actual_potential_hasGradientAt": true,
+    "BDRS.DiagonalTrace.actual_gradient_hasFDerivAt": true,
+    "BDRS.DiagonalTrace.potential_nonneg": true,
+    "BDRS.DiagonalTrace.variance_perturbation_abs": true,
+    "BDRS.DiagonalTrace.three_label_star": true,
+    "BDRS.DiagonalTrace.actual_active_star": true,
+    "BDRS.DiagonalTrace.criterion_active_star": true,
+    "BDRS.DiagonalTrace.actual_retained_row_l1": true,
+    "BDRS.DiagonalTrace.criterion_retained_support": true,
+    "BDRS.DiagonalTrace.star_support_variance_bound": true,
+    "BDRS.DiagonalTrace.actual_probability_curvature": true,
+    "BDRS.DiagonalTrace.actual_probability_curvature_pos": true,
+    "BDRS.DiagonalTrace.actual_hessian_norm_le": true,
+    "BDRS.DiagonalTrace.actual_gradient_lipschitz": true,
+    "BDRS.DiagonalTrace.covariance_difference_operator_norm": true,
+    "BDRS.DiagonalTrace.covariance_operator_norm_half": true,
+    "BDRS.DiagonalTrace.softmax_lipschitz": true,
+    "BDRS.DiagonalTrace.softmaxDerivative_lipschitz": true,
+    "BDRS.DiagonalTrace.centeredSoftmax_centeredLog": true,
+    "BDRS.DiagonalTrace.actualOutput_centeredLog": true,
+    "BDRS.DiagonalTrace.actualForce_gradient_relation": true,
+    "BDRS.DiagonalTrace.actual_centered_history": true,
+    "BDRS.DiagonalTrace.entropy_of_loggap": true,
+    "BDRS.DiagonalTrace.exists_loggap_of_force": true,
+    "BDRS.DiagonalTrace.entropy_floor_of_force": true,
+    "BDRS.DiagonalTrace.actual_output_centered_norm": true,
+    "BDRS.DiagonalTrace.actual_history_in_positions": true,
+    "BDRS.DiagonalTrace.exact_signed_trace_identity": true,
+    "BDRS.DiagonalTrace.offSquared_coarse_bound": true,
+    "BDRS.DiagonalTrace.actual_prior_ratio": true,
+    "BDRS.DiagonalTrace.actual_trace_growth": true,
+    "BDRS.DiagonalTrace.actual_gamma_lower": true,
+    "BDRS.DiagonalTrace.actual_gamma_work": true,
+    "BDRS.DiagonalTrace.actual_gamma_payment": true,
+    "BDRS.DiagonalTrace.actual_history_gamma_payment": true,
+    "BDRS.DiagonalTrace.tailPair_recurrence": true,
+    "BDRS.DiagonalTrace.tailGamma_payment": true,
+    "BDRS.DiagonalTrace.tail_force_entropy_floor": true,
+    "BDRS.DiagonalTrace.finite_small_force_velocity": true,
+    "BDRS.DiagonalTrace.detection_velocity_bound": true,
+    "BDRS.DiagonalTrace.centeredSoftmax_remainder": true,
+    "BDRS.DiagonalTrace.inversePoint_lipschitz": true,
+    "BDRS.DiagonalTrace.inverseStorage_bounds": true,
+    "BDRS.DiagonalTrace.inverseStorage_support": true,
+    "BDRS.DiagonalTrace.inverseStorage_continuous": true,
+    "BDRS.DiagonalTrace.actual_potential_support": true,
+    "BDRS.DiagonalTrace.actual_potential_upper": true,
+    "BDRS.DiagonalTrace.actual_inverse_storage_data": true,
+    "BDRS.DiagonalTrace.actual_inverse_force_error": true,
+    "BDRS.DiagonalTrace.actual_energy_step_bound": true,
+    "BDRS.DiagonalTrace.actual_slow_step_payment": true,
+    "BDRS.DiagonalTrace.rowOffRatio_le_exp_potential": true,
+    "BDRS.DiagonalTrace.rowOffRatio_add_bound": true,
+    "BDRS.DiagonalTrace.actual_column_window_of_row_ratios": true,
+    "BDRS.DiagonalTrace.three_flow_mass_bound": true,
+    "BDRS.DiagonalTrace.actual_off_flow_bound": true,
+    "BDRS.DiagonalTrace.small_force_mass_l1": true,
+    "BDRS.DiagonalTrace.row_ratio_total_le_twice_off": true,
+    "BDRS.DiagonalTrace.actual_small_force_storage": true,
+    "BDRS.DiagonalTrace.actual_small_block_entry": true,
+    "BDRS.DiagonalTrace.actual_avoiding_block_entropy": true,
+    "BDRS.DiagonalTrace.finite_payment_sum": true,
+    "BDRS.DiagonalTrace.actual_finite_terminal_entry": true,
+    "BDRS.DiagonalTrace.actual_terminal_outgoing_bound": true,
+    "BDRS.DiagonalTrace.actual_terminal_step_payment": true,
+    "BDRS.DiagonalTrace.actual_terminal_invariant": true,
+    "BDRS.DiagonalTrace.actual_gradient_zero_unique": true,
+    "BDRS.BalancedForce.compact_descent_converges": true,
+    "BDRS.DiagonalTrace.compact_two_step_converges": true,
+    "BDRS.DiagonalTrace.actual_terminal_strict_two_step": true,
+    "BDRS.DiagonalTrace.actual_terminal_converges": true,
+    "BDRS.DiagonalTrace.actual_history_converges": true,
+    "BDRS.DiagonalTrace.normalize_eq_exp_centeredLog": true,
+    "BDRS.DiagonalTrace.actual_uniform_original_converges_of_entry_criterion": true,
+    "BDRS.DiagonalTrace.original_trace_from_history": true,
+    "BDRS.DiagonalTrace.original_gamma_from_history": true,
+    "BDRS.DiagonalTrace.actual_original_delayed_trace_payment": true
+  },
+  "top_theorem_checks": {
+    "BDRS.DiagonalTrace.criterion_entry_bounds": true,
+    "BDRS.DiagonalTrace.ordinary_rowNormalized": true,
+    "BDRS.DiagonalTrace.exact_signed_trace_identity": true,
+    "BDRS.DiagonalTrace.actual_trace_growth": true,
+    "BDRS.DiagonalTrace.actual_gamma_payment": true,
+    "BDRS.DiagonalTrace.criterion_active_star": true,
+    "BDRS.DiagonalTrace.actual_off_flow_bound": true,
+    "BDRS.DiagonalTrace.actual_probability_curvature": true,
+    "BDRS.DiagonalTrace.actual_gradient_lipschitz": true,
+    "BDRS.DiagonalTrace.actual_inverse_storage_data": true,
+    "BDRS.DiagonalTrace.actual_inverse_force_error": true,
+    "BDRS.DiagonalTrace.actual_slow_step_payment": true,
+    "BDRS.DiagonalTrace.actual_terminal_invariant": true,
+    "BDRS.DiagonalTrace.actual_terminal_converges": true,
+    "BDRS.DiagonalTrace.actual_small_force_storage": true,
+    "BDRS.DiagonalTrace.actual_small_block_entry": true,
+    "BDRS.DiagonalTrace.actual_finite_terminal_entry": true,
+    "BDRS.DiagonalTrace.actual_history_converges": true,
+    "BDRS.DiagonalTrace.actual_uniform_original_converges_of_entry_criterion": true,
+    "BDRS.DiagonalTrace.actual_original_delayed_trace_payment": true
+  },
+  "error_diagnostics": [],
+  "log": ".work/agent3-diagonal-trace-cold.log",
+  "private_cache": ".work/agent3-diagonal-trace-cold-isolated",
+  "scope": "For EVERY strictly positive original 3x3 H, EVERY common original total C>0 and EVERY positive original auxiliary v, if the actual row-normalized Kij=Hij/Hii satisfies the explicit finite EntryCriterion, proves convergence of the SAME original matrix history to positive row/column factors of SAME H with BOTH original uniform C/3 margins. EntryCriterion uses actual six-off-entry alpha/beta, chi=beta^2/alpha, tau=1/65536, B=log(1/alpha), N=ceil(2048sqrt3 B)+1, d=min(1/[4096(N+1)],tau/1536,1/16); requires chi<1/82944, beta<=tau/1152, 4chi<=d^2/(288N). ALL physical curvature, inverse storage, local terminal, stationary uniqueness, finite force/entropy detection, actual signed trace law, finite terminal entry and whole-history convergence premises are DERIVED. No supplied graph, factorization, scalar history, energy/work/entry budget, velocity decay, future tail or equilibrium premise remains. Includes literal ORIGINAL delayed trace/diagonal/auxiliary identity and full entropy-minus-4chi payment after honest original time1, with detector using BOTH-produced prefix. No unrestricted positive3x3, arbitrary targets, quantitative fixed-pattern epsilon threshold, larger quadratic-circulation criterion, or external checker/Python/solver claim."
+}

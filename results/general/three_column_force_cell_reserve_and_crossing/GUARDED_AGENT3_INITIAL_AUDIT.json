@@ -1,0 +1,33 @@
+{
+  "recorded_utc": "2026-11-17T14:57:58.562961+00:00",
+  "reviewer": "Agent3",
+  "status": "PASS_FULL_FOUR_SECTION_155_LINE_MANUAL_ACTUAL_HISTORY_SIGNED_EDGE_AND_GUARD_REVIEW",
+  "source": {
+    "path": ".work/root-three-column-guarded-retained-force-cell.md",
+    "sha256": "36c1dd7d9ca50b070e4a2f3fda8589d44bc4cc01795e27dcf001379b7e0a3e9a",
+    "lines": 155
+  },
+  "dependencies": [
+    {
+      "path": "proofs/general/three_column_force_cell_work/PROOF.md",
+      "sha256": "f4198c25202dfb401cff92d3475ac8e7502b2b1e1001fcc607f0f5ae254c46d8",
+      "lines": 178
+    },
+    {
+      "path": ".work/root-three-column-third-target-force-cell-reserve.md",
+      "sha256": "07870a8c34a51dc7173069305a9d1c73d4cce13de39fd0834188a7573a21ae11",
+      "lines": 154
+    }
+  ],
+  "checks": [
+    "For both tau signs, the actual weak-flip fraction implies |f_j|/c_j<=|f_i|/(c_i+c_k)<|f_i|/c_i. Applying log(1+x) or -log(1-x) with strictly legal probability endpoints gives d_w>0; the shared opposite-sign gap d_s is positive independently.",
+    "The actual next tree has center k and shared flow |f_i|. Its valid pair-target capacity bound, multiplied by the proved force fraction, gives retained shared w_s<=1/4. The wrong retained flow is -|f_j| and w_w<=0; it is explicitly not a PSD edge or subject to the positive-edge bound.",
+    "Independently summed both retained oriented signed flows for tau=+1 and tau=-1. They give exactly the same f, f dot vplus and J, including the negative wrong-edge term. Velocity coordinate differences obey tplus=t-d because centering cancels.",
+    "The scalar kinetic expansion holds for every real w. At the shared edge the original q_w monotonicity applies because 0<w_s<=1/4. For the wrong edge w=-a and t>=d/2, recomputed both t>=d and d/2<=t<=d cases yield D_w>=d^2/32, including a=0. No false global monotonicity for negative w is used.",
+    "The old branch kinetic is exactly the original two oriented one-sided quadratics. Adding the exact signed-edge formulas cancels SAME force work and leaves -J/2-DP-D_s-D_w, so the displayed full-loss and gap-reserve estimate is valid with no switch cost on this guarded retained step.",
+    "Zero crossing force at j is allowed, but i and k remain strict and d_w remains nonzero. The velocity guard may yield damping on the zero-flow edge; no division by zero or entropy duplication is introduced.",
+    "All n>=3 actual original history and probability target bindings are preserved. The proof is only a guarded actual one-step retention criterion; it supplies no universal retention policy, automatic future guard, admissible-tree third-target reserve for the signed tree, or global bound on actual switch work."
+  ],
+  "execution": "Full manual mathematical/sign/history review and source metadata hashing only. No solver, CAS, numerical evaluation, coefficient program, mathematical execution or compiler.",
+  "errors": []
+}

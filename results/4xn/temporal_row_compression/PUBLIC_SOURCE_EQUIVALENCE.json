@@ -1,0 +1,36 @@
+{
+  "recorded_utc": "2026-11-17T16:20:15.841120+00:00",
+  "status": "PASS_EXACT_SOURCE_AUTHOR_AND_THREE_FULL_PEER_COPIES",
+  "exact_copies": [
+    {
+      "private": ".work/root-four-row-rank-three-temporal-compression.md",
+      "public": "proofs/4xn/temporal_row_compression/PROOF.md",
+      "sha256": "7e476cb57bad2eb804c0fcf4fb0fbbbde51bcb9d6165927b419201e5209a6284",
+      "byte_identical": true
+    },
+    {
+      "private": ".work/root-four-row-rank-three-temporal-compression-author-check.json",
+      "public": "results/4xn/temporal_row_compression/AUTHOR_SOURCE_RECORD.json",
+      "sha256": "6651800345093eb5b81f62f97ea5780d6ae49debcdb1a6e59545a5698b5a974a",
+      "byte_identical": true
+    },
+    {
+      "private": ".work/agent2-four-row-rank-three-temporal-compression-audit.json",
+      "public": "results/4xn/temporal_row_compression/AGENT2_ANALYTIC_AUDIT.json",
+      "sha256": "13b6589118a533d387fd5c723664f9054db8b56f5fcec6781ae81f0e8b61dad7",
+      "byte_identical": true
+    },
+    {
+      "private": ".work/agent3-four-row-rank-three-temporal-compression-audit.json",
+      "public": "results/4xn/temporal_row_compression/AGENT3_ANALYTIC_AUDIT.json",
+      "sha256": "8c1008cc5e9d5369d3341ed492e1e4419c53f5f0c9599b9f8b2a90b8b35b532c",
+      "byte_identical": true
+    },
+    {
+      "private": ".work/agent4-four-row-rank-three-temporal-compression-audit.json",
+      "public": "results/4xn/temporal_row_compression/AGENT4_ANALYTIC_AUDIT.json",
+      "sha256": "5a5152d9f36987c60d9bccb200f9d16983540caea2234e90a165b8b3ba27894d",
+      "byte_identical": true
+    }
+  ]
+}

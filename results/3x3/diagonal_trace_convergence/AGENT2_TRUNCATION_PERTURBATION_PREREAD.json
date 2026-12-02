@@ -1,0 +1,21 @@
+{
+  "recorded_utc": "2026-11-17T04:27:06.791716+00:00",
+  "agent": "agent2_analysis",
+  "status": "FULL_TWO_BODY_PRELIMINARY_SEMANTIC_PASS",
+  "sources": {
+    "lean/3x3/diagonal_trace_convergence/TraceCovariancePerturbation.lean": "5b3f8efb6866abcb2bdf3379696822d66a5e3da2b82598f80e3e97f8c5d1e0d0",
+    "lean/3x3/diagonal_trace_convergence/TraceTruncation.lean": "b7d9cb6cad5b606b0c58ee906c09e30a6848d3f0c65950d0f1a29dbde14ea15b"
+  },
+  "lines_fully_read": {
+    "lean/3x3/diagonal_trace_convergence/TraceCovariancePerturbation.lean": 97,
+    "lean/3x3/diagonal_trace_convergence/TraceTruncation.lean": 133
+  },
+  "checks": [
+    "True L2 coordinate/probability-mean bounds and exact variance difference constant3 with nonnegative normalized rows",
+    "Actual diagonals retained, positive retained mass, exact retained+dropped probability decomposition",
+    "Exact row L1 distance twice dropped mass and dimension-three dropped mass<=2eta; actual rowL1<=4eta",
+    "Retained off-support genuinely implies actual activeEdge, hence full input criterion supplies common-source/head support"
+  ],
+  "no_compiler_or_project_import_or_control_or_numerical_evaluation": true,
+  "scope": "Exact-hash preread only; final source closure/freeze and kernel compilation remain separate."
+}

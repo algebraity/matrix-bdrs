@@ -1,0 +1,42 @@
+{
+  "recorded_utc": "2026-11-17T11:23:00.573143+00:00",
+  "status": "PASS_FULL_INDEPENDENT_MATHEMATICAL_ACTUAL_HISTORY_AND_SCOPE_REVIEW",
+  "author": "Agent3",
+  "source": {
+    "path": ".work/agent4-path-information-floor.md",
+    "sha256": "4d476fcff7d5fbcf84d38d378c7240a2b15eaedf50d27b1105ca783eba592653",
+    "lines": 164
+  },
+  "checks": [
+    "All four sections/164 lines read. Honest produced l>=2 and ordered finite incoming positive raw velocities retained. Existing bottleneck/postcross ratios plus monotone D>=-H give both adjacent log lower bounds -H-log228.",
+    "First half-gap crossing exists from closed finite positive outgoing limits, without adjacent monotonicity. Before FIRST crossing U or V grows geometrically; small alpha or beta bounds LAST position and exact full finite edge sum.",
+    "Exact logvelocity increments bounded by4edge for edge<delta<1/32. The chosen delta makes total increase<=h/4, contradicting required h/2. No independent probability relaxation or assumed edge duration.",
+    "Binary log-sum and derivative (t-p)/(t(1-t)) yield actual KL>=2delta^2/9 with correct probability normalization nu/3.",
+    "Two-sided early starts use h=min(g/4,1), H=Hin+1 with margins; vanishing quiet allowance under epsilon<=(kappa/(4Cweak))^4 yields SAME endpoint loss>=kappa/4.",
+    "Genuine strictly positive finite endpoint limits, whole separation cutoff and incoming gap/cap explicit; coupled-corner bounded-gap and positive cyclic assembly remain open."
+  ],
+  "prerequisite_pins": [
+    {
+      "path": ".work/agent4-path-velocity-bottleneck.md",
+      "sha256": "2ba8315bbbad880fecbd15cb7f4a5a61726759c59226ee0f1c34db7f9461de1d",
+      "lines": 155
+    },
+    {
+      "path": ".work/agent4-path-postcross-force-control.md",
+      "sha256": "330f165abc6607cdedc3109b9107364a7e96ab680782265e063479c7b7163f23",
+      "lines": 104
+    },
+    {
+      "path": ".work/agent4-path-vanishing-quiet-work.md",
+      "sha256": "6d1c65e29b8fafc6d68f94c7a9bc3d3326bcebb42d842631a0197872b83f9ff4",
+      "lines": 141
+    },
+    {
+      "path": "proofs/3x3/directed_path_boundary_convergence/PROOF.md",
+      "sha256": "2ece2c629b90e9dad391c1f45dd1fee3b641911a2a27cd048793887380b830c4",
+      "lines": 303
+    }
+  ],
+  "own_CAS_numeric_symbolic_compiler_or_query_execution": false,
+  "frozen_sources_edited": false
+}

@@ -1,0 +1,59 @@
+{
+  "recorded_utc": "2026-11-18T00:08:46.416974+00:00",
+  "author": "Agent2 /root/agent2_analysis; Root explicitly assigned ONE complete FIXED NONPROPORTIONAL weak binary Efibre=Pi+Jhalf unforced contraction proof, with separate Root ownership of rank3 cut selection/proportional strategy.",
+  "status": "COMPLETE_PRIVATE_BEFORE_USE_FIXED_NONPROPORTIONAL_WEAK_INPUT_FIBRE_ONE_SIDED_JENSEN_UNFORCED_FINITE_CONTRACTION_PENDING_THREE_FULL_PEER_GATES",
+  "source": {
+    "path": ".work/agent2-weak-binary-input-fibre-unforced-contraction.md",
+    "sha256": "74bdcebe3e816b93d220227a6e2b3201bae64f2969604be9b38473ecf13ef106",
+    "lines": 309
+  },
+  "sections": 6,
+  "dependencies": [
+    {
+      "path": ".work/root-moving-binary-moment-input-fibre-potential.md",
+      "sha256": "0430b31f4f882e2ddb7915d1b659eb0af1f45aa8a1b2844b05e0d1de2c25727c",
+      "lines": 241
+    },
+    {
+      "path": ".work/agent2-binary-chord-force-and-actual-momentum-calibration.md",
+      "sha256": "a458497b40fa12c459137f28d23dd00bfc25d850b2d4e16a052517347db67345",
+      "lines": 234
+    },
+    {
+      "path": ".work/agent4-weak-contrast-binary-chord-convexity-and-literal-port-gain.md",
+      "sha256": "276eeb3f57c5f3c2130e7b37e5b500789045add4fa1bfada5e8b5ba9243543e9",
+      "lines": 328
+    },
+    {
+      "path": ".work/root-four-direction-balanced-label-lift-and-half-root-work.md",
+      "sha256": "febdb9c2d11e4b42a2355405bd49e5c61166feda2d5b7e6bb38bf82cf460cd59",
+      "lines": 431
+    }
+  ],
+  "related_units_not_used_as_a_borrowed_loss": [
+    {
+      "path": ".work/agent2-soft-root-force-crossing-and-next-conditional-budget.md",
+      "sha256": "dd58816282bf6572fabeaf34fe8401116449623d9ee526cd321cb86fa548c102",
+      "lines": 387
+    },
+    {
+      "path": "proofs/2xn/global_arc_reflection/CHORD_ENERGY_GLOBAL_CONVERGENCE.md",
+      "sha256": "5b53d553d7bbe857000ea9549ea763da257b8036d7d6a3d7cdced8189f31d85e",
+      "lines": 411
+    }
+  ],
+  "manual_proof_checks": [
+    "One fixed nonproportional positive2rowL, exacthalf rowtarget/fixedpositivec. Sameactualphysical currentxi andtrueoldq; loglikelihoodimageI_L lengthd. Uniformpositivekernelfamily/currentOLDinputbox andnormalizedcurveoutputfloors supply commonunforcedinputbox independentd. No inventedrowrecurrence orcomponentseed.",
+    "ScalarPi=Prowgap+KL(c||matchedphat) hasPi_prime=mu/4 bydirectprojectedmoment/Theta derivative, withownbalancedxi_star. NormalizedG=(sig(d(t-omega))-half)/d, u=dmu hasuniformsupportscalarIFT andexact -u_omega ratio withpositivefinitebounds oncompactshape/physicalmargins. Hence a/d^2<=Pi_second<=b/d^2 includingarbitrarilyweaknonprop models, butno Pi modelcontinuityatd0.",
+    "TRUEunforcedinput=c D(q)/D(xi)^2 projectively. Its actualordinaryrootratioXi=log(L1.zhat/L0.zhat) hasbalancedfixedpair. Explicitpositive likelihoodratio chord/AMGM proof givesTV(row0,row1)<=tanh(d/4); posteriorrange<=d/4. Thus genuinepartials0<=Xi_xi<=d^2/8 and-d^2/16<=Xi_q<=0, signsbylikelihoodcovariance.",
+    "Finiteintegration gives |Xi-xistar|<=d^2(3|e|+|lag|)/16<=d^2(|e|+|lag|)/4 andsquaredboundd4(e^2+lag^2)/8, withno actualintermediatehistoryassumed.",
+    "TRUEJhalf=logcosh(v/2) has curvaturelowerj=1/[4cosh(D/2)^2] onphysicallaggap andupper1/4 globally. InputE>=a e^2/(2d^2)+jlag^2/2; outputE<=b eout^2/(2d^2)+(e-eout)^2/8. ExplicitC=max((9+2b)/(16a),(2b+1)/(16j)) yields outputE<=Cd^2inputE for d<=1, andfixedsmall dstar suppliescontractionhalf/strictunforcedloss.",
+    "Actualweak431 CURRENTnonprop roots meetonefixedsmallcontrastchoice withuniformprojection/inputconstants. Themodelisfrozenforoneunforcedstep. No smoothPi/modelvalueextensionthroughproportion, no cutselectionoractualdominant-axischange; Rootownsthatseparatework.",
+    "NewEfibreunforcedlossisprovedfromitsOWNPi/J functions. It isnot411COLUMNloss, not328COLUMNPortBregman, not279currentpPhi, andnot387epsilon-squaredcrossprice. Its ownforcedPort/modelresetwouldrequiretheirownactualledger; no signedworkorcanonicalbudgetimport.",
+    "Pi canremainO1ascontrastvanisheswhileCOLUMNpotentialO(d^2), so no automaticglobalmodelcontinuityorcheapcrossingtransfer. Fixedweakbinarycontractionisgenericnotthreshold. No movingresetpayment, globalenergytrial/convergence, newseed/target/history, native mathematicalexecution orpublishedclaim."
+  ],
+  "mathematical_native_execution": false,
+  "metadata_hash_JSON_only": true,
+  "README_edited": false,
+  "universal_at_most_four_row_direction_convergence": "OPEN"
+}

@@ -1,0 +1,31 @@
+{
+  "recorded_utc": "2026-11-17T14:01:54.982258+00:00",
+  "author": "Agent4",
+  "status": "COMPLETE_BEFORE_USE_EIGHT_SECTION_MANUAL_MATHEMATICAL_ACTUAL_ROW_RECURRENCE_AND_ORIGINAL_BINDING_REVIEW_INDEPENDENT_GATES_PENDING",
+  "source": {
+    "path": ".work/agent4-column-cluster-cyclic-neighborhood.md",
+    "sha256": "7dd819ad59f285ee805d5a82c013479d1d1ffb37ca1d50c0a924874dac36adb8",
+    "sections": 8,
+    "lines": 386
+  },
+  "dependency_pins": {
+    "proofs/mxn/row_coefficient_reduction/PROOF.md": "546cfcd8a1bb8381801a0c9a4d2e06ad8376242c8da85b4e8e7b145f4e9e66f3",
+    "proofs/3x3/symmetric_complement_convergence/PROOF.md": "52b6b36b8a8f8ab72dfac0c9177b77d6b9488b5161022d61d916d5b66908dbdd",
+    "proofs/3x3/cyclic_boundary_neighborhood_convergence/PROOF.md": "1433bfff47c95b83fe6bd57f776868acaa603245f75f62267204d55d7067adf1",
+    "proofs/3x3/cyclic_boundary_neighborhood_convergence/UNIFORM_ABSORBER.md": "a3871fd2db069a5a51fefd4fdcce698c4a855c80bdef9f04e48c4d17b82eea65",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8"
+  },
+  "core_new_route": "ACTUAL three-row Gram row recurrence, exact column-gauge invariance, produced smaller-pair ratio<4, selected high output implies SAME CURRENT unique top and clipped high inertia, switch resets/finite excursions/uniform row-tail box, exact boundary C-semiconjugacy+inverseH0T/directI4local/compact finite cover derive global positive 3-by-n neighborhood.",
+  "author_checks": [
+    "All target/forward/reverse bounds use fixed input and actual row recurrence; no transpose or autonomous coarse-kernel claim.",
+    "Uniform row-output comparisons have two numerator and two denominator factors, giving alpha\u00b2..alpha^-2 and selected-arm alpha^-4.",
+    "Exact k0*gamma<6/5 and adjusted factor<5/4 checked from Bernoulli and displayed integer cross products.",
+    "Previous-produced F<2 rederived in both Y/Z cases, with smaller pair bound4. The positive p contribution has uniform completed-square bound even if p times current top is large.",
+    "Clipped rule dnext<max(d,0)-1/4 and previous-independent A_next<2A_current derive actual finite low entry and uniform high-excursion bound; no false ordinary second-difference substituted.",
+    "True original row seeds U0,U1 are arbitrary positive and Q_(n+2)=C(U_n), U_(n+2)=T(U_(n+1),U_n); all honest shifts and raw original matrix completion checked."
+  ],
+  "prior_sources_and_README_edited": false,
+  "own_mathematical_or_compiler_execution": false,
+  "independent_full_math_history_gates": "PENDING_ROOT_AGENT2_AGENT3",
+  "specialized_Lean": "NOT_CLAIMED"
+}

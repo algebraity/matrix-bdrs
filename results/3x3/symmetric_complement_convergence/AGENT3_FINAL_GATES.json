@@ -1,0 +1,85 @@
+{
+  "recorded_utc": "2026-11-17T07:09:01.825623+00:00",
+  "status": "CLOSED_COMPLETE_FORMAL_ALL_SOURCE_GATES_AND_TWO_INDEPENDENT_WHOLE_CANONICAL_EMPTY_PROJECT_CACHE_BUILDS",
+  "manifest_sha256": "08a6001fc7cb630386127e5cffe2919291a57c1f05e93a979651a1d5281c4f98",
+  "author_receipt": {
+    "path": "results/3x3/symmetric_complement_convergence/AGENT3_LEAN_REBUILD.json",
+    "sha256": "6ee061b51446c56c3e6a153f05157f91533ff2a628c2b85bd619ff90e389c2ae",
+    "actual_terminal_exit_consumed": 0,
+    "session_id": 59537,
+    "started_utc": "2026-11-17T06:56:04.771258+00:00",
+    "stopped_utc": "2026-11-17T07:03:53.872329+00:00",
+    "module_count": 134,
+    "file_count": 141,
+    "raw_axiom_reports": 364,
+    "unique_axiom_reports": 362,
+    "top_exact_std3_count": 21,
+    "all_objects_independently_rehashed": true,
+    "all_raw_reports_individually_allowed": true,
+    "duplicate_reports": {
+      "BDRS.GlobalArc.Model.chordProjection_length_comparison_right": [
+        [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      ],
+      "BDRS.GlobalArc.Model.chordProjection_length_comparison_left": [
+        [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      ]
+    },
+    "log_sha256": "89097090fb50dc7ca19d004c8a6021a10bf49fb829eb923796ce0284b334a86d"
+  },
+  "full_source_gates": {
+    "ROOT_LEAN_SOURCE_AUDIT.json": {
+      "sha256": "62063fb4e7f6359d0743c7b103e8bac3f4f01d7eebd95605dc4837f53109bbac",
+      "status": "PASS_FULL_17_BODY_2007_LINE_MATHEMATICAL_SEMANTIC_SOURCE_AND_ACTUAL_API_GATE"
+    },
+    "AGENT2_LEAN_SOURCE_AUDIT.json": {
+      "sha256": "2e15e0bf15fb89bb26e0fd8c13569b1af2b6dd60b2da66fd1185a9570c8fd5ee",
+      "status": "PASS_FULL_17_BODY_MATHEMATICAL_SEMANTIC_ACTUAL_API_DRIVER_AND_FROZEN_SOURCE_GATE"
+    },
+    "AGENT4_LEAN_AUDIT.json": {
+      "sha256": "f6716bfd707907152b9489a343a1317de5c00055752e5ed3d0d58e6925aa05d7",
+      "status": "PASS_FULL_17_BODY_2007_LINE_MATHEMATICAL_SEMANTIC_API_AND_FROZEN_SOURCE_GATE"
+    }
+  },
+  "root_cold": {
+    "receipt": "results/3x3/symmetric_complement_convergence/ROOT_LEAN_REBUILD.json",
+    "receipt_sha256": "ad002da9188e223e5f660c0f4737b3d28f2e3f26d96ca1a1fcb84451e0e4e078",
+    "actual_terminal_exit_consumed": 0,
+    "session_id": 92206,
+    "started_utc": "2026-11-17T06:57:30.503337+00:00",
+    "stopped_utc": "2026-11-17T07:05:18.979515+00:00"
+  },
+  "scope": "EVERY literal strictly positive symmetric complement kernel K=J-aI with0<=a<1, arbitrary positive original auxiliary and arbitrary positive common total C/uniformC/3targets. Derives ALL anchored-pair attraction and SAME original matrix convergence to C/[3(3-a)]*K, positive scaling factors and BOTH original margins. No supplied scalar, energy/work, rank, local stability/entry or future-tail premise. a=0 included; nonnegative a=1 remains separately analytic only. No unrestricted positive3x3/3xn/mx3 claim.",
+  "frozen141_bytes_held": true,
+  "new_compiler_or_solver_execution_in_this_reconciliation": false,
+  "root_final_gate": {
+    "path": "results/3x3/symmetric_complement_convergence/ROOT_FINAL_GATES.json",
+    "sha256": "66215a6317de86d1258fd7e576c97a030f6853fe103a9999d9f75e63112e62ed"
+  },
+  "author_independent_both_build_reconciliation": {
+    "all141_main_and_two_copied_hashes": true,
+    "both134_ordered_compiler_exits": true,
+    "all134_objects_rehashed_and_byte_identical": true,
+    "both_logs_sha256": "89097090fb50dc7ca19d004c8a6021a10bf49fb829eb923796ce0284b334a86d",
+    "all364_raw_and362_unique_standard_axiom_reports": true,
+    "all21_named_tops_exact_standard_three": true
+  },
+  "all_owned_live_handles": []
+}

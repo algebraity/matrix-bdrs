@@ -1,0 +1,21 @@
+{
+  "recorded_utc": "2026-11-17T15:03:50.885007+00:00",
+  "reviewer": "Agent3",
+  "status": "PASS_FULL_FOUR_SECTION_187_LINE_MANUAL_FINITE_LOCAL_MATH_AND_ACTUAL_SCOPE_REVIEW",
+  "source": {
+    "path": ".work/agent2-inverse-m-quarter-entropy-local-reserve.md",
+    "sha256": "bf0194b2d142c54cc6b93c36f5a572215e73617a24286d3cf6fb296a497ec001",
+    "lines": 187
+  },
+  "checks": [
+    "Interior attainment and uniqueness follow from the exact full161 Hessian/Laplacian proof, here also reproduced. At a probability stationary ratio, homogeneity forces the full prior gradient to vanish. Its tangent Hessian is Hess A divided by positive B and is positive definite, since ker C_p=span(p) misses the zero-sum tangent. The implicit-function argument yields the same unique smooth minimizing probability prior; it makes no quotient-convexity assertion.",
+    "At z=e, B is exactly 1/N and weighted Cauchy gives A>=1/N. Equality requires Pp=p, and strict positive stochastic maximum principle forces p=e. Thus lambda(e)=1, without requiring P invertible or PSD at this stage.",
+    "Independently expanded (Pp)^2/p to second order and then A,B and their quotient. The mixed coefficient is d dot(2P-I-P^2)h=-d dot(I-P)^2 h. Its exact completed square gives h_d=d/2 after differentiating the true optimum; higher-order prior motion cannot affect the quadratic because the first derivatives vanish.",
+    "Recomputed rho=1+Nt(I-P^2)d+O(t^2). The exact sum rho=N removes both first-order and summed second-order marginal terms in the log expansion. Combining gives exactly N/8 times [N norm((I+P)(I-P)d)^2-2 norm((I-P)d)^2].",
+    "For fixed positive symmetric PSD P, every nonconstant eigenvalue lies in [0,1), so sigma=1-lambda_max,nonconstant>0 and the displayed lower quadratic bound N(N-2)sigma^2/8 is positive for N>=3. Smooth finite-dimensional Taylor expansion on compact unit directions gives a fixed-kernel radius with the claimed half-margin N(N-2)sigma^2/16. No parameter-uniform radius is inferred.",
+    "Inverse-M symmetric positive stochastic P is SPD because P^-1=I+L with L a Laplacian. In N=3, log(A/B)+K=F+K/4 gives the stated actual local one-quarter-entropy plus 3sigma^2/16 input-distance reserve with SAME old prior, bare input and rho/raw scale.",
+    "All-p comparison locality, fixed-data radius and possible reducible-boundary loss of unique optimum are stated honestly. No original7 claim, global PSD entropy sign, actual entry, all-start convergence, general signed-switch budget, solver or new terminal is supplied."
+  ],
+  "execution": "Full187 proof manually read and expansions/coefficients rederived; metadata hashing only. No mathematical code, coefficient program, CAS, solver, numerical parameter/radius evaluation, trajectory or compiler.",
+  "errors": []
+}

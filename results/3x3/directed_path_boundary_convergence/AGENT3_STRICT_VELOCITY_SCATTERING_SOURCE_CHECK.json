@@ -1,0 +1,39 @@
+{
+  "recorded_utc": "2026-11-17T07:33:53.715221+00:00",
+  "author": "Agent3",
+  "status": "COMPLETE_BEFORE_USE_AUTHOR_MATH_READ_PASS_INDEPENDENT_GATES_PENDING",
+  "source": {
+    "path": "proofs/3x3/directed_path_boundary_convergence/STRICT_VELOCITY_SCATTERING.md",
+    "sha256": "3b8427523d2ecc8c6709287694cc2386dad2f0972433105c6e169e20924f8833",
+    "line_count": 211,
+    "section_count": 4
+  },
+  "dependencies": [
+    {
+      "path": "proofs/3x3/directed_path_boundary_convergence/PROOF.md",
+      "sha256": "2ece2c629b90e9dad391c1f45dd1fee3b641911a2a27cd048793887380b830c4"
+    },
+    {
+      "path": "proofs/3x3/directed_path_boundary_convergence/ACYCLIC_SUPPORT_EXTENSION.md",
+      "sha256": "d9601901ba4b59718431159346e268d97e91d59bcaaa37aa30cb59ace6a6e664"
+    },
+    {
+      "path": "proofs/3x3/directed_path_boundary_convergence/FINITE_IMPULSE_COROLLARY.md",
+      "sha256": "35eb46ddf9f666f56ab51dbbffd1c387610cad58b4b60d0c7e7dc88347c1b55e"
+    }
+  ],
+  "derived_claims": [
+    "same fixed nonnegative Kd/arbitrary positive pair: actual finite signed budget derives finite positive raw velocity bounds",
+    "exact shortcut middle formula and total variation of all three log velocities",
+    "both adjacent strict limiting gaps via one-sided future-tail comparison",
+    "history-dependent exponential cumulative-profile scattering and same original diagonal matrix limit"
+  ],
+  "retained_scope": [
+    "no uniform rate over pair/d",
+    "no finite positive scaling factors for boundary limit",
+    "no positive-epsilon transfer or positive cyclic convergence claim",
+    "no code/runtime/new compiler/solver",
+    "all earlier frozen source packets unchanged"
+  ],
+  "independent_full_mathematical_reviews": "requested from root, Agent2 and Agent4 before use"
+}

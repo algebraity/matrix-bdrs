@@ -1,0 +1,38 @@
+{
+  "recorded_utc": "2026-11-17T01:23:32.011431+00:00",
+  "reviewer": "root",
+  "status": "PASS FULL FOUR-BODY MATHEMATICAL SOURCE REVIEW; UNEXECUTED",
+  "new_files": {
+    "code/general/finite_iterate_convergence_certificate/signed_graph.py": {
+      "sha256": "97c177e4febd1b26d0e4d92e0e8b68b735d5d96359667bdee0a7d5706283c281",
+      "lines": 139
+    },
+    "code/general/finite_iterate_convergence_certificate/signed_certificate.py": {
+      "sha256": "ea8877076b95ebdde645e9843f3339f8798b22388956ef22d6d884ab3b352853",
+      "lines": 175
+    },
+    "code/general/finite_iterate_convergence_certificate/run_signed_candidate.py": {
+      "sha256": "a04b4fbd2e7e271a338a37f766af7a6fc6da208dda09c9e42515c1a519017741",
+      "lines": 143
+    },
+    "code/general/finite_iterate_convergence_certificate/check_signed_graph.py": {
+      "sha256": "c062b8e61a0702f31c7b8a39495231583300775715937551f143a76234179fa2",
+      "lines": 210
+    }
+  },
+  "new_lines_read": 667,
+  "checks": [
+    "Actual independent-diagonal K and small eta expression, positive x/s/y/t and reciprocal guards, exact rational ordinary chart output and quotient DH match full proof.",
+    "Exact signed p+1 centers/outward offsets, whole uncertain parameter center graph, OLD ordinary DG on full rectangle and valid natural/centered/absorber intersections.",
+    "Return product uses all four OLD ordinary derivative columns and exact OLD lag rows; final factor avoids unnecessary state/center evaluation.",
+    "Strict schema retains all seven actual inputs, full exact parameter/state roots, raw uniform targets and arbitrary positive original total; signed residuals and zero increments accepted.",
+    "Exact first maximum weighted absolute width, both closed children, full finite accounting and fail-closed unresolved guards/depth/node/time semantics.",
+    "CLI authentication includes all real production dependencies and exact mathematical manifest before/after, immutable spec hashes, exclusive runtime artifacts and raw .work only.",
+    "Independent Fraction AD differentiates literal original positive-profile composition and inverse chart, rather than production eta/quotient/product formulas.",
+    "Controls cover signed residuals, actual endpoints, ordered multi-step derivatives, independent uncertain parameter vertices at point state, negative odd midpoint sums, bottom copy, positive-guard rejection and complete-cover failure semantics.",
+    "All old11 implementation and new8 mathematical pins verified unchanged; source-only/AST review performed, no imports or interval/control/cell/trajectory/search execution."
+  ],
+  "complete_passing_cover": false,
+  "actual_convergence_instance": false,
+  "complete_physical_Lean_client": false
+}

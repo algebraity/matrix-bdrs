@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "agent": "Agent2",
+  "completed_at_utc": "2026-11-17 03:24:42 UTC",
+  "verdict": "PASS",
+  "audit_kind": "complete independent before-code mathematics and installed physical API review",
+  "source": {
+    "path": "proofs/general/produced_posterior_kinetic_payment/FORMAL_ROUTE.md",
+    "sha256": "99aa02dea2e72f2b8886ed89d48fe6c18a095ecd3d73eab464ffe93b724313aa",
+    "sections": 9,
+    "lines": 368
+  },
+  "author_source_check_sha256": "782490981334eb8c646367d18e7d9b5e1fd0f54a9cf27cb38f457651e651ec41",
+  "checked": [
+    "Every principal physical statement uses an arbitrary positive3x3 kernel, raw uniform targets and arbitrary positive initial profiles; original clients use the same positive original auxiliary and arbitrary common original target total. No near-I/rank/contrast/convergence/channel assumption is introduced.",
+    "The literal column-then-row projection identities prove b_i<=7/3 and the entire3/7--15/7 produced-column window with finite positive sums. Every denominator and both factors of the same actual S(z) are retained.",
+    "The harmonic velocity expression was independently checked from rowDenK(z)/rowDenK(q), yielding current-column denominators and the actual trace bound7 with no supplied velocity upper bound in the final client.",
+    "The finite entropy normalizations preserve every factor of3. L(R)=logsumR-meanlogR equals log of the same real-rpow endpoint J0, and relativeEntropy(uniform,R/T)=L-log3 proves its lower bound. Existing relativeEntropy has equal raw masses, not an implicit probability convention.",
+    "Exact positive product gain gives Lcurrent-Lnext=Kbare-log(Tnext/T), hence Kbare-log7 only at produced currents. Force-change, rare-column3087 and finite signed-ledger consequences retain the missing nonfast increases and do not claim an all-step nonnegative loss.",
+    "The zero-subtraction cumulative index table is correct: internal k corresponds to paper n=k+1 and original time k; product gain holds at k0 while produced-window/trace payment starts at k1. The actual recurrence constructor and original_has_recurrence discharge intermediate history premises.",
+    "The original auxiliary identity is consistent with R3_orbit at all positive times and the explicit time-zero seed. The inspected auxiliaryMass_original_ratio gives m_t=(C/3)*nu at the SAME bare input and time, so relativeEntropy(c,m_t)/C equals raw Kbare exactly.",
+    "Optional77/15, weighted all-shape, near-I diagonal and Euclidean-Lipschitz leaves are accurately separate until implemented. No theorem of kinetic monotonicity, persistent tree support, eventual slow velocity or unrestricted3x3 convergence is implied by the planned core package.",
+    "The future full custom source closure must include the pre-existing entropy dependencies and their actual source hashes rather than merely cached objects. No production trace/Python PASS is a logical premise."
+  ],
+  "installed_and_existing_API_types_read": [
+    "ProjectiveReduction.recurrence, recurrence_relation, recurrence_positive and original_has_recurrence with exact Q0=1/v,Q1=1 seed",
+    "ProjectiveReduction.R3_orbit: after n+1 original steps auxiliary=Q(n+2)/Q(n+1)",
+    "AuxiliaryLogGain.relativeEntropy and equal-mass nonnegativity with positive real guards",
+    "AuxiliaryLogGain.auxiliaryMass_original_ratio and original_step_log_gain including unnormalized common total",
+    "Real.log_mul/log_div: both arguments nonzero; Real.log_prod: all finite factors nonzero",
+    "Real.log_rpow: positive real base and arbitrary real exponent"
+  ],
+  "source_pin_checks": {
+    "analytic_and_existing_API_files": 9,
+    "installed_primary_Mathlib_files": 3,
+    "all_inherited153_terminal_pins_held": true,
+    "all_inherited132_neighborhood_pins_held": true,
+    "all_inherited20_signed_pins_held": true,
+    "all_inherited26_entry_pins_held": true,
+    "mismatches": []
+  },
+  "execution_attribution": {
+    "source_text_and_stdlib_hash_reads_only": true,
+    "new_Lean_sources_or_compiler_jobs": 0,
+    "production_or_numeric_imports": 0,
+    "interval_control_trajectory_or_solver_evaluations": 0
+  },
+  "scope": "Complete before-code formal-route gate. No implemented Lean law or new whole-history convergence theorem is asserted by this receipt."
+}

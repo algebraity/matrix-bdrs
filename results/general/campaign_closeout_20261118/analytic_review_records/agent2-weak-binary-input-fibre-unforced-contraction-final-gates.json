@@ -1,0 +1,35 @@
+{
+  "recorded_utc": "2026-11-18T00:18:09.427801+00:00",
+  "status": "ALL_THREE_FULL_INDEPENDENT_ACTUAL_MATHEMATICAL_HISTORY_DOMAIN_AND_UNIT_GATES_CLOSED_SAME_SOURCE_BYTES",
+  "source": {
+    "path": ".work/agent2-weak-binary-input-fibre-unforced-contraction.md",
+    "sha256": "74bdcebe3e816b93d220227a6e2b3201bae64f2969604be9b38473ecf13ef106",
+    "lines": 309
+  },
+  "author": {
+    "path": ".work/agent2-weak-binary-input-fibre-unforced-contraction-source-check.json",
+    "sha256": "25438b848ee5df75859bef073cd215e0576b11152bdc6093ada88564e420bcba",
+    "lines": 59
+  },
+  "independent_full_gates": [
+    {
+      "path": ".work/root-weak-binary-input-fibre-unforced-contraction-audit.json",
+      "sha256": "4162ba04d6525a2d989bd76ef24ce0047463beba56eca0c57594f08af44c3174",
+      "lines": 64
+    },
+    {
+      "path": ".work/agent3-weak-binary-input-fibre-unforced-contraction-audit.json",
+      "sha256": "066e185b021392831761cb932dcff5afe80af2c528db7784220f534ba31cb4a4",
+      "lines": 45
+    },
+    {
+      "path": ".work/agent4-weak-binary-input-fibre-unforced-contraction-audit.json",
+      "sha256": "6324bcffd176b47bffe9465db92b4c3f9c523958dcda6aa2bee064369150d41f",
+      "lines": 76
+    }
+  ],
+  "complete_review_bodies_read_and_exact_pins_authenticated": true,
+  "mathematical_native_execution": false,
+  "scope": "OWNfixednonpropEfibre=Pi+Jhalf unforcedcontraction O(d squared), provedfromactualtwoinputresponse. NoPi proportionalextension, movingreset/Portsign, COLUMNloss/Bregman/crosspriceborrow orglobalclosure.",
+  "universal_at_most_four_row_direction_convergence": "OPEN"
+}

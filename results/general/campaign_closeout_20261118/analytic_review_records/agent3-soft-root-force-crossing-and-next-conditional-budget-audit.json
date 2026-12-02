@@ -1,0 +1,48 @@
+{
+  "recorded_utc": "2026-11-17T23:56:14Z",
+  "reviewer": "Agent3 /root/agent3_verification",
+  "status": "PASS_FULL_INDEPENDENT_MATHEMATICAL_ACTUAL_HISTORY_DOMAIN_AND_SINGLE_BUDGET_REVIEW",
+  "source": {
+    "path": ".work/agent2-soft-root-force-crossing-and-next-conditional-budget.md",
+    "sha256": "dd58816282bf6572fabeaf34fe8401116449623d9ee526cd321cb86fa548c102",
+    "lines": 387,
+    "sections": 7,
+    "entire_body_read": true
+  },
+  "author": {
+    "path": ".work/agent2-soft-root-force-crossing-and-next-conditional-budget-source-check.json",
+    "sha256": "aaa364d1ceca4f35de39eb66f5afaa0ad59c126a3b6c755b376e9e3ab9b73d79",
+    "entire_record_read": true
+  },
+  "all_seven_dependency_hashes_and_line_counts_authenticated": true,
+  "dependency_review": "The fixed 431 lift, 328 normalized scalar bounds, 403 physical conditional/reset allocation, 269 actual Hadamard geometry, 192 canonical work, final 356 canonical plateau guard and closed 411 whole chord are previously fully reviewed. The literal canonical-work occurrence and normalized scalar domain were additionally reread for this gate.",
+  "independent_checks": [
+    "All seven sections were read in full. The original K, targets, cumulative history, raw scale and honest n>=4 index remain fixed. The 431/356 gauges preserve every quantity used here; neither a new component trajectory nor a canonical Q1 inconsistency is introduced.",
+    "For every positive four-row law, the six Hadamard edge directions give positive row diagonal-dominance slack. The row l1 bound is at most twice the diagonal and hence at most 1/2. Integrating the genuine ordinary U Hessian proves the stated dominant-new-axis force advance with its sign, ties and lower compact slack.",
+    "The CURRENT frozen-model future clock is different from the coherent NEXT force. Its exact atan-hyperbolic formula has denominator at least 15/16. The resulting 32*epsilon/15 clock upper bound and 8/15 scaled force upper bound were independently recomputed. The ordinary force derivative uses E_c Theta(1-Theta), not Var_c Theta.",
+    "Both dominant-axis force advances have the same sign, so their crossing range is at most 8|h_l|/15. Without dominance, the two advances differ by at most 31||h||infinity/30; the crossing range bounds all three forces. At h=0 a crossing forces their common value to vanish.",
+    "The NEW coherent model is evaluated at its TRUE OLD input. Its old/current root factor is alpha_plus divided by the original conditional target mean of 1/Rplus. The displayed negative atan-hyperbolic lag follows exactly, with the raw common scale canceling only in the ratio. The old lag was not replaced by a frozen-current or freely chosen profile.",
+    "The centered NEXT column log-profile derivative has norm at most epsilon along its physical scalar interval. Combining it with the true O(epsilon*||h||) lag gives the literal column kinetic bound 512*epsilon^4*||h||infinity^2/225, including proportional roots by their exact zero output contrast.",
+    "The normalized scalar V second derivative is bounded uniformly over the actual compact physical/own-balanced intervals before choosing the final smaller epsilon. The lower ordinary force derivative 3/16 gives the 16*epsilon*|F1|/3 distance to the root's own balanced ratio and hence the 128*CV*epsilon^2*F1^2/9 potential bound. No smooth inverse or model Hessian is assigned at a proportional root.",
+    "Whole Reset and combined Supply subtract nonnegative whole chord values from the same NEXT storage. Thus either positive part is at most that storage; the 328 Port Bregman is not used or discarded. This is compatible with the exact 356 zero-Port positive-reset plateau.",
+    "The actual row crossratio bounds range(Hh) by log Gamma. Along the genuine log-tilt segment, r_t>=r/Gamma and the variance-minimum formula yields Jplus>=Var_r(Hh)/(2Gamma)>=rmin*||h||2^2/(2Gamma). Raw R magnitude is not bounded or used.",
+    "At the true future input the full original row channel has a common reset of mass 1/Gamma. Applying its KL contraction to r and r*Rplus/E_r Rplus and then the exact joint chain gives Jplus=KL(p_next||t_n)+NEXT-weighted Dplus. Hence Dplus>=Jplus/Gamma and the observer coefficient is exactly 2Gamma^2/rmin. Gamma=1 is treated by the actual zero projected increment, without a zero-contrast division.",
+    "The epsilon parameter can be fixed once from epsilon0, Cstar, Cobs and any prescribed information fraction. The complete crossing Reset or Supply positive part then consumes that fraction of the SAME Dplus at every honest index, independently of time, starts or the number of crossings. These are alternative uses; retaining both doubles the charge.",
+    "The bare/current index is shifted correctly relative to the canonical 192 ledger: bare p_n is canonical p_(n+1), and the allocated Dplus_(n+1) is part of canonical L_(n+1), in E_(n+2)-E_(n+1). The reverse conditional, Irow and row-log DU are not relabeled NEXT Dplus.",
+    "The finite averaged inequality retains one actual storage endpoint and all NONcrossing signed supplies. The matching coefficient 1/3 prevents tripling the same conditional budget. The D3 geometry orders the dominant remaining force signs, but its generic Lipschitz price itself is not claimed to prove the four-row threshold. No bounded return count, mean supply sign or convergence is inferred."
+  ],
+  "scope": {
+    "all_original_positive_targets_and_starts_preserved": true,
+    "all_ordinary_ranks_and_proportional_roots_included": true,
+    "small_parameter_is_fixed_not_time_varying": true,
+    "canonical_next_conditional_allocated_once": true,
+    "noncrossing_signed_work": "OPEN",
+    "universal_at_most_four_direction_convergence": "OPEN",
+    "five_direction_necessity": "OPEN"
+  },
+  "no_mathematical_native_execution": true,
+  "metadata_hash_json_only": true,
+  "no_compiler_solver_numerical_or_foreign_process": true,
+  "source_and_dependencies_unchanged": true,
+  "README_sha256": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b"
+}

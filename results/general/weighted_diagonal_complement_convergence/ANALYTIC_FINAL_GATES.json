@@ -1,0 +1,32 @@
+{
+  "recorded_utc": "2026-11-17T09:43:55.578676+00:00",
+  "status": "CLOSED_COMPLETE_ANALYTIC_ALL_DIMENSIONAL_CONVERGENCE_WITH_ALL_THREE_FULL_MATHEMATICAL_AND_SAME_ORIGINAL_GATES",
+  "proof": {
+    "path": "proofs/general/weighted_diagonal_complement_convergence/PROOF.md",
+    "sha256": "db3106d2c6209d3041a9a9bd4e1e4688f39d67f6eb85807e1d953d7fad83a160",
+    "lines": 338,
+    "sections": 8
+  },
+  "peer_gates": {
+    "AGENT2_ANALYTIC_AUDIT.json": {
+      "sha256": "09a94c9d617a87df4d222ea5f891b68108559a90bbee650dd98b2fb189c55fd6",
+      "status": "PASS_FULL_EIGHT_SECTION_MATHEMATICAL_ACTUAL_ALL_PAIR_HISTORY_AND_SAME_ORIGINAL_REVIEW",
+      "recorded_utc": "2026-11-17T09:31:49.973174+00:00"
+    },
+    "AGENT3_ANALYTIC_AUDIT.json": {
+      "sha256": "d85b25b5cb2aef8f4dcdbb9db95bcbd54d1bbdd621c1cc44f2fae95099bc5186",
+      "status": "PASS_FULL_EIGHT_SECTION_338_LINE_INDEPENDENT_MATHEMATICAL_AND_SAME_ORIGINAL_REVIEW",
+      "recorded_utc": "2026-11-17T09:37:21.730116+00:00"
+    },
+    "AGENT4_ANALYTIC_AUDIT.json": {
+      "sha256": "b0d6094d298b5bc6373cf2ccaa39ffb0d13f7d871ad003b6d8806db0d78bcaf0",
+      "status": "FULL_EIGHT_SECTION_ANALYTIC_ALL_PAIRS_AND_SAME_ORIGINAL_PASS",
+      "recorded_utc": "2026-11-17T09:31:52.823136+00:00"
+    }
+  },
+  "theorem_scope": "ALL finite nonempty labels, positive probability c,0<=a<each c_i,H=c_j-a delta,matching BOTHoriginalC*c,EVERYpositiveoriginalauxiliary and ALLpositivecumulativepairs. Exactoriginallimit/factors/margins,gauges,derivedrank and matching heterogeneous/uniform clients.",
+  "specialized_Lean": "PENDING",
+  "overall_positive3x3_3xn_mx3": "OPEN",
+  "README_unchanged": true,
+  "no_numerical_solver_or_new_compiler_execution": true
+}

@@ -1,0 +1,165 @@
+{
+  "recorded_utc": "2026-11-17T09:44:40.494426+00:00",
+  "status": "PASS_FINAL_WEIGHTED_AND_UNIFORM_FORMAL_DOCUMENTS_ALL_LOCAL_LINKS_AND_ALL_IMMUTABLE_SOURCE_PACKETS",
+  "documents": {
+    "results/general/weighted_diagonal_dominant_convergence/FORMAL_REPORT.md": "844d6730f14660afc07bd0a4919c91e42365c3fac69addac307fc43680b8c3ad",
+    "results/general/weighted_diagonal_dominant_convergence/LEAN_AUDIT.md": "05827b2e0a21b588424c280aeb3f76522b47df53e88016b2ab9a192ed096e875",
+    "proofs/general/weighted_diagonal_dominant_convergence/VERIFICATION.md": "4862e4a1c58e6eb85ba77a36034dde40eab03ec3d1a9702ddccccfa119da8e21",
+    "results/general/diagonal_dominant_symmetric_convergence/FORMAL_REPORT.md": "1feb013dda8cf57d6f6b2d23bc8b81f44fab483fe2b73fb344abcdc3fb4d1f96"
+  },
+  "local_links": [
+    {
+      "source": "results/general/weighted_diagonal_dominant_convergence/FORMAL_REPORT.md",
+      "target": "LEAN_SOURCE_MANIFEST.json",
+      "exists": true
+    },
+    {
+      "source": "results/general/weighted_diagonal_dominant_convergence/FORMAL_REPORT.md",
+      "target": "REPORT.md",
+      "exists": true
+    },
+    {
+      "source": "results/general/weighted_diagonal_dominant_convergence/FORMAL_REPORT.md",
+      "target": "LEAN_AUDIT.md",
+      "exists": true
+    },
+    {
+      "source": "results/general/weighted_diagonal_dominant_convergence/FORMAL_REPORT.md",
+      "target": "AGENT3_LEAN_REBUILD.json",
+      "exists": true
+    },
+    {
+      "source": "results/general/weighted_diagonal_dominant_convergence/FORMAL_REPORT.md",
+      "target": "ROOT_LEAN_REBUILD.json",
+      "exists": true
+    },
+    {
+      "source": "results/general/weighted_diagonal_dominant_convergence/FORMAL_REPORT.md",
+      "target": "AGENT3_FINAL_GATES.json",
+      "exists": true
+    },
+    {
+      "source": "results/general/weighted_diagonal_dominant_convergence/FORMAL_REPORT.md",
+      "target": "../../../proofs/general/weighted_diagonal_dominant_convergence/VERIFICATION.md",
+      "exists": true
+    },
+    {
+      "source": "results/general/weighted_diagonal_dominant_convergence/LEAN_AUDIT.md",
+      "target": "AGENT3_FINAL_GATES.json",
+      "exists": true
+    },
+    {
+      "source": "results/general/weighted_diagonal_dominant_convergence/LEAN_AUDIT.md",
+      "target": "LEAN_SOURCE_MANIFEST.json",
+      "exists": true
+    },
+    {
+      "source": "results/general/weighted_diagonal_dominant_convergence/LEAN_AUDIT.md",
+      "target": "ROOT_LEAN_SOURCE_AUDIT.json",
+      "exists": true
+    },
+    {
+      "source": "results/general/weighted_diagonal_dominant_convergence/LEAN_AUDIT.md",
+      "target": "AGENT2_LEAN_SOURCE_AUDIT.json",
+      "exists": true
+    },
+    {
+      "source": "results/general/weighted_diagonal_dominant_convergence/LEAN_AUDIT.md",
+      "target": "AGENT3_LEAN_SOURCE_AUDIT.json",
+      "exists": true
+    },
+    {
+      "source": "results/general/weighted_diagonal_dominant_convergence/LEAN_AUDIT.md",
+      "target": "AGENT4_LEAN_AUDIT.json",
+      "exists": true
+    },
+    {
+      "source": "results/general/weighted_diagonal_dominant_convergence/LEAN_AUDIT.md",
+      "target": "AGENT3_LEAN_REBUILD.json",
+      "exists": true
+    },
+    {
+      "source": "results/general/weighted_diagonal_dominant_convergence/LEAN_AUDIT.md",
+      "target": "ROOT_LEAN_REBUILD.json",
+      "exists": true
+    },
+    {
+      "source": "results/general/weighted_diagonal_dominant_convergence/LEAN_AUDIT.md",
+      "target": "AGENT3_BOTH_BUILD_RECONCILIATION.json",
+      "exists": true
+    },
+    {
+      "source": "results/general/weighted_diagonal_dominant_convergence/LEAN_AUDIT.md",
+      "target": "../../../proofs/general/weighted_diagonal_dominant_convergence/VERIFICATION.md",
+      "exists": true
+    },
+    {
+      "source": "proofs/general/weighted_diagonal_dominant_convergence/VERIFICATION.md",
+      "target": "../../../results/general/weighted_diagonal_dominant_convergence/LEAN_SOURCE_MANIFEST.json",
+      "exists": true
+    },
+    {
+      "source": "proofs/general/weighted_diagonal_dominant_convergence/VERIFICATION.md",
+      "target": "../../../lean/general/weighted_diagonal_dominant_convergence/WeightedConvergence.lean",
+      "exists": true
+    },
+    {
+      "source": "proofs/general/weighted_diagonal_dominant_convergence/VERIFICATION.md",
+      "target": "../../../lean/general/weighted_diagonal_dominant_convergence/WeightedAllPairs.lean",
+      "exists": true
+    },
+    {
+      "source": "proofs/general/weighted_diagonal_dominant_convergence/VERIFICATION.md",
+      "target": "../../../lean/general/weighted_diagonal_dominant_convergence/WeightedOriginal.lean",
+      "exists": true
+    },
+    {
+      "source": "proofs/general/weighted_diagonal_dominant_convergence/VERIFICATION.md",
+      "target": "../../../results/general/weighted_diagonal_dominant_convergence/AGENT3_FINAL_GATES.json",
+      "exists": true
+    },
+    {
+      "source": "proofs/general/weighted_diagonal_dominant_convergence/VERIFICATION.md",
+      "target": "../../../results/general/weighted_diagonal_dominant_convergence/FORMAL_REPORT.md",
+      "exists": true
+    },
+    {
+      "source": "results/general/diagonal_dominant_symmetric_convergence/FORMAL_REPORT.md",
+      "target": "REPORT.md",
+      "exists": true
+    },
+    {
+      "source": "results/general/diagonal_dominant_symmetric_convergence/FORMAL_REPORT.md",
+      "target": "../../../lean/general/weighted_diagonal_dominant_convergence/WeightedSymmetricClients.lean",
+      "exists": true
+    },
+    {
+      "source": "results/general/diagonal_dominant_symmetric_convergence/FORMAL_REPORT.md",
+      "target": "../weighted_diagonal_dominant_convergence/LEAN_SOURCE_MANIFEST.json",
+      "exists": true
+    },
+    {
+      "source": "results/general/diagonal_dominant_symmetric_convergence/FORMAL_REPORT.md",
+      "target": "../weighted_diagonal_dominant_convergence/FORMAL_REPORT.md",
+      "exists": true
+    },
+    {
+      "source": "results/general/diagonal_dominant_symmetric_convergence/FORMAL_REPORT.md",
+      "target": "../weighted_diagonal_dominant_convergence/AGENT3_FINAL_GATES.json",
+      "exists": true
+    },
+    {
+      "source": "results/general/diagonal_dominant_symmetric_convergence/FORMAL_REPORT.md",
+      "target": "../../../proofs/general/weighted_diagonal_dominant_convergence/VERIFICATION.md",
+      "exists": true
+    }
+  ],
+  "local_link_count": 29,
+  "all41_final_frozen_files_held": true,
+  "all1009_prior_entries_held": true,
+  "old_weighted13_and_uniform16_analytic_REPORT_bytes_held": true,
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "author_final_gates_sha256": "72a60dcc146f80c69b14da5be0efea4cee2d66e51c1993a40ff29e9cf5b41661",
+  "root_final_gates_sha256": "af730266678546614db7200805f8437fa99f835b2edf3579a04a58377ea519b2",
+  "new_compiler_or_solver": false
+}

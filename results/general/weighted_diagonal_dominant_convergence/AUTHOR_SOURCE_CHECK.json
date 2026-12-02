@@ -1,0 +1,33 @@
+{
+  "recorded_utc": "2026-11-17T08:31:12.869612+00:00",
+  "author": "Agent2",
+  "status": "COMPLETE_BEFORE_USE_WEIGHTED_FINITE_INEQUALITY_AND_ACTUAL_ALL_HISTORY_PROOF_FULL_PEER_GATES_PENDING",
+  "proof": "proofs/general/weighted_diagonal_dominant_convergence/PROOF.md",
+  "sha256": "3b79d19445683f2f7e0375d567198806b888d8cc368490d72976a9d87c5b66c8",
+  "sections": 6,
+  "lines": 281,
+  "scope": "ANY finite positive probability weights c_i,b>=0,literal generally nonsymmetric H_ij=c_j+b*delta_ij,BOTH ORIGINAL targets C*c at ANY C>0,EVERY positive original auxiliary and cumulative pair: actual limit C*c_i*H_ij/(1+b),explicit positive factors and BOTH margins. Exact positive row/column gauges and J+diag(beta_i) at matching c_i proportional1/beta_i follow. No independent arbitrary targets/general positive kernel conclusion.",
+  "author_checks": [
+    "Retains literal H transpose and actual probability row factor c*wtilde. Fixed target ratio rho=mu/c is distinguished from actual marginal mu.",
+    "Weighted finite proof uses E_c p=E_c z=1, fixed V and direct scalar completed-square8. Number of labels is never confused with the effective unit weight mass; no rational replication assumption.",
+    "Weighted Cauchy/AMGM/MVT prove exact strict A/B>=exp(E_c log rho) independently for all positive normalized p,z.",
+    "Canonical previous wtilde=1/(H oldbare) gives SAME old/next traces WZ*A/WZ*B, actual Rnext/R=1/rho, exact -L drift and sharp Gamma>=log(1+b).",
+    "cmin>0 gives actual p>=B0^-1 and honest two-produced z>=B0^-3; fixed positive compactness and unique loss zero prove WHOLE history convergence with no entry/velocity/work premise.",
+    "Canonical ORIGINAL Q0=1/v,Q1=ones and reconstruction19 keep original H/C/c/v and exact indices; raw scale cancels by homogeneity, yielding positive factors and BOTH C*c margins.",
+    "Exact gauges and heterogeneous diagonal corollary rederived; uniform core is c_i=1/N,b_weighted=b_uniform/N, not the same scalar convention."
+  ],
+  "unchanged_core": {
+    "manifest": "results/general/diagonal_dominant_symmetric_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+    "sha256": "f519435d9461edba05dfbb2807f0336c3213fdd29a37244a2496db63a5c41380",
+    "all_sixteen_pins_held": 16
+  },
+  "dependency_pins": {
+    "proofs/general/diagonal_dominant_symmetric_convergence/TRACE_ENTROPY_INEQUALITY.md": "18ada92a2cccb2e8c6d9f8cfc119c04b763119e428d754a73a25ead533906f59",
+    "proofs/general/diagonal_dominant_symmetric_convergence/PROOF.md": "0f21fad376061440afbd4252b3962781e085348c88842bc1b18591260746ff03",
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8"
+  },
+  "execution": "Mathematical proof writing and text/source hashing only. No project import, coefficient program, solver, numerical/interval/control/orbit or compiler.",
+  "specialized_Lean": "PENDING; no new implementation."
+}

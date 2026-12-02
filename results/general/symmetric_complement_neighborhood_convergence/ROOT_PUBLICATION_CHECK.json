@@ -1,0 +1,51 @@
+{
+  "recorded_utc": "2026-11-17T07:03:03.363708+00:00",
+  "status": "PASS_ANALYTIC_PUBLICATION_SOURCE_AND_REAL_MARKDOWN_LINK_CHECK",
+  "manifest_sha256": "be1bda886e58d497ac9e8b56c66a17f2d4d4a90bf5faf923c16d07c9b281d841",
+  "files_checked": 13,
+  "all_source_hashes_held": true,
+  "local_links_checked": [
+    {
+      "source": "proofs/general/symmetric_complement_neighborhood_convergence/PROOF.md",
+      "target": "../../../lean/general/rank_two_neighborhood_convergence/PhysicalLocalCoordinates.lean"
+    },
+    {
+      "source": "proofs/general/symmetric_complement_neighborhood_convergence/PROOF.md",
+      "target": "../../../lean/general/rank_two_neighborhood_convergence/ConjugatedPhysicalFamily.lean"
+    },
+    {
+      "source": "proofs/general/symmetric_complement_neighborhood_convergence/PROOF.md",
+      "target": "../../../lean/general/rank_two_neighborhood_convergence/FixedBallAttraction.lean"
+    },
+    {
+      "source": "proofs/general/symmetric_complement_neighborhood_convergence/PROOF.md",
+      "target": "../../../lean/general/rank_two_neighborhood_convergence/OriginalNeighborhood.lean"
+    },
+    {
+      "source": "proofs/general/symmetric_complement_neighborhood_convergence/PROOF.md",
+      "target": "../global_convergence_openness/PROOF.md"
+    },
+    {
+      "source": "proofs/general/symmetric_complement_neighborhood_convergence/PROOF.md",
+      "target": "../../3x3/symmetric_complement_convergence/PROOF.md"
+    },
+    {
+      "source": "proofs/general/symmetric_complement_neighborhood_convergence/PROOF.md",
+      "target": "../three_block_symmetric_complement_convergence/PROOF.md"
+    },
+    {
+      "source": "results/general/symmetric_complement_neighborhood_convergence/REPORT.md",
+      "target": "../../../proofs/general/symmetric_complement_neighborhood_convergence/PROOF.md"
+    },
+    {
+      "source": "results/general/symmetric_complement_neighborhood_convergence/REPORT.md",
+      "target": "ANALYTIC_SOURCE_MANIFEST.json"
+    },
+    {
+      "source": "results/general/symmetric_complement_neighborhood_convergence/REPORT.md",
+      "target": "ANALYTIC_FINAL_GATES.json"
+    }
+  ],
+  "scanner_correction": "Initial suffix-only link scanner mistook mathematical F^[2](X) for a Markdown link. Corrected to require a real bracketed label without the preceding exponent marker. No frozen source, report, audit, manifest or mathematical statement changed.",
+  "README_held": true
+}

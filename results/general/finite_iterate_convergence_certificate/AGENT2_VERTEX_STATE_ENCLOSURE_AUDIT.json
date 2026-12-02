@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "agent": "Agent2",
+  "completed_at_utc": "2026-11-17 02:23:16 UTC",
+  "audit_kind": "full_independent_before_code_analytic_read",
+  "source": "proofs/general/finite_iterate_convergence_certificate/VERTEX_STATE_ENCLOSURE.md",
+  "source_sha256": "213c79dec8ea0c6dd04f5c68c8781a2ddf41e0f5b6ed60f359a9dfb2bb364f32",
+  "sections_fully_read": 6,
+  "lines": 166,
+  "verdict": "PASS",
+  "checks": [
+    "The actual independent diagonal model and original uniform common-total targets are retained. The reference K0 value is evaluated at the SAME signed state, not a midpoint state or an unaccounted replacement of the physical parameters.",
+    "At the base all corrected minors satisfy M01=A/2 and eta=0. The exact common positive L gives partial_z0=-L(z1+2) and partial_z1=L(z0-1).",
+    "Chaining to all four ordinary signed coordinates gives the displayed expressions. In X_x the first term is nonnegative because e>=-1/2 and the remaining terms are positive. In X_y the f-dependent term is nonpositive because f>=-1/2 and the remaining terms are negative.",
+    "For fixed x,y, the e/f derivative signs depend only on y/x^2. Thus monotone x/y reduction followed by endpoint e/f optimization proves the whole-rectangle reference extrema occur at state vertices. Degenerate intervals and z0=1 are included.",
+    "Every vertex is an exact dyadic endpoint of the full Y; point-state interval evaluation therefore encloses the true reference value there. Full physical guards are retained.",
+    "Entrywise K0<=Kd<=(1+delta)K0 implies the same relative factor on row masses and reciprocal column sums. The actual quotient is consequently within kappa squared of its SAME-input reference value for all independent diagonal parameters.",
+    "The first actual state value intersects natural, vertex-relative and global bounds. The actual uncertain small-eta E output remains unchanged, and next previous coordinates copy OLD current. No actual derivative or return product is claimed in this value-only variant.",
+    "Parameter-error width at fixed delta need not vanish under subdivision. Retaining the OLD natural interval is explicitly necessary and preserves its uniform finite-graph consistency through a valid subinterval intersection.",
+    "All extra vertex denominators have positive minima on the common physical compact domain, and the residual lower guards have a strict margin from -1/2 at actual prefixes. Both full mesh and precision refinement therefore retain completeness.",
+    "The ordinary terminal-entry theorem, stage zero through N, all seven input coordinates, exact closed coverage, source authentication and no-success/no-efficiency scope are retained."
+  ],
+  "execution_attribution": {
+    "source_text_and_sha256_reads_only": true,
+    "new_module_imports_or_controls": 0,
+    "state_or_interval_evaluations": 0,
+    "candidate_or_numeric_runs": 0,
+    "solver_or_compiler_runs": 0
+  },
+  "scope": "Additional proved value enclosure and before-code route only. No complete cover, entry time, speedup, positive global parameter radius or production arithmetic binding is supplied."
+}

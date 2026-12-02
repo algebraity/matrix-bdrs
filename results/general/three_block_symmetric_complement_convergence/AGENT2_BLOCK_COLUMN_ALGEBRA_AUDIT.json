@@ -1,0 +1,29 @@
+{
+  "recorded_utc": "2026-11-17T07:59:03.457573+00:00",
+  "reviewer": "Agent2",
+  "status": "PASS_FULL_149_LINE_SEMANTIC_MATHEMATICAL_AND_ACTUAL_API_SOURCE_REVIEW",
+  "source": "lean/general/three_block_symmetric_complement_convergence/BlockColumnAlgebra.lean",
+  "sha256": "6150d6131ccf574c7b7cbf02c7acb2e5483c2450cfa5628a5ae7735b73a8ee57",
+  "lines_read": 149,
+  "checks": [
+    "All finite types remain generic; fiber surjectivity and positive e,c prove strict fiber masses, pushes, weights and lifts. No Fin2-only grouping theorem is imported.",
+    "Independently rederived G(L(U))=U by exact weighted fiber sums, including required nonzero e and positive fiber-mass denominators.",
+    "Literal row denominator identity is finite fiber redistribution. Actual column denominator is exactly e_j times the grouped denominator, with fixed positive row masses retained.",
+    "All-positive-input ordinary response equality S_H(z)=L(S_B(Gz)) is proved before any produced-image assumption. G response equality and output-image membership follow exactly.",
+    "Extrapolation identity is only asserted for histories ALREADY of positive lifted form. The proof uses OLD denominator U_n and positive fixed weight; no claim that grouping arbitrary initial extrapolation commutes is made.",
+    "Actual installed project definitions use extrap Q n=Q_(n+1)^2/Q_n. Reviewed imported generic fiberMass/sum_fibers and projective row/column/output positivity signatures; all binder and index choices agree.",
+    "Read root incremental status without executing it: recorded71998 actual consumedEXIT0, seven printed tops exactly propext/Classical.choice/Quot.sound. This gate does not claim an independent cold or final whole-family binding."
+  ],
+  "dependency_pins": {
+    "lean/mxn/positive_column_splitting/PositiveColumnSplit.lean": "6ff3c6057f30c90a2e3e53be2fb3c1b6a16a2002aa0f714b249ec20fe4321f98",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "proofs/general/three_block_symmetric_complement_convergence/FORMAL_ROUTE.md": "802e1a8a5399654c189af1c44e3b5dce6040b84788e34c8604b76696e32bc712"
+  },
+  "incremental_evidence": {
+    "path": "results/general/three_block_symmetric_complement_convergence/ROOT_BLOCK_COLUMN_INCREMENTAL_STATUS.json",
+    "sha256": "553af39d47a9aa1361bf018506bd452da967a6e36b7e7daac6fe849ba5a7529a"
+  },
+  "scope": "Finite-generic exact block-column algebra only; physical all-pair grouping prefix and final original whole-family clients remain separate.",
+  "execution": "Text/API reads, source hashing and audit serialization only; no compiler, imports, controls, solver or numerical execution."
+}

@@ -1,0 +1,49 @@
+{
+  "recorded_utc": "2026-11-17T16:20:16.156068+00:00",
+  "author": "Root",
+  "status": "PASS_POST_FREEZE_FULL_PUBLIC_REPORT_VERIFICATION_SCOPE_EXACT_COPIES_ALL_PINS_AND_LOCAL_LINKS",
+  "manifest": {
+    "path": "results/4xn/temporal_row_compression/ANALYTIC_SOURCE_MANIFEST.json",
+    "sha256": "341c3e3f4fdae9ed607dd8f078d42680d14eb5b62868f89bf9fe96b58de3db72"
+  },
+  "pins_checked": 13,
+  "exact_copies_checked": 5,
+  "independent_full_math_gates": 3,
+  "prior_manifests_authenticated_in_source_check": 36,
+  "prior_reference_entries_with_overlap": 1759,
+  "local_links": [
+    {
+      "from": "results/4xn/temporal_row_compression/REPORT.md",
+      "target": "../../2xn/global_arc_reflection/CHORD_GLOBAL_REPORT.md"
+    },
+    {
+      "from": "results/4xn/temporal_row_compression/REPORT.md",
+      "target": "../../../proofs/4xn/temporal_row_compression/PROOF.md"
+    },
+    {
+      "from": "results/4xn/temporal_row_compression/REPORT.md",
+      "target": "FINAL_MATH_GATES.json"
+    },
+    {
+      "from": "results/4xn/temporal_row_compression/REPORT.md",
+      "target": "AUTHOR_SOURCE_RECORD.json"
+    },
+    {
+      "from": "results/4xn/temporal_row_compression/REPORT.md",
+      "target": "PUBLIC_SOURCE_EQUIVALENCE.json"
+    },
+    {
+      "from": "results/4xn/temporal_row_compression/REPORT.md",
+      "target": "VERIFICATION.md"
+    },
+    {
+      "from": "results/4xn/temporal_row_compression/REPORT.md",
+      "target": "ANALYTIC_SOURCE_MANIFEST.json"
+    }
+  ],
+  "README_held": true,
+  "specialized_Lean": "PENDING",
+  "global_five_row_goal": "ACTIVE_OPEN",
+  "mathematical_execution": false,
+  "errors": []
+}

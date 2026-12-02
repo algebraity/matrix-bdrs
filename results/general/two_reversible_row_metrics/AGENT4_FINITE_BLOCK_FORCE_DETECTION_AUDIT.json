@@ -1,0 +1,20 @@
+{
+  "status": "PASS_FULL_ANALYTIC_BEFORE_USE",
+  "reviewer": "Agent4",
+  "reviewed_utc": "2026-11-17T03:28:54.044205+00:00",
+  "source": "proofs/general/two_reversible_row_metrics/FINITE_BLOCK_FORCE_DETECTION.md",
+  "sha256": "984057276608de9f39e4597e377925714a271e6301c521a2b6930089221882fc",
+  "sections_read": 6,
+  "lines_read": 209,
+  "checks": [
+    "The actual produced mean-zero absorber with Rpos=sqrt3*(L+2A) supplies both endpoints of the N-step position telescope; N=ceil(2048Rpos)+1 and d<=1/[4096(N+1)] imply next velocity<=5/4096<1/256.",
+    "The same-kernel cycle-cancellation bound and d<=tauE/1536,t<=tauE/1152 yield Eoff<=tauE/64, actual output V<=4Eoff, and W<=384d+288t<=tauE/2.",
+    "Combining output potential and kinetic bounds puts the FIRST output in the invariant actual terminal sublevel after any N consecutive small forces; there is no assumed future friction or reference orbit.",
+    "An avoiding block has a force>d; zero coordinate mean gives a raw log-ratio gap>d/sqrt3. Exact three-column product maximization and elementary exponential/logarithm bounds imply one KL>=d^2/72.",
+    "Every-step actual Gamma loss>=KL/2-error with error<=d^2/(288N) pays at least d^2/288 per avoiding block, contradicting a fixed lower bound after finitely many blocks.",
+    "The precise proposed current-bare Gamma and constants100eta/a+32epsilon*C match the now independently reviewed e122ca35 switched proof, while this paper correctly keeps that separate physical inequality conditional.",
+    "For fixed positive six coefficients, N=O(L),d is eventually a positive constant times1/L, and eta=exp(-L^(9/10)) makes every stated error smaller than the required inverse-cubic threshold for all sufficiently large L.",
+    "No periodicity alternative, numerical epsilon radius, executable control, interval certificate, or formal/unrestricted-rank-three conclusion is asserted."
+  ],
+  "execution": "Complete paper/source and hash review with independent hand derivations only; no numerical, interval, arithmetic-control, compiler or solver execution."
+}

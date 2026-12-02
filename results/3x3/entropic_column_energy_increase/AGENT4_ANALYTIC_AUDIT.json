@@ -1,0 +1,19 @@
+{
+  "recorded_utc": "2026-11-17T05:41:37+00:00",
+  "reviewer": "agent4_literature",
+  "status": "PASS_FULL_FIVE_SECTION_MATHEMATICAL_AND_SEMANTIC_REVIEW",
+  "source": ".work/root-entropic-column-energy-physical-guard.md",
+  "sha256": "62eb03cb5a57c19f0329f4d6a7e2fb4afc3ecdd00bad74afe19c9170129e4b10",
+  "lines_fully_read": 216,
+  "checks": [
+    "The positive full-rank rational family K=J-(1-u^-8)I, original targets (S,S,S), canonical cumulative seeds and positive auxiliary are bound to the SAME literal original history. The positivity bounds hold for every real u>=2.",
+    "Independent direct row/column denominators reproduce f_delta, the actual probability joint and both column marginal formulas. Common profile scales cancel without changing K or targets.",
+    "All four bare/output indices and the paper's shifted p/E indices are correct. The compared energies are original output three to output four, equivalently E5-E4 in ENTROPIC_COLUMN_WORK.",
+    "The conditional divergence uses old-column marginal weights and the old||new orientation. The same-row joint chain rule identifies it exactly with D_Psi, rather than old row Jensen kinetic or the arithmetic barrier kinetic.",
+    "The four asymptotic constants 1/4, 1/16, 1/64 and 1/1024 follow from the explicit rational response. Both earlier joints approach the same stated boundary joint.",
+    "The rational-rate lemma genuinely resolves the zero-entry KL issue: every eventual positive rational entry has a power asymptotic, log ratios grow at most logarithmically, and entries with zero limit vanish at a positive integer power rate.",
+    "The limiting fourth marginal is exactly (1024,1024,4099)/6147. Entropy differentiation gives a limiting gap at least log(4)/6147>1/6147. Nonnegativity of the next conditional kinetic yields the stated liminf and eventual gain >1/12294 for every sufficiently large integer u."
+  ],
+  "scope": "An existence proof of physical one-step increase for the EXACT dual-column entropy energy on an explicit rational positive 3x3 canonical history. No finite u threshold has been evaluated. The cumulative work budget, convergence, and the distinct unoptimized arithmetic barrier energy remain undecided.",
+  "no_solver_compiler_numerical_energy_evaluation_or_external_theorem_used": true
+}

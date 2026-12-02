@@ -1,0 +1,141 @@
+{
+  "recorded_utc": "2026-11-17T06:56:50.149714+00:00",
+  "reviewer": "root",
+  "status": "PASS_FULL_17_BODY_2007_LINE_MATHEMATICAL_SEMANTIC_SOURCE_AND_ACTUAL_API_GATE",
+  "manifest_sha256": "08a6001fc7cb630386127e5cffe2919291a57c1f05e93a979651a1d5281c4f98",
+  "files_checked": 141,
+  "custom_modules": 134,
+  "actual_local_import_edges_checked": 200,
+  "driver_exact_dependency_order_and_shell_syntax": true,
+  "actual_top_import_closure_exact": true,
+  "new_sources_fully_read": {
+    "lean/3x3/symmetric_complement_convergence/ComplementAllPairs.lean": {
+      "sha256": "82badd2f0ee31283193b91b4d6cd9a36d18e31586842dd391b43d3b67fa4678b",
+      "lines": 117
+    },
+    "lean/3x3/symmetric_complement_convergence/ComplementAxis.lean": {
+      "sha256": "7103f9b63f0aa00a026f4c9af5f95e89be9fa065ce947f1d20fed0d245bc2d15",
+      "lines": 165
+    },
+    "lean/3x3/symmetric_complement_convergence/ComplementAxisScalar.lean": {
+      "sha256": "d2420f6276c5ea8defe1e6dba185c54029fa61bd11250d8dda00279ff74ce0e8",
+      "lines": 119
+    },
+    "lean/3x3/symmetric_complement_convergence/ComplementClusterEntry.lean": {
+      "sha256": "6bfac6fcec61b5878516041750d631a1b83ae7859f508e5e247a616d4d791531",
+      "lines": 31
+    },
+    "lean/3x3/symmetric_complement_convergence/ComplementFiveLabels.lean": {
+      "sha256": "4585f3bee216b0d81f7b8a277277a350aff0b5dd1d2c1ad1d28a9c4f1ead73a7",
+      "lines": 109
+    },
+    "lean/3x3/symmetric_complement_convergence/ComplementLocalBasin.lean": {
+      "sha256": "968ce2895af89912e1348ca74aa2eb6eff5ba9adbd85bd39e51e294c1b931d76",
+      "lines": 120
+    },
+    "lean/3x3/symmetric_complement_convergence/ComplementLogResponse.lean": {
+      "sha256": "e349e3798bd382082aa9e8fc92e1ee36ac3a8c82414e877388c37a49728b6736",
+      "lines": 106
+    },
+    "lean/3x3/symmetric_complement_convergence/ComplementOriginalConvergence.lean": {
+      "sha256": "38ee00243a63383d0ce7b8f822e04aef1dd334ff06ef57bfe4ca24737ae30b46",
+      "lines": 74
+    },
+    "lean/3x3/symmetric_complement_convergence/ComplementPairPowers.lean": {
+      "sha256": "be8d3e323864d093bd227428c00c052013791a5656c87ad81d1e9791ed071613",
+      "lines": 235
+    },
+    "lean/3x3/symmetric_complement_convergence/ComplementPairStorage.lean": {
+      "sha256": "01ea13bbe75daae73cd60558e4eeaf142ccf134ed8275a619bb6dc65e311393b",
+      "lines": 123
+    },
+    "lean/3x3/symmetric_complement_convergence/ComplementParameters.lean": {
+      "sha256": "0000776adc225f36bb1b7b65347de6a53d176cd42792d9c5e9735fa7233c610e",
+      "lines": 93
+    },
+    "lean/3x3/symmetric_complement_convergence/ComplementProducedSynchronization.lean": {
+      "sha256": "d72408860f7085a133f80d4496a62f074c8d93103e786ec4345e0c5c252ae30a",
+      "lines": 71
+    },
+    "lean/3x3/symmetric_complement_convergence/ComplementResponse.lean": {
+      "sha256": "66dea886674eb98ecf82d9b7a659c7ac660cd581e740a4267280545a02d3bd66",
+      "lines": 109
+    },
+    "lean/3x3/symmetric_complement_convergence/ComplementResponseAlgebra.lean": {
+      "sha256": "bd4db216328d69c173b4226394c412a32eef4e264fa13ddcbc00785a99df3c99",
+      "lines": 116
+    },
+    "lean/3x3/symmetric_complement_convergence/ComplementResponseBounds.lean": {
+      "sha256": "f6ad3a2615ad218299b6325b9f48e5ca3796f28d13b51dd4a66b88ee0f41b891",
+      "lines": 161
+    },
+    "lean/3x3/symmetric_complement_convergence/ComplementSector.lean": {
+      "sha256": "2499cbb17304853c3104201d86f86f7b2e9bbad99dd29dae8830a9325c42cb01",
+      "lines": 129
+    },
+    "lean/3x3/symmetric_complement_convergence/ComplementSynchronization.lean": {
+      "sha256": "1e271dc51757575dc73804a8da4b3e23ea3c2db47725d15e73f444438d937de9",
+      "lines": 129
+    }
+  },
+  "semantic_checks": [
+    "Actual all-output polynomial bounds and strict sign preservation, real sSup all-gain invariant storage, honest Q2..Q6 produced five-state synchronization verified.",
+    "Literal Mobius coefficient positivity/determinant/global slope/bounded range derive frozen scalar ALL-orbit convergence, exact pair axis invariant and anchor reconstruction verified.",
+    "Local stability/frame/C1/closed-ball MVT/Banach zero uniqueness and genuine finite-cluster entry are derived for SAME actual positive kernel; no circular generic global theorem.",
+    "Common positive-K compact two-step absorption, exact synchronized coordinate functionals at actual cluster, actual axis orbit attraction and whole-history convergence checked; a=0 exact two-step-zero case included.",
+    "Canonical original recurrence keeps SAME H=kernel a, arbitrary original positive v and arbitrary positive original total C. Raw/uniform target cancellation is derived and R1_original yields explicit C/[3(3-a)] limit, positive factors and BOTH original uniform margins.",
+    "No supplied scalar tail, gain, rank, local entry/stability, energy/work budget, fixed label, periodicity or future velocity assumption remains. Nonnegative a=1 is analytic only; no general positive3x3/3xn/mx3 claim."
+  ],
+  "printed_named_tops": [
+    "BDRS.SymmetricComplement.ordinary_ratio_envelope",
+    "BDRS.SymmetricComplement.produced_low_gap",
+    "BDRS.SymmetricComplement.phi_sector",
+    "BDRS.SymmetricComplement.bootstrap_log_margin",
+    "BDRS.SymmetricComplement.pairTerm_bdd",
+    "BDRS.SymmetricComplement.pairTerm_zero_gain_bound",
+    "BDRS.SymmetricComplement.pairTerm_box_bound",
+    "BDRS.SymmetricComplement.pairStorage_gain_contract",
+    "BDRS.SymmetricComplement.actual_pair_gain",
+    "BDRS.SymmetricComplement.real_tube_converges",
+    "BDRS.SymmetricComplement.actual_history_gap_converges_of_tail",
+    "BDRS.SymmetricComplement.five_labels_small_pair",
+    "BDRS.SymmetricComplement.actual_history_some_pair_synchronizes",
+    "BDRS.SymmetricComplement.axis_scalar_orbit_converges",
+    "BDRS.SymmetricComplement.ordinary_axis_logGap",
+    "BDRS.SymmetricComplement.exact_axis_attracted",
+    "BDRS.SymmetricComplement.actual_open_local_basin",
+    "BDRS.SymmetricComplement.attracted_cluster_implies_attraction",
+    "BDRS.SymmetricComplement.complement_all_pairs_attracted",
+    "BDRS.SymmetricComplement.actual_symmetric_complement_original_converges",
+    "BDRS.SymmetricComplement.actual_symmetric_complement_positive_scaling_limit"
+  ],
+  "new_source_custom_axiom_and_sorry_scan_clear": true,
+  "inherited": [
+    {
+      "manifest": "results/general/rank_two_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+      "files": 132,
+      "held": true
+    },
+    {
+      "manifest": "results/3x3/diagonal_trace_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "ac1b6a6f1a72969eee0f8d792f35098dbd3759ed09bab4c9ad1ab83d992bb4c5",
+      "files": 68,
+      "held": true
+    },
+    {
+      "manifest": "results/general/finite_iterate_convergence_certificate/TERMINAL_ENTRY_LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c9901e6d3be7fdbafd4e775415dc01393e5f47b1865d91ec4b651f9df8dab09",
+      "files": 153,
+      "held": true
+    },
+    {
+      "manifest": "results/general/produced_posterior_kinetic_payment/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb",
+      "files": 26,
+      "held": true
+    }
+  ],
+  "README_held": true,
+  "whole_cold_build_status": "PENDING_SEPARATE_OWNED_RUN"
+}

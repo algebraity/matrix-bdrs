@@ -1,0 +1,22 @@
+{
+  "recorded_utc": "2026-11-17T07:20:37.257324+00:00",
+  "reviewer": "agent4_literature",
+  "status": "PASS_FULL_55_LINE_MATHEMATICAL_SEMANTIC_ACTUAL_API_SOURCE_PREREAD",
+  "source": "lean/general/symmetric_complement_neighborhood_convergence/ComplementTargetScale.lean",
+  "sha256": "b1078fe97a55fa96a29080b0ae0e24c7e746ef1146f7d47ab4c8784020927003",
+  "lines_fully_read": 55,
+  "checks": [
+    "Actual positive exp input is derived for every real anchored x. Both output coordinate and anchor use unchanged logMap_eq_log_sinkhorn and literal sinkhorn_uniform_eq; the common positive ORIGINAL target scale cancels exactly, not merely in a limiting recurrence.",
+    "logColumnMap equality holds in the actual anchored subtype for ANY chosen anchor. Function extensionality derives equality of WHOLE current-first pair maps before transferring their finite iterates.",
+    "Literal fixed ones at targets C/3 is derived from exact common-scale cancellation and ordinary_ones; no supplied balancing or fixed-column premise remains.",
+    "Actual ALL-pair attraction at ORIGINAL C follows from the completed frozen arbitrary-positive complement_all_pairs_attracted by true pair FUNCTION equality. Final hypotheses are only 0<=a<1,C>0 and arbitrary pair; a0 included, a1 excluded.",
+    "Exactly the already closed fe1 route scope. No nearby target total normalization, changed original K/start, analytic-only block base, work/entry premise or new global theorem is introduced."
+  ],
+  "dependency_pins": {
+    "lean/3x3/symmetric_complement_convergence/ComplementOriginalConvergence.lean": "38ee00243a63383d0ce7b8f822e04aef1dd334ff06ef57bfe4ca24737ae30b46",
+    "lean/3x3/symmetric_complement_convergence/ComplementAllPairs.lean": "82badd2f0ee31283193b91b4d6cd9a36d18e31586842dd391b43d3b67fa4678b",
+    "lean/3x3/symmetric_complement_convergence/ComplementParameters.lean": "0000776adc225f36bb1b7b65347de6a53d176cd42792d9c5e9735fa7233c610e",
+    "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean": "994f1e0ecb38e8c5f63aee4a9444b01bdf2d74abfeeb1ec5e1cfcb5c1bbfecdf"
+  },
+  "execution": "Full source/API/math review only; no compiler/Lean/solver/control/numerical execution. Root owns reported incremental kernel receipt."
+}

@@ -1,0 +1,59 @@
+{
+  "recorded_utc": "2026-11-17T09:43:40.872934+00:00",
+  "status": "COMPLETE_FULL_UNCONDITIONAL_WEIGHTED_ORIGINAL_AND_ALL_PAIR_LEAN_CERTIFICATION_ALL_REQUIRED_GATES_CLOSED",
+  "manifest": {
+    "path": "results/general/weighted_diagonal_dominant_convergence/LEAN_SOURCE_MANIFEST.json",
+    "sha256": "b1c251027c1e561726ef6180e0852e785e7c42f99f31a9d76761cdef050e2f17"
+  },
+  "new_sources": 17,
+  "new_lines": 1915,
+  "complete_modules": 28,
+  "files": 41,
+  "actual_import_edges": 34,
+  "all_named_tops": 45,
+  "allowed_raw_and_unique_axiom_reports_per_build": 67,
+  "all_45_tops_exact_Std3": true,
+  "full_source_gate_receipts": {
+    "ROOT_LEAN_SOURCE_AUDIT.json": "ec3d7c752ab36af2f29fcac125435cda71ec45ff8b8e3222a2fee71d5a586df2",
+    "AGENT2_LEAN_SOURCE_AUDIT.json": "65009b38e0c90d9bf11e3dc90868538bd9617a8243ae15460257abe87d658b7e",
+    "AGENT3_LEAN_SOURCE_AUDIT.json": "3c44ad6bcae070a54f95e129d1eb7c2cc8edf516f56738cfdac959c8284b985e",
+    "AGENT4_LEAN_AUDIT.json": "f20f64d61b129c440917e37f2191279caa452d2645be3332d168f113ae514345",
+    "AGENT4_LEAN_FROZEN_CHECK.json": "db5ac2ca4636eb42b0046ed82dcf31765015e1a83de372c18af78c37265f8fdf"
+  },
+  "independent_cold_receipts": {
+    "AGENT3_LEAN_REBUILD.json": "9c045f6765004a104ee425ba3364d8f7b83abd1f4639e55f4d8d36c5d995ee8c",
+    "ROOT_LEAN_REBUILD.json": "32e84b6d1f7ae4d45320e72835acce7b714b95442b66fa163de1218331827ca8"
+  },
+  "independent_both_build_reconciliation": {
+    "path": "results/general/weighted_diagonal_dominant_convergence/AGENT3_BOTH_BUILD_RECONCILIATION.json",
+    "sha256": "cbb0819099d727f884007e8ca8dd42e8c119293cf407452573fee5a20fb6b81a"
+  },
+  "root_final_gates": {
+    "path": "results/general/weighted_diagonal_dominant_convergence/ROOT_FINAL_GATES.json",
+    "sha256": "af730266678546614db7200805f8437fa99f835b2edf3579a04a58377ea519b2"
+  },
+  "both_logs_and_all28_objects_byte_identical": true,
+  "common_log_sha256": "f9f3771462bcfd5d1e4dad66a0b07df5222c4374862dc6045854576f9a7f2997",
+  "actual_terminal_ownership": {
+    "Agent3": {
+      "handle": 75840,
+      "actual_exit": 0,
+      "terminal_consumed": true,
+      "started_utc": "2026-11-17T09:34:55.757827Z",
+      "stopped_utc": "2026-11-17T09:36:40.193639Z",
+      "evidence": "Actual owned tool terminal result consumed by Agent3."
+    },
+    "Root": {
+      "handle": 34937,
+      "actual_exit": 0,
+      "terminal_consumed": true,
+      "started_utc": "2026-11-17T09:39:20.017589Z",
+      "stopped_utc": "2026-11-17T09:41:04.765706Z",
+      "evidence": "Explicit parent owner terminal/consumption message plus actual root rebuild/final gate; Agent3 did not poll root handle."
+    }
+  },
+  "all1009_prior_entries_and_README_held": true,
+  "scope": "ANY finite nonempty label type, arbitrary positive REAL probability weights c, b>=0 and C>0: literal H_ij=c_j+b*delta_ij at BOTH ORIGINAL targets C*c, EVERY positive original auxiliary and ALL positive cumulative pairs converge. Derives exact SAME-H limit C*c_i*H_ij/(1+b), positive factors and BOTH original margins. Exact arbitrary positive row/column gauges, heterogeneous symmetric J+diag(beta_i) at matching targets proportional1/beta_i, and literal uniform J+b_uniform I on ANY finite dimension are unconditional clients. Full ordinary rank is DERIVED for b>0. No supplied scalar/energy/inverse/entry/compactness/decay/velocity/work/budget/future-history or rank-only premise. No independent arbitrary targets or unrestricted positive-kernel convergence claim.",
+  "scope_limit": "No independent arbitrary target vectors or unrestricted positive-kernel convergence. Negative weighted-complement analytic result requires a separate formal route and source chain.",
+  "no_goal_completion_claim": true
+}

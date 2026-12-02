@@ -1,0 +1,26 @@
+{
+  "recorded_utc": "2026-11-17T10:33:40.279285+00:00",
+  "status": "PASS_FULL_FIVE_SECTION_155_LINE_INDEPENDENT_MATHEMATICAL_AND_LITERAL_HISTORY_REVIEW",
+  "source": {
+    "path": ".work/agent4-path-velocity-bottleneck.md",
+    "sha256": "2ba8315bbbad880fecbd15cb7f4a5a61726759c59226ee0f1c34db7f9461de1d",
+    "lines": 155
+  },
+  "prerequisite": {
+    "path": "proofs/3x3/directed_path_boundary_convergence/PROOF.md",
+    "sha256": "2ece2c629b90e9dad391c1f45dd1fee3b641911a2a27cd048793887380b830c4",
+    "full_old_audit": "results/3x3/directed_path_boundary_convergence/AGENT3_ANALYTIC_AUDIT.json",
+    "current_prefix_and_velocity_formulas_reread": true
+  },
+  "checks": [
+    "Actual produced n>=2 inverse-output constraints A>1 and B>2(1-1/A) agree with literal path map and retain honest original raw scaling.",
+    "Direct ratio recurrence A_next=1+(alpha+1)/(1+1/beta) and B_next=(alpha+1)(beta+2)/(alpha+2+1/beta), and BOTH t-increment bounds independently rederived.",
+    "Maximal >2 excursion: first t<4, first H>2 and all later H double; subsequent reciprocal forcing sums strictly below2. Gives a<6 without global monotonicity or endpoint existence.",
+    "Second-edge excursion uses actual a_next*b_next<=1 and a_next>1/A_current, so B_current>1 whenever b_next>2 under outer ordering. First-step and geometric-tail argument valid; no post-crossing outer order assumed.",
+    "Literal next velocity formulas and middle upper bounds hplus<=h+v*k and hplus<=h+r/u independently cleared; produced guard covers both u halves, giving upper3M and kplus>k/2.",
+    "First finite outer crossing exists by the fully reviewed path proof; pre-crossing M<6k and poststep lower k/2 imply all upper36k at crossing, while a<6 implies h>k/6. Strict ratio216 and logJ0<log108 follow exactly.",
+    "Only first-collision-time bottleneck claimed; future release/endpoint damping, positive wrap and global positive-kernel convergence remain explicitly open."
+  ],
+  "execution_for_this_paper": false,
+  "frozen_sources_changed": false
+}

@@ -1,0 +1,17 @@
+{
+  "recorded_utc": "2026-11-17T07:56:09.913675+00:00",
+  "initial": {
+    "path": ".work/agent4-chiral-force-focus-initial-bac239b0.md",
+    "sha256": "bac239b0e5b96b85df51dc78fe06a29d3261df80ce8bf3a55375205740cc97aa",
+    "initial_author_record": ".work/agent4-chiral-force-focus-initial-source-record.json"
+  },
+  "current": {
+    "path": "proofs/3x3/circulant_cycle_convergence/CHIRAL_FORCE_FOCUS.md",
+    "sha256": "78a33e549db88a3793163fd668ae6dc7506f30b605a0376ff86a7bad9d1441cd",
+    "lines": 370
+  },
+  "reason": "Real theorem-scope correction before use:676/25 is TWO-ROW only and cannot justify this3x3 example. Earlier s=t,t>=5/26 coverage communication also WITHDRAWN. A2 requested the source and A3 independently flagged the scope error; author direct source check confirms it.",
+  "exact_scope_of_revision": "Intro convergence attribution and Section6 example-convergence justification only. ALL physical F/OLDP/force/focus/integrating-factor coefficients inSections1..5 and entire linear-damping/asymptotic/Section7 tail are byte-identical.",
+  "replacement": "Self-contained ALL-SHAPE finite tilt TV<=1/2 under ratio spread<=9; explicit example exact spread8; actual derivative VU contractsosc<=1/4 globally; actual inertial pair two-step factor3/4; SAME original positive limit C/(3S)K/BOTH margins derived. No narrow two-row theorem applied.",
+  "execution": "No initial version promoted to formal/production or numerical use. No code/compiler/solver/control/numerical execution."
+}

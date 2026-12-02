@@ -3321,3 +3321,53 @@ NEW AUDITS CLOSED: formal-neighborhoodrouteb091da95 all9/504 +installedspectral/
 
 Completed allrank<=2 ordinaryformal3254f59489/100 BOTHcoldclosed, unrestricted2xn26a2170f72/85 BOTHcoldclosed. All old frozenpins held, ownroute-map9083506d68links finalbothformal. Root ONEbiasedtwoflatquery31071 consumedunverifiedUNSAT,no checkedproof/noactualwitness/no successorquery. Abstract405b fourLean11pins418lines sourcegateclosed23:58:41; root/A3 cold receipts nowexistbutwehavenotindependentlyinspectednewfinalreport. Physicalcontinuationclients remainpending. Generalcf3 Eq16/cross-timeprojectionpaymentstillopen.
 
+
+## 2026-11-17T01:06:15.307825+00:00 — full interval implementation gate, centered proof and wall review
+
+ACTIVE original full-rank three-column/3x3 main goal; no own active process/compiler/solver/interval evaluation. Root now reviewed our isolated-wall89f7 and complete-history/actual-transfer6fa3 scratch proofs FULL mathematical PASS by message00:50ish; A2 wall review pending. These close ONE isolated all-speed collision's velocity-oscillation payment, not coupled corners/sector switching/global errors. Sourcebytes unchanged. Main actual general rank3 convergence/counterexample remains unproved.
+
+AUDIT four new interval files CLOSED00:44:38: interval_graph712b95bc111lines/certificate5ad48112220/run_candidate25ff2428194/check_interval_graphe2b718e7120. Full645line/source gate AGENT4_INTERVAL_IMPLEMENTATION_SOURCE_AUDIT; final11pin IMPLEMENTATIONmanifestf548e26fb39721b0db0b00de9f64c7a238a42aca3c4a9b2495469501962df8ff verified AGENT4_IMPLEMENTATION_FROZEN_CHECK, no imports/executionbyus. Root primitiveFractioncontrols00:32:18PASS; root pointgraphcontrols24cases00:48:21.955263-.22.002876PASS, no completecover. Root actual FIRST8covercandidates M8..96 started00:50:46/finishedby00:50:55, all consumedEXIT2INCONCLUSIVE maxdepth/0acceptedleaf/firstallleftbranch. No convergence/nonconvimplication, no ownrerun. Parentpreservesoldf548 andallpriorcandidateartifacts.
+
+NEW centered-state BEFORECODE proof01d3156a all7sections269lines fullA4PASS01:02:44, AGENT4_CENTERED_STATE_ENCLOSURE_AUDIT saved. Correct DH_profile factors normalizedh/u,h/v; oldnaturalNandB onfullpositivefixed-theta segment; exactp+1center andoutwarddelta; SAMEuncertainparamP retainedatcenter; intersectnatural/centered/D; copyOLDcurrent; actualLOGproductkeepsOLD B (notcenterB/boundingprogramderivative). Uniformconsistencyandextra guards valid. No codeorcellrunyet; root/A2ownfuturecenteredimplementationafterallgates.
+
+Exact handsource check sentroot: K0balancedQ1/anchor2 has B=(36/121)[[1,0],[1/2,0]], soJnorm∞1,J²norm∞108/121<1. ThisisONLYfixedpoint check, notglobalentry/radius certificate. Rootmayuse todiagnoseintervalwrapping.
+
+Primaryrefinements retainedasnegativepremisematches, no outside theorem: Gurvits-Leake2022 introduction/mainstatements/§9.1 ONLYread, algorithmforP=prodKQ matchesORDINARYS(Q)notunitinertia, metadataunderreferences/general/gurvits_leake_2022_productization. Rahav-Horowitz-Jarzynski2008 all4mainpages read; masterequation+fixedbranchingno-pumpdoesnotmatchactualchangingposteriorbranches/unitinertiahistory; metadataunderreferences/general/rahav_horowitz_jarzynski_2008_pump. No importedtheorem, sourcecitationslinksareprimary. PriorDefazio10mainpages fullreadnotmatched.
+
+Oldactualauxiliary_log_driftalreadyprovesallbadliteralauxcoordinatesgrowexponentially. Thereforeonefixedintermediatep_j>=c_jeventuallyalreadyimpliesallshapeconvergence (literalv_jnonincreasing); toldrootasapplicationofOLDproof, notnewpublication. Badactual3coltailmustrepeatedlychangesectors. Sameglobalcf3Eq16remainsunpaid.
+
+Allpositive2xn26a72/85andordinaryrank<=2325489/100BOTHcoldfullyclosed; root authorizedREADMErow2green, ownroute9083506d68links. Newabstract405b4/11bothcoldclosedreadROOT_ABSTRACT_FINAL_GATES: root7905stop00:00:44EXIT0,A311471stop23:57:48EXIT0,12Std3tops, CONDITIONALONLYphysicalclients/witnesspending. Oneoldbiasedsufficienttwoflatquery31071terminalunverifiedUNSAT,no proof/nocounterexample/no successor. No oldproofsourceedited.
+
+
+## 2026-11-17T01:11:11.961589+00:00 — explicit local terminal basin prepared, no global cover
+
+ACTIVE full-rank3 main target and required certificate source gates. No own process, compiler, solver, interval/cell/trajectory/control execution. Root mainfinitecandidatefirst8 M8..96 allterminalINCONCLUSIVE/maxdepth/0leaves; no rerunsbyus. Centered-state beforecode01d3156a7sections269lines fullA4PASS01:02:44; AGENT4_CENTERED_STATE_ENCLOSURE_AUDIT saved. Oldf548/900implementationheld; anycenteredcodeawaitsfullnewgates/rootownership.
+
+NEW exact before-use LOCAL terminal basin scratch .work/agent4-explicit-local-terminal-box.md SHA bd63fc711b255b31b74091eb808c048467173437b9604ff582b580921ceb8ac8,6sections177lines, sentroot/A2forfullreview. ForK0+independentdiagdi<=2^-15/uniformtargets/anchor2, positiveprofilecube[10000/10001,10001/10000]^4 invariant, and actualF²log∞Lip<=15/16. Complete actualposterior bounds8||w||∞/12delta; exactB0norm36/121; centerdrift exactbinomialpowers. No actualintervalcomputation. ThisisLOCALONLY; doesNOTclaimglobaldelta2^-15. A separate full finite state-entry cover couldreuse thisterminalbasin insteadlongJproduct; oldschemasunchanged,newacceptancecodeheld. No globalentrycoversupplied.
+
+Main scientificwall89f7f53c +existence/actualfinitetransfer6fa30793 bothROOTFULLmathPASSat00:50by message; A2peerpending. Exactisolatedall-speedcollisioncontracts3componentvelocityoscillationwhilepayingretainedtangentialforce; complete historiesexistat EVERYincominga. Coupledstarcorner3nu=(1-P1,1+P1+P3,1-P3) hasnonadditivesharedhighreaction; no completecorners/sector-switching/alltimefiniteepsilonpaymentyet. No restrictedfamily/globaltheorem/codeexperimentclaimed. Preserved .work/agent4-circulant-chiral-balance50d3ceea andleadingglobalHesslowerbounde9beaff4 remainfixed-windowonly.
+
+Fullallpositive2xn26a72/85andordinaryrank<=2325489/100BOTHcoldcertified; route9083506d correctboth. Abstract405b4/11BOTHcoldconditionalonly, physicalclients/witnessPENDING. Oneoldconstructivesufficientquery31071unverifiedUNSAT/no checkedproof/witness, no successorperiodseries. Generalcf3Eq16stillunpaid.
+
+
+2026-11-17T01:15:09.884266+00:00: Full8/354 signed residual chart400d26de analytic PASS, source-pinned receipt saved; hand derivation only, no graph/control/cover/compiler execution. New ordinary chart and all-input signed coverage kept separate from old f548. A2 full local-terminal bd63fc71 PASS received, root pending.
+
+2026-11-17T01:18:19.719107+00:00: Full6/185 centered signed enclosure353911f0 hand-math/source PASS; AGENT4_CENTERED_SIGNED_STATE_AUDIT.json. No implementation import/evaluation or controls run.
+
+2026-11-17T01:24:10.829803+00:00: Full667-line signed four-body source audit PASS; AGENT4_SIGNED_IMPLEMENTATION_SOURCE_AUDIT.json. 8 math +3review +11oldpins verified. Source/hash-only; no import, control, interval or solver execution.
+
+2026-11-17T01:32:18.995347+00:00: Promoted localbd63fc71 byte-identically, scratch held; complete signed terminal-entry proof 046ad536c3aa01881f988fcc0857fd2b334267c036f0dc6af449719390e62e43 (6sections/198lines) before code; full peer gates pending; no actual globaldelta/certificate/run.
+
+2026-11-17T01:36:05.990436+00:00: Final9c083099 complete29body/2530line neighborhoodsemantic PASS;132pins/123modules/180edges/16tops/196oldmanifestentries verified; AGENT4_LEAN_AUDIT/FROZEN_CHECK saved. No compiler/replay or numerical execution.
+
+2026-11-17T01:44:04.773150+00:00: Complete435-line ENTRYsource audit PASS; math11/review6/old20pins held; AGENT4_ENTRY_IMPLEMENTATION_SOURCE_AUDIT.json. No imports, controls, interval evaluation or compiler.
+
+2026-11-17T01:53:48.074800+00:00: Promotedposteriorf83 byte-identically withseparatelognotationnote. Fullslow-tailpayment scratch 1b218aff9dd3cc7038132cc5e1b1b7a9be8bf7d62e0c9776e8978f48d5e732c5 (6/205) completedbeforeuse; peerreviewpending; actualforce-squareconditionaltailtheorem, no globalentry/computation.
+
+2026-11-17T01:57:29.804442+00:00: Retracted/superseded prior cofactor764e all-six-minor PASS after A3 identified A12 extra-10d1; exactcorrectionreceipt saved and root/A2 alertedHOLD. Old source/receipt preserved; no cofactor run byus.
+
+2026-11-17T01:59:26.304301+00:00: Finalcorrectedcofactor16f gate refreshed withsix explicitindexed minors; old764ePASSsupersededhistoryretained. Formal-terminal354 full12/513+actualinstalledAPIgatePASS; production438dc26pins held; no code/control/compiler execution.
+
+2026-11-17T02:03:20.354577+00:00: Completed globalnear-diagonalcurvature 0dfcff243573495e24c120bf0d3422e007c5e089e2397fa56c156284966fc4e3 (6/203) BEFOREUSE: sharpglobal3/4Hess supportlimit, globalstorage and actualall-state slowstepforce-squareestimate; peerreviewpending, no eventualsmallvel/globaltheorem/run.
+
+2026-11-17T02:11:04.887675+00:00: Full289-line cofactorprototype sourcePASS (corrected16fdependency),13math/3review/26oldentry/132neighborpinsheld. No prototype import/control/diagnostic execution; sourcegate only.

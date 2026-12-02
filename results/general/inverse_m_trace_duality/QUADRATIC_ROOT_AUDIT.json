@@ -1,0 +1,25 @@
+{
+  "recorded_utc": "2026-11-17T14:10:53.788588+00:00",
+  "reviewer": "Root",
+  "status": "FULL_FOUR_SECTION_161_LINE_FINITE_VARIATIONAL_AND_SCOPE_MATHEMATICAL_PASS",
+  "source": {
+    "path": ".work/agent2-inverse-m-trace-quadratic-dual.md",
+    "sha256": "39f3a0781017e1867c21d53a0466e8d0548e1e7c9cf6a6eb7ca6334a7fbac898",
+    "sections": 4,
+    "lines": 161
+  },
+  "read_scope": "All161 lines read. Independently derived square identity, boundary blowup, Hessian, Laplacian kernel, strict affine-slice convexity, first-order/Euler relation, attained positive dual, inverse-M finite chain rule and precise missing entropy obligation. No mathematical code, solver, CAS, coefficient evaluation or compiler used.",
+  "checks": [
+    "1: A and B both degree1 in same positive p; P symmetric stochastic positive makes v=P^2z positive and B=z dot P^2p. Shared rho uses SAME P,z with sumrho=N by symmetry/stochasticity. Enlarging to every positive prior is sufficient and does not assert physical reachability.",
+    "2: Expanding sum p_i[u_i(Pp)_i/p_i-x_i]^2 gives A-2p dot P(u*x)+p dot x^2 exactly. Thus coordinate R>=s v implies A>=sB. Quadratic constraints convex because each x_i^2 minus a linear function. Actual thresholds and traces retained.",
+    "3: Closed nonnegative B=1 slice compact and sum p>=1/maxv. P_min>0 gives each (Pp)_i>=P_min/maxv; every boundary approach makes at least one positive-z term blow up. Minimum attained interior.",
+    "3: Hessian independently computed as2sum(z_i/p_i)[(Ph)_i-(Pp)_i h_i/p_i]^2. With C=diag(Pp/p)-P, diagp C diagp is connected weighted graph Laplacian, with weights p_iPij p_j>0. Hence kerC=span(p), and no nonzero tangent to B=1 lies in it. Strict convexity along any segment yields unique primal minimum; singleton N=1 case also consistent.",
+    "3: Affine first order gives gradA=lambda v. Euler degree1 identity and B=1 give lambda=sstar. Positive xstar=sqrtz*(Ppstar)/pstar satisfies gradA=R(xstar), so EVERY coordinate R_i=sstar v_i. This proves necessity, sufficiency and attained max-min without a duality gap claim or numerical optimizer. No quarter-entropy certificate inferred.",
+    "4: Inverse-M L=P^-1-I has zero row sum and nonpositive off-diagonal, hence nonnegative Gamma. Direct component expansion gives L(x^2)=2xLx-Gamma. For x=P sqrtz, u=x+Lx and2ux=(I+L)x^2+x^2+Gamma, so R=P(x^2+Gamma)>0. Applying positiveP to the stronger proposed component bound indeed yields required R>=s P^2z.",
+    "4: Actual unequal-clock P=diag(1-a_i/k)+aaT/k is strictly positive stochastic with positive diagonal part whenk>maxa. Sherman-Morrison gives negative off-diagonal inverse, justifying stated subclass. Its OWN rho remains in s. Failure of chosen x would not refute exact dual, all-prior target or convergence. General actual-history entropy and signed transport still open."
+  ],
+  "mathematical_gap_found": false,
+  "specialized_Lean_or_unrestricted_convergence_claimed": false,
+  "metadata_hash_execution_only": true,
+  "adoption_scope": "Finite exact dual theorem only, subject to other independent full gates. Entropy-threshold feasibility and physical cumulative implication NOT proved."
+}

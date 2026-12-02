@@ -1,0 +1,41 @@
+{
+  "recorded_utc": "2026-11-17T15:30:49.043050+00:00",
+  "status": "PASS_EXACT_PUBLIC_PRIVATE_275_LINE_BODY_AND_FOUR_ORIGINAL_RECORDS",
+  "public_source": {
+    "path": "proofs/general/rank_free_positive_column_phase_work/PROOF.md",
+    "sha256": "08cbd607e289aad8b729d1d46fa2da7adc1a45ebc259679455779173a10aa132",
+    "lines": 275
+  },
+  "private_source": {
+    "path": ".work/agent3-positive-column-phase-work-budget.md",
+    "sha256": "08cbd607e289aad8b729d1d46fa2da7adc1a45ebc259679455779173a10aa132",
+    "lines": 275
+  },
+  "source_byte_identical": true,
+  "exact_record_copies": [
+    {
+      "public": "results/general/rank_free_positive_column_phase_work/AUTHOR_SOURCE_RECORD.json",
+      "private": ".work/agent3-positive-column-phase-work-budget-author-check.json",
+      "sha256": "2f438204adfb64617ad44068f8dab7990a6b3926b6adb4a136f7c58a391ddb36",
+      "byte_identical": true
+    },
+    {
+      "public": "results/general/rank_free_positive_column_phase_work/ROOT_ANALYTIC_AUDIT.json",
+      "private": ".work/root-positive-column-phase-work-budget-audit.json",
+      "sha256": "c1ec19afe91451c22db917e04649594456d1be754733b14cc8c956f50c20efa3",
+      "byte_identical": true
+    },
+    {
+      "public": "results/general/rank_free_positive_column_phase_work/AGENT2_ANALYTIC_AUDIT.json",
+      "private": ".work/agent2-positive-column-phase-work-budget-audit.json",
+      "sha256": "ebef25c2a4729d217c78a013997b8416d81f279a618bd6cd45cceeb846829600",
+      "byte_identical": true
+    },
+    {
+      "public": "results/general/rank_free_positive_column_phase_work/AGENT4_ANALYTIC_AUDIT.json",
+      "private": ".work/agent4-positive-column-phase-work-budget-audit.json",
+      "sha256": "6851a39a77d8442a1be47a6989a03ff25f5de3f1c518a4b3000aac311b27ae6b",
+      "byte_identical": true
+    }
+  ]
+}

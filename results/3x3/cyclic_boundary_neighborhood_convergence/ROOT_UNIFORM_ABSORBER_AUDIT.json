@@ -1,0 +1,31 @@
+{
+  "recorded_utc": "2026-11-17T13:23:36.878358+00:00",
+  "reviewer": "Root",
+  "status": "PASS_FULL_INDEPENDENT_MATHEMATICAL_ACTUAL_HISTORY_TARGET_AND_SCOPE_REVIEW",
+  "source": {
+    "path": ".work/agent4-unequal-reverse-cycle-history-absorber.md",
+    "sha256": "a3871fd2db069a5a51fefd4fdcce698c4a855c80bdef9f04e48c4d17b82eea65",
+    "lines": 222
+  },
+  "dependencies": [
+    {
+      "path": "proofs/3x3/circulant_uniform_history_absorber/PROOF.md",
+      "sha256": "18bda7975c8d7504da0eb3c7ba4bad74dce42ab1425988458b79dcc29dfb8679"
+    },
+    {
+      "path": "proofs/3x3/positive_cyclic_phase_payment/ACTUAL_QUIET_FLIGHT.md",
+      "sha256": "94b68be0a5de1c6892402f654ba6a92fcd9113690e5b6c885c316e7f5d31285d"
+    }
+  ],
+  "checks": [
+    "Read allfour sections/full222lines. Independently multiplied full nine-cofactor inverse of Htranspose, determinant1+t^3+pqr-t(p+q+r)>=1-t^3/2>=1/2, all diagonal/negative/forward coefficient bounds and actual positive inverse-row cone.",
+    "Literal unequal row/column denominators give every former estimate: D1<=w1+2D0,D2<=t*w1+2D0/t,m0<=a+2m1,m2<=ta+2m1/t,eta>=m1/m0,m1>=b+tc. Both D0 lower terms and same45/128 shortening remain exact, including zero reverse entries.",
+    "Cyclic reindexing merely renames fixed coefficients, without asserting map commutation. Original label-switch/tie/after-reset/concavity proof only uses the established actual inequalities; hence same whole-tail box independent of independent reverse coefficients.",
+    "Original unit-diagonal row gauge and Ediag(1,t/f0,t^2/f0f1) checked entrywise. All three forward entries become t; transformed reverse entries are f2*K02/t,f0*K10/t,f1*K21/t and the reciprocal-product conditions give <=t^2/2. Physical response conjugacy keeps targets and true transformed canonical seeds; original log-range adds osc(log E).",
+    "Target response is compared at the SAME bare input, not along a raw-one surrogate history. Actual denominators yield cmin/rmax<=Sactual/Sone<=cmax/rmin. Log-error range<=2log65/63<4/63<1/8. Order-statistic shift gives actual smaller-gap bound; any fixed high signed output arm selects its true bare top before comparison.",
+    "Hbar>cbar/2 ensures high unique top even with ties. All real target-response reset estimates then use cbar/gbar/Hbar; second difference<-1/4 starts at honestn>=4. First high excursion afterlowk>=4 has l>=5;4H2bar+1 positive increments give4H2bar^2+2H2bar pluscbar/2. No uniform entry time/arbitrary-box selfmap/work sign/convergence or positive zero-entry example inferred."
+  ],
+  "own_solver_CAS_numeric_interval_experiment_for_this_result": false,
+  "own_unrelated_runtime": "One live incremental Lean helper43405; not evidence for these analytic results.",
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b"
+}

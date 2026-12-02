@@ -1,0 +1,76 @@
+{
+  "reviewer": "Agent2",
+  "reviewed_at_utc": "2026-11-17T06:21:20.804132+00:00",
+  "status": "PASS_FULL_TWELVE_SECTION_MATHEMATICAL_AND_ACTUAL_API_REVIEW",
+  "route": "proofs/3x3/symmetric_complement_convergence/FORMAL_ROUTE.md",
+  "sha256": "afd0b926f12643bf561860e496f790c424a774903c0107e802aa3364b73052fd",
+  "full_read": {
+    "sections": 12,
+    "lines": 520
+  },
+  "formal_scope": "Strict-positive 0<=a<1 only; a=0 included, a=1 remains analytic. Every actual anchored pair and SAME-original arbitrary auxiliary/C with both C/3 margins; no supplied energy/scalar/entry/local premise.",
+  "checks": [
+    "Independently hand-expanded new P1 through constant/linear/quadratic t terms; checked coefficient signs and exact any-pair ratio implication.",
+    "Independently expanded P2 in u and checked all constant/J/u\u00b2 signs with no strict-order or positive diagonal gap hidden.",
+    "Checked Phi convex secant, exact endpoint integer inequality and equivalent P3 exponent917/396/125 logarithm margin.",
+    "Checked real sSup storage obtains nonempty bounded range BEFORE csSup APIs; all-powers identities and dual bounds match frozen ModalEnergy.",
+    "Checked actual gain selection/zero case, noncircular invariant tube and true full-history synchronization.",
+    "Checked five Fin3 maxima and all tie/ABA/ABCAB cases, with produced lower-gap used only after honest Q2 prefix.",
+    "Checked actual Mobius scalar map derivative, bounded range and uniform-in-t global kappa Delta/(BD+AE) in(0,1) for fixed0<a<1; all frozen ScalarBridge hypotheses derived.",
+    "Checked positive fixed-column local-frame API, fixed conjugacy, actual C1 derivative continuity, SAME convex closed-ball MVT and fixed-center Banach; no circular global-attraction theorem.",
+    "Checked fixed-a positive-K compact absorber in anchored sup norm, actual cluster gap equality, finite axis iterate into derived open local basin and frequently/iterate-add whole-tail finish.",
+    "Checked original exact common-target cancellation, deterministic history construction, normalized positive limit and literal R1_original with explicit same-K limit/factors/both original masses."
+  ],
+  "source_hash_checks": [
+    {
+      "kind": "mathematical_sources",
+      "files_checked": 4,
+      "mismatches": []
+    },
+    {
+      "kind": "actual_project_api_sources",
+      "files_checked": 16,
+      "mismatches": []
+    },
+    {
+      "kind": "installed_api_source_pins",
+      "files_checked": 10,
+      "mismatches": []
+    }
+  ],
+  "prior_frozen_source_checks": [
+    {
+      "manifest": "results/3x3/diagonal_trace_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "ac1b6a6f1a72969eee0f8d792f35098dbd3759ed09bab4c9ad1ab83d992bb4c5",
+      "files_checked": 68,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/rank_two_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+      "files_checked": 132,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/produced_posterior_kinetic_payment/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb",
+      "files_checked": 26,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/finite_iterate_convergence_certificate/TERMINAL_ENTRY_LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c9901e6d3be7fdbafd4e775415dc01393e5f47b1865d91ec4b651f9df8dab09",
+      "files_checked": 153,
+      "mismatches": []
+    }
+  ],
+  "execution_attribution": {
+    "new_Lean_written_by_reviewer": false,
+    "compiler": false,
+    "solver": false,
+    "interval_or_control": false,
+    "specialized_math_code": false,
+    "only_read_hash_and_audit_serialization": true
+  },
+  "implementation_status": "Before-code route gate only, not specialized source/driver/cold-build closure."
+}

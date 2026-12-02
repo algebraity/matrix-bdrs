@@ -1,0 +1,45 @@
+{
+  "reviewer": "Agent2",
+  "reviewed_at_utc": "2026-11-17T06:51:29.187321+00:00",
+  "status": "PASS_FULL_BODY_MATHEMATICAL_SEMANTIC_AND_ACTUAL_API_SOURCE_REVIEW",
+  "closed_before_code_route": {
+    "path": "proofs/3x3/symmetric_complement_convergence/FORMAL_ROUTE.md",
+    "sha256": "afd0b926f12643bf561860e496f790c424a774903c0107e802aa3364b73052fd",
+    "lines": 520
+  },
+  "execution_attribution": {
+    "reviewer_compiler": false,
+    "solver": false,
+    "controls_or_numerics": false,
+    "production_import": false,
+    "only_source_read_hash_and_audit_serialization": true
+  },
+  "scope_note": "Component source gate only; physical global family integration, complete frozen closure and independent cold builds remain separate.",
+  "source": "lean/3x3/symmetric_complement_convergence/ComplementFiveLabels.lean",
+  "sha256": "4585f3bee216b0d81f7b8a277277a350aff0b5dd1d2c1ad1d28a9c4f1ead73a7",
+  "lines_fully_read": 109,
+  "checks": [
+    "Fully read all finite-label cases and ordered-real proof steps. Index is literally Fin 3; the theorem uses only weak maxima and lower-pair bounds through states 0..4, and strict positive/negative second-order sign laws through stages 0..2.",
+    "No adjacent repeated chosen maxima implies an actual common lower pair; an ABA word forces exact zero gaps at the first two states by the actual strict-negative sign law. Tied maxima require no fixed tie convention.",
+    "Excluding adjacent repeats and ABA words forces exactly ABCAB. The first AB bare gap is strictly negative unless an already-adjacent zero pair exists; stage 2 gives a strictly positive bare AB gap and contradicts the final B maximum.",
+    "Every hneg/hpos application has an explicit distinct-label proof, all chosen indices lie inside the given finite ranges, and the conclusion is some adjacent pair at n<=3. No strict profile order, periodicity, physical future or global-convergence premise is hidden.",
+    "The two printed tops are the finite label exhaustion and five-state small-pair theorem only. The actual positive-history lower-gap and sign hypotheses must be supplied by the physical wrapper."
+  ],
+  "actual_dependencies_and_installed_api_pins": [
+    {
+      "path": "lean/3x3/symmetric_complement_convergence/ComplementParameters.lean",
+      "sha256": "0000776adc225f36bb1b7b65347de6a53d176cd42792d9c5e9735fa7233c610e",
+      "lines": 93
+    },
+    {
+      "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Data/Finset/Max.lean",
+      "sha256": "620b0e39a5a7d623087b9e9777d85281321f99c501600048c9154d42aaf01a7d",
+      "lines": 417
+    }
+  ],
+  "printed_tops": [
+    "three_label_remaining",
+    "five_labels_small_pair"
+  ],
+  "route_packet_existing_project_and_installed_api_pins_verified": 26
+}

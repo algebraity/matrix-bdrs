@@ -1,0 +1,20 @@
+{
+  "recorded_utc": "2026-11-17T07:12:13.491005+00:00",
+  "reviewer": "agent4_literature",
+  "status": "PASS_ENTIRE_PAPER_MATHEMATICAL_SEMANTIC_AND_LITERAL_HISTORY_GATE",
+  "proof": "proofs/3x3/directed_path_boundary_convergence/FINITE_IMPULSE_COROLLARY.md",
+  "sha256": "35eb46ddf9f666f56ab51dbbffd1c387610cad58b4b60d0c7e7dc88347c1b55e",
+  "lines": 108,
+  "checks": [
+    "Closed switched Gamma with summable errors bounds logJ0 above. Exact max/min log-velocity algebra gives spread<=3logJ0, without an incoming-amplitude-independent claim.",
+    "Outer monotonicity and bounded projective ratios derive positive finite lower/upper bounds for ALL raw velocities including the middle, using r_N/D and D*k_N. No raw-scale boundedness is supplied.",
+    "Exact positive outer increments sum to finite impulses and positive lower velocity bounds yield sum u and sum v finite. Middle log increment is bounded in absolute value by 2u+4v after the honest small-u/v tail; both outer log impulses telescope.",
+    "All three raw velocities have positive finite limits; vanishing actual u,w and their successive h/r,k/h ratios enforce ordered outgoing limits. Adjacent equality remains allowed, while strict outer crossing gives strict full outgoing diameter.",
+    "Boundary-only same original matrix (C/3)I remains; no uniform amplitude bound, contact classification, finite positive scaling factors or positive-epsilon transfer."
+  ],
+  "dependency_pins": {
+    "proofs/3x3/directed_path_boundary_convergence/PROOF.md": "2ece2c629b90e9dad391c1f45dd1fee3b641911a2a27cd048793887380b830c4",
+    "proofs/general/two_reversible_row_metrics/ACTUAL_TREE_SWITCH_KINETIC_PAYMENT.md": "e122ca353e7d00628b5cd7160225133a714323ea466f30d359d1ddb4775b7e02"
+  },
+  "execution": "Paper-only full review; no code/compiler/solver/control/numerical execution."
+}

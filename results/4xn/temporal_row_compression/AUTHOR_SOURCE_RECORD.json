@@ -1,0 +1,14 @@
+{
+  "recorded_utc": "2026-11-17T16:11:24.922572+00:00",
+  "author": "Root",
+  "status": "COMPLETE_SIX_SECTION_ACTUAL_INFINITE_TAIL_COMPRESSION_AND_ORIGINAL_FOUR_ROW_RANK_THREE_CONDITIONAL_CONVERGENCE_BEFORE_USE",
+  "source": {
+    "path": ".work/root-four-row-rank-three-temporal-compression.md",
+    "sha256": "7e476cb57bad2eb804c0fcf4fb0fbbbde51bcb9d6165927b419201e5209a6284",
+    "sections": 6,
+    "lines": 193
+  },
+  "independent_full_peer_gates": "PENDING",
+  "scope": "Eventual rank3 of consecutive bare-posterior stacks forces exact whole-tail compression to<=2rows, deriving original convergence/both margins. Nonconvergence therefore needs rank4 temporal stacks arbitrarilylate. Universal<=4row/minimum5 stillOPEN.",
+  "mathematical_program_solver_CAS_compiler_numerical_execution": false
+}

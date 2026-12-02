@@ -1,0 +1,75 @@
+{
+  "recorded_utc": "2026-11-17T23:29:37.568150+00:00",
+  "reviewer": "/root/agent3_verification",
+  "status": "FULL_SEVEN_SECTION_328_LINE_WEAK_FIXED_BINARY_COLUMN_CHORD_CURVATURE_AND_LITERAL_FORCED_PORT_NEGATIVE_BREGMAN_ACTUAL_DOMAIN_MATH_HISTORY_PASS",
+  "source": {
+    "path": ".work/agent4-weak-contrast-binary-chord-convexity-and-literal-port-gain.md",
+    "sha256": "276eeb3f57c5f3c2130e7b37e5b500789045add4fa1bfada5e8b5ba9243543e9",
+    "lines": 328,
+    "bytes": 14121
+  },
+  "author": {
+    "path": ".work/agent4-weak-contrast-binary-chord-convexity-and-literal-port-gain-source-check.json",
+    "sha256": "4064b1796b46d73ad468ffa89df9cc17fb79f87594f8141fb9dd39c1be076c35",
+    "lines": 67,
+    "bytes": 4945
+  },
+  "dependencies_held": [
+    {
+      "path": ".work/root-four-direction-balanced-label-lift-and-half-root-work.md",
+      "sha256": "febdb9c2d11e4b42a2355405bd49e5c61166feda2d5b7e6bb38bf82cf460cd59",
+      "lines": 431,
+      "bytes": 18242
+    },
+    {
+      "path": ".work/agent4-proportional-root-normalized-contrast-cubic-reset-repair.md",
+      "sha256": "f0b59f01d85f4b1cb61d9c59084ec915bd1c3dc3e0601dc95d909d8123279cea",
+      "lines": 378,
+      "bytes": 16350
+    },
+    {
+      "path": ".work/agent2-binary-chord-force-and-actual-momentum-calibration.md",
+      "sha256": "a458497b40fa12c459137f28d23dd00bfc25d850b2d4e16a052517347db67345",
+      "lines": 234,
+      "bytes": 9921
+    },
+    {
+      "path": "proofs/2xn/global_arc_reflection/CHORD_ENERGY_GLOBAL_CONVERGENCE.md",
+      "sha256": "5b53d553d7bbe857000ea9549ea763da257b8036d7d6a3d7cdced8189f31d85e",
+      "lines": 411,
+      "bytes": 16771
+    },
+    {
+      "path": ".work/agent4-four-row-aggregate-root-loss-and-failure-work-reduction.md",
+      "sha256": "24215108839b55874c1eca99910893a15f0f3a9e14df75be6abdb0b6675e34f2",
+      "lines": 383,
+      "bytes": 16391
+    },
+    {
+      "path": ".work/agent2-actual-reciprocal-row-tilt-current-metric-even-response.md",
+      "sha256": "f59647d1d06ec32e2e8ccf21eee7212d0c152cdd7b68ec415f957dc619a1fafe",
+      "lines": 279,
+      "bytes": 11280
+    }
+  ],
+  "read_scope": "All328 lines and complete author record read in bounded chunks. Every normalized implicit derivative, zero-contrast sign, fixed-lag kinetic coefficient, uniform model/input domain and literal Port orientation independently rederived. All six dependencies previously fully reviewed, including the complete431 just reviewed and full411 during383. Exact bytes held.",
+  "checks": [
+    "Original half row target, fixed positive column c and compact positive binary kernel family are explicit. Nonproportional physical row-ratio interval has lengthd; normalized t attains0,1 and currentq is the true input logmoment. No unphysical old ratio is inserted.",
+    "Uniform input and kernel floors give w_j>=omega. The finite logmoment integral gives q inside a uniform interval because all tilted weights exceedexp(-D)omega. Balancedqstar has another uniform interior margin by logistic derivative and the positive extreme c masses. Physical scalar intervals between actual endpoints retain the same margin.",
+    "Normalized G(d,v) has its smooth d0 extensionv/4. Target multiplier equation has one root on its support-positive affine interval, exact normalization sumc/B1 and B>=cmin. Both extreme G signs are uniformly nonzero, bounding u,B and keeping the scalar implicit derivative away from0 on the normalized compact chart.",
+    "At d0, differentiating E_c X/B0 gives vprime=-Ec(B^-2)/S2. Exact normalization proves vprime+v\u00b2=-1/S2 without dividing byv. Covariance identities yield -hprime=Ec(X\u00b2/B)/Ec(X\u00b2/B\u00b2)>=minB>=cmin, with ratio1 atv0. All signs and constants were rederived.",
+    "Hnorm0=onequarter h and Vprime=dHnorm, while fixedmodelpartial_xi=-d^-1partial_q, so Vsecond=-Hnorm_q. Uniform normalized continuity gives Vsecond>=cmin/8 for sufficiently small positive d. This is not a model-space or all-logit Hessian extension at proportionality.",
+    "The existing fixed-c column kinetic has Ksecond=VarTheta+Cov(Z,Theta(1-Theta)). Logistic range<=d/4 gives centeredTheta norm<=d/8. True physical lagdistance<=d gives centeredZ norm<=d\u00b2/8, and the1-Lipschitz quadratic posterior test gives Ksecond>=-d\u00b3/64.",
+    "Choosing dstar<=cubeRoot(4cmin) gives WHOLE fixed-lag Hsecond>=cmin/16 on the compact physical target interval. No sign is assigned outside that interval, at arbitrary contrast or under varying kernel/lag/minimum.",
+    "Actual Port uses the SAME currentL, unforced future from Ycur\u00b2/Yold, true frozenfuture from originalz_next, and fixed lagxi0. Exact future-base formula Port=Hprime(b)(b-a)-D_H(a,b) retains both signs and all minimum crossings; D_H>=cmin(b-a)\u00b2/32. This is an actual COLUMN storage term, not279 unitPhi or another canonical loss.",
+    "The endpoint force calibration remains gamma E_fibreprime in234 one-sided Jensen units. The small431 net factor stays inside the signed endpoint product; it is not a signed energy-change bound or an EVEN force replacement.",
+    "The431 root family is uniformly positive over epsin[0,1/8] and original compact rowstates. Ordinary root output coordinate bounds follow directly from Lmin/Lmax for EVERY positive input, so the normalized unforced references have a fixed positive box without asserting a self-map. Honest actual and unforced endpoints/physical intervals all meet the same normalized margin.",
+    "A single fixed auxiliary eps may be chosen small enough for every root/time/start because d_l tends to0 uniformly. Exact proportional roots have coinciding physical scalar endpoints and H=Port0 directly, with no nontrivial scalar Hessian or inverse assigned there.",
+    "Original full targets are not made uniform. Model shape, balanced reference, whole reset and the O(1) frozen/coherent column marginal discrepancy remain distinct and unpaid. Small eps shrinks loss/storage too, so no automatic loop gain, endpoint-power sign, nonpositive mean Port+Reset or minimum-five theorem follows.",
+    "No mathematical native execution, numerical parameter selection, independent information reserve, new global energy trial, compiler, publication or frozen-source edit is adopted."
+  ],
+  "mathematical_native_execution": false,
+  "metadata_hash_JSON_only": true,
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "universal_at_most_four_row_direction_convergence": "OPEN"
+}

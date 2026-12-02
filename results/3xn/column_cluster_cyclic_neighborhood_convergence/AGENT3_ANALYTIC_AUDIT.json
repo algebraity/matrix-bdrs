@@ -1,0 +1,26 @@
+{
+  "reviewer": "Agent3",
+  "status": "PASS_FULL_MATHEMATICAL_ACTUAL_ROW_COLUMN_HISTORY_TARGET_AND_ORIGINAL_SCOPE_REVIEW",
+  "recorded_utc": "2026-11-17T14:11:00.268282+00:00",
+  "source": ".work/agent4-column-cluster-cyclic-neighborhood.md",
+  "source_sha256": "7dd819ad59f285ee805d5a82c013479d1d1ffb37ca1d50c0a924874dac36adb8",
+  "full_read": true,
+  "sections": 8,
+  "lines": 386,
+  "checks": [
+    "Literal Gram row map B_K(a)=K diag(c/(K^T a)^2)K^T and T=r/(Bb) directly intertwine C_K(a)=c/(K^Ta) with actual column recurrence; no transpose equivalence. Actual U0,U1 come from original two updates and are positive arbitrary row seeds, not reset.",
+    "Column normalization is exact row-map invariance because both diagonal factors cancel squared middle denominator. Common target rescaling cancels T, while original matrix completion retains unscaled r,c.",
+    "Nominal column groups produce exact t0,t1,t2 and 0<=v_a<=t_a/2. Actual SAME(a,b) denominator/forward perturbation gives selected-arm bound k0*(2+t2/D0), with all rational constants checked.",
+    "Every produced row has a positive preimage. The inverse-cone argument after actual transpose/relabel of a ONE-input matrix gives smaller-pair ratio<3; row-target and forward error produce actual ratio<4. It is not a full-image characterization or transposed dynamics.",
+    "A high NEXT arm forces the SAME CURRENT unique top x>64(y+z), independently of the previous row. The exact square (s-px)^2>=0 bounds p/(s+px)^2; splitting t2 and using the honest produced-previous F<2 gives the stated coefficients5/8 and5/64.",
+    "Both cases of F=X(Y+Z)/[(2X+Y+Z)sqrt(YZ)]<2 checked: Y<=4Z gives<5/4; Y>4Z forces X<Y and X<=4Z. No prior velocity/position or manufactured component predecessor occurs.",
+    "High rule is genuinely clipped: dnext<max(d,0)-1/4 only when three labels coincide and previous row is produced. A switch resets one state below H and the next below2H via previous-independent Aplus<2A. Both actual seeds and n>=3/4 prefix retained.",
+    "Clipped increments become negative and remain<-1/4 while high, so all high excursions are finite. First excursion increment<H2 and at most4H2+1 positive increments give the complete fixed compact BOTH-row-state tail box, without a box self-map premise.",
+    "At the nonnegative base, C_K maps ANY row pair to exact fixed fiber shape cstar_j U_h(j). Grouping and extrapolation commute; existing boundary ALL-pair theorem gives H0 directions. Invertibility of H0^T transfers actual whole row directions to ones, not ordinary Sinkhorn or algorithm transposition.",
+    "Base B0=(I+J)/4, current derivative2B0 and previous-B0 checked directly. Zero-entry finite denominator guards give actual joint C1, weighted norm7/8, common15/16 closed-ball Banach basin and center drift qball/64.",
+    "Finite actual base iterates on the common compact row box have joint positive-denominator neighborhoods; finite cover yields actual late global entry. Equal totals force projective row multiplier1 via a^T B(a)a=sumc, then a_i(Kb)_i=r_i and b_j(K^Ta)_j=c_j.",
+    "Honest original row factors/whole column direction transfer and rank-free R1 yield SAME original K/auxiliary/common total, positive factors and BOTH individual margins. Uniform individual column targets require equal group cardinalities; arbitrary positive within-group masses with equal group totals retained."
+  ],
+  "scope": "Separate analytic qualitative joint-open positive3-by-n neighborhoods of a nonnegative column-lift cyclic base. No unrestricted positive-kernel theorem, transposition equivalence, numerical radius, new specialized Lean or signed-T absorption claim.",
+  "execution": "Complete manual mathematical/source read and metadata hash only. No solver/CAS/numerics/compiler run or frozen-source edit."
+}

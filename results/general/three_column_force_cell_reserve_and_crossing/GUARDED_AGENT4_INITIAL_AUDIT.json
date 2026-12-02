@@ -1,0 +1,29 @@
+{
+  "recorded_utc": "2026-11-17T14:58:37.335626+00:00",
+  "reviewer": "Agent4",
+  "status": "PASS_FULL_FOUR_SECTION_155_LINE_ACTUAL_GUARDED_RETAINED_FORCE_CELL_REVIEW",
+  "source": {
+    "path": ".work/root-three-column-guarded-retained-force-cell.md",
+    "sha256": "36c1dd7d9ca50b070e4a2f3fda8589d44bc4cc01795e27dcf001379b7e0a3e9a",
+    "lines": 155
+  },
+  "hypotheses": [
+    "Same positive finite m-by-3 kernel, positive probability-normalized targets, arbitrary positive pair and honest actual n>=3.",
+    "Distinct i,j,k and tau in {+1,-1}; NEXT force has tau fi>0, tau fj>=0, tau fk<0.",
+    "Observed SAME next force-fraction |fj|/|fi|<=cj/(ci+ck), and SAME current oriented velocity gap t_w>=d_w/2. These guards are not claimed automatic."
+  ],
+  "checks": [
+    "The exact relative-force comparison is strict at i,j because ck>0; increasing log(1+x) for tau=+1 and -log(1-x) for tau=-1 derive d_w>0, with all tau=-1 relative forces below one. Opposite strict endpoints give d_s>0.",
+    "Next valid tree center k has shared leaf weight |fi|/d_s <=(ci+ck)/4. Multiplying by the actual inflation 1+|fj|/|fi| and the force-fraction guard derives w_s<=1/4. This separately repairs the off-cell coefficient problem; no arbitrary retained tree bound is assumed.",
+    "Recomputed signed flow identities for BOTH tau signs. F_s=|fk| and F_w=-|fj| reproduce the literal force, so force power and Jeff use exactly these signed edges. Negative w_w and its negative Jeff contribution remain explicit; no PSD claim is made.",
+    "The arbitrary-real-w scalar expansion is exact. For w_w=-a and t>=d, D=(beta+a)(2td-d^2)/2. For d/2<=t<=d, D=beta t^2/2+a d(t-d/2)>=d^2/32. Zero a and all boundary t values are included. The shared edge alone uses the proved nonnegative-weight monotonicity.",
+    "Summing the two exact scalar identities cancels the same actual force powers against DeltaP, deriving old-branch loss Jeff/2+DP+d_w^2/32. Original probability normalization, conditional orientation, old velocity and next marginal indices are retained.",
+    "No alpha-Jeff reserve is imported from the NEXT-admissible tree to the retained signed tree. No automatic hysteresis policy, arbitrary off-cell scalar monotonicity, total switch-work budget, general convergence or new mathematical execution follows."
+  ],
+  "dependency_pins": {
+    ".work/root-three-column-third-target-force-cell-reserve.md": "07870a8c34a51dc7173069305a9d1c73d4cce13de39fd0834188a7573a21ae11",
+    ".work/agent3-three-column-force-cell-work-payment.md": "f4198c25202dfb401cff92d3475ac8e7502b2b1e1001fcc607f0f5ae254c46d8"
+  },
+  "execution": "Complete independent manual mathematical, signed-orientation and actual-history review; metadata hashing only. No CAS, solver, coefficient/radius evaluation, trajectory, interval or compiler execution.",
+  "errors": []
+}

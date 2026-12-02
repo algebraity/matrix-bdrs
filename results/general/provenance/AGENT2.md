@@ -3187,3 +3187,2167 @@ to root, Agent3 and Agent4 for full independent paper gates on
 2026-11-17 at approximately 01:01 UTC. No new interval implementation,
 state evaluation, precision control, certificate or search was run
 by Agent2, and the old900/f548 graph/candidate records were untouched.
+
+The centered01d3156a paper received Agent4's full seven-section gate
+at 01:02:44.040112 UTC and Agent3's independently persisted full gate.
+Both explicitly performed no code execution; root's own gate is
+separate. Agent2 then wrote the eight-section signed residual chart
+400d26de at root's request, with full self-read and handoff at about
+01:13 UTC. The exact rational change of coordinates gives a true thin
+global absorber and a small eta residual numerator. Its certificate
+uses ORDINARY chart derivatives, with the full all-pairs/original-map
+proof and fixed-thick-box completeness before parameter shrink.
+Signed closed covers retain all four state coordinates. Full peer
+paper gates were requested before implementation; no graph code,
+interval control, state sample or certificate run was performed by
+Agent2. All previous mathematical and implementation sources remain
+unchanged.
+
+At 01:14:21 UTC Agent2 completed the independent full six-section
+analytic read of Agent4's explicit local terminal-box proofbd63fc71.
+Its independent-diagonal local bound delta0=2^-15, exact rational
+profile box [10000/10001,10001/10000]^4, invariant anchored-log cube
+and two-step maximum-norm contraction15/16 all check. The exact
+posterior bounds and binomial center-drift comparison were verified
+on paper. AGENT2_LOCAL_TERMINAL_BOX_AUDIT.json pins this source.
+No interval evaluation or global entry cover was run; the explicit
+delta is a LOCAL basin parameter bound, not an achieved global
+certificate. No new code or compiler is attributed to Agent2.
+
+The signed-chart400d26de paper subsequently received all root,
+Agent3 and Agent4 full analytic gates. Before root's new source
+version, Agent2 wrote its concise centered-state companion353911f0,
+six sections/185 lines, at approximately01:17 UTC. It fixes exact
+p+1 signed state midpoints and symmetric displacement bounds,
+retains the whole independent parameter box at the center, and
+uses OLD ordinary DG on the full convex positive-chart rectangle
+for the segment enclosure. The top intersects natural and global
+absorber bounds; the bottom copies OLD current exactly. The actual
+ordinary return derivative remains OLD DG, with completeness and
+guard proofs included. Full independent paper gates were requested;
+no interval graph, control or candidate was run by Agent2. Both the
+main400d26de and earlier centered01d3156a proof hashes were rechecked
+unchanged during this handoff.
+
+All full353911f0 paper gates subsequently closed before specialized
+code. At 01:23:06 UTC Agent2 completed the independent full source
+gate for root's four signed implementation/control modules97c177e4,
+ea887707,a04b4fbd,c062b8e6, all667 lines. The four imported production
+dependencies were also read in full, and all eight signed/centered
+math pins plus all eleven oldf548 implementation pins were checked
+unchanged. AGENT2_SIGNED_IMPLEMENTATION_SOURCE_AUDIT.{json,md} records
+the exact hashes and semantic review. Ordinary DH, signed-centered
+state propagation, OLD product and lag copies, full seven-input closed
+coverage and strict source/recipe authentication pass the read-only
+gate. The independent Fraction AD control definitions were reviewed
+but NOT executed by Agent2. No module import, interval evaluation,
+candidate cell, numeric/solver process or compiler was run here;
+root's first actual controls and any successful-cover claim remain
+separate.
+
+At 01:33:19 UTC Agent2 closed the full final neighborhood Lean source
+gate9c083099: EVERY29 new bodies/2,530 lines, canonical/shared drivers
+and the same-original R1/R3/rank-two API bindings were read. All132
+source pins,123 ordered modules,180 local import edges and16 named
+tops matched; all100+85+11 inherited source pins remained held.
+The actual raw-open all-pairs theorem, zero-safe local coordinates,
+finite entry perturbation and arbitrary-original-total completion
+have no unproved dynamical premise. AGENT2_LEAN_AUDIT.md and
+AGENT2_LEAN_FROZEN_CHECK.json are in the matching neighborhood result
+directory. No compiler, driver, interval control, solver or numerical
+process was run by Agent2. The independently owned cold rebuilds and
+their compiled axiom reports remain separately attributed.
+
+At 01:34:44 UTC Agent2 closed the full six-section before-code
+terminal-entry route046ad536 gate. Its canonical local177-line proof
+is byte-hash identical to the previously fully reviewed bd63fc71
+scratch. Exact terminal membership, all seven inputs, stage-zero
+through stage-N semantics, N state updates, variable certified entry
+upper bounds and fixed-thick-box/joint-C0 completeness all check.
+AGENT2_SIGNED_TERMINAL_ENTRY_AUDIT.json pins this independent analytic
+review. No new entry code, control, state evaluation or global cover
+was run or claimed by Agent2.
+
+At 01:44:00 UTC Agent2 completed the full BEFORE-EXECUTION source
+gate for the three entry modules90c55781,f7f0a2a3,0fd2b1ee: all435
+lines and previously frozen production/control dependencies check.
+The eleven entry-math pins, six review pins and twenty old signed
+source pins all held. AGENT2_ENTRY_IMPLEMENTATION_SOURCE_AUDIT records
+the exact literal-I tests, stage0..N/N-advance semantics, full7input
+closed cover and source authentication. Independent control source
+expectations were read but never executed by Agent2. No interval
+evaluation, candidate cell, numeric/solver/compiler run or successful
+global radius is attributed to Agent2.
+
+Between source gates Agent2 wrote the complete six-section triangle
+image paperf0c7b877 BEFORE use. It derives the actual unique barycentric
+inverse, three quadratic positive-input range tests, a finite rational
+positive3x3 nonconvex-image example and a triangle KL barrier with
+the correct inverse-gradient identity. The exact barycentric dynamics
+are identified with the existing physical row recurrence, avoiding a
+false new scalar or transpose reduction. Agent4 and Agent3 completed
+independent full analytic gates at approximately01:40 UTC. No triangle
+energy descent, periodic orbit, divergence or unrestricted rank-three
+convergence was claimed; no numeric, solver or compiler was run.
+
+At root's request Agent2 wrote the complete six-section cofactor
+derivative route764e5df3 BEFORE a new implementation. It proves the
+generic weighted finite-row quotient identity, exact midpoint-column
+cancellation, independent calibration minor expansions and actual
+ordinary four-state chain. Full-Y OLD derivative intersections remain
+valid for both centered state MVT and actual ordered products; guards,
+consistency and independent-control obligations are explicit. Agent4
+completed its full analytic gate at01:55:32 UTC. No code, import,
+interval or numerical evaluation was performed by Agent2.
+
+Agent2 also fully reviewed Agent4's four-section physical posterior
+flow-control f83ffddc at01:49:02 and six-section conditional slow-tail
+payment1b218aff at01:55:56 UTC. Both are closed SAME-state/actual-tail
+estimates with position-independent constants, not newly presumed
+global budgets. The latter's constrained-conjugate storage pays an
+actual force-square loss and proves whole-tail/SAME-original
+convergence under the explicit eventual-small-velocity condition.
+Global small-velocity entry and coupled large-corner payment remain
+open. Matching AGENT2_NEAR_DIAGONAL_POSTERIOR_AUDIT and
+AGENT2_UNIFORM_SLOW_TAIL_AUDIT receipts pin these paper-only gates;
+no module, control, trajectory, solver or compiler was run.
+
+Before any cofactor implementation, Agent3 caught a genuine error
+in Agent2's initial764e minor table: pair12 A depends on d2, not d1,
+because K12 is fixed. Agent2 acknowledged the mistake, alerted root
+to hold code, and archived the full initial bytes. The corrected
+paper16f498ee deletes only the erroneous -10*d1 from A12. All six
+minor expansions were rederived directly; generic identities and
+stated upper/sign bounds are unchanged. Agent3's full corrected gate
+closed; initial receipts remain preserved and superseded for that
+line. The report states this correction explicitly. No code or
+control was run on the erroneous formula by Agent2.
+
+At 01:58:47 UTC Agent2 completed the full twelve-section/513-line
+FORMAL_TERMINAL_ENTRY_ROUTE354f8ee5 mathematical/API gate. Actual
+local constants, finite L1 MVT, same signed map/cover/original total
+and the exact unrounded terminal tests check. Installed scalar log
+and convex MVT theorem types were read directly. All132 neighborhood
+and26 entry source pins remained held. Production438dc arithmetic
+verifier/export binding is explicitly PENDING until independently
+proved, with no Python PASS axiom. The authoritative
+AGENT2_FORMAL_TERMINAL_ENTRY_ROUTE_AUDIT.json records this paper-only
+gate; no Lean code, compiler, control or candidate was run by Agent2.
+
+At 02:10:18 UTC Agent2 completed the full corrected cofactor prototype
+source gate23f969a1/37313403, both289 lines. All13 mathematical pins,
+three corrected review pins,26 old entry pins and132 neighborhood
+pins held. The generic all-three-partials formula, corrected A12,
+actual ordinary chain/OLD intersections and independent control
+definitions check. AGENT2_COFACTOR_IMPLEMENTATION_SOURCE_AUDIT records
+this read-only gate. No graph/control/scoped diagnostic, interval,
+numeric or compiler execution was performed by Agent2.
+
+At 02:13:17 UTC Agent2 fully reviewed Agent4's six-section global
+near-diagonal curvature/storage paper0dfcff24. The exhaustive
+three-node limiting-posterior classification, sharp3/4 global
+Hessian supremum, qualitative7/8 gap for fixed positive coefficients,
+global constrained-free convex storage and18g-squared force error
+all check. Every actual outgoing-slow step pays a force-square loss;
+the eventual-small-velocity condition still remains explicit before
+entire-tail/SAME-original convergence is concluded. The separate
+AGENT2_GLOBAL_NEAR_DIAGONAL_CURVATURE_AUDIT.json pins this analytic
+gate. No effective epsilon, all-start family theorem, unrestricted
+rank-three conclusion or numerical execution is attributed here.
+
+Agent2 next derived the complete six-section coupled-star boundary
+storage79b09b64, handed off at02:20:55 UTC. For the literal
+nonnegative triangular star and every positive cumulative history,
+an exact pair storage pays the coupled square and actual column KL.
+It gives finite velocity impulses, forward corner escape and the
+stated normalized sum-exponential full-collision loss. A direct
+denominator-based induction gives original boundary matrices tending
+to (C/3)I without applying strict-positive-K theorems to zeros or
+claiming finite positive limiting factors. Agent4's full analytic
+gate closed02:21:32. Fixed positive-epsilon correction/transfer is
+explicitly open; no computation occurred.
+
+At 02:23:16 UTC Agent2 completed the full six-section vertex state
+enclosure213c79de analytic gate. Exact signed monotonicity, all16
+endpoint extrema, the independent-parameter kappa-squared allowance
+and natural-interval intersection consistency check. No arbitrary
+vertex-sampling theorem, derivative bound or successful-cover claim
+is imported. AGENT2_VERTEX_STATE_ENCLOSURE_AUDIT.json pins this
+paper-only review; no module, state, control or candidate was run
+by Agent2.
+
+At approximately02:30 UTC Agent2 wrote the complete eight-section
+analytic explicit-entry paperd15103ed for the SAME authorized
+independent-diagonal calibration, before any code or promotion.
+An exact scalar reference quotient and positive polynomial give
+a global symmetric interval contraction; residual and parameter
+allowances yield an explicit two-step radius envelope. Its proposed
+conclusion is entry by320steps from the full signed absorber for
+d_i<=2^-24, then SAME-original convergence by the unchanged local
+terminal theorem. All eight sections252lines were sent for full
+independent algebra, domain and index gates. Those gates are pending
+at handoff; no interval PASS or general rank-three theorem is
+asserted from this unpromoted paper, and no calculation, source
+graph or trajectory was executed by Agent2.
+
+Between02:34 and02:50 UTC Agent2 completed the full vertex production
+279-line source gate, the independent replay route and its355-line
+source gate. All mathematical, review and inherited pins held. The
+fourteen failure controls and the actual113-box/112-link exact replay
+were NOT executed by Agent2. Root separately reported one successful
+unrounded Fraction replay02:50:58.262594--.912916 for the independent
+2^-20 source box, with safe114-step global entry. Its arithmetic/Lean
+binding remains separate from the analytic2^-24 formal proof. The
+three authoritative Agent2 source/route audit files retain explicit
+zero-execution attribution.
+
+Agent2 fully reviewed the literal coupled fork30b6598b at02:38:13,
+uniform corner impulse0e45f715 at02:50:47, dense-star transfer0f15b0e1
+at02:54:11, dense-fork transfer29349da3 and actual quiet-flight8cdee5d4
+at03:07:39, and root's quantitative bare-input/wall cover06f8ef25 at
+03:12:55. All complete mathematical gates passed and their receipts
+are saved under the matching two_reversible_row_metrics results.
+No curve, state, approximation, control or compiler was evaluated.
+The proofs retain all fast-input, temporal matching and accumulated
+positive-epsilon error limitations.
+
+Agent2 wrote the produced-state posterior paper before use. Final
+612c440a proves a contrast-independent RAW3/7--15/7 column window
+after every ordinary output, the exact harmonic next-velocity bound,
+and quantitative3/14 diagonal retention for fixed-coefficient near-I
+kernels. Initialcb2edc0b was archived verbatim when Agent4 requested
+only an explicit raw square-uniform specialization before its
+unweighted harmonic equation. Final612c was fully passed by Agent3
+and Agent4; root independently rederived the substantive bounds.
+No bound on the extrapolated bare-column marginal is silently
+inferred from the current-output bound.
+
+At03:02:26 UTC Agent2 closed the full final twenty-body/2253-line
+terminal-entry semantic gate for9c9901e6, all153pins/142driver modules/
+205local edges/fourteen tops, with all132/20/26 inherited pins held.
+The final original theorem derives actual320/322 entry for every
+independent d_i<=2^-24 and keeps the SAME original auxiliary/kernel
+and raw common target total. No entry, cover or runtime premise is
+left in that top. This was source/text/hash checking only; Agent3
+and root own all incremental and cold compiler evidence. The formal
+radius is not silently enlarged to the independent interval2^-20
+radius. The exact8cb route and5c77 derivative addendum received
+full prior Agent2 mathematical/interface gates.
+
+New main-research proof1bdb019e gives coercive complete-corner
+endpoint payment in one symmetric projective velocity storage:
+star incoming diameter minus63, fork minus21, and affected wall
+gap minus14, each divided by3. It retains complete incoming/escape
+premises and actual positive finite products. Agent4's full gate
+closed03:03:42. Exact event matching is still required before using
+its telescoping bound on a positive-kernel history.
+
+New actual finite-positive proofc5628cde shows at EVERY produced
+square3/uniform step that the SAME log velocity storage pays at
+least KL_bare-log7, with a sharper77/15 constant available. It gives
+linear actual force-CHANGE payment and a vanishing-column threshold;
+the weighted all-shape version and the nonfast signed-injection
+ledger are explicit. Both Agent3 and Agent4 full mathematical gates
+closed without computation. This is not a claim of one-step descent
+at nonfast states or of total summability.
+
+New posterior-tree proof8c6125e0 covers every nonfast actual input
+by one of thirteen identity/wall/fork/star supports under an explicit
+epsilon/threshold condition. Discarded physical posterior mass gives
+a uniform same-input output comparison and a fixed-tree finite-prefix
+bound without any speed or bare-ratio hypothesis. The exact fast
+interface supplies a fixed column floor1/3087 whenever KL<=log7.
+Agent3's full gate closed; temporal support persistence and switch
+payment remain unproved, not inferred from the pointwise alphabet.
+
+At03:17 UTC Agent2 wrote GLOBAL_ENERGY_TERMINAL_SUBLEVEL3e4297a6
+before use. From the SAME globally curved physical V/W it derives
+V<=W<=8V and an invariant energy sublevel2^-16. A quiet position
+with sufficiently small actual incoming velocity gives ONE finite
+entry, then all future outgoing steps are derived to be slow and
+the original history converges. Its full peer gates are pending
+at handoff. No proof that every positive history reaches this
+terminal set, no effective epsilon and no unrestricted rank-three
+claim is supplied. All new research above is paper-only.
+
+At03:27:08 UTC Agent2 completed the full ten-section/350-line
+e122ca35 actual switched-tree work audit. Every actual produced
+candidate domain, arbitrary-old-pair guarded square law, convex
+same-past output bound, physical NEXT-edge memory, finite support
+intersection charge and current-bare fast-step payment checked.
+The saved AGENT2_ACTUAL_TREE_SWITCH_KINETIC_AUDIT records that this
+physical every-step inequality has NO residual switch-budget premise.
+Agent2 also fully passed the uniform small-gap collision6b4413b0
+paper at03:19:25; no computation occurred in either audit.
+
+Agent2 derived FINITE_BLOCK_FORCE_DETECTION98405727 before use:
+bounded actual positions plus N small forces imply entry into the
+invariant physical energy terminal set. Thus any avoiding N-block
+has an explicit KL floor. Its conditional closing statement becomes
+unconditional when the now-proved actual switched work is supplied.
+Root,Agent3 andAgent4 full mathematical gates closed on the energy
+terminal3e4297a6, detector98405727 and actual switche122ca35.
+
+At03:30:20 UTC Agent2 wrote the complete new eight-section275-line
+proof under proofs/3x3/global_near_diagonal_convergence/PROOF.md.
+For each six FIXED positive off-diagonal coefficients, it derives
+ONE entire sufficiently small positive epsilon interval with actual
+all-pairs finite entry and SAME-original convergence at both original
+uniform margins C/3 for every positive auxiliary and every C>0.
+Its CN/cd/cw bounds explicitly compare the retained per-step error
+against a positive finite-block payment; no work, entry, future
+velocity, orbit or numerical premise remains in the analytic top.
+All three independent full mathematical gates closed on1f8378eb.
+
+Root then requested only a title correction from 'diagonal' to
+'near-diagonal'. Agent2 archived1f8378eb verbatim under.work and
+changed only the first title line. Final fd6f8f9b retains every
+body byte after the first newline and all275 lines. Agent3 and
+Agent4 inspected that exact diff and repinned their authoritative
+full gates. Root owns final analytic promotion/reporting. Full
+physical Lean binding of the new global near-diagonal chain remains
+PENDING, numerical epsilon0 is not asserted, and unrestricted
+positive3x3/3xn/mx3 convergence remains open.
+
+At03:24:42 Agent2 independently passed the complete9-section368-line
+produced-posterior/kinetic FORMAL_ROUTE99aa02de, including the actual
+existing entropy APIs, original cumulative time indices, rawC/3 mass
+normalization and all153 inherited terminal source pins. At03:34:07
+Agent2 passed root's separate explicit-curvature17ce5680 companion:
+active-support truncation gives global Hessian<=3/4+36eta and the
+finite1/82944 coefficient condition implies7/8. Both are source/paper
+reviews only; no new compiler, arithmetic control, state/interval
+evaluation, solver or numerical trajectory was run by Agent2.
+
+## 2026-11-17 03:44--04:15 UTC: explicit thresholds, cycle work and source gates
+
+At03:44:33 Agent2 fully reviewed the five-section217-line explicit
+fixed-pattern threshold f659d32b, including all120 produced-domain
+monomial conditions and the actual Ce/L^4 versus cw/L^3 comparison.
+The complete SAME-core threshold gate is saved in the new near-diagonal
+result directory. No evaluated epsilon or new formal claim was made.
+
+Agent2 wrote the five-section194-line CYCLE_GEOMETRY cc9cf354 before
+use. All three full independent mathematical reviews passed. It proves
+the literal circulant response, the global3/4 boundary curvature and
+fixed-t positive-s curvature continuation, exact inverse/cone, and
+the both-produced transverse pinning. It supplies no global cycle-work
+inequality or circulant convergence theorem.
+
+At03:53:50 Agent2 fully passed root's actual delayed-trace criterion
+35135063, retaining its signed circulation term and finite4chi error.
+At03:58 Agent2 completed the entire seven-body843-line de301678
+produced-payment Lean source gate: all26 pins,21 modules,26 local
+edges and22 tops plus inherited153+17 files were checked. Both drivers
+and the actual mass/seed/time APIs were read. No compiler was run.
+
+At04:06:36 the complete ten-section433-line diagonal-trace formal
+route8ee62c41 passed Agent2's mathematical and installed-API review.
+The whole-space Banach construction, actual L2 derivative, translated
+W support inequalities, two-step terminal equality and direct SAME-H
+original transfer are explicit. The authoritative source-pinned audit
+is saved. At04:07:01 Agent2 passed the new four-section204-line
+completed-square circulation6f317b4d. It derives the universal square
+matrix error delta=max(b+theta^2/4) and the improved finite3x3 test;
+unrestricted positive3x3 convergence remains open.
+
+Agent2 derived the new five-section CYCLIC_TRACE_ENTROPY_OBSTRUCTION
+d236c068 analytically before use. It gives a literal rational SAME
+history, with both current and previous already produced, for which
+the FULL-entropy normalized delayed Gamma increases by >log(4/3).
+Finite-iterate continuity transfers this strict gain to positive
+full-rank I+P+sP^2 for every sufficiently small positive s, with fixed
+original column-gauged seed and arbitrary common target total. All
+Root/Agent3/Agent4 full mathematical gates passed. This is solely a
+one-step storage obstruction, not a convergence counterexample.
+The separate matching corollary1f909764 proves both matchings increase
+on that SAME step, so fixed monotone one-homogeneous combinations do
+not repair it. Root and Agent4 full gates passed; no execution occurred.
+
+At04:14:42 Agent2 fully passed Agent4's six-section239-line sharp
+three-column sector/endpoint transport bd2e9981. Fixed-test cumulative
+flow has only endpoint imbalance; the varying actual force/velocity
+Abel remainder is expressly unpaid. Agent2 ran no compiler, project
+module import, solver, interval/cell/control evaluation, numerical
+trajectory, or energy quadrature during this work. All frozen packages
+remain untouched; genuine cumulative circulant payment is the active
+mathematical question.
+
+## 2026-11-17 04:16--05:03 UTC: actual source closure and symmetric barrier work
+
+Agent2 fully passed the alternate three-flow ordering route d08ec214
+and the actual Graph/Flow bodies at their exact final pins. The source
+count is353 lines (179+174); the authoritative frozen-check record used
+the actual count even though an initial mailbox message repeated359.
+Further full body/API gates covered the actual covariance/support/
+truncation/curvature, true L2 potential derivatives and operator norm,
+Banach inverse/storage3849, exact FTC smoothness9931, entropy floor,
+stationary uniqueness, compact TWO-step completion and actual small-
+force147-line helper6ff4. Every receipt distinguishes necessary generic
+helpers from the final actual physical criterion.
+
+At05:02:01 Agent2 closed the FULL final ac1b6a6f source gate:36 new
+bodies/3833 lines,68 pins,62 modules,89 local edges,20 named tops,
+84 new axiom-report commands. Both original leaves were read in full
+including their final explicit extrapolation/limit congruence changes.
+SAME originalH/C/v, positive factors and BOTH C/3 margins are retained;
+finite entry and the stationary fixed point are derived. All inherited
+terminal153 and produced-payment26 files remain unchanged. The saved
+AGENT2_LEAN_AUDIT.md and AGENT2_LEAN_FROZEN_CHECK.json are authoritative.
+This is the original351/4chi criterion, not the newer quadratic-delta
+companion. Agent2 ran NO compiler, solver, arithmetic control, interval
+cell, numerical trajectory or project-module import.
+
+Agent2 also wrote ACYCLIC_PAIR_SKEW_TRANSPORT e7961e5b before use.
+All Root/Agent3/Agent4 full mathematical gates passed. Individual SAME
+cross-time posterior flows have acyclic net edges, giving a projected
+skew bound by posterior-marginal change and a literal force-change/
+consecutive-velocity corollary. The old dual-energy exposed term is
+plane-to-CONSTANT, while this new bound is plane-to-plane; Agent2 and
+Agent4 explicitly declined to identify it with a paid total drift.
+The cumulative force/metric transport remains open.
+
+For the ACTIVE positive J-aI family, Agent2 derived the complete six-
+section243-line SYMMETRIC_INVERSE_BARRIER de0dfe18 before use. All three
+independent mathematical gates passed. It proves an actual inverse-
+gradient response on a convex cone, an honest normalized history on
+a FIXED convex triangle, exact scalar kappa/entropy constraints, and
+global logarithmic-barrier relative convexity with factor a^-2. The
+potential is explicitly identified with the OLD balancing/dual
+potential, not relabeled as a new force potential. A nonnegative
+ratio-energy has an exact drift with a retained signed normalization
+term. No sign of that term, global energy descent or J-aI convergence
+has been asserted. No new experiment or sign-failure catalog was begun.
+
+On2026-11-17 Agent2 resolved the tempting geometric-gauge shortcut:
+geometric kappa=e^-KL does not convert the required ARITHMETIC
+barrier divergence into the OLD log-dual divergence. No false sign
+or convergence conclusion was taken from that change of coordinates.
+The unoptimized arithmetic energy remained explicitly open.
+
+Agent2 then wrote the complete six-section273-line actual whole-history
+UNIFORM_SYMMETRIC_HISTORY_ABSORBER48db0934 for ALL a in[0,1].
+Root/Agent3/Agent4 full independent mathematical gates all passed.
+Every arbitrary positive starting pair eventually remains in one
+fixed anchored pair box2^+-26, independent of a and the initial pair.
+The proof uses literal response ratios, exact tie/switch cases and
+high-amplitude negative acceleration, including the nonnegative a=1
+boundary. It is a compactness result, not a convergence inference.
+
+The separate five-section165-line SYMMETRIC_RESET_COREa8518a3f
+proved finite two-low entry and the still smaller switch source:
+current spread<8, predecessor spread<8/3. Eventual constancy of a
+largest label forces an eventually fixed direction by strict pair
+shortening and bounded concavity. Agent3/Agent4 full reset gates
+passed; the author report records the coordinator's separate gate
+only when its exact receipt is present. Both sources remain unchanged.
+
+Agent2 completed full actual mathematical reviews of the final72b4101d
+uniform local basin, A4's6b9e65e8 chosen-pair/transverse envelope,
+root62eb03cb exact OLD dual-column energy guard and0ec19bb9 physical
+log-mean conditional reserve. The dual guard genuinely refutes the
+exact previous pointwise target on one canonical original history;
+it is distinct from the arithmetic barrier and every cumulative
+convergence target. Full5e0d3e26 entropic-work/reserve review was later
+repinned to notation-only finald9ee3d63, with initial audit preserved.
+No reserve was counted twice or identified with paid secant transport.
+
+Agent2 independently challenged root's new global symmetric proof
+52b6b36b, including its common supnorm for scalar gains0..11/16,
+all infinite-power bounds, exact sector entry constants, five-produced-
+state sign/tie combinatorics, permanent chosen-pair synchronization,
+true-range scalar axis energy, compact omega-limit transfer and
+actual uniform local entry. The complete eight-section374-line
+analytic/semantic PASS is saved in symmetric_complement_convergence/
+AGENT2_ANALYTIC_AUDIT.json with exact three prerequisite hashes.
+The literal SAME K/C/v completion and BOTH original margins were
+rederived. This record is an ANALYTIC source gate; no specialized
+Lean theorem or new formal closure was claimed by Agent2.
+
+All work in this continuation was text-based mathematical derivation,
+full-source reading, source hashing and audit serialization. Agent2
+ran NO solver, compiler, interval/control candidate, project-module
+import, finite-orbit or energy evaluation, and changed NO frozen
+mathematical/formal/production byte or README/public status table.
+
+Agent2 subsequently completed the full12-section520-line actual/API
+before-code route gate afd0b926 and all five Root helper source gates:
+ComplementPairPowers235/be8d3e32, PairStorage123/01ea13bb,
+FiveLabels109/4585f3be, LocalBasin120/968ce289 and
+ClusterEntry31/6bfac6fc. The exact FiveLabels hash has109 lines;
+the coordinator's earlier121-line description was only a count typo.
+All component receipts are source-pinned in the symmetric-complement
+result directory. Their physical hypotheses and all infinite-power,
+tie, same-ball derivative and actual finite-entry guards were checked.
+
+The final08a6001f complementary Lean freeze received Agent2's complete
+17-body/2,007-line semantic/API gate, all141 file pins, reconstructed
+134-module/200-edge dependency order, canonical/base drivers,
+VERIFICATION scope and all21 named top checks. All379 inherited
+references also matched. The authoritative receipt is
+symmetric_complement_convergence/AGENT2_LEAN_SOURCE_AUDIT.json,
+SHA2e15e0bf. Agent2 ran no compiler; author/coordinator whole cold
+builds and final certification remain attributed to their own receipts.
+
+Agent2 wrote the complete six-section260-line three-block lift6aa6fe8d.
+Root/Agent3/Agent4 full mathematical/SAME-original gates all passed;
+the eight-file analytic manifest ca79a1d3 and REPORT are frozen in
+results/general/three_block_symmetric_complement_convergence.
+The literal produced-shape grouping is used only after TWO outputs;
+all original gauges, arbitrary auxiliary, raw total, positive factors
+and BOTH individual margins are retained. This proves actual rank-three
+3xn/mx3 families under the stated block-mass restrictions. It does not
+assert a lifted Lean theorem, arbitrary rank-three convergence or all
+uniform block sizes. The absorber/reset report was also reconciled
+with Root's final reset receipt; initial report/manifest archives were
+preserved, and both mathematical sources remained unchanged.
+
+The nonsymmetric scratch c075335c gives exact chiral tie transport,
+the identical coefficient in the SAME cubic potential, and a literal
+one-cycle boundary radial sector. All three independent full paper
+gates passed. Its boundary sector was explicitly NOT applied to
+inertial convergence, and the strictly positive simultaneous-support
+correction was retained. No new sign-failure or period campaign arose.
+
+Agent2 fully reviewed A4's actual fixed-target conditional-correlation
+budget a22167dd, quadratic slow-work f5fdfde3 and rank-free one-entry
+Huber terminal a1b46be3. Their exact prefix, actual probability chart,
+Fenchel representation and original-total completion were checked.
+These results do not discharge general large-velocity entry. Root's
+joint complementary-neighborhood proof74251d4c then received Agent2's
+full five-section217-line analytic gate, and A3's formal routefe1a9d5c
+received the full10-section333-line math/installed-API gate. The latter
+held all19 API pins and465 inherited references. The generic BASE
+fixed-column/all-pairs hypotheses stay explicit only in the adapter;
+the final literal complementary client derives them and proves exact
+common-target log/pair-map equality before transferring the base result.
+No rank-two theorem was misapplied to a rank-three base.
+
+Agent2 next derived a genuine closed all-history payment for the
+nonnegative directed-PATH boundary2ece2c62, five sections303 lines.
+Exact monotone outer multiplicative velocities force finite ordering
+and exponential outer profile separation. Actual moderate bare
+posteriors then select at most one wall with an exponentially small
+discarded mass. The SAME current-bare interaction storage has a
+SUMMABLE next-support/approximation error; fast steps retain the
+universal produced-state payment. The finite entropy sum yields the
+literal whole matrix limit(C/3)I, with honest canonical original
+auxiliary/total and both margins. Universal positive-kernel identities
+are extended only at each fixed finite index, with strictly positive
+limiting denominators; no infinite-time interchange is used.
+
+The separate35eb46dd finite-impulse corollary derives bounded positive
+raw velocities, finite total log-velocity variation and an ordered
+outgoing triple. The separate41776996 extension adds ANY fixed
+nonnegative transitive shortcut, retaining its extra denominator and
+posterior terms, and then uses exact gauges to cover EVERY acyclic
+three-state off-diagonal support with positive diagonal. Root and
+Agent4 full gates for all three sources have passed; Agent3's full
+gate is pending at the time of this entry. These are decomposable
+NONNEGATIVE boundary conclusions: no finite positive scaling factors,
+positive-epsilon transfer, uniform collision constant or positive
+circulant/general3x3 theorem is inferred. Main source bytes remain
+stable while independent reviews complete.
+
+All new work remained mathematical text, full source/API reading,
+read-only hashes and audit/report serialization. Agent2 still ran NO
+compiler, solver, production import, numerical/interval/control/orbit
+process and changed NO previously frozen package, README or public
+status table. Actual positive cyclic transfer and unrestricted small-
+shape convergence remain the research objective.
+
+All three independent reviews of main PATH303/2ece and finite-impulse
+108/35eb subsequently closed. In the acyclic extension, Agent3 found
+a real residual-coordinate wording omission: unit-edge wall/fork/star
+produced guards had not explicitly normalized arbitrary positive edge
+weights. Agent2 archived initial41776996 verbatim, supplied the exact
+positive column/row gauges and Q'=E^-1Q with weighted edge ratios,
+and made the diagonal-normalization scope explicit. The final219-line
+source is d9601901; all three reviewers read the exact correction and
+closed final gates. Initial proof/audits and supersession are preserved;
+no old wording was used in code, execution or public promotion.
+
+The combined630-line boundary result now has ALL nine full independent
+source-pinned mathematical/SAME-original gates. Agent2 froze the24-file
+ANALYTIC_SOURCE_MANIFEST6e58d9fd and ANALYTIC_FINAL_GATES plus REPORT
+in results/3x3/directed_path_boundary_convergence. All320 checked
+08a6/terminal/produced inherited references were unchanged. The report
+states the literal nonnegative acyclic-support theorem, its boundary
+matrix limit and lack of finite positive scaling/positive-cyclic
+transfer. This is analytic closure only, with no new Lean or numerical
+claim. Root owns any public status link.
+
+Agent2 also completed the full55-line actual/API source gate for Root's
+ComplementTargetScale b1078fe9. It proves exact output AND anchor
+common-target-scale identities at every positive exponential input,
+then equality of whole current-first pair functions and actual base
+fixed-column/ALL-pair attraction at the ORIGINAL total C. The gate is
+saved as AGENT2_TARGET_SCALE_SOURCE_AUDIT.json in the joint-neighborhood
+result directory. No caller-supplied normalization or original total
+change was introduced; no reviewer compiler/import/numeric run occurred.
+
+- 2026-11-17T08:36:49.516697+00:00: Continuing mathematical/source work.
+
+
+Agent2 completed the FINAL joint-neighborhood80a6 full three-body207-line
+semantic/API/driver gate, checking all153 pins,142 modules,215 actual
+edges,7 tops and465 inherited references. The full generic BASE inputs
+remain explicit only in the adapter; the literal Ka client derives them
+at the ORIGINAL total. Root and Agent3 subsequently closed both whole
+canonical cold builds; Agent2 ran no compiler.
+
+The separate strict PATH scattering3b842752 four-section211-line source
+received Agent2's remaining complete gate. Both adjacent limiting raw
+velocity inequalities are STRICT for the fixed full PATH/shortcut,
+proved from late exact logarithmic increments, not assumed from weak
+ordering. Exponential profile/matrix scattering is history-dependent;
+the older24-file boundary packet stayed unchanged. Agent2 also closed
+A4's WHOLE_HISTORY_WORK_DENSITY8c18 full mathematical gate, preserving
+its exact positive-average obstruction on bad histories without claiming
+that actual average work has been paid.
+
+The three-block lift before-code route802e received the full12-section
+366-line installed-API gate, all21 API pins and718 inherited references.
+Root's finite-generic BlockColumnAlgebra6150 full149-line source gate
+then closed. Agent2 finally read ALL seven frozen bodies685 lines in
+8aef531f, reconstructed the exact157-module/237-edge/25-top closure and
+canonical driver, and verified every183 pin plus718 inherited references.
+Actual Q2/Q3 seeds precede grouped extrapolation; original factors/BOTH
+margins and derived ambient-open nearby ALL-pair attraction retain the
+same matrix and auxiliary. The final source gate is saved in
+results/general/three_block_symmetric_complement_convergence. No
+reviewer import/compiler/control occurred; Root owns formal publication.
+
+Agent2 fully reviewed corrected CHIRAL_FORCE_FOCUS78a33 seven sections
+370 lines, including all actual third moments/output-inverse coefficients,
+focus normal form and positive C2 integrating-factor obstruction. The
+initial bac239 example incorrectly cited a TWO-ROW-only676/25 theorem
+on a3x3 input; Agent4 preserved and withdrew that wording before use.
+Agent2's gate applies only to final78a33, whose exact spread8 and direct
+all-shape TV1/2 proof give ordinary contraction1/4 and actual pair
+contraction3/4. The auxiliary focus is not a BDRS counterexample.
+Root's distinct fixed-target QUADRATIC-energy increase786a also received
+Agent2's full241-line actual-history/index/normalization gate, with
+no evaluated parameter or cumulative-work failure inferred.
+
+A new genuine global mechanism was then closed jointly with Root.
+For K=J+bI, normalized current canonical row factor p and actual bare z,
+Agent2 reduced the SAME delayed old/next traces to A and B with a common
+positive WZ. Root eliminated p by weighted Cauchy and proposed a scalar
+square-root response estimate. Agent2 sharpened its exact completed
+square to a dimension-FREE inequality. Full finite source18ada213lines
+has all requested full gates. Agent2 wrote complete actual-history
+proof0f21 six sections276 lines, deriving sharp storage
+Gamma>=log[N(N+b)], strict loss at every honest produced step and
+explicit positive compact tail. Thus EVERY positive pair/original
+auxiliary at BOTH uniform original margins C/N converges in EVERY
+finite dimension, ALL b>=0, to C/[N(N+b)]K. Original raw scales cancel
+only through exact homogeneity; positive factors/BOTH margins, rank-one
+and singleton endpoints, positive gauges and the entire positive
+s=t circulant edge are derived. Root/Agent3/Agent4 independently read
+all276 lines and closed all actual-history gates. Agent2 froze the
+16-file analytic packetf519435d and REPORT. Specialized Lean remains
+pending; arbitrary positive3x3/3xn/mx3 remains OPEN.
+
+A separate complete weighted extension3b79d194 six sections281 lines
+is now before full peer review: H=1*c^T+bI, arbitrary fixed positive
+probability c and b>=0, BOTH original margins C*c, ANY C>0 and every
+positive pair/auxiliary. It derives the weighted finite inequality and
+actual weighted delayed-trace loss with literal H transpose and row
+factor c*wtilde. Matching WZ cancellation, rho=mu/c, fixed-weight KL,
+nonnegative storage and honest compactness yield the claimed exact
+matrix limit. Root and Agent4 full gates have passed; Agent3's gate
+is pending at this timestamp, so this entry does not promote it.
+All16 earlier core bytes remain unchanged.
+
+All this work used mathematical proof writing, full source/API reads,
+stdlib text/hash/closure checks and evidence serialization ONLY.
+Agent2 still owns no process and ran no project import, compiler,
+solver, numerical/symbolic coefficient program, interval/control or
+orbit experiment. Previously frozen source packets were preserved;
+Root retains public README/PROBLEM/status ownership.
+
+- 2026-11-17T08:51:01.569758+00:00: Weighted theorem gates completed.
+
+Agent3 subsequently closed the complete weighted3b79 full281-line
+mathematical/history/original gate. With Root/A4 already closed, Agent2
+froze the separate13-file weighted analytic manifestdd6d79e2, REPORT
+and FINAL_GATES. Earlier16-file coref519 and all other frozen packets
+remain unchanged. The result is unconditional for H=1*c^T+bI at BOTH
+original C*c margins, exact positive gauges, and J+diag(beta) at its
+matching c proportional1/beta. It does NOT settle arbitrary other
+matching targets for heterogeneous beta. Specialized Lean is pending;
+Agent3 owns the complete common before-code route.
+
+Root assigned that remaining arbitrary-matching-target heterogeneous
+diagonal enhancement next. Agent2 wrote complete scratcha88482be,163
+lines, deriving positive symmetric balancing, exact stationary weighted
+chart, a nonnegative canonical delayed storage and literal old/next
+trace/entropy reduction. The resulting finite sign is explicitly OPEN.
+Varying-coordinate square-root responses cannot silently reuse the
+constant-clock MVT, and their common parameter need not be at least1.
+No new global claim, computation, conditional-terminal publication or
+change to a frozen source follows from this scratch.
+
+- 2026-11-17T09:07:15.696261+00:00: Current arbitrary-matching-target work and before-code gate.
+
+Agent2 derived a complete analytic guard2e8f8f64 against ONLY the
+independent-prior relaxation of the heterogeneous finite inequality.
+All clocks are positive and the exact M-scaled loss tends below-171,
+but the proposed p violates the canonical produced-prior condition
+for EVERY M. No actual-history energy sign or convergence failure is
+refuted. Agent4 fully checked that distinction and all finite bounds;
+no finite M was evaluated.
+
+The exact physical prior image was then derived in scratch66dee5b4: V(p)=sum d_i/p_i and V(p)p_i<1+sigma_i, with explicit rational inverse
+bare. Strict harmonic-mean hypographs give a convex relative open
+domain; its closure is the positive compact image of ONE preceding
+bare simplex. At fixed z the remaining trace-minus-entropy test is
+a strictly convex minimization on that domain. Its global sign and
+arbitrary-matching-target heterogeneous convergence remain OPEN.
+No deeper-image campaign or new conditional-terminal variation was
+introduced.
+
+Agent2 completed ALL15 sections553 lines of the weighted before-code
+formal route8a4d0a08. The authoritative AGENT2_FORMAL_ROUTE_AUDIT.json
+checks all11 project and25 installed API pins and1,009 inherited
+references, with README held. All-real actual scalar derivative/Q(V),
+strict log-Jensen single-zero argument, elementary sharp log-concavity
+storage, honest zero-based compact prefix and SAME-original/gauge/rank
+clients passed full mathematics and actual API review. No new Lean
+directory existed at this review; Agent2 ran no compiler or project
+import. Dependent implementation requires all route gates separately.
+
+
+- 2026-11-17T10:00:53.573870+00:00: Actual heterogeneous obstruction, latent work and complete weighted source gate.
+
+The earlier finite heterogeneous delayed-storage sign was resolved NEGATIVELY
+on a genuine canonical produced-prior history in e5621eb2, all six sections172
+lines. Root/Agent3/Agent4 each completed full independent mathematical and
+SAME-history/original-gauge reviews. The public byte-identical proof and
+separate19-file analytic packet203ca5bb retire only that pointwise storage;
+no convergence failure, canonical-ungauged trace claim or deeper-image rescue
+is asserted. Its three reviewed prerequisite derivations were later copied
+byte-identically to public paths under the same proof directory, with separate
+PUBLIC_SOURCE_EQUIVALENCE_MANIFEST d4f99775. ALL19 original pins stayed held.
+
+Agent2 wrote complete5/187 latent companion9d23781a: the fixed extra
+common/private label preserves KL EXACTLY and splits OLD D_Psi into
+Bernoulli conditional losses plus M_old times a fixed-row KL. The ONE
+common latent mass is tied to V(p)/T and the physical balances, not an
+independent scalar. OLD target-joint information also contains an exact
+Bernoulli common-mass reserve. Root fully reviewed the identities; no
+cumulative payment or new energy sign follows.
+
+Complete5/201 arithmetic work10ecf19e extends the OLD Burg ledger to all
+positive unequal clocks. U=f-g is strictly convex on the normalized affine
+row-density slice, and the actual radial kappa is a constrained quadratic
+at fixed next physical density. Its accumulated LOG is minus FULL actual
+column entropy plus exact endpoint terms. The remaining ARITHMETIC work
+is not paid. Agent2 explicitly declined a successor one-step arithmetic
+energy target: normalized Burg kinetic already grows in the pure-inertia
+limit, so that sign is not pursued as a new guard/catalog. Root independently
+reviewed all exact identities. Agent4 fixed-balanced-channel174/75967356
+and Root explicit-OLD-dual110/9a27980d received full Agent2 handwritten
+mathematics/physical-index gates, with no convergence interpretation.
+
+Agent2 fully audited Root's new weighted complement db3106d2 ALL8/338,
+including arbitrary finite N, exact chosen-pair envelope, N-1 cluster,
+scalar fixed norm, finite common-pair prefix, SAME-a merging, compact omega
+induction and derived all-pair basin. All raw C/v/gauge/margin and rank
+clients checked. Agent2 receipt09a94c9d is saved; Root/Agent3/Agent4 then
+closed all full analytic gates. Specialized formalization is separate.
+
+Agent2 completed the weighted positive theorem's ENTIRE17-body/1,915-line
+final source/math/API/driver gate65009b38, manifestb1c25102. All41 pins,
+28 exact reachable modules,34 actual edges,45 printed tops,1,009 prior
+reference entries and36 actual project/installed API pins independently
+rechecked. The actual transpose, identical WZ traces, strict finite loss,
+honest TWO-output compact prefix and every SAME-original/gauge/heterogeneous
+reciprocal-target/uniform/rank client preserve their stated scope without
+any supplied dynamical premise. Root-owned152-line square-root helper113dc
+and69-line storage helper3be84 separately received complete body/API audits
+520a74a7/ec07c18a. Agent2 ran NO compiler. Root subsequently reported BOTH
+canonical whole28 cold rebuilds and all source/axiom/object gates closed;
+full weighted positive and uniform all-N formal clients are now certified.
+
+All work in this entry used complete mathematical source/API reads, proof
+writing, stdlib SHA/closure/declaration metadata checks and audit/report
+serialization ONLY. Agent2 owns no process and performed no project import,
+compiler, solver, numerical/symbolic coefficient/interval/control/orbit or
+energy experiment. Existing frozen sources, README and Root-owned public
+status remain untouched. Arbitrary-matching-target unequal-clock convergence
+and unrestricted positive small-shape convergence remain OPEN.
+
+
+- 2026-11-17T11:05:48.946901+00:00: Complete signed ALL-N source gate; unequal-clock structural research.
+
+Agent2 fully read the final TWENTY negative/signed family bodies,1,936lines,
+canonical154-module driver and generic compiler wrapper, then independently
+rechecked all166 pins/228 actual local imports/47 named printed tops,134
+inherited sources,29 project+18 installed route APIs and1,064 prior references.
+Full actual source/math/API gate f08ab0ca is authoritative. The exact SAME-a
+proper finite merge/card induction, derived local basin/compact cluster entry,
+all positive cumulative pairs and original auxiliary, arbitrary signed literal
+positive c_j+b delta, gauges, matching inverse-beta heterogeneous and uniform
+ALL-N beta>-1 clients checked without any supplied dynamical premise. Root
+and Agent3 subsequently reported BOTH154 empty-cache cold builds actual0,
+all166 main/copied pins,47 exact Std3 tops and byte-identical logs/ALL154
+objects5d473eb9. Root final9d9cd17e closes this specialized formal theorem.
+Agent2 ran no compiler and changed none of the166 frozen bytes or README.
+
+Complete actual half-map/passivity derivation b6d6ac85,4/167, has Root/A4 full
+mathematical gates: S_H=R^2 exactly, fixed separable E/G have0<H_G<H_E on the
+whole positive cone, and actual target mismatch has strict symmetric-D_G
+production against one fixed gradient. Its cross-time velocity test is NOT
+identified with that one-state production, so inertial work remains unpaid.
+A bounded primary-source check5f00e38c adopted no ordinary/mirror/inertial
+convergence theorem. A3 convex acceleration prox020f4349 and Root projective
+OLD-dual form9e077600 received Agent2 complete actual-history math audits
+52142329/a81fa3c5. The tied kappa/normal multiplier and strict convex next-point
+minimization are correct; acceleration penalty is exactly actual KL, not an
+independently decreasing velocity kinetic. No convergence is inferred.
+
+Agent2's complete new uniform-target finite elimination e4d1eff0,5/203,
+retains pi=uniform iff a_i(1+sigma_i)=k. Actual produced-prior domain and
+trace/entropy ratio are exact. Strict convexity eliminates the old row
+density on an enlarged simplex by one scalar secular equation; a specific
+legal dual and Minkowski inequality give a sufficient next-bare-only
+coercivity inequality. Root/A3/A4 full derivation gates pass. Its final
+unequal-clock entropy comparison is explicitly OPEN. Root diagnostic
+f484884c proves that this weakened sufficient bound cannot hold in every
+dimension N>=9, while the true joint objective remains locally positive;
+Agent2 complete audit00f676cd checks that distinction. N=3 and the
+unweakened actual convex minimum remain the active finite target. No new
+one-step guard, extra image depth, orbit or universal certificate was run.
+
+Agent4's PATH bottleneck2ba8315b,postcross330f165a,deep-blockbfd2e9dc and
+coarse complete endpointbb6ef907 received complete independent Agent2
+mathematical/SAME-history/constant audits8bcb2d30,94c509f3,7b9af300 and
+61fa3869. The new actual endpoint bound Lout<=31/32 Lin+Cstar is a
+coercive large-amplitude payment, including whole quiet error sums and
+finite band/interface costs. Exact damping at every bounded gap and
+strictly positive cyclic assembly remain OPEN. All source copies and
+publication were independently owned; no Agent2 execution occurred.
+
+This entry records only mathematical reads/writing and stdlib text, SHA,
+closure and evidence serialization. Agent2 has NO owned live handles and
+performed NO compiler, production import/control, numerical/symbolic
+coefficient evaluation, orbit/energy test or solver check. The unrestricted
+positive small-shape goal and arbitrary-matching-target unequal clocks
+remain ACTIVE and unclosed.
+
+
+- 2026-11-17T11:25:18.250796+00:00: Uniform-target finite structure and actual PATH peer gates.
+
+Agent2 wrote bounded equivalent N3 coordinates3ca5a1e4: theta=1/k<3,
+exact unique auxiliary t_i in(0,1), positive square-root branches and
+1<D<3 convert the sufficient entropy comparison to one polynomial sign.
+The sign remains OPEN; Root alone owns preparation of the prospective
+ONE fully gated universal strict N3 diagnostic. Agent2 wrote no query,
+CAS/source implementation or process, and explicitly flagged that weak
+criterion certification alone would not supply strict global convergence.
+
+New exact finite rank-one force secantafb4e677 has full Agent3/A4 math
+reviews1285d642/1227fe5c: actual rho-ones=L(zeta-a), explicit inverse on
+the zero-sum plane, static PSD metric and a FIXED L1 inverse bound<=k.
+The resulting actual KL controls input TV globally without a bare-position
+cutoff. This does NOT make the physical work nonpositive or prove the
+force tends to zero. No cross-time metric is silently frozen.
+
+Agent2 fully read/rederived A3's5/210 actual floor action1fff2697; audit
+661ef5a5 pins normal cancellation, raw reciprocal Bregman/clock indices,
+exact changing-measure Renyi2 kinetic and global Q>=cJ. Its remaining
+positive kinetic sum is not absorbed. Agent2 then wrote complete3/78
+identification44619572: the new alpha_n is literally pi-weighted original
+Q_(n+2), beta is the next actual geometric bare profile, and Q is the
+logarithm of actual weighted mean bare/output mass. Root/Agent3/Agent4
+received it; Agent3/A4 full exact-identity gatesf59dfdca/2bd097b8 are saved.
+This prevents interpreting it as a new transformed kernel or convergence
+mechanism. The actual inertial Jensen/Renyi budget remains unpaid.
+
+Agent2 fully reviewed the new PATH vanishing-quiet-work141. It caught a
+real missing positivity qualifier: merely finite raw endpoint velocities
+can include0, so finite endpoint-L/total-entropy conclusions needed positive
+limits. Agent4 preserved the initialab597 source and changed ONLY that
+qualifier; final6d1c65e2 full A2 math/scope audit09d8d907 is saved. All
+finite moving-window/geometric/delete-last estimates remain unchanged.
+The subsequent actual information-floor164/4d476fcf received full A2
+audit5c315972, deriving the first-half-gap posterior cost and uniform strict
+SEPARATED endpoint payment at its explicit cutoff. Coupled bounded-gap
+corner damping and every positive-wrap claim remain OPEN.
+
+All entries used mathematical reading/writing, text/SHA checks and audit
+serialization only. Agent2 owns no process and ran no compiler, project
+import/control, CAS, numerical coefficient/orbit/energy or solver check.
+All frozen sources and README remain unchanged.
+
+
+- 2026-11-17T11:53:37.939574+00:00: Corrected native-CNF source audit and actual finite PATH transfer.
+
+The original strict-N3 source audit69cf511c missed the native converter's
+CNF prerequisite. Root's original owned check returned immediate UNKNOWN
+with that integration error, producing NO mathematical evidence. Agent2
+recorded the avoidable API-review miss in the preserved correction note
+1bb488a3; the initial344 source, original run, all old gates and assertion
+digest remain unchanged. The separate109-line amendment received a full
+Agent2 source/native-implementation audit8dda2090 before any corrected
+code. Agent2 read all1,510 lines of the actual native converter and CNF
+implementation, not only the Python tactic wrapper.
+
+The corrected350-line two-body packet235fe975 has authoritative complete
+Agent2 source/math/API/runtime-ownership gate2b592b3c. Original eleven
+variables and twenty-seven assertions/digestc177 are unchanged. One exact
+Tseitin CNF stage retains the native model-converter chain; the independent
+exact-AA decoder and all original guard/positive-cubing checks are unchanged.
+All39 API/history pins, original344/UNKNOWN result, all166 frozen sources
+and README held. Agent2 imported or executed none of this code. Root later
+reported the SINGLE corrected native check actualEXIT0/consumed, UNKNOWN
+at its20.10055-second2048MB native memory cap. No SAT candidate, AA replay,
+finite-inequality evidence, successor query, backend switch or campaign is
+claimed. Both distinct attempts must remain visible in the evidence record.
+
+Agent2 fully reviewed the actual202-line logmean kinetic transport source
+ddfdaeb7; authoritative audit51087138 checks the literal minus-log cumulative
+profile, same actual next-bare mass, exact Jeffreys polarization and uniformly
+bounded finite signed ledger. Its changing-mass transport remains UNPAID;
+this is not a paid energy or a global-convergence theorem.
+
+Agent2 completed full PATH enhanced-trace140/d0631612 audit37ac6ccc and
+verified the new canonical445-line strict-endpoint packet117ef146 with all
+25 source pins. The true strict endpoint threshold, vanishing quiet work
+and information floor are nonnegative PATH boundary results, not an
+arbitrary strictly positive cyclic recurrence theorem. New216-line actual
+uniform finite active-core transfera97a30b6 received full Agent2 audit
+cc1e9eef: actual reference compactness, bounded core duration and entropy
+floor precede the same-input positive-kernel six-Lipschitz bootstrap; the
+explicit endpoint pair functional is defined on the whole comparison tube.
+No perturbed pair is assumed PATH-produced. Long flights, graph switches,
+arbitrary positive core entry and full cyclic/global coverage remain OPEN.
+
+All Agent2 actions here are complete mathematical/source/API reads, proof
+or audit writing, stdlib text/SHA/AST inspection and metadata serialization.
+Agent2 owns no live handle and has run no compiler, solver, CAS, production
+import/control, symbolic coefficient program, numerical orbit or energy test.
+The uniform-target unequal-clock N3/full secular-dual question remains OPEN.
+
+- 2026-11-17T13:18:30.560798+00:00: Completed full BEFORE-CODE paired-column formal route0969978a review: all528lines/12sections,23 complete relevant project bodies and14 installed named API declaration/hypothesis contexts; saved AGENT2_FORMAL_ROUTE_AUDIT.json e927889227029f6e0c9b50730d4a5dae3bf576d7821c88b02868f52f335db63b. Independent19manifest/1,292prior-entry/README checks held. No compiler, solver, CAS, project import, API probe or numerical execution. Root/A4 full gates separate; later code/cold gates remain required.
+- 2026-11-17T13:18:30.560798+00:00: Published the fully six-peer-gated two-proof paired-column analytic packet a04c239736f3f3c93c0c781be68f09611d56abf4c0cd2605b6914549149f5792 (18pins/396lines), with actual all-pairs rank-two bridge and explicit original factors/BOTH margins. Specialized Lean remains pending. Root independent publication check6bc9bf31 closed separately; general small-shape goal remains OPEN.
+- 2026-11-17T13:18:30.560798+00:00: Full before-use A4 circulant absorber238/18bda797 audit58ff9f4cf35288bb9a364e8c11d797a5d94e87d1132a035bf640b5023ab47967 checks actual label resets/high-arm concavity and s-uniform tail box; no active-work/global-cycle convergence inferred.
+- 2026-11-17T13:18:30.560798+00:00: Wrote complete five-section/231-line reflected-row m-by-3 concrete sector client .work/agent2-row-involution-sector-convergence.md fae1f3dbe9e831c61dcaaf4456cb508d9a67a066f4f3305727ae2054a9b32b46 BEFORE use. Full independent Root/A3/A4 math reviews requested; no client promotion or new formal scope/code. All old frozen source bytes remain held.
+
+- 2026-11-17T13:40:05.884828+00:00: Completed full final paired-column formal source gate1f75c0bc: ALL11new/1523lines,155frozenfiles/136literalmodules/205actualimportedges/36namedprinttops, all1,292oldreferences held. Saved AGENT2_LEAN_AUDIT.json8f3ef18ea99e895b8a9adb31db45309d04ef6a6281c7ab84787ab4a892bc116c and AGENT2_FROZEN_CHECK.jsonb5ac4c9a0d9f2001c13979514690bc48119507bcb082ea6696573bf2d80b472a. Root/author cold builds and actual full Std3/object/log reconciliation remain separate. No compiler/APIprobe/projectimport or numerical execution by Agent2.
+- 2026-11-17T13:40:05.884828+00:00: Full Root helper source gates saved for SectorAxisMerge2401efcebb2 (Agent2audit5c86403c) and PairedHalfLog151d5f3d8dd (c12024ed); actual body/installedAPI checks include individual-target tie grouping, both-state axis inverse, both a<1 reversing halves, global scalar MVT and all denominator/log guards. No frozen-source edit.
+- 2026-11-17T13:40:05.884828+00:00: Completed full A4 independent-reverse absorber222a3871fd2 math/history/gauge gate314405cc and GLOBAL cyclic-boundary-neighborhood3241433bfff gatecc6dc4256fa2d1222ac23fcf74bc9c035fb64a7fe774f60b5a78caebe436e649. Derived zero-entry local basin and BOTH t directions/permuted nonuniform targets/actual common-tail finitecover entry all checked. Genuine new global positive neighborhood, qualitative radius, no unrestricted theorem or Lean claim.
+- 2026-11-17T13:40:05.884828+00:00: New row-involution231fae1 has allthree independent full mathematical gates Rooted7784ef/A353b81b23/A4c566ce21. Wrote separate complete weighted-paired-retention226e03dde2a before-use proof; actual H^T/unequal matching targets/negative-half reversals/explicitfixedq/BOTH margins kept. Root35160b5e and A3f34dd7d9 full gates received; A4pending. No client publication before all gates and no specialized formal scope expansion.
+
+- 2026-11-17T13:49:25.776130+00:00: A4 final weighted-retention226 fullgateca172bace0552d6216595db0aaa5073c59d1ef8f6ee3d44e49cf80cf8e24e679 closed the sixth independent mathematical/history review. Published exact row231fae1 plus weighted226e03 under proofs/general/three_column_sector_clients_convergence, matching20file ANALYTIC_SOURCE_MANIFEST.json4ea0591ced17d96735fd6641b373b46682105825a9f7896d9109dc7d1fe50d18;457lines/6exactcopiedgates. Authorchecka85a5de9/Finalgatese5f2efc1, all7reportlinks and oldpaired155/19prior1,292references/README held. Specialized new-client Lean PENDING; general3clock/chiral/small-shape problem OPEN. No column-clone theorem or existing formal scope expanded.
+- 2026-11-17T13:49:25.776130+00:00: Sent Root/A3 a static inverse-M Bellman-dual proof LEAD: x=P*sqrt(z), exact completed-square lower bound A>=p.P[x²+Gamma_L(x)]. Proposed componentwise shared-product comparison remains UNPROVED, no new source claim, use, coefficient/energy test, solver/CAS or numerical execution. Do not treat it as trace entropy payment or arbitrary-PSD closure.
+
+- 2026-11-17T14:07:10.257369+00:00: Full Root row-cluster cyclic342/1d0b462f mathematical/history/individual-target/original gate f33b4fa72531339a5ccfc2a1809308259e27239bcdad28c42b4565e6b6629d8d saved. Subsequently independently checked its public15filepacket b8491869, exact proof+all4author/peerreceiptcopies,24prior1,562entries and8links; AGENT2_PUBLICATION_CHECK.jsonad47e304f241695d52b0a396347ca770e5b93e2369be278769bdaaa1f0bee451. Genuine joint positive mx3 neighborhoods, uniformindividualrows ONLYequalgroupcardinalities; analytic-only.
+- 2026-11-17T14:07:10.257369+00:00: Full A4 distinct column-cluster386/7dd819ad mathematical/ACTUALrow-Gram+columnhistory/target/original gate faf2cae3263c4ba772417d153d605d706bfbdebfbbcd49a373a0a51c6644200c saved. Re-derived honestU0/U1, inverse-coneproducedlow4, Fprev2, CLIPPED inertia, finiteexcursions, actualbaseC-semiconjugacy/localBanach/finitecover and BOTHrawmargins. No dynamical transposition equivalence or specializedLean/numericalradius claim; independentothergates/promotion separate.
+- 2026-11-17T14:07:10.257369+00:00: Wrote optional complete134line actual-sector transverse-work budget dc8fb4f2e1e35f9c3e92df10095a84b64a766d47f159777b53a1f2b9d536960c beforeuse. True L1 gap/velocity/actualforce-normal sums derive finite SAME-M transport replacement error; axialchangingmasswork remainsUNPAID. Not published/promoted or specializedformalized, no new computation.
+
+- 2026-11-17T14:44:06.377823+00:00: Completed full finite Root inverse-M normal-form163 gate b42d38d083a3efd1a810461c73aa8967f70e0dd95a0b97c5e416d3b82eae074d and fixed-P stationary-obstruction159 gate0838c40efd0364282171afbc9a851e38b96fb125b599dfae10a5e45770b5b247. Strict inverse-M class/weak boundary and negative-point interior stationarity are exact finite reductions; no entropy sign or actual produced witness inferred.
+- 2026-11-17T14:44:06.377823+00:00: Fully read and independently gated A3 actual force-radial169848825a0 (Agent2audit22eb82e0), two-edge mass162c4e4e8e7 (c5b5dec1), and final force-cell178f4198c25 (e25715f009dc6da5379ce09b7a9a2ff3c06053d82504f6d5c2089ec2184b555b). First two give genuine bounded force-null corrections; final pays FULL halfJeffreys+conditional information plus damping within six fixed actual force cells, retaining all signed finite switches. Initial1271 exact archive and sole prose plus-byte removal checked. Global switch sum remains unpaid.
+- 2026-11-17T14:44:06.377823+00:00: Wrote new complete before-use four-section187line local unweakened quarter-entropy source bf0194b2d142c54cc6b93c36f5a572215e73617a24286d3cf6fb296a497ec001. Exact smooth optimal prior has half-input first displacement; local true trace/sharedrho gap is strictly positive for each fixed positive symmetric PSD N>=3. No global PSD closure, numerical radius or uniform boundary optimizer claim. Independent full Root/A3/A4 gates requested before adoption.
+- 2026-11-17T14:44:06.377823+00:00: Wrote new complete before-use five-section229line weighted complete-mean cumulative entropy reserve94925af22fc7c6795a003b1139179338ca2166e2bad4a6d84a7be023ad360094. Elementary fixed-weight monomial AMGM and closed weighted3b79 comparisons give literal Gamma decrease at least min(c) times SAME actual column KL at every honest n>=2, plus finite whole-history KL, data-only n3 tail allowance and squared force budget. This strengthens a closed global family, does not replace actual entropy inside a third-clock/partition mixture, and is not yet adopted or publicly promoted pending all peer gates.
+- 2026-11-17T14:44:06.377823+00:00: Quadratic dual16139f3a078 and scalar dual160c00dadeb remain unchanged, with Root/A4 full gates and A3 independent review pending. A bounded primary-literature search found no ready sharedrho theorem; no outside paper/result was adopted. All work was proof/source reading and writing plus stdlib SHA/JSON/text metadata inspection. Agent2 owns no process and ran no compiler, solver, CAS, project import/control, coefficient program or numerical experiment; frozen sources and README remain unchanged.
+
+- 2026-11-17T14:58:27.005720+00:00: Root/A3/A4 full229 complete-mean mathematical gates b07c8108/1fbc770d/78208104 all closed on94925af2. Published separate exact proof and14fileanalyticpacket61692b1f04d2ac71b4f2cd69e7beec786ec77914392e8338725655386efb3559 at results/general/weighted_complete_mean_entropy_reserve. Finalgatese2bc97daa/author3e101fe7; actual EVERY-step min(c)*KL reserve, whole-history finiteKL, model-only n3 allowance and actual forceL2 budget explicit. All30prior1,653entries/weighted13+41/README/eightlinks held. Existing globalfamily formal theorem is separate; specialized newbudget Lean PENDING, no positive-mixture entropy substitution.
+- 2026-11-17T14:58:27.005720+00:00: New static local187 bf0194b2 has full Rootf18da193/A4bb342179 gates; A3 independent gate still pending. Source remains private/unpromoted until allthree gates. Exact global inverse-M scalar max remains OPEN.
+- 2026-11-17T14:58:27.005720+00:00: Independent canonical3xn386 publication check8beb28f5318ec330803f46a69b0538e21d9cdadd75e0c5d426b706d23177c584 verified all20pins/proof+4receiptcopies/25old1,577references/README/sixlinks, full REPORT+VERIFICATION. Root finite322 normalform/stationary publication independentcheck77b8eaf102947d7cfaa4a3bb1f42fd919ec8a43c710588935cd496487583c9df verified all16pins/12exactcopies/29old1,637references/eightlinks/fullscope; no sign or actualorbit claim promoted.
+- 2026-11-17T14:58:27.005720+00:00: Fully reviewed Root third-target15407870a8c; Agent2 exact mathematical/history audit00dac14d72e0865f44735d9dd64a5f5eaabafa97068952691d4351476888f4db. Exact existing damping split yields extra min(c)*Jeffreys/2; no doublecount or actual switch sign. Root guarded-retained15536c1dd7d full mathematics checked; requested wording change from unbounded wrong-edge magnitude to no magnitude bound USED before final pin. Proof's conditional velocity guard and remaining globalpolicy gap remain explicit. No compiler, solver, CAS, project import, coefficient program or numerical execution by Agent2.
+
+
+- 2026-11-17T16:02:59.338622+00:00: Exact finite-duality508 publication and later actual-work gates.
+
+All nine Root/A3/A4 full gates closed on private16139f3a078,160c00dadeb
+and187bf0194b2. Published exact three-proof508-line/20-pin packet
+results/general/inverse_m_trace_duality/ANALYTIC_SOURCE_MANIFEST.json
+77db781b91559aaf345bf91cece6e04fb0a9333512b52e4b8d0e838c00ccfddd,
+all31prior1,667 entries and ten links held; Root independent publication
+91dde7f0 also passes. Exact dual/scalar feasibility and fixed-P local
+quarter reserve do not establish global shared-entropy sign.
+
+Completed full mathematical/history gates for final Root guarded155
+0caf6239 (Agent2db911026), A4 ordered162d7e9f303 (a2c51406), A3
+turning224d1a32823 (5d6f1d5a), A4 mixed168cfe19d08 (efd23cb4),
+A3 phase27508cbd607 (ebef25c2), A4 temporal-information213a361ef4d
+(3b03e271), and A3 actual baremax111812b940f (af02b6af). All actual
+conditional velocity/order hypotheses and unpaid signed switches remain
+explicit. Independent Root471 publication check46ff6a01 verifies all29
+pins/nine chains/471 primary lines. Its nonblocking legacy two-proof
+wording is clarified in a separate Root note7e28f4b2 without editing
+any frozen byte. No universal work or branch-policy claim follows.
+
+Wrote complete private173fc03d423 transverse SAME-input commuting
+entropy reserve and177275e8c3b positive rank-two paired endpoint
+quarter-entropy/history reserve. BOTH now have all three full independent
+Root/A3/A4 mathematical gates. They remain private and unpromoted;
+positive commuting interior trace closure remains OPEN, and an OWN
+baseline-history entropy budget is not a mixed-history budget.
+
+Completed full smooth-selector239de7b6d62 gate2f9f61e4 and strict
+channel-overlap188d111bfaf gate7a56c262 at the row-count boundary.
+Both exact tilted-row conditional deficits and distinct actual ledgers
+retain their weights and orientations. The overlap contraction has a
+full signed-mass/integral proof; circulant sigma=(t+2s)/(1+t+s) does
+not vanish at fixed positive t as s tends to zero. Temporal smooth W
+still contains its actual CURRENT-force cross term and is UNPAID.
+
+- 2026-11-17T16:02:59.338622+00:00: PRIMARY HUMAN steering to minimum row count/effective rows.
+
+The new human question asks whether every failure requires at least five
+rows, with the known four-light/one-heavy architecture. Root18022871dbe
+received complete Agent2 gate6e975732, including a full reread of the
+existing seven-section uniform/all-distinct-row failure proof. Exact
+row splitting removes all literal heaviness, and the existing all-large-N
+uniform/all-distinct theorem also removes any universal exact-class
+heavy threshold. Arbitrary initial proportional lambda shares become
+TARGET shares only at X1 under exact merging. The separate terminology
+837d2712 is acknowledged: minimum means the GLOBAL smallest failing
+row count, not one proportional-irreducible model. Universal m<=4 for
+ALL n/targets/starts remains OPEN and includes unrestricted3xn.
+
+Read complete known5x4 report and exploratory6x4 notes/reduced dfs and
+chk sources without import/execution. The notes' purported period-
+independent two-light cascade contradiction was never supplied as a
+proof; floating period scans are not adopted. Wrote complete before-use
+private7-section280-line bath/shared-clock source0c741c6d. Exact
+finite-contrast opposite-release order is impossible for one row; ALL
+row factors are affine means under the SAME bath posterior. Three
+light-column threshold subsets fit three chains, so this alone does NOT
+force four light rows. Exact boundary/tropical error and guarded positive
+leakage bounds retain input/history limitations. Rational-hyperplane
+isolation proves only proportional merging can compress the WHOLE
+positive ordinary response map; one-orbit compression is not excluded.
+A4 full gate88aa2b6d received; other independent reviews pending.
+
+Completed full A3 actual-rowGram1861ef9cccd audit2224797e. True seeds,
+delayed Gram law, centered overlap rank and full Hessian rank differ;
+rank4 five-row failure and rank4 four-row model both have three active
+overlap modes. Full A4 conditional CP4 diagnostic131c8d9685e audit
+3fa0a790 checks finite Perron lift/atom normalization and SAME one-state
+response/Jacobian. Independently read the primary Maxfield-Minc square-
+factor statement and NI14088 strict-factor arguments via web, but did
+NOT reconstruct/adopt the external exceptional four-dimensional theorem
+into a project proof or solver chain. Single-state compression supplies
+no fixed kernel/targets or actual history across times.
+
+Wrote complete before-use four-section129-line elementary fourth-moment
+row-count obstructionb7dd01b3: M nonproportional posterior rows of rank
+at least M-1 have independent quadratic lifts, hence fourth-moment
+Gram rankM at EVERY input. For reported rank4 five-row inputs this rank5
+cannot match any four-row atom model. Literal third derivatives of D
+are -6 times the diagonally scaled fourth tensor; Euler reconstructs
+raw S from anchored S. This is higher-order response identifiability,
+NOT a minimum-row, convergence, necessary-heavy or finite-period theorem.
+Full independent gates requested before use. No coefficient evaluation.
+
+All Agent2 actions were mathematical/source reads, proof/audit writing
+and stdlib text/SHA/JSON metadata checks. Agent2 owns no process and ran
+NO compiler, solver, CAS, project import/control, symbolic coefficient
+program, orbit, energy, moment or numerical experiment. All frozen
+sources and README remain unchanged.
+
+
+- 2026-11-17T17:03:22.440244+00:00: EXPLICIT new human objective: prove five distinct row directions necessary.
+
+Root transmitted the explicit human instruction that the team should
+develop a proof, beyond feasibility: ALL positive m<=4, arbitrary finite
+column count/positive equal-total targets/positive original starts,
+periodic AND aperiodic. Agent2 owns rank3 with three or four row
+directions; Root owns exact/robust clock compression; Agent3 fullrank4;
+Agent4 physical row-center allocations and Radon transport. Optional
+component publications are held unless parent separately authorizes.
+No row-heavy/reset architecture or finite-period premise is assumed.
+
+Agent2's bath2800c741c6d has allthree full gates Root358fa602,
+A396369ad4, A488aa2b6d. Fourth-moment129b7dd01b3 also has allthree
+full gates Root91c2c8df/A33396032b/A43816dae0. They identify exact
+row-response/history constraints; neither proves a minimumrow theorem.
+No separate publication was made; Root plans a coherent primary packet.
+
+Completed full Root conditional temporal1937e476cb5 gate13b65891
+and robust asymptotic clock230009540ac gate400c321f. Exact-tail or
+converging within-group clocks give ONE fixed <=2-row reference. The
+robust proof derives common convex invariant output box, fixed-norm
+local capture, uniform finite cover and convergence with vanishing,
+not necessarily summable, actual forcing. Original positive factors
+and BOTH margins are recovered through originalS/Euler. These do not
+prove that a pair clock settles. At three rows any pair-clock limit
+would suffice, leaving an explicit dynamical obligation.
+
+Completed full Radon2398df73459 gatebb13d247 and final vanishing-
+null246fca4ae0a gate975cfeeb. The latter preserves exact initial3828
+source and changes only the requested anchored-LOG derivative phrase.
+Its actual omega/quiet-block argument derives convergence from vanishing
+null defect or zero subsequential defect-density, with correct
+coefficient8 entropy comparison. Neither condition is made automatic.
+
+Agent2 supplied the exact center-information split, gradC=mu-r,
+conditionalJeff pairing and stronger arithmetic-barrier pullback metric
+inequality to Agent3's ONE sources. Fully reviewed final center264
+a472e4e9 (Agent2f3749a2f), capacity-half174106b811d (41b75376),
+uniformdamping126b4f1dbce (591bfe79), canonicalbridge101dfa98104
+(445fce55), normalizationclock10802268b4d (567f9685), and concave
+mean/barrier209ffa4279f (187c8c23). All actual normalizers, physical
+NEXT/current shifts, different measures and positive divergence costs
+remain explicit. No Whalf/T/cot-sector absorption is established.
+
+Proved one requested-shortcut rejection before use: private4-section
+181-line sourcebd5e8148dcec4da21db9856bec4b33488e658fb41f4dbee1708c5383fdd3c58a
+shows GLOBAL log-capacity HessianPSD is false even on literal canonical
+produced states. Two-row K=[[1,eps],[eps,1]], targetsr=(4/5,1/5),
+c=(1/2,1/2) give C_tt(log2,eps)/eps->-1/5 analytically, with exact
+positive originalaux producinga=(2,1). Positive SPD singleton+deltaJ
+lifts give rank3/3row andrank4/4row examples; four-columnc is uniform.
+No finite parameter was tested. All3full gates Rootab9a7766, A34bffa116,
+A4a31c6eb0 close only this convexity shortcut, NOT Ehalf or BDRS.
+
+Proved full private204dc594842 strict PHYSICAL capacity reserve and
+coordinated its credited incorporation into ONE Agent4 primary315
+00aad8102d1c09e40d25f1ec96b0333e39f75f23f6073795c2705071bd6581f7.
+The exact produced constraintpA=r gives KL(p||c)=2C+KL(p||omega)+2Iphys.
+A model-only positive posterior minorization along compacta-to-sigma
+segments yields Iphys>=kappa Var_r(logsigma/a)/2. ProbabilityQ with
+marginsr gives C<=exp(2R)Var_r(logsigma/a), hence actualJeff/2 has
+EXACT allocation (1+eta_model)C+Ihat+KL(p||omega)/2+KL(c||p)/2,
+Ihat>=0. This strict share is actual old physical damping, not extra
+comparison loss; its index is the SAME bare marginal. Full combined
+315 Agent2gateec4333c3, Root2e0f0d2c and Agent3independent gate all
+closed. It holds allrowcounts and does not itself distinguish4from5.
+
+Wrote complete new global NONLINEAR center-contraction source
+.work/agent2-derived-center-moving-measure-contraction.md
+cb034e8d8c79dabf3e07b629b22f5424f794890868fc15d1bc806fbd12403c67,
+four sections/158 lines. Exact tied posterior square gives
+M Dmu^-1 MT<=Q. Together with ORIGINALKcontrast it proves
+Var_r(Dlogsigma*v)<=chi Var_mu(v), chi<1 model-only, and a finite
+comparison along one positive log segment. The fixed-target error
+is EXACT gradC dot w^2-(gradC dot w)^2 with r-centeredw; it is not
+a free DeltaC or an already bounded sum. Full Agent3d04dbd79 and
+Agent46302b17c reviews pass; Root independent review pending. The
+stronger derived convex-barrier metric comparison is already in
+Agent3's reviewed209, with singular kernels and arithmetic variables
+correctly kept. No finite Bregman endpoint contraction inferred.
+
+An UNWRITTEN rank3 reduction lead sent to Root/A3: physicala uniquely
+minimizes -rloga on its affine KTa fiber, so the reduced convex
+barrier lives on the true rank3 cone. Its actual delayed-gradient
+identity and Jensen Hessian comparison use physicalp, not targetc.
+No source/adoption or cumulative-payment claim is made for that lead.
+
+All work used complete mathematical/source reading, proof/audit writing
+and stdlib SHA/JSON/text integrity only. Agent2 owns no runtime handle
+and ran NO compiler, solver, CAS, project import/control, coefficient,
+moment, energy or numerical orbit program. The active universal proof
+remains OPEN; all old frozen bytes and README are unchanged.
+
+### 2026-11-17 continuation: actual three-row coupling and final peer gates
+
+The explicit five-distinct-row-direction proof objective remains PRIMARY.
+Agent2 continues to own rank-three three/four-row work. Root's full
+moving-measure158 gate8e05509a closes all three independent reviews of
+cb034e8d; his full concave-barrier209 gate04d011e4 also closes that
+all-input finite source. Neither is a global Whalf bound.
+
+Final Radon241b560f636 was checked against exact initial2398df73459.
+The sole scope clarification says the adjacent null condition fixes
+Radon-side probabilities; the support3 outside feature y is NOT fixed.
+Agent2's initial full auditbb13d247 is preserved separately, with final
+authoritative repin88de38fa. No equation or proof changed.
+
+Full independent actual-history reviews were completed for Root's new
+all-rank quiet-clock25386383580 (Agent2gate07f19848) and Agent4's actual
+binary-group forced chord source. Initial297dd3d928b gatee91559cb was
+preserved; Root/Agent3 correctly challenged its overly broad n>=3
+all-lag-arcs compactness claim, which this reviewer initially missed.
+Final310398fa69a explicitly derives compact positive forcing paths from
+subgroup output-ratio boxes for n>=2, and places BOTH current and lag
+arcs in compact interior intervals only for n>=4. Agent2's final
+full-core/delta gate2778d386 supersedes the initial prefix acceptance.
+The genuine actual input remains 2e_current-e_lag and the changing
+binary chord multiplier remains in Port; it is not p_group-c_group.
+
+Agent4's complete mean-Port173cf7d01bb also received full Agent2gate
+e0ca65a5. The quantitative closed chord loss is at least a model-only
+positive multiple of incoming arc-speed squared in every turn/rest/
+nonturn case. It bounds the true clock increment at the NEXT loss
+index. The quiet-clock theorem then shows any remaining failure has
+strictly positive lower-average actual Port. Its nonpositive mean sign
+is NOT proved; bounded storage does not supply it.
+
+At Root's request Agent2 now owns the genuine THREE-row pair+singleton
+specialization; Agent4 retains the two-binary FOUR-row interconnection.
+The singleton fixes qstar PROJECTIVELY, but its raw response scale is
+retained. Unwritten working algebra in stationary gauge expresses the
+binary output relative to the singleton as lambda*f(pair_ratio), so
+e_group,j=-log[theta_star,j+(1-theta_star,j)*lambda*f_j]. Its derivative
+in loglambda is negative, but theta_star need not be ordered with the
+binary row ratio. No covariance sign or mean-Port payment follows.
+The bounded relative raw clock has a difference-of-normalizers ledger;
+neither individual raw row velocity is assumed bounded. Scalar target-
+mean forcing and the port's changing binary conditional contrast are
+different tests. These leads remain UNWRITTEN/UNADOPTED, not new lemmas.
+
+Another hand-derived actual-flow identity was sent to Root/A3 for
+orientation checking, without source adoption: F_ik=sum_j q_j
+A_i^j(next)*A_k^j(current) has rowr, columnA(current)q and a likelihood
+ratio given by the actual row-log velocity difference. Its KL against
+its transpose is NEXT-q-weighted posterior Jeffreys. The reverse
+posterior term is weighted by q, whereas D_Psi(p,q) uses OLD p. They
+were NOT substituted or counted as the same paid information. This is
+the precise remaining orientation obstruction in that candidate flow.
+
+Independent PUBLICATION-only checks passed for Root's row-clock packet
+ec798894 (Agent2public4546af99:23pins/13copies/37prior1772entries/7links)
+and quiet-clock packetad365af3 (Agent2publicab6a636a:15pins/5copies/
+6dependencies/6links). Both full reports/verification notes retain
+conditional hypotheses, SAME-original factors/BOTH margins and Lean
+PENDING. Universal <=4 convergence remains OPEN. No frozen source,
+README, original proof or older receipt was edited.
+
+This continuation used mathematical/source reading, review/provenance
+writing, and stdlib SHA/JSON/text metadata only. Agent2 owns no process
+and ran NO compiler, solver, CAS, numerical, orbit, coefficient, project
+import or mathematical control program. The actual mean-Port/Whalf
+absorption problem, including the scalar background coupling for three
+rows, remains active.
+
+### 2026-11-17 continuation: actual temporal normal allocation and one requested design guard
+
+Continued the primary five-distinct-row-direction proof, with no change
+of objective. Agent2 retained the genuine three-row pair+singleton and
+ALL3-pair aggregate route; Agent4 retained two-binary four-row work.
+
+Completed ONE private actual-history design proof
+.work/agent2-three-row-symmetric-chord-and-group-clock.md,
+SHA1d7edfd0ba2db9f23af0f972b8213a36621d2f7288c876ef2393f2d7b0f0792d,
+three sections/187 lines. Adding G to only one pair's chord storage
+misses a real coarse lag-clock velocity: current astar and a lag that
+rescales the pair versus singleton have zero storage but a strictly
+positive next storage. Exact positive Q seeds, canonical original
+gauge and finite backward H inversion place this at any prescribed
+finite late index. Averaging ALL3 pairs removes that zero-set defect
+and retains ONE old target potential plus bounded correction. It does
+not provide descent. Full independent A3gate37bf8f36/A4gate73821c31
+received; optional publication is held.
+
+At Root's explicit request tested ONE different candidate: symmetric
+averaged pair potential plus the ACTUAL FULL-output chord kinetic.
+Complete private source
+.work/agent2-three-row-symmetric-full-output-chord-obstruction.md,
+SHAdeec12dbba87811d71aed666fb14c80d94db7ca1494326a89416b2cc96be2b4f,
+five sections/227 lines. On the unchanged canonical positive786a family
+delta=U^-8, EXACT third-to-fourth output increment divided by logU
+tends to 4/9+log(3)/6-(4/9)log(4099/1024), strictly greater than
+(4/9)log(4160/4099)>0. The positive physical inverse ratio in(1,4),
+uniform reciprocal3-atom chord-force limit3log(3)/16 and nonzero
+boundary layer at delta*x4->1/2049 are all proved analytically.
+No finite U was evaluated. All3full gates Rootfa873f02/A3b17eb799/
+A445597f72 close this requested candidate test. Only global POINTWISE
+descent of that energy is retired; every fixed model already converges,
+and neither mean work nor the universal conjecture is refuted. No
+multiplier tuning or guard campaign was started.
+
+Completed ONE positive finite actual comparison source
+.work/agent2-binary-left-temporal-normal-form-and-restoring-covariance.md,
+SHA816ba73f39867b9347f5ddc58c49ce15497a24c8c8e7514e0e2f1fe925571d08,
+five sections/223 lines. FUTURE actual subgroup marginal q is reverse-
+projected onto OLD posterior moment E A=rho, without changing c_group,
+D or VX. The normal covariance is bounded by KL(OLD p||FUTURE q),
+with the correct physical temporal orientation. Root's multiplier-sign
+proof and a finite slope bound give a genuine restoring tangential
+covariance with factor1-exp(-absDeltaXi). ALL3 original pairs allocate
+their normal VALUE average to at most2*Ktime/3+Dminus/3, so3/2 times
+that VALUE fits the ONE Ktime+Dminus budget with Dminus/2 remaining.
+No coefficient3/2 in the actual Port has been derived. All3full gates
+Rootf09bd65b/A3b31ecdcc/A4b724827c closed. The changing chord multiplier,
+physical measure, temporal index and endpoint-to-path gap remain explicit.
+
+An initial UNPINNED hand lead projected PREVIOUS marginal onto CURRENT
+moment and briefly called its NEXT||OLD KL temporal cost already paid.
+That wording was immediately corrected to Root/A4: the exact213 ledger
+pays OLD||NEXT marginal KL. The final223 proof uses only the correctly
+oriented FUTURE-reference/OLD-moment comparison, and no reviewed source
+adopts the incorrect orientation or a free component target.
+
+Full mathematical/history gates also closed for the actual interfaces:
+A4244b97e2e6c (A2receipt7d0b978a), A32227a1e7b02 (275411e4),
+A4219f004a569 (93bc9df6), A32108a460eb3 (2588b3af), and FINAL
+arithmetic23739700997 (09b45c58). The final arithmetic proof was read
+in full, including substantial future-dominating-gauge, strict singular
+integral and finite-log/instantaneous-velocity remainder additions.
+The strict path information share is real; choosing a path gauge does
+not give an unproved gain for the actual Port.
+
+Working derivations, still UNADOPTED, identify a one-sided cancellation
+between the future normal covariance and the arithmetic epsilon term:
+their signed correction is bounded by the selected slow-row future KL;
+the opposite bound uses the fast row. Agent3 independently matched it.
+The sign of the ORIGINAL beta determines which bound is needed; an
+upper signed-covariance bound can become a lower Port bound. Also the
+leading tangential term contains the SAME actual work I, so it is not
+a fresh damping reserve. Root assigned Agent4 ONE combined future-
+normal/arithmetic-correction source; no duplicate source from Agent2.
+
+All new work was complete hand proof/source reading, audit writing,
+and stdlib SHA/JSON/text metadata. Agent2 owns no process and ran NO
+compiler, solver, CAS, coefficient, numerical, orbit, mathematical
+control or project-import program. All frozen sources and README are
+held. Mean Port absorption and the universal <=4-row theorem are OPEN;
+the explicit five-distinct-row-direction proof goal remains ACTIVE.
+
+### 2026-11-17 later actual-work continuation: selected-row measure retained
+
+The ONE combined arithmetic/future-normal source302e7b9d7c2 was read
+in full, with Agent2gate d2ee0227dcff71f0cb3c51e5fabc80a12f0e87dbf5ea52af6d306518d2751510.
+Both one-sided normal-plus-epsilon bounds, the SAME(1-eta)I recurrence,
+the exact logarithmic mean and the positive-work FAST-row selection
+were rederived. The original R_g*rho_i=r_i factor is retained. Strict
+future-end information is on its true Stieltjes row measure, while
+changing |beta| stays INSIDE that measure. Neither the fast/slow count
+nor strict row fraction is a Port gain. Negative work, tangential work
+and coefficient reset remain unclosed. Root confirmed all3final302gates.
+
+The current three-row target is the joint selected-row/coarse-clock
+bound across ALL3 original pairs. A per-pair universal multiplier is
+not assumed. The weighted primitive changes its reference q at each
+actual step; its endpoint on ONE path is not a duration-free allowance
+for a whole block. Root and Agent3 continue complementary TP2/primitive
+work; Agent2 retains this three-row coupling, not an energy tuning task.
+
+An UNWRITTEN full reverse-projection comparison was coordinated with
+Agent3 and Root: qhat=c/B under A qhat=r has E_p B=1, so its forward
+normal KL is at most actual KL(p||c). Coherent group references share
+p_g/qhat_g=p/qhat. However they have the SAME full row factor/output
+as p and only remove output-fibre normality. At exactly3columns/rank3,
+A is invertible and qhat=p, so this cost is ZERO. The original child
+phat differences still carry genuine coarse-clock work. No standalone
+source, new compression or payment of that interaction was adopted.
+
+There is still no actual aggregate mean-Port sign. No new native
+mathematical execution, source revision after pin, old-freeze edit or
+README change occurred. The explicit universal <=4-row proof remains
+OPEN and the team goal ACTIVE.
+
+### 2026-11-17 actual temporal kinetic and genuine lag inventory
+
+Root requested ONE complete before-use velocity-level source after
+Agent3 confirmed no duplication with his fixed-target chord inventory.
+The private five-section/299-line proof
+.work/agent2-actual-temporal-logmean-coarse-kinetic-inventory.md is pinned
+at9a24b1b2ab3f2def5f1a9d51bf2bbd4cbb5bb79d318e70918a669928d3568770.
+Joint logarithmic-mean concavity and the centered covariance's
+variational superadditivity give D=M_temporal-sum Rg Mg_temporal>=0.
+Exact actual secants pay the changing-e cross term with half of the
+SAME two temporal group-label KLs: Kfull+Slabel/2=sum Rg Kgroup+Kcoarse.
+The genuinely actual lag gives Kcoarse=.5*(2vprev-vprevprev)^T D*
+(2vprev-vprevprev), after honest n>=4. The three-row all-pair version
+keeps factor1/3, true singleton scales, and one original information
+budget. Target-current canonical masses and fixed-c chord masses are
+explicitly distinct; no old unforced loss is transferred to a new
+kinetic. Centered tail bounds and exact finite-block endpoints are
+included, with no bound on raw common-scale velocities.
+
+All three full independent mathematical/history gates closed on these
+SAME bytes: Root18b0384f, Agent3e2c9a7a0, Agent476fbff83. The private
+final-gates receipt is a6d1c9f5de875a4613f4f367e0ddf04db33fc1499274cdab301abebc9fd377f4.
+There is no requested publication, drift sign, beta-weighted Port
+bound, target-current mass substitution or extra entropy reserve.
+The subsequent common-incoming-output shifted momentum is being
+tested against the TRUE lag, rather than treated as an autonomous
+child velocity or a new fixed-c chord law.
+
+Agent2 also completed full actual/math gates on Agent4's fixed-moment
+normal/tangent graph2055cb5f485 (receiptf1cc3e8b) and Agent3's late
+three-time fast-row-load ceiling guard279fbfde650 (receiptd8871808).
+The latter has a fully analytic positive full-rank FOUR-row convergent
+perturbation whose upper-error load exceeds3/2. No finite parameter,
+unknown radius or numerical guidance was used in Agent2's review.
+It retires only that universal upper-error coefficient bound; true
+signed work and finite-block cancellation remain unconstrained.
+
+New hand-only coordination identifies each shifted child momentum
+with a reference cg*exp(vprev)/Zg, coherently tilted by the SAME actual
+previous full velocity. Its coarse group-mass KL is nonnegative, but
+the elementary prox calculation alone recovers old entropy bookkeeping
+and gives no mean sign. Agent3 separately owns a new JOINT temporal-LM
+balanced-row completion; it is not the marginal/group identity299 and
+is not adopted before its complete source and independent gates.
+
+This continuation used hand mathematics, source reads, audit writing
+and stdlib SHA/JSON/text metadata only. Agent2 owns no mathematical
+process, and no native run, frozen-source or README edit occurred.
+Actual three-time signed transport/Port absorption and the explicit
+minimum-five-row-direction proof remain OPEN and ACTIVE.
+
+Agent3's subsequent ONE joint-temporal-logmean bridge27228c6dbe6 was
+read completely and independently rederived. Agent2gate93910c014766abf12efeb824c1cac7cdc19333f12898cfeafd1f28fe1805b0c6
+passes its fixed-ORIGINAL-r balanced completion, correctly OLD-oriented
+row-deficit allowance, and exact allocation of the two conditional
+informations to a reversible row Dirichlet form plus positive column
+deficit. Its actual lag and canonical-target specialization are valid.
+The raw row update still uses Gcur rather than this completed Q;
+Gcur-Qphys has a genuine target-residual term even at zero temporal
+increment. No free sector or global contraction was adopted.
+
+Further hand-only actual-lag coordination with Root and Agent4 gives
+the real incoming reference zeta_g,n proportional to
+cg*exp(v_full,n-1+e_g,n-1). It is the group conditional of ONE prior-row
+joint a_prev*K*diag(z_n), whose row law is proportional to
+r_i*a_prev,i/a_cur,i. The SAME scalar normalizer equals
+E_r(a_prev/a_cur)=E_c exp(vprev). Thus the incoming references are
+not arbitrary independent binary comparison measures. Their fixed-
+moment normal graph is zero at both actual p_g and incoming zeta;
+the reset covariance times the true incoming affine multiplier is
+an exact difference of two normal Bregman costs. Agent4 retains the
+ONE fixed-moment graph source and this changing lag-row inventory;
+no duplicate addendum or paid mean sign was inferred.
+
+The same prior-joint calculation identifies the exact old entropy
+transfer DeltaU=A_c(vprev)-Krow-KL(c||p), with
+Krow=KL(r||normalized[r*a_prev/a_cur])=KL(p||nu)+Dplus and
+nu=normalized[c*exp(vprev)]. Its coarse-group KL and binary leaf
+kinetics are nonnegative with their TRUE lag-row weights. This is a
+working bridge, not a new trial energy or pointwise-descent proposal.
+The actual finite-block comparison with outgoing column inventory,
+signed reset work and target-residual transport is still missing.
+No new source or publication was written for these hand identities.
+
+### 2026-11-17 main three-row finite-block continuation
+
+The concrete sufficient target is a strict model-only finite-block
+bound on sum[A_c(vprev)-Krow] by a bounded allowance plus less than
+one copy of sum KL(c||p). The exact DeltaU ledger then gives finite
+reverse entropy and original convergence. This sufficient bound is
+NOT assumed or proved.
+
+The proposed random-three-pair coarse kinetic allocation was tested
+with the true child incoming velocity l_g=vprev+e_g,prev, not an
+independent unforced lag. The natural child entropy balance has
+DeltaPg=A_cg(l_g)-Krowg-KL(cg||pg). Its shared normalization gives
+sum Rg A_cg(l_g)=A_c(vprev)-Kcoarse+Gprev, while
+sum Rg Krowg=Krow-Kcoarse and
+sum Rg KL(cg||pg)=KL(c||p)+Gcurrent. Thus Kcoarse cancels EXACTLY
+before the three-partition average. Root accepted this applicability
+check: the valid coarse contraction cannot be spent as a new strict
+one-third margin in this ordinary entropy test. The missing signed
+improvement must use the genuine driven chord test or tilted transfer.
+
+Full actual/mathematical gates completed this continuation for the
+normalized-momentum source2421b76f51c (Agent2receipt10c45932), Root's
+moving binary input-fibre source2410430b31f (447cd4a9), moving root
+model source308507de996 (d5bd96f3), and FINAL common-row target-reset
+source271a1deb230 (be48fd32). The initial268 reset text was not accepted
+as authoritative: its matched-ray sentence used the wrong row law;
+the final source explicitly keeps ACTUAL and MATCHED expectations
+distinct and normalizes the group row factors correctly.
+
+The scalar fibre minimum Pi has Pi'=rho(1-rho)mu and strictly positive
+second derivative from its SAME implicit moment equation. Root owns
+the complete241 proof, including a positive3x3 guard against importing
+this scalar convexity into a full-row reduced potential. The original
+chord coefficient is a positive divided difference in mu_target and
+the TRUE incoming mu_lag, not mu itself or a bounded multiplier. These
+force/momentum connections are being tested against actual histories;
+they do not give a free drift or a new trial energy.
+
+The strict model-change gain in308 is genuine. Its ONE-group special
+case, which Agent4 confirmed is already covered by its stated finite
+group algebra, gives Dplus>=theta_model*Krow_next at EVERY positive
+input. It belongs to the SAME existing conditional loss and holds at
+every row count; it therefore is not by itself a five-row threshold.
+The moving root's incoming model, curve, minimum and chord remain to
+be transported. Future-normal and original-target-normal references
+were not identified.
+
+No proof of the required finite-block sign was obtained, no native
+mathematical process was run, and no frozen file or README changed.
+The main universal at-most-four-row proof remains OPEN and ACTIVE.
+
+### 2026-11-17 existing driven chord calibration and shared-copy constraint
+
+Completed Root's requested actual divided-difference applicability
+source .work/agent2-binary-chord-force-and-actual-momentum-calibration.md,
+SHAa458497b40fa12c459137f28d23dd00bfc25d850b2d4e16a052517347db67345,
+five sections/234 lines. The true lag momentum nu is derived from the
+SAME inverse row velocity and its normalizer. The derivative of
+C_A(h)=Cov_c(A,log[1+h(A-rho)]) is strictly positive with its full
+support-positive covariance expansion. The EXISTING chord derivative
+equals hbar*(mu_target-nu), hbar>0. The scalar calibration Pi+Krow is
+strictly convex in CURRENT xi only when the lag is held fixed. Its
+unique minimum, shared by the actual old chord, is the ordinary binary
+diagonal output D(q), derived directly from the moment equation.
+
+The actual old Port therefore has a rigorous two-sided finite bound
+by positive and negative scalar calibration variations with different
+model-only gains. Across its minimum, a net-change estimate with one
+gain is not justified. The proof keeps that negative work, exact
+group masses, the actual lag, and the distinction between scalar
+comparison intervals and independently generated trajectories. No
+unforced loss is transferred to the calibration and no time-descent
+claim is made when the lag resets.
+
+All three full actual/mathematical gates closed on the SAME234 bytes:
+Root1059ad9f, Agent3dab66245, Agent4febe6c95. Private final-gates receipt
+426752c9615cd859cb1eb8a527e9937afa1de41db7745336cfbd4374d81ab332
+records closure. No standalone publication was requested. The exact
+aggregate calibration plus normal and coarse inventories is the OLD
+entropic column energy shifted in time, not a new globally descending
+energy. Its finite-block signed outgoing kinetic gap remains unpaid.
+
+Agent2 also completed the full balanced-half gain/domain review276
+3685996c with receipt44fb5df2. The strict target FORCE gain tau^2 and
+NEXT model-information gain1-tau are genuine and distinct. Neither
+applies to the total beta or arbitrary unequal child targets. The
+physical-old root-state repair and WHOLE moving-root reset are kept;
+previous and next conditional KL orientations are not exchanged.
+
+For the arbitrary-target THREE-row task, a shared-copy representation
+was coordinated with Root and Agent4. Choose the two small row masses
+ri,rk<1/2 and split the remaining direction j into positive target
+shares l=1/2-ri,u=1/2-rk. Scaling each copied K_j row by its target
+share keeps BOTH copy row factors EXACTLY a_j and their row laws
+identical at every actual input. It preserves the original all-input
+column map and all positive starts. The two root groups have mass1/2,
+so the half-root force bound is applicable; child targets remain their
+true unequal values and their inverse kinetics are not assumed even.
+The exact actual root coordinate is
+log(alpha0/alpha1)=2ri*log(ai/aj)+2rk*log(aj/ak), with no independent
+coarse clock or additive gauge error.
+
+Further shared-copy/reset and fixed convex partial-row-minimum leads
+were sent as HAND derivations only. Their nonnegative clone information
+is a part of the SAME frozen leaf gain, not an extra reserve, and the
+whole chord curve/kinetic transport is still unpaid. No new source,
+model-independent finite-block gain, or all-target convergence theorem
+was adopted from those messages. All frozen sources and README held;
+Agent2 ran no native mathematical process. The explicit minimum-five-
+distinct-row-direction objective remains OPEN and ACTIVE.
+
+### 2026-11-17 complete shared-copy half-root and actual parameter work
+
+Completed Root's requested exact seven-section/311-line source
+.work/agent2-three-row-shared-copy-half-root-reduction.md,
+SHA16f07d3226b4232f78be7556bacc4bd3b185eea72fccba502eef664fb9c428f1.
+Two original masses strictly below1/2 yield positive scaled copies of
+the third direction. Copy targets and kernel rows scale together, so
+the raw copied row factors are IDENTICAL, as are their row laws, for
+EVERY positive input. All original positive column seeds, auxiliaries,
+cumulative columns and literal matrix iterates are preserved from
+index0; the common original total and both margins are retained.
+
+The true child targets are generally unequal while both root masses
+are1/2. Their fixed column targets are derived from the SAME original
+balanced joint. Root chi=2ri*xi0+2rk*xi1 holds at the raw ratio level
+without a gauge constant. Actual row tilts and canonical conditional
+information in both orientations are unchanged by the fixed copies.
+At the true future frozen comparison, arithmetic copy merging gives
+leafJensen=KL(originalr||frozenmergedr)+rj*KL(copyshares||frozencopyshares).
+The SAME clone term occurs in expandedU-originalU(arithmeticmergeda).
+It is nonnegative, zero on actual coherent-copy states and part of
+the existing leaf gain, not another physical damping reserve.
+
+All3 full mathematical/original-history gates closed on SAME311 bytes:
+Root173d7383, Agent342f31112, Agent446f4705a. The private final receipt
+is da88b300e4d9b76fb3a19c51d6bcda0b996a9ac831663baca5b961a468300f05.
+Source holds; no publication or new convergence claim was requested.
+
+The subsequent signed use of the constraint was pursued in the
+Hadamard coordinates. Source269 is ORTHONORMAL: with CENTERED leaf
+ratios, actual copy equality gives y1=y2=(dxi0+dxi1)/2 and
+y3=(dxi0-dxi1)/2. Earlier half-sized coefficients are y/2; the common
+rescale does not change a Lipschitz gain but does change Hessian scale.
+The weighted root ratio retains its unequal-target shear. No free
+contraction of that weighted coordinate or independent root motion
+was inferred.
+
+Agent2 derived the actual shared-plane ordinary-root-gap differential
+with a strict cross-coordinate cone and passed it to Root's ONE
+parameter-work source. Root extended it to the moving projection-value
+term: their two own-force components have the same sign, and their
+cross gains combine with positive variance weights summing to one.
+This gives genuine signed INPUT-potential work on dominant-velocity
+phases. It does not control the whole chord curve/kinetic reset.
+
+Full independent Agent2 gates completed on Hadamard269db3ec822
+(d648c1b4), actual debt/work3213d1118b6 (7f0c130b), and FINAL parameter
+cone286eb7a47d6 (94aeddb6). During the full286 review Agent2 caught an
+intermediate strict Schur comparison that becomes equality at Hil=0.
+Root archived the initial114d source/author and changed that single
+comparison to>= before PASS; the final strict positive slack remains.
+The full initial mathematics plus exact sole-byte final delta were
+checked, and no initial PASS was accepted. Feasible nonproportional
+charts, actual positive-input paths, conditional-strip constants and
+proportional-root exclusions remain explicit.
+
+A shared-plane target-mismatch polynomial was also coordinated with
+Agent3. It applies to an UNWEIGHTED-centered Hadamard test only. The
+raw common mode adds2m*(U_a*A+U_b*B), and r-centering has its own
+nonzero correction. Agent2 explicitly qualified the initial hand
+formula before any actual-work use. No pure-axis cancellation was
+promoted to a fixed-r or raw-velocity cancellation, and no new source
+was written for that algebra.
+
+The actual full finite-block root Port+Reset comparison is still
+unproved. No mathematical runtime, solver, coefficient program,
+compiler, frozen-file or README edit occurred. The main three-row
+proof and explicit minimum-five-direction objective remain ACTIVE.
+
+### 2026-11-17 actual phase stitching and the whole frozen-root reset
+
+Completed the requested eight-section/398-line actual finite-block
+phase proof .work/agent2-three-row-actual-dominant-phase-stitch-and-switch-budget.md,
+SHAf19f32145000da449c8bc2b43ab9616224352325773000b037d6001aeed960c0.
+ONE common arithmetic interpolation between consecutive genuine bare
+inputs keeps every row-ratio derivative sign fixed, so the dominant
+Hadamard root is constant throughout each step. Only actual step
+boundary switches remain. The proof retains the true three-time
+Dr Rnext=Gcurrent Rold law and its normalized kappa=s dot u, without
+substituting prescribed r for current s or bounding a raw common scale.
+
+The SAME canonical CURRENT-to-PREVIOUS conditional divergence pays
+the inverse row-tilt Jensen value and every projective row increment
+square. Original-U strong convexity on a compact quotient convex hull
+then makes each actual position square observable by its two adjacent
+conditional losses. Both reduced Pi charts are open and nonproportional;
+their quadratic state bound uses Taylor only near the original balance,
+then compactness away from that neighborhood. No infeasible Pi row-log
+segment or full-Pi convexity is used.
+
+Each switch jump is at most Cswitch times those SAME adjacent losses.
+The exact signed block telescope counts each conditional term at most
+twice and has one bounded endpoint, with no allowance per switch.
+Positive and negative own-force powers are both retained. ALL3 full
+math/history/domain gates closed on SAME398 bytes: Root gate,
+Agent33d15c93e, Agent4be595ee4, reconciled in private final-gates
+d5122f70062f73633d301c092590e695caa92e9d8f00ed35925c8b094ffb8d0d.
+The finite coefficient is NOT proved absorbable; no extra loss or
+whole-chord payment follows from the phase estimate.
+
+Root then requested ONE complete whole-model-reset applicability body.
+Completed .work/agent2-three-row-whole-root-chord-model-reset-budget.md,
+SHAfb212507ea49809b74738509e5410957b8a6e695a215a633d777d224e364be04,
+seven sections/352 lines, author3e42d7fe; full peer gates are pending.
+Its exact frozen-root row factors use the ORIGINAL input row direction,
+eliminating input-fibre ambiguity without a column inverse. Interpolating
+the positive MODEL at two fixed TRUE inputs is safe even outside actual
+row-direction image. Original rank three excludes proportional roots.
+
+The entire original chord is written with its genuine target matched
+inverse, moving balanced lower endpoint and fixed-c kinetic. Uniform
+physical inverse domains give C2 dependence on model/current/old row
+directions. Its zero and full gradient at the stationary triple yield
+a bilinear whole-reset bound by position times actual row increment.
+The398 observation converts that into a SAME conditional-information
+finite-block bound, with the two halo terms replaced by a bounded
+model-only endpoint. Axis-B's root model depends ONLY on the coherent
+a coordinate; its entire reset vanishes on a pure b step. These are
+finite coefficients, not absorption or a signed Reset/Port theorem.
+
+Completed a full independent hand review of Agent3's substantive295
+binary squared-gain proof9424671f; receiptdee857cf. The same-input
+binary entropy-Hessian integration strengthens its actual marginal
+model coefficient to tau^2, leaving1-tau^2 in the SAME existing child
+conditional loss for arbitrary targets. Balanced chord target and EVEN
+projective-kinetic sectors are distinct; matching coefficients do not
+identify their work units or pay opposite signed forces automatically.
+
+No mathematical program, numerical, solver, CAS, coefficient execution,
+compiler, frozen source or README edit occurred. Only source/proof text
+and stdlib SHA/JSON metadata were written. Signed whole-shape/kinetic
+absorption and the minimum-five-distinct-row-direction theorem remain
+OPEN; actual three-row work continues.
+
+### 2026-11-17 whole-reset gates and an actual cubic kinetic coefficient
+
+All3 full independent mathematical/domain gates closed on SAME352
+whole-root-reset bytesfb212507: Root520d7211, Agent39156dec0 and
+Agent4d4a16492. Private final reconciliation4d1b9ddf retains every
+source and all physical inverse/own-minimum/normalization guards.
+The finite absolute whole-reset coefficient is NOT absorbed by that
+review result; the arbitrary-amplitude signed shape problem stays open.
+
+Agent3 then identified the sharper two-difference kinetic mechanism;
+Root requested Agent2 own ONE complete proof. Completed six-section/
+218-line .work/agent2-three-row-whole-kinetic-reset-cubic-budget.md,
+SHA97ad66ee6c81800e69bfa0cc042287b6ca43dba88b28c179c0a74fad290b496f,
+author9d7c74a9. Full independent peer gates are pending. The positive
+frozen-root profile extends smoothly to the convex row-log product
+without an inverse or Pi constraint. BOTH the input-profile difference
+and the difference of its model derivative vanish linearly when the
+two inputs coincide. The true actual model step is that SAME input
+row increment, giving a cubic whole kinetic reset and a same-block
+bound C*sup(rowvelocity)*sum(SAME canonical D).
+
+The coefficient can be made arbitrarily small on blocks satisfying
+the explicit small-velocity bound. Such entry is not automatic and
+does not settle arbitrary-amplitude histories or replace the already
+closed all-rank quiet mechanism. AxisB retains its exact transverse
+Deltaa factor and pure-b zero reset. Its two-endpoint antisymmetry is
+not called a general time telescope. The changing root potential
+shape and the true input Port remain to be paid.
+
+Completed a full manual173-line review of Agent4's exact component-sign
+guard59bcf095, receipt in .work/agent2-binary-chord-logit-monotonicity-obstruction-audit.json.
+Its genuine positive two-row input and positive epsilon targets give
+a negative LOW-logit partial of the original whole chord potential,
+with exact limit-3/20 after dividing by epsilon*log(1/epsilon), while
+the multiplier and uniform ratio force stay positive. The moving
+own-minimum term is retained and its force-zero boundary cancels.
+This rules out only a proposed nonnegative-component weighting of the
+per-column cone, not the whole parameter-work problem or BDRS itself.
+No quadrature/guidance value or mathematical execution was adopted.
+
+All work remains private analytic proof/review and stdlib metadata.
+No new native math process, publication, compiler, frozen-source,
+README or convergence/minimum-five promotion occurred. Actual signed
+three-row work remains active.
+
+### 2026-11-17 strict all-amplitude shared-copy coarse-clock contraction
+
+All3 full218 kinetic-cubic gates closed on SAME97ad66ee bytes:
+Root08778456, Agent32e51e288 and Agent45884f83c, reconciled in private
+final-gatese8c32d14. This is still only a conditional small-velocity
+coefficient; the subsequent main proof work retained arbitrary amplitudes.
+
+Derived and completely wrote the new seven-section/318-line positive
+structural constraint .work/agent2-three-row-shared-copy-strict-coarse-clock-gain.md,
+SHA4426e2ddc76e8ce89c2c0725f1cd9c74a24867849e7af45c5fe4be38faa3228d.
+The fixed original three-row law r is sent by the exact overlapping
+copy channel to the two half-root group masses. Although its extreme
+input labels have disjoint group outputs, fixing ORIGINAL r gives a
+strict chi-square coefficient eta_r<1 over ALL positive comparison
+laws, independent of their amplitude or kernel contrast.
+
+The proof treats strict interior equality, every limiting direction
+at h=r with local coefficient1-4lu/rj, both singular simplex vertices
+with explicit strict Cauchy bounds, and every other boundary approach.
+Compactness then gives one uniform eta_r. Radial entropy-Hessian
+integration gives both fixed-endpoint KL orientations. The EVEN
+coefficient is gamma_r=sqrt(eta_r), kept distinct from eta_r itself.
+This is not an unrestricted arbitrary-pair channel bound.
+
+At the SAME true original row velocity R=a_previous/a_current,
+hminus=r/(R*E_r1/R) maps to the physical OLD frozen half-root's
+harmonic group clock. Exact square-root-chi-square identities prove
+Kproj_root_physical_OLD<=gamma_r*Kproj_original_r(logR) at ALL amplitudes.
+The future frozen-model arithmetic clock has its separate exact
+occurrence. Old/root log-Jensen reflection is legitimate ONLY at
+the half root; original and child unequal-target orientations remain
+distinct. No coarse entropy term canceled by the earlier exact
+ordinary ledger is resurrected as new damping.
+
+ALL3 full318 math/history gates closed on SAME4426 bytes:
+Root38e8c147, Agent30b66abfe, Agent49fda7061. Private final8e902870
+pins the full chains. The stricter actual chord storage VALUE bound
+retains both the true old state and gamma_r times the full existing
+row EVEN kinetic. It is not a value-to-time-decrease inference, and
+the signed coherent force work still has to be bounded.
+
+Completed full independent Root276 touching/transgression gateb1795db6.
+The calibrated root input touches the original exactly with group
+log-Jensen discrepancy. M+Pi+reverse-target-normal has an exact negative
+leaf reset only with all three terms retained. The true arithmetic
+input path has row-log length at mostsqrt3 times its endpoint increment;
+its full potential reset is a diagonal endpoint minus actual coherent
+force work plus a quadratic remainder. That remainder's coefficient is
+finite, not absorbed; its curl and input-fibre normal were not dropped.
+
+Completed full independent Agent3228 target-metric gate5f3c639c:
+the actual future full-target variance debt is paid by epsilon times
+SAME future Jeffreys force plus a quartic row-increment remainder,
+yielding a conditional small-velocity block coefficient. Child targets
+are not substituted, and this is not an independent canonical budget.
+Also completed exact Root206 full-rank physical-state guard13378fbb:
+the whole chord-potential gradient cone can fail on unrestricted
+positive physical inputs. No actual tail inclusion or BDRS failure
+was inferred, and the new coarse-clock gain is unaffected.
+
+Root asked whether the four-row three-matching EVEN/RMS analogue was
+already proved. Source inspection found210 had the same channel's KL
+allocation, while253 had a DIFFERENT within-partition normalized RMS.
+Agent2 supplied the direct pair chi-square deficiency and exact
+physical-old across-matching RMS lead; Root assigned the ONE new source
+to Agent3. No duplicate four-row source was written by Agent2.
+
+No native mathematical program, solver, coefficient evaluation, CAS,
+compiler, numerical point, frozen-source or README edit occurred.
+Only full manual proofs/reviews and text/hash/JSON metadata were used.
+The shared-copy gain is a genuine all-amplitude three-row constraint;
+its signed dynamical coupling and the universal minimum-five proof
+remain OPEN and ACTIVE.
+
+### 2026-11-17 actual normal/input cancellation and finite endpoint work
+
+Completed the seven-section321-line frozen-future normal plus INPUT-reset
+unit budget, source6c1433b0. ALL3 full gates closed Root54bdc7ec,
+Agent3f8219820, Agent4bac1e374; final private479c1ffe holds SAME bytes.
+Root merging loses zero KL, including the exact shared clone labels.
+The weighted future group-row cost is Irow_original+k_leaf, where Irow
+has literal OLD-to-NEXT row weights and includes both its marginal KL
+and reverse conditional. The full INPUT reset contributes exactly
+minus k_leaf; target projection normal and auxiliary temporal normal
+remain different. Coefficient1 cancellation gives an actual finite
+block budget with ONE bounded reverse-ledger endpoint, not a new loss.
+
+Completed the eight-section296-line actual frozen-endpoint covariance
+and Burg power bridge, source02757122. ALL3 full gates closed
+Rootc809b1d8, Agent3a04cb48a, Agent4e9095580 on unchanged bytes.
+The literal d=log(z_next/z_current)=v_current-log(p_current/c) appears
+in the finite root clock, with its signed group-row KL correction.
+The force multiplier is the average of CURRENT and CURRENTMODEL at
+TRUEFUTURE target forces; it is never replaced by next-model force.
+That midpoint can cross sign. The whole-reset formula has minus the
+endpoint work, so favorable signs on the work side are not called
+damping of the total supply.
+
+The shared-copy root mode is constrained in the actual CURRENT p
+metric by its fixed original-r rankone averaging mode. Its c-metric
+comparison retains the exact signed middle-row U_b defect and the
+negative mean square. This identifies where a middle-force coupling
+could occur, but no squared-velocity factor or odd-mode cancellation
+is inserted into the actual covariance work. The true row force
+A(c-p) remains exponential in log(p/c), distinct from that logarithm.
+
+Completed full independent reviews of Agent3 all-target fixed4s272
+(unit repair41a91b46), four-row physical-old matching RMS302
+(402d3ca5), Agent4 all-rank proportional-root repair378(94a90694),
+and Root finite frozen-endpoint269(5f53e6ae). Thus all target scales,
+physical old harmonic clocks and distinct frozenfuture forces remain
+in their actual units, including proportional roots by value/Peano
+continuity rather than an unjustified smooth inverse.
+
+New substantive continuation reviews also closed: Agent3 finite EVEN
+kinetic ledger338(17ab9535) and Agent4 aggregate ROOT-loss reduction383
+(30c3598e). Complete canonical411 chord proof was reread for383.
+The former gives exact finite Knext-K=Ptarget-Din-Dout with positive
+transformed SAME-information costs, a0 times full Jeff block payment
+and one bounded endpoint. Its source Ptarget is signed and unpaid.
+The latter proves aggregate root storage/loss zero ONLY at the true
+original fixed rowpair, including proportional root states and every
+ordinary rank. Actual local capture then forces every remaining
+failure to have positive lower mean of Port+wholeReset, equivalently
+Port-Jendpoint+SIGNED cubic remainder with a bounded ROOTCOLUMN kinetic
+endpoint. A mean sign for J alone cannot close that criterion.
+
+A direct hand consequence, confirmed independently by Agent3, is that
+338 Ptarget=Kproj_current_p(d)-Kproj_current_p(v): the exact same
+CURRENT p, d and v used in296. This is a useful actual work placement,
+not a transfer to target-c column kinetic or root fmid. Its finite
+normal/force comparison remains the main proof obligation.
+
+All work used manual derivations and text/hash/JSON metadata only.
+No native mathematical process, numerical point, CAS, solver, compiler,
+frozen-source/README edit, standalone publication or specialized Lean
+claim occurred. The genuine signed finite-block inequality and the
+unrestricted minimum-five-distinct-directions goal remain OPEN/ACTIVE.
+
+### 2026-11-17 actual three-row proper power and guarded outward work
+
+Completed and fully wrote .work/agent2-three-row-proper-even-burg-power-and-dominant-cones.md,
+six sections/312 lines, SHA7a6811c3349bca284bcf14bd77127548b0eadebae2a4ca81342c1e43e08df348.
+The proper338 original-r EVEN/Burg target-power test has an exact
+mean-equalizing hyperbolic center. Its transformed two-component
+velocity preserves BOTH strict dominant cones at ALL amplitudes,
+all sign quadrants and all original target shares, with tied diagonals
+and zero cases exact. Unequal-target transverse terms remain.
+
+Original row U has the literal coherent Hessian with diagonal entries
+Wij+Wjk+4Wik and Wij+Wjk, cross Wij-Wjk. Its gradient preserves the
+position Acone; actual same-direction outward Acone force power is
+negative, while reversed transfer is positive and retained. The
+conditional ordinary Bgap has its own force cone with the minimum's
+a-derivative explicit. These are genuine actual differential-power
+signs. Positive finite D_K is not dropped; a generic convex-potential
+cyclic-passivity inference is explicitly rejected by Root's elementary
+nonphysical scalar guard. No actual BDRS cycle or failure is inferred.
+
+ALL3 full312 gates closed Root94858919, Agent39c3ef05a, Agent47d26cc70
+on SAME bytes, reconciled in final64169f52. The actual literal
+296/383 midpoint and combined Port-J+signedR3 obligations remain.
+
+Agent2 supplied a direct actual half-root outward midpoint sign and
+balance-curve derivation; Agent4 independently extended it to all
+four-row Hadamard axes. Duplicate general source writing was HELD.
+The ONE Agent4 source3543c7def1c received full independent Agent2
+gate7b8d5bf3. Its original conditional balance surfaces, true NEW
+dominant increment and true frozen deltaXi share a strict cone.
+The global exact C/e lower bound cmin squared justifies BOTH actual
+endpoint-force signs on outward selected-clock steps and gives
+fixed-kappa J>=c Delta(selectedclock squared), including proportional
+roots and ties. Exact interior switchsum, all other roots, inward
+work and actual Port remain. No fmid sign is generalized elsewhere.
+
+Agent3's ONE outward-order block source3453455e540 received full
+Agent2 gate36cb3592. Original stationary-relative row-order agreement
+makes the TRUE raw mass ratio lambda<=1. The exact normalization
+clock pays reverseKL, Jeffreys and the existing temporal information
+on that whole block, including genuine entry/exit energies. It also
+bounds SAME aggregate root supply on the block and forces every
+outward block of a remaining failure to have bounded duration.
+Every separate return and ending conditional charge remains; a
+bounded individual block does not bound infinitely many blocks.
+
+Complementary HAND analysis uses the actual G positive extreme-row
+update to obtain finite outward A-component deceleration and an
+excursion bound with incoming/exit A squared plus squared acceleration.
+This is not a new loss: acceleration squares use SAME adjacent
+canonical D. Unboundedly many returns leave a real signed kinetic
+variation and cannot be discarded. No standalone finite-coefficient
+packet was written for that hand consequence.
+
+A further actual-reference hand check, independently confirmed by
+Agent3, uses the reciprocal row tilt at the TRUE OLD input. Its
+chi-square chain places next Krow minus CURRENT-p Kproj(v_next) in
+the OLD-to-NEXT conditional direction. Together with338 it gives
+exact SAME-current-p finite contraction from d to v_next, and an
+explicit signed temporal-metric reset. It is not a target-c metric
+swap, free new damping or a proved implicit-Euler energy law. The
+full before-use source is held pending Root coordination.
+
+All work remained manual mathematics and text/hash/JSON metadata.
+No native mathematical execution, numerical coefficient, solver, CAS,
+compiler, frozen-source/README edit, standalone publication or new
+Lean claim occurred. The main signed inward/mixed-order/return/Port
+work inequality, even for rank-three three-row models, remains OPEN.
+
+### 2026-11-17 actual reciprocal, finite odd, and unit-slot gates
+
+The complete reciprocal279 source f59647d1 now has ALL3 full independent
+gates Rootb0a4b96a, Agent3b0aa93b0 and Agent4dc441342. Final aggregation
+f439b316 pins unchanged bytes. Its TRUE current-input reciprocal joint
+uses next row posteriors and the current-column metric. The literal
+implicit NEXT force, positive Dback, and signed moving-p metric reset
+remain distinct from canonical NEXT conditional loss and fixed-c work.
+
+The complete all-target finite normalization/odd392 body8796fe51 has
+ALL3 full gates Root76f1bc12, Agent3eee81ce8 and Agent44bf55cf2; final
+ce72b8a5 preserves the SAME392 bytes. Its oldE1 fQ occurrence, true
+Burg acceleration, raw normalization, every mixed/unequal-target term
+and STAGGERED odd endpoints were independently rederived. The folded
+ORIGINALuniform4 Heven Hessian factorization is global, including all
+sinh zeros/signs; no arbitrary-target/copy curvature is inferred.
+The finite signed even/odd remainder and actual return work stay open.
+
+Agent2 fully challenged Root271 positive-edge clock50fafa7c, receipt
+fbaca000. The true all-target lambda work, positive complete graph,
+strict Hadamard DD, finite polarization and signed changing-metric
+transport hold, but transport is not paid merely by positivity.
+Root207 padding/inward companion8bf6f3f4 received FULL Agent2 gate
+cef99aff: zero atoms compare ONLY scalar functions and preserve
+ORIGINALuniformm<=4 dynamics/targets. Its unit Heven bound and actual
+full-inward WorkEven sign hold, while the exact uniform5 -64/1015
+velocity-Hessian guard has no matrix-history/failure implication.
+No separate uniform3 discriminant body was written.
+
+The ONE combined unitPhi/reciprocalOdd/true row-column allocation361
+source d02cb655 has ALL3 full independent gates Roota0acb318,
+Agent38015d275 and Agent48eac1324, reconciled in finaleabd0da8.
+The actual279 negative CURRENT-p, FUTURE-base Phi Bregman dominates
+half Var_currentp(NEXTforce), globally with coefficient1. This follows
+from the COMPLETE two-tilt covariance and positive-mass variance
+minimum, not a fixed-c or row-metric replacement.
+
+Actual positive and reciprocal normalized row tilts give exact temporal
+KL orientations. Both temporal KLs cancel inside the finite odd plus
+logexcess expression. The resulting identity leaves HALFell on the
+positive side and an unpaid positive reciprocal bracket on the right;
+no extra scalar-clock reserve is supplied. Actual positive Dirichlet
+A1,A2 and the raw mean acceleration remain literal.
+
+The actual NEXT column force equals CURRENT posterior expectation of
+row-velocity acceleration plus BOTH current-base posterior KL
+remainders and one true raw scalar. The full finite Gamma/Young proof
+compares row acceleration variance to the unit column slot plus a
+finite SAME conditional-information charge. This charge is unabsorbed,
+including in originaluniform3 despite its formal strict unit fraction;
+uniform4 has no free strict fraction. Reciprocal bracket, target-normal,
+root midpoint, clone/leaf and all mixed/return debts are unchanged.
+
+Agent3 finitebinaryexcess3271b8cf0ad received FULL Agent2 gate
+6b0c9b43; literal probability and logarithmic coordinates, harmonic OLD
+clock, arithmetic frozenFUTURE clock, moving target weights and signed
+root reset remain distinct. Agent4 inward316493c393a received FULL
+Agent2 gate1846071c: for fixed beta<=2rmin, the true ordered test
+w+beta*q pays every FULL inward block for ANY targets/rowcount.
+Its whole-history signed switch-U plus mixed/outside loglambda ledger
+retains every entry and exit; infinite returns are not paid by individual
+block bounds. Root reports all three full gates of327 and316 closed.
+
+The current HAND test of the future ROW Phi slot keeps its mixed-time
+force and E/damping terms. Although Kproj_r plus or minus Odd_r/2 is
+globally convex at identical Bregman orientation,392 uses the opposite
+endpoint order from the negative future-row slot. No direct absorption
+is adopted, and no standalone identity-only source is written.
+
+All work remained manual mathematics and text/hash/JSON metadata.
+No mathematical native process, solver, numerical coefficient, CAS,
+compiler, frozen-source/README change or new publication occurred.
+Universal convergence for <=4 distinct row directions, including the
+rank-three three-row case, remains OPEN and the research goal ACTIVE.
+
+### 2026-11-17 balanced-label work and the actual whole-reset guard
+
+Root431 febdb9c2 received FULL Agent2 gate11c290b4 after complete
+source/author/ten-dependency read. The fixed GAUGED clone kernel
+pi*K and targetpi*r preserve canonical matrix initialization, all raw
+ordinary profiles and every physical information cost. Three actual
+cut targets are half at arbitrary ORIGINALr. Their coherent clock is
+not the frozen-future clock; both have explicit strict Hadamard DD.
+The global averaged label channel has chi-square/KL coefficient<=1/90
+and whole fixed-lag chord net force coefficient<=1/4 in genuine
+ONE-SIDED Jensen units. Neither changes the full target to uniform,
+pays a whole model reset, or controls a signed Port across its minimum.
+The true proportional OLD-cone zero proof and unique aggregate strict
+loss zero preserve the exact positive lower-mean failure-supply target.
+
+Agent4 weak328276eeb3f received FULL Agent2 gate72f58a4e. Its
+normalized target-projection derivative has an exact strict positive
+zero-contrast limit, including zero multiplier; actual shrinking
+physical intervals and true lag keep the WHOLE fixed-model COLUMN
+chord strictly convex. The literal future-based Port Bregman now
+handles both directions/minimum crossings. It is not279's Phi or
+a second canonical information budget. The WHOLE reset remains.
+
+Agent2 supplied the exact soft coherentNEXT versus CURRENTMODEL/
+FUTURE binary-posterior formula and small SAME-nextconditional-price
+bound. Agent3 independently verified and folded that proof into ONE
+403bf7bdf91 companion, which received FULL Agent2 gatece9a05d2.
+Its true probability average/RMS finite Bregman gain, exact original
+odd-gradient arithmetic/harmonic reset, all signed threepoint crosses
+and changing marginal weights were checked. The COLUMN marginal
+remains generally O(1) different as label epsilon tends to0; small
+coarse posterior divergence is not a full column/whole-H transfer.
+
+Root explicitly assigned ONE actual-domain weak-root plateau guard.
+Final356 source5e4b1ed3 constructs positive finite inverse-derived
+seeds for an honest n4 plateau, then retains the actual next step.
+The balanced reference is K=(J+I)/20 with uniform4 targets. Agent4
+and Agent3 independently requested explicit CANONICAL initialization
+before any fullPASS; initial3341cb2fedb and authorb14bd52f are
+archived unchanged. Exact revisionf2807d5b adds Korig=K diag(Q1),
+Qcan=Q/Q1 and auxiliaryQ1/Q0. All physical joints, forces, row ratios
+and chord storages are IDENTICAL. Canonical M0 is Korig, not declared
+to be balanced K. Finalauthor674c9cdd pins this distinction; no initial
+PASS was retained.
+
+At this real plateau every root Port and the new328 Port Bregman are
+EXACTzero for all epsilon. The fixed original NEXT factor has nonzero
+cutforce. A complete normalized scalar value proof gives wholeReset
+=epsilon squared times a strictly positive force-square functional
+plus fourth-order remainder, after fixing a small originaldelta.
+The frozen-future column marginal tendsc, whereas actualNEXTp differs
+fromc independently of epsilon. The constructed ORIGINAL history is
+locally convergent. This excludes payment by Port-Bregman ALONE,
+not payment by actual conditional information or soft-posterior costs,
+and not signed finite-block cancellation or five-row necessity.
+Agent3e3526c28 and Agent4ff5449f0 FULL final356 gates received; Root
+full gate is pending at this record. The next signed-block target is
+still active.
+
+A separate HAND roundtrip-flow check sharpened standard entropy
+contraction to a symmetric divergence bound, then identified its
+entropy production exactly with NEXT-weighted symmetric OLD/NEXT
+posterior information. It is not a new loss or a paid reference swap;
+no identity-only packet was written. Actual outgoing extreme-label
+velocity-range deceleration also survives changes of incoming axis,
+but mixed cones and return variation remain. These hand observations
+are not used as reviewed lemmas.
+
+All work remained manual mathematics, full source reads and stdlib
+text/hash/JSON metadata. No numerical, solver, CAS, compiler or other
+mathematical native process, old frozen-source/README edit, standalone
+publication or global convergence claim occurred. Universal <=4
+row-direction convergence remains OPEN and the goal ACTIVE.
+
+Final356 canonical plateau guard5e4b1ed3 now has ALL3 full exact gates
+Roote5c9145a, Agent3e3526c28 and Agent4ff5449f0, with full receipts
+read and canonical initial/final archive history reconciled in the
+Agent2 final-gates record. No initial334 PASS is authoritative.
+Agent4 general normalized335f59d7905 received FULL Agent2 gate
+c0e8cef3: the whole weak-root supply has leading Phi(nextforce),
+with the distinct frozen-column reference canceling exactly between
+Port and reset. This generic leading algebra is not a <=4 threshold
+or a favorable mean; actual NEW-DD/return work remains necessary.
+
+### 2026-11-18 actual crossing payment, fixed fibre contraction and balanced work
+
+Root assigned ONE full force-crossing price. Agent2 completed source
+387dd588162 with authaaaa364d1. Genuine NEWmodel/TRUEOLD rootlag is
+O(epsilon times NEWrowvelocity); its existing COLUMN kinetic is
+<=512epsilon^4||h||inf^2/225. On current/frozenfuture/coherentNEXT
+ordinary-force crossings, uniform scalar V curvature and force-size
+bounds give nextstorage<=Cepsilon^2||h||^2. The TRUE physical NEXT
+conditional divergence observes ||h||^2 with coefficient2Gamma^2/rmin.
+Hence crossingpositivewholeReset orcombinedSupply costs ANY prescribed
+fraction of SAME NEXTDplus after ONE fixed sufficiently small lift
+parameter, independent of crossingcount/time/starts. The three cuts
+average onebudget; charging both alternatives costs twice the fraction.
+Agent3e4ddb8da/Agent4da53bd2e full387 gates received and read; Root
+full gate pending at this record.
+
+The DD ordering is deliberately separate: selected dominantNEW force
+advances share one direction and all noncross force signs agree.
+The inexpensive absolute crossing price itself only needs Lipschitz
+continuity and positive information floors and does not establish a
+row-count threshold. Exact canonicalindexshift/remainingnoncross
+ledger retained; no conditional sum or signedtransport assumedfinite.
+
+Root next assigned ONE fixed nonproportional Efibre contraction.
+Agent2 completed30974bdcebe, author25438b84. Existing scalarPi has
+normalizedcurvature[a,b]/d^2, while true TWOinput unforcedrowresponse
+Xi(xi,q) has partials bounded byd^2/8,d^2/16. Physical current/OLD,
+unforced and balanced scalar domains are all justified. With TRUE
+one-sidedJhalf this proves OWN Eout<=C d^2 Ein and strict unforced
+loss for weak fixed kernels. No411COLUMNloss is borrowed. Pi has no
+automatic model-value continuity at proportionality, and387's cheap
+epsilon^2 COLUMN crossing price is NOT transferred into fibre units.
+Agent3066e185b/Agent46324bcff full309 gates received and read; Root
+full gate pending at this record.
+
+Root's nonprop-selection28393429092 received FULL Agent2 gate
+35c82d59. Arbitrary-a proportionality means A^Tb CONSTANTk, not
+automaticallyzero offproducedimage. The fixed rank3 selection omits
+at most the full-support2+2 nullsign cut; every kept model is nonprop
+on all positive factors. The exact produced nullgraph has strict
+l1 slope<1, so EVERY actual dominant NEWaxis is kept, without changing
+any history or axisrule. Keptforce+trueOLDharmonicmoments recover the
+original fixedPAIR, and staticfibre storage stays continuous on the
+selected fixed-epsilon compactfamily. Root owns this cut selection;
+no duplicate proof or unproved309application was inserted into283.
+
+Agent3 found and Root extended to ALLoriginalr a genuinely balanced
+product occurring in the exact fixed-beta normalization work. ONE
+source363da5ee52d received FULL Agent2 gate2fc81502 after all363/
+author/threepins were read. Radial Lx,Lw, positive r-reversible S,T
+and productflux DrST are actualwork matrices, not a free balancing
+completion. Elementary cycleFourier/Cauchy proves cot(pi/m), and
+positive reversiblepair extraction yields a strict compact sector
+constant<1 through four rows. The second symmetric work, signed
+velocitymetric, real area, full movingmetrictransport and ONE finite
+blockendpoint remain. No sector-to-time absorption has been claimed.
+
+Hand signed work is being tested at the NEWmodel/TRUEOLD interface,
+whose epsilon0 column reference is exactly279's reciprocal u_next.
+A further matched-critical-force ambiguity is small near a force
+crossing, but has no full adopted source or global payment. No
+standalone identity-only packet or unrequested duplicated source
+was written for these hand leads.
+
+All mathematics was manual. Files/metadata used only text, hashes,
+linecounts and JSON. No native mathematical program, solver, CAS,
+compiler, orbit, numerical coefficient, README/frozen-source edit,
+publication, new Lean claim or universalconvergence verdict occurred.
+The necessary-five-direction objective remains ACTIVE and OPEN.
+
+Both owned new bodies now have ALL3 complete exact gates. Crossing387
+dd588162 is closed Root4a430adf/A3e4ddb8da/A4da53bd2e; own fixed
+fibre30974bdcebe is closed Root4162ba04/A3066e185b/A46324bcff. All
+SIX review bodies fully read and exact pins reconciled in the two
+Agent2 final-gates records. No source revisions or unit transfers.
+The moving fibre Port/reset and noncross COLUMN signed supply remain
+open; these are different obligations and budgets.

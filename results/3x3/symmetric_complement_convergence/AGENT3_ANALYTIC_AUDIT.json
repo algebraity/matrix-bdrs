@@ -1,0 +1,27 @@
+{
+  "recorded_utc": "2026-11-17T06:05:27.704003+00:00",
+  "status": "PASS_FULL_EIGHT_SECTION_374_LINE_INDEPENDENT_MATHEMATICAL_AND_SEMANTIC_GATE",
+  "reviewer": "Agent3",
+  "source": "proofs/3x3/symmetric_complement_convergence/PROOF.md",
+  "sha256": "52b6b36b8a8f8ab72dfac0c9177b77d6b9488b5161022d61d916d5b66908dbdd",
+  "dependencies_fully_read_and_pinned": {
+    "proofs/3x3/circulant_cycle_convergence/UNIFORM_SYMMETRIC_HISTORY_ABSORBER.md": "48db093456dc0b3802164564ee039d6e959574f43db3c8870add0742a16e1d80",
+    "proofs/3x3/circulant_cycle_convergence/TRANSVERSE_CONTRACTION_AND_FIXED_LABEL_CONVERGENCE.md": "6b9e65e895c46379358bc436108d881e49217ac49d08b689cbfbae7c58f4aa6a",
+    "proofs/3x3/circulant_cycle_convergence/UNIFORM_SYMMETRIC_LOCAL_BASIN.md": "72b4101d08801300f231ecd91e6ad387b625293a86f13b5af746ae73e1b8604c"
+  },
+  "checks": [
+    "Exactuniformordinarymodel andpair-sign retention onEVERYcoordinatepair includinga0direct/a1positivedenominators; arbitrarypositivepair andcanonicaloriginalseed maintained.",
+    "Phi convex derivative andr11/16sector checked; exact3^16*5^5=134521003125<2^37 and rational logarithmseriesmargin396c/125<319/350<73/80<log2.5 hand-verified.",
+    "CommonBanachnormN construction verified forALLpowers: exactAr^TPAr=rP, dualcoordinatebound, finite-normseparation, A0powerboundsm0/1/2 plusPnorminductionm>=3. Convexgainhull yieldsrho99/100 actualstepcontraction.",
+    "Sharpinitial-box estimateC0=11/5 checked atpowers0/1/2 (rowL1=1,33/16,275/128) andglobalPnormtail49/5*(r/rho^2)^m; m1observability givescorrectbaregapboundrho/r N.",
+    "Normal-tube bootstrap is noncircular: initialtwochosenpairgaps<=c ensuresbaregap<L, henceactualgain0..r, henceNcontractsstayssameinputtube FOREVER irrespective oflargestlabels/thirdcoordinate.",
+    "Fiveproducedstate combinatorics fully checked includingties: repeatedlargestgivescommonlowpair; ABA forceszeroABattwoframes; remainingABCAB forcesd2<0,d3>=0,d4>0contradiction. HonestproducedQ2..Q6prefix retained.",
+    "ExactscalarMobiustwo-classmap checked ALLh>0 andALLa0..1: determinant(1-s)^2(s+2)^2, derivative0<phiPrime<1 forpositivea, inverseusedONLYonopenimageJa. Conveximplicitpotentialenergy gives-squaredforce/2 loss, andboundedactualbareinputs placeoutputs incompactsubintervalJa evenata1. Henceeveryexactaxisorbitconverges0 withoutglobalderivativecaporreciprocity.",
+    "Omega-limit argument usesactualtailcompactness, forwardinvariancefromactualcontinuousmap (NOTarbitraryabsorberboxinvariance), andnormal synchronization putsBOTHcoordinatesoftailpairontheexactaxis. Forwardaxisorbit->0 andOmega closed give0inOmega; actualsubsequence entersderivedlocalQball thenWHOLEactualhistoryconverges.",
+    "SAMEoriginalM(z)scaleinvariantcompletion checked, arbitraryC>0 andauxiliary retained, bothmarginsC/3 andpositivefactorsC/(3S),ones. Boundarya1zero diagonal explicitlypreserved; no strictpositiveboundarymatrixclaimed.",
+    "No maximalperiod/periodicity/cumulativeenergy/radialpayment/entry/fixedpointpremise remains. Optionalpositivegauges/permutations consistentwithstandardexactpositive-profileconjugacy; notneededforliteralglobalfamilyconclusion."
+  ],
+  "scope": "Complete ANALYTIC global convergence of ALLuniform-target J-aI,0<=a<=1, allpositiveinitialcumulativepairs/SAMEoriginalstarts. Strictlypositivepart0<=a<1, nonnegativeboundarya1handleddirectly. GENERALpositive3x3/3xn/mx3 remainsOPEN; specializedLean/source/coldverificationPENDING.",
+  "compiler_solver_interval_or_numeric_execution": false,
+  "all_closed_ac1b68_sources_unchanged": true
+}

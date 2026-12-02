@@ -1,0 +1,9 @@
+{
+  "retrieved_utc": "2026-11-17T12:26:03.382041+00:00",
+  "url": "https://arxiv.org/pdf/2312.09834v4",
+  "license": "CC-BY-4.0, as linked from the arXiv abstract page",
+  "request_kind": "Primary-source reference copy, no mathematical evaluation",
+  "status": "retrieval_failed",
+  "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+  "fallback": "Paper and license were inspected through the web tool; no fabricated local PDF."
+}

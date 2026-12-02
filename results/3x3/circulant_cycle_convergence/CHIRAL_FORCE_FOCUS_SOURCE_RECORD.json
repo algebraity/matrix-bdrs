@@ -1,0 +1,24 @@
+{
+  "recorded_utc": "2026-11-17T07:56:09.913675+00:00",
+  "status": "CORRECTED_COMPLETE_BEFORE_USE_MATHEMATICAL_DERIVATION_AWAITING_FINAL_INDEPENDENT_GATES",
+  "proof": "proofs/3x3/circulant_cycle_convergence/CHIRAL_FORCE_FOCUS.md",
+  "sha256": "78a33e549db88a3793163fd668ae6dc7506f30b605a0376ff86a7bad9d1441cd",
+  "sections": 7,
+  "lines": 370,
+  "scope": "Actual positive circulant force/focus/scalar integrating-factor obstruction. Explicit3x3 example convergence derived by complete generic TV-product argument, NOT two-row676/25. No actual BDRS orbit/nonconvergence or large-amplitude payment claim.",
+  "author_checks": [
+    "Oriented orthonormal e1/e2, cyclic C action omega and complex gradient conjugation fixed explicitly. Entire coefficient derivation done by finite manual moments/Taylor algebra, not an approximate coefficient or assumption from tie shear.",
+    "Bare x and output u are distinct throughout. Actual p(u)=nu(T^-1u)=c+gradOLDP; local inverse justified by DT0=mu>0. Gamma potential quartic real follows from C3 and REAL gradient, not scalar symmetry of actual force.",
+    "Quadratic normal-form change derived explicitly; its cubic correction is PURELY imaginary, leaving ell=-ImCforce. Averaged positive C2 scalar density has no linear term/radial quadratic term, so its divergence cannot cancel4m0ell r\u00b2. This is stronger than observing nonzero curl alone.",
+    "Exact examplet1/2,s1/4 coefficients unchanged. Pair row/column likelihood spread is8<=9. Complete elementary finite-tilt TV proof and actual VU derivative give ordinaryosc1/4, inertial pair two-step3/4 convergence from ALL pairs and SAME-original limit C/(3S)K with both margins. No two-row theorem used.",
+    "Actual BDRS linear roots have modulus sqrtmu<1 and exact linear mechanical energy loss is retained. NearI coefficient asymptotics assert no uniform trajectory or large-absorber estimate.",
+    "No claims about arbitrary matrix-valued metrics,singular/punctured integrating factors,multivalued potential,or actual realization of static loops. Auxiliary Jg is explicitly NOT BDRS."
+  ],
+  "dependency_pins": {
+    "proofs/general/two_reversible_row_metrics/RANK_FREE_FIXED_TARGET_SLOW_WORK.md": "a1b46be3bf44d9abd3ac32d5b6bcc3bb73facfcd44cc96764aa50345fd108aa1",
+    "proofs/general/two_reversible_row_metrics/FIXED_TARGET_CONDITIONAL_CORRELATION_BUDGET.md": "a22167dd56e45d917135c3261c0474c53965947e1f7d5ee227a04998ccc463c4",
+    ".work/agent2-circulant-chiral-transport.md": "c075335c5086bc7cb7aeff23d0f77c2e4c93e0c8f819a6fc31cba37ec05a6fff"
+  },
+  "execution": "No numerical coefficient, symbolic checker, compiler, solver, simulation, orbit or energy evaluation. Manual analytic derivation only.",
+  "revision_record": "CHIRAL_FORCE_FOCUS_REVISION.json"
+}

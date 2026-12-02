@@ -1,0 +1,231 @@
+{
+  "recorded_utc": "2026-11-18T00:28:02.333353+00:00",
+  "kind": "AGENT4_CLOSEOUT_METADATA_ONLY_EXISTING_SOURCE_HASH_INVENTORY",
+  "new_mathematical_claim": false,
+  "late_all_three_gates": [
+    {
+      "path": ".work/root-four-row-nonproportional-cut-selection-and-physical-null-graph-final-gates.json",
+      "sha256": "e4cc46034841d19d2c315d04c45014a2c4c7dc0e5db651c9a9fea2f220b87dcf",
+      "status": "ALL_THREE_FULL_INDEPENDENT_MATH_ORIGINAL_PRODUCED_DOMAIN_DOMINANT_AXIS_AND_TRUE_OLD_OBSERVABILITY_GATES_CLOSED",
+      "recorded_utc": "2026-11-18T00:16:49.710750+00:00",
+      "authenticated_pins": [
+        {
+          "path": ".work/root-four-row-nonproportional-cut-selection-and-physical-null-graph.md",
+          "sha256": "93429092cf5c47653624949ee63f804581ba0e799f2722794fec3c69d208c6a5",
+          "held": true
+        },
+        {
+          "path": ".work/root-four-row-nonproportional-cut-selection-and-physical-null-graph-source-check.json",
+          "sha256": "d0483816ff30c04f6d6cc5869ca92f64248b13b58517c0ea05842b236037ac9d",
+          "held": true
+        },
+        {
+          "path": ".work/agent2-four-row-nonproportional-cut-selection-and-physical-null-graph-audit.json",
+          "sha256": "35c82d5998fa70ede6e1b3f2ddd9cc36181c6a8fa4655fc0f14ca6e9b65513a1",
+          "held": true
+        },
+        {
+          "path": ".work/agent3-four-row-nonproportional-cut-selection-and-physical-null-graph-audit.json",
+          "sha256": "5cc5183352d923c4d0d94a094be2f31019ef8739274995a7b6305cb942f10729",
+          "held": true
+        },
+        {
+          "path": ".work/agent4-four-row-nonproportional-cut-selection-and-physical-null-graph-audit.json",
+          "sha256": "ac31f3670177057ada025cedc7e226e1da688a0d434e2305921e4cb3150dfa33",
+          "held": true
+        }
+      ]
+    },
+    {
+      "path": ".work/agent2-weak-binary-input-fibre-unforced-contraction-final-gates.json",
+      "sha256": "ab3477f3633b2e43d34ed9abb13129492027b5d1e8eec716e88ac476c07aa5cd",
+      "status": "ALL_THREE_FULL_INDEPENDENT_ACTUAL_MATHEMATICAL_HISTORY_DOMAIN_AND_UNIT_GATES_CLOSED_SAME_SOURCE_BYTES",
+      "recorded_utc": "2026-11-18T00:18:09.427801+00:00",
+      "authenticated_pins": [
+        {
+          "path": ".work/agent2-weak-binary-input-fibre-unforced-contraction.md",
+          "sha256": "74bdcebe3e816b93d220227a6e2b3201bae64f2969604be9b38473ecf13ef106",
+          "held": true
+        },
+        {
+          "path": ".work/agent2-weak-binary-input-fibre-unforced-contraction-source-check.json",
+          "sha256": "25438b848ee5df75859bef073cd215e0576b11152bdc6093ada88564e420bcba",
+          "held": true
+        },
+        {
+          "path": ".work/root-weak-binary-input-fibre-unforced-contraction-audit.json",
+          "sha256": "4162ba04d6525a2d989bd76ef24ce0047463beba56eca0c57594f08af44c3174",
+          "held": true
+        },
+        {
+          "path": ".work/agent3-weak-binary-input-fibre-unforced-contraction-audit.json",
+          "sha256": "066e185b021392831761cb932dcff5afe80af2c528db7784220f534ba31cb4a4",
+          "held": true
+        },
+        {
+          "path": ".work/agent4-weak-binary-input-fibre-unforced-contraction-audit.json",
+          "sha256": "6324bcffd176b47bffe9465db92b4c3f9c523958dcda6aa2bee064369150d41f",
+          "held": true
+        }
+      ]
+    },
+    {
+      "path": ".work/agent2-soft-root-force-crossing-and-next-conditional-budget-final-gates.json",
+      "sha256": "c8167a090bd531183291f1994de133362982f7c146023b7cbda17551340d589a",
+      "status": "ALL_THREE_FULL_INDEPENDENT_ACTUAL_MATHEMATICAL_HISTORY_DOMAIN_AND_UNIT_GATES_CLOSED_SAME_SOURCE_BYTES",
+      "recorded_utc": "2026-11-18T00:18:09.426007+00:00",
+      "authenticated_pins": [
+        {
+          "path": ".work/agent2-soft-root-force-crossing-and-next-conditional-budget.md",
+          "sha256": "dd58816282bf6572fabeaf34fe8401116449623d9ee526cd321cb86fa548c102",
+          "held": true
+        },
+        {
+          "path": ".work/agent2-soft-root-force-crossing-and-next-conditional-budget-source-check.json",
+          "sha256": "aaa364d1ceca4f35de39eb66f5afaa0ad59c126a3b6c755b376e9e3ab9b73d79",
+          "held": true
+        },
+        {
+          "path": ".work/root-soft-root-force-crossing-and-next-conditional-budget-audit.json",
+          "sha256": "4a430adf3a2e808dab0f6592d016323073a6634a651a6c2d92dc6817dc63001e",
+          "held": true
+        },
+        {
+          "path": ".work/agent3-soft-root-force-crossing-and-next-conditional-budget-audit.json",
+          "sha256": "e4ddb8da378f66b80626e11286050979b66d4c37f78048b16e320869338784fe",
+          "held": true
+        },
+        {
+          "path": ".work/agent4-soft-root-force-crossing-and-next-conditional-budget-audit.json",
+          "sha256": "da53bd2e696e8fe78a3e82a7e3bda416a82132663f07c3b17b9ec6095f086db9",
+          "held": true
+        }
+      ]
+    },
+    {
+      "path": ".work/agent3-actual-fixed-clock-balanced-product-and-small-row-sector-final-gates.json",
+      "sha256": "00746f5f2327284403a75d008ad0f122303879108f94d56c6e3dd977e5dd1ccc",
+      "status": "ALL_THREE_FULL_INDEPENDENT_ACTUAL_HISTORY_MATHEMATICAL_DOMAIN_AND_FINITE_SIGN_GATES_PASS",
+      "recorded_utc": "2026-11-18T00:15:41.037234+00:00",
+      "authenticated_pins": [
+        {
+          "path": ".work/agent3-actual-fixed-clock-balanced-product-and-small-row-sector.md",
+          "sha256": "da5ee52d92730c52dcca4e0ea4260365bb640ff738822ef6031f0ab2cdb76efe",
+          "held": true
+        },
+        {
+          "path": ".work/agent3-actual-fixed-clock-balanced-product-and-small-row-sector-source-check.json",
+          "sha256": "6a6f5e987e4bd88286dac41637aed52c2524b1e3903cba7d6cf42a2caacd7dca",
+          "held": true
+        },
+        {
+          "path": ".work/root-actual-fixed-clock-balanced-product-and-small-row-sector-audit.json",
+          "sha256": "d17f4d6d99038b85d64dc05706c917f35bd281d9f549bb28ce7f3c683f71046c",
+          "held": true
+        },
+        {
+          "path": ".work/agent2-actual-fixed-clock-balanced-product-and-small-row-sector-audit.json",
+          "sha256": "2fc81502f319c6ee1dbcc971ac27a4a833303316e9ba3b46eb0fdcc4a0193873",
+          "held": true
+        },
+        {
+          "path": ".work/agent4-actual-fixed-clock-balanced-product-and-small-row-sector-audit.json",
+          "sha256": "e0aed6cb5a5ec310c0ee8b5c484db330b51714046507fe4e6166625cab299631",
+          "held": true
+        }
+      ]
+    }
+  ],
+  "other_existing_records": [
+    {
+      "path": "results/2xn/global_arc_reflection/CHORD_LEAN_SOURCE_MANIFEST.json",
+      "sha256": "26a2170fecbc88d0baa4973f6e09474677a8aac2b58b22fa64953ce75cb17ae1",
+      "bytes": 37920
+    },
+    {
+      "path": "results/general/rank_two_arc_reflection/CHORD_LEAN_SOURCE_MANIFEST.json",
+      "sha256": "3254f594d69ad1a3b8f7b23b7048f521597a743af40faac2dade5ba7c0ba1e65",
+      "bytes": 46502
+    },
+    {
+      "path": "results/3x3/paired_column_synchronization_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "1f75c0bc504993c4ff167d82b903ad250d08773899772feb1723fb8b93fa130b",
+      "bytes": 75563
+    },
+    {
+      "path": "results/3x3/cyclic_boundary_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "5dcd21f98b7dcfcb8bdfa5cc159e2ebfd6723ace74470204df5140994e300a38",
+      "bytes": 7916
+    },
+    {
+      "path": "results/mx3/row_cluster_cyclic_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "b84918698119971dc7c0ecab35f04f6effaf6a81c5375bfd3c161eeb2d550fb7",
+      "bytes": 9190
+    },
+    {
+      "path": "results/3xn/column_cluster_cyclic_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "b0d44ec01f82874f8f28544cfd8a2ff885486b40e85150c9df48a255b2ef4994",
+      "bytes": 10186
+    },
+    {
+      "path": "results/general/two_group_quiet_clock_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "ad365af38bd6f32c8dc854532d97f8a7692937ff9fb73617cd6aa6b44ce9b07c",
+      "bytes": 4776
+    },
+    {
+      "path": ".work/agent4-actual-inward-row-order-fixed-clock-and-return-ledger.md",
+      "sha256": "493c393aaa44b2a5f9c371eea2f4bc303c6e8bbbff520fd3af417425558dfb1a",
+      "bytes": 13261
+    },
+    {
+      "path": ".work/agent4-four-row-outward-selected-clock-endpoint-gain.md",
+      "sha256": "3c7def1cc23a40e8d46d3798a741fa086f28f009f352045f702ac007a5d1e203",
+      "bytes": 14074
+    },
+    {
+      "path": ".work/agent4-four-row-aggregate-root-loss-and-failure-work-reduction.md",
+      "sha256": "24215108839b55874c1eca99910893a15f0f3a9e14df75be6abdb0b6675e34f2",
+      "bytes": 16391
+    },
+    {
+      "path": ".work/agent4-proportional-root-normalized-contrast-cubic-reset-repair.md",
+      "sha256": "f0b59f01d85f4b1cb61d9c59084ec915bd1c3dc3e0601dc95d909d8123279cea",
+      "bytes": 16350
+    },
+    {
+      "path": ".work/agent4-four-row-hadamard-moving-balanced-point-gain.md",
+      "sha256": "db3ec822c14e350dd33c9ad774db64932bb11f60b0888ddea70cde94468cfc98",
+      "bytes": 11308
+    },
+    {
+      "path": ".work/root-four-direction-balanced-label-lift-and-half-root-work.md",
+      "sha256": "febdb9c2d11e4b42a2355405bd49e5c61166feda2d5b7e6bb38bf82cf460cd59",
+      "bytes": 18242
+    },
+    {
+      "path": ".work/agent4-weak-contrast-binary-chord-convexity-and-literal-port-gain.md",
+      "sha256": "276eeb3f57c5f3c2130e7b37e5b500789045add4fa1bfada5e8b5ba9243543e9",
+      "bytes": 14121
+    },
+    {
+      "path": ".work/agent4-weak-label-whole-reset-and-leading-supply-cancellation.md",
+      "sha256": "f59d79053b7a5556067a713460a201931f09949696989813417aa933237300fa",
+      "bytes": 14558
+    },
+    {
+      "path": ".work/AGENT4_CURRENT.md",
+      "sha256": "996f76da8e26aac1a399ec0b4be2d40d732c21b2051cf1c94039a1d21da6aeff",
+      "bytes": 33877
+    },
+    {
+      "path": ".work/agent4-current-history-20261117T231716Z.md",
+      "sha256": "292d6728ccad4cdda9a1aa4afb88a246eb18766af194c5317c07a3f6090d5db9",
+      "bytes": 55288
+    },
+    {
+      "path": ".work/agent4-current-history-20261117T201511Z.md",
+      "sha256": "2ffae7a64be94f945ee8e3741073ba9cf8f79f9bf9ebfcbd6079431af5067be5",
+      "bytes": 250605
+    }
+  ]
+}

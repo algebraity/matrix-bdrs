@@ -1,0 +1,28 @@
+{
+  "status": "PASS_INSTALLED_FTC_VARIABLE_MAJORANT_API_ADDENDUM",
+  "reviewer": "Agent4",
+  "reviewed_utc": "2026-11-17T04:15:14.204032+00:00",
+  "route": "proofs/3x3/diagonal_trace_convergence/FORMAL_ROUTE.md",
+  "route_sha256": "8ee62c41125a161fa469fd1a58ef72573190407fbe8f5b4b18b449f1fdd63fe6",
+  "checks": [
+    "intervalIntegral.integral_eq_sub_of_hasDerivAt takes HasDerivAt on the full uIcc and IntervalIntegrable derivative, as required by the finite smooth segment derivative.",
+    "intervalIntegral.norm_integral_le_of_norm_le accepts an actual variable real majorantg with a<=b, ae Ioc norm comparison and IntervalIntegrableg; it retains the linear-in-t bound needed for the Taylor factor1/2.",
+    "EuclideanSpace.real_norm_sq_eq is the actual L2 sum of coordinate squares, matching the route and not an ordinary function-Pi norm."
+  ],
+  "pins": [
+    {
+      "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean",
+      "sha256": "3a2bb690305c3345d6c99ee2a4fcb104e3759a178f1fac41db5e721106ca14b8"
+    },
+    {
+      "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean",
+      "sha256": "85ca810c4adc1236fa7d057ff48cf7ae69d2bacf1ac2413b02ba9ac530de1e0b"
+    },
+    {
+      "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+      "sha256": "09f7411be71df0ce97a761db4551b3d9cf090fd5d771492a570dfa8b6c1de57a"
+    }
+  ],
+  "preservation": "The already published AGENT4_FORMAL_ROUTE_AUDIT.json is untouched; this addendum adds exact primary API source pins without mutating any frozen review receipt.",
+  "execution": "Source/type inspection only; no compiler."
+}

@@ -1,0 +1,45 @@
+{
+  "recorded_utc": "2026-11-17T14:41:43.070671+00:00",
+  "reviewer": "Root",
+  "status": "FULL_PUBLICATION_PINS_HISTORY_AND_SCOPE_PASS_WITH_EXPLICIT_SIGNED_DENOMINATOR_CLARIFICATION",
+  "manifest": {
+    "path": "results/general/three_column_two_edge_transport_correction/ANALYTIC_SOURCE_MANIFEST.json",
+    "sha256": "5a283ae8fe54f0168268ea3b5d43e22b1646ebcbfbc945801ecf75c3303e4538"
+  },
+  "source": {
+    "path": "proofs/general/three_column_two_edge_transport_correction/PROOF.md",
+    "sha256": "c4e4e8e7385e073e212626b9614106c10c2222a739d477a88d3d549928e2381d",
+    "lines": 162,
+    "sections": 3
+  },
+  "full162line_independent_math_gate": {
+    "path": ".work/root-three-column-two-edge-mass-correction-audit.json",
+    "sha256": "8a49c7f0113b494bba8729a4d549be77b0d41bb1e3d73647dd25b0bdcb0bc86a"
+  },
+  "full_REPORT_VERIFICATION_and_CLARIFICATION_read": true,
+  "pinned_files_checked": 12,
+  "proof_and_four_original_review_copies_byte_identical": true,
+  "prior_manifests_checked": 27,
+  "prior_reference_entries_with_overlap_checked": 1609,
+  "all_final_local_links_checked": 11,
+  "signed_denominator_correction": {
+    "clarification": "results/general/three_column_two_edge_transport_correction/SIGNED_DENOMINATOR_CLARIFICATION.md",
+    "sha256": "476594b93f7aa105dc47de927be3990628e82c95dfb904169589ff8a7597697e",
+    "author_record": "results/general/three_column_two_edge_transport_correction/AUTHOR_SIGNED_DENOMINATOR_CORRECTION.json",
+    "author_record_sha256": "4c0b307bb8466a31779966275ac9d057b30aa5fcf471b037b0492c8d575c065a",
+    "exact_scope": "Frozenverification prose sayingpositive rawforcegapdenominators isincorrect fornegativecenter. Complete mathematicalsource usescorrectNONZERO_SAME_SIGN rawdenominators. Pos\u2192negorientedgapspositive; weightsandmissing-square ratiospositive inbothcenter cases. Separateimmutableclarification corrects prose; all12frozenbytesheld. No mathematicaldelta."
+  },
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "scope_checks": [
+    "Actualpositive m-by-3/r,c/honestn>=3, noPsi inverse/rankpremise.",
+    "Actualunique-signforce center,zero-forceleafandambiguoussame-marginalcenterseamscorrect.",
+    "SinglePSDmissingsquare andNnext gnext0 payduration-freeV\u00b2/4SIGNEDendpoint only, noabsolutevariation.",
+    "Allthreepossibleedgeweightdifferencesretainedonactualsupportswitches, nofreecomponenttargetsorautonomousbinaryhistories.",
+    "Remainingnonlinearweightworkunpaidinthissource; laterforcecellresultis separate.",
+    "Analyticonly/specializedLeanpending/noinvariantterminal/globalconvergenceclaim."
+  ],
+  "metadata_attempt_note": "Initial integrity attempt stopped at copied_receipts versus exact_copied_peer_receipts key before anyreceiptwrite; exact original key used now, no source ororiginalreceipt mutation.",
+  "new_mathematical_program_solver_CAS_compiler_or_numeric_execution": false,
+  "metadata_integrity_execution_only": true,
+  "unresolved_mathematical_errors": []
+}

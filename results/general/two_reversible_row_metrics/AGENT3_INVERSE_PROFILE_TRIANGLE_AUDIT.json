@@ -1,0 +1,21 @@
+{
+  "recorded_utc": "2026-11-17T01:40:32.569931+00:00",
+  "reviewer": "Agent3",
+  "status": "PASS FULL SIX-SECTION ANALYTIC / SEMANTIC REVIEW",
+  "source": "proofs/general/two_reversible_row_metrics/INVERSE_PROFILE_TRIANGLE.md",
+  "sha256": "f0c7b8771f5185ba477889b4079ad737acd69ba29b7abb021f9e72b8bd1105bd",
+  "source_lines": 218,
+  "checks": [
+    "Positive row gauge preserves SAME Sinkhorn column map; anchor2 inverse output is unique barycentric mean of the positive affine-independent row triangle.",
+    "InverseZ=C^-1(r/lambda) identifies extended positive-row-input cone up to POSITIVE scale, and actual positive-column image is exactly the three guarded positive Z tests. Clearing positive lambda product gives precisely three quadratic inequalities.",
+    "Literal matrix determinant-6 and inverse row combination(1,-2,1)/6 check. Boundary weights(1,1,1)/3 and(6,3,2)/11 have midpoint(29,20,17)/66 with P=-1/66.",
+    "Strictly positive epsilon1/1000 endpoints have exact denominator triples. Relative-normalization l1 bounds7epsilon/5epsilon and simplex gradient cap2 give Pmid<=-13/4125<0. This proves a finite positive SAME-matrix nonconvex output-image example, with two separate valid original starts, not one orbit or divergence.",
+    "Barrier Hessian is positive definite by affine barycentric inverse identity. Exact C^-1(rho/lambda)=(-gradphi,1+M.gradphi) and physical anchored gradient=-zfree/(1+M.zfree) have the correct normalization/signs.",
+    "Inverse-profile inertia bareinput=b/a^2 and new barycentric vector r/[C((C^Tmu)/(C^Tlambda)^2)] are the SAME actual row recurrence; no transposed-algorithm identification or scalar full-rank reduction is made.",
+    "Convex triangle and strictly convex barrier do not give convex actual inverse domain or cumulative inertial-work payment. No global convergence/failure, orbit, numerical evaluation, solver or formal result is claimed."
+  ],
+  "compiler_runs": 0,
+  "solver_runs": 0,
+  "numerical_runs": 0,
+  "specialized_Lean_claimed": false
+}

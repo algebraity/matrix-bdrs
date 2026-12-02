@@ -1,0 +1,40 @@
+{
+  "recorded_utc": "2026-11-17T15:16:19.305326+00:00",
+  "author": "Agent3",
+  "status": "PASS_COMPLETE_SOURCE_MATH_HISTORY_SCOPE_AND_PUBLICATION_AUTHENTICATION",
+  "primary": {
+    "path": "proofs/general/three_column_turning_vertex_handover/PROOF.md",
+    "sha256": "d1a32823cc9919ad60f31d10608d6001c8671796e29c2684c27ff570aa449244",
+    "lines": 224
+  },
+  "sections": 4,
+  "peer_gates": [
+    {
+      "path": "results/general/three_column_turning_vertex_handover/ROOT_ANALYTIC_AUDIT.json",
+      "sha256": "f82e60b98bb9deaa39b45f694aaf54222e95f18151fc7aaef6ed2db4075d8a2e",
+      "lines": 27
+    },
+    {
+      "path": "results/general/three_column_turning_vertex_handover/AGENT2_ANALYTIC_AUDIT.json",
+      "sha256": "5d6f1d5a855a238ca5176abf0698a7ca5c375f6eff2a27a40d2adcb602cb51da",
+      "lines": 36
+    },
+    {
+      "path": "results/general/three_column_turning_vertex_handover/AGENT4_ANALYTIC_AUDIT.json",
+      "sha256": "6024f4ebb2310ac4ad71f33acd631479d91e09a3ffd0a3f298e9f0049465dc12",
+      "lines": 32
+    }
+  ],
+  "public_private_body_and_four_records_exact": true,
+  "original_scope": "Any positive finite m-by-3 and positive equal-total original targets, arbitrary positive cumulative pair, honest n>=3, fixed Euclidean centered actual velocities, SAME NEXT marginal and NEXT-weighted rank-free conditional divergence.",
+  "paid_conclusion": "Literal observed OLD-to-NEW energy change <= -eta_ij*Jeff-DP with exact nonnegative remainder. eta_ij>3/8; uniform15/32 and S-D_NEW<=Jeff/32.",
+  "unpaid_cases": [
+    "Persistent positive outgoing crossing coordinate",
+    "Required raw-order reversal",
+    "Whole-history coverage or finite uncovered-switch count"
+  ],
+  "all_prior_manifest_pins_checked": 33,
+  "all_prior_reference_entries_with_overlap": 1716,
+  "mathematical_execution": "NOT_RUN_METADATA_AND_MANUAL_REVIEW_ONLY",
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b"
+}

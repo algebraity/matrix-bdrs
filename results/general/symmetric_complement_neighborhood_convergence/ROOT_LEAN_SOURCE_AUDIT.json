@@ -1,0 +1,82 @@
+{
+  "recorded_utc": "2026-11-17T07:28:08.563674+00:00",
+  "reviewer": "root",
+  "status": "PASS_FULL_THREE_BODY_207_LINE_MATHEMATICAL_SEMANTIC_ACTUAL_API_AND_FROZEN_SOURCE_GATE",
+  "manifest_sha256": "80a6e0440329db5ba1cb249c32a73832adaf320916f11e24ff6202b695dbd7a6",
+  "files_checked": 153,
+  "custom_modules": 142,
+  "actual_local_import_edges_checked": 215,
+  "driver_exact_dependency_order_and_shell_syntax": true,
+  "actual_top_import_closure_exact": true,
+  "new_sources_fully_read": {
+    "lean/general/symmetric_complement_neighborhood_convergence/ComplementNeighborhood.lean": {
+      "sha256": "473a440fa027c25755de7cc489b920a67b59d3371fcb1bdde1bb4c6fe5a9a7c6",
+      "lines": 54
+    },
+    "lean/general/symmetric_complement_neighborhood_convergence/ComplementTargetScale.lean": {
+      "sha256": "b1078fe97a55fa96a29080b0ae0e24c7e746ef1146f7d47ab4c8784020927003",
+      "lines": 55
+    },
+    "lean/general/symmetric_complement_neighborhood_convergence/PhysicalNeighborhoodFromAllPairs.lean": {
+      "sha256": "c1fd832ef992d8b93310f1e1392eb15c43c41ace648147bff058a8a3e117ae97",
+      "lines": 98
+    }
+  },
+  "semantic_checks": [
+    "Generic actual positive physical helper explicitly takes base fixed column/ALL-pair convergence; from those it DERIVES frame/C1/true derivative, strict operator bound, open positive box, common two-step compact absorber, finite uniform base entry and whole nearby pair attraction.",
+    "Generic helper follows the frozen general physical construction, without applying a rank-two premise to rank-three data. ONE base frame/state space is fixed under nearby target variations. Ambient U is the image of an OPEN parameter subtype and includes only positive H/r/c.",
+    "Exact actual log-column and WHOLE pair function equality under common uniform C scaling is proved at every positive exponential input and every anchor. Literal fixed ones and ALL-pair original-C base attraction follow from closed08a6 without a supplied scalar/normalization premise.",
+    "Literal Ka client discharges EVERY generic fixed-column/base-ALL-pair premise. Its base inputs are ONLY0<=a<1,C>0; a0 included, a1 excluded. Pair center equality with zero is explicit, not a type-coercion assumption.",
+    "Nearby original client takes ONLY derived-open-set membership, equality of THEIR raw target totals and arbitrary positive original v. It constructs SAME original H/v canonical history via frozen original_converges_of_all_pairs_attracted/R1 and gives whole matrix limit, positive factors and BOTH individual original target margins at THEIR arbitrary nearby total.",
+    "No near symmetry/rank/block structure/uniform target, supplied fixed point/local basin/entry/energy/work/future-tail field remains in final client. Generic helper remains honestly conditional. Unformalized block-lift6aa base, a1 boundary, numerical/uniform radius and unrestricted rank-three claims are excluded."
+  ],
+  "printed_named_tops": [
+    "BDRS.ComplementNeighborhood.physical_neighborhood_from_allpairs",
+    "BDRS.ComplementNeighborhood.uniform_logColumnMap_eq",
+    "BDRS.ComplementNeighborhood.uniform_logPairMap_eq",
+    "BDRS.ComplementNeighborhood.complement_uniform_fixed_column",
+    "BDRS.ComplementNeighborhood.complement_uniform_all_pairs_attracted",
+    "BDRS.ComplementNeighborhood.symmetric_complement_all_pairs_neighborhood",
+    "BDRS.ComplementNeighborhood.symmetric_complement_original_convergence_neighborhood"
+  ],
+  "new_source_custom_axiom_and_sorry_scan_clear": true,
+  "inherited": [
+    {
+      "manifest": "results/3x3/symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "08a6001fc7cb630386127e5cffe2919291a57c1f05e93a979651a1d5281c4f98",
+      "files_checked": 141,
+      "mismatches": [],
+      "held": true
+    },
+    {
+      "manifest": "results/general/rank_two_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+      "files_checked": 132,
+      "mismatches": [],
+      "held": true
+    },
+    {
+      "manifest": "results/general/symmetric_complement_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "be1bda886e58d497ac9e8b56c66a17f2d4d4a90bf5faf923c16d07c9b281d841",
+      "files_checked": 13,
+      "mismatches": [],
+      "held": true
+    },
+    {
+      "manifest": "results/general/finite_iterate_convergence_certificate/TERMINAL_ENTRY_LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c9901e6d3be7fdbafd4e775415dc01393e5f47b1865d91ec4b651f9df8dab09",
+      "files_checked": 153,
+      "mismatches": [],
+      "held": true
+    },
+    {
+      "manifest": "results/general/produced_posterior_kinetic_payment/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb",
+      "files_checked": 26,
+      "mismatches": [],
+      "held": true
+    }
+  ],
+  "README_held": true,
+  "whole_cold_build_status": "PENDING_SEPARATE_OWNED_RUN"
+}

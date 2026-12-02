@@ -1,0 +1,38 @@
+{
+  "recorded_utc": "2026-11-17T09:32:31.038697+00:00",
+  "status": "BYTE_IDENTICAL_PUBLIC_PREREQUISITES_ONLY",
+  "original_frozen_manifest": {
+    "path": "results/general/heterogeneous_delayed_storage_increase/ANALYTIC_SOURCE_MANIFEST.json",
+    "sha256": "203ca5bb008ff31596d492de673650db4edfe466751548cc1b4ae07d86a3d1b9",
+    "all_file_pins_preserved": 19
+  },
+  "copies": [
+    {
+      "original": ".work/agent2-heterogeneous-retention-trace-reduction.md",
+      "public": "proofs/general/heterogeneous_delayed_storage_increase/RETENTION_TRACE_REDUCTION.md",
+      "sha256": "a88482beadd79ad5532b8bacbd997e31fd6e9d19a4583dfb84ee388ada1a7712",
+      "byte_identical": true,
+      "lines": 163
+    },
+    {
+      "original": ".work/agent2-heterogeneous-produced-prior-domain.md",
+      "public": "proofs/general/heterogeneous_delayed_storage_increase/PRODUCED_PRIOR_DOMAIN.md",
+      "sha256": "66dee5b4b6370c3b83bf457b4f1a2ce058815784c22c9d569115cd473a91118b",
+      "byte_identical": true,
+      "lines": 116
+    },
+    {
+      "original": ".work/agent2-heterogeneous-independent-prior-guard.md",
+      "public": "proofs/general/heterogeneous_delayed_storage_increase/INDEPENDENT_PRIOR_RELAXATION_OBSTRUCTION.md",
+      "sha256": "2e8f8f64b0e0dfd1f245446779bbbc38431e317436090a3dd3edfba3767b84df",
+      "byte_identical": true,
+      "lines": 111
+    }
+  ],
+  "public_note": {
+    "path": "proofs/general/heterogeneous_delayed_storage_increase/PUBLIC_PREREQUISITES.md",
+    "sha256": "1da741b00c9ec503d6d9a11a5e83be121d90119b008e8ced8bcef4dff8a616e1"
+  },
+  "new_mathematics_or_execution": false,
+  "original_frozen_sources_modified": false
+}

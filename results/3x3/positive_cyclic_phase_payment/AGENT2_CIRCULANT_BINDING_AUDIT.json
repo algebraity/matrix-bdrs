@@ -1,0 +1,23 @@
+{
+  "recorded_utc": "2026-11-17T12:12:22.620064+00:00",
+  "reviewer": "Agent2",
+  "status": "PASS_FULL_THREE_SECTION_125_LINE_EXACT_ORIGINAL_CHIRAL_KERNEL_GAUGE_AND_FINITE_CORE_BINDING_ONLY",
+  "source": {
+    "path": ".work/agent4-circulant-path-core-coordinate-binding.md",
+    "sha256": "3d775ec71bd9f34d4220323461293d6023727b9b937f6dc99c2ed8151741c6ab",
+    "lines": 125
+  },
+  "full_checks": [
+    "Direct D K E multiplication gives exactly [[1,1,s/t^2],[st,1,1],[t^3,st,1]]. Delta=max(t^3,s/t^2) bounds all four positive missing PATH entries with B<=1 because t<=1.",
+    "For 0<s<t<1, the two original oriented cycle products t^3 and s^3 differ and share identical row/column gauge factors. The exact circulant determinant factor is strictly positive, so this is genuine positive full-rank data.",
+    "Actual uniform-target ordinary map row gauge cancellation and column E conjugacy are exact at every positive input, with identical r,c and original common total.",
+    "Both cumulative seeds, bare extrapolation and every update conjugate by E^-1. Raw velocities are literally unchanged. Canonical original Q1=ones becomes E^-1, never an invented new canonical seed.",
+    "Literal row and column factors transform by D^-1 and E^-1, and the original normalized matrix output is exactly equal at every corresponding step.",
+    "The already-reviewed finite core/interface theorem applies with bmax=1 and its explicit delta0, subject to its original reference and entry tolerance. Original weighted position coordinates are t Q1/Q0,t Q2/Q1,t^2 Q2/Q0.",
+    "No derived all-start entry, long-flight/switch/cyclic itinerary, large-amplitude coverage, periodic orbit, convergence failure or global positive family theorem is claimed."
+  ],
+  "execution_boundary": {
+    "Agent2_import_control_solver_CAS_compiler_or_numeric_runs": 0,
+    "frozen_bytes_changed": []
+  }
+}

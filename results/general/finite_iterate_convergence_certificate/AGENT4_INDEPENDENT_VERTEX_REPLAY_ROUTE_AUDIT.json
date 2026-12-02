@@ -1,0 +1,20 @@
+{
+  "status": "PASS_ANALYTIC_BEFORE_CODE",
+  "reviewer": "Agent4",
+  "reviewed_utc": "2026-11-17T02:44:17.337449+00:00",
+  "source": "proofs/general/finite_iterate_convergence_certificate/INDEPENDENT_VERTEX_REPLAY_ROUTE.md",
+  "sha256": "ab82e0b10d8734a53bea3380414d2e66a92b6a8753872cc4ab1c15015dd80c52",
+  "sections_read": 6,
+  "lines_read": 162,
+  "checked": [
+    "Literal independent d_i in[0,delta],delta=2^-k,k>=15, signed physical map, global two-update absorber and exact local basin retain arbitrary original common total.",
+    "Independent exact Fraction endpoint arithmetic is sound for signed sums/products and guarded positive reciprocals; no intermediate rounding or production evaluator is trusted.",
+    "Exact actual uncertain-parameter graph plus all16 exact reference vertices and kappa^2 allowance yields a valid whole-state enclosure; actual small-eta E and OLD lag are retained.",
+    "Each candidate link must include the independently computed full enclosure; rejection on failure is sound even if independent interval expression widths differ from production.",
+    "Strict JSON/recipe/index validation and exact reconstructed outward root/parameter intervals retain the entire seven-input source; replay evaluates the exact target parameter box, not arbitrary enlarged dyadic parameters.",
+    "All j links, old-lag equality and literal final x,s,y,t inward bounds are required; no PASS/hash/sample/partial prefix substitutes for them.",
+    "Induction preserves each fixed d across every state and discharges full entry byj+2; local attraction/original cumulative bridge yields SAME original K/v and both uniform original margins.",
+    "Before/after source/input authentication, failure controls, separate full replay and pending complete Lean arithmetic/physical binding are explicit."
+  ],
+  "scope": "Route gate only. No replay code was imported or executed and no supplied112-step trace was checked by Agent4."
+}

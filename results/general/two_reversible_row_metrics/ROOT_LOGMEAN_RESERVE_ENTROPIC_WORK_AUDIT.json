@@ -1,0 +1,18 @@
+{
+  "recorded_utc": "2026-11-17T06:04:35.658793+00:00",
+  "reviewer": "root",
+  "status": "PASS_FULL_MATHEMATICAL_AND_PHYSICAL_SEMANTIC_REVIEW",
+  "source": "proofs/general/two_reversible_row_metrics/LOGMEAN_RESERVE_IN_ENTROPIC_WORK.md",
+  "sha256": "d9ee3d6381cc9554fb6f485eb4390c546794089490854e29c6b72713ac0134a7",
+  "lines_fully_read": 189,
+  "checks": [
+    "Exact true firm deficit equals2 SymPsi on the SAME actual finite pair; raw h orientation and means are retained.",
+    "Reserve S simplifies to sum(sqrtw-sqrtp)^2 conditionalHellinger^2 and is already part of SymPsi.",
+    "Symmetric conditional kinetic changes old E only by a bounded actual compact-tail orientation endpoint; finite index prefix is retained.",
+    "Actual secant Hessian matrices yield exact negative increment-acceleration square plus remaining cross-time metric transport.",
+    "Reserve allocation splits the already present negative term; no double counting or new Loewner inequality in arbitrary directions is made.",
+    "BareLog=gradFstar is explicitly distinguished from ordinary output gradPsi; full-column-rank conditional posterior immersion and compact injectivity give the stated quartic coercivity only.",
+    "Remaining transport, summability and unrestricted convergence are not claimed paid."
+  ],
+  "no_specialized_execution_or_formal_claim": true
+}

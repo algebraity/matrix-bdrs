@@ -1,0 +1,9 @@
+{
+  "status": "PASS_EXACT_DECODER_ROOT_EQUALITY_AND_REJECTION_CONTROLS",
+  "recorded_utc": "2026-11-17T11:40:09.936648+00:00",
+  "source_pins": {
+    ".work/root-three-label-entropy-query.py": "daefaf8cf884667961e494ac80593552f525ba9c00eb4549a8ea3139229503a4",
+    ".work/root-three-label-entropy-replay.py": "0ea5d4a443be8a86f765d9d9de95a8ec6811dfd25c22f5beb8dc807a728c6567"
+  },
+  "scope": "Exact decoder/rejection controls only; no unknown criterion sign or query tested."
+}

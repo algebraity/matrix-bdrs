@@ -1,0 +1,16 @@
+{
+  "recorded_utc": "2026-11-17T02:47:03.223790+00:00",
+  "status": "UNEXECUTED; ASTPASS; all three full mathematical gates closed before code; full source gates required before control/replay",
+  "math_manifest_sha256": "24c1022d1b975057e0ef954988261f4c433072cac76001c4d21a347d786eb9a4",
+  "files": {
+    "code/general/finite_iterate_convergence_certificate/replay_vertex_trace.py": {
+      "sha256": "3b4141899237feabb98eb4938333c0c89b5bb482a29d17aef064d94733a3ea3c",
+      "lines": 276
+    },
+    "code/general/finite_iterate_convergence_certificate/check_replay_vertex_trace.py": {
+      "sha256": "24b95ebc60fd5363081a1a6141e596e6c3425cdba05dfc6584fc598284fff266",
+      "lines": 79
+    }
+  },
+  "production_evaluator_imports": 0
+}

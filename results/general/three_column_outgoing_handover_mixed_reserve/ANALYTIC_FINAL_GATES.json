@@ -1,0 +1,30 @@
+{
+  "recorded_utc": "2026-11-17T15:23:28.432762+00:00",
+  "status": "ALL_THREE_FULL_INDEPENDENT_FOUR_SECTION_168_LINE_ACTUAL_MIXED_HANDOVER_AND_PHASE_SCOPE_GATES_CLOSED",
+  "source": {
+    "private": ".work/agent4-outgoing-handover-mixed-reserve.md",
+    "canonical": "proofs/general/three_column_outgoing_handover_mixed_reserve/PROOF.md",
+    "sha256": "cfe19d081efafd3bab81738b1691a5b35c460cd5975eaa1050e17b26fba20f7f",
+    "lines": 168,
+    "sections": 4
+  },
+  "gates": [
+    {
+      "reviewer": "ROOT",
+      "path": "results/general/three_column_outgoing_handover_mixed_reserve/ROOT_ANALYTIC_AUDIT.json",
+      "sha256": "4dad46f84adf169182867c462ca90719910dae888e7686dc5b3e65359c6664b0"
+    },
+    {
+      "reviewer": "AGENT2",
+      "path": "results/general/three_column_outgoing_handover_mixed_reserve/AGENT2_ANALYTIC_AUDIT.json",
+      "sha256": "efd23cb4900fb7b1bd018f3df948a0ae6e8c5ef14876418adc6e6f923780a8fb"
+    },
+    {
+      "reviewer": "AGENT3",
+      "path": "results/general/three_column_outgoing_handover_mixed_reserve/AGENT3_ANALYTIC_AUDIT.json",
+      "sha256": "3f33a8a4422fa22808e3113fb3f8753d46b914d15a62ea12dbfa910b0b838b18"
+    }
+  ],
+  "specialized_Lean": "PENDING_NOT_CLAIMED",
+  "global_switch_budget": "OPEN_PHASE_ENTRY_AND_RAW_ORDER_CHANGE_COSTS_NOT_PAID"
+}

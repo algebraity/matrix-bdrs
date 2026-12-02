@@ -1,0 +1,29 @@
+{
+  "recorded_utc": "2026-11-17T05:48:12.958670+00:00",
+  "status": "CLOSED_COMPLETE_ANALYTIC_THREE_INDEPENDENT_FULL_MATHEMATICAL_REVIEWS",
+  "proof": "proofs/3x3/entropic_column_energy_increase/PROOF.md",
+  "proof_sha256": "62eb03cb5a57c19f0329f4d6a7e2fb4afc3ecdd00bad74afe19c9170129e4b10",
+  "proof_lines": 216,
+  "source_manifest_sha256": "1c7002d60b5c0216898e4d10d263842d631eb580b24465b38dd761af2473875e",
+  "audits": {
+    "AGENT2_ANALYTIC_AUDIT.json": {
+      "sha256": "0d1098894d3806da793a5b41f74123f76162cc06734e5abc3be253a009909a64",
+      "status": "PASS_FULL_ANALYTIC_SOURCE_REVIEW",
+      "original_receipt": "results/general/two_reversible_row_metrics/AGENT2_ENTROPIC_COLUMN_ENERGY_PHYSICAL_GUARD_AUDIT.json"
+    },
+    "AGENT3_ANALYTIC_AUDIT.json": {
+      "sha256": "5fcbd3104fef1a4abce73e89a2235cbde5617f161b8153e7a422138c14be0e69",
+      "status": "PASS_FULL_FIVE_SECTION_216_LINE_MATHEMATICAL_AND_SEMANTIC_GATE",
+      "original_receipt": "results/general/two_reversible_row_metrics/AGENT3_ENTROPIC_COLUMN_ENERGY_PHYSICAL_GUARD_AUDIT.json"
+    },
+    "AGENT4_ANALYTIC_AUDIT.json": {
+      "sha256": "1b8b7fe786727b5e0edd8af86e14563eb0e549a51945054c5e6b3269116fcb21",
+      "status": "PASS_FULL_FIVE_SECTION_MATHEMATICAL_AND_SEMANTIC_REVIEW",
+      "original_receipt": ".work/agent4-entropic-column-energy-physical-guard-audit.json"
+    }
+  },
+  "specialized_Lean_verification": "PENDING_NOT_CLAIMED",
+  "finite_parameter_evaluation_or_experiment": false,
+  "unrestricted_convergence_claimed": false,
+  "README_changed": false
+}

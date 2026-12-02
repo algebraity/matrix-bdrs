@@ -1,0 +1,284 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-17T03:54:31.120141+00:00",
+  "stopped_utc": "2026-11-17T03:55:53.388445+00:00",
+  "driver_process_exit_code": 0,
+  "manifest_sha256": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb",
+  "files_checked": 26,
+  "all_main_and_copied_hashes_match": true,
+  "fresh_project_cache": "/hdd/math/matrix-bdrs/.work/root-produced-payment-cold-20261117/.work/lean",
+  "external_mathlib_cache_reused": true,
+  "canonical_whole_driver_run": true,
+  "entrypoint": "code/general/produced_posterior_kinetic_payment/check_lean.sh",
+  "custom_import_closure_checked": 21,
+  "ordered_modules": [
+    "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean",
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorBasic.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorWindow.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedHarmonic.lean",
+    "lean/general/marginal_overlap_convergence/LogPath.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean",
+    "lean/general/no_period_two/NoPeriodTwo.lean",
+    "lean/general/no_period_three/NoPeriodThree.lean",
+    "lean/general/multiplicative_cycle_constraints/MultiplicativeCycle.lean",
+    "lean/general/output_log_convexity/OutputLogConvexity.lean",
+    "lean/general/transposition_four_cycle_exclusion/OutputLogEquality.lean",
+    "lean/general/auxiliary_log_drift/AuxiliaryLogGain.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedKineticEntropy.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedHistoryPayment.lean",
+    "lean/general/auxiliary_log_drift/OriginalAuxiliaryGain.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedOriginalPayment.lean",
+    "lean/general/marginal_overlap_convergence/Oscillation.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedKineticBounds.lean"
+  ],
+  "ordered_module_exit_codes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "module_objects": [
+    {
+      "source": "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-produced-payment-cold-20261117/.work/lean/OverlapPrimitives.olean",
+      "bytes": 398328
+    },
+    {
+      "source": "lean/general/dynamics/Cycle.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-produced-payment-cold-20261117/.work/lean/Cycle.olean",
+      "bytes": 257632
+    },
+    {
+      "source": "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-produced-payment-cold-20261117/.work/lean/PosteriorOverlap.olean",
+      "bytes": 272936
+    },
+    {
+      "source": "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorBasic.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-produced-payment-cold-20261117/.work/lean/ProducedPosteriorBasic.olean",
+      "bytes": 210432
+    },
+    {
+      "source": "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorWindow.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-produced-payment-cold-20261117/.work/lean/ProducedPosteriorWindow.olean",
+      "bytes": 401464
+    },
+    {
+      "source": "lean/general/produced_posterior_kinetic_payment/ProducedHarmonic.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-produced-payment-cold-20261117/.work/lean/ProducedHarmonic.olean",
+      "bytes": 296792
+    },
+    {
+      "source": "lean/general/marginal_overlap_convergence/LogPath.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-produced-payment-cold-20261117/.work/lean/LogPath.olean",
+      "bytes": 493176
+    },
+    {
+      "source": "lean/general/dynamics/Dynamics.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-produced-payment-cold-20261117/.work/lean/Dynamics.olean",
+      "bytes": 249920
+    },
+    {
+      "source": "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-produced-payment-cold-20261117/.work/lean/ProjectiveReduction.olean",
+      "bytes": 859224
+    },
+    {
+      "source": "lean/general/no_period_two/NoPeriodTwo.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-produced-payment-cold-20261117/.work/lean/NoPeriodTwo.olean",
+      "bytes": 559024
+    },
+    {
+      "source": "lean/general/no_period_three/NoPeriodThree.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-produced-payment-cold-20261117/.work/lean/NoPeriodThree.olean",
+      "bytes": 1080024
+    },
+    {
+      "source": "lean/general/multiplicative_cycle_constraints/MultiplicativeCycle.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-produced-payment-cold-20261117/.work/lean/MultiplicativeCycle.olean",
+      "bytes": 379200
+    },
+    {
+      "source": "lean/general/output_log_convexity/OutputLogConvexity.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-produced-payment-cold-20261117/.work/lean/OutputLogConvexity.olean",
+      "bytes": 572152
+    },
+    {
+      "source": "lean/general/transposition_four_cycle_exclusion/OutputLogEquality.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-produced-payment-cold-20261117/.work/lean/OutputLogEquality.olean",
+      "bytes": 401800
+    },
+    {
+      "source": "lean/general/auxiliary_log_drift/AuxiliaryLogGain.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-produced-payment-cold-20261117/.work/lean/AuxiliaryLogGain.olean",
+      "bytes": 287952
+    },
+    {
+      "source": "lean/general/produced_posterior_kinetic_payment/ProducedKineticEntropy.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-produced-payment-cold-20261117/.work/lean/ProducedKineticEntropy.olean",
+      "bytes": 462840
+    },
+    {
+      "source": "lean/general/produced_posterior_kinetic_payment/ProducedHistoryPayment.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-produced-payment-cold-20261117/.work/lean/ProducedHistoryPayment.olean",
+      "bytes": 43336
+    },
+    {
+      "source": "lean/general/auxiliary_log_drift/OriginalAuxiliaryGain.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-produced-payment-cold-20261117/.work/lean/OriginalAuxiliaryGain.olean",
+      "bytes": 60024
+    },
+    {
+      "source": "lean/general/produced_posterior_kinetic_payment/ProducedOriginalPayment.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-produced-payment-cold-20261117/.work/lean/ProducedOriginalPayment.olean",
+      "bytes": 301584
+    },
+    {
+      "source": "lean/general/marginal_overlap_convergence/Oscillation.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-produced-payment-cold-20261117/.work/lean/Oscillation.olean",
+      "bytes": 264680
+    },
+    {
+      "source": "lean/general/produced_posterior_kinetic_payment/ProducedKineticBounds.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-produced-payment-cold-20261117/.work/lean/ProducedKineticBounds.olean",
+      "bytes": 503040
+    }
+  ],
+  "top_axiom_lists": {
+    "BDRS.ProducedPosterior.actual_next_posterior": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.actual_output_mass_window": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.actual_output_mass_ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.actual_harmonic_velocity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.actual_produced_trace_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.kineticLog_eq_logJ0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.kineticLog_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.actual_product_KL_gain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.actual_produced_kinetic_payment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.actual_constructed_history_window": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.actual_constructed_history_payment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.original_mass_from_history": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.originalKL_from_history": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.actual_original_has_produced_history": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.actual_original_uniform_kinetic_payment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.actual_original_fast_loss": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.actual_original_KL_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.actual_output_mass_log_osc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.harmonic_velocity_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.actual_produced_force_payment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.actual_produced_rare_column_payment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ProducedPosterior.actual_original_finite_ledger": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "all_reported_axiom_lists_checked": 50,
+  "all_top_axiom_lists_exact_standard_three": true,
+  "errors": [],
+  "log": "/hdd/math/matrix-bdrs/.work/root-produced-payment-cold-20261117.log",
+  "scope": "For EVERY strictly positive 3x3 kernel, proves the literal ordinary-output raw row-projection column window [3/7,15/7], log oscillation <=log5, the actual harmonic next-velocity identity and both extremal comparisons, and produced-current trace growth <=7. The exact SAME kinetic J0 and actual product-KL gain yield KL_bare-log7 <= logJ0_current-logJ0_next. Actual positive cumulative histories are constructed from arbitrary positive starts. For EVERY common original total C>0 and arbitrary positive ORIGINAL auxiliary start, the SAME original matrix history is linked exactly: literal original column mass=(C/3)*nu_bare, normalized original entropy=KL_bare, and payment holds starting at original time1 (paper n>=2). Derives actual force-CHANGE and rare-bare-column payments and a finite original ledger retaining EVERY nonfast increase. No rank, near-diagonal, contrast, local stability, supplied cumulative history, asymptotic regularity, convergence, infinite work-budget or Python-checker hypothesis is used. Does NOT prove unrestricted convergence, incoming-speed payment, near-diagonal support bounds, or infinite summability."
+}

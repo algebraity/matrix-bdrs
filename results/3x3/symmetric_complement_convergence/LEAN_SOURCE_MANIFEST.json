@@ -1,0 +1,1161 @@
+{
+  "recorded_utc": "2026-11-17T06:54:51.879794+00:00",
+  "scope": "EVERY literal strictly positive symmetric complement kernel K=J-aI with0<=a<1, arbitrary positive original auxiliary and arbitrary positive common total C/uniformC/3targets. Derives ALL anchored-pair attraction and SAME original matrix convergence to C/[3(3-a)]*K, positive scaling factors and BOTH original margins. No supplied scalar, energy/work, rank, local stability/entry or future-tail premise. a=0 included; nonnegative a=1 remains separately analytic only. No unrestricted positive3x3/3xn/mx3 claim.",
+  "implementation_route": "Fully reviewed BEFORE-CODE analytic52b/formalafd0 route. Exact polynomial actual response/Phi sector/common real-sSup storage/five-label produced synchronization; derived literal Mobius ScalarBridge axis client; derived actual positive fixed-column local basin; compact-cluster finite-entry; SAME original recurrence/R1. No external code/solver/interval/Python PASS axiom.",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "new_sources": [
+    "lean/3x3/symmetric_complement_convergence/ComplementAllPairs.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementAxis.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementAxisScalar.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementClusterEntry.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementFiveLabels.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementLocalBasin.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementLogResponse.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementOriginalConvergence.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementPairPowers.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementPairStorage.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementParameters.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementProducedSynchronization.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementResponse.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementResponseAlgebra.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementResponseBounds.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementSector.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementSynchronization.lean"
+  ],
+  "new_source_line_count": 2007,
+  "dependency_order": [
+    "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean",
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean",
+    "lean/general/marginal_overlap_convergence/LogPath.lean",
+    "lean/general/marginal_overlap_convergence/Oscillation.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean",
+    "lean/general/marginal_overlap_convergence/GlobalConvergence.lean",
+    "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementParameters.lean",
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+    "lean/2x2/implicit_energy/ScalarBridge.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementAxisScalar.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementResponseAlgebra.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementResponse.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementResponseBounds.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementSector.lean",
+    "lean/general/rank_two_neighborhood_convergence/ModalEnergy.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementPairPowers.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementPairStorage.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementLogResponse.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementSynchronization.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementFiveLabels.lean",
+    "lean/general/rank_two_neighborhood_convergence/UniformAbsorber.lean",
+    "lean/general/rank_two_neighborhood_convergence/PhysicalSmoothFamily.lean",
+    "lean/general/rank_two_neighborhood_convergence/PhysicalPairSmooth.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementAxis.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementProducedSynchronization.lean",
+    "lean/general/rank_two_neighborhood_convergence/PhysicalLogDerivative.lean",
+    "lean/general/rank_two_neighborhood_convergence/BalancedDerivative.lean",
+    "lean/general/rank_two_neighborhood_convergence/BalancedSymmetric.lean",
+    "lean/general/rank_two_neighborhood_convergence/PositiveStochasticSpectrum.lean",
+    "lean/general/rank_two_neighborhood_convergence/BalancedMeanZero.lean",
+    "lean/general/rank_two_neighborhood_convergence/WeightedAnchorCoordinates.lean",
+    "lean/general/rank_two_neighborhood_convergence/AnchoredPairDerivative.lean",
+    "lean/general/rank_two_neighborhood_convergence/ModalCoordinates.lean",
+    "lean/general/rank_two_neighborhood_convergence/BalancedSpectralCoordinates.lean",
+    "lean/general/rank_two_neighborhood_convergence/WeightedDerivativeConjugacy.lean",
+    "lean/general/rank_two_arc_reflection/RankTwoFactorization.lean",
+    "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean",
+    "lean/2xn/conditional_kappa_sign/GramMoments.lean",
+    "lean/2xn/global_arc_reflection/ArcModel.lean",
+    "lean/2xn/global_arc_reflection/ArcCovarianceTools.lean",
+    "lean/2xn/conditional_kappa_sign/PowerMoments.lean",
+    "lean/2xn/global_arc_reflection/ArcDifferentiation.lean",
+    "lean/2xn/global_arc_reflection/ArcRealLine.lean",
+    "lean/2xn/global_arc_reflection/ArcHilbertArc.lean",
+    "lean/2xn/global_arc_reflection/ArcMeanInverse.lean",
+    "lean/2xn/global_arc_reflection/EndpointProbability.lean",
+    "lean/2xn/global_arc_reflection/CorrelationAlgebra.lean",
+    "lean/2xn/global_arc_reflection/CorrelationMoments.lean",
+    "lean/2xn/global_arc_reflection/ActualCorrelation.lean",
+    "lean/2xn/global_arc_reflection/EndpointCovarianceCalculus.lean",
+    "lean/2xn/global_arc_reflection/CorrelationMonotonicity.lean",
+    "lean/2xn/global_arc_reflection/ChordTP2Algebra.lean",
+    "lean/2xn/global_arc_reflection/ChordTP2Moments.lean",
+    "lean/2xn/global_arc_reflection/ArcMatch.lean",
+    "lean/2xn/global_arc_reflection/ArcEffectiveInput.lean",
+    "lean/2xn/global_arc_reflection/ArcCoordinates.lean",
+    "lean/2xn/global_arc_reflection/ArcSOSAlgebra.lean",
+    "lean/2xn/global_arc_reflection/ArcSOSGap.lean",
+    "lean/2xn/global_arc_reflection/ArcPhysicalCovariance.lean",
+    "lean/2xn/global_arc_reflection/ArcReflection.lean",
+    "lean/2xn/global_arc_reflection/CorrelationReflection.lean",
+    "lean/2xn/global_arc_reflection/ArcRowResponse.lean",
+    "lean/2x3/arc_minimum_convergence/HilbertDiagonal.lean",
+    "lean/2x3/arc_minimum_convergence/ThreeMasses.lean",
+    "lean/2x3/arc_minimum_convergence/ThreeSpeed.lean",
+    "lean/2xn/threshold_jump_energy/ForcedOutputEnergy.lean",
+    "lean/2xn/threshold_jump_energy/PullbackOutputPotential.lean",
+    "lean/2x3/arc_minimum_convergence/DampedPullback.lean",
+    "lean/2x3/arc_minimum_convergence/FactorizedConvergence.lean",
+    "lean/2x3/arc_minimum_convergence/ArcMinimumDiagonal.lean",
+    "lean/2xn/global_arc_reflection/CorrelationDiagonal.lean",
+    "lean/2xn/global_arc_reflection/ChordCurve.lean",
+    "lean/2xn/global_arc_reflection/ChordFiniteCalculus.lean",
+    "lean/2xn/global_arc_reflection/MonotoneRangeInverse.lean",
+    "lean/general/rank_two_arc_reflection/MixedArcResponse.lean",
+    "lean/general/rank_two_arc_reflection/MixedRows.lean",
+    "lean/general/rank_two_arc_reflection/MixedRowResponse.lean",
+    "lean/general/rank_two_arc_reflection/MixedProfile.lean",
+    "lean/2xn/global_arc_reflection/ChordKernelWork.lean",
+    "lean/2xn/global_arc_reflection/PhysicalImplicitGeometry.lean",
+    "lean/2xn/global_arc_reflection/ChordPotential.lean",
+    "lean/2xn/global_arc_reflection/ChordTurnPayments.lean",
+    "lean/2xn/global_arc_reflection/ImplicitSpeedWork.lean",
+    "lean/2xn/global_arc_reflection/ImplicitWorkOrder.lean",
+    "lean/2xn/global_arc_reflection/ChordSpeedDescent.lean",
+    "lean/2xn/row_ratio_reduction/RowRatio.lean",
+    "lean/2x3/arc_minimum_convergence/PhysicalScalarChart.lean",
+    "lean/2xn/global_arc_reflection/PhysicalCorrelationWork.lean",
+    "lean/2xn/global_arc_reflection/ChordGlobalDescent.lean",
+    "lean/2xn/balanced_logit_force_energy/CompactDescent.lean",
+    "lean/2xn/global_arc_reflection/ChordContinuity.lean",
+    "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean",
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+    "lean/2xn/no_period_four/TwoRowProperties.lean",
+    "lean/2xn/no_period_four/TwoRowDiagonal.lean",
+    "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean",
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean",
+    "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean",
+    "lean/2xn/scalar_convergence_transfer/TwoRowConvergenceTransfer.lean",
+    "lean/2xn/global_arc_reflection/OriginalCorrelationWork.lean",
+    "lean/2xn/global_arc_reflection/ChordPhysicalAbsorber.lean",
+    "lean/2xn/global_arc_reflection/GeneralCorrelationWork.lean",
+    "lean/2xn/bernoulli_momentum/BernoulliMoments.lean",
+    "lean/2xn/bernoulli_momentum/BernoulliDegenerate.lean",
+    "lean/2xn/global_arc_reflection/ChordScalarConvergence.lean",
+    "lean/general/rank_two_arc_reflection/MixedPhysicalMap.lean",
+    "lean/general/rank_two_arc_reflection/MixedChordKernelWork.lean",
+    "lean/general/rank_two_arc_reflection/MixedChordPotential.lean",
+    "lean/general/rank_two_arc_reflection/MixedChordTurnPayments.lean",
+    "lean/general/rank_two_arc_reflection/MixedArcSpeed.lean",
+    "lean/general/rank_two_arc_reflection/MixedChordSpeedDescent.lean",
+    "lean/general/rank_two_arc_reflection/MixedChordGlobalDescent.lean",
+    "lean/general/rank_two_arc_reflection/MixedChordCompact.lean",
+    "lean/general/rank_two_arc_reflection/MixedScalarConvergence.lean",
+    "lean/general/rank_two_arc_reflection/MixedOriginalConvergence.lean",
+    "lean/mx2/implicit_energy_extension/MatrixBridge.lean",
+    "lean/mxn/two_column_directions/RankOne.lean",
+    "lean/general/rank_two_arc_reflection/RankTwoConvergence.lean",
+    "lean/general/rank_two_neighborhood_convergence/RankTwoAllPairs.lean",
+    "lean/general/rank_two_neighborhood_convergence/PositiveFixedDirection.lean",
+    "lean/general/rank_two_neighborhood_convergence/RankTwoGlobalAttraction.lean",
+    "lean/general/rank_two_neighborhood_convergence/PhysicalLocalCoordinates.lean",
+    "lean/general/rank_two_neighborhood_convergence/CoordinateConjugacy.lean",
+    "lean/general/rank_two_neighborhood_convergence/ConjugatedPhysicalFamily.lean",
+    "lean/general/finite_iterate_convergence_certificate/FixedPowerConvergence.lean",
+    "lean/general/rank_two_neighborhood_convergence/FixedBallAttraction.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementLocalBasin.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementClusterEntry.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementAllPairs.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementOriginalConvergence.lean"
+  ],
+  "local_import_edges": [
+    [
+      "lean/3x3/symmetric_complement_convergence/ComplementAllPairs.lean",
+      "lean/3x3/symmetric_complement_convergence/ComplementAxis.lean"
+    ],
+    [
+      "lean/3x3/symmetric_complement_convergence/ComplementAxis.lean",
+      "lean/3x3/symmetric_complement_convergence/ComplementAxisScalar.lean"
+    ],
+    [
+      "lean/3x3/symmetric_complement_convergence/ComplementAxisScalar.lean",
+      "lean/3x3/symmetric_complement_convergence/ComplementParameters.lean"
+    ],
+    [
+      "lean/3x3/symmetric_complement_convergence/ComplementParameters.lean",
+      "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean"
+    ],
+    [
+      "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean",
+      "lean/general/marginal_overlap_convergence/GlobalConvergence.lean"
+    ],
+    [
+      "lean/general/marginal_overlap_convergence/GlobalConvergence.lean",
+      "lean/general/marginal_overlap_convergence/LogPath.lean"
+    ],
+    [
+      "lean/general/marginal_overlap_convergence/LogPath.lean",
+      "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean"
+    ],
+    [
+      "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean",
+      "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean"
+    ],
+    [
+      "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean",
+      "lean/general/dynamics/Cycle.lean"
+    ],
+    [
+      "lean/general/marginal_overlap_convergence/GlobalConvergence.lean",
+      "lean/general/marginal_overlap_convergence/Oscillation.lean"
+    ],
+    [
+      "lean/general/marginal_overlap_convergence/Oscillation.lean",
+      "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean"
+    ],
+    [
+      "lean/general/marginal_overlap_convergence/GlobalConvergence.lean",
+      "lean/general/projective_reduction/ProjectiveReduction.lean"
+    ],
+    [
+      "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "lean/general/dynamics/Dynamics.lean"
+    ],
+    [
+      "lean/general/dynamics/Dynamics.lean",
+      "lean/general/dynamics/Cycle.lean"
+    ],
+    [
+      "lean/3x3/symmetric_complement_convergence/ComplementAxisScalar.lean",
+      "lean/2x2/implicit_energy/ScalarBridge.lean"
+    ],
+    [
+      "lean/2x2/implicit_energy/ScalarBridge.lean",
+      "lean/2x2/implicit_energy/ImplicitEnergy.lean"
+    ],
+    [
+      "lean/3x3/symmetric_complement_convergence/ComplementAxis.lean",
+      "lean/3x3/symmetric_complement_convergence/ComplementSynchronization.lean"
+    ],
+    [
+      "lean/3x3/symmetric_complement_convergence/ComplementSynchronization.lean",
+      "lean/3x3/symmetric_complement_convergence/ComplementLogResponse.lean"
+    ],
+    [
+      "lean/3x3/symmetric_complement_convergence/ComplementLogResponse.lean",
+      "lean/3x3/symmetric_complement_convergence/ComplementSector.lean"
+    ],
+    [
+      "lean/3x3/symmetric_complement_convergence/ComplementSector.lean",
+      "lean/3x3/symmetric_complement_convergence/ComplementResponseBounds.lean"
+    ],
+    [
+      "lean/3x3/symmetric_complement_convergence/ComplementResponseBounds.lean",
+      "lean/3x3/symmetric_complement_convergence/ComplementResponse.lean"
+    ],
+    [
+      "lean/3x3/symmetric_complement_convergence/ComplementResponse.lean",
+      "lean/3x3/symmetric_complement_convergence/ComplementResponseAlgebra.lean"
+    ],
+    [
+      "lean/3x3/symmetric_complement_convergence/ComplementResponseAlgebra.lean",
+      "lean/3x3/symmetric_complement_convergence/ComplementParameters.lean"
+    ],
+    [
+      "lean/3x3/symmetric_complement_convergence/ComplementLogResponse.lean",
+      "lean/3x3/symmetric_complement_convergence/ComplementPairStorage.lean"
+    ],
+    [
+      "lean/3x3/symmetric_complement_convergence/ComplementPairStorage.lean",
+      "lean/3x3/symmetric_complement_convergence/ComplementPairPowers.lean"
+    ],
+    [
+      "lean/3x3/symmetric_complement_convergence/ComplementPairPowers.lean",
+      "lean/general/rank_two_neighborhood_convergence/ModalEnergy.lean"
+    ],
+    [
+      "lean/3x3/symmetric_complement_convergence/ComplementAxis.lean",
+      "lean/3x3/symmetric_complement_convergence/ComplementFiveLabels.lean"
+    ],
+    [
+      "lean/3x3/symmetric_complement_convergence/ComplementFiveLabels.lean",
+      "lean/3x3/symmetric_complement_convergence/ComplementParameters.lean"
+    ],
+    [
+      "lean/3x3/symmetric_complement_convergence/ComplementAxis.lean",
+      "lean/general/rank_two_neighborhood_convergence/UniformAbsorber.lean"
+    ],
+    [
+      "lean/general/rank_two_neighborhood_convergence/UniformAbsorber.lean",
+      "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean"
+    ],
+    [
+      "lean/3x3/symmetric_complement_convergence/ComplementAxis.lean",
+      "lean/general/rank_two_neighborhood_convergence/PhysicalPairSmooth.lean"
+    ],
+    [
+      "lean/general/rank_two_neighborhood_convergence/PhysicalPairSmooth.lean",
+      "lean/general/rank_two_neighborhood_convergence/PhysicalSmoothFamily.lean"
+    ],
+    [
+      "lean/general/rank_two_neighborhood_convergence/PhysicalSmoothFamily.lean",
+      "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean"
+    ],
+    [
+      "lean/3x3/symmetric_complement_convergence/ComplementAllPairs.lean",
+      "lean/3x3/symmetric_complement_convergence/ComplementProducedSynchronization.lean"
+    ],
+    [
+      "lean/3x3/symmetric_complement_convergence/ComplementProducedSynchronization.lean",
+      "lean/3x3/symmetric_complement_convergence/ComplementSynchronization.lean"
+    ],
+    [
+      "lean/3x3/symmetric_complement_convergence/ComplementProducedSynchronization.lean",
+      "lean/3x3/symmetric_complement_convergence/ComplementFiveLabels.lean"
+    ],
+    [
+      "lean/3x3/symmetric_complement_convergence/ComplementAllPairs.lean",
+      "lean/3x3/symmetric_complement_convergence/ComplementLocalBasin.lean"
+    ],
+    [
+      "lean/3x3/symmetric_complement_convergence/ComplementLocalBasin.lean",
+      "lean/3x3/symmetric_complement_convergence/ComplementParameters.lean"
+    ],
+    [
+      "lean/3x3/symmetric_complement_convergence/ComplementLocalBasin.lean",
+      "lean/general/rank_two_neighborhood_convergence/PhysicalLocalCoordinates.lean"
+    ],
+    [
+      "lean/general/rank_two_neighborhood_convergence/PhysicalLocalCoordinates.lean",
+      "lean/general/rank_two_neighborhood_convergence/WeightedDerivativeConjugacy.lean"
+    ],
+    [
+      "lean/general/rank_two_neighborhood_convergence/WeightedDerivativeConjugacy.lean",
+      "lean/general/rank_two_neighborhood_convergence/WeightedAnchorCoordinates.lean"
+    ],
+    [
+      "lean/general/rank_two_neighborhood_convergence/WeightedAnchorCoordinates.lean",
+      "lean/general/rank_two_neighborhood_convergence/BalancedMeanZero.lean"
+    ],
+    [
+      "lean/general/rank_two_neighborhood_convergence/BalancedMeanZero.lean",
+      "lean/general/rank_two_neighborhood_convergence/BalancedSymmetric.lean"
+    ],
+    [
+      "lean/general/rank_two_neighborhood_convergence/BalancedSymmetric.lean",
+      "lean/general/rank_two_neighborhood_convergence/BalancedDerivative.lean"
+    ],
+    [
+      "lean/general/rank_two_neighborhood_convergence/BalancedDerivative.lean",
+      "lean/general/rank_two_neighborhood_convergence/PhysicalLogDerivative.lean"
+    ],
+    [
+      "lean/general/rank_two_neighborhood_convergence/PhysicalLogDerivative.lean",
+      "lean/general/rank_two_neighborhood_convergence/PhysicalSmoothFamily.lean"
+    ],
+    [
+      "lean/general/rank_two_neighborhood_convergence/BalancedMeanZero.lean",
+      "lean/general/rank_two_neighborhood_convergence/PositiveStochasticSpectrum.lean"
+    ],
+    [
+      "lean/general/rank_two_neighborhood_convergence/WeightedAnchorCoordinates.lean",
+      "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean"
+    ],
+    [
+      "lean/general/rank_two_neighborhood_convergence/WeightedDerivativeConjugacy.lean",
+      "lean/general/rank_two_neighborhood_convergence/AnchoredPairDerivative.lean"
+    ],
+    [
+      "lean/general/rank_two_neighborhood_convergence/AnchoredPairDerivative.lean",
+      "lean/general/rank_two_neighborhood_convergence/PhysicalLogDerivative.lean"
+    ],
+    [
+      "lean/general/rank_two_neighborhood_convergence/AnchoredPairDerivative.lean",
+      "lean/general/rank_two_neighborhood_convergence/PhysicalPairSmooth.lean"
+    ],
+    [
+      "lean/general/rank_two_neighborhood_convergence/AnchoredPairDerivative.lean",
+      "lean/general/rank_two_neighborhood_convergence/BalancedDerivative.lean"
+    ],
+    [
+      "lean/general/rank_two_neighborhood_convergence/WeightedDerivativeConjugacy.lean",
+      "lean/general/rank_two_neighborhood_convergence/BalancedSpectralCoordinates.lean"
+    ],
+    [
+      "lean/general/rank_two_neighborhood_convergence/BalancedSpectralCoordinates.lean",
+      "lean/general/rank_two_neighborhood_convergence/BalancedMeanZero.lean"
+    ],
+    [
+      "lean/general/rank_two_neighborhood_convergence/BalancedSpectralCoordinates.lean",
+      "lean/general/rank_two_neighborhood_convergence/ModalCoordinates.lean"
+    ],
+    [
+      "lean/general/rank_two_neighborhood_convergence/ModalCoordinates.lean",
+      "lean/general/rank_two_neighborhood_convergence/ModalEnergy.lean"
+    ],
+    [
+      "lean/general/rank_two_neighborhood_convergence/PhysicalLocalCoordinates.lean",
+      "lean/general/rank_two_neighborhood_convergence/RankTwoGlobalAttraction.lean"
+    ],
+    [
+      "lean/general/rank_two_neighborhood_convergence/RankTwoGlobalAttraction.lean",
+      "lean/general/rank_two_neighborhood_convergence/RankTwoAllPairs.lean"
+    ],
+    [
+      "lean/general/rank_two_neighborhood_convergence/RankTwoAllPairs.lean",
+      "lean/general/rank_two_arc_reflection/RankTwoConvergence.lean"
+    ],
+    [
+      "lean/general/rank_two_arc_reflection/RankTwoConvergence.lean",
+      "lean/general/rank_two_arc_reflection/MixedOriginalConvergence.lean"
+    ],
+    [
+      "lean/general/rank_two_arc_reflection/MixedOriginalConvergence.lean",
+      "lean/general/rank_two_arc_reflection/MixedScalarConvergence.lean"
+    ],
+    [
+      "lean/general/rank_two_arc_reflection/MixedScalarConvergence.lean",
+      "lean/general/rank_two_arc_reflection/MixedPhysicalMap.lean"
+    ],
+    [
+      "lean/general/rank_two_arc_reflection/MixedPhysicalMap.lean",
+      "lean/general/rank_two_arc_reflection/MixedRowResponse.lean"
+    ],
+    [
+      "lean/general/rank_two_arc_reflection/MixedRowResponse.lean",
+      "lean/general/rank_two_arc_reflection/MixedRows.lean"
+    ],
+    [
+      "lean/general/rank_two_arc_reflection/MixedRows.lean",
+      "lean/general/rank_two_arc_reflection/RankTwoFactorization.lean"
+    ],
+    [
+      "lean/general/rank_two_arc_reflection/MixedRows.lean",
+      "lean/2xn/conditional_kappa_sign/GramMoments.lean"
+    ],
+    [
+      "lean/2xn/conditional_kappa_sign/GramMoments.lean",
+      "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean"
+    ],
+    [
+      "lean/general/rank_two_arc_reflection/MixedRows.lean",
+      "lean/2xn/global_arc_reflection/ArcCovarianceTools.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcCovarianceTools.lean",
+      "lean/2xn/global_arc_reflection/ArcModel.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcModel.lean",
+      "lean/2xn/conditional_kappa_sign/GramMoments.lean"
+    ],
+    [
+      "lean/general/rank_two_arc_reflection/MixedRows.lean",
+      "lean/general/rank_two_arc_reflection/MixedArcResponse.lean"
+    ],
+    [
+      "lean/general/rank_two_arc_reflection/MixedArcResponse.lean",
+      "lean/2xn/global_arc_reflection/ChordFiniteCalculus.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ChordFiniteCalculus.lean",
+      "lean/2xn/global_arc_reflection/ChordCurve.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ChordCurve.lean",
+      "lean/2xn/global_arc_reflection/ChordTP2Moments.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ChordTP2Moments.lean",
+      "lean/2xn/global_arc_reflection/ChordTP2Algebra.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ChordTP2Algebra.lean",
+      "lean/2xn/global_arc_reflection/CorrelationMonotonicity.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/CorrelationMonotonicity.lean",
+      "lean/2xn/global_arc_reflection/EndpointCovarianceCalculus.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/EndpointCovarianceCalculus.lean",
+      "lean/2xn/global_arc_reflection/ActualCorrelation.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ActualCorrelation.lean",
+      "lean/2xn/global_arc_reflection/EndpointProbability.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/EndpointProbability.lean",
+      "lean/2xn/global_arc_reflection/ArcHilbertArc.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcHilbertArc.lean",
+      "lean/2xn/global_arc_reflection/ArcDifferentiation.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcDifferentiation.lean",
+      "lean/2xn/global_arc_reflection/ArcModel.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcDifferentiation.lean",
+      "lean/2xn/conditional_kappa_sign/PowerMoments.lean"
+    ],
+    [
+      "lean/2xn/conditional_kappa_sign/PowerMoments.lean",
+      "lean/2xn/conditional_kappa_sign/GramMoments.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcHilbertArc.lean",
+      "lean/2xn/global_arc_reflection/ArcRealLine.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/EndpointProbability.lean",
+      "lean/2xn/global_arc_reflection/ArcMeanInverse.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcMeanInverse.lean",
+      "lean/2xn/global_arc_reflection/ArcDifferentiation.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcMeanInverse.lean",
+      "lean/2xn/global_arc_reflection/ArcRealLine.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/EndpointProbability.lean",
+      "lean/2xn/global_arc_reflection/ArcCovarianceTools.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ActualCorrelation.lean",
+      "lean/2xn/global_arc_reflection/CorrelationMoments.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/CorrelationMoments.lean",
+      "lean/2xn/global_arc_reflection/CorrelationAlgebra.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/CorrelationAlgebra.lean",
+      "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/CorrelationMoments.lean",
+      "lean/2xn/conditional_kappa_sign/GramMoments.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/CorrelationMoments.lean",
+      "lean/2xn/global_arc_reflection/ArcCovarianceTools.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ChordCurve.lean",
+      "lean/2xn/global_arc_reflection/CorrelationDiagonal.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/CorrelationDiagonal.lean",
+      "lean/2xn/global_arc_reflection/CorrelationReflection.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/CorrelationReflection.lean",
+      "lean/2xn/global_arc_reflection/CorrelationMonotonicity.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/CorrelationReflection.lean",
+      "lean/2xn/global_arc_reflection/ArcReflection.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcReflection.lean",
+      "lean/2xn/global_arc_reflection/ArcCoordinates.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcCoordinates.lean",
+      "lean/2xn/global_arc_reflection/ArcEffectiveInput.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcEffectiveInput.lean",
+      "lean/2xn/global_arc_reflection/ArcMeanInverse.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcEffectiveInput.lean",
+      "lean/2xn/global_arc_reflection/ArcMatch.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcMatch.lean",
+      "lean/2xn/global_arc_reflection/ArcDifferentiation.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcCoordinates.lean",
+      "lean/2xn/global_arc_reflection/ArcHilbertArc.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcReflection.lean",
+      "lean/2xn/global_arc_reflection/ArcPhysicalCovariance.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcPhysicalCovariance.lean",
+      "lean/2xn/global_arc_reflection/ArcSOSGap.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcSOSGap.lean",
+      "lean/2xn/global_arc_reflection/ArcSOSAlgebra.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcSOSGap.lean",
+      "lean/2xn/global_arc_reflection/ArcCovarianceTools.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcPhysicalCovariance.lean",
+      "lean/2xn/global_arc_reflection/ArcEffectiveInput.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/CorrelationDiagonal.lean",
+      "lean/2x3/arc_minimum_convergence/ArcMinimumDiagonal.lean"
+    ],
+    [
+      "lean/2x3/arc_minimum_convergence/ArcMinimumDiagonal.lean",
+      "lean/2x3/arc_minimum_convergence/HilbertDiagonal.lean"
+    ],
+    [
+      "lean/2x3/arc_minimum_convergence/HilbertDiagonal.lean",
+      "lean/2xn/global_arc_reflection/ArcRowResponse.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ArcRowResponse.lean",
+      "lean/2xn/global_arc_reflection/ArcDifferentiation.lean"
+    ],
+    [
+      "lean/2x3/arc_minimum_convergence/ArcMinimumDiagonal.lean",
+      "lean/2x3/arc_minimum_convergence/ThreeSpeed.lean"
+    ],
+    [
+      "lean/2x3/arc_minimum_convergence/ThreeSpeed.lean",
+      "lean/2x3/arc_minimum_convergence/ThreeMasses.lean"
+    ],
+    [
+      "lean/2x3/arc_minimum_convergence/ThreeMasses.lean",
+      "lean/2xn/global_arc_reflection/ArcHilbertArc.lean"
+    ],
+    [
+      "lean/2x3/arc_minimum_convergence/ArcMinimumDiagonal.lean",
+      "lean/2xn/global_arc_reflection/ArcReflection.lean"
+    ],
+    [
+      "lean/2x3/arc_minimum_convergence/ArcMinimumDiagonal.lean",
+      "lean/2x3/arc_minimum_convergence/FactorizedConvergence.lean"
+    ],
+    [
+      "lean/2x3/arc_minimum_convergence/FactorizedConvergence.lean",
+      "lean/2x3/arc_minimum_convergence/DampedPullback.lean"
+    ],
+    [
+      "lean/2x3/arc_minimum_convergence/DampedPullback.lean",
+      "lean/2xn/threshold_jump_energy/PullbackOutputPotential.lean"
+    ],
+    [
+      "lean/2xn/threshold_jump_energy/PullbackOutputPotential.lean",
+      "lean/2xn/threshold_jump_energy/ForcedOutputEnergy.lean"
+    ],
+    [
+      "lean/2xn/threshold_jump_energy/ForcedOutputEnergy.lean",
+      "lean/2x2/implicit_energy/ImplicitEnergy.lean"
+    ],
+    [
+      "lean/2xn/threshold_jump_energy/ForcedOutputEnergy.lean",
+      "lean/general/dynamics/Cycle.lean"
+    ],
+    [
+      "lean/general/rank_two_arc_reflection/MixedArcResponse.lean",
+      "lean/2xn/global_arc_reflection/MonotoneRangeInverse.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/MonotoneRangeInverse.lean",
+      "lean/2xn/global_arc_reflection/ArcRealLine.lean"
+    ],
+    [
+      "lean/general/rank_two_arc_reflection/MixedRowResponse.lean",
+      "lean/general/rank_two_arc_reflection/MixedArcResponse.lean"
+    ],
+    [
+      "lean/general/rank_two_arc_reflection/MixedPhysicalMap.lean",
+      "lean/general/rank_two_arc_reflection/MixedProfile.lean"
+    ],
+    [
+      "lean/general/rank_two_arc_reflection/MixedProfile.lean",
+      "lean/general/rank_two_arc_reflection/MixedRows.lean"
+    ],
+    [
+      "lean/general/rank_two_arc_reflection/MixedProfile.lean",
+      "lean/general/projective_reduction/ProjectiveReduction.lean"
+    ],
+    [
+      "lean/general/rank_two_arc_reflection/MixedPhysicalMap.lean",
+      "lean/2xn/global_arc_reflection/ChordScalarConvergence.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ChordScalarConvergence.lean",
+      "lean/2xn/global_arc_reflection/ChordPhysicalAbsorber.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ChordPhysicalAbsorber.lean",
+      "lean/2xn/global_arc_reflection/ChordContinuity.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ChordContinuity.lean",
+      "lean/2xn/global_arc_reflection/ChordGlobalDescent.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ChordGlobalDescent.lean",
+      "lean/2xn/global_arc_reflection/ChordSpeedDescent.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ChordSpeedDescent.lean",
+      "lean/2xn/global_arc_reflection/ChordTurnPayments.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ChordTurnPayments.lean",
+      "lean/2xn/global_arc_reflection/ChordPotential.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ChordPotential.lean",
+      "lean/2xn/global_arc_reflection/ChordKernelWork.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ChordKernelWork.lean",
+      "lean/2xn/global_arc_reflection/ChordFiniteCalculus.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ChordPotential.lean",
+      "lean/2xn/global_arc_reflection/PhysicalImplicitGeometry.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/PhysicalImplicitGeometry.lean",
+      "lean/2xn/global_arc_reflection/CorrelationDiagonal.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/PhysicalImplicitGeometry.lean",
+      "lean/2xn/global_arc_reflection/MonotoneRangeInverse.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ChordSpeedDescent.lean",
+      "lean/2xn/global_arc_reflection/ImplicitWorkOrder.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ImplicitWorkOrder.lean",
+      "lean/2xn/global_arc_reflection/ImplicitSpeedWork.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ImplicitSpeedWork.lean",
+      "lean/2xn/global_arc_reflection/PhysicalImplicitGeometry.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ChordGlobalDescent.lean",
+      "lean/2xn/global_arc_reflection/PhysicalCorrelationWork.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/PhysicalCorrelationWork.lean",
+      "lean/2xn/global_arc_reflection/ImplicitWorkOrder.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/PhysicalCorrelationWork.lean",
+      "lean/2x3/arc_minimum_convergence/PhysicalScalarChart.lean"
+    ],
+    [
+      "lean/2x3/arc_minimum_convergence/PhysicalScalarChart.lean",
+      "lean/2xn/global_arc_reflection/ArcRowResponse.lean"
+    ],
+    [
+      "lean/2x3/arc_minimum_convergence/PhysicalScalarChart.lean",
+      "lean/2xn/global_arc_reflection/ArcMatch.lean"
+    ],
+    [
+      "lean/2x3/arc_minimum_convergence/PhysicalScalarChart.lean",
+      "lean/2xn/row_ratio_reduction/RowRatio.lean"
+    ],
+    [
+      "lean/2xn/row_ratio_reduction/RowRatio.lean",
+      "lean/general/projective_reduction/ProjectiveReduction.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ChordContinuity.lean",
+      "lean/2xn/balanced_logit_force_energy/CompactDescent.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ChordPhysicalAbsorber.lean",
+      "lean/2xn/global_arc_reflection/OriginalCorrelationWork.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/OriginalCorrelationWork.lean",
+      "lean/2xn/global_arc_reflection/PhysicalCorrelationWork.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/OriginalCorrelationWork.lean",
+      "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean"
+    ],
+    [
+      "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean",
+      "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean"
+    ],
+    [
+      "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean",
+      "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean"
+    ],
+    [
+      "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean",
+      "lean/general/dynamics/Cycle.lean"
+    ],
+    [
+      "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean",
+      "lean/2xn/no_period_four/TwoRowDiagonal.lean"
+    ],
+    [
+      "lean/2xn/no_period_four/TwoRowDiagonal.lean",
+      "lean/2xn/no_period_four/TwoRowProperties.lean"
+    ],
+    [
+      "lean/2xn/no_period_four/TwoRowProperties.lean",
+      "lean/2xn/row_ratio_reduction/ColumnEquations.lean"
+    ],
+    [
+      "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+      "lean/2xn/row_ratio_reduction/RowRatio.lean"
+    ],
+    [
+      "lean/2xn/no_period_four/TwoRowProperties.lean",
+      "lean/mx2/implicit_energy_extension/TwoColumn.lean"
+    ],
+    [
+      "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+      "lean/2x2/implicit_energy/ScalarBridge.lean"
+    ],
+    [
+      "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean",
+      "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean"
+    ],
+    [
+      "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean",
+      "lean/2xn/row_ratio_reduction/RowRatio.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/OriginalCorrelationWork.lean",
+      "lean/2xn/scalar_convergence_transfer/TwoRowConvergenceTransfer.lean"
+    ],
+    [
+      "lean/2xn/scalar_convergence_transfer/TwoRowConvergenceTransfer.lean",
+      "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ChordScalarConvergence.lean",
+      "lean/2xn/global_arc_reflection/GeneralCorrelationWork.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/GeneralCorrelationWork.lean",
+      "lean/2xn/global_arc_reflection/OriginalCorrelationWork.lean"
+    ],
+    [
+      "lean/2xn/global_arc_reflection/ChordScalarConvergence.lean",
+      "lean/2xn/bernoulli_momentum/BernoulliDegenerate.lean"
+    ],
+    [
+      "lean/2xn/bernoulli_momentum/BernoulliDegenerate.lean",
+      "lean/2xn/bernoulli_momentum/BernoulliMoments.lean"
+    ],
+    [
+      "lean/2xn/bernoulli_momentum/BernoulliMoments.lean",
+      "lean/2xn/no_period_four/TwoRowProperties.lean"
+    ],
+    [
+      "lean/general/rank_two_arc_reflection/MixedScalarConvergence.lean",
+      "lean/general/rank_two_arc_reflection/MixedChordCompact.lean"
+    ],
+    [
+      "lean/general/rank_two_arc_reflection/MixedChordCompact.lean",
+      "lean/general/rank_two_arc_reflection/MixedChordGlobalDescent.lean"
+    ],
+    [
+      "lean/general/rank_two_arc_reflection/MixedChordGlobalDescent.lean",
+      "lean/general/rank_two_arc_reflection/MixedChordSpeedDescent.lean"
+    ],
+    [
+      "lean/general/rank_two_arc_reflection/MixedChordSpeedDescent.lean",
+      "lean/general/rank_two_arc_reflection/MixedChordTurnPayments.lean"
+    ],
+    [
+      "lean/general/rank_two_arc_reflection/MixedChordTurnPayments.lean",
+      "lean/general/rank_two_arc_reflection/MixedChordPotential.lean"
+    ],
+    [
+      "lean/general/rank_two_arc_reflection/MixedChordPotential.lean",
+      "lean/general/rank_two_arc_reflection/MixedChordKernelWork.lean"
+    ],
+    [
+      "lean/general/rank_two_arc_reflection/MixedChordKernelWork.lean",
+      "lean/general/rank_two_arc_reflection/MixedArcResponse.lean"
+    ],
+    [
+      "lean/general/rank_two_arc_reflection/MixedChordKernelWork.lean",
+      "lean/2xn/global_arc_reflection/ChordKernelWork.lean"
+    ],
+    [
+      "lean/general/rank_two_arc_reflection/MixedChordSpeedDescent.lean",
+      "lean/general/rank_two_arc_reflection/MixedArcSpeed.lean"
+    ],
+    [
+      "lean/general/rank_two_arc_reflection/MixedArcSpeed.lean",
+      "lean/general/rank_two_arc_reflection/MixedArcResponse.lean"
+    ],
+    [
+      "lean/general/rank_two_arc_reflection/MixedArcSpeed.lean",
+      "lean/2xn/global_arc_reflection/PhysicalCorrelationWork.lean"
+    ],
+    [
+      "lean/general/rank_two_arc_reflection/MixedChordCompact.lean",
+      "lean/2xn/global_arc_reflection/ChordContinuity.lean"
+    ],
+    [
+      "lean/general/rank_two_arc_reflection/RankTwoConvergence.lean",
+      "lean/mxn/two_column_directions/RankOne.lean"
+    ],
+    [
+      "lean/mxn/two_column_directions/RankOne.lean",
+      "lean/mx2/implicit_energy_extension/MatrixBridge.lean"
+    ],
+    [
+      "lean/mx2/implicit_energy_extension/MatrixBridge.lean",
+      "lean/mx2/implicit_energy_extension/TwoColumn.lean"
+    ],
+    [
+      "lean/mx2/implicit_energy_extension/MatrixBridge.lean",
+      "lean/general/projective_reduction/ProjectiveReduction.lean"
+    ],
+    [
+      "lean/general/rank_two_neighborhood_convergence/RankTwoAllPairs.lean",
+      "lean/general/marginal_overlap_convergence/GlobalConvergence.lean"
+    ],
+    [
+      "lean/general/rank_two_neighborhood_convergence/RankTwoGlobalAttraction.lean",
+      "lean/general/rank_two_neighborhood_convergence/PositiveFixedDirection.lean"
+    ],
+    [
+      "lean/general/rank_two_neighborhood_convergence/PositiveFixedDirection.lean",
+      "lean/general/projective_reduction/ProjectiveReduction.lean"
+    ],
+    [
+      "lean/general/rank_two_neighborhood_convergence/RankTwoGlobalAttraction.lean",
+      "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean"
+    ],
+    [
+      "lean/3x3/symmetric_complement_convergence/ComplementLocalBasin.lean",
+      "lean/general/rank_two_neighborhood_convergence/ConjugatedPhysicalFamily.lean"
+    ],
+    [
+      "lean/general/rank_two_neighborhood_convergence/ConjugatedPhysicalFamily.lean",
+      "lean/general/rank_two_neighborhood_convergence/PhysicalPairSmooth.lean"
+    ],
+    [
+      "lean/general/rank_two_neighborhood_convergence/ConjugatedPhysicalFamily.lean",
+      "lean/general/rank_two_neighborhood_convergence/CoordinateConjugacy.lean"
+    ],
+    [
+      "lean/3x3/symmetric_complement_convergence/ComplementLocalBasin.lean",
+      "lean/general/rank_two_neighborhood_convergence/FixedBallAttraction.lean"
+    ],
+    [
+      "lean/general/rank_two_neighborhood_convergence/FixedBallAttraction.lean",
+      "lean/general/finite_iterate_convergence_certificate/FixedPowerConvergence.lean"
+    ],
+    [
+      "lean/3x3/symmetric_complement_convergence/ComplementAllPairs.lean",
+      "lean/3x3/symmetric_complement_convergence/ComplementClusterEntry.lean"
+    ],
+    [
+      "lean/3x3/symmetric_complement_convergence/ComplementOriginalConvergence.lean",
+      "lean/3x3/symmetric_complement_convergence/ComplementAllPairs.lean"
+    ]
+  ],
+  "top_theorems": [
+    "BDRS.SymmetricComplement.ordinary_ratio_envelope",
+    "BDRS.SymmetricComplement.produced_low_gap",
+    "BDRS.SymmetricComplement.phi_sector",
+    "BDRS.SymmetricComplement.bootstrap_log_margin",
+    "BDRS.SymmetricComplement.pairTerm_bdd",
+    "BDRS.SymmetricComplement.pairTerm_zero_gain_bound",
+    "BDRS.SymmetricComplement.pairTerm_box_bound",
+    "BDRS.SymmetricComplement.pairStorage_gain_contract",
+    "BDRS.SymmetricComplement.actual_pair_gain",
+    "BDRS.SymmetricComplement.real_tube_converges",
+    "BDRS.SymmetricComplement.actual_history_gap_converges_of_tail",
+    "BDRS.SymmetricComplement.five_labels_small_pair",
+    "BDRS.SymmetricComplement.actual_history_some_pair_synchronizes",
+    "BDRS.SymmetricComplement.axis_scalar_orbit_converges",
+    "BDRS.SymmetricComplement.ordinary_axis_logGap",
+    "BDRS.SymmetricComplement.exact_axis_attracted",
+    "BDRS.SymmetricComplement.actual_open_local_basin",
+    "BDRS.SymmetricComplement.attracted_cluster_implies_attraction",
+    "BDRS.SymmetricComplement.complement_all_pairs_attracted",
+    "BDRS.SymmetricComplement.actual_symmetric_complement_original_converges",
+    "BDRS.SymmetricComplement.actual_symmetric_complement_positive_scaling_limit"
+  ],
+  "driver": "code/3x3/symmetric_complement_convergence/check_lean.sh",
+  "inherited_frozen_packages": [
+    {
+      "manifest": "results/general/rank_two_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+      "files_checked": 132,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/3x3/diagonal_trace_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "ac1b6a6f1a72969eee0f8d792f35098dbd3759ed09bab4c9ad1ab83d992bb4c5",
+      "files_checked": 68,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/finite_iterate_convergence_certificate/TERMINAL_ENTRY_LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c9901e6d3be7fdbafd4e775415dc01393e5f47b1865d91ec4b651f9df8dab09",
+      "files_checked": 153,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/produced_posterior_kinetic_payment/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb",
+      "files_checked": 26,
+      "mismatches": []
+    }
+  ],
+  "files": {
+    "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean": "09c9634b80c26624e773315fba1256b6feda376ecbcc98d27ab31b225f9d2170",
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean": "913897ef7c56dd16d8aac7d5d42b2bb465871443eb6fc7d5232f57fadd3f7164",
+    "lean/general/marginal_overlap_convergence/LogPath.lean": "213f53aa23d957572f3f86e0563bc1b67058a38c33d824284e0d903436cafb3f",
+    "lean/general/marginal_overlap_convergence/Oscillation.lean": "45be416513c57ef00931e0c0bd24d453775fd1b5b66f95fa9276f11506d70a93",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+    "lean/general/marginal_overlap_convergence/GlobalConvergence.lean": "fe116c45777b1d31f60932b340d7b57916fdaa5d7825bff72294cb873e1bbd76",
+    "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean": "994f1e0ecb38e8c5f63aee4a9444b01bdf2d74abfeeb1ec5e1cfcb5c1bbfecdf",
+    "lean/3x3/symmetric_complement_convergence/ComplementParameters.lean": "0000776adc225f36bb1b7b65347de6a53d176cd42792d9c5e9735fa7233c610e",
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean": "955493351a6f89eb2a462336a6e566fb86e0416a164a3117021b84a0c3e2d3df",
+    "lean/2x2/implicit_energy/ScalarBridge.lean": "df3c13c90e41e7b8ea1ac691a5fe4e6df20b8719cd31ae93518ff090d0ab410b",
+    "lean/3x3/symmetric_complement_convergence/ComplementAxisScalar.lean": "d2420f6276c5ea8defe1e6dba185c54029fa61bd11250d8dda00279ff74ce0e8",
+    "lean/3x3/symmetric_complement_convergence/ComplementResponseAlgebra.lean": "bd4db216328d69c173b4226394c412a32eef4e264fa13ddcbc00785a99df3c99",
+    "lean/3x3/symmetric_complement_convergence/ComplementResponse.lean": "66dea886674eb98ecf82d9b7a659c7ac660cd581e740a4267280545a02d3bd66",
+    "lean/3x3/symmetric_complement_convergence/ComplementResponseBounds.lean": "f6ad3a2615ad218299b6325b9f48e5ca3796f28d13b51dd4a66b88ee0f41b891",
+    "lean/3x3/symmetric_complement_convergence/ComplementSector.lean": "2499cbb17304853c3104201d86f86f7b2e9bbad99dd29dae8830a9325c42cb01",
+    "lean/general/rank_two_neighborhood_convergence/ModalEnergy.lean": "452b21ca9d5ef8b2c95b401398643e8fd9d45ab136b3e3d1773b1f35980075d6",
+    "lean/3x3/symmetric_complement_convergence/ComplementPairPowers.lean": "be8d3e323864d093bd227428c00c052013791a5656c87ad81d1e9791ed071613",
+    "lean/3x3/symmetric_complement_convergence/ComplementPairStorage.lean": "01ea13bbe75daae73cd60558e4eeaf142ccf134ed8275a619bb6dc65e311393b",
+    "lean/3x3/symmetric_complement_convergence/ComplementLogResponse.lean": "e349e3798bd382082aa9e8fc92e1ee36ac3a8c82414e877388c37a49728b6736",
+    "lean/3x3/symmetric_complement_convergence/ComplementSynchronization.lean": "1e271dc51757575dc73804a8da4b3e23ea3c2db47725d15e73f444438d937de9",
+    "lean/3x3/symmetric_complement_convergence/ComplementFiveLabels.lean": "4585f3bee216b0d81f7b8a277277a350aff0b5dd1d2c1ad1d28a9c4f1ead73a7",
+    "lean/general/rank_two_neighborhood_convergence/UniformAbsorber.lean": "03f2b6f65d5735597720e89771a16204031b67efb3d51bd6433325ca9c6cc874",
+    "lean/general/rank_two_neighborhood_convergence/PhysicalSmoothFamily.lean": "05253e4536d2848108c49c5e81167c523536b106d4f26c883050ac2291028c02",
+    "lean/general/rank_two_neighborhood_convergence/PhysicalPairSmooth.lean": "448165befdaa02aaf60c87a2da4bef07ffef6926b07bc7405732fd85ce160160",
+    "lean/3x3/symmetric_complement_convergence/ComplementAxis.lean": "7103f9b63f0aa00a026f4c9af5f95e89be9fa065ce947f1d20fed0d245bc2d15",
+    "lean/3x3/symmetric_complement_convergence/ComplementProducedSynchronization.lean": "d72408860f7085a133f80d4496a62f074c8d93103e786ec4345e0c5c252ae30a",
+    "lean/general/rank_two_neighborhood_convergence/PhysicalLogDerivative.lean": "2fbcf611dd17602e1126f6ff4bb85388895fd1bf9d2e198c0b7742d0d5be4533",
+    "lean/general/rank_two_neighborhood_convergence/BalancedDerivative.lean": "c233e39b4eb2f18467de319a58bb2dc00e657ad268cf642b2a1a2288a6efb072",
+    "lean/general/rank_two_neighborhood_convergence/BalancedSymmetric.lean": "92e6f1f387587fc7737894bca233c40fbe2d9428253b804c4544d920db8fbc6d",
+    "lean/general/rank_two_neighborhood_convergence/PositiveStochasticSpectrum.lean": "c3c03b3142afd9a64670ed3bb06779d8fbfa7df37f348ac61a0bf0d077003da1",
+    "lean/general/rank_two_neighborhood_convergence/BalancedMeanZero.lean": "6816cc9172eecbd7baa794df1f09765682150a89066540f38dbf208876f412f7",
+    "lean/general/rank_two_neighborhood_convergence/WeightedAnchorCoordinates.lean": "f7e6ed65994794405975d197dadf0eda7cbb692bcd8d5ff6a11f7aaab50bffae",
+    "lean/general/rank_two_neighborhood_convergence/AnchoredPairDerivative.lean": "cc075332b509187a6d76ad35b946397b35b1fec3e75151c8f8fc3a86c3693104",
+    "lean/general/rank_two_neighborhood_convergence/ModalCoordinates.lean": "5695a52d22ac461299d7d4aad68476aec391d6673878dafbd461e23d3f6c5704",
+    "lean/general/rank_two_neighborhood_convergence/BalancedSpectralCoordinates.lean": "ea7d3fc19f1b61b22f07e1cf7b8aad1579634e0ea874d65e5c0cbfa929b652d6",
+    "lean/general/rank_two_neighborhood_convergence/WeightedDerivativeConjugacy.lean": "231faaf6938dbd501d7df8f5857874b7085d82ad50194765d04a60cfdca37424",
+    "lean/general/rank_two_arc_reflection/RankTwoFactorization.lean": "57ac438ff449467e5c209329171b604d760e605d43d921b84cc328c785b0ec36",
+    "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean": "7f856817709de5779ef7fabf2cea67533420e71dccc6d3340f9fec3408c8f19f",
+    "lean/2xn/conditional_kappa_sign/GramMoments.lean": "a47aa90f38f3389c7ff382227159c7cdf8f01d263fb714bad9dd4d9091ea5492",
+    "lean/2xn/global_arc_reflection/ArcModel.lean": "dfc7cb3d8325d7a7557955e1b910e53ffbf9b70d4e090a40d8f73c976aad850c",
+    "lean/2xn/global_arc_reflection/ArcCovarianceTools.lean": "36917206fcf42fc260861c3a844026631bfe36f8d16b5acda4e5b93eecf8a470",
+    "lean/2xn/conditional_kappa_sign/PowerMoments.lean": "7f5318c8ddb2d8d19f809c51f22003ee0e69c4cb60471a76bfa5072d5c1cfaa6",
+    "lean/2xn/global_arc_reflection/ArcDifferentiation.lean": "c2c00b26b11e0d19ffbbdbf15e5485684b544883dfee120998880f1d06dab3e7",
+    "lean/2xn/global_arc_reflection/ArcRealLine.lean": "4df4679a9190a75b86d4406379686249543388d84d70ac0b94ee031dc7663deb",
+    "lean/2xn/global_arc_reflection/ArcHilbertArc.lean": "d113e1d31c941ecabe41e9a09d9133a888bb92fc44506f5722204a8d5180a0fb",
+    "lean/2xn/global_arc_reflection/ArcMeanInverse.lean": "e604e39fa6c4769f6b12b5875cd802c5d5f3c029eb8cb5d8994bdccd2f26cd64",
+    "lean/2xn/global_arc_reflection/EndpointProbability.lean": "eabed8997f030cc959486e447d2adeda2c1a27a5e3ab692e34410a341f8b2e1f",
+    "lean/2xn/global_arc_reflection/CorrelationAlgebra.lean": "2d659ab0883f34fb308939db700dea7917a4800603d7ae7a184eeec7cdc1fb13",
+    "lean/2xn/global_arc_reflection/CorrelationMoments.lean": "9738615929d3c8f1edd40b260ce3f0f7c81aa68448f4104accd3ed4ef9a4ccfa",
+    "lean/2xn/global_arc_reflection/ActualCorrelation.lean": "4a686bd9fc3e662dbe41e308da5888189299b8055275de85b88fc2bb293158c7",
+    "lean/2xn/global_arc_reflection/EndpointCovarianceCalculus.lean": "fdcd6852b75141792d02a228fe4a4e7c8be7c65bf970923b164be97aa07a3e81",
+    "lean/2xn/global_arc_reflection/CorrelationMonotonicity.lean": "af3690e111ef162c510b95fabfa51f19147d5235c024cdf35f0f82b36cace8a4",
+    "lean/2xn/global_arc_reflection/ChordTP2Algebra.lean": "1c6ee829af5704fa80f181d2b234f4f39b1ea5a7d91be53b154c2a766849d922",
+    "lean/2xn/global_arc_reflection/ChordTP2Moments.lean": "1f3c77418c4d9dc30cfd96e94d4c9c0ece5b594e1b87d6d6bdb0cb685bf4d8d5",
+    "lean/2xn/global_arc_reflection/ArcMatch.lean": "cd037cfc4db683b0e0ace56256e5ca07b9f08bb812127636445e3eab69473713",
+    "lean/2xn/global_arc_reflection/ArcEffectiveInput.lean": "0c80e449c5563ad06fac641bf7d97c728553a11f923d91c398f499f64852063b",
+    "lean/2xn/global_arc_reflection/ArcCoordinates.lean": "1ae3bfdaad902928f19786323d6303fba4e22f60823db5d0a7c1daac04f2740e",
+    "lean/2xn/global_arc_reflection/ArcSOSAlgebra.lean": "85207d673069b6bc79928427321ed2dddcc0188acd8f817d060036a99f4773c4",
+    "lean/2xn/global_arc_reflection/ArcSOSGap.lean": "e34911755691b1fdf4a83abf5eb2aea2d5327a53722d6b4aeeb5075a927ecbfa",
+    "lean/2xn/global_arc_reflection/ArcPhysicalCovariance.lean": "500874c428dac406094f9a92ea0d22103cddca89d8f856b0b70238761daf8577",
+    "lean/2xn/global_arc_reflection/ArcReflection.lean": "64fca9ad8d49352bfd29fb687cec9ee39d143d3b9f1b4a740084a74f66b1bef6",
+    "lean/2xn/global_arc_reflection/CorrelationReflection.lean": "74d8c65cd8dd2fc4c56eb9cb414526abfac4264b1e8a105914a41f0cc7d3919a",
+    "lean/2xn/global_arc_reflection/ArcRowResponse.lean": "bfbf215f0a814530f0106dce50141ce97fa93e8957dc260464af4ff1660b1a65",
+    "lean/2x3/arc_minimum_convergence/HilbertDiagonal.lean": "811dad121b99cdfc3033daa3dfaf8070620a90844b0bceee3b766691745c7225",
+    "lean/2x3/arc_minimum_convergence/ThreeMasses.lean": "a8a6b08e914d91b679f3664152d52d25c9ca8d1836085fbca9ccf606ff763ea2",
+    "lean/2x3/arc_minimum_convergence/ThreeSpeed.lean": "e56b82c1d9039f2b167cdb93c20ece8df5cd07a6a519437f569a6cfb30c776e8",
+    "lean/2xn/threshold_jump_energy/ForcedOutputEnergy.lean": "e5ebf813fa7390ad24331da40179a7cbaf6362fbcb89764dab60174f902b1072",
+    "lean/2xn/threshold_jump_energy/PullbackOutputPotential.lean": "df30debc651329fae8d4bcbd682c9a980d4a8e2659d89b3fe97c3ad7afc8e795",
+    "lean/2x3/arc_minimum_convergence/DampedPullback.lean": "48b51b6f5189a68c2b54b99fe23e64486241fc77510430d8f5446bd596eb1ed8",
+    "lean/2x3/arc_minimum_convergence/FactorizedConvergence.lean": "12566ab82664ac7502acf405cdff13a6c441d638d99735ae8ef091bbe56b9e42",
+    "lean/2x3/arc_minimum_convergence/ArcMinimumDiagonal.lean": "fb7372d58cac5724aec7146452101686be0f855dd6249a1c2101ed8d54cedaaa",
+    "lean/2xn/global_arc_reflection/CorrelationDiagonal.lean": "d54b79564a7012880b9625a117cdeca8c8299e9252f723cee1b4e31fd7d0dc50",
+    "lean/2xn/global_arc_reflection/ChordCurve.lean": "10a6773d0717e3180e6f7e790e81d197c3f637bdd040ef57255b2be94cec0b9a",
+    "lean/2xn/global_arc_reflection/ChordFiniteCalculus.lean": "239ea3269f6c312a90e36a55211f7f65decb3c811e05a768752d2bf40f0605ab",
+    "lean/2xn/global_arc_reflection/MonotoneRangeInverse.lean": "b3f4468e042bbcbce71f85b73da0a12cbe58f0b0a25770e77a30488d70c8de70",
+    "lean/general/rank_two_arc_reflection/MixedArcResponse.lean": "a891dae54ddb4de168c37d78448a64a8432d95bbc5e0eef91c1ec547445cb6cb",
+    "lean/general/rank_two_arc_reflection/MixedRows.lean": "d5278438374f8e82dc3ce5aa175475f90612a111c46992f9bbf89c3ed0cacb08",
+    "lean/general/rank_two_arc_reflection/MixedRowResponse.lean": "3db678c24a67fcd0746d754ec1ff9d1a7526bfd67e946705ee81bd40e9d8a2b8",
+    "lean/general/rank_two_arc_reflection/MixedProfile.lean": "d61a2174579d7c540912162e7d81bdec3da4fa79299b9c01f8629ebbd2d08486",
+    "lean/2xn/global_arc_reflection/ChordKernelWork.lean": "43f9529e4602c482012ecb73da24a578fe2e111a1a5cd01531ce588a8b6569e4",
+    "lean/2xn/global_arc_reflection/PhysicalImplicitGeometry.lean": "706a355d5ac0e6fbcff39186c3bd2edd44ae9483b1320daa98efdcba03c10f8a",
+    "lean/2xn/global_arc_reflection/ChordPotential.lean": "d5b2782b86827584ea3236b16aef42829b6dd4886aef112a21dc012a10a66a5c",
+    "lean/2xn/global_arc_reflection/ChordTurnPayments.lean": "254d03299aa51da20fc2fe10dfcd9ac95ff4286b57d261d7a3767465f7155ff2",
+    "lean/2xn/global_arc_reflection/ImplicitSpeedWork.lean": "c349b69483bb5dd1b9fc254856371978cb94b84b06b0dd44c6ab03207d5e21cc",
+    "lean/2xn/global_arc_reflection/ImplicitWorkOrder.lean": "3c26e750474949f05eca3b84f2d826c3201d1408cc0dbccac9871bcda06d9185",
+    "lean/2xn/global_arc_reflection/ChordSpeedDescent.lean": "24e4f0a2e8ca6ea25520fb7451a798c69225f2b6d251e5efb71d7a0aa262d2db",
+    "lean/2xn/row_ratio_reduction/RowRatio.lean": "344fe151fa37a2011ca77ae1a87bf6752d767006929fca8f16d0a2257f20968a",
+    "lean/2x3/arc_minimum_convergence/PhysicalScalarChart.lean": "6b75132be96ba4d8d6c69fdccbaaab76a0b3e82660a1059d87b0d7e4698e056c",
+    "lean/2xn/global_arc_reflection/PhysicalCorrelationWork.lean": "93612cc2f8565e3935467221187e55a801030f08ac4a484640d17f13140a9e46",
+    "lean/2xn/global_arc_reflection/ChordGlobalDescent.lean": "6133f214a228a1fe5ecab06867ad9a2156095e9b0fcf87d8a9572ce150c5d4dc",
+    "lean/2xn/balanced_logit_force_energy/CompactDescent.lean": "69a2e283b689f205762a42bece001df3823e3b5031809131a4351efb2ed10a9c",
+    "lean/2xn/global_arc_reflection/ChordContinuity.lean": "545fdd54b07a9ea60b44d346cad4e8d136aa511fd67327551fc4036d5aad38f1",
+    "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean": "19224f555f01120daa8681d85161690be4515c7d56e9227f91ed10310df5541d",
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean": "b40d6dd469ee6258e08fdb4827d63a14be9f72242f601a2c03eadf2fe3042e0c",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean": "121ab3dbec004fd5d0a01ee8d644cfd2b8154b5f95d2eab15ba893b4beb5fa33",
+    "lean/2xn/no_period_four/TwoRowProperties.lean": "295169b1b4828aee094285ab4913c599252a673b06268e3350f21276beede445",
+    "lean/2xn/no_period_four/TwoRowDiagonal.lean": "aaae90fca81c6609b45ba2cae86813d83d46e9125c52ab98dde87251867f0f79",
+    "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean": "8981f62843e44b6b768e732d6cf16992d4ff8197dc6848b26ad1aa3303fbd008",
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean": "71ab7e2a9daeef0466a8027c2c6ef3ce28c89334a63e2b0f9ca7ba88bcc61b91",
+    "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean": "2d238f2091a28c0160509e591660956e0f7927b4978b2039bb4eed461bcf31af",
+    "lean/2xn/scalar_convergence_transfer/TwoRowConvergenceTransfer.lean": "4978cb0d667874fc5797a16f5f534c69e96d0b042a7126a2fa9db321329f0738",
+    "lean/2xn/global_arc_reflection/OriginalCorrelationWork.lean": "f58f3222058f044c0ef981d65963dab0f4a5e249703c5d1653b4f0c3d579c380",
+    "lean/2xn/global_arc_reflection/ChordPhysicalAbsorber.lean": "d5cd8a27f73e74abc98ce55dc910ce0b375c10ebb5bef7ad205ad2505ac39f54",
+    "lean/2xn/global_arc_reflection/GeneralCorrelationWork.lean": "cfdf7574cce7fbe64ae0f65e4263552d468edcbc0e2ff8aa1b188ee359f2a5d5",
+    "lean/2xn/bernoulli_momentum/BernoulliMoments.lean": "51084e31176edd6bc2ad0acfd5e84a3cdaf9f93cdc78d1e9156a6362189ebe91",
+    "lean/2xn/bernoulli_momentum/BernoulliDegenerate.lean": "456c376ab169d09383000eafd52c6cff377dbabe4408eed337cf448f1e927dd5",
+    "lean/2xn/global_arc_reflection/ChordScalarConvergence.lean": "c91d7feae99b4bec0fd0c335f838b855058cb303bd608ac82739ba4ca4067f8a",
+    "lean/general/rank_two_arc_reflection/MixedPhysicalMap.lean": "ba2c2ec7344316d3168a1bb7d9aa1b5e18a11d797989b2c98fba03f461d74865",
+    "lean/general/rank_two_arc_reflection/MixedChordKernelWork.lean": "7953941451c5700851bafc4e583d2b4c57e52e7d03b6b777a2d6a4334b008e3d",
+    "lean/general/rank_two_arc_reflection/MixedChordPotential.lean": "6374699b8a3f1bfbef2d9b97997b487f082ce9df8b72fa813626cae7b04e9f46",
+    "lean/general/rank_two_arc_reflection/MixedChordTurnPayments.lean": "1c2bfeb538bd099cd9fdf059e45b95c3ad62a83dc06a7e1643dd304a9e3ab1a6",
+    "lean/general/rank_two_arc_reflection/MixedArcSpeed.lean": "f0f5eb2e378888831d994af4be5330ffc00afa95af0cf3aa4876634bbeac826a",
+    "lean/general/rank_two_arc_reflection/MixedChordSpeedDescent.lean": "4ed61e9b869beafab542e380237e7d1d584164c64fcd52ad58af54858b61f07b",
+    "lean/general/rank_two_arc_reflection/MixedChordGlobalDescent.lean": "71325d7f7b51f14e7f6440068b605b07a1d74767558feb1a1863198df3d0df6d",
+    "lean/general/rank_two_arc_reflection/MixedChordCompact.lean": "d7965473cc7bc035b73590d45adc9f8f527d28874b17e563632166e8d5452460",
+    "lean/general/rank_two_arc_reflection/MixedScalarConvergence.lean": "1bca33225a7b9cc8a90fddf616259f9bfeaccccd46fc107b588526bcdc49b846",
+    "lean/general/rank_two_arc_reflection/MixedOriginalConvergence.lean": "c104bf2fe31fc575332f7aa8639053acf240ca4e5b2e37f2d05cb56c9a8caafb",
+    "lean/mx2/implicit_energy_extension/MatrixBridge.lean": "e0ba279acf56a0eddd0a1c152172778c91652b808844f92786c02af42bd18817",
+    "lean/mxn/two_column_directions/RankOne.lean": "8a0927431279fa5d01c50cb5a5a846a65d08e4220445611c85f20bd0cf22bdd7",
+    "lean/general/rank_two_arc_reflection/RankTwoConvergence.lean": "7d0bc48d100da6c1853c55125a4d50dfb1617beda7ea2b9fc4dbde32bc301997",
+    "lean/general/rank_two_neighborhood_convergence/RankTwoAllPairs.lean": "7f50ed14aa40ce35a4fc8358cc40892189b3bb367b8219d18da37b1ea17794a4",
+    "lean/general/rank_two_neighborhood_convergence/PositiveFixedDirection.lean": "4a2c1470b9141984f8e8ea5a7474bdf540378bbd331eba0b3bbff223e5f58b9a",
+    "lean/general/rank_two_neighborhood_convergence/RankTwoGlobalAttraction.lean": "2ff4abc3bb2c27e256f30d34f86a3f634a169e6ce949343da86bfa94e88c0ef2",
+    "lean/general/rank_two_neighborhood_convergence/PhysicalLocalCoordinates.lean": "88a649a40fa16b15e0fc3822257a33d10fe5f206cb899f12a9cd6b06f46d545c",
+    "lean/general/rank_two_neighborhood_convergence/CoordinateConjugacy.lean": "383718b8e9c4dd1f7e48fec01f80b4afe15b775326f183d543ce59ee7164596c",
+    "lean/general/rank_two_neighborhood_convergence/ConjugatedPhysicalFamily.lean": "45e7390a533f7e631634c83ced2cd9f6655f43150a750a5b44d678073299c0a2",
+    "lean/general/finite_iterate_convergence_certificate/FixedPowerConvergence.lean": "afdd3e8eabad1857d61342c8bc3dafc7586944237f409da0e5fb718d9f0ce870",
+    "lean/general/rank_two_neighborhood_convergence/FixedBallAttraction.lean": "4102f2e027b548cf2d5d11dc70fc3e9b64fbcc22571c12d6db15d31230913941",
+    "lean/3x3/symmetric_complement_convergence/ComplementLocalBasin.lean": "968ce2895af89912e1348ca74aa2eb6eff5ba9adbd85bd39e51e294c1b931d76",
+    "lean/3x3/symmetric_complement_convergence/ComplementClusterEntry.lean": "6bfac6fcec61b5878516041750d631a1b83ae7859f508e5e247a616d4d791531",
+    "lean/3x3/symmetric_complement_convergence/ComplementAllPairs.lean": "82badd2f0ee31283193b91b4d6cd9a36d18e31586842dd391b43d3b67fa4678b",
+    "lean/3x3/symmetric_complement_convergence/ComplementOriginalConvergence.lean": "38ee00243a63383d0ce7b8f822e04aef1dd334ff06ef57bfe4ca24737ae30b46",
+    "code/3x3/symmetric_complement_convergence/check_lean.sh": "97730b07c511b85de7c256f126ebbe4743a73398f28338f9bdd7286544f485da",
+    "code/general/lean/check.sh": "130172884add6046fbc2183a354c23bca6c0520d85d2d5b73d5e824f501446ff",
+    "proofs/3x3/symmetric_complement_convergence/PROOF.md": "52b6b36b8a8f8ab72dfac0c9177b77d6b9488b5161022d61d916d5b66908dbdd",
+    "proofs/3x3/symmetric_complement_convergence/FORMAL_ROUTE.md": "afd0b926f12643bf561860e496f790c424a774903c0107e802aa3364b73052fd",
+    "proofs/3x3/circulant_cycle_convergence/UNIFORM_SYMMETRIC_HISTORY_ABSORBER.md": "48db093456dc0b3802164564ee039d6e959574f43db3c8870add0742a16e1d80",
+    "proofs/3x3/circulant_cycle_convergence/TRANSVERSE_CONTRACTION_AND_FIXED_LABEL_CONVERGENCE.md": "6b9e65e895c46379358bc436108d881e49217ac49d08b689cbfbae7c58f4aa6a",
+    "proofs/3x3/circulant_cycle_convergence/UNIFORM_SYMMETRIC_LOCAL_BASIN.md": "72b4101d08801300f231ecd91e6ad387b625293a86f13b5af746ae73e1b8604c"
+  }
+}

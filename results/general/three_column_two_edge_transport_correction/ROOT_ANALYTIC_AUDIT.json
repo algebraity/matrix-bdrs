@@ -1,0 +1,25 @@
+{
+  "recorded_utc": "2026-11-17T14:30:41.475712+00:00",
+  "reviewer": "Root",
+  "status": "FULL_THREE_SECTION_162_LINE_ACTUAL_THREE_COLUMN_FORCE_SIGN_TREE_PSD_SQUARE_ENDPOINT_SUPPORT_SWITCH_AND_SCOPE_PASS",
+  "source": {
+    "path": ".work/agent3-three-column-two-edge-mass-correction.md",
+    "sha256": "c4e4e8e7385e073e212626b9614106c10c2222a739d477a88d3d549928e2381d",
+    "sections": 3,
+    "lines": 162
+  },
+  "read_scope": "All162 lines read. Root independently reconstructed the force-sign star and a different edge-gap-square derivation before reading this source, then checked the displayed canonical-variance square, seams, all honest history indices and all support-switch terms. No mathematical program or compiler.",
+  "checks": [
+    "1: Actual raw h_i=log(p_i/c_i) has signf_i, so inN3 a unique strict-sign center exists against two opposite weak leaves. With onezero force either nonzero center is allowed and givesidenticalsingleedge. Denominators hcenter-hleaf nonzero withsame sign. Weights -fleaf/denominator nonnegative, zero leaf causeszero weight withoutzerodivision.",
+    "1: B=sumtwo wij eij eijT symmetricPSD/killsconstants; action onactualg has leaf -wij dj=fj andcenter minusleafsum=fi. ThusBg=f andgTBg=J. Atseamawayfromc, disappearingedgeweight->0 becauseitsdenominator staysnonzero, whilecommonedge limitsagree. No continuityatc assumed; B(c)=0 explicit.",
+    "2: Shift testx byxi; actual canonicalvariance coefficients computed directly. Subtractingwij a^2 uses ell_i hi+ell_j hj+ell_k hk=0 and yieldselljellk dk/(s dj). Symmetricothercoefficient andnegativecross term giveexact one-square(3). Since dj,dk same sign ratiospositive, matrixM-B isPSD andannihilatesactualg.",
+    "2: Existing minimalPSDforce mass gives ffT/J<=B<=M<=I/2 withzero-force minimalquotientdefined0. Forp!=c theonesquareisnonzero rank1onmean-zeroE2. Atp=c B0 andMPSD suffice, no rankoneorforceorientation assertionthere. Not a fixedprojection commutator ororiginalkernelPSDclaim.",
+    "3: Same actualacceleration andNnext gnext0 prove kineticendpoint identity exactly. 0<=Ctree<=V^2/4 deriveshonest producedoutputvelocities forALLn>=3 andALLpositivepairs. All finiteblocks retainV^2/4signedbound withNOloss spent, notabsolutevariation.",
+    "3: Acrosscurrent/nextforce regions unionofactiveedgesmaycontainall3. Formula(6) retainsall3weightdifferences timesSAMEactualoldvelocitygap squared. Seamcenterunambiguity doesnotdeletefinite switchwork. No autonomousbinaryhistory orfixedcomponenttarget introduced.",
+    "3: Polarization withBg=f givesactualE_tree exactsameJnext/2+DP(next,old)loss. Pairgapacceleration equalsnegativeactual logrelativep/c ratio, includingallforcezero cases. Movingwhole-marginaledgeweightsstillunpaid; zero-forceenergydegeneracydoesnotgiveinvariantterminal or generalconvergence."
+  ],
+  "mathematical_gap_found": false,
+  "new_mathematical_program_solver_CAS_compiler_numeric_execution": false,
+  "metadata_hash_execution_only": true,
+  "scope": "Actual3column two-edge force-sign mass, missing-edge transport bounded signed endpoint, fullswitchwork retained. Nonlinear residual edgeweightabsorption and generalconvergence remainopen. Other independent fullgates required."
+}

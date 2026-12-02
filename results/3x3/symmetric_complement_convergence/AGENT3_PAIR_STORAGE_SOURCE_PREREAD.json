@@ -1,0 +1,26 @@
+{
+  "recorded_utc": "2026-11-17T06:32:37.636413+00:00",
+  "status": "PASS_FULL_TWO_BODY_SEMANTIC_API_READ_AND_FINAL_STORAGE_DELTA_HASH_GATE_NO_OWN_COMPILER",
+  "reviewer": "Agent3",
+  "sources": {
+    "lean/3x3/symmetric_complement_convergence/ComplementPairPowers.lean": {
+      "sha256": "be8d3e323864d093bd227428c00c052013791a5656c87ad81d1e9791ed071613",
+      "lines": 235
+    },
+    "lean/3x3/symmetric_complement_convergence/ComplementPairStorage.lean": {
+      "sha256": "ba196e82549784cf676c5e9dd6a3332b5927b3d69fcb6055bb4ee7d29be38f00",
+      "lines": 123
+    }
+  },
+  "checks": [
+    "Exact actual modal energy and scalar-pair powers preserve current-first orientation; all-power geometric ratio and real-sqrt range upper bound guard csSup membership.",
+    "Signed additive/scalar A-iterate identities and convex gain decomposition checked. Zero-gain base0/1/2 plus ALL tail powers prove rho bound.",
+    "Sharp box estimate at 0/1/2 and uniform decreasing-power modal tail checked, including B=0.",
+    "Real sSup nonempty range and established BddAbove used before le_csSup; all subadditivity/scaling upper bounds derive termwise and never assume a norm instance.",
+    "Bare-gap constant rho/r, fst observation and all-gain contraction are exact and suitable for actual synchronization client."
+  ],
+  "new_compiler_or_source_edits_by_reviewer": false,
+  "final_storage_delta_reread_utc": "2026-11-17T06:34:20.767207+00:00",
+  "final_storage_sha256": "01ea13bbe75daae73cd60558e4eeaf142ccf134ed8275a619bb6dc65e311393b",
+  "final_storage_delta": "Full123 body reread: abs_add corrected to abs_add_le at actual positive divided sum bound; spaces separate abs-close from multiplication. No interface, constant, range guard or substantive proof change."
+}

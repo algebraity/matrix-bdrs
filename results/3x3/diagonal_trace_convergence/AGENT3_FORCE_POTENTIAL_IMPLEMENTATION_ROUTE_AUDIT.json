@@ -1,0 +1,17 @@
+{
+  "recorded_utc": "2026-11-17T04:49:13.107256+00:00",
+  "reviewer": "Agent3",
+  "status": "PASS_FULL_THREE_SECTION_MATH_AND_ACTUAL_SOURCE_API_REVIEW",
+  "source": "proofs/3x3/diagonal_trace_convergence/FORCE_POTENTIAL_IMPLEMENTATION_ROUTE.md",
+  "sha256": "3e5bf339fdd8d631105672fb5cedfc2184ef6f59c2aa3b7812407e127b4bb2cf",
+  "sections": 3,
+  "lines": 86,
+  "checks": [
+    "Global Taylor plus actualforce meanzero and normg<=d<=1/16 gives normG<=2d, hence literal raw-columnL1<=6d<=12d with correct three-row count.",
+    "Actual9beta flow theorem yields Eoff<=tau64; every row offmass nonnegative<=Eoff, exact pii+ei1 and pii1/(1+Ri) give ei*(1+Ri)=Ri then Ri<=2ei.",
+    "Output is EXACT z-g; old rowratioadd at displacement -g applies from derived normg<=1/16 and yields2factor, no futurevelocity or position premise.",
+    "Actual row-log potential, log1+R<=R, SAMEderivedW<=8V produce tau/2 with all original constants retained.",
+    "Actual imported definitions and method signatures were read; only new hypothesis is the requested current force threshold, later supplied by finite-block detection."
+  ],
+  "new_code_or_compiler_for_review": false
+}

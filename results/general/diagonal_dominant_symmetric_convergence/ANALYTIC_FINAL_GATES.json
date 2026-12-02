@@ -1,0 +1,47 @@
+{
+  "recorded_utc": "2026-11-17T08:28:57.924833+00:00",
+  "status": "CLOSED_COMPLETE_UNCONDITIONAL_ANALYTIC_ALL_DIMENSION_HISTORY_AND_SAME_ORIGINAL_CONVERGENCE_WITH_ALL_REQUESTED_FULL_MATH_GATES",
+  "proof": {
+    "path": "proofs/general/diagonal_dominant_symmetric_convergence/PROOF.md",
+    "sha256": "0f21fad376061440afbd4252b3962781e085348c88842bc1b18591260746ff03",
+    "sections": 6,
+    "lines": 276
+  },
+  "finite_companion": {
+    "path": "proofs/general/diagonal_dominant_symmetric_convergence/TRACE_ENTROPY_INEQUALITY.md",
+    "sha256": "18ada92a2cccb2e8c6d9f8cfc119c04b763119e428d754a73a25ead533906f59",
+    "sections": 6,
+    "lines": 213,
+    "all_full_source_gates": {
+      "path": "results/general/diagonal_dominant_symmetric_convergence/TRACE_ENTROPY_FINAL_GATES.json",
+      "sha256": "fdb16103def491547cdc34d9d1152138d0c5b875ce6abbf17bef50f5619625c3"
+    }
+  },
+  "full_actual_proof_independent_gates": {
+    "results/general/diagonal_dominant_symmetric_convergence/ROOT_ANALYTIC_AUDIT.json": {
+      "sha256": "5946ae713aaa4dec76143e3ef3e3cbf36aa30fa0da40fb0cfb6107e95d7f3f47",
+      "status": "PASS_FULL_SIX_SECTION_276_LINE_MATHEMATICAL_ACTUAL_HISTORY_AND_SAME_ORIGINAL_GATE",
+      "recorded_utc": "2026-11-17T08:25:49.671786+00:00"
+    },
+    "results/general/diagonal_dominant_symmetric_convergence/AGENT3_ANALYTIC_AUDIT.json": {
+      "sha256": "9af373af3d8d590b41b257121fe3bd08e77aba978dbbe5817811078fef1e429d",
+      "status": "PASS_FULL_SIX_SECTION_MATHEMATICAL_CANONICAL_HISTORY_TRACE_COMPACTNESS_AND_SAME_ORIGINAL_REVIEW",
+      "recorded_utc": "2026-11-17T08:27:08.090648+00:00"
+    },
+    "results/general/diagonal_dominant_symmetric_convergence/AGENT4_ANALYTIC_AUDIT.json": {
+      "sha256": "2c013260f7b2cb9f66b6b92b7d158f6ea8a4ad741a3b4334e31768a17bd79c82",
+      "status": "PASS_FULL_SIX_SECTION_276_LINE_UNCONDITIONAL_ACTUAL_HISTORY_AND_SAME_ORIGINAL_MATHEMATICAL_GATE",
+      "recorded_utc": "2026-11-17T08:25:20.833871+00:00"
+    }
+  },
+  "scope": "Every finite N>=1,b>=0,positive K=J+bI,arbitrary positive original auxiliary and cumulative pair,BOTH uniform original margins C/N at ANY C>0: actual limit C/[N(N+b)]K with explicit positive factors and BOTH margins. Exact positive row/column gauges and entire s=t positive3x3 circulant edge derived.",
+  "actual_work_entry_and_velocity_premises": "NONE; exact delayed-trace loss, positive storage and produced compactness discharge all history requirements.",
+  "preserved_prior_source_packet": {
+    "manifest": "results/general/three_block_symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+    "sha256": "8aef531f417cfd7bbe7685e2e9d5d66c7949e368f9e1df7805fa0cef18a042cd",
+    "all_current_file_pins_held": 183
+  },
+  "specialized_Lean": "PENDING; no formal certification is promoted by analytic gates.",
+  "new_numerical_symbolic_solver_control_or_compiler_execution": false,
+  "unrestricted_positive3x3_3xn_mx3": "OPEN"
+}

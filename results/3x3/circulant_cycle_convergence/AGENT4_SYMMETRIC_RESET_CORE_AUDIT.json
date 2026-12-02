@@ -1,0 +1,17 @@
+{
+  "recorded_utc": "2026-11-17T05:54:58+00:00",
+  "reviewer": "agent4_literature",
+  "status": "PASS_FULL_FIVE_SECTION_MATHEMATICAL_AND_SEMANTIC_REVIEW",
+  "source": "proofs/3x3/circulant_cycle_convergence/SYMMETRIC_RESET_CORE.md",
+  "sha256": "a8518a3fa64609ac37002e5ae85ea1e7d2fd416df45be07496afb4aad608e87a",
+  "lines_fully_read": 165,
+  "checks": [
+    "Both reset spreads follow from the original label-switch h bounds and the produced lower gap. The reset pair has current spread <8 and previous spread <8/3 with the stated original indices.",
+    "The high-low-high exclusion invokes the high-state rule only at n>=4. All initial cases leading to two consecutive low states are covered; their anchored spread is at most 8sqrt(4/3)<10.",
+    "B_a=1/(Kz) preserves coordinate order and strictly shortens every nonzero pair log gap. The exact positive cross-multiplied defect is (zi-zj)[(1-a)(zi+zj)+zk], including a=1. S_a=B_a composed with B_a uses the same symmetric kernel and uniform targets.",
+    "For an eventually fixed largest label, each nonnegative pair gap has nonincreasing increments. Boundedness forces their limit to zero, so those increments are nonnegative. A positive limiting gap contradicts uniform strict shortening on the actual compact bare set. Thus the whole direction is identically fixed on that tail, stronger than mere limiting convergence.",
+    "Non-eventually-fixed histories consequently have infinitely many selected-largest-label changes and infinitely many genuine reset pairs in the stated smaller box. This necessary switching property is compatible with convergent nonconstant histories.",
+    "The compact source box is not assumed invariant or wholly history-realizable. Any later entry certificate must cover the entire asserted source domain or prove any smaller predecessor constraint separately. No such certificate or convergence result is inferred."
+  ],
+  "no_execution_or_external_theorem_used": true
+}

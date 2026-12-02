@@ -1,0 +1,118 @@
+{
+  "recorded_utc": "2026-11-17T08:25:39.486833+00:00",
+  "reviewer": "Agent2",
+  "status": "PASS_COMPLETE_SEVEN_BODY_SEMANTIC_ACTUAL_API_CANONICAL_DRIVER_AND_FROZEN_CLOSURE_SOURCE_GATE",
+  "manifest": "results/general/three_block_symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+  "manifest_sha256": "8aef531f417cfd7bbe7685e2e9d5d66c7949e368f9e1df7805fa0cef18a042cd",
+  "new_bodies_fully_read": {
+    "lean/general/three_block_symmetric_complement_convergence/ThreeBlockParameters.lean": {
+      "sha256": "f5328ca3f0830b6e973622993e04915237633303d76ccbeed1661b7d26014376",
+      "lines": 99
+    },
+    "lean/general/three_block_symmetric_complement_convergence/BlockColumnAlgebra.lean": {
+      "sha256": "6150d6131ccf574c7b7cbf02c7acb2e5483c2450cfa5628a5ae7735b73a8ee57",
+      "lines": 149
+    },
+    "lean/general/three_block_symmetric_complement_convergence/ThreeBlockResponse.lean": {
+      "sha256": "bc4ef84ae851051bfdc6ccdcb8bcfd61db245511952a14aca7fd56890edb0d8d",
+      "lines": 130
+    },
+    "lean/general/three_block_symmetric_complement_convergence/ThreeBlockHistory.lean": {
+      "sha256": "27e0dbf3626689d84fb6fc4b784208614378551fcd29413c1718c9690350a269",
+      "lines": 110
+    },
+    "lean/general/three_block_symmetric_complement_convergence/ThreeBlockConvergence.lean": {
+      "sha256": "1d9ffab1b8a0fc7c990a2e5fc577faed94b85aaa9ae6b2dc387fb31d5f59a939",
+      "lines": 74
+    },
+    "lean/general/three_block_symmetric_complement_convergence/ThreeBlockRank.lean": {
+      "sha256": "c362d05155055af7b9d9ab3bd993aac11f90be53b4b3f5b3b1bdbc9163eb8fa8",
+      "lines": 72
+    },
+    "lean/general/three_block_symmetric_complement_convergence/ThreeBlockNeighborhood.lean": {
+      "sha256": "0e8e0c665e71c9042d336a363a0356d7f88f3eb462ec5b88b1561c32b8936616",
+      "lines": 51
+    }
+  },
+  "new_lines_read": 685,
+  "exact_counts": {
+    "files_verified": 183,
+    "modules": 157,
+    "actual_local_import_edges": 237,
+    "named_printed_tops": 25,
+    "inherited_reference_entries_held": 718
+  },
+  "body_checks": {
+    "ThreeBlockParameters": "Data has only literal structural positivity,a,C,finite surjective blocks and SIX block mass totals; derives both original totals C, positive profile/left factors and exact SAME-original limit factorization. No dynamical, rank, energy, entry or future field.",
+    "BlockColumnAlgebra": "Full149 source and actual generic APIs reviewed in the separately saved6150 component gate, whose bytes are unchanged. Exact fiber push/lift inverse, EVERY-positive-input ordinary response, produced image and extrap ONLY for positive lifted histories.",
+    "ThreeBlockResponse": "Generic proportional-row cancellation retains original gauges and prescribed row blocks. Then finite-generic column equality binds the SAME original H/r/c to actual Ka group targets C/3. Derives individual profile3c/(Ce), positive normalized fixed column at ANY anchor, literal rowDen and exact scaledOutput Mstar.",
+    "ThreeBlockHistory": "Produced shape is proved only for Q(n+2). The shifted group U_n=G(Q(n+2)) therefore has ACTUAL Q2/Q3 seeds and recurrence from original n+2; no initial within-block auxiliary premise. Raw C-scale closed complementary all-pairs theorem yields full individual normalized profile convergence by positive shared group scales and honest finite-index shift.",
+    "ThreeBlockConvergence": "Every real anchored pair gets an actual positive history; derived profile limit yields all-pair attraction. Original client constructs SAME original canonical history for arbitrary positive auxiliary and invokes unchanged R1_original with DERIVED original equal total. Explicit positive factors and BOTH individual original margins retained. Factored wrapper only rewrites H=D.matrix.",
+    "ThreeBlockRank": "Direct finite matrix product gives rank<=3; attained actual row/column block representatives have determinant product(d)*(3-a)*a^2*product(e)>0 when a>0. Installed ordinary-rank/submatrix/determinant APIs match. Rank is a conclusion, never a convergence premise.",
+    "ThreeBlockNeighborhood": "ONLY AFTER fixed column and ALL-pair attraction are derived, supplies all actual inputs to closed generic physical adapter. Result is ambient-open RAW nearby matrix/targets, may break symmetry/blocks, with arbitrary positive auxiliary and THEIR equal original target total; SAME nearby H scaling and BOTH margins. No rank/scalar/work/local/basin premise."
+  },
+  "driver_and_closure": {
+    "driver": "code/general/three_block_symmetric_complement_convergence/check_lean.sh",
+    "driver_sha256": "f54a4aaf43c2e4c74296066229046f14aaff897c7df567bbc087fe765653960f",
+    "base_driver": "code/general/lean/check.sh",
+    "base_driver_sha256": "130172884add6046fbc2183a354c23bca6c0520d85d2d5b73d5e824f501446ff",
+    "verification": "proofs/general/three_block_symmetric_complement_convergence/VERIFICATION.md",
+    "verification_sha256": "e63873b9b2b5fb77633f9450388c312d8cabe695b28f80306547b91a517740d8",
+    "checks": [
+      "Read canonical driver and base driver; set-euo/actual-exit propagation, whole ordered157 source loop and standard Lean invocation held.",
+      "Reconstructed all local imports by actual source text; exact all-and-only reachable157 closure,237edges,topological order and canonical source list match.",
+      "All25 actual print-axioms declarations agree in order/name with manifest tops. No sorry,admit,unsafe,native_decide or run_tac appears in new source.",
+      "Every183 current file pin and every718 inherited reference from9 frozen packets rehashed without any source modification.",
+      "Previously full-read actual physical/all-pair/R1/generic-neighborhood APIs and route802e remain frozen. No runtime/Python/interval/analytic PASS is a theorem premise."
+    ]
+  },
+  "inherited_packages": [
+    {
+      "manifest": "results/general/symmetric_complement_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "80a6e0440329db5ba1cb249c32a73832adaf320916f11e24ff6202b695dbd7a6",
+      "files_checked": 153
+    },
+    {
+      "manifest": "results/3x3/symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "08a6001fc7cb630386127e5cffe2919291a57c1f05e93a979651a1d5281c4f98",
+      "files_checked": 141
+    },
+    {
+      "manifest": "results/general/symmetric_complement_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "be1bda886e58d497ac9e8b56c66a17f2d4d4a90bf5faf923c16d07c9b281d841",
+      "files_checked": 13
+    },
+    {
+      "manifest": "results/3x3/directed_path_boundary_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "6e58d9fdfbc6c18026526c3ad3e898ea95f194efe96c1d371292fba46f0c1b42",
+      "files_checked": 24
+    },
+    {
+      "manifest": "results/3x3/diagonal_trace_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "ac1b6a6f1a72969eee0f8d792f35098dbd3759ed09bab4c9ad1ab83d992bb4c5",
+      "files_checked": 68
+    },
+    {
+      "manifest": "results/general/rank_two_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+      "files_checked": 132
+    },
+    {
+      "manifest": "results/general/finite_iterate_convergence_certificate/TERMINAL_ENTRY_LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c9901e6d3be7fdbafd4e775415dc01393e5f47b1865d91ec4b651f9df8dab09",
+      "files_checked": 153
+    },
+    {
+      "manifest": "results/general/produced_posterior_kinetic_payment/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb",
+      "files_checked": 26
+    },
+    {
+      "manifest": "results/general/three_block_symmetric_complement_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "ca79a1d36a5f1d2fe576f64a901a9227fa12e2c72347df8a43c6b0672d02ae53",
+      "files_checked": 8
+    }
+  ],
+  "scope": "Complete source/semantic gate only. Author and Root own independent whole canonical EMPTY-cache checks and final certification. Strict0<=a<1; a1 excluded; literal block family plus derived ambient neighborhoods, not arbitrary rank3 or all positive3x3/3xn/mx3.",
+  "execution": "Only text/source/API reading, stdlib source hash/closure/count reconciliation and audit serialization. No compiler, imported project module, solver, interval controls, orbit or numerical experiment."
+}

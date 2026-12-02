@@ -1,0 +1,30 @@
+{
+  "recorded_utc": "2026-11-17T13:08:03.765213+00:00",
+  "status": "ALL_THREE_FULL_INDEPENDENT_MATHEMATICAL_ACTUAL_HISTORY_AND_SCOPE_GATES_CLOSED",
+  "source": {
+    "private": ".work/agent4-circulant-uniform-history-absorber.md",
+    "canonical": "proofs/3x3/circulant_uniform_history_absorber/PROOF.md",
+    "sha256": "18bda7975c8d7504da0eb3c7ba4bad74dce42ab1425988458b79dcc29dfb8679",
+    "lines": 238,
+    "byte_identical": true
+  },
+  "peers": {
+    "ROOT": {
+      "path": "results/3x3/circulant_uniform_history_absorber/ROOT_ANALYTIC_AUDIT.json",
+      "sha256": "931c35813bc19a4fab84e4d6c913b4170074e65d7c64e6765ad58e9f275a8ee8",
+      "status": "PASS_FULL_INDEPENDENT_FIVE_SECTION_MATHEMATICAL_ACTUAL_HISTORY_AND_SCOPE_REVIEW"
+    },
+    "AGENT2": {
+      "path": "results/3x3/circulant_uniform_history_absorber/AGENT2_ANALYTIC_AUDIT.json",
+      "sha256": "58ff9f4cf35288bb9a364e8c11d797a5d94e87d1132a035bf640b5023ab47967",
+      "status": "PASS_FULL_FIVE_SECTION_238_LINE_ACTUAL_CIRCULANT_TAIL_ABSORBER_UNIFORM_IN_REVERSE_COEFFICIENT_ONLY"
+    },
+    "AGENT3": {
+      "path": "results/3x3/circulant_uniform_history_absorber/AGENT3_ANALYTIC_AUDIT.json",
+      "sha256": "173aa824ce84f1fa87a7f2e66063e6af710d3f90f61f0a138937e8ae1d7e5444",
+      "status": "PASS_FULL_INDEPENDENT_MATHEMATICAL_ACTUAL_HISTORY_AND_SCOPE_REVIEW"
+    }
+  },
+  "specialized_Lean": "PENDING_NOT_CLAIMED",
+  "remaining": "Active-work/itinerary payment and global convergence are not consequences of this absorber."
+}

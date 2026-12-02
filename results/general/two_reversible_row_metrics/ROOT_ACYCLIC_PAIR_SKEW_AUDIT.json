@@ -1,0 +1,16 @@
+{
+  "recorded_utc": "2026-11-17T04:24:41.151968+00:00",
+  "status": "PASS_FULL_THREE_SECTION_INDEPENDENT_ANALYTIC_REVIEW",
+  "reviewer": "root",
+  "source": "proofs/general/two_reversible_row_metrics/ACYCLIC_PAIR_SKEW_TRANSPORT.md",
+  "sha256": "e7961e5b88edaa988d84939cbc17a1b21bd947a988f869c00a6569c8c2f7e518",
+  "lines": 154,
+  "sections": 3,
+  "independent_checks": {
+    "acyclic_net": "Ordered net edges X,Y,Z yield d=(X+Z,Y-X,-Y-Z), TV=Z+max(X,Y). Recomputed projected skew coefficient(X+Y-Z)/(2sqrt3) and its bound TV/sqrt3<=||d||/2. Singular/tied edges and arbitrary permutations covered.",
+    "physical_pair": "Exact SAME posterior crossGram has net signs determined by sorted x-y; positive G entries ensure ties vanish. Acyclic net with zero divergence has all X,Y,Z zero; balanced actual pair implies common log-input shift, no rank premise.",
+    "actual_force": "Actual rawtotal3 gives p=softmax centeredforce; actualsoftmax1/2 Lipschitz yields1/4forcechange skew bound. vnext=v-currentforce and skew vv=0 give exact consecutivevelocity cancellation.",
+    "scope": "No fixed-test endpoint claim after absolute summing, no assumed energy occurrence, no paid varying-velocity totalwork. Universal bound is on meanzero-plane projected form, not wholematrix norm."
+  },
+  "new_code_compiler_or_numerical_use": false
+}

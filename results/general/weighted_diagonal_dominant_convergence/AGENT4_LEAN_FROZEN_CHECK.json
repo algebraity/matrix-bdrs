@@ -1,0 +1,25 @@
+{
+  "recorded_utc": "2026-11-17T09:36:09.553493+00:00",
+  "manifest": "results/general/weighted_diagonal_dominant_convergence/LEAN_SOURCE_MANIFEST.json",
+  "manifest_sha256": "b1c251027c1e561726ef6180e0852e785e7c42f99f31a9d76761cdef050e2f17",
+  "counts": {
+    "new_bodies": 17,
+    "new_lines": 1915,
+    "modules": 28,
+    "pins": 41,
+    "local_edges": 34,
+    "named_printed_tops": 45,
+    "inherited_bodies": 11,
+    "prior_entries_with_overlap": 1009
+  },
+  "all41pins_match": true,
+  "all17fullreads_complete": true,
+  "all34edges_match": true,
+  "all45namedprints_match": true,
+  "driver_order_match": true,
+  "prior1009pins_match": true,
+  "all11inherited_authenticate": true,
+  "README_held": true,
+  "audit_sha256": "f20f64d61b129c440917e37f2191279caa452d2645be3332d168f113ae514345",
+  "execution": "Read-only SHA/source checks; no compiler."
+}

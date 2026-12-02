@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-17T01:40:15.521212+00:00",
+  "reviewer": "Agent4",
+  "proof": "proofs/general/two_reversible_row_metrics/INVERSE_PROFILE_TRIANGLE.md",
+  "sha256": "f0c7b8771f5185ba477889b4079ad737acd69ba29b7abb021f9e72b8bd1105bd",
+  "sections_full_read": 6,
+  "lines_full_read": 218,
+  "checks": [
+    "Exact positive row gauge; inverse output equals unique positive barycentric mean of invertible row triangle for equal column targets.",
+    "Extended positive-row-denominator cone maps bijectively projectively onto triangle interior; PHYSICAL positive-input range additionally requires C^-1(r/lambda)>0 componentwise.",
+    "Quadratic lambda tests obtained by multiplying only positive product lambda0*lambda1*lambda2.",
+    "Literal C determinant-6 and inverse row(1,-2,1)/6, boundary weights/midpoint P=-1/66 all checked by hand.",
+    "Positive epsilon1/1000 endpoints, exact normalized-weight l1 perturbation <=7epsilon/5epsilon, polynomial Lipschitz2 gives P(mid)<=-13/4125; hence actual physical image nonconvex.",
+    "Both endpoints separately realized by literal positive original auxiliary starts; no same-orbit or convergence counterclaim.",
+    "Triangle KL Hessian positive definite by affine barycentric identity; inverse vector(-gradphi,1+M.gradphi) and normalized gradphi=-zfree/(1+M.zfree) signs/total normalization correct.",
+    "Barycentric recurrence r/[C((C^Tmu)/(C^Tlambda)^2)] is exact OLD physical row recurrence, not transposed dynamics or a new scalar/global reduction."
+  ],
+  "execution": "Full paper and hand rational algebra only, with source hashing/receipt writing. No numerical/interval/symbolic/control/trajectory/solver/compiler execution.",
+  "scope": "Exact coordinate/range and finite nonconvex-image result only; no closed inertial budget or convergence/nonconvergence inference."
+}

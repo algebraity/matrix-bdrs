@@ -1,0 +1,36 @@
+{
+  "recorded_utc": "2026-11-17T16:46:06.839558+00:00",
+  "reviewer": "Agent4",
+  "status": "FULL_SIX_SECTION_230_LINE_ACTUAL_ASYMPTOTIC_CLOCK_COMPARISON_VANISHING_FORCING_ROBUSTNESS_AND_SAME_ORIGINAL_CONVERGENCE_PASS",
+  "source": {
+    "path": ".work/root-asymptotic-row-clock-partition-convergence.md",
+    "sha256": "009540ac3419e5de3433eadf0bdaae62447e636908b1fadb4237070c6b6f4723",
+    "lines": 230
+  },
+  "dependencies_scope_checked": [
+    {
+      "path": "results/2xn/global_arc_reflection/CHORD_GLOBAL_REPORT.md",
+      "sha256": "5ccd98bebd5e72ae39537bdc0323c701af1462066766ff09d23297180efac05b",
+      "lines": 107
+    },
+    {
+      "path": "lean/2xn/global_arc_reflection/OriginalTwoRowConvergence.lean",
+      "sha256": "112fe77c24250565c822e51760d4653b2917d08c79655036182c5f94a4a66442",
+      "lines": 30
+    }
+  ],
+  "read_scope": "Every line of all six sections read. Fixed comparison denominators, relative error, common invariant box, complete finite-time capture/forcing argument and original matrix return independently checked by hand. Actual all-positive original two-row top/body reread in the preceding temporal-compression gate; no compiler run.",
+  "checks": [
+    "Section 1: Within-group clock limits are automatically positive finite by fixed positive row-coefficient ratio bounds. Their convergence is an honest extra hypothesis, not derived from compactness. Common normalization of original target total preserves the ordinary history.",
+    "Section 2: The fixed row L_G=sum(r_i/d_i)K_i has dot product e_G H_G(n), while original group denominator is V_Gj(n)/e_G. Hence ratio R_G E_Gj/[H_G(n)V_Gj(n)] tends1 uniformly over finitely many groups/columns. Summation preserves the relative bound; raw common scales cancel and no time-dependent fitting is used.",
+    "Section 3: Both positive models have universal output log-ratio bounds; a common closed convex box containing them really is invariant for BOTH pair maps because the lag is the incoming current state. Actual states enter after BOTH profiles are outputs, n>=3. Every comparison pair is a genuine positive original initialization via L diag(q1),q1/q0. Closed two-row convergence gives strictly positive matrix limits and a common unique projective fixed pair.",
+    "Section 4: The C1 anchored-LOG pair derivative has reversible PSD modal blocks with eigenvalue lambda in[0,1), so a FIXED norm yields a local contraction with smaller invariant balls. Compact global attraction plus a finite open cover gives ONE finite capture time, without assuming uniform attraction. Both forced and unforced histories stay in the common convex box, validating the derivative segment estimate.",
+    "Section 4: The actual error e_n tends0 with exactly zero second component. The finite shadowing geometric sum has fixed T only. Choosing epsilon to satisfy BOTH capture and local invariance bounds yields a forced invariant half-radius ball; the scalar limsup inequality then gives convergence. No summability of errors or infinite-time shadowing estimate is assumed.",
+    "Section 5: The ORIGINAL K recurrence and Euler turn the positive comparison limit into the original fixed column; degree-zero original matrix response restores original C, positive factors, qstar/Q1 relative gauge and BOTH margins. Original auxiliary and predecessor are retained.",
+    "Section 6: Limit-ratio relation is an equivalence relation due uniform positive bounds and products. At most two classes suffice; in particular any settled pair for three rows, and a settled triple or disjoint settled pairs for four rows. Existence of these limits remains unproved and all-period/aperiodic universal <=4-row convergence remains OPEN."
+  ],
+  "mathematical_gap_found": false,
+  "mathematical_program_solver_CAS_compiler_numerical_or_interval_execution": false,
+  "frozen_source_or_README_edit": false,
+  "scope": "Actual convergence under at most two asymptotic clock groups; distinct from the zero-average/vanishing-null criterion and not a universal minimum-five-row theorem."
+}

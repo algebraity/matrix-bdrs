@@ -1,0 +1,162 @@
+{
+  "recorded_utc": "2026-11-17T09:01:29.448062+00:00",
+  "reviewer": "Root",
+  "status": "PASS_FULL_FIFTEEN_SECTION_553_LINE_MATHEMATICS_ACTUAL_PROJECT_AND_INSTALLED_API_BEFORE_CODE_ROUTE_GATE",
+  "route": {
+    "path": "proofs/general/weighted_diagonal_dominant_convergence/FORMAL_ROUTE.md",
+    "sha256": "8a4d0a08174d63f8735ef56951f084d612137ae3024a9aa2a55858f042e90b58",
+    "sections": 15,
+    "lines": 553
+  },
+  "analytic_base": {
+    "path": "proofs/general/weighted_diagonal_dominant_convergence/PROOF.md",
+    "sha256": "3b79d19445683f2f7e0375d567198806b888d8cc368490d72976a9d87c5b66c8",
+    "frozen_packet": "results/general/weighted_diagonal_dominant_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+    "packet_sha256": "dd6d79e2c6749087712d78b966f1c29be1139d35f170468e6d19d1cc19d4a429"
+  },
+  "mathematical_checks": [
+    "Final finite physical Data predicates only: anyfinite nonempty I, REAL positiveprobabilityc,b>=0,originalC>0,literal H and BOTH C*c. ALL histories/realpairs/originalauxplusgauge/heterogeneous/uniform/rankclients are fully proposed, without supplied work/limit/compact/entry/velocity fields.",
+    "Actual rowDen and Htranspose rowfactorC*c*a derivecommonC response exactly. marginal_mass_identity has only guarded row-denominator premises and gives meanrho1 forprobabilitymu=c*rho, not an unweightedrho total.",
+    "GramMoments.minor_nonneg is truly finite-generic with arbitraryREALpositions/nonnegativeweights; three substitutions give t>=meansqrtz\u00b2,tq>=1,SV>=1. Full ordered-pair variance is dimension-independent and requires no artificial order or rich positions.",
+    "ALLreal scalar h is C1 since1+b*x\u00b2>=1 andradicand>=V>=1/S>0. ActualHasDerivAt, exactQ(V)comparison andcompleted-squareQ(V0)givegloballowerderivative1/S>0. GlobalMVT/StrictMono/pair-squaregap coversb0andsingletonwithoutbranch or futurehistory premise.",
+    "Finite A/B bound preserves NEGATIVE t-1 division direction. Exact h(sqrtz)=sqrtrho/positivepairweightsgivevariancebound. Weightedlog-Jensen weak/equalitychains yieldFULLnonnegativefiniteLoss andSINGLEzero; equalityrho constant\u21d2StrictMonoh\u21d2z1, thennonnegmean(p-1)\u00b2/p\u21d2p1.",
+    "Elementarytwo-pointlogconcavity at1/S,b/S fully proves sharpGamma>=logS; b0 zero coefficient is allowed by weakconcavity. No fsecondderivative suppliedfact is needed.",
+    "Zero-based bare_n=Qn+1\u00b2/Qn,a_nfrombare_n,p_n/paperp_n+2,z_nfrombare_n+1,Gamma_nactualalln0. SAMErawWZ old/nexttraces cancelexactly; actualvelocityratio1/rho tiesFULLsigneddrift=-finiteLoss to SAMEcurrentmarginal.",
+    "Antitone bounded-belowactualGamma givesfiniteciInflimit; shift1andsubtractionforceactualLoss\u21920. Actualp boundsalln0 andzboundONLYn>=1 afterTWOoutputs useD=sum1/c,B=1+bD. Fixedpositivecompactbox/closedmean equations andLOCALContinuousAt atclusters give WHOLEpairlimit without an autonomous auxiliarymap/globalzero-safecontinuity claim.",
+    "Allpairprofile followsactualpositive limitdenominatorS andfiniteprefix2. Existing anchoredhistory/realpair APIs have NO rank assumption. CanonicaloriginalQ0=1/v,Q1=ones andR1_original retainSAMEH/C*c/v, explicitpositivefactors/BOTHderivedoriginalmargins.",
+    "Exactpositivegauge ordinary/extrapolation conjugacy covershonestnoncanonicalbase eQ0/eQ1 and SAMEoriginalHprime. Oldstate-liftfiberconstantaux theorem is notapplied. Matchingheterogeneousbetaclient anduniformb_weighted=b_uniform/card parameterconventionchecked.",
+    "Explicit P\u00b2=P inverseHinv for b>0 derivesdetnonzero/fullordinaryrank. Function-valued H is actual Matrix.of atmatrixAPIs. No rank-based convergence claim is introduced.",
+    "GenericCompactDescent alternative requirescontinuousautonomousF; proposedroute correctly DOESNOT invoke it on auxiliary(p,z) withoutsuchF. Directlocalcluster argument usesactualsequenceinstead. Optionalcommon-target-scale/genericidentitygauge APIs validattheiractualfinite scopes.",
+    "All25installed/11projectactualsignatures matched, all1009oldrefs/READMEheld. No claimedchiralinterior,arbitraryPSD,independenttargets,quantitativeuniformrate or generalpositive3x3/3xn/mx3 theorem."
+  ],
+  "actual_project_api_pins_verified": {
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+    "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean": "7f856817709de5779ef7fabf2cea67533420e71dccc6d3340f9fec3408c8f19f",
+    "lean/2xn/conditional_kappa_sign/GramMoments.lean": "a47aa90f38f3389c7ff382227159c7cdf8f01d263fb714bad9dd4d9091ea5492",
+    "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean": "994f1e0ecb38e8c5f63aee4a9444b01bdf2d74abfeeb1ec5e1cfcb5c1bbfecdf",
+    "lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalCalibration.lean": "9758afc46a629e2ffdd84a8a14a05a5248513d49f3a9c13ed05cf60173d7fb3a",
+    "lean/mxn/row_direction_reduction/GroupedRows.lean": "61f289841b3c9f2e0d3901cc504ac46937a4b5a8898a06dcedc04db972f083a7",
+    "lean/general/three_block_symmetric_complement_convergence/BlockColumnAlgebra.lean": "6150d6131ccf574c7b7cbf02c7acb2e5483c2450cfa5628a5ae7735b73a8ee57",
+    "lean/2xn/balanced_logit_force_energy/CompactDescent.lean": "69a2e283b689f205762a42bece001df3823e3b5031809131a4351efb2ed10a9c",
+    "code/general/lean/check.sh": "130172884add6046fbc2183a354c23bca6c0520d85d2d5b73d5e824f501446ff"
+  },
+  "installed_api_pins_verified": {
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Convex/Jensen.lean": "b8ce1de23fe55ac356416533a0dce7a01195b6070ba2d54935ce09f41556c934",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Convex/SpecificFunctions/Basic.lean": "809d8e40e5ab931ec4254ae9068e9fb5a4a7c19e95d3fddcc9f4ad81028faef1",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Convex/Function.lean": "909dc29c14a92dfe5519a0388d58dad48abe02b4947a4c7afb3d473b43d98320",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Sqrt.lean": "38c916b763ade8ed7174488bad31aee40735d03877a1bf9e540c1cf0107ec1ab",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Real/Sqrt.lean": "1f19e1d6722b2f51c2cd676d0b28ede856c7915ac815b597cef4b3919040c204",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/MeanValue.lean": "c709349e7ba8af5e2a959c1b40db6b6ba7e4b853e89afa3de30db8699d302f5d",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/Mul.lean": "16d6196abd7f8ecc721b31498c65180fb07483dd305e48224db1537e94bd60cf",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/Inv.lean": "97bf4871f60ae5571aa9e1f84be6ccdc5bb7dfbfee5517fb7c927e9d5591947d",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/Pow.lean": "b2781c21c39de75badfc2a305a9f848c32329e384bb9e9f3ea220b3b41ce10ea",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/Add.lean": "e496df633cadeba1318b1c3df4061d4dae2badd73fe9f4a3b4cb26a47a461ac2",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/Basic.lean": "dd352fffb359617554c964789280b3011c34161aff36f6dec249ae765c73fbb4",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/Order/MonotoneConvergence.lean": "da31d910ba684d517aca5998615e066345f61829a87cb1ac131701f27eae233c",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/ClusterPt.lean": "97256f9659e179ee0327e4601d3d1e01b520f0d5b8981849a0cd0d97b907c848",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/Compactness/Compact.lean": "7ef84d960ea9d82555538957ff85cdfefd5e1814f626e95d5477810450c2cfd6",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/Order/Compact.lean": "e3d3e63921f09661fc6178857a0a72f28c27d41f7810f66607f24ac5919c7001",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/Algebra/Monoid.lean": "19c98e89b9bde20488cba075b2927832f9c80a3e9fbc9afe8ac3a2a9a80030ec",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Order/Filter/AtTopBot/Basic.lean": "936dd41357a7cf62d95006ec15d8b38d259a3f9df3214d108ee4b856b005260e",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Order/Monotone/Basic.lean": "3d5f6527c1b58eb65c398195fffab5e7ad681f2d5621cb721098197963a99d34",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/Constructions.lean": "4b6e07959c1ac69c061384ddfd4ae7142991051f36afd30e130c1e02331b70aa",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/Algebra/GroupWithZero.lean": "989120f181b074fc7b65ca2416188a67eec4ae251ea29d78fc6b139a8285db2a",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean": "11c6334aeb0f1a4919fce9e9b4b3a4cc65d53e3f19e65b02ae79d215f07aee4d",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Exp.lean": "1dcb27b9ea4dbfea015fd97196f0cb6ac294633be79590dba8af8685d11b03e8",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/LinearAlgebra/Matrix/Rank.lean": "0df19925c641b9d3bbec179130c5af54be7efa28955a668447e0cb51d451a284",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean": "ebe677eb09cc7c2a51402ed26d918d01e547eb5cb00e822d6aadd63acc4ed3cd",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Data/Fintype/Card.lean": "a77eb573a459ee525cfb4ac753dd05968ef2cc831d7549dc4e9036c7a90a1f00"
+  },
+  "scalar_component_preread": {
+    "path": ".work/root-weighted-sqrt-api-preread.json",
+    "sha256": "8b93cdd0368d4a2ba5dc81981e95963bef37c80c932b2413fb05fef143f9c30b",
+    "whole_gate_is_this_record_not_the_preread": true
+  },
+  "prior_frozen_checks": [
+    {
+      "manifest": "results/general/symmetric_complement_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "80a6e0440329db5ba1cb249c32a73832adaf320916f11e24ff6202b695dbd7a6",
+      "files_checked": 153,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/3x3/symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "08a6001fc7cb630386127e5cffe2919291a57c1f05e93a979651a1d5281c4f98",
+      "files_checked": 141,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/symmetric_complement_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "be1bda886e58d497ac9e8b56c66a17f2d4d4a90bf5faf923c16d07c9b281d841",
+      "files_checked": 13,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/3x3/directed_path_boundary_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "6e58d9fdfbc6c18026526c3ad3e898ea95f194efe96c1d371292fba46f0c1b42",
+      "files_checked": 24,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/3x3/diagonal_trace_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "ac1b6a6f1a72969eee0f8d792f35098dbd3759ed09bab4c9ad1ab83d992bb4c5",
+      "files_checked": 68,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/rank_two_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+      "files_checked": 132,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/finite_iterate_convergence_certificate/TERMINAL_ENTRY_LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c9901e6d3be7fdbafd4e775415dc01393e5f47b1865d91ec4b651f9df8dab09",
+      "files_checked": 153,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/produced_posterior_kinetic_payment/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb",
+      "files_checked": 26,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/three_block_symmetric_complement_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "ca79a1d36a5f1d2fe576f64a901a9227fa12e2c72347df8a43c6b0672d02ae53",
+      "files_checked": 8,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/three_block_symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "8aef531f417cfd7bbe7685e2e9d5d66c7949e368f9e1df7805fa0cef18a042cd",
+      "files_checked": 183,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/mxn/positive_column_splitting/LEAN_ALL_SHAPES_SOURCE_MANIFEST.json",
+      "sha256": "572df8054054e5bc4e077345cd721a9d1b2b75a8e64a5dbe1aaa18256e09bea8",
+      "files_checked": 79,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/diagonal_dominant_symmetric_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "f519435d9461edba05dfbb2807f0336c3213fdd29a37244a2496db63a5c41380",
+      "files_checked": 16,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/weighted_diagonal_dominant_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "dd6d79e2c6749087712d78b966f1c29be1139d35f170468e6d19d1cc19d4a429",
+      "files_checked": 13,
+      "mismatches": []
+    }
+  ],
+  "prior_reference_entries_checked_with_overlap": 1009,
+  "README_held": true,
+  "new_Lean_compiler_solver_control_or_numeric_execution": false,
+  "root_live_owned_handles": [],
+  "implementation_scope": "Source and TWO independent whole-cold formal gates remain separate; rootONLYWeightedSqrtResponse after all3routegates."
+}

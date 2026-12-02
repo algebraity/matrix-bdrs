@@ -1,0 +1,27 @@
+{
+  "recorded_utc": "2026-11-17T01:57:33.467097+00:00",
+  "reviewer": "Agent3",
+  "status": "CORRECTION REQUIRED BEFORE IMPLEMENTATION",
+  "reviewed_source": "proofs/general/finite_iterate_convergence_certificate/COFACTOR_DERIVATIVE_ROUTE.md",
+  "reviewed_sha256": "764e5df30521d1859967fe626b2274e4c78003469d615a55963162daf83e8862",
+  "full_sections_read": 6,
+  "defect": {
+    "location": "Section3 pair12 A formula",
+    "claimed": "-99/2+(11/2)*d2-10*d1",
+    "correct": "-99/2+(11/2)*d2",
+    "derivation": "A12=K10*K22-K20*K12=(11/2)*(1+d2)-10*(11/2); d1 occurs only in K11.",
+    "allowed_exact_control": "d0=d2=0,d1=1/2 yields actual-99/2, claimed-109/2."
+  },
+  "other_mathematical_checks": [
+    "Generic unordered-pair quotient derivative sign/orientation and positive denominator formula correct.",
+    "Midpoint-column eta cancellation and z2=1 identities correct.",
+    "Other listed minors, sign upper bounds and B1 smallness bound correct; A12 upper bound unaffected by removing the spurious term.",
+    "Same four ordinary state chain, OLD-full-domain derivative intersection/centered MVT/product and all signed positive-denominator guards correct.",
+    "Finite rational consistency and full7input/inconclusive scope correct; no efficiency or successful cover claim."
+  ],
+  "author_acknowledged_correction": true,
+  "source_current_sha_at_recording": "16f498ee9320eaf6325a6cea922307706d0c9db74bf9c49286a188164844fe72",
+  "compiler_jobs_started": 0,
+  "numerical_jobs_started": 0,
+  "new_source_implementation_authorized_by_this_review": false
+}

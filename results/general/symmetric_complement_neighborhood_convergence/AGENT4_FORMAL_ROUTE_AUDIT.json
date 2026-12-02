@@ -1,0 +1,76 @@
+{
+  "recorded_utc": "2026-11-17T07:16:44.838656+00:00",
+  "reviewer": "agent4_literature",
+  "status": "PASS_FULL_TEN_SECTION_333_LINE_BEFORE_CODE_MATHEMATICAL_SEMANTIC_AND_INSTALLED_API_GATE",
+  "route": "proofs/general/symmetric_complement_neighborhood_convergence/FORMAL_ROUTE.md",
+  "sha256": "fe1a9d5c1cd26541af758fb4f582f820ff9bad73f64d825e2f253e13614e83ea",
+  "lines": 333,
+  "scope": "Generic physical ALL-pairs openness implication with explicit base positive fixed column/all-pairs inputs; final literal Ka=J-aI,0<=a<1, arbitrary base C>0 derives every such input. Ambient nearby raw(H,r,c) positive, nonsymmetric/nonuniform allowed; SAME original v/total/margins at equal-total nearby data. No effective radius, a=1, unformalized block base or unrestricted positive theorem.",
+  "checks": [
+    "Entire route read; actual PhysicalNeighborhood/GenericNeighborhood/OriginalNeighborhood bodies reread against proposed calls. The rank<=2 call is replaced only by explicit generic base inputs, then final Ka client discharges them via held08a6; no rank-two theorem instantiated on rank-three Ka.",
+    "Actual positive_fixed_column_has_contracting_pair_frame supplies ONE base frame and q<1. BoxParameters changes only parameter topology; Euclidean contraction space/frame remain fixed under nearby target variation. True Frechet derivative and joint C1 inputs derive from held physical APIs.",
+    "ONE common compact convex TWO-step absorber is supplied by exact box_common_absorber for ALL box parameters and ALL starting pairs. Base ALL-pair attraction covers its complete boundary, not just original current-ones slice.",
+    "Unchanged global_attraction_neighborhood derives closed local Banach ball/moving fixed point, base invariant smaller ball, compact finite-cover uniform entry and finite-iterate joint continuity transfer. No uniform asymptotic convergence, moving point, local basin or entry premise is assumed.",
+    "Installed Convex mean-value theorem, generalized_tube_lemma and IsOpen.isOpenMap_subtype_val signatures match calls. Positive-box subtype image is truly ambient open, and physical fixed pair/all-pair convergence pull back by same inverse linear equivalence.",
+    "Final Ka common-target scale requires exact actual log-column function equality for positive exp inputs and both output/anchor coordinates. Held sinkhorn_uniform_eq derives that equality before transferring entire pair iterates. a=0 branch remains covered; a=1 excluded.",
+    "Original API accepts the derived all-pair limit and equality of ORIGINAL nearby target totals, constructs SAME canonical Q0=1/v,Q1=ones, and proves BOTH individual margins/positive factors of SAME H. Nearby C may vary from base C; no unequal-total raw fixed column is asserted.",
+    "Source family is a separate thin adapter; no held PhysicalNeighborhood/OriginalNeighborhood refactoring or block-lift analytic axiom is permitted. Cold/hash/axiom gates remain separate from this BEFORE-CODE route gate."
+  ],
+  "actual_api_pins": {
+    "lean/general/rank_two_neighborhood_convergence/ParameterBox.lean": "e3fe1f85f1f428649f850e3b831010420953242d6c3247817d5524b8f1f20e1a",
+    "lean/general/rank_two_neighborhood_convergence/CompactFiniteEntry.lean": "21807b5ee669d8f75c4987a43ba6ac56796a921611bccccc77148f2116c6acf8",
+    "lean/general/rank_two_neighborhood_convergence/GenericNeighborhood.lean": "b3326c0a18d0aed8cd960d3931ee0a4fe3e053c76aab33e26d04e21bcb0f7ae4",
+    "lean/general/rank_two_neighborhood_convergence/PhysicalNeighborhood.lean": "6f33a5bc44945b5749a5f667c2d66bebf6c27b7fff236515edc121cb873e675d",
+    "lean/general/rank_two_neighborhood_convergence/OriginalNeighborhood.lean": "477e9d46a3fe9015a217fa32b651617a0cfa2eff882cf4abff474c926f33026a",
+    "lean/general/rank_two_neighborhood_convergence/PhysicalLocalCoordinates.lean": "88a649a40fa16b15e0fc3822257a33d10fe5f206cb899f12a9cd6b06f46d545c",
+    "lean/general/rank_two_neighborhood_convergence/PhysicalPairSmooth.lean": "448165befdaa02aaf60c87a2da4bef07ffef6926b07bc7405732fd85ce160160",
+    "lean/general/rank_two_neighborhood_convergence/ConjugatedPhysicalFamily.lean": "45e7390a533f7e631634c83ced2cd9f6655f43150a750a5b44d678073299c0a2",
+    "lean/general/rank_two_neighborhood_convergence/CoordinateConjugacy.lean": "383718b8e9c4dd1f7e48fec01f80b4afe15b775326f183d543ce59ee7164596c",
+    "lean/general/rank_two_neighborhood_convergence/UniformAbsorber.lean": "03f2b6f65d5735597720e89771a16204031b67efb3d51bd6433325ca9c6cc874",
+    "lean/general/rank_two_neighborhood_convergence/FixedBallAttraction.lean": "4102f2e027b548cf2d5d11dc70fc3e9b64fbcc22571c12d6db15d31230913941",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+    "lean/3x3/symmetric_complement_convergence/ComplementParameters.lean": "0000776adc225f36bb1b7b65347de6a53d176cd42792d9c5e9735fa7233c610e",
+    "lean/3x3/symmetric_complement_convergence/ComplementLocalBasin.lean": "968ce2895af89912e1348ca74aa2eb6eff5ba9adbd85bd39e51e294c1b931d76",
+    "lean/3x3/symmetric_complement_convergence/ComplementAllPairs.lean": "82badd2f0ee31283193b91b4d6cd9a36d18e31586842dd391b43d3b67fa4678b",
+    "lean/3x3/symmetric_complement_convergence/ComplementOriginalConvergence.lean": "38ee00243a63383d0ce7b8f822e04aef1dd334ff06ef57bfe4ca24737ae30b46"
+  },
+  "installed_api_pins": {
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/MeanValue.lean": "0f10e5afeb80809192b023486b09e98939d0a6bd0920ab3882bddb41a715d947",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/Constructions.lean": "4b6e07959c1ac69c061384ddfd4ae7142991051f36afd30e130c1e02331b70aa",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/Compactness/Compact.lean": "7ef84d960ea9d82555538957ff85cdfefd5e1814f626e95d5477810450c2cfd6"
+  },
+  "all_api_pins_match": true,
+  "prior_frozen_packages": [
+    {
+      "manifest": "results/3x3/symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "08a6001fc7cb630386127e5cffe2919291a57c1f05e93a979651a1d5281c4f98",
+      "files_checked": 141,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/rank_two_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+      "files_checked": 132,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/symmetric_complement_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "be1bda886e58d497ac9e8b56c66a17f2d4d4a90bf5faf923c16d07c9b281d841",
+      "files_checked": 13,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/finite_iterate_convergence_certificate/TERMINAL_ENTRY_LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c9901e6d3be7fdbafd4e775415dc01393e5f47b1865d91ec4b651f9df8dab09",
+      "files_checked": 153,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/produced_posterior_kinetic_payment/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb",
+      "files_checked": 26,
+      "mismatches": []
+    }
+  ],
+  "execution": "Read/hash/API authentication only; no new Lean, compiler, solver, control, interval or numerical execution."
+}

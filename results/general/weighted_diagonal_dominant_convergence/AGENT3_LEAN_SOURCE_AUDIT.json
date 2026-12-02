@@ -1,0 +1,456 @@
+{
+  "recorded_utc": "2026-11-17T09:39:18.869058+00:00",
+  "reviewer": "Agent3",
+  "status": "PASS_FULL_FINAL_SEVENTEEN_BODY_MATHEMATICS_SEMANTICS_ACTUAL_API_DRIVER_AND_FROZEN_HASH_GATE",
+  "manifest": {
+    "path": "results/general/weighted_diagonal_dominant_convergence/LEAN_SOURCE_MANIFEST.json",
+    "sha256": "b1c251027c1e561726ef6180e0852e785e7c42f99f31a9d76761cdef050e2f17"
+  },
+  "all17_complete_new_bodies_read": true,
+  "new_source_lines": 1915,
+  "source_hash_checks": {
+    "lean/general/dynamics/Cycle.lean": true,
+    "lean/general/dynamics/Dynamics.lean": true,
+    "lean/general/projective_reduction/ProjectiveReduction.lean": true,
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedParameters.lean": true,
+    "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean": true,
+    "lean/2xn/conditional_kappa_sign/GramMoments.lean": true,
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteSums.lean": true,
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedResponse.lean": true,
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteTrace.lean": true,
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedHistory.lean": true,
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedSqrtResponse.lean": true,
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteLoss.lean": true,
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedContinuity.lean": true,
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedCompact.lean": true,
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedStorageLower.lean": true,
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedTrace.lean": true,
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedConvergence.lean": true,
+    "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean": true,
+    "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean": true,
+    "lean/general/marginal_overlap_convergence/LogPath.lean": true,
+    "lean/general/marginal_overlap_convergence/Oscillation.lean": true,
+    "lean/general/marginal_overlap_convergence/GlobalConvergence.lean": true,
+    "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean": true,
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedAllPairs.lean": true,
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedOriginal.lean": true,
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedGauge.lean": true,
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedRank.lean": true,
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedSymmetricClients.lean": true,
+    "code/general/weighted_diagonal_dominant_convergence/check_lean.sh": true,
+    "code/general/lean/check.sh": true,
+    "proofs/general/weighted_diagonal_dominant_convergence/PROOF.md": true,
+    "proofs/general/weighted_diagonal_dominant_convergence/FORMAL_ROUTE.md": true,
+    "proofs/general/diagonal_dominant_symmetric_convergence/TRACE_ENTROPY_INEQUALITY.md": true,
+    "proofs/general/diagonal_dominant_symmetric_convergence/PROOF.md": true,
+    "results/general/weighted_diagonal_dominant_convergence/ANALYTIC_SOURCE_MANIFEST.json": true,
+    "results/general/diagonal_dominant_symmetric_convergence/ANALYTIC_SOURCE_MANIFEST.json": true,
+    "results/general/weighted_diagonal_dominant_convergence/AGENT3_FORMAL_ROUTE_SOURCE_CHECK.json": true,
+    "results/general/weighted_diagonal_dominant_convergence/ROOT_FORMAL_ROUTE_FINAL_GATES.json": true,
+    "results/general/weighted_diagonal_dominant_convergence/ROOT_FORMAL_ROUTE_AUDIT.json": true,
+    "results/general/weighted_diagonal_dominant_convergence/AGENT2_FORMAL_ROUTE_AUDIT.json": true,
+    "results/general/weighted_diagonal_dominant_convergence/AGENT4_FORMAL_ROUTE_AUDIT.json": true
+  },
+  "actual_dependency_order": [
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedParameters.lean",
+    "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean",
+    "lean/2xn/conditional_kappa_sign/GramMoments.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteSums.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedResponse.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteTrace.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedHistory.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedSqrtResponse.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteLoss.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedContinuity.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedCompact.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedStorageLower.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedTrace.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedConvergence.lean",
+    "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean",
+    "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean",
+    "lean/general/marginal_overlap_convergence/LogPath.lean",
+    "lean/general/marginal_overlap_convergence/Oscillation.lean",
+    "lean/general/marginal_overlap_convergence/GlobalConvergence.lean",
+    "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedAllPairs.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedOriginal.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedGauge.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedRank.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedSymmetricClients.lean"
+  ],
+  "actual_import_edges": [
+    [
+      "lean/general/dynamics/Dynamics.lean",
+      "lean/general/dynamics/Cycle.lean"
+    ],
+    [
+      "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "lean/general/dynamics/Dynamics.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedParameters.lean",
+      "lean/general/projective_reduction/ProjectiveReduction.lean"
+    ],
+    [
+      "lean/2xn/conditional_kappa_sign/GramMoments.lean",
+      "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteSums.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedParameters.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteSums.lean",
+      "lean/2xn/conditional_kappa_sign/GramMoments.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedResponse.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteSums.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteTrace.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedResponse.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedHistory.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteTrace.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteLoss.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteTrace.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteLoss.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedSqrtResponse.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedContinuity.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteLoss.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedCompact.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedHistory.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedCompact.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedContinuity.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedStorageLower.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteSums.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedTrace.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedHistory.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedTrace.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteLoss.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedTrace.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedStorageLower.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedConvergence.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedCompact.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedConvergence.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedTrace.lean"
+    ],
+    [
+      "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean",
+      "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean"
+    ],
+    [
+      "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean",
+      "lean/general/dynamics/Cycle.lean"
+    ],
+    [
+      "lean/general/marginal_overlap_convergence/LogPath.lean",
+      "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean"
+    ],
+    [
+      "lean/general/marginal_overlap_convergence/Oscillation.lean",
+      "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean"
+    ],
+    [
+      "lean/general/marginal_overlap_convergence/GlobalConvergence.lean",
+      "lean/general/marginal_overlap_convergence/LogPath.lean"
+    ],
+    [
+      "lean/general/marginal_overlap_convergence/GlobalConvergence.lean",
+      "lean/general/marginal_overlap_convergence/Oscillation.lean"
+    ],
+    [
+      "lean/general/marginal_overlap_convergence/GlobalConvergence.lean",
+      "lean/general/projective_reduction/ProjectiveReduction.lean"
+    ],
+    [
+      "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean",
+      "lean/general/marginal_overlap_convergence/GlobalConvergence.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedAllPairs.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedConvergence.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedAllPairs.lean",
+      "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedOriginal.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedAllPairs.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedGauge.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedOriginal.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedRank.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedGauge.lean"
+    ],
+    [
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedSymmetricClients.lean",
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedRank.lean"
+    ]
+  ],
+  "actual_literal_driver_order": [
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedParameters.lean",
+    "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean",
+    "lean/2xn/conditional_kappa_sign/GramMoments.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteSums.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedResponse.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteTrace.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedHistory.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedSqrtResponse.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteLoss.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedContinuity.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedCompact.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedStorageLower.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedTrace.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedConvergence.lean",
+    "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean",
+    "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean",
+    "lean/general/marginal_overlap_convergence/LogPath.lean",
+    "lean/general/marginal_overlap_convergence/Oscillation.lean",
+    "lean/general/marginal_overlap_convergence/GlobalConvergence.lean",
+    "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedAllPairs.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedOriginal.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedGauge.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedRank.lean",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedSymmetricClients.lean"
+  ],
+  "actual_named_axiom_print_commands": [
+    "BDRS.WeightedDiagonalDominant.weighted_all_pairs_attracted",
+    "BDRS.WeightedDiagonalDominant.history_pair_mem_tail",
+    "BDRS.WeightedDiagonalDominant.finiteLoss_continuousAt",
+    "BDRS.WeightedDiagonalDominant.history_pair_converges",
+    "BDRS.WeightedDiagonalDominant.weighted_history_profile_converges",
+    "BDRS.WeightedDiagonalDominant.response_rootDefect_bound",
+    "BDRS.WeightedDiagonalDominant.finiteLoss_nonneg",
+    "BDRS.WeightedDiagonalDominant.finiteLoss_eq_zero_iff",
+    "BDRS.WeightedDiagonalDominant.cauchy_sqrt_div",
+    "BDRS.WeightedDiagonalDominant.cauchy_ratio_product",
+    "BDRS.WeightedDiagonalDominant.log_mean_eq_constant",
+    "BDRS.WeightedDiagonalDominant.finiteTrace_lower",
+    "BDRS.WeightedDiagonalDominant.gauged_response",
+    "BDRS.WeightedDiagonalDominant.gauged_history_profile_converges",
+    "BDRS.WeightedDiagonalDominant.weighted_gauged_original_limit",
+    "BDRS.WeightedDiagonalDominant.weighted_gauged_original_converges",
+    "BDRS.WeightedDiagonalDominant.history_produced",
+    "BDRS.WeightedDiagonalDominant.historyA_as_ratio",
+    "BDRS.WeightedDiagonalDominant.history_next_ratio",
+    "BDRS.WeightedDiagonalDominant.weighted_original_limit",
+    "BDRS.WeightedDiagonalDominant.weighted_original_converges",
+    "BDRS.WeightedDiagonalDominant.kernel_pos",
+    "BDRS.WeightedDiagonalDominant.kernel_rowDen",
+    "BDRS.WeightedDiagonalDominant.weighted_kernel_rank",
+    "BDRS.WeightedDiagonalDominant.weighted_gauged_rank",
+    "BDRS.WeightedDiagonalDominant.weighted_response",
+    "BDRS.WeightedDiagonalDominant.responseRatio_mean",
+    "BDRS.WeightedDiagonalDominant.response_input_ratio",
+    "BDRS.WeightedDiagonalDominant.reciprocalMean_lower",
+    "BDRS.WeightedDiagonalDominant.sqrtResponse_hasDerivAt",
+    "BDRS.WeightedDiagonalDominant.sqrtResponseSlope_lower",
+    "BDRS.WeightedDiagonalDominant.sqrtResponse_strictMono",
+    "BDRS.WeightedDiagonalDominant.sqrtResponse_sq_gap",
+    "BDRS.WeightedDiagonalDominant.log_reciprocal_row_lower",
+    "BDRS.WeightedDiagonalDominant.mean_log_reciprocal_row_lower",
+    "BDRS.WeightedDiagonalDominant.storage_lower",
+    "BDRS.WeightedDiagonalDominant.heterogeneous_original_limit",
+    "BDRS.WeightedDiagonalDominant.heterogeneous_limit_positive_factors",
+    "BDRS.WeightedDiagonalDominant.heterogeneous_kernel_rank",
+    "BDRS.WeightedDiagonalDominant.uniform_original_limit",
+    "BDRS.WeightedDiagonalDominant.uniform_limit_positive_factors",
+    "BDRS.WeightedDiagonalDominant.uniform_kernel_rank",
+    "BDRS.WeightedDiagonalDominant.historyGamma_drift",
+    "BDRS.WeightedDiagonalDominant.historyGamma_lower",
+    "BDRS.WeightedDiagonalDominant.history_loss_tendsto_zero"
+  ],
+  "actual_project_and_installed_API_checks": {
+    "lean/general/dynamics/Cycle.lean": true,
+    "lean/general/dynamics/Dynamics.lean": true,
+    "lean/general/projective_reduction/ProjectiveReduction.lean": true,
+    "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean": true,
+    "lean/2xn/conditional_kappa_sign/GramMoments.lean": true,
+    "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean": true,
+    "lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalCalibration.lean": true,
+    "lean/mxn/row_direction_reduction/GroupedRows.lean": true,
+    "lean/general/three_block_symmetric_complement_convergence/BlockColumnAlgebra.lean": true,
+    "lean/2xn/balanced_logit_force_energy/CompactDescent.lean": true,
+    "code/general/lean/check.sh": true,
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Convex/Jensen.lean": true,
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Convex/SpecificFunctions/Basic.lean": true,
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Convex/Function.lean": true,
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Sqrt.lean": true,
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Real/Sqrt.lean": true,
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/MeanValue.lean": true,
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/Mul.lean": true,
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/Inv.lean": true,
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/Pow.lean": true,
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/Add.lean": true,
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/Basic.lean": true,
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/Order/MonotoneConvergence.lean": true,
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/ClusterPt.lean": true,
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/Compactness/Compact.lean": true,
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/Order/Compact.lean": true,
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/Algebra/Monoid.lean": true,
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Order/Filter/AtTopBot/Basic.lean": true,
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Order/Monotone/Basic.lean": true,
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/Constructions.lean": true,
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/Algebra/GroupWithZero.lean": true,
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean": true,
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Exp.lean": true,
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/LinearAlgebra/Matrix/Rank.lean": true,
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean": true,
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Data/Fintype/Card.lean": true
+  },
+  "prior_frozen_checks": [
+    {
+      "manifest": "results/general/symmetric_complement_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "entries_checked": 153,
+      "sha256": "80a6e0440329db5ba1cb249c32a73832adaf320916f11e24ff6202b695dbd7a6",
+      "mismatches": []
+    },
+    {
+      "manifest": "results/3x3/symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "entries_checked": 141,
+      "sha256": "08a6001fc7cb630386127e5cffe2919291a57c1f05e93a979651a1d5281c4f98",
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/symmetric_complement_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "entries_checked": 13,
+      "sha256": "be1bda886e58d497ac9e8b56c66a17f2d4d4a90bf5faf923c16d07c9b281d841",
+      "mismatches": []
+    },
+    {
+      "manifest": "results/3x3/directed_path_boundary_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "entries_checked": 24,
+      "sha256": "6e58d9fdfbc6c18026526c3ad3e898ea95f194efe96c1d371292fba46f0c1b42",
+      "mismatches": []
+    },
+    {
+      "manifest": "results/3x3/diagonal_trace_convergence/LEAN_SOURCE_MANIFEST.json",
+      "entries_checked": 68,
+      "sha256": "ac1b6a6f1a72969eee0f8d792f35098dbd3759ed09bab4c9ad1ab83d992bb4c5",
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/rank_two_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "entries_checked": 132,
+      "sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/finite_iterate_convergence_certificate/TERMINAL_ENTRY_LEAN_SOURCE_MANIFEST.json",
+      "entries_checked": 153,
+      "sha256": "9c9901e6d3be7fdbafd4e775415dc01393e5f47b1865d91ec4b651f9df8dab09",
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/produced_posterior_kinetic_payment/LEAN_SOURCE_MANIFEST.json",
+      "entries_checked": 26,
+      "sha256": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb",
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/three_block_symmetric_complement_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "entries_checked": 8,
+      "sha256": "ca79a1d36a5f1d2fe576f64a901a9227fa12e2c72347df8a43c6b0672d02ae53",
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/three_block_symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "entries_checked": 183,
+      "sha256": "8aef531f417cfd7bbe7685e2e9d5d66c7949e368f9e1df7805fa0cef18a042cd",
+      "mismatches": []
+    },
+    {
+      "manifest": "results/mxn/positive_column_splitting/LEAN_ALL_SHAPES_SOURCE_MANIFEST.json",
+      "entries_checked": 79,
+      "sha256": "572df8054054e5bc4e077345cd721a9d1b2b75a8e64a5dbe1aaa18256e09bea8",
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/diagonal_dominant_symmetric_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "entries_checked": 16,
+      "sha256": "f519435d9461edba05dfbb2807f0336c3213fdd29a37244a2496db63a5c41380",
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/weighted_diagonal_dominant_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "entries_checked": 13,
+      "sha256": "dd6d79e2c6749087712d78b966f1c29be1139d35f170468e6d19d1cc19d4a429",
+      "mismatches": []
+    }
+  ],
+  "prior_reference_entries_checked_with_overlap": 1009,
+  "inherited_sources_authenticated": 11,
+  "root_helper_source_gates": {
+    "WeightedSqrtResponse": "113dc4ca24580f47b39d7306fc2094348a87f6ab5bd613a9bc7dd3c7275dc6ee",
+    "WeightedStorageLower": "3be84a1bf958e4a7ebbabe1f290b7e308c8390da9ad174e0a436d3aea6f1121e"
+  },
+  "semantic_checks": [
+    "Every finite real-positive target weight and b>=0,including b0/singleton.",
+    "Literal C*c row factor/transpose denominator and common C cancellation, actual rho mean1.",
+    "Same fixed V all-real square-root coercivity and correct negative numerator orientation in A/B.",
+    "Strict log-Jensen equality yields unique zero p=z=ones without supplied strict derivative or bpositive premise.",
+    "Canonical zero-based p/z/Gamma shift n+2, raw identical WZ old/next traces and FULL signed KL drift.",
+    "Sharp logS lower storage is derived for actual positive R; no energy/work hypothesis.",
+    "p lower all n0; z bound only after TWO produced outputs; only ContinuousAt at positive compact cluster points.",
+    "Whole positive-pair/projective and actual anchored-log attraction; SAME original C/v reconstruction, positive factors and BOTH margins.",
+    "Exact gauges use actual e*Q with arbitrary positive seeds; final gauge original theorem has no canonical-current-one restriction.",
+    "Heterogeneous targets are precisely reciprocal-beta matching weights; uniform weighted parameter is b_uniform/card I.",
+    "Ordinary full rank is derived algebraically; no rank-only or arbitrary independent-target conclusion."
+  ],
+  "peer_source_gate_hashes_at_author_audit": {
+    "AGENT2_LEAN_SOURCE_AUDIT.json": "65009b38e0c90d9bf11e3dc90868538bd9617a8243ae15460257abe87d658b7e",
+    "AGENT4_LEAN_AUDIT.json": "f20f64d61b129c440917e37f2191279caa452d2645be3332d168f113ae514345",
+    "AGENT4_LEAN_FROZEN_CHECK.json": "db5ac2ca4636eb42b0046ed82dcf31765015e1a83de372c18af78c37265f8fdf",
+    "ROOT_LEAN_SOURCE_AUDIT.json": "ec3d7c752ab36af2f29fcac125435cda71ec45ff8b8e3222a2fee71d5a586df2"
+  },
+  "own_whole_cold_receipt": {
+    "path": "results/general/weighted_diagonal_dominant_convergence/AGENT3_LEAN_REBUILD.json",
+    "sha256": "9c045f6765004a104ee425ba3364d8f7b83abd1f4639e55f4d8d36c5d995ee8c",
+    "actual_handle": 75840,
+    "actual_exit": 0,
+    "terminal_consumed": true,
+    "module_count": 28,
+    "file_count": 41,
+    "raw_and_unique_allowed_reports": 67,
+    "all45_named_tops_exact_Std3": true
+  },
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "scope": "ANY finite nonempty label type, arbitrary positive REAL probability weights c, b>=0 and C>0: literal H_ij=c_j+b*delta_ij at BOTH ORIGINAL targets C*c, EVERY positive original auxiliary and ALL positive cumulative pairs converge. Derives exact SAME-H limit C*c_i*H_ij/(1+b), positive factors and BOTH original margins. Exact arbitrary positive row/column gauges, heterogeneous symmetric J+diag(beta_i) at matching targets proportional1/beta_i, and literal uniform J+b_uniform I on ANY finite dimension are unconditional clients. Full ordinary rank is DERIVED for b>0. No supplied scalar/energy/inverse/entry/compactness/decay/velocity/work/budget/future-history or rank-only premise. No independent arbitrary targets or unrestricted positive-kernel convergence claim.",
+  "separate_root_whole_cold_and_final_reconciliation": "Parent owns and closes separately; this is the complete author source gate, not a claim of its runtime terminal."
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "agent": "Agent2",
+  "completed_at_utc": "2026-11-17 02:50:47 UTC",
+  "verdict": "PASS",
+  "source": {
+    "path": "proofs/general/two_reversible_row_metrics/UNIFORM_CORNER_IMPULSE_BOUNDS.md",
+    "sha256": "0e45f715ac44df60fea5972341dbe1dab2566be3c7360d2926e9cd34e2998fd2",
+    "sections": 6,
+    "lines": 193
+  },
+  "checks": [
+    "Exact Ai_next>=Ai^2/Ai_previous+2 implies second difference>=2. Choosing a minimum of any finite block and telescoping the two available monotone difference sequences gives the stated2+k(k-1) lower bounds and reciprocal sum<=7/2. This includes endpoint or adjacent repeated minima; exhausting finite blocks gives the forward and two-sided cases without an incoming limit assumption.",
+    "Both literal maps give the stated inequality with a strictly positive other-channel term. Produced Ai>2 follows directly from the ordinary output formulas; it is stronger than the star sigma<1 condition alone. The n>=2 produced-block indices and n>=1 force indices align.",
+    "The star exact identity pi_i=(1+sum pi)/Ai_next gives pi_i<3/Ai_next. Summed log(1+sum pi)<=sum pi and both reciprocal budgets give common-high total log impulse<=21 on any forward history or full collision.",
+    "Complete incoming escape implies each incoming low velocity is no larger than the common high; the backward geometric-ratio contradiction proves this premise instead of assuming it independently. The decreasing trace, positive impulse bound and forward outgoing ordering yield every outgoing coordinate in[exp(-21)h_in,3h_in], hence the stated absolute diameter.",
+    "For the fork wi=u_next/(1-u_next)<2/Ai_next gives each high impulse<=7. Its incoming low ordering, trace and outgoing order give the stated spectator-sensitive bound. The high-high spread is correctly retained; no universal absolute three-velocity diameter follows for a fork.",
+    "All uniform claims refer to the literal nonnegative boundary models. Their transfer through positive-epsilon layers, fast-input changes and accumulated errors, and eventual entry into the actual outgoing-slow threshold remain explicit obligations."
+  ],
+  "execution_attribution": {
+    "paper_and_stdlib_hash_reads_only": true,
+    "code_controls_numeric_trajectory_interval_evaluations": 0,
+    "solver_or_compiler_runs": 0
+  },
+  "scope": "Full analytic peer gate; no finite-positive-epsilon or unrestricted rank-three convergence conclusion."
+}

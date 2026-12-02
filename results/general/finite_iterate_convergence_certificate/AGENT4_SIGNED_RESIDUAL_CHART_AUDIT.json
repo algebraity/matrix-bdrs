@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-17T01:15:09.884266+00:00",
+  "reviewer": "Agent4",
+  "proof": "proofs/general/finite_iterate_convergence_certificate/SIGNED_RESIDUAL_CHART.md",
+  "sha256": "400d26dea43757fb3cb22d29fa27fe70bb17cf1473730c8bb7d7707d91abcf4d",
+  "sections_read": 8,
+  "lines_read": 354,
+  "local_links": [
+    {
+      "target": "CALIBRATION_ROUTE.md",
+      "sha256": "6a89a0750d9908366858e6caf84336446394fa17c117885323ab1f31f817b4e2"
+    }
+  ],
+  "checks": [
+    "Literal independent diagonal increments 0<=d_i<=delta<=1/2, uniform original equal-total targets (C/3,C/3,C/3), positive full physical column map; common target scale cancels.",
+    "Rational smooth full-dimensional chart q=(1/x,1/((x+1)/2+e),1), signed residual, determinant 1/(x^2*s^2)>0.",
+    "Same-input eta=(-d0/2,d1,-d2/2), exact output residual N/D2; weighted x ratio in [1/10,10] and |N/D2|<=delta for EVERY positive input.",
+    "Entire compact convex signed absorber R_delta^2 lies in the positive chart domain with s,t>=1/20; invariant and absorbing after TWO updates; no residual coordinate deleted.",
+    "Extrapolation z=(y/x^2,t/s^2,1), all four ordinary partials in (9), quotient and reciprocal chain rules, exact OLD-current bottom copy; parameters held fixed for state differentiation.",
+    "Explicit eta numerator yields E and all ordinary E derivatives O(delta) uniformly; no illegal interval cancellation or positive residual lower bound.",
+    "Actual ordered ordinary-chart DG product certifies G^M, not old LOG-Jacobian/B product; full product norm<=1/2 implies Banach plus commutation and all history convergence.",
+    "Original Q0=1/v0,Q1=1 prefix covered; fixed pair yields actual positive q, equality of ORIGINAL totals forces lambda=1 and both original marginals/SAME K are retained.",
+    "Completeness first fixes thick B_(1/2), uses proved ALL-pairs rank-two attraction and zero-safe local stability; finite entry plus q^k L^N makes ordinary infinity derivative small; only then shrink whole parameter box and restrict thin absorber.",
+    "Signed outward interval graph needs only x,s,m_i,D2 positivity; valid absorber intersections never differentiate endpoints or omit actual states.",
+    "Fixed positive rational weighted ABSOLUTE widths cover zero-containing parameters and signed residuals; both closed children, all seven independent source coordinates, fair tie order and finite full-tree accounting.",
+    "Uniform finite rational consistency with positive denominator minima; strict 1/24 entry error makes all row sums below 1/2; fair variation of M,delta,p,mesh/depth/resources supplies semidecision completeness.",
+    "New ordinary-coordinate schema and independent signed/nonzero-parameter controls are required before implementation; all old natural/centered/LOG/f548 source versions and inconclusive records remain separate."
+  ],
+  "execution": "Full eight-section paper read and hand algebra/source hashing only. No module import, symbolic/numerical calculation, interval evaluation, control, cover, solver, trajectory or compiler execution.",
+  "scope": "Before-code mathematical route only. No accepted finite cover, positive numerical global radius, rank-three convergence instance or code-speed claim."
+}

@@ -1,0 +1,27 @@
+{
+  "recorded_utc": "2026-11-17T06:46:14.154958+00:00",
+  "owner": "root",
+  "status": "PASS_INCREMENTAL_ONLY",
+  "source": "lean/3x3/symmetric_complement_convergence/ComplementLocalBasin.lean",
+  "source_sha256": "968ce2895af89912e1348ca74aa2eb6eff5ba9adbd85bd39e51e294c1b931d76",
+  "source_lines": 120,
+  "root_terminal_consumed_compilers": [
+    {
+      "session_id": 43080,
+      "exit_code": 1,
+      "reason": "pair-zero rewrite and explicit closed-ball membership only; not promoted"
+    },
+    {
+      "session_id": 56553,
+      "exit_code": 0,
+      "log": ".work/root-complement-local-basin-v2.log",
+      "named_tops_Std3": [
+        "BDRS.SymmetricComplement.actual_log_pair_zero",
+        "BDRS.SymmetricComplement.actual_open_local_basin"
+      ],
+      "diagnostics": []
+    }
+  ],
+  "root_active_compilers": [],
+  "semantic_scope": "Actual positive kernel a<1 derives open zero basin; no local stability/frame/basin premise. No global family or clean-build claim."
+}

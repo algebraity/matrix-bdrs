@@ -1,0 +1,128 @@
+{
+  "reviewer": "Agent2",
+  "reviewed_at_utc": "2026-11-17T06:57:13.253191+00:00",
+  "status": "PASS_FULL_17_BODY_MATHEMATICAL_SEMANTIC_ACTUAL_API_DRIVER_AND_FROZEN_SOURCE_GATE",
+  "manifest": "results/3x3/symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+  "manifest_sha256": "08a6001fc7cb630386127e5cffe2919291a57c1f05e93a979651a1d5281c4f98",
+  "new_sources_fully_read": 17,
+  "new_source_lines_fully_read": 2007,
+  "frozen_files_checked": 141,
+  "dependency_modules_checked": 134,
+  "local_import_edges_reconstructed": 200,
+  "named_tops_checked": 21,
+  "new_source_pins": {
+    "lean/3x3/symmetric_complement_convergence/ComplementAllPairs.lean": "82badd2f0ee31283193b91b4d6cd9a36d18e31586842dd391b43d3b67fa4678b",
+    "lean/3x3/symmetric_complement_convergence/ComplementAxis.lean": "7103f9b63f0aa00a026f4c9af5f95e89be9fa065ce947f1d20fed0d245bc2d15",
+    "lean/3x3/symmetric_complement_convergence/ComplementAxisScalar.lean": "d2420f6276c5ea8defe1e6dba185c54029fa61bd11250d8dda00279ff74ce0e8",
+    "lean/3x3/symmetric_complement_convergence/ComplementClusterEntry.lean": "6bfac6fcec61b5878516041750d631a1b83ae7859f508e5e247a616d4d791531",
+    "lean/3x3/symmetric_complement_convergence/ComplementFiveLabels.lean": "4585f3bee216b0d81f7b8a277277a350aff0b5dd1d2c1ad1d28a9c4f1ead73a7",
+    "lean/3x3/symmetric_complement_convergence/ComplementLocalBasin.lean": "968ce2895af89912e1348ca74aa2eb6eff5ba9adbd85bd39e51e294c1b931d76",
+    "lean/3x3/symmetric_complement_convergence/ComplementLogResponse.lean": "e349e3798bd382082aa9e8fc92e1ee36ac3a8c82414e877388c37a49728b6736",
+    "lean/3x3/symmetric_complement_convergence/ComplementOriginalConvergence.lean": "38ee00243a63383d0ce7b8f822e04aef1dd334ff06ef57bfe4ca24737ae30b46",
+    "lean/3x3/symmetric_complement_convergence/ComplementPairPowers.lean": "be8d3e323864d093bd227428c00c052013791a5656c87ad81d1e9791ed071613",
+    "lean/3x3/symmetric_complement_convergence/ComplementPairStorage.lean": "01ea13bbe75daae73cd60558e4eeaf142ccf134ed8275a619bb6dc65e311393b",
+    "lean/3x3/symmetric_complement_convergence/ComplementParameters.lean": "0000776adc225f36bb1b7b65347de6a53d176cd42792d9c5e9735fa7233c610e",
+    "lean/3x3/symmetric_complement_convergence/ComplementProducedSynchronization.lean": "d72408860f7085a133f80d4496a62f074c8d93103e786ec4345e0c5c252ae30a",
+    "lean/3x3/symmetric_complement_convergence/ComplementResponse.lean": "66dea886674eb98ecf82d9b7a659c7ac660cd581e740a4267280545a02d3bd66",
+    "lean/3x3/symmetric_complement_convergence/ComplementResponseAlgebra.lean": "bd4db216328d69c173b4226394c412a32eef4e264fa13ddcbc00785a99df3c99",
+    "lean/3x3/symmetric_complement_convergence/ComplementResponseBounds.lean": "f6ad3a2615ad218299b6325b9f48e5ca3796f28d13b51dd4a66b88ee0f41b891",
+    "lean/3x3/symmetric_complement_convergence/ComplementSector.lean": "2499cbb17304853c3104201d86f86f7b2e9bbad99dd29dae8830a9325c42cb01",
+    "lean/3x3/symmetric_complement_convergence/ComplementSynchronization.lean": "1e271dc51757575dc73804a8da4b3e23ea3c2db47725d15e73f444438d937de9"
+  },
+  "checks": [
+    "All seventeen new source bodies were fully read, including the literal parameter/denominator binding and final all-pairs/original leaves. Exact P1/P2 polynomial inequalities bind the SAME actual Sinkhorn sums; signs and denominators remain guarded, including ties and rank one.",
+    "Actual Phi derivatives and convex endpoint sector are derived. The large bootstrap logarithm margin is reduced to exact kernel-checkable integer normalization rather than numerical arithmetic.",
+    "ALL base powers and sharp box bounds are proved by modal energy plus finite initial cases and a monotone infinite-tail estimate. Real sSup operations have the required bounded/nonempty guards. Every actual gain is derived in [0,11/16]; no gain premise is retained.",
+    "Physical extrapolated log gaps have the exact 2*current-previous order. The invariant tube/geometric storage proof covers arbitrary label changes. The five-state combinatorics are instantiated on actual produced Q2..Q6, so one FIXED distinct coordinate pair synchronizes through the whole tail.",
+    "AxisScalar derives continuity, strict monotonicity, bounded range, global kappa<1 and the literal Mobius recurrence before calling the unchanged ScalarBridge. Axis equality is invariant in BOTH states; all anchored coordinate cases are then derived and the fixed scalar limit is uniquely zero.",
+    "LocalBasin derives the physical positive fixed-column contraction frame, actual C1 neighborhood, closed-ball derivative/MVT bound and Banach basin without a rank, energy or stability premise. It does not invoke a circular global-attraction-neighborhood result.",
+    "AllPairs uses the actual positive-K compact absorber after two steps, with its radius-zero rank-one case valid. Synchronization forces BOTH current/previous gaps of one genuine cluster point onto the exact axis. ClusterEntry derives actual finite preimage basin entry and removes the whole-orbit prefix.",
+    "Final all-pairs top has only 0<=a<1 and an arbitrary actual anchored pair. OriginalConvergence constructs its SAME-K/v canonical positive recurrence, cancels BOTH target scales only in the ordinary map, derives the normalized column limit, then calls unchanged R1_original at original raw C/3 targets. The explicit SAME matrix, positive factors and BOTH individual margins are evaluated.",
+    "Formal scope is strictly positive 0<=a<1, including a=0. The separately analytic a=1 result, general positive3x3, mixed block lifts and arbitrary circulants are not claimed by these final tops.",
+    "Canonical driver has exact same ordered 134-source list, set -euo pipefail, explicit output objects and error propagation through the unchanged base check driver. All local import edges are present and topologically ordered, with unique closure module basenames. Verification prose matches actual source semantics.",
+    "No sorry/admit/native_decide/implemented_by/unsafe bypass appears in the new bodies. This reviewer does not infer actual axiom closure from source or incremental checks; author/coordinator cold whole-closure builds remain separate required gates."
+  ],
+  "prior_component_gates_and_no_delta": [
+    {
+      "audit": "results/3x3/symmetric_complement_convergence/AGENT2_PAIR_POWERS_SOURCE_AUDIT.json",
+      "sha256": "a6cea9c96336275680c745081d0e034d199e404ccb9e88ffd890fd3ef186f578",
+      "final_source_unchanged": true
+    },
+    {
+      "audit": "results/3x3/symmetric_complement_convergence/AGENT2_PAIR_STORAGE_SOURCE_AUDIT.json",
+      "sha256": "c95d80ed48e6bb0be713057544a5819e2ee896714546fc62b81282f7b01639bf",
+      "final_source_unchanged": true
+    },
+    {
+      "audit": "results/3x3/symmetric_complement_convergence/AGENT2_FIVE_LABELS_SOURCE_AUDIT.json",
+      "sha256": "cb637bb77b306bb56e40f50e277b441e1185c4b9107007832a5d55eea1d6a040",
+      "final_source_unchanged": true
+    },
+    {
+      "audit": "results/3x3/symmetric_complement_convergence/AGENT2_LOCAL_BASIN_SOURCE_AUDIT.json",
+      "sha256": "169217d758ea1e729e9617901c6283eeec051d54fb80f9ac80505b0a0f7537c7",
+      "final_source_unchanged": true
+    },
+    {
+      "audit": "results/3x3/symmetric_complement_convergence/AGENT2_CLUSTER_ENTRY_SOURCE_AUDIT.json",
+      "sha256": "c57976aaf9319f532f9da432b5d526160ecbc85bbc2b07e45f3999a6c244c5c3",
+      "final_source_unchanged": true
+    }
+  ],
+  "inherited_frozen_packages_verified": [
+    {
+      "manifest": "results/general/rank_two_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+      "files_checked": 132,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/3x3/diagonal_trace_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "ac1b6a6f1a72969eee0f8d792f35098dbd3759ed09bab4c9ad1ab83d992bb4c5",
+      "files_checked": 68,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/finite_iterate_convergence_certificate/TERMINAL_ENTRY_LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c9901e6d3be7fdbafd4e775415dc01393e5f47b1865d91ec4b651f9df8dab09",
+      "files_checked": 153,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/produced_posterior_kinetic_payment/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb",
+      "files_checked": 26,
+      "mismatches": []
+    }
+  ],
+  "inherited_reference_count": 379,
+  "verification_document": {
+    "path": "proofs/3x3/symmetric_complement_convergence/VERIFICATION.md",
+    "sha256": "74c66235432ee18ea0f1a4b48f3117260d7d457bbb94b592a25d258eb97a9087",
+    "fully_read": true
+  },
+  "canonical_driver": {
+    "path": "code/3x3/symmetric_complement_convergence/check_lean.sh",
+    "sha256": "97730b07c511b85de7c256f126ebbe4743a73398f28338f9bdd7286544f485da",
+    "base_driver_sha256": "130172884add6046fbc2183a354c23bca6c0520d85d2d5b73d5e824f501446ff"
+  },
+  "final_top_statements": [
+    "BDRS.SymmetricComplement.complement_all_pairs_attracted",
+    "BDRS.SymmetricComplement.actual_symmetric_complement_original_converges",
+    "BDRS.SymmetricComplement.actual_symmetric_complement_positive_scaling_limit"
+  ],
+  "axiom_report_expectation_only": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "execution_attribution": {
+    "reviewer_compiler": false,
+    "solver": false,
+    "production_import": false,
+    "controls_or_numerics": false,
+    "source_edits": false,
+    "only_source_read_hash_and_audit_serialization": true
+  },
+  "remaining_formal_gates": "Owned author and coordinator empty-cache whole134-module rebuilds and their exact axiom/exit/object/pin reconciliations remain separately attributed. This audit alone is not full formal promotion."
+}

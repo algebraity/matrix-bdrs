@@ -1,0 +1,25 @@
+{
+  "recorded_utc": "2026-11-17T05:42:02.033509+00:00",
+  "status": "PASS_FULL_FIVE_SECTION_216_LINE_MATHEMATICAL_AND_SEMANTIC_GATE",
+  "reviewer": "Agent3",
+  "source": ".work/root-entropic-column-energy-physical-guard.md",
+  "sha256": "62eb03cb5a57c19f0329f4d6a7e2fb4afc3ecdd00bad74afe19c9170129e4b10",
+  "dependencies_read": {
+    "proofs/general/two_reversible_row_metrics/ENTROPIC_COLUMN_WORK.md": "10b98fb6cb7d93c2d7bf299c8a20f43088e71beae9953cb961fcebef33074645",
+    "proofs/general/two_reversible_row_metrics/ENTROPIC_CONDITIONAL_INFORMATION.md": "1314d90ebdd65eeb6ec97558fb6c6f4ebd75051120b0e58a0e2019671de15cf0"
+  },
+  "checks": [
+    "Positive fullrank J-(1-u^-8)I and canonicalpositiveaux ALLu>=2 checked; denominator>=61/64 and literaloriginaltotals3S retained.",
+    "Recomputed SAME ordinary two-class rational map and exact four canonical bare/output ratios; all common raw scales cancel correctly.",
+    "Independently rederived N/u^4->1/4,h3/u^6->1/16,L/u^6->1/64,h4/u^8->1/1024.",
+    "Exact actual rowintermediate joints and p_low/p_high formulas verified, including currentoldaux input rather than an ordinary projection of the unmodified previousmatrix.",
+    "D_Psi(old,new)=KL(jointold||jointnew)-KL(marginalold||marginalnew) orientation and oldcolumn weights match actual target E.",
+    "Rational boundaryKLlemma is sound: every eventualpositive nonzero rational entry has powerlaw asymptotic, logarithmicratiosO(logu), vanishingpriorentry timeslogratio->0. Thus THIRDenergy H(p3)+Dcond(Pi2,Pi3)->H0, not merely two distributions sharing a boundary limit.",
+    "Fourthmarginal limit(1024,1024,4099)/6147 checked; highcomponent exceeds2/3 byexact1/6147. Entropy derivative>=log4>1 gives limitinggap>1/6147.",
+    "NonnegativeFOURTHconditionalterm and THIRDfullenergylimit give liminf gain>1/6147, henceeventualintegergain>1/12294; no finiteu claim.",
+    "Both index systems checked: newmathcalE3/4 are ENTROPIC E4/E5 and actual third/fourthoriginalmatrixoutputs. Thus E5-E4=C4-KL(p4||p5) rejects pointwiseworkpayment only."
+  ],
+  "scope": "Analytic actual canonical-history increase of EXACT entropic-column energy for sufficientlylargeintegerparameter, no finiteparameter evaluation. Leaves cumulative budgets, unoptimized arithmeticenergy, convergence and all closed Lean results unaffected.",
+  "compiler_numeric_solver_or_energy_execution": false,
+  "frozen_ac1b68_mutated": false
+}

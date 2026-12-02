@@ -1,0 +1,32 @@
+{
+  "recorded_utc": "2026-11-17T07:38:54.548220+00:00",
+  "status": "AUTHOR_FULL_KERNEL_SOURCE_AND_BOTH_BUILD_FINAL_RECONCILIATION_PASS",
+  "terminal_session": 82282,
+  "actual_tool_terminal_exit": 0,
+  "actual_terminal_consumed": true,
+  "build_interval_utc": [
+    "2026-11-17T07:27:10.194186+00:00",
+    "2026-11-17T07:35:23.508836+00:00"
+  ],
+  "manifest_sha256": "80a6e0440329db5ba1cb249c32a73832adaf320916f11e24ff6202b695dbd7a6",
+  "receipt_sha256": "0c4665abcac336052e660dd7ba93900612ffb23c0742781a8085858eececf192",
+  "main_and_private_frozen_files_rehashed": 153,
+  "ordered_zero_exit_modules_and_actual_nonempty_objects_rehashed": 142,
+  "raw_allowed_axiom_reports": 380,
+  "unique_allowed_axiom_reports": 378,
+  "exact_Std3_named_tops": 7,
+  "duplicate_reports": {
+    "BDRS.GlobalArc.Model.chordProjection_length_comparison_right": {
+      "occurrences": 2,
+      "all_report_sets_identical": true
+    },
+    "BDRS.GlobalArc.Model.chordProjection_length_comparison_left": {
+      "occurrences": 2,
+      "all_report_sets_identical": true
+    }
+  },
+  "log_sha256": "eb5536bdb72f53008f16c13908bd8f84ee4b02b7b918da2920f68b01f18cda28",
+  "errors": [],
+  "independent_root_build": "PASS_ROOT59447_ACTUAL_TERMINAL_CONSUMED0",
+  "root_final_gate_sha256": "3277d337a20fb8ad48837c22c244021a4cdee594e949a0b659e7119c909c0da3"
+}

@@ -1,0 +1,189 @@
+{
+  "recorded_utc": "2026-11-17T10:36:17.426225+00:00",
+  "reviewer": "Agent2",
+  "status": "PASS_FULL_20_BODY_MATHEMATICAL_SEMANTIC_ACTUAL_API_SOURCE_HASH_AND_DRIVER_GATE_ONLY",
+  "manifest": {
+    "path": "results/general/weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+    "sha256": "0b99faec6905966a35e29d5e2e5daced99203709885ecdbd607d2c3870132533"
+  },
+  "scope_checked": "ANY finite nonempty label type, arbitrary positive REAL probability weights c and 0<=a<c_i EACH, C>0: literal H_ij=c_j-a*delta_ij at BOTH ORIGINAL targets C*c, EVERY positive original auxiliary and ALL real anchored/positive cumulative pairs converge. SAME-H explicit limit C*c_i*H_ij/(1-a), positive factors and BOTH original margins. Complete signed b client covers ALL literal positive c_j+b*delta, c_i+b>0; arbitrary positive row/column gauges; matching heterogeneous J-diag(beta_i),0<beta_i<1; literal uniform J+beta I for EVERY beta>-1 in ANY finite dimension. Ordinary full rank DERIVED when the signed parameter is nonzero. No supplied scalar, axis, lower-model, energy, work, entry, rank, local basin, equilibrium, compact tail or future-history premise. General positive kernels/independent arbitrary targets remain outside scope.",
+  "full_read": {
+    "all_new_bodies": true,
+    "canonical_driver": "code/general/weighted_diagonal_complement_convergence/check_lean.sh",
+    "generic_driver": "code/general/lean/check.sh",
+    "verification_note": "proofs/general/weighted_diagonal_complement_convergence/VERIFICATION.md",
+    "before_code_route_sha256": "702cf21983984d82601e54ccd1920b097e86944c6b6bc797b558bbb607f3f5f6"
+  },
+  "body_reviews": [
+    {
+      "path": "lean/general/weighted_diagonal_complement_convergence/WeightedComplementBasin.lean",
+      "sha256": "47cd56c6df68911512124996a028e7f00cf788e453a92e8dd132d5700efeadab",
+      "lines": 73,
+      "semantic_check": "An actual open coordinate basin is derived from exp-seeded positive histories and every anchor-coordinate scalar tube. No externally supplied local-basin, derivative or convergence field is used."
+    },
+    {
+      "path": "lean/general/weighted_diagonal_complement_convergence/WeightedComplementClients.lean",
+      "sha256": "d069b7370c2cd007b1f5a9601ba19ce5cd24dce5adce67b9aaa5fe7a7f613adb",
+      "lines": 145,
+      "semantic_check": "Literal J-diag(beta_i),0<beta_i<1 uses precisely inverse-beta matching probability targets and exact gauge identities. Uniform J+bI covers every b>-1 in arbitrary nonempty finite dimension with original targets C/N and explicit positive-factor/margin clients. No arbitrary-target heterogeneous extension is asserted."
+    },
+    {
+      "path": "lean/general/weighted_diagonal_complement_convergence/WeightedComplementCommonPair.lean",
+      "sha256": "3cdac6ad62ad14ff309ed7374b717de6cf3a15d9439ec053d6ad37ca533b1951",
+      "lines": 76,
+      "semantic_check": "Pure finite-label observation theorem only: the card-three branch transports labels to the old five-word argument, while card>=4 selects two labels outside two maxima. Distinct labels and strict sign hypotheses are retained."
+    },
+    {
+      "path": "lean/general/weighted_diagonal_complement_convergence/WeightedComplementCompact.lean",
+      "sha256": "8d0e00e906702b485679b16847bde7d7ccce62beb077e4c85089d27afc5e5b66",
+      "lines": 66,
+      "semantic_check": "Positive kernel/target bounds construct actual compact absorption after two pair iterations; continuity is for the same anchored physical map and positive original C."
+    },
+    {
+      "path": "lean/general/weighted_diagonal_complement_convergence/WeightedComplementEnvelope.lean",
+      "sha256": "c47d44d61105904d40c4f3998d97b175dfa10ae1d31534277fe0c41d55e1c2a0",
+      "lines": 60,
+      "semantic_check": "The chosen-pair F3 envelope is proved for arbitrary positive actual input, a>0 and card>=3; lower-card and zero-parameter cases are deferred explicitly rather than dividing by zero."
+    },
+    {
+      "path": "lean/general/weighted_diagonal_complement_convergence/WeightedComplementGauge.lean",
+      "sha256": "a8ef6f7c0f48de5e2d1fa16c1540b7b6f926837f854fa520f1d3b66f1ac1c870",
+      "lines": 121,
+      "semantic_check": "Exact row-gauge cancellation and column conjugacy U=e*Q precede the limit. Arbitrary positive d/e, the SAME original auxiliary and targets, limitMatrix, positive factors C*c_i/((1+b)*d_i),1/e_j and BOTH margins are retained."
+    },
+    {
+      "path": "lean/general/weighted_diagonal_complement_convergence/WeightedComplementInduction.lean",
+      "sha256": "1863ae5aec0aaef9cce8c7f4232afa57e83e27e78923b5d5564cb6548da3988f",
+      "lines": 111,
+      "semantic_check": "Strong cardinal induction is internal over arbitrary finite same-universe label types. A synchronized actual compact cluster lies on an exact merge axis; the lower-dimensional actual orbit tends to zero and the derived local basin yields finite entry/whole-orbit attraction."
+    },
+    {
+      "path": "lean/general/weighted_diagonal_complement_convergence/WeightedComplementLogResponse.lean",
+      "sha256": "a2c4cfc331460595f4948744a43023a59f8a7d2d67d579961e96d3877294ff59",
+      "lines": 129,
+      "semantic_check": "Actual signed log differences, exact extrapolation and the scalar sector gain are derived. Only the dimension-free real scalar tube from the old Fin3 development is reused."
+    },
+    {
+      "path": "lean/general/weighted_diagonal_complement_convergence/WeightedComplementLowCluster.lean",
+      "sha256": "84c4f09c9bc26fe996806d2e5080af82344c71465c19dd9480bf5275c02cadc2",
+      "lines": 81,
+      "semantic_check": "Every actual produced output has all but a selected maximal coordinate within ratio 4/3; ties and arbitrary remaining labels are handled with the full reciprocal bound."
+    },
+    {
+      "path": "lean/general/weighted_diagonal_complement_convergence/WeightedComplementMerge.lean",
+      "sha256": "ecf88a53bd315b5a259d73e232acf84b19f43767f25979e2d120ae751d3a5919",
+      "lines": 268,
+      "semantic_check": "Exact finite-fiber mass sums, actual ordinary and same-C log-pair semiconjugacy, all iterates, proper nonempty same-universe subtype/card decrease and both-component axis preimage are constructed, including a removed anchor."
+    },
+    {
+      "path": "lean/general/weighted_diagonal_complement_convergence/WeightedComplementOriginal.lean",
+      "sha256": "b6eedcc4b24e33960135858e1098f0ab748e60fc2a4df5fad6a19bd37652af12",
+      "lines": 88,
+      "semantic_check": "All-pairs attraction yields every positive cumulative history, then original_has_recurrence and R1_original transfer the SAME original kernel and auxiliary. Exact C*c_i*H_ij/(1-a), positive factors and BOTH original margins are derived."
+    },
+    {
+      "path": "lean/general/weighted_diagonal_complement_convergence/WeightedComplementParameters.lean",
+      "sha256": "df74d6dfbe39371dd64ab6c1c70cd607221ddd4c1fd3ef56fba901ff2e12589d",
+      "lines": 93,
+      "semantic_check": "Literal minusKernel c a=kernel c (-a), strict positive diagonal from a<c_i, positive weighted denominators and 1-a; no positive-b assumption is silently reused."
+    },
+    {
+      "path": "lean/general/weighted_diagonal_complement_convergence/WeightedComplementProducedSynchronization.lean",
+      "sha256": "46f940983f568ac11b8f218ce35b3007ba15bca80015974ded54aaf8c59e1368",
+      "lines": 72,
+      "semantic_check": "Every actual positive recurrence supplies the lower-cluster observations and sign-forward conditions after the honest Q2..Q6 produced prefix; a concrete distinct pair synchronizes in the entire later history."
+    },
+    {
+      "path": "lean/general/weighted_diagonal_complement_convergence/WeightedComplementRank.lean",
+      "sha256": "9c1cea53646d043401f53359b12a61a338f68e128ca253ffffc92c5160198f37",
+      "lines": 63,
+      "semantic_check": "An explicit inverse of bI+1*c^T proves determinant nonzero for b!=0 with derived 1+b>0. Gauge rank follows from positive diagonal determinants, without a rank premise in convergence."
+    },
+    {
+      "path": "lean/general/weighted_diagonal_complement_convergence/WeightedComplementRatioAlgebra.lean",
+      "sha256": "7b73ef4fbbae3abf4f2bab6d248a724503afb29620926d5ddc26cdf2bc3dd5a0",
+      "lines": 80,
+      "semantic_check": "Cleared positive-denominator scalar polynomial certificates are used only with their stated signs; no analytic paper or numerical coefficient claim is imported as an axiom."
+    },
+    {
+      "path": "lean/general/weighted_diagonal_complement_convergence/WeightedComplementReciprocalGeometry.lean",
+      "sha256": "5ce078eb59d3771d270291ac1495d89aec9581f24c815e006ec6320fded12362",
+      "lines": 91,
+      "semantic_check": "Unnormalized positive input is shifted by its exact common mean: q=(mean_c x-a*sum x)/(a*(card-1)); the complementary reciprocal geometry retains the actual output and positive excluded-label sums."
+    },
+    {
+      "path": "lean/general/weighted_diagonal_complement_convergence/WeightedComplementResponse.lean",
+      "sha256": "b4ed6ad7ff622cd816c22600f5c4cd1dd508a405d689242921da5b7d96ebf26d",
+      "lines": 126,
+      "semantic_check": "Actual transpose and both original C factors are evaluated explicitly; common_target_response cancels the same C and derives ordinary response, order, density ratios and fixed ones."
+    },
+    {
+      "path": "lean/general/weighted_diagonal_complement_convergence/WeightedComplementSigned.lean",
+      "sha256": "0a7b3df63a8b4140a7a46a0357fed4e5ee14a0800eadb251ec3cd812da8a598f",
+      "lines": 88,
+      "semantic_check": "Case split only on the sign of b joins the closed positive and new negative branches. Final literal positive condition is c_i+b>0, and 1+b positivity is derived; all original/history limits retain the same data."
+    },
+    {
+      "path": "lean/general/weighted_diagonal_complement_convergence/WeightedComplementSmallCard.lean",
+      "sha256": "3b901bf7c22f4a471f46db68d46daebfc59d8b9c3023cf7589027b6713a55473",
+      "lines": 40,
+      "semantic_check": "Ordinary rank<=2 is derived from finite cardinality, then the fully closed rank-two all-pairs theorem and actual fixed ones uniqueness apply. The a=0 branch is separately inherited from the closed positive b=0 theorem."
+    },
+    {
+      "path": "lean/general/weighted_diagonal_complement_convergence/WeightedComplementSynchronization.lean",
+      "sha256": "4d6f170234051cba8d891bf14b92c0f6c2fd84fc4d83829c3c67db93db7ce551",
+      "lines": 65,
+      "semantic_check": "Full-tail contraction applies to a physical pair difference after its two consecutive small-gap observations; it supplies convergence without assuming permanent labels or summable external forcing."
+    }
+  ],
+  "exact_source_checks": {
+    "all_main_pins": 166,
+    "literal_modules": 154,
+    "new_bodies": 20,
+    "new_lines": 1936,
+    "inherited_bodies": 134,
+    "actual_ordered_local_import_edges": 228,
+    "final_Clients_transitive_closure": 154,
+    "manifest_driver_order_equal": true,
+    "module_basename_unique": true,
+    "named_printed_tops_exact": 47,
+    "prior_manifest_count": 15,
+    "prior_references_with_overlap": 1064,
+    "prior_mismatches": [],
+    "route_project_API_pins": 29,
+    "route_installed_API_pins": 18,
+    "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+    "unresolved_project_imports": [],
+    "placeholders_or_new_custom_axioms": []
+  },
+  "actual_API_checks": [
+    "Imported project interfaces resolve to the already reviewed source bytes; all 29 project and 18 installed before-code API pins rechecked.",
+    "Finite support/cross-card cases retain all positivity and cardinal guards; actual Fintype/subtype/cardinal/Function.iterate/MapClusterPt and Filter APIs are used with the exact physical map.",
+    "CommonPair and Merge are unchanged from the two complete independently saved component body/API gates.",
+    "Standard #print axioms commands match all 47 fully-qualified declared tops; no compiler report is manufactured by this source audit."
+  ],
+  "principal_quantifiers": [
+    "All finite nonempty label types, arbitrary positive real probability c,0<=a<c_i EACH,C>0,all real anchored and all positive cumulative pairs.",
+    "Every original positive auxiliary with SAME literal input, positive limit factors and BOTH original equal-total margins.",
+    "Signed b satisfying only every c_i+b>0; arbitrary positive row and column gauges; derived nonzero-parameter ordinary full rank."
+  ],
+  "exclusions": [
+    "Independent arbitrary targets for a fixed heterogeneous kernel are not derived.",
+    "No unrestricted positive-kernel/all-rank global theorem is asserted.",
+    "Zero diagonal/nonpositive boundary matrices are outside this specialized formal closure."
+  ],
+  "prior_component_audits": [
+    ".work/agent2-weighted-complement-common-pair-source-audit.json",
+    ".work/agent2-weighted-complement-merge-source-audit.json"
+  ],
+  "execution_boundary": {
+    "Agent2_compiler_invocations": 0,
+    "Agent2_solver_or_numeric_or_symbolic_evaluations": 0,
+    "Agent2_production_imports_or_controls": 0,
+    "only_text_SHA_dependency_and_JSON_stdlib_checks": true,
+    "owned_live_handles": [],
+    "independent_empty_cache_builds_owned_by": "Root and Agent3 separately; not certified by this source-only audit",
+    "whole_specialized_formal_promotion": "Requires their independent complete cold/source/axiom/object gates; this record supplies no cold-run claim"
+  },
+  "frozen_source_mutations": []
+}

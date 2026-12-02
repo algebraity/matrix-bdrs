@@ -1,0 +1,72 @@
+{
+  "recorded_utc": "2026-11-17T13:29:43.878662+00:00",
+  "reviewer": "Agent2",
+  "status": "FULL_151_LINE_COMPONENT_MATHEMATICAL_SOURCE_AND_ACTUAL_API_PASS",
+  "source": {
+    "path": "lean/3x3/paired_column_synchronization_convergence/PairedHalfLog.lean",
+    "sha256": "d5f3d8dd1310e02c1abdd6dae371444641a9e1835cb916cbfa42f39478d20217",
+    "lines": 151
+  },
+  "read_scope": "Every151 source line and complete disjoint ownership addendum read; named installed derivative/log/MVT APIs and full hypotheses refreshed in this route gate. Completed Root receipt/log read only, no compiler or API probe from reviewer.",
+  "checks": [
+    "Actual all-real halfLog=log(1+a exp t)-log(a+exp t), with a>0. Both log arguments and exp denominator strictly positive. Product/chain/log derivative converts exactly to (a^2-1)/(a(exp t+exp(-t))+a^2+1), including a<1 and a=1.",
+    "Full denominator factor and lower bound(a+1)^2 independently checked. Absolute numerator factorization gives abs derivative<=abs(a-1)/(a+1), with no assumption that halfLog is increasing.",
+    "Actual Convex.norm_image_sub_le_of_norm_hasDerivWithin_le is used on ALL Set.univ with genuine derivative at every real point, so |halfLog t-halfLog s|<=pairKappa|t-s|. Exact zero gives absolute global bound. No local/produced-state replacement.",
+    "halfLog_log uses positive R and positive a+R before exp_log/log_div. Every quotient guard is explicit and correct.",
+    "Common background damping accepts X,Y>0,w>=0. Both order branches prove correct quotient ordering and same-side-of-one log sign; absolute values reverse correctly in X<=Y branch. Ties and w=0 covered. No hidden order of either scalar half-map.",
+    "Exactly6 named tops, no extra project axioms or dynamical hypothesis. Ownership addendum splits only already-gated routeSection9 elementary math; physical response/original/global family integration and two independent empty-cache gates remain separate."
+  ],
+  "actual_API_pins": {
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/MeanValue.lean": "0f10e5afeb80809192b023486b09e98939d0a6bd0920ab3882bddb41a715d947",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Deriv.lean": "09eb4a39077348d27168fdfaf02db61120690e1b87fc5d6c42fdd0c49aad994e",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean": "11c6334aeb0f1a4919fce9e9b4b3a4cc65d53e3f19e65b02ae79d215f07aee4d",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/ExpDeriv.lean": "318f03e493c1bcd208cb26130c455faf83db927659c0d9d672df56f33a9da351",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/Mul.lean": "16d6196abd7f8ecc721b31498c65180fb07483dd305e48224db1537e94bd60cf"
+  },
+  "before_code_route": {
+    "path": "proofs/3x3/paired_column_synchronization_convergence/FORMAL_ROUTE.md",
+    "sha256": "0969978af7489c8d340abab868129afbf749f4879f3b15eda608e5685c2cbd6a"
+  },
+  "ownership_addendum": {
+    "path": "results/3x3/paired_column_synchronization_convergence/OWNERSHIP_ADDENDUM.json",
+    "sha256": "e88cd39be381b956dc7f31d155981f93e42e36e45487075b3ba584b023fa3974"
+  },
+  "root_incremental_receipt": {
+    "path": ".work/root-paired-half-log-incremental-4-terminal.json",
+    "sha256": "ca375fa8def3b25e3c7480c2f3f47db1a8bf1a1b779d67e2d93076ccd326f7f7",
+    "actual_exit": 0,
+    "terminal_consumed_reported": "CLEAN_INCREMENTAL_HELPER_KERNEL_PASS_ACTUAL_EXIT_0_TERMINAL_CONSUMED",
+    "log": {
+      "path": ".work/root-paired-half-log-incremental-4.log",
+      "sha256": "45fa4addd91c804708bbb1ab1fc8cbc5319ae43728cb566b6ecc81236a69c6a0"
+    },
+    "six_named_tops": [
+      "BDRS.PairedColumnSynchronization.hasDerivAt_halfLog",
+      "BDRS.PairedColumnSynchronization.abs_halfLog_derivative_le",
+      "BDRS.PairedColumnSynchronization.abs_halfLog_sub_le",
+      "BDRS.PairedColumnSynchronization.abs_halfLog_le",
+      "BDRS.PairedColumnSynchronization.halfLog_log",
+      "BDRS.PairedColumnSynchronization.log_ratio_common_add_bound"
+    ],
+    "three_prior_exit1_receipts_preserved": [
+      {
+        "path": ".work/root-paired-half-log-incremental-1-terminal.json",
+        "sha256": "56e5105fa7840f71172c3b39081c18ad00144596aa74f1c02765ed4c4b15ae69",
+        "exit_code": 1
+      },
+      {
+        "path": ".work/root-paired-half-log-incremental-2-terminal.json",
+        "sha256": "d17a3620e1eca6a1f026d1ec859178224e2c174a32869ff25d959e57202c6bf1",
+        "exit_code": 1
+      },
+      {
+        "path": ".work/root-paired-half-log-incremental-3-terminal.json",
+        "sha256": "c5476d182644bf6e252cb249ab930d988e3a9d0d75b40ababe82c2f9bfc3f56b",
+        "exit_code": 1
+      }
+    ]
+  },
+  "own_compiler_solver_CAS_project_import_or_numerical_execution": false,
+  "frozen_source_or_README_edit": false,
+  "mathematical_gap_found": false
+}

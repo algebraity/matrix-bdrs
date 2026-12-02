@@ -1,0 +1,21 @@
+{
+  "recorded_utc": "2026-11-17T15:11:01.922338+00:00",
+  "reviewer": "Root_author_publisher",
+  "status": "FINAL_TWENTY_NINE_PIN_NINE_MATH_CHAIN_SOURCE_SCOPE_PUBLICATION_PASS",
+  "manifest": {
+    "path": "results/general/three_column_force_cell_reserve_and_crossing/ANALYTIC_SOURCE_MANIFEST.json",
+    "sha256": "075043a3d164e959c338161d7fe15416559c554e96753a967f700456dbf4a3d3"
+  },
+  "all29pins_held": true,
+  "full_math_peer_chains": 9,
+  "primary_proofs": 3,
+  "primary_lines": 471,
+  "history_lines": 155,
+  "exact_private_public_copies": 23,
+  "final_local_document_links_checked": 12,
+  "prior_manifests_checked": 32,
+  "prior_reference_entries_with_overlap_checked": 1687,
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "scope": "Actualallm3 reserveandobservedretainedcrossingsonly; generalS-D/velocityfallback/policy/convergenceremainopen.",
+  "new_mathematical_execution": false
+}

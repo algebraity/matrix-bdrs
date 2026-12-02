@@ -1,0 +1,34 @@
+{
+  "reviewer": "agent4_literature",
+  "status": "PASS_FULL_TWELVE_SECTION_BEFORE_CODE_MATHEMATICAL_AND_ACTUAL_API_REVIEW",
+  "route": "proofs/3x3/symmetric_complement_convergence/FORMAL_ROUTE.md",
+  "sha256": "afd0b926f12643bf561860e496f790c424a774903c0107e802aa3364b73052fd",
+  "sections_fully_read": 12,
+  "lines_fully_read": 520,
+  "source_authentication": "AGENT4_FORMAL_ROUTE_SOURCE_CHECK.json",
+  "checks": [
+    "The proposed formal scope is explicitly 0<=a<1, uniform original positive total, every actual anchored pair and SAME original positive auxiliary. The analytically handled a=1 boundary is not silently included through positive-kernel APIs.",
+    "The literal ordinary response and common target cancellation derive the actual frozen sinkhorn/logPairMap clients with CURRENT/PREVIOUS order; a=0 is separately constant after two pair steps.",
+    "Independent hand expansion verifies both NEW P1/P2 cleared polynomial certificates. Their coefficient signs, strict denominator guards, weak label orders and produced-only n>=2 prefix are correct.",
+    "The actual Phi calculus gives the closed-interval convexity hypotheses. The finite P3 comparison is exactly equivalent to the already proved strict logarithm margin: 917 log2<396 log3+125 log5. Exact integer normalization is a viable proof obligation, not an imported numerical result.",
+    "Real sSup storage establishes nonempty and bounded term range first. The existing ModalEnergy statements exactly provide the power/lower bounds; zero, one and two powers and the modal tail prove both A_0 and sharp initial-box estimates. All-gain contraction follows termwise from linearity and nonnegative convex coefficients.",
+    "Actual gain selection derives the gain endpoints, including zero bare gaps. The same strict bare tube closes by induction. The five-label finite argument retains ties and all initial positive pair slices.",
+    "For 0<a<1 the actual axis Mobius has positive coefficients, Delta>0 and globally derived slope kappa=Delta/(BD+AE) in (0,1). Its finite range bounds and exact recurrence match ALL hypotheses of frozen scalar_orbit_converges. The fixed scalar limit is uniquely zero; no scalar convergence premise remains.",
+    "The positive fixed-column frame, coordinate derivative, actual C1 derivative continuity, convex-ball mean value and fixed-center Banach APIs derive a genuine open local basin. The route avoids the circular global_attraction_neighborhood theorem and does not confuse anchored and centered norms.",
+    "The positive-K compact absorber has actual radius log(1/s), absorbs arbitrary pairs after two steps, and supplies the cluster API's eventual compact support. Continuous synchronized gap functionals put one cluster on the exact axis. Finite axis entry and MapClusterPt.frequently give an ACTUAL iterate in the local basin, then whole-history convergence.",
+    "The original recurrence, exact target-total cancellation, normalized profile limit and R1_original retain SAME K/v and BOTH ORIGINAL C/3 margins. The explicit factors and limit are evaluated, not assumed. No driver, new Lean body, compiler result, interval certificate or unrestricted rank-three conclusion is claimed by the route."
+  ],
+  "actual_api_read": [
+    "ModalEnergy modeEnergy0 power/lower/nonneg statements",
+    "ScalarBridge scalar_orbit_converges complete scalar hypotheses and inverse-domain construction",
+    "PhysicalLocalCoordinates positive_fixed_column_has_contracting_pair_frame",
+    "CoordinateConjugacy derivative norm and actual iterate identities",
+    "FixedBallAttraction fixed_center_ball_attraction",
+    "UniformAbsorber common_compact_absorber and absorbingRadius",
+    "AnchoredLogDynamics every_pair_has_positive_history/logPairMap_iterate_history",
+    "ProjectiveReduction original_has_recurrence/R1_original",
+    "PhysicalPairSmooth and ConjugatedPhysicalFamily actual C1 and state derivative continuity",
+    "Installed convex second derivative, scalar/vector mean value, csSup, compact cluster and MapClusterPt APIs"
+  ],
+  "no_specialized_code_compiler_solver_interval_or_numerical_execution": true
+}

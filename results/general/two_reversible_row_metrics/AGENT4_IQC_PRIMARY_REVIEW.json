@@ -1,0 +1,16 @@
+{
+  "reviewer": "Agent4",
+  "read_completed_utc": "2026-11-17T02:21:32.883686+00:00",
+  "title": "Analysis and Design of Optimization Algorithms via Integral Quadratic Constraints",
+  "authors": [
+    "Laurent Lessard",
+    "Benjamin Recht",
+    "Andrew Packard"
+  ],
+  "primary_url": "https://laurentlessard.com/public/siopt16_iqcopt.pdf",
+  "publication": "SIAM Journal on Optimization 26(1), 57-95 (2016); author corrected PDF dated 2017-10-16",
+  "scope_read": "All 40 PDF pages, including both appendices and references; all parsed lines 0-2888 covered by overlapping web opens. No local PDF copy.",
+  "premise_audit": "Theorem 4 needs proved rho-hard IQCs and a feasible positive-definite LMI certificate. With rho=1 its stated conclusion is boundedness. Gradient and proximal examples do not establish the physical unit-inertia, changing conditional-metric inequality. Same-kernel cross-time IQCs and their verified certificate remain unproved.",
+  "adopted_theorems": [],
+  "computations_run": []
+}

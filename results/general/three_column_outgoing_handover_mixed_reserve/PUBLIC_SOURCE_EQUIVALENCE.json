@@ -1,0 +1,31 @@
+{
+  "recorded_utc": "2026-11-17T15:23:28.432762+00:00",
+  "status": "ALL_FIVE_PROOF_AUTHOR_AND_PEER_COPIES_BYTE_IDENTICAL",
+  "copies": [
+    {
+      "public": "proofs/general/three_column_outgoing_handover_mixed_reserve/PROOF.md",
+      "private": ".work/agent4-outgoing-handover-mixed-reserve.md",
+      "sha256": "cfe19d081efafd3bab81738b1691a5b35c460cd5975eaa1050e17b26fba20f7f"
+    },
+    {
+      "public": "results/general/three_column_outgoing_handover_mixed_reserve/AUTHOR_SOURCE_RECORD.json",
+      "private": ".work/agent4-outgoing-handover-mixed-reserve-source-check.json",
+      "sha256": "b4690695bb8669f2aa78dbe896d7235202efcb3b5ede88ceff258181f09bc0dc"
+    },
+    {
+      "public": "results/general/three_column_outgoing_handover_mixed_reserve/ROOT_ANALYTIC_AUDIT.json",
+      "private": ".work/root-outgoing-handover-mixed-reserve-audit.json",
+      "sha256": "4dad46f84adf169182867c462ca90719910dae888e7686dc5b3e65359c6664b0"
+    },
+    {
+      "public": "results/general/three_column_outgoing_handover_mixed_reserve/AGENT2_ANALYTIC_AUDIT.json",
+      "private": ".work/agent2-outgoing-handover-mixed-reserve-audit.json",
+      "sha256": "efd23cb4900fb7b1bd018f3df948a0ae6e8c5ef14876418adc6e6f923780a8fb"
+    },
+    {
+      "public": "results/general/three_column_outgoing_handover_mixed_reserve/AGENT3_ANALYTIC_AUDIT.json",
+      "private": ".work/agent3-outgoing-handover-mixed-reserve-audit.json",
+      "sha256": "3f33a8a4422fa22808e3113fb3f8753d46b914d15a62ea12dbfa910b0b838b18"
+    }
+  ]
+}

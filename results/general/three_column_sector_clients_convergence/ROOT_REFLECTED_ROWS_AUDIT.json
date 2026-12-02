@@ -1,0 +1,39 @@
+{
+  "recorded_utc": "2026-11-17T13:23:36.878358+00:00",
+  "reviewer": "Root",
+  "status": "PASS_FULL_INDEPENDENT_MATHEMATICAL_ACTUAL_HISTORY_TARGET_AND_SCOPE_REVIEW",
+  "source": {
+    "path": ".work/agent2-row-involution-sector-convergence.md",
+    "sha256": "fae1f3dbe9e831c61dcaaf4456cb508d9a67a066f4f3305727ae2054a9b32b46",
+    "lines": 231
+  },
+  "dependencies": [
+    {
+      "path": "proofs/3x3/paired_column_synchronization_convergence/SECTOR_CRITERION.md",
+      "sha256": "acc8ddfe02148b8a5c31219adb51ca31008f9e9a6fecd1ef4740552d8a5f4631"
+    },
+    {
+      "path": "proofs/general/rank_two_neighborhood_convergence/PROOF.md",
+      "sha256": "c851c8119524d4dd66123787112d303a3eccd65d92eb7cec3e772feba9972f30"
+    },
+    {
+      "path": "lean/3x3/symmetric_complement_convergence/ComplementPairStorage.lean",
+      "sha256": "01ea13bbe75daae73cd60558e4eeaf142ccf134ed8275a619bb6dc65e311393b"
+    },
+    {
+      "path": "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "sha256": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8"
+    }
+  ],
+  "checks": [
+    "Read allfive sections/full231lines. Actual row involution swaps literal first two kernel coefficients, preserves third and row targets; individual column targets(c,c,d) and original mass sumr=2c+d retained.",
+    "Independently differentiated psi_ab and checked denominator>= (a+b)^2, derivative magnitude<=abs(a-b)/(a+b). Common h damping and exact second half ratio V/U=psi_ab(log(m/mprime)) use SAME actual input and denominators, allowing a<b and a=b.",
+    "Restored-sign difference is r(a-b)^2(z0-z1)/(mmprime). Summing over ALL rows, not selected representatives, gives sumU=2D0,sumV=2D1 by involution/r invariance, including fixed rows. Positive sum retains both signed exponential sector bounds; equal individual first targets converts D1/D0 to exact S0/S1, including ties.",
+    "Closed global sector criterion then derives all-pair synchronization, honest grouped(2c,d) rank-two axis, common fixed direction, actual compact cluster and derived local finite entry. No new dynamic/rank/PSD/local/work premise remains.",
+    "Actual scalar F(R)=sum r_i e_i R/(a_i+b_i+e_i R) is continuous/strict increasing from0 toC; c,d>0 imply0<d<C and unique positive root. Atq=(1,1,R), reindexing gives D0=D1, sum=2c and R*D2=d, hence literal fixed q. Stationary normalized pair identifies same common all-history limit.",
+    "Literal Mstar r_i Kij qj/(a_i+b_i+e_iR) has positive factors and both ORIGINAL individual margins. Arbitrary positive row/column gauges preserve exact raw recurrence throughZ=BQ and canonicalZ0=B/v,Z1=B; same numerical matrix limit with factors r/[A*rowDen],q/B. Arbitrary reflected rowcount genuine m-by-3 client, no transpose/unrestricted three-column claim."
+  ],
+  "own_solver_CAS_numeric_interval_experiment_for_this_result": false,
+  "own_unrelated_runtime": "One live incremental Lean helper43405; not evidence for these analytic results.",
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b"
+}

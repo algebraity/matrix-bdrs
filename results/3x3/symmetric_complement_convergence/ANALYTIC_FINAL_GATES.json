@@ -1,0 +1,36 @@
+{
+  "recorded_utc": "2026-11-17T06:07:49.977029+00:00",
+  "status": "CLOSED_COMPLETE_ANALYTIC_GLOBAL_FAMILY_ALL_THREE_FULL_INDEPENDENT_REVIEWS",
+  "proof": "proofs/3x3/symmetric_complement_convergence/PROOF.md",
+  "proof_sha256": "52b6b36b8a8f8ab72dfac0c9177b77d6b9488b5161022d61d916d5b66908dbdd",
+  "proof_sections": 8,
+  "proof_lines": 374,
+  "source_manifest_sha256": "c236e12eb49d183a2246ccf8e6835fbfc7667d6e6cb4bb03395b8186bad17203",
+  "files_checked": 16,
+  "all_three_independent_global_math_gates": {
+    "AGENT2_ANALYTIC_AUDIT.json": {
+      "sha256": "8f2c6776aa456bccdbe8ac7d93b4378f569bf0b715d51174d849f9b6ba2e92e1",
+      "status": "PASS_FULL_INDEPENDENT_ANALYTIC_AND_SEMANTIC_REVIEW"
+    },
+    "AGENT3_ANALYTIC_AUDIT.json": {
+      "sha256": "95a9ba6f3d7f57ea37f9d081638d808aede12696ae30e6ec5a7103ccad463e42",
+      "status": "PASS_FULL_EIGHT_SECTION_374_LINE_INDEPENDENT_MATHEMATICAL_AND_SEMANTIC_GATE"
+    },
+    "AGENT4_ANALYTIC_AUDIT.json": {
+      "sha256": "4d54aa778a92493d80ddf4d40098826387018e4c80cdd53d26ee31889b1454e5",
+      "status": "PASS_FULL_EIGHT_SECTION_MATHEMATICAL_AND_SEMANTIC_REVIEW"
+    }
+  },
+  "all_three_core_components_have_three_independent_full_math_gates": true,
+  "no_remaining_dynamical_premise": [
+    "no eventual largest-label hypothesis",
+    "no scalar-limit premise",
+    "no supplied local entry",
+    "no unproved curvature/work/radial budget",
+    "no period or maximum-period assumption"
+  ],
+  "formal_status": "PENDING: complete before-code mathematical/formal/API route required before specialized Lean implementation. Proposed formal positive domain0<=a<1; analytica1 boundary remains separate until explicitly formalized.",
+  "no_numerical_solver_interval_compiler_or_energy_execution": true,
+  "README_changed": false,
+  "general_positive_3x3_claimed": false
+}

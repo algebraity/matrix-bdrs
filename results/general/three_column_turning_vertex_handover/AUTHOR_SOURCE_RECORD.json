@@ -1,0 +1,35 @@
+{
+  "recorded_utc": "2026-11-17T15:10:02.577721+00:00",
+  "author": "Agent3",
+  "status": "COMPLETE_BEFORE_USE_DERIVATION_HELD_FOR_ALL_THREE_INDEPENDENT_FULL_MATH_HISTORY_GATES",
+  "source": {
+    "path": ".work/agent3-three-column-turning-vertex-handover.md",
+    "sha256": "d1a32823cc9919ad60f31d10608d6001c8671796e29c2684c27ff570aa449244",
+    "lines": 224
+  },
+  "sections": 4,
+  "direct_dependencies": [
+    {
+      "path": "proofs/general/three_column_force_cell_work/PROOF.md",
+      "sha256": "f4198c25202dfb401cff92d3475ac8e7502b2b1e1001fcc607f0f5ae254c46d8",
+      "lines": 178
+    },
+    {
+      "path": ".work/root-three-column-third-target-force-cell-reserve.md",
+      "sha256": "07870a8c34a51dc7173069305a9d1c73d4cce13de39fd0834188a7573a21ae11",
+      "lines": 154
+    }
+  ],
+  "independent_rederivation_before_writing": [
+    "Both signs of actual ordered same-sign force merging prove D>=4F on legitimate fixed-target intervals; order also implies Fi/F>=ci/(ci+cj).",
+    "Centered velocity geometry gives a-bplus=E-3x>=D-E>=0 and f dot vplus=q*yplus+(3/2)Fj*xplus. Thus outgoing tau*vplus_j<=0 transfers the old unshared hinge to the new unshared hinge.",
+    "Using only the scalar algebraic weight q/D<=1/4, full three-regime minimum gives k(y)-k(y-D)-q*yplus>=qD-2q^2. This weight is never asserted to be an actual mass or physical binary process.",
+    "The exact positive difference between qD-2q^2 and FD*theta*(1-theta/2) is F*theta^2*(D-4F)/2. Since theta>=theta0>1/2, the coefficient eta_ij exceeds3/8, equals15/32 for uniform c, and multiplies the SAME J<=FD.",
+    "Exact remainder H_s+H_u+H_f+H_J gives direct OLD-incoming to NEW-outgoing actual energy loss eta*Jeff+DP and the explicit S-D_NEW allocation; no damping or entropy is counted twice.",
+    "The original retained-branch current-gap guard is not used. Persistent positive outgoing crossing velocity and order reversal remain unproved global cases; no history-wide selection rule, component past, unrestricted convergence or formal client is claimed."
+  ],
+  "owned_live_handles": [],
+  "execution": "Manual mathematics, full source reread and metadata hashes only. No mathematical program, solver, CAS, coefficient evaluation, numerical probe or compiler.",
+  "README_sha256": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "general_goal": "ACTIVE_OPEN_UNRESTRICTED_POSITIVE_3x3_3xn_mx3"
+}

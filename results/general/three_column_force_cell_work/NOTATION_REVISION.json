@@ -1,0 +1,15 @@
+{
+  "recorded_utc": "2026-11-17T14:36:34.450340+00:00",
+  "initial": {
+    "path": ".work/agent3-force-cell-work-initial-12710986.md",
+    "sha256": "12710986567b2011e4371e43268d773fa7d0b8f018a446b0d87d68f1b9bac915"
+  },
+  "final": {
+    "path": ".work/agent3-three-column-force-cell-work-payment.md",
+    "sha256": "f4198c25202dfb401cff92d3475ac8e7502b2b1e1001fcc607f0f5ae254c46d8"
+  },
+  "sole_delta": "Delete one stray prose plus after finite, before p_n->c.",
+  "actual_byte_count_delta": 1,
+  "line_count_unchanged": true,
+  "math_or_scope_delta": false
+}

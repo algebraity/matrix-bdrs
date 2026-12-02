@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-17T01:02:44.040112+00:00",
+  "reviewer": "Agent4",
+  "proof": "proofs/general/finite_iterate_convergence_certificate/CENTERED_STATE_ENCLOSURE.md",
+  "sha256": "01d3156a8d5a28320ac765a97d9a80a67b7d73c047de5d84832d9b84e7c2ad9a",
+  "sections_read": 7,
+  "lines_read": 269,
+  "checks": [
+    "same raw-weight physical target normalization and positive full state rectangle",
+    "actual positive-profile Jacobian has NORMALIZED h_j/u_h and h_j/v_h factors; bottom identity correct",
+    "natural N and old B bound full fixed-theta state segments before centered form",
+    "exact midpoint at p+1 and signed symmetric displacement floor/ceil enclosures",
+    "center state evaluation retains WHOLE parameter uncertainty without recursion or parameter midpoint",
+    "parameter fixed along segment; interval average derivative suffices without common mean-value point",
+    "valid natural/centered/D intersections and OLD-current bottom copy",
+    "unchanged actual anchored LOG-Jacobian product uses OLD B, not center B or derivative of bounding code",
+    "uniform finite-prefix consistency preserved by valid subinterval; extra guards pass under mesh+precision refinement",
+    "new version/parameter-uncertainty controls and all old inconclusive records remain separate"
+  ],
+  "execution": "Full paper/source and hand algebra only; no module import/compiler/interval state/control/cover/solver/numerical execution",
+  "scope": "Before-code enclosure improvement; no accepted cover/delta/rank3 convergence instance or global speedup claimed"
+}

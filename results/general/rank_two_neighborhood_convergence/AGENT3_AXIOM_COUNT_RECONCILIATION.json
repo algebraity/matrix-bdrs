@@ -1,0 +1,34 @@
+{
+  "recorded_utc": "2026-11-17T01:42:56.091006+00:00",
+  "status": "PASS COUNT-ONLY SCHEMA RECONCILIATION; NO COMPILER RERUN",
+  "manifest_sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+  "same_full_ordered_axiom_report_sequence": true,
+  "cause": "Agent3 cold receipt keys axioms by theorem name (336 unique names); root checks every printed list (338 raw lists). Two inherited chord projection theorems are printed twice. Both occurrences in both logs are exactly Std3.",
+  "counts": {
+    "Agent3": {
+      "raw_reports": 338,
+      "unique_theorem_names": 336,
+      "duplicates": {
+        "BDRS.GlobalArc.Model.chordProjection_length_comparison_right": 2,
+        "BDRS.GlobalArc.Model.chordProjection_length_comparison_left": 2
+      },
+      "all_raw_reports_allowed": true,
+      "log": ".work/agent3-neighborhood-cold.log",
+      "log_sha256": "3a7ad069d2d76e38eeaafaa46fb8b72648af131a67111cc061e704f861037ed8"
+    },
+    "root": {
+      "raw_reports": 338,
+      "unique_theorem_names": 336,
+      "duplicates": {
+        "BDRS.GlobalArc.Model.chordProjection_length_comparison_right": 2,
+        "BDRS.GlobalArc.Model.chordProjection_length_comparison_left": 2
+      },
+      "all_raw_reports_allowed": true,
+      "log": "/hdd/math/matrix-bdrs/.work/root-rank-two-neighborhood-cold-20261117.log",
+      "log_sha256": "3a7ad069d2d76e38eeaafaa46fb8b72648af131a67111cc061e704f861037ed8"
+    }
+  },
+  "all_raw_lists_checked_allowed": true,
+  "source_or_receipt_changes": false,
+  "compiler_jobs_started": 0
+}

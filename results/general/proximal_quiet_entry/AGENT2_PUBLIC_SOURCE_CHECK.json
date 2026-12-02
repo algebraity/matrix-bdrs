@@ -1,0 +1,42 @@
+{
+  "recorded_utc": "2026-11-17T12:43:40.453663+00:00",
+  "reviewer": "Agent2",
+  "status": "PASS_FULL_PUBLIC_REPORT_VERIFICATION_SEMANTICS_AND_BYTE_IDENTICAL_PREVIOUSLY_FULL_REVIEWED_THREE_PROOFS_ALL19_PINS",
+  "manifest": {
+    "path": "results/general/proximal_quiet_entry/ANALYTIC_SOURCE_MANIFEST.json",
+    "sha256": "22d02541a428d10003d3c29bcefa9edab40cad1814b9517bf617b81cd48410b8"
+  },
+  "all19_manifest_pins_held": true,
+  "public_private_byte_identity": {
+    "proofs/general/proximal_quiet_entry/PROOF.md": ".work/root-rank-free-prox-quiet-entry.md",
+    "proofs/general/proximal_quiet_entry/EXACT_LOGMEAN_WORK.md": ".work/root-rank-free-logmean-conditional-work.md",
+    "proofs/general/proximal_quiet_entry/TIME_MARGINAL_BUDGET.md": ".work/root-three-label-time-marginal-entropy-budget.md",
+    "results/general/proximal_quiet_entry/AGENT2_ENTRY_AUDIT.json": ".work/agent2-rank-free-prox-quiet-entry-audit.json",
+    "results/general/proximal_quiet_entry/AGENT2_LOGMEAN_AUDIT.json": ".work/agent2-rank-free-logmean-conditional-work-audit.json",
+    "results/general/proximal_quiet_entry/AGENT2_TIME_MARGINAL_AUDIT.json": ".work/agent2-three-label-time-marginal-entropy-budget-audit.json"
+  },
+  "prior_frozen_checks": [
+    {
+      "manifest": "results/general/weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "entries_held": 166
+    },
+    {
+      "manifest": "results/3x3/directed_path_strict_endpoint_payment/ANALYTIC_SOURCE_MANIFEST.json",
+      "entries_held": 25
+    }
+  ],
+  "README_held": true,
+  "report_verification_local_links_checked": 7,
+  "semantic_checks": [
+    "Primary one-entry criterion derives all future slow bounds and SAME-original positive-factor/BOTH-margin convergence; global entry is explicitly not claimed.",
+    "Energy threshold depends only on normalized column targets, while the actual potential still depends on K; no inverse-output map, rank or local-curvature premise is hidden.",
+    "Current row-odds and velocity tests use the SAME preceding bare input and honest n>=3 indices.",
+    "General rank-free work and latent split give exact SIGNED identities and budget16 with both endpoints, not summability, extra reserve or T absorption.",
+    "All nine mathematical peer gates and 516 source lines remain analytic only, with specialized Lean pending and no solver/numerical/compiler evidence claimed.",
+    "Unrestricted positive small-shape convergence, phase occurrence and large-amplitude/global transport remain OPEN."
+  ],
+  "execution_boundary": {
+    "Agent2_import_control_solver_CAS_compiler_or_numeric_runs": 0,
+    "frozen_bytes_changed": []
+  }
+}

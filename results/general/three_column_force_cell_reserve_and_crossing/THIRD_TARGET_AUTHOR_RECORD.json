@@ -1,0 +1,26 @@
+{
+  "recorded_utc": "2026-11-17T14:51:58.322869+00:00",
+  "author": "Root",
+  "status": "COMPLETE_FOUR_SECTION_ACTUAL_THIRD_TARGET_FORCE_CELL_RESERVE_DERIVATION_AND_FULL_AUTHOR_REREAD_BEFORE_USE_PEER_GATES_PENDING",
+  "source": {
+    "path": ".work/root-three-column-third-target-force-cell-reserve.md",
+    "sha256": "07870a8c34a51dc7173069305a9d1c73d4cce13de39fd0834188a7573a21ae11",
+    "sections": 4,
+    "lines": 154
+  },
+  "direct_dependency": {
+    "path": "proofs/general/three_column_force_cell_work/PROOF.md",
+    "sha256": "f4198c25202dfb401cff92d3475ac8e7502b2b1e1001fcc607f0f5ae254c46d8"
+  },
+  "author_checks": [
+    "Samephysicalpos\u2192negedge flowF boundedbybothendpointforces. BinarypairtargetmassM=ca+cb=1-cl givesd>=4F/M, soactualw<=M/4. Thirdtargetmasscl positiveandfixed.",
+    "ExactminoverALLrealvelocityt ofq_w(t)-q_w(t-d) isw(beta-w)d\u00b2/(2beta), provedthreecases/completedsquareincludingallendpoints.",
+    "w<=beta(1-cl) givesDedge>=cl*w*d\u00b2/2, sum>=alpha Jnext/2 withalpha=minc. Zero-forceleaf/targetcases legitimate.",
+    "SplitDhat=D-alphaJ/2>=0 andretainSAMEsixfixedenergies. ExactstepDeltaE_sigma=-(1+alpha)J/2-DP-Dhat; uniformc gives2/3Jeff coefficient. No reserve countedtwice.",
+    "CumulativecanonicalsumT=sumS-alpha/2sumJ-sumDhat+boundedRendpoint5V\u00b2/8. AllactualNEXTpattern/oldvelocity/ties retained, globalS unproved."
+  ],
+  "own_mathematical_program_solver_CAS_compiler_or_numeric_execution": false,
+  "metadata_hash_execution_only": true,
+  "independent_full_math_gates": "PENDING_AGENT2_AGENT3_AGENT4",
+  "scope": "Generalpositive m-by-3 actual extraentropyreserve insidefixed nextforce-cell branch; no actualswitchsum absorption or generalconvergence theorem."
+}

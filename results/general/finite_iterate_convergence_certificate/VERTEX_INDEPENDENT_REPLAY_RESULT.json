@@ -1,0 +1,56 @@
+{
+  "status": "PASS INDEPENDENT EXACT RATIONAL WHOLE-ROOT REPLAY",
+  "shape": [
+    3,
+    3
+  ],
+  "precision_bits_of_input_trace": 128,
+  "replay_arithmetic": "unrounded fractions; no production evaluator imports",
+  "delta": "1/1048576",
+  "independent_parameter_coordinates": 3,
+  "state_coordinates": 4,
+  "state_boxes_checked": 113,
+  "all_image_links_checked": 112,
+  "reference_vertices_per_link": 16,
+  "entry_upper_bound_from_absorber": 112,
+  "entry_upper_bound_from_arbitrary_positive_pair": 114,
+  "literal_terminal_interval": [
+    "10000/10001",
+    "10001/10000"
+  ],
+  "terminal_x_s_y_t_enclosures": [
+    [
+      "340252431174585649472717730580482393359/340282366920938463463374607431768211456",
+      "340312305301067861941222834674720487693/340282366920938463463374607431768211456"
+    ],
+    [
+      "680534758750247125963025784696434010215/680564733841876926926749214863536422912",
+      "680594711567283067461861426250798529841/680564733841876926926749214863536422912"
+    ],
+    [
+      "340250320695362544911142049923235117109/340282366920938463463374607431768211456",
+      "85078604041191107320455001634110323205/85070591730234615865843651857942052864"
+    ],
+    [
+      "680532648270325751390485701213221914153/680564733841876926926749214863536422912",
+      "340298411215838934118120592031869358941/340282366920938463463374607431768211456"
+    ]
+  ],
+  "independent_replay_completed": true,
+  "complete_physical_Lean_client": false,
+  "scope": "Independently replayed full interval entry certificate for specified independent diagonal3x3 box/uniform original targets. Whole-history analytic conclusion uses reviewed physical/local/original proofs; no unrestrictedrank3 or completed Lean client.",
+  "started_utc": "2026-11-17T02:50:58.262594+00:00",
+  "stopped_utc": "2026-11-17T02:50:58.912916+00:00",
+  "trace_sha256": "5f2b705da4b64dc3be3a94d82ee7f9293d6b00466df6db6a73957e312355078e",
+  "replay_source_manifest_sha256": "9fa10ddb1e5b146b3d9e1c3cb817f997985cb30aab7772504f8298f0508b08a3",
+  "all_source_and_input_pins_held_after_execution": true,
+  "recorded_utc": "2026-11-17T02:57:47.274586+00:00",
+  "owner": "root",
+  "actual_tool_exit_code": 0,
+  "tool_chunk_id": "2ae0f7",
+  "terminal_consumed_by_owner": true,
+  "restarts": 0,
+  "raw_result": ".work/vertex-independent-rational-replay-20261117/result.json",
+  "raw_result_sha256": "39371d53b606495f22012061b6840c2df953963d9c094a92fb40fcaa008f917d",
+  "failure_controls": "VERTEX_REPLAY_CONTROLS.json"
+}

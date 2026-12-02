@@ -1,0 +1,17 @@
+{
+  "recorded_utc": "2026-11-17T03:01:25.434645+00:00",
+  "reviewer": "Agent3",
+  "status": "PASS FULL FIVE-SECTION MATHEMATICAL AND SEMANTIC BEFORE-USE REVIEW",
+  "source": "proofs/general/two_reversible_row_metrics/PRODUCED_STATE_POSTERIOR_BOUNDS.md",
+  "sha256": "612c440aa4a5f25d1471f3013812d3df5bfef436294b554818617c1023bd7c26",
+  "lines": 180,
+  "checks": [
+    "Actual column then row projection identity Aplus_ij=r_i B_ij/b_i retains SAME positive K and original targets; b_i<=R gives target-only positive next-column lower bound.",
+    "For RAW square-uniform targets, exact b_i=n-sum(m_j-A_ij)/m_j with m_j<=n gives b_i<=(n\u00b2-n+1)/n. Exact next column lower a_n and total-n upper b_n give n3 interval[3/7,15/7] and contrast5 without any condition on kernel contrast or input.",
+    "Actual Q_n produced-index prefix is n>=2, BOTH current/lag n>=3. Harmonic next-R formula specializes explicitly to RAW square-uniform r=c1; row means in[minR,maxR] give amplitude bounds with p_j. This allows osc growth by log5 and supplies no Lyapunov or bounded bare-input acceleration.",
+    "Fixed-six-coefficient nearI condition chooses a large offdiagonal current-row contribution when t=Pjj<=1/2. Same-row ratio comparisons give offcolumn bounds proportional to t, hence p_j<=2t and Pjj>=3/14 at every actual produced state. Every coefficient, factor and t dependence checks.",
+    "Limit wall/fork/star support premise follows on CURRENT/PREVIOUS states using fixed coefficients and retained positive diagonal; extrapolated fast input and cross-time/persistent-epsilon payment remain OPEN. No positive-nearI global theorem or new run."
+  ],
+  "external_symbolic_numeric_solver_or_compiler_runs": 0,
+  "unrestricted_rank_three_claimed": false
+}

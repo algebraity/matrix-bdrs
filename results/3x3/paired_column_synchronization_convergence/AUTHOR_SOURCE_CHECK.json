@@ -1,0 +1,87 @@
+{
+  "recorded_utc": "2026-11-17T12:59:35.384358+00:00",
+  "author": "Agent2",
+  "status": "FINAL_PUBLIC_CANONICAL_BYTE_IDENTITIES_DEPENDENCIES_ALL_SIX_FULL_GATES_AND_FROZEN_SOURCE_CHECK_PASS",
+  "canonical_private_byte_identical_copies": {
+    "proofs/3x3/paired_column_synchronization_convergence/SECTOR_CRITERION.md": {
+      "source": ".work/agent2-paired-diagonal-global-synchronization.md",
+      "sha256": "acc8ddfe02148b8a5c31219adb51ca31008f9e9a6fecd1ef4740552d8a5f4631"
+    },
+    "proofs/3x3/paired_column_synchronization_convergence/PROOF.md": {
+      "source": ".work/agent2-pair-symmetric-positive-global-extension.md",
+      "sha256": "ed4d7df74da9e9963845499155d97fb379adc3aa83f67e9106a6410c4f906a30"
+    },
+    "results/3x3/paired_column_synchronization_convergence/ROOT_SECTOR_ANALYTIC_AUDIT.json": {
+      "source": ".work/root-paired-diagonal-global-synchronization-audit.json",
+      "sha256": "579ed94dd6244c1c67e5479edec92cf30634e244a916e24096f88fb06bc4a320"
+    },
+    "results/3x3/paired_column_synchronization_convergence/AGENT3_SECTOR_ANALYTIC_AUDIT.json": {
+      "source": ".work/agent3-paired-diagonal-global-synchronization-audit.json",
+      "sha256": "6e375b92dcdc1b23761a2b56f6223ee6d85cab9ffb4e0d9a486b8bc71ae1490a"
+    },
+    "results/3x3/paired_column_synchronization_convergence/AGENT4_SECTOR_ANALYTIC_AUDIT.json": {
+      "source": ".work/agent4-paired-diagonal-global-synchronization-audit.json",
+      "sha256": "e8f3c99c473fc9764774391b812887dc5a0ff9f9cfb888681e0f92f508239b06"
+    },
+    "results/3x3/paired_column_synchronization_convergence/ROOT_EXTENSION_ANALYTIC_AUDIT.json": {
+      "source": ".work/root-pair-symmetric-positive-global-extension-audit.json",
+      "sha256": "6546829aee2c993335db1c7f42026ca0bd891d86c8b594d046defa9bed279d17"
+    },
+    "results/3x3/paired_column_synchronization_convergence/AGENT3_EXTENSION_ANALYTIC_AUDIT.json": {
+      "source": ".work/agent3-pair-symmetric-positive-global-extension-audit.json",
+      "sha256": "8064bc17a5aee8d563089f1d373d7c8aae565d150bb0d6c143dd68c54306ba45"
+    },
+    "results/3x3/paired_column_synchronization_convergence/AGENT4_EXTENSION_ANALYTIC_AUDIT.json": {
+      "source": ".work/agent4-pair-symmetric-positive-global-extension-audit.json",
+      "sha256": "f0fb19faff4ff0597158cd91d4de1fe8c0c4cc9dd2a016ae8d56e293800223f5"
+    },
+    "results/3x3/paired_column_synchronization_convergence/REPORT.md": {
+      "source": ".work/agent2-paired-column-report-staged.md",
+      "sha256": "ca035360da676dbdfecb25c3d7a40cbf55d9a38e1ff53c1579a961611005068c"
+    },
+    "results/3x3/paired_column_synchronization_convergence/VERIFICATION.md": {
+      "source": ".work/agent2-paired-column-verification-staged.md",
+      "sha256": "6befc7f7937bee6d2a84218c51b6479dece86f6921ffdc09581fbbe7b9ba9bb3"
+    }
+  },
+  "direct_logical_dependencies": {
+    "proofs/3x3/symmetric_complement_convergence/PROOF.md": "52b6b36b8a8f8ab72dfac0c9177b77d6b9488b5161022d61d916d5b66908dbdd",
+    "proofs/general/rank_two_arc_reflection/CHORD_GLOBAL_CONVERGENCE.md": "c769cd100024b83d3ee815b57239c538d4719df473ccad8002d1d2f22aa045de",
+    "proofs/general/rank_two_neighborhood_convergence/PROOF.md": "c851c8119524d4dd66123787112d303a3eccd65d92eb7cec3e772feba9972f30",
+    "proofs/general/local_convergence/PROOF.md": "41fc182def36d9bafeb5a5fdf7a595fda5644627290bc9c43f36b02f181bca99",
+    "proofs/general/projective_reduction/PROOF.md": "26775ce390c926c5d17a2fb89919eff99f3c0951ff4db8c02380430422b23c02",
+    "lean/general/rank_two_neighborhood_convergence/RankTwoAllPairs.lean": "7f50ed14aa40ce35a4fc8358cc40892189b3bb367b8219d18da37b1ea17794a4"
+  },
+  "all_pairs_bridge": {
+    "proof": "proofs/general/rank_two_neighborhood_convergence/PROOF.md",
+    "section": 2,
+    "actual_existing_Lean_export": "BDRS.RankTwoNeighborhood.positive_rank_two_history_has_profile_limit",
+    "source": "lean/general/rank_two_neighborhood_convergence/RankTwoAllPairs.lean",
+    "scope": "Derived all-positive cumulative-pair AND profile convergence from actual rank<=2 original theorem using column gauge and one positive limiting row. No fixed-current slice assumption."
+  },
+  "specialized_Lean": "PENDING_NOT_CLAIMED",
+  "prior_frozen_manifests_held": [
+    {
+      "path": "results/general/weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "0b99faec6905966a35e29d5e2e5daced99203709885ecdbd607d2c3870132533",
+      "entries_unchanged": 166
+    },
+    {
+      "path": "results/3x3/directed_path_strict_endpoint_payment/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "117ef1464af3df155323fd3d12f0aefa9ae15d0728ccc51351b5b7cac56a2e61",
+      "entries_unchanged": 25
+    },
+    {
+      "path": "results/general/proximal_quiet_entry/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "22d02541a428d10003d3c29bcefa9edab40cad1814b9517bf617b81cd48410b8",
+      "entries_unchanged": 19
+    }
+  ],
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "execution_boundary": {
+    "Agent2_owned_live_handles": [],
+    "Agent2_compiler_solver_CAS_production_import_control_numeric_or_symbolic_runs": 0,
+    "only_text_SHA_metadata_reads_and_publication_writes": true,
+    "no_old_frozen_bytes_changed": true
+  }
+}

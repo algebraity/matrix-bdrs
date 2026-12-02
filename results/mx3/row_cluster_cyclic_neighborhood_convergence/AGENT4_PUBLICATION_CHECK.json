@@ -1,0 +1,27 @@
+{
+  "recorded_utc": "2026-11-17T14:03:04.540368+00:00",
+  "reviewer": "Agent4",
+  "status": "PASS_FULL_PUBLIC_REPORT_VERIFICATION_SCOPE_EXACT_COPY_FIFTEEN_PINS_AND_PRIOR_FREEZE_PUBLICATION_REVIEW",
+  "manifest": {
+    "path": "results/mx3/row_cluster_cyclic_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+    "sha256": "b84918698119971dc7c0ecab35f04f6effaf6a81c5375bfd3c161eeb2d550fb7"
+  },
+  "files_checked": 15,
+  "proof_exact_private_copy": true,
+  "proof_lines": 342,
+  "independent_full_gates": 3,
+  "prior_entries_checked_with_overlap": 1562,
+  "local_document_links_checked": 8,
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "full_math_gate": {
+    "path": ".work/agent4-row-cluster-cyclic-neighborhood-audit.json",
+    "sha256": "76059dcda304d63406435297278f873fb35ef695325c84c41142d9ed407804e2"
+  },
+  "scope_checks": [
+    "All-start positive joint ambient neighborhood, input-dependent effective H used only at same input, actual label/concavity tail and finite-cover entry correctly described.",
+    "Base each row group mass1 and nonempty groups; uniform individual rows only equal group sizes, arbitrary original total and individual both margins explicit.",
+    "No autonomous coarse map, arbitrary-box selfmap, transpose equivalence, numerical radius, specialized Lean or unrestricted small-shape theorem asserted."
+  ],
+  "execution": "Source/manual mathematics and exact metadata/hash/copy/local-link checks only; no mathematical program/compiler/solver/CAS/numerical/interval run.",
+  "errors": []
+}

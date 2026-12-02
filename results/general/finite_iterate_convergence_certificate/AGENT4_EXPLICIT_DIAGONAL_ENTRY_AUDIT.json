@@ -1,0 +1,42 @@
+{
+  "status": "PASS_ANALYTIC_BEFORE_CODE",
+  "reviewer": "Agent4",
+  "reviewed_utc": "2026-11-17T02:32:43.854793+00:00",
+  "source": "proofs/general/finite_iterate_convergence_certificate/EXPLICIT_DIAGONAL_ENTRY.md",
+  "sha256": "d15103ed513b1eb24a98ffabaa8aba122da25a397770ea427fdb0af155ea30f3",
+  "sections_read": 8,
+  "lines_read": 252,
+  "dependency_pins": {
+    "CALIBRATION_ROUTE.md": "6a89a0750d9908366858e6caf84336446394fa17c117885323ab1f31f817b4e2",
+    "SIGNED_RESIDUAL_CHART.md": "400d26dea43757fb3cb22d29fa27fe70bb17cf1473730c8bb7d7707d91abcf4d",
+    "VERTEX_STATE_ENCLOSURE.md": "213c79dec8ea0c6dd04f5c68c8781a2ddf41e0f5b6ed60f359a9dfb2bb364f32",
+    "LOCAL_TERMINAL_BOX.md": "bd63fc711b255b31b74091eb808c048467173437b9604ff582b580921ceb8ac8",
+    "SIGNED_TERMINAL_ENTRY_ROUTE.md": "046ad536c3aa01881f988fcc0857fd2b334267c036f0dc6af449719390e62e43"
+  },
+  "claim_checked": "For every independent d_i in [0,2^-24], every positive original start converges for SAME Kd with both original uniform marginals at arbitrary common positive total. Entry is bounded by320 updates from Bdelta, or safe322 from an arbitrary positive pair.",
+  "independent_hand_derivations": [
+    "Expanded the three raw row masses from actual K0: after division by11/2, D0 numerator is m0*m2+t*(m2+10*m0) and D2 numerator is m0*m2+t*(10*m2+m0), t=a+b+1. Multiplication by4 gives every stated N/D coefficient.",
+    "Rechecked N-D=324(1-a)(1+a+b) and reciprocal N/D substitutions.",
+    "Independently multiplied D and N by U^6(U+1)^2 to reconstruct all H coefficients and its reversed N coefficients; coefficientwise subtraction gives (U-1)G.",
+    "Expanded every coefficient of10G-H and checked the displayed positive decomposition on U>=1, giving the full .9 interval contraction with actual current-increasing/lag-decreasing signs.",
+    "Checked residual relative beta upper/lower bounds, the same-state independent-diagonal kappa^2 allowance and the complete chi factor without deleting uncertain parameters or residuals.",
+    "Expanded the chi polynomial difference: delta*(2-117delta+340delta^2-500delta^3+256delta^4), checked positive denominator/sign bound and all16delta/.91/10^-6 comparisons.",
+    "Checked the two-update envelope induction with old-current copy, monotone radii and same fixed physical parameter.",
+    "Checked91^4=68574961, the eighth-power/160th-power bounds, exact rational W160<1/50000 comparison, and all four strict terminal x,s,y,t inequalities.",
+    "Checked two-update global absorption, unchanged local invariant basin and F^2 contraction, deterministic original cumulative seed and both original unnormalized marginals.",
+    "Checked that the correlated rank-three/contrast/limit corollary retains epsilon>0 and does not replace the independent parameter box."
+  ],
+  "scope_limits": [
+    "Analytic proof only; no specialized Lean or production-certificate binding is supplied by this paper.",
+    "No interval cover, observed entry time or unrestricted rank-three convergence is asserted.",
+    "All earlier inconclusive computation records remain scoped to their original source versions."
+  ],
+  "execution": {
+    "source_imports": 0,
+    "arithmetic_controls": 0,
+    "interval_evaluations": 0,
+    "trajectories": 0,
+    "solvers": 0,
+    "compilers": 0
+  }
+}

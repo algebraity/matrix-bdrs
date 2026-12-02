@@ -1,0 +1,42 @@
+{
+  "recorded_utc": "2026-11-17T17:26:57.141821+00:00",
+  "reviewer": "Root",
+  "status": "PASS_AUTHOR_PUBLICATION_HASH_COPY_LINK_AND_SCOPE_CHECK",
+  "manifest": {
+    "path": "results/general/two_group_quiet_clock_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+    "sha256": "ad365af38bd6f32c8dc854532d97f8a7692937ff9fb73617cd6aa6b44ce9b07c"
+  },
+  "pins_checked": 15,
+  "exact_copies_checked": 5,
+  "direct_dependencies_checked": 6,
+  "local_links_checked": [
+    {
+      "from": "results/general/two_group_quiet_clock_convergence/REPORT.md",
+      "target": "../../../proofs/general/two_group_quiet_clock_convergence/PROOF.md"
+    },
+    {
+      "from": "results/general/two_group_quiet_clock_convergence/REPORT.md",
+      "target": "FINAL_MATH_GATES.json"
+    },
+    {
+      "from": "results/general/two_group_quiet_clock_convergence/REPORT.md",
+      "target": "PUBLIC_SOURCE_EQUIVALENCE.json"
+    },
+    {
+      "from": "results/general/two_group_quiet_clock_convergence/REPORT.md",
+      "target": "VERIFICATION.md"
+    },
+    {
+      "from": "results/general/two_group_quiet_clock_convergence/REPORT.md",
+      "target": "ANALYTIC_SOURCE_MANIFEST.json"
+    },
+    {
+      "from": "results/general/two_group_quiet_clock_convergence/REPORT.md",
+      "target": "../row_clock_convergence_reductions/REPORT.md"
+    }
+  ],
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "independent_publication_check": "PENDING",
+  "errors": [],
+  "mathematical_program_solver_CAS_compiler_numerical_execution": false
+}

@@ -1,0 +1,15 @@
+{
+  "recorded_utc": "2026-11-17T05:24:09.179025+00:00",
+  "source": "https://arxiv.org/pdf/2610.20420v3",
+  "authors": "Kangming Chen",
+  "title": "Dual-Inertial Bregman Methods with Energy-Based Safeguarding",
+  "version": "v3, 2026-11-11",
+  "license": "CC BY-NC-ND 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "use": "Unmodified reference copy for noncommercial mathematical research; no endorsement or derived theorem claimed.",
+  "path": "references/general/chen_2026_dual_inertial_safeguarding/paper_v3.pdf",
+  "sha256": "3719161884e98a3cd4dd219303c5cb7c0734af2bfe36778bf3a3169704b23fbc",
+  "bytes": 777928,
+  "first_sandbox_attempt": "DNS blocked; subsequent authorized network download completed with actual exit0.",
+  "review_scope": "Refreshed bounded primary applicability review of Assumption1, Eq14, Algorithm1/Remark1, Theorems4.1/4.5 and safeguarded Algorithms2/3; not a complete independent proof review."
+}

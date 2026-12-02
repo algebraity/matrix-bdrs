@@ -1,0 +1,30 @@
+{
+  "recorded_utc": "2026-11-17T13:20:10.739874+00:00",
+  "reviewer": "Agent2",
+  "status": "FULL_4_SECTION_222_LINE_MATHEMATICAL_ACTUAL_HISTORY_AND_GAUGE_PASS",
+  "source": {
+    "path": ".work/agent4-unequal-reverse-cycle-history-absorber.md",
+    "sha256": "a3871fd2db069a5a51fefd4fdcce698c4a855c80bdef9f04e48c4d17b82eea65",
+    "lines": 222,
+    "sections": 4
+  },
+  "read_scope": "All222 source lines and inherited238 full estimate/label proof previously read; direct mathematical rederivation of all nine inverse cofactors, independent coefficient inequalities, exact similarity and actual target-response comparisons. No computation of coefficients, trajectory or parameter.",
+  "checks": [
+    "1: All9 cofactors of H^T inverse and Delta=1+t^3+pqr-t(p+q+r) rederived. Delta>=1-t^3/2>=1/2; Ai in[1/2,1], previous negative coefficient magnitude[3t/4,t], remaining coefficient[t^2/2,t^2] at all independent reverse values, including0. Actual w=inv(Hz)>0 gives the needed necessary inverse cone; no claim that cone alone is sufficient image.",
+    "1: At largest reciprocal Dk the i=k+1 inequality forces second-largest D>3t Dk/8 and therefore produced smaller-pair Qmedian/Qmin<8/(3t)<3/t. No response commutation used.",
+    "2: Checked all actual m0,m1,m2 and D0,D1,D2 bounds in(3). In particular D1<=w1+2D0,D2<=tw1+2D0/t and both m-upper bounds follow coefficientwise without setting p=q=r. Every scalar step needed by238 therefore remains valid at each fixed label. Cyclic reindexing of data is distinguished from equivariance of one unequal kernel.",
+    "2: Same unique-bare-top large-arm bounds, two-state label reset and n>=4 high-arm negative second difference apply to the literal SAME actual extrapolation. Tail bound has entry time depending on parameters/start but no reverse-dependent radius; no arbitrary-box selfmap, active-work or convergence inference.",
+    "3: E=diag(1,t/f0,t^2/(f0f1)) and row-normalized similarity exact forward entries t and reverse p=f2 K02/t,q=f0 K10/t,r=f1 K21/t. Conditions(6) give t^2/2; equivalent reciprocal-two-cycle products <=half forward3cycle. Row/column gauge leaves targets unchanged, true current canonical E^-1 vector retained, raw velocities/row odds invariant.",
+    "4: Actual target-response interval cmin/rmax..cmax/rmin holds at EVERY SAME positive input. Error range omega<=2log65/63<4/63<1/8; common target scale cancels. Sorting and signed-arm errors <=omega. If a nonlargest raw-one label had signed arm>Ht it would contradict the old smaller-pair gap bound (its signed arm<=ct/2<Ht), so the selected large label legitimately enters inherited high-output bound.",
+    "4: Actual target high-arm loss >log2-1/8>1/4, perturbed smaller-pair/background constants and whole label/excursion proof checked. Finite low-entry and 4H2bar+1 possible positive increments give Brobust=4H2bar^2+2H2bar+cbar/2. Nonuniform original equal-total targets retained, and all estimates use actual per-step responses rather than a raw-one surrogate history."
+  ],
+  "dependency_pins": {
+    ".work/agent4-unequal-reverse-cycle-history-absorber.md": "a3871fd2db069a5a51fefd4fdcce698c4a855c80bdef9f04e48c4d17b82eea65",
+    ".work/agent4-circulant-uniform-history-absorber.md": "18bda7975c8d7504da0eb3c7ba4bad74dce42ab1425988458b79dcc29dfb8679",
+    "proofs/3x3/circulant_cycle_convergence/CYCLE_GEOMETRY.md": "cc9cf354cbfa03ded09be18c5e020b2ebb8efb42da49950ecdaca5988f401cee"
+  },
+  "no_new_Lean_solver_CAS_or_numerical_execution": true,
+  "no_frozen_source_or_README_edit": true,
+  "scope": "Actual eventual history absorber only, including literal nonnegative boundary support. Strictly positive actual flight client possible afterward; no active work/global convergence, uniform entry time or phase assembly supplied.",
+  "mathematical_gap_found": false
+}

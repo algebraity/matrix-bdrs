@@ -1,0 +1,28 @@
+{
+  "recorded_utc": "2026-11-17T01:57:56.830753+00:00",
+  "reviewer": "Agent3",
+  "status": "PASS FULL SIX-SECTION MATHEMATICAL AND SEMANTIC REVIEW AFTER REQUIRED CORRECTION",
+  "source": "proofs/general/finite_iterate_convergence_certificate/COFACTOR_DERIVATIVE_ROUTE.md",
+  "sha256": "16f498ee9320eaf6325a6cea922307706d0c9db74bf9c49286a188164844fe72",
+  "source_lines": 221,
+  "initial_source_preserved": {
+    "source": ".work/cofactor-derivative-route-initial-764e5df3.md",
+    "sha256": "764e5df30521d1859967fe626b2274e4c78003469d615a55963162daf83e8862"
+  },
+  "initial_defect_record": "results/general/finite_iterate_convergence_certificate/AGENT3_COFACTOR_DERIVATIVE_INITIAL_REVIEW.json",
+  "exact_sole_delta": "Delete spurious -10*d1 from Section3 pair12 A. All other bytes unchanged.",
+  "checks": [
+    "Generic full finite positive-row quotient derivative expanded into unordered pairs has correct leading minus, A/B orientation invariance and row-weight scaling cancellation; one-row empty pair sum correct.",
+    "Exact B0 and B1 eta identities and z2=1 specialization correct without a near-z0 premise. Generic eta signs unrestricted.",
+    "All SIX calibration minors independently rederived from literal row entries: A01=-99/2+(11/2)d0,M01_01=-99/4+(11/2)d0+d1+d0d1; A02=-99+d0+d2+d0d2,M01_02=-99/2+(11/2)d0; A12=-99/2+(11/2)d2,M01_12=-99/4-10d1.",
+    "Listed negative upper bounds, Q0<0 sign and |M10|<=99/2, Kcol1<=6, correction<=24delta all remain correct after A12 correction.",
+    "Ordinary CURRENT-first signed state chain includes correct dz factors; E small-eta row and OLD-current bottom rows remain unchanged, with SAME actual parameter/input for every pair factor.",
+    "OLD/full-Y derivative intersection and centered-state segment bound are sound; ordered derivative product uses actual refined OLD DG, never center/cap derivative. Terminal-entry variant has no derivative RETURN product.",
+    "Every positive denominator guard is mandatory, all pair numerators signed. Failed extra guard yields unresolved cell or separately declared OLD fallback; no accepted/dropped branch.",
+    "Uniform finite-rational consistency, all7input closed cover and fair precision/mesh refinement scope correct. No successful cover/convergence/counterexample/efficiency claim follows."
+  ],
+  "compiler_jobs_started": 0,
+  "solver_jobs_started": 0,
+  "numeric_or_arithmetic_controls_run": 0,
+  "before_code_math_gate": true
+}

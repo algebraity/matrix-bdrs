@@ -1,0 +1,27 @@
+{
+  "recorded_utc": "2026-11-17T10:37:34.451512+00:00",
+  "reviewer": "Root",
+  "status": "PASS_FULL_FIVE_SECTION_155_LINE_ACTUAL_PATH_MATHEMATICAL_HISTORY_REVIEW_BOTTLENECK_ONLY",
+  "source": {
+    "path": ".work/agent4-path-velocity-bottleneck.md",
+    "sha256": "2ba8315bbbad880fecbd15cb7f4a5a61726759c59226ee0f1c34db7f9461de1d",
+    "lines": 155,
+    "all_body_read": true
+  },
+  "checks": [
+    "Recomputed literal positive raw PATH response S_X=x+y,S_Y=(x+y)(y+z)/(x+2y+z),S_Z=z(y+z)/(y+2z) and both A/B and r/h/k formulas.",
+    "At every actual produced n>=2, A>1 and B>2(1-1/A); no arbitrary prior substituted. a_next<a+2/A, b_next<b+2/B and a_next>1/A follow with honest indices.",
+    "Last-excursion proof: after t<=2 the first t>2 is <4 with H>2, then H doubles while t>2 and the remaining total 2/H is <2. Thus a<6 alltime from produced a_l<=2.",
+    "For the b excursion before outer crossing, a_next b_next<=1 and a_next>1/A imply A>b_next>2, hence preceding B>1. Identical doubling proof is valid only on that restricted interval; b<6 is not asserted afterwards.",
+    "Finite first future outer crossing follows from actual closed PATH r monotone up/k down and derived eventual crossing. r_l<=h_l<=k_l excludes an earlier persistent crossing.",
+    "Recomputed rplus<2M,k/2<kplus<=M,hplus<=min(h+v k,h+r/u). Actual v(1-u)<1/2 yields hplus<=3M by u<=1/2 or >=1/2.",
+    "At first crossing max(previous)<6k_previous gives max(next)<36k_next, while a_next<6 and r_next>k_next give h_next>k_next/6. Thus velocity ratio<216.",
+    "The scalar L=logsumR-meanlogR obeys L<=log3+(2/3)logdiameter, and 3*216^(2/3)=108 gives strict L_N<log108. Constants are exact, no numerical evaluation.",
+    "No complete-collision endpoint sign, bound on later released positional interaction, positive-wrap transfer, global convergence or failure claim follows. Scope is one actual nonnegative PATH first-crossing bottleneck."
+  ],
+  "existing_path_sources": [
+    "proofs/3x3/directed_path_boundary_convergence/PROOF.md",
+    "proofs/3x3/directed_path_boundary_convergence/STRICT_VELOCITY_SCATTERING.md"
+  ],
+  "execution": "Full manual mathematics/actual recurrence derivation and source audit only; no compiler/solver/orbit/parameter experiment."
+}

@@ -1,0 +1,14 @@
+{
+  "recorded_utc": "2026-11-17T06:48:51+00:00",
+  "reviewer": "agent4_literature",
+  "status": "PASS_FULL_31_LINE_MATHEMATICAL_SEMANTIC_AND_INSTALLED_API_SOURCE_PREREAD",
+  "source": "lean/3x3/symmetric_complement_convergence/ComplementClusterEntry.lean",
+  "sha256": "6bfac6fcec61b5878516041750d631a1b83ae7859f508e5e247a616d4d791531",
+  "checks": [
+    "Convergence of the cluster-point orbit yields one finite iterate in the OPEN local basin. Continuity of the same finite iterate gives an actual preimage neighborhood at that cluster point.",
+    "MapClusterPt.frequently yields a genuine original orbit index in that neighborhood, not a convergence assertion inferred from compactness alone. The m+n iterate identity gives actual finite basin entry.",
+    "The supplied generic local attraction then gives the entire tail limit, and the installed natural-shift equivalence removes its finite prefix. No Hausdorff, sequential-compactness or inverse-domain hypothesis is silently invoked.",
+    "This is a generic topological helper. Its basin, cluster and cluster-orbit hypotheses must still be derived in the physical client; this body does not itself assert complementary-matrix convergence."
+  ],
+  "no_compiler_solver_control_or_numerical_execution_by_reviewer": true
+}

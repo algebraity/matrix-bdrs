@@ -25,7 +25,7 @@ theorem compact_uniform_entry {X : Type*} [TopologicalSpace X] {f : X → X}
   intro x hx
   obtain ⟨n,hn⟩ := mem_iUnion.1 (hS hx)
   obtain ⟨hnS,hnx⟩ := mem_iUnion.1 hn
-  have hle : n≤N := Finset.le_sup hnS
+  have hle : n≤N := Finset.le_sup (f:=id) hnS
   have htail := hmap.iterate (N-n) hnx
   rw [←Function.iterate_add_apply] at htail
   simpa only [Nat.sub_add_cancel hle] using htail
@@ -37,7 +37,7 @@ theorem joint_iterate_continuous {P X : Type*} [TopologicalSpace P] [Topological
   induction n with
   | zero => exact continuous_snd
   | succ n ih =>
-    simpa only [Function.iterate_succ_apply'] using hF.comp (continuous_fst.prodMk ih)
+    simpa only [Function.comp_def,Function.iterate_succ_apply'] using hF.comp (continuous_fst.prodMk ih)
 
 /-- Joint continuity of a finite iterate transfers entry of a compact set
 UNIFORMLY to one parameter neighborhood. -/
@@ -56,7 +56,7 @@ theorem parameter_uniform_entry {P X : Type*} [TopologicalSpace P] [TopologicalS
   obtain ⟨V,T,hV,hT,hp,hBT,hsub⟩ := generalized_tube_lemma isCompact_singleton hB hW hprod
   refine ⟨V,hV,hp (by simp),?_⟩
   intro p hp x hx
-  exact hsub ⟨hp,hBT hx⟩
+  exact hsub (show (p,x)∈V ×ˢ T from ⟨hp,hBT hx⟩)
 
 #print axioms compact_uniform_entry
 #print axioms parameter_uniform_entry

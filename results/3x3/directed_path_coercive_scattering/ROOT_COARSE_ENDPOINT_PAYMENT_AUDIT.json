@@ -1,0 +1,33 @@
+{
+  "recorded_utc": "2026-11-17T10:55:44.773782+00:00",
+  "reviewer": "Root",
+  "status": "PASS_FULL_FIVE_SECTION_228_LINE_ACTUAL_COARSE_COMPLETE_PATH_ENDPOINT_MATHEMATICAL_HISTORY_AND_DEPENDENCY_BINDING_REVIEW",
+  "source": {
+    "path": ".work/agent4-path-coarse-endpoint-payment.md",
+    "sha256": "bb6ef90797b0fa80deaee45aef8ae014d9e0b8c9c981bc26b7ca3e99d975cc1f",
+    "lines": 228,
+    "all_body_read": true
+  },
+  "checks": [
+    "Actual produced quiet ordered starting state, finite outer crossing and velocity limits from SAME PATH; q log strictly concave gives at most one deep visit/two quiet intervals.",
+    "Nonfast K<=2log28 implies literal productnu>=28^-6 and all raw marginal masses>=a0=1/(9*28^6). SAME-bare b=q_next exp(f)<=3q0/a0=a0^2/16 and eta<=a0/4.",
+    "REREAD complete original PATH303 Sections1-4: produced inequalities U<(1+2q)/(2+2q)<1/2+q and Z/Y<1/2+q supply BOTH declared wall guards at current/next quiet states. Actual arbitrary-old-pair wall loss, same-past8Lipschitz comparison, positive next-edge memory and switch charge are used exactly. No invented newly wall-generated previous state.",
+    "Finite quiet interval final support forced identity is a deletion with nonpositive switch charge. Internal selections are qualified by both quiet endpoints; no outgoing unqualified selector or future threshold field leaks into the last transition.",
+    "Independently derived f>=eta/4 for eta<=1 by bare ratio case split u>=eta or v>eta. Nonfast f<=F0 and b=q_next expf retain actual index.",
+    "Uniform TOTAL quiet allowance: two geometric q-root sums on Dnext<=-1 and Dcurrent>=1, central monotone-D nonfast force sum<=2+F0, at most one crossing jump from below-1. Omitted fast increments are positive and cannot increase any claimed retained sum. Thus E0,Cq and Q are fixed finite, not orbitwise constants.",
+    "Qualified band states have TWO actual produced q>=q0 profiles and u0<U,Uprev<1, so m0<f<M0. The only unqualified inbound band state follows quiet. Strictly increasing D bounds both geometric extreme groups and the central m0 increments even at nonconsecutive retained times; Nb including seven spare endpoints is valid.",
+    "At most four region interfaces and at most Nb band states give finite Cext=2Q+(Nb+4)log7. Deep block includes its own true entry/exit, and harmless interface double counting suffices. Outside positive allowances partition into Cpre+Cpost<=Cext.",
+    "With a deep block, Lout<=31Lincoming/32+60+Cext. Without one, splitting at actual first outer crossing and Lcross<log108 gives stronger Lout<=log108+Cext. Cstar=60+log108+Cext covers both.",
+    "Moving the produced incoming index along ONE two-sided quiet-past collision is legitimate: q->0/order and finite incoming velocity limit ensure every finite prefix theorem applies with identical constants; no positive-kernel perturbation or infinite-time kernel-limit exchange.",
+    "Exact scope only coarse large-amplitude COMPLETE nonnegative PATH forward endpoint payment, with finite explicit support-only Cstar. Bounded-gap sign, positive cyclic itinerary/transfer/switch costs, arbitrary positive-kernel convergence and nonconvergence all remain OPEN."
+  ],
+  "closed_dependencies_reread": [
+    "proofs/3x3/directed_path_boundary_convergence/PROOF.md Sections1-4 (produced guards, arbitrary-pair wall law, same-past comparison, NEXT-edge switch memory, fast-step inequality)"
+  ],
+  "scratch_dependencies": [
+    ".work/agent4-path-velocity-bottleneck.md2ba8315b",
+    ".work/agent4-path-postcross-force-control.md330f165a",
+    ".work/agent4-path-deep-excursion-kinetic-payment.mdbfd2e9dc"
+  ],
+  "execution": "Full exact manual mathematics, actual indices, old frozen wall dependency bindings and SHA/audit serialization only; no numerical/solver/symbolic/compiler/orbit execution."
+}

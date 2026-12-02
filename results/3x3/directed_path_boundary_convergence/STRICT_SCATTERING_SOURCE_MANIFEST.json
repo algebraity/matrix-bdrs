@@ -1,0 +1,71 @@
+{
+  "recorded_utc": "2026-11-17T07:49:00.686981+00:00",
+  "status": "FROZEN_ANALYTIC_EXTENSION_ALL_THREE_FULL_INDEPENDENT_MATH_GATES_CLOSED",
+  "scope": "SAME fixed nonnegative Kd,d>=0,EVERY positive cumulative pair: finite positive raw velocities with finite log-TV and strict rInf>hInf>kInf, exponential Qhat scattering and SAME-original matrix limit(C/3)I. History/d-dependent rate ONLY; weighted gauges preserve raw velocities when BOTH consecutive path interactions are present. No positive-epsilon, positive-cyclic, uniform-rate or finite-factor conclusion.",
+  "new_proof": {
+    "path": "proofs/3x3/directed_path_boundary_convergence/STRICT_VELOCITY_SCATTERING.md",
+    "sha256": "3b8427523d2ecc8c6709287694cc2386dad2f0972433105c6e169e20924f8833",
+    "sections": 4,
+    "lines": 211
+  },
+  "source_count": 31,
+  "prior24_manifest": {
+    "path": "results/3x3/directed_path_boundary_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+    "sha256": "6e58d9fdfbc6c18026526c3ad3e898ea95f194efe96c1d371292fba46f0c1b42",
+    "entries_unchanged": 24
+  },
+  "files": {
+    "proofs/3x3/directed_path_boundary_convergence/PROOF.md": "2ece2c629b90e9dad391c1f45dd1fee3b641911a2a27cd048793887380b830c4",
+    "proofs/3x3/directed_path_boundary_convergence/ACYCLIC_SUPPORT_EXTENSION.md": "d9601901ba4b59718431159346e268d97e91d59bcaaa37aa30cb59ace6a6e664",
+    "proofs/3x3/directed_path_boundary_convergence/FINITE_IMPULSE_COROLLARY.md": "35eb46ddf9f666f56ab51dbbffd1c387610cad58b4b60d0c7e7dc88347c1b55e",
+    "proofs/general/two_reversible_row_metrics/ACTUAL_FAST_STEP_KINETIC_PAYMENT.md": "c5628cde6035a318c35697b2df9eedac542325b6a3109542eade0764a762dfa9",
+    "proofs/general/two_reversible_row_metrics/ACTUAL_TREE_SWITCH_KINETIC_PAYMENT.md": "e122ca353e7d00628b5cd7160225133a714323ea466f30d359d1ddb4775b7e02",
+    "proofs/general/two_reversible_row_metrics/PRODUCED_STATE_POSTERIOR_BOUNDS.md": "612c440aa4a5f25d1471f3013812d3df5bfef436294b554818617c1023bd7c26",
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+    "results/3x3/directed_path_boundary_convergence/ROOT_ANALYTIC_AUDIT.json": "0e063e46faf8d4d236766b6351212dc9e47f7479933bcdb5fb2d7125350472f3",
+    "results/3x3/directed_path_boundary_convergence/ROOT_ACYCLIC_SUPPORT_AUDIT.json": "fd656252e273429bf5397f52f22e477f9cf4a61834c3e7dd49a6a74b70fdb40a",
+    "results/3x3/directed_path_boundary_convergence/ROOT_FINITE_IMPULSE_AUDIT.json": "0e4680e7eca552431174429ec26ddd91d645a21fa33deccc21d09da8b7e2990c",
+    "results/3x3/directed_path_boundary_convergence/AGENT3_ANALYTIC_AUDIT.json": "7766eaa3067ebc3e0b3ebe5d9ef9200af7b7b9c8cf1005d7989d7ea00f90d2fe",
+    "results/3x3/directed_path_boundary_convergence/AGENT3_ACYCLIC_SUPPORT_EXTENSION_AUDIT.json": "d6685e2aed85fa1363bc96b449ab65f1b3af9308bf2f94900941076a447c1b00",
+    "results/3x3/directed_path_boundary_convergence/AGENT3_FINITE_IMPULSE_COROLLARY_AUDIT.json": "502f30dc0663c68a0765ada8028e74c7d50b35424014a29be3f3716c992892d4",
+    "results/3x3/directed_path_boundary_convergence/AGENT4_ANALYTIC_AUDIT.json": "b407acd13129fb7472b40ec91dbcb8ee9ff34d2b02ec6a4083cc77cc4d4dc82d",
+    "results/3x3/directed_path_boundary_convergence/AGENT4_ACYCLIC_EXTENSION_FINAL_AUDIT.json": "4bf2d00b4ccd1793f58052a08ae50785846ce88995b29a59a72dc17f98ebbc4e",
+    "results/3x3/directed_path_boundary_convergence/AGENT4_FINITE_IMPULSE_AUDIT.json": "5c11284ac0ea7a947a0193eb55af51f40b575653737f224f08821ecd3372c8dd",
+    "results/3x3/directed_path_boundary_convergence/AUTHOR_SOURCE_CHECK.json": "f043f42e415e80774e9fd7cd2e79755638825412152f9d5f64bf697d5713766b",
+    "results/3x3/directed_path_boundary_convergence/ANALYTIC_FINAL_GATES.json": "c8e8676fbfbc79be92782474736e2eb8c51e96a09f75092ad34332903c288698",
+    "results/3x3/directed_path_boundary_convergence/REPORT.md": "c3e5f169bd2ff33fc9630adb30d959382cda4eb00065685c6524f603fb768a43",
+    ".work/agent2-acyclic-support-extension-initial-41776996.md": "4177699627f74f7007a24e69b990ce3825f971a1d72ff7c269beca1218b59343",
+    "results/3x3/directed_path_boundary_convergence/AGENT4_ACYCLIC_EXTENSION_AUDIT.json": "94e5f6c09d856e98782ffbc93e74e4d0eba4a23d997ff0099fad75dba1e2b12e",
+    ".work/root-acyclic-4177-initial-pass-audit.json": "063dc5f97db264b81870954750aac7feec4f3c38e9d729cefd686e5c32662457",
+    "results/3x3/directed_path_boundary_convergence/ANALYTIC_SOURCE_MANIFEST.json": "6e58d9fdfbc6c18026526c3ad3e898ea95f194efe96c1d371292fba46f0c1b42",
+    "proofs/3x3/directed_path_boundary_convergence/STRICT_VELOCITY_SCATTERING.md": "3b8427523d2ecc8c6709287694cc2386dad2f0972433105c6e169e20924f8833",
+    "results/3x3/directed_path_boundary_convergence/AGENT3_STRICT_VELOCITY_SCATTERING_SOURCE_CHECK.json": "271493c288f8aad6f1cbf7dc5e21fc2626f95616e18e47668a36aef994c925d6",
+    "results/3x3/directed_path_boundary_convergence/STRICT_SCATTERING_REPORT.md": "d34d683efeefe376431e7eb58937b83c185839a16c0ebc9467d29457dc9d8ab8",
+    "results/3x3/directed_path_boundary_convergence/ROOT_STRICT_VELOCITY_SCATTERING_AUDIT.json": "a709194a165e92c931042ba15d1f7389e0b12d9b2cf050f4b74c3a33341a3297",
+    "results/3x3/directed_path_boundary_convergence/AGENT2_STRICT_SCATTERING_AUDIT.json": "846d2d05a1b99aee6687f07c2e479631949f476e3601d98855dea07f2ca95450",
+    "results/3x3/directed_path_boundary_convergence/AGENT4_STRICT_SCATTERING_AUDIT.json": "edc947e447c2284f8e63b65104ee70d171da192aff61cc40a2a2a1511bc53965"
+  },
+  "peer_gates": {
+    "ROOT_STRICT_VELOCITY_SCATTERING_AUDIT.json": {
+      "sha256": "a709194a165e92c931042ba15d1f7389e0b12d9b2cf050f4b74c3a33341a3297",
+      "status": "PASS_FULL_FOUR_SECTION_211_LINE_MATHEMATICAL_AND_SAME_ORIGINAL_SEMANTIC_REVIEW"
+    },
+    "AGENT2_STRICT_SCATTERING_AUDIT.json": {
+      "sha256": "846d2d05a1b99aee6687f07c2e479631949f476e3601d98855dea07f2ca95450",
+      "status": "PASS_FULL_FOUR_SECTION_MATHEMATICAL_AND_ACTUAL_HISTORY_SEMANTIC_REVIEW"
+    },
+    "AGENT4_STRICT_SCATTERING_AUDIT.json": {
+      "sha256": "edc947e447c2284f8e63b65104ee70d171da192aff61cc40a2a2a1511bc53965",
+      "status": "PASS_FULL_FOUR_SECTION_211_LINE_MATHEMATICAL_SEMANTIC_AND_SAME_HISTORY_GATE"
+    }
+  },
+  "execution": {
+    "new_Lean_or_compiler": false,
+    "solver": false,
+    "numeric_or_control": false,
+    "production_or_original_input_edit": false
+  },
+  "formal_status": "Specialized strict-scattering Lean theorem pending; mathematical extension only."
+}

@@ -1,0 +1,19 @@
+{
+  "recorded_utc": "2026-11-17T05:37:12+00:00",
+  "reviewer": "agent4_literature",
+  "status": "PASS_FULL_FOUR_SECTION_MATHEMATICAL_AND_SEMANTIC_REVIEW",
+  "source": ".work/root-logmean-conditional-reserve.md",
+  "sha256": "0ec19bb94b887a6b3ebacbf04ab3efb2a91570c3394928fcbf8e64486d714c5a",
+  "lines_fully_read": 200,
+  "checks": [
+    "The two literal row projections have the same probability row marginal; their column conditionals are positive probability vectors.",
+    "The exact conditional merging-defect integral follows by substitution. The lower bound follows from weighted AM-GM with weights 2u and 1-2u; the upper bound follows from the nonnegative interpolation Green kernel and the scalar Jeffreys identity.",
+    "Both explicit formulas for I, its equal-endpoint value, and I/rho=tanh(log(p/q)/4)/log(p/q) are correct.",
+    "The same physical logarithmic-mean Schur complement gives R D equal to the nonnegative diagonal merging defect plus the row Gram term. Thus D is reversible, stochastic and has spectrum in [0,1].",
+    "The variance identity and spectral inequality lambda(1-lambda)>=lambda(1-lambda)^2 give the stated additional diagonal conditional-information reserve with coefficient 2.",
+    "The actual consecutive bare-input, velocity and force-change indices agree. The raw h has rho mean zero; quotient variances correctly remove the fixed-chart constants.",
+    "Full column rank and nonconstant input difference imply strict conditional Hellinger separation at every column by injectivity of K on the positive column profiles. The strictness is not claimed for rank-deficient K."
+  ],
+  "scope": "Every finite positive kernel and one actual input pair. The changing endpoint metric, extrapolated right-hand side and cumulative mirror work remain unpaid; no unrestricted convergence result follows by summation.",
+  "no_solver_compiler_numerical_experiment_or_external_theorem_used": true
+}

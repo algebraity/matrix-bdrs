@@ -1,0 +1,27 @@
+{
+  "recorded_utc": "2026-11-17T02:26:41.907049+00:00",
+  "scope": "Complete before-code actual vertexVALUEenclosure/relativeparameterbound/terminal-entry mathematics; allthreeindependentfullreviewsclosed. No acceptedglobaltrace.",
+  "files": {
+    "proofs/general/finite_iterate_convergence_certificate/PROOF.md": "5349e18ca2fb622294ed9c1135debd3c739311e0cbd583b8e9bba1f293ee8849",
+    "proofs/general/finite_iterate_convergence_certificate/DYADIC_INFINITY_ROUTE.md": "27357a72c1e5fc797b95629888cb7fb452f55fe1bee0cbe38432672e3e55ab71",
+    "proofs/general/finite_iterate_convergence_certificate/ADAPTIVE_COVER_ROUTE.md": "8e56ff2b0300f23bb98159df22261f20a9ca84e75d823facf141440bb4fd270d",
+    "proofs/general/finite_iterate_convergence_certificate/CALIBRATION_ROUTE.md": "6a89a0750d9908366858e6caf84336446394fa17c117885323ab1f31f817b4e2",
+    "proofs/general/finite_iterate_convergence_certificate/SIGNED_RESIDUAL_CHART.md": "400d26dea43757fb3cb22d29fa27fe70bb17cf1473730c8bb7d7707d91abcf4d",
+    "proofs/general/finite_iterate_convergence_certificate/CENTERED_STATE_ENCLOSURE.md": "01d3156a8d5a28320ac765a97d9a80a67b7d73c047de5d84832d9b84e7c2ad9a",
+    "proofs/general/finite_iterate_convergence_certificate/CENTERED_SIGNED_STATE_ENCLOSURE.md": "353911f082074621baa2096dcf6eb18bb7f47897529cbc8f2ee160393da77f07",
+    "results/general/finite_iterate_convergence_certificate/SIGNED_MATH_SOURCE_MANIFEST.json": "ec199c3a1a5514b3b4110c24d87fa2ce8aa4ae0fb730e32c501300e8998446dd",
+    "results/general/finite_iterate_convergence_certificate/SIGNED_CENTERED_MATH_SOURCE_MANIFEST.json": "05cc76af9eeafdf1c28391e807476d0dea1f9e1067becf6a58e670934867fc35",
+    "proofs/general/finite_iterate_convergence_certificate/LOCAL_TERMINAL_BOX.md": "bd63fc711b255b31b74091eb808c048467173437b9604ff582b580921ceb8ac8",
+    "proofs/general/finite_iterate_convergence_certificate/SIGNED_TERMINAL_ENTRY_ROUTE.md": "046ad536c3aa01881f988fcc0857fd2b334267c036f0dc6af449719390e62e43",
+    "results/general/finite_iterate_convergence_certificate/SIGNED_ENTRY_MATH_SOURCE_MANIFEST.json": "4c9efe3b19ddbba481234554227a5b92e17c64837bfc5519181716fc1bbf2252",
+    "proofs/general/finite_iterate_convergence_certificate/COFACTOR_DERIVATIVE_ROUTE.md": "16f498ee9320eaf6325a6cea922307706d0c9db74bf9c49286a188164844fe72",
+    "results/general/finite_iterate_convergence_certificate/COFACTOR_MATH_SOURCE_MANIFEST.json": "46fb39fab87c22b8e673ef2c98671ea0e3bb004c30a736b00cb538c7bf1c14a1",
+    "proofs/general/finite_iterate_convergence_certificate/VERTEX_STATE_ENCLOSURE.md": "213c79dec8ea0c6dd04f5c68c8781a2ddf41e0f5b6ed60f359a9dfb2bb364f32"
+  },
+  "full_mathematical_reviews": {
+    "AGENT2_VERTEX_STATE_ENCLOSURE_AUDIT.json": "ca456c6c9109f345d4a76bfa73864b11ddd1dc1e56bbf31c493e365edcd64e2f",
+    "AGENT3_VERTEX_STATE_ENCLOSURE_AUDIT.json": "71502e57df79299b979758dd7b11e2c8fa60ba612a609c23022a3c7d11ef0a51",
+    "AGENT4_VERTEX_STATE_ENCLOSURE_AUDIT.json": "1c8db152d48a824174552113f73f2d90ae222fdbef24666703511889cc5e5aba"
+  },
+  "actual_global_certificate": false
+}

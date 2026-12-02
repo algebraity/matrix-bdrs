@@ -1,0 +1,110 @@
+{
+  "recorded_utc": "2026-11-17T08:15:04.700600+00:00",
+  "reviewer": "Agent3 author",
+  "status": "PASS_FINAL_SEVEN_BODY_MATH_SEMANTIC_ACTUAL_API_IMPORT_DRIVER_AND_FROZEN_SOURCE_GATE",
+  "manifest_sha256": "8aef531f417cfd7bbe7685e2e9d5d66c7949e368f9e1df7805fa0cef18a042cd",
+  "new_sources_fully_read": {
+    "lean/general/three_block_symmetric_complement_convergence/ThreeBlockParameters.lean": {
+      "sha256": "f5328ca3f0830b6e973622993e04915237633303d76ccbeed1661b7d26014376",
+      "lines": 99
+    },
+    "lean/general/three_block_symmetric_complement_convergence/BlockColumnAlgebra.lean": {
+      "sha256": "6150d6131ccf574c7b7cbf02c7acb2e5483c2450cfa5628a5ae7735b73a8ee57",
+      "lines": 149
+    },
+    "lean/general/three_block_symmetric_complement_convergence/ThreeBlockResponse.lean": {
+      "sha256": "bc4ef84ae851051bfdc6ccdcb8bcfd61db245511952a14aca7fd56890edb0d8d",
+      "lines": 130
+    },
+    "lean/general/three_block_symmetric_complement_convergence/ThreeBlockHistory.lean": {
+      "sha256": "27e0dbf3626689d84fb6fc4b784208614378551fcd29413c1718c9690350a269",
+      "lines": 110
+    },
+    "lean/general/three_block_symmetric_complement_convergence/ThreeBlockConvergence.lean": {
+      "sha256": "1d9ffab1b8a0fc7c990a2e5fc577faed94b85aaa9ae6b2dc387fb31d5f59a939",
+      "lines": 74
+    },
+    "lean/general/three_block_symmetric_complement_convergence/ThreeBlockRank.lean": {
+      "sha256": "c362d05155055af7b9d9ab3bd993aac11f90be53b4b3f5b3b1bdbc9163eb8fa8",
+      "lines": 72
+    },
+    "lean/general/three_block_symmetric_complement_convergence/ThreeBlockNeighborhood.lean": {
+      "sha256": "0e8e0c665e71c9042d336a363a0356d7f88f3eb462ec5b88b1561c32b8936616",
+      "lines": 51
+    }
+  },
+  "files_checked": 183,
+  "modules_checked": 157,
+  "actual_import_edges": 237,
+  "named_top_prints": 25,
+  "driver_order_and_syntax": true,
+  "new_custom_axiom_sorry_scan_clear": true,
+  "semantic_checks": [
+    "Data contains ONLY literal positive block/gauge factorization, surjective three groups and six original target block totals; no dynamical/rank-only field.",
+    "Root finite-generic columns on EVERY positive input; old fiber-constant auxiliary state lift is not misapplied. Actual proportional-row coalescence uses ORIGINAL unnormalized row masses.",
+    "Positive produced shape applies at Q(n+2); shifted group U_n=GQ(n+2) uses actual Q2/Q3 seeds and original recurrence index n+2. Arbitrary Q0/Q1 shapes and original auxiliary retained.",
+    "Actual uniform-total group ALL-pair theorem proves normalized individual p at ANY anchor, without raw group scalar convergence. All real anchored pairs derived from SAME physical histories.",
+    "R1_original on SAME canonical Q0=1/v,Q1=ones gives explicit Mstar with positive original H factors and BOTH original individual margins at DERIVED totalC.",
+    "Rank leaf uses Matrix.of original function H only as standard matrix notation; exact positive selected minor derives rank3 for a>0.",
+    "Only AFTER derived all-pair base and exact normalized fixed profile, unchanged actual generic adapter derives AMBIENT open nearby convergence, with arbitrary equal nearby total and arbitrary original start; nearby block/rank/target symmetries not assumed.",
+    "All claims remain within positive0<=a<1, actual structured base/derived neighborhood; no a1 boundary, numerical radius or general unrestricted positive3x3/3xn/mx3 theorem."
+  ],
+  "inherited_frozen_checks": [
+    {
+      "manifest": "results/general/symmetric_complement_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "80a6e0440329db5ba1cb249c32a73832adaf320916f11e24ff6202b695dbd7a6",
+      "files_checked": 153,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/3x3/symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "08a6001fc7cb630386127e5cffe2919291a57c1f05e93a979651a1d5281c4f98",
+      "files_checked": 141,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/symmetric_complement_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "be1bda886e58d497ac9e8b56c66a17f2d4d4a90bf5faf923c16d07c9b281d841",
+      "files_checked": 13,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/3x3/directed_path_boundary_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "6e58d9fdfbc6c18026526c3ad3e898ea95f194efe96c1d371292fba46f0c1b42",
+      "files_checked": 24,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/3x3/diagonal_trace_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "ac1b6a6f1a72969eee0f8d792f35098dbd3759ed09bab4c9ad1ab83d992bb4c5",
+      "files_checked": 68,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/rank_two_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+      "files_checked": 132,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/finite_iterate_convergence_certificate/TERMINAL_ENTRY_LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c9901e6d3be7fdbafd4e775415dc01393e5f47b1865d91ec4b651f9df8dab09",
+      "files_checked": 153,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/produced_posterior_kinetic_payment/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb",
+      "files_checked": 26,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/three_block_symmetric_complement_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "ca79a1d36a5f1d2fe576f64a901a9227fa12e2c72347df8a43c6b0672d02ae53",
+      "files_checked": 8,
+      "mismatches": []
+    }
+  ],
+  "prior_reference_entries_with_overlap": 718,
+  "whole_cold_status": "AUTHOR52036_LIVE_FROM_08:13:00.282430_ROOT_SEPARATE_BUILD_PENDING"
+}

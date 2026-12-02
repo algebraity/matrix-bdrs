@@ -1,0 +1,19 @@
+{
+  "recorded_utc": "2026-11-17T07:13:19.922811+00:00",
+  "reviewer": "root",
+  "status": "PASS_FULL_MATHEMATICAL_AND_SAME_ORIGINAL_HISTORY_SEMANTIC_REVIEW",
+  "source": "proofs/3x3/directed_path_boundary_convergence/FINITE_IMPULSE_COROLLARY.md",
+  "sha256": "35eb46ddf9f666f56ab51dbbffd1c387610cad58b4b60d0c7e7dc88347c1b55e",
+  "lines_fully_read": 108,
+  "sections_fully_read": 4,
+  "checks": [
+    "Actual Gamma lower bound and summable paid error give Gamma<=H and L<=H along THIS path history. Max/min log velocity range<=3L follows from sumlogs<=2max+min; all projective velocity ratios are bounded by exp(3H).",
+    "Monotone outer r>=rN and k<=kN plus ratio bound derive uniform positive lower and finite upper bounds for ALL THREE RAW velocities, including the middle one; no such bounds were premises.",
+    "Exact rnext-r=u*h and k-kplus=k*vplus telescope to summable u/v. Exact middle log-velocity formula has absolute increment<=2u+4v in its honest small tail, so total log impulse is finite. Monotone outer log variations are finite as well.",
+    "Finite positive raw limiting velocities and true profile ratio recurrences derive rinf>=hinf>=kinf; the established outer crossing retains rinf>kinf, while adjacent equalities remain allowed.",
+    "Only the literal path is asserted here. Same-original matrix limit/BOTH uniformC3 margins remain boundary statements; no finite positive factor, incoming-amplitude-independent impulse bound or positive-epsilon transfer is inferred."
+  ],
+  "dependency_path_proof_sha256": "2ece2c629b90e9dad391c1f45dd1fee3b641911a2a27cd048793887380b830c4",
+  "specialized_Lean_status": "PENDING_NOT_CLAIMED",
+  "no_numerical_solver_interval_or_compiler_execution_for_this_mathematical_gate": true
+}

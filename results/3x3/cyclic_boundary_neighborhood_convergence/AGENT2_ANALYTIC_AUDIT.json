@@ -1,0 +1,39 @@
+{
+  "recorded_utc": "2026-11-17T13:25:35.657535+00:00",
+  "reviewer": "Agent2",
+  "status": "FULL_7_SECTION_324_LINE_GLOBAL_ANALYTIC_MATHEMATICAL_AND_SAME_ORIGINAL_HISTORY_PASS",
+  "source": {
+    "path": "proofs/3x3/cyclic_boundary_neighborhood_convergence/PROOF.md",
+    "sha256": "1433bfff47c95b83fe6bd57f776868acaa603245f75f62267204d55d7067adf1",
+    "lines": 324,
+    "sections": 7
+  },
+  "read_scope": "Every324 source line read; complete222 independent-reverse/target-robust companion and all238 inherited estimates/label proof reviewed; base52b endpoint global analytic source and literal projective-original source fully reviewed previously. Direct independent mathematical challenge of boundary local derivative, both t directions, compact finite entry and original scope. No compiler, project import or numerical evaluation.",
+  "section_checks": [
+    "1: Genuine ambient OPEN U about nonnegative K0=I+P/ones/ones, physical positive intersection with equal ORIGINAL totals. Every positive cumulative pair/auxiliary is quantified. Common normalization3/C leaves actual S unchanged, with original r,c used at completion.",
+    "2: Literal row permutation P K0=P+P^2=J-I. Raw uniform row targets make EVERY-input S identical, so full all-pair boundary attraction is exactly the already-reviewed a=1 analytic endpoint52b. Positive-only Lean endpoint is explicitly not used. Base row/column denominators remain positive for every positive profile.",
+    "3: Recomputed exact unanchored derivative K0^T K0/4=(I+J)/4; anchoring removes J and yields I/4. Current-first pair derivative is(x/2-y/4,x). Complete norm max(infty(x),2/3 infty(y)) gives opnorm<=7/8. Finite-dimensional joint C1 with all positive denominators near base is valid even for nearby nonphysical kernel entries; no strict-positive-base theorem invoked.",
+    "3: Actual derivative continuity gives ENTIRE closed convex N-ball bound15/16 after choosing a smaller ball inside the initial state neighborhood. Actual center drift<=a/64 implies selfmap61a/64<a. Banach derives one fixed point with N<=a/4 and attraction of whole ball, not an assumed moving equilibrium. For physical equal totals the mass identity forces S(b)=b from projective fixedness.",
+    "4: Checked open diagonal/forward/reverse/target guards, E entries in(1/16,16), reverse bounds<1/8. For t<=1, s_i<=1/8<=t^2/2. For t>=1 exact Hprime=Jreverse P^2 H Jreverse/t has forward1/t and permuted s_i/t; these <=1/(2t^2) since t<2<4. SAME row targets transform by Jreverse P^2 and column targets by Jreverse, preserving component ranges/common total. No nonuniform-target row-permutation mistake.",
+    "4: Robust companion therefore yields one common radius at tprime>=1/2; E adds at mostlog256. Each actual positive pair enters its whole Q-tail box after a parameter/start-dependent finite index. Increase that index by one to put BOTH consecutive anchored components in D. D is not asserted to be a selfmap.",
+    "5: Every point of fixed compact D has boundary finite iterate into a/4 by actual all-pair convergence. Each finite iterate has local joint continuity along its finite base orbit from strict row/column denominators; no global negative-kernel map or infinite-time continuity used. Finite subcover/intersection produces ambient OPEN Vcover. Actual perturbed tail entry into D then gives its OWN finite iterate into a/2 and derived Banach basin. No restarted/fictitious past or uniform infinite-time assertion.",
+    "6: ALL positive normalized original constructor seeds are included with Q0=1/v,Q1=ones. Full anchored limit yields positive b and literal Mstar_ij=r_i Kij b_j/(Kb)_i with positive factors/BOTH ORIGINAL margins. Shared3/C target normalization changes no recurrence; original raw targets used directly in R1. No original matrix or auxiliary replaced.",
+    "7: OPEN positive intersection gives fixed-width t near1,reverse s>0 near0, including genuinely chiral and noncirculant nearby data and nearby unequal targets. Positive gauges transfer exact arbitrary-pair histories and original completion. Qualitative radius only; no unrestricted small-shape theorem, arbitrary active episode payment, signed-T absorption, solver or Lean claim."
+  ],
+  "dependency_pins": {
+    "proofs/3x3/cyclic_boundary_neighborhood_convergence/PROOF.md": "1433bfff47c95b83fe6bd57f776868acaa603245f75f62267204d55d7067adf1",
+    ".work/agent4-unequal-reverse-cycle-history-absorber.md": "a3871fd2db069a5a51fefd4fdcce698c4a855c80bdef9f04e48c4d17b82eea65",
+    ".work/agent4-circulant-uniform-history-absorber.md": "18bda7975c8d7504da0eb3c7ba4bad74dce42ab1425988458b79dcc29dfb8679",
+    "proofs/3x3/symmetric_complement_convergence/PROOF.md": "52b6b36b8a8f8ab72dfac0c9177b77d6b9488b5161022d61d916d5b66908dbdd",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8"
+  },
+  "Agent2_companion_audits": {
+    ".work/agent2-unequal-reverse-cycle-history-absorber-audit.json": "314405cc3b0d78df217c11d794df9866baeabc21e916f7546e1f939ddbd05c41",
+    ".work/agent2-circulant-uniform-history-absorber-audit.json": "58ff9f4cf35288bb9a364e8c11d797a5d94e87d1132a035bf640b5023ab47967"
+  },
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "mathematical_gap_found": false,
+  "own_compiler_solver_CAS_symbolic_program_project_import_or_numerical_execution": false,
+  "frozen_source_or_README_edit": false,
+  "promotion_requirement": "Independent Root and Agent3 FULL exact-source mathematical/history gates also required; specialized Lean and an evaluated numerical radius remain absent."
+}

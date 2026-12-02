@@ -1,0 +1,13 @@
+{
+  "recorded_utc": "2026-11-17T05:08:53.131078+00:00",
+  "status": "METADATA_ONLY_CORRECTION",
+  "receipt": "results/3x3/diagonal_trace_convergence/AGENT3_LEAN_REBUILD.json",
+  "initial_archived_copy": ".work/agent3-diagonal-trace-rebuild-initial-method.json",
+  "before_sha256": "3dd01c3f66a68df998ac2887eb4196dc342e2cfd69c6711bbbb45ee76da35c8f",
+  "after_sha256": "49439b4f5a6e5aab990a425348eccf75a923abc9a6d3c20ac86f6026e151115b",
+  "sole_changed_field": "method",
+  "before_method": "Fresh private copy and empty project olean cache; unchanged complete canonical21 driver, one single-thread compiler at a time. Shared installed Mathlib objects read-only; no existing project objects copied. All main/copied pins, exact compiler order and exits, actual nonempty objects and named-top axiom reports checked.",
+  "after_method": "Fresh private copy and empty project olean cache; unchanged complete canonical62 driver, one single-thread compiler at a time. Shared installed Mathlib objects read-only; no existing project objects copied. All main/copied pins, exact compiler order and exits, actual nonempty objects and named-top axiom reports checked.",
+  "arrays_exits_objects_and_source_evidence_unchanged": true,
+  "rerun_performed": false
+}

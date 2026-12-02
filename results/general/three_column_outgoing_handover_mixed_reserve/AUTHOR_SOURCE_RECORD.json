@@ -1,0 +1,27 @@
+{
+  "recorded_utc": "2026-11-17T15:15:53.129720+00:00",
+  "author": "Agent4",
+  "status": "COMPLETE_BEFORE_USE_MANUAL_MATH_AND_SOURCE_CHECK_AWAITING_ALL_THREE_INDEPENDENT_GATES",
+  "source": {
+    "path": ".work/agent4-outgoing-handover-mixed-reserve.md",
+    "sha256": "cfe19d081efafd3bab81738b1691a5b35c460cd5975eaa1050e17b26fba20f7f",
+    "lines": 168,
+    "sections": 4
+  },
+  "new_claim": "All-sign actual handover retains a single explicit mixed outgoing charge and force-times-coordinate term. Uniform positive-force ordered phases pay the latter by actual coordinate kinetic decrease and make the mixed function nonincreasing, but phase-entry charges remain unpaid.",
+  "manual_checks": [
+    "Exact NEXT r,x rewrite a=r/2+(D-E)-3x/2, b=r/2+3x/2; true force work=q*r+3Fj*x/2. Reviewed shared scalar lower bound eta Jeff is independent of outgoing coordinate sign.",
+    "Four-regime hinge inequality gives the exact upper defect (3/8)r_positive X+(9/32)X^2, X=x_positive, with no false quadratic coercivity in r and no pure-X-square absorption. Original turning case x<=0 stays fully paid.",
+    "Uniform tau=+ raw order gives pi>=pj>=1/3 and pi*pk<=pj*(1-2pj). Exact centered g_j bound and scalar derivative integrate to g_j>=3Fj. This pays 3Fj X/2 by one fourth of the actual j-positive-part kinetic decrease.",
+    "On a fixed-label ordered positive-force block, BOTH r and x decrease each step, so their positive-part mixed storage decreases. The sum of handover charges is NOT asserted bounded by that decrease; all new phase entries remain explicit.",
+    "Uniform tau=- raw entropy clock gives only xnext-xold<=KL(c||pnext). Its sign is not silently changed; no mirrored positive-phase conclusion is asserted.",
+    "No general branch policy, unguarded raw-order change, whole-history switch absorption, physical component trajectory, target replacement, convergence or formal/numerical result is claimed."
+  ],
+  "dependency_pins": {
+    ".work/agent3-three-column-turning-vertex-handover.md": "d1a32823cc9919ad60f31d10608d6001c8671796e29c2684c27ff570aa449244",
+    ".work/agent4-ordered-retained-force-cell.md": "d7e9f303bd6a70645afdd0179c4df21774e0b027d9150fd10459cd4233fe0220",
+    ".work/agent3-three-column-force-cell-work-payment.md": "f4198c25202dfb401cff92d3475ac8e7502b2b1e1001fcc607f0f5ae254c46d8"
+  },
+  "execution": "Manual finite mathematics and source metadata/file checks only. No mathematical program, CAS, solver, coefficient/radius evaluation, interval, trajectory or compiler.",
+  "errors": []
+}

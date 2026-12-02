@@ -1,0 +1,23 @@
+{
+  "recorded_utc": "2026-11-17T07:00:49.492846+00:00",
+  "status": "PASS_FULL_FIVE_SECTION_217_LINE_INDEPENDENT_MATHEMATICAL_AND_SEMANTIC_REVIEW",
+  "reviewer": "Agent3",
+  "source": "proofs/general/symmetric_complement_neighborhood_convergence/PROOF.md",
+  "sha256": "74251d4c8fdd84feaaf34fe69b8db2d8daf42670890e4588b781b0d179131dea",
+  "sections": 5,
+  "lines": 217,
+  "checks": [
+    "Exact same positive physical current-first anchored pair family, raw varying targets and ambient-open versus equal-total original scope separated correctly.",
+    "Actual positive balanced fixed-column frame plus joint actual C1 derives common local q<1 ball, small center drift, Banach fixed point withinR4 and whole local basin. No circular all-pairs openness premise.",
+    "All-input column-denominator weighted ratio bound gives common compact D\u00d7D absorbing arbitrary pairs after TWOsteps for all nearby positive data, including varying row masses.",
+    "Base ALL-pair convergence on entire compact absorber plus invariant base R2 ball yields finite uniform entry by finite cover/maximal entry time. Joint finite-iterate continuity uniformly transports entry on compact B to nearby parameters.",
+    "Any nearby pair enters actual local contraction ball after N+2. At equal masses original canonical Q/R1 gives SAME H/auxiliary and positive factors with BOTH individual unnormalized targets.",
+    "Literal Ka base0<=a<1 has derived fixed ones/all-pair attraction. Exact three-block lift has derived p and all-pair attraction after honest production prefix; normalizing fixed p preserves it by exact homogeneity.",
+    "Nearby data may break symmetry/circulant/block structure and blocktargetbalance. No numerical/uniform radius, boundarya1 positivity, arbitrary rank-three/global3xn/mx3, or specialized Lean closure claimed."
+  ],
+  "dependencies": {
+    "proofs/3x3/symmetric_complement_convergence/PROOF.md": "52b6b36b8a8f8ab72dfac0c9177b77d6b9488b5161022d61d916d5b66908dbdd",
+    "proofs/general/three_block_symmetric_complement_convergence/PROOF.md": "6aa6fe8d7601094e9ad5122d0ecac64c175b55d84c5224faf76c1af33bc5af53"
+  },
+  "new_code_compiler_solver_interval_or_numeric_execution_for_this_paper": false
+}

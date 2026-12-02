@@ -1,0 +1,66 @@
+{
+  "started_utc": "2026-11-17T01:45:22.168759+00:00",
+  "stopped_utc": "2026-11-17T01:45:23.846030+00:00",
+  "control_process_exit_code": 0,
+  "source_manifest_sha256": "438dc654bcb22975b05582163954852bde96c917b258b60837cc7b7809e0b8f7",
+  "all26_source_pins_held_before_and_after": true,
+  "raw_stdout": ".work/signed-entry-controls-20261117/stdout.json",
+  "raw_stderr": ".work/signed-entry-controls-20261117/stderr.txt",
+  "controls": {
+    "status": "PASS EXACT TERMINAL-ENTRY CONTROLS ONLY",
+    "started_utc": "2026-11-17T01:45:22.241094+00:00",
+    "stopped_utc": "2026-11-17T01:45:23.834613+00:00",
+    "exact_boundary_interval_checks": 195,
+    "entry_time_cases": [
+      {
+        "case": "stage_zero",
+        "certified_upper_bound": 0
+      },
+      {
+        "case": "stage_one",
+        "certified_upper_bound": 1
+      },
+      {
+        "case": "stage_two",
+        "certified_upper_bound": 2
+      }
+    ],
+    "uncertain_parameter_vertex_prefixes": 24,
+    "exact_original_profile_compositions": true,
+    "closed_cover_failure_semantics": [
+      {
+        "status": "INCONCLUSIVE",
+        "reason": "maximum depth",
+        "nodes_evaluated": 1,
+        "accepted_leaves": 0,
+        "split_nodes": 0,
+        "deepest_evaluated_node": 0,
+        "peak_pending_nodes": 1,
+        "unresolved_nodes": 1,
+        "maximum_certified_entry_step": 0,
+        "global_entry_upper_bound_after_two_step_absorption": null,
+        "traversal_digest_diagnostic_only": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "elapsed_seconds_diagnostic_only": 6.373599171638489e-05,
+        "operational_budgets_checked_between_nodes": true
+      },
+      {
+        "status": "INCONCLUSIVE",
+        "reason": "node budget",
+        "nodes_evaluated": 1,
+        "accepted_leaves": 0,
+        "split_nodes": 1,
+        "deepest_evaluated_node": 0,
+        "peak_pending_nodes": 2,
+        "unresolved_nodes": 2,
+        "maximum_certified_entry_step": 0,
+        "global_entry_upper_bound_after_two_step_absorption": null,
+        "traversal_digest_diagnostic_only": "f74c16b5b94f418aab042bf6dd5cb7813dca2bed1443e7255dd3b4737dda0964",
+        "elapsed_seconds_diagnostic_only": 9.271001908928156e-05,
+        "operational_budgets_checked_between_nodes": true
+      }
+    ],
+    "invalid_recipes_rejected": 3,
+    "complete_passing_cover_evaluated": false,
+    "actual_global_convergence_instance": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "PASS_FULL_ANALYTIC_BEFORE_USE",
+  "reviewer": "Agent4",
+  "reviewed_utc": "2026-11-17T03:32:32.359933+00:00",
+  "source": "proofs/3x3/global_near_diagonal_convergence/EXPLICIT_CURVATURE_BOUND.md",
+  "sha256": "17ce568014c473030256fadd2f1a11beb129acca454181c6047bf5144dc14c66",
+  "sections_read": 4,
+  "lines_read": 131,
+  "checks": [
+    "The SAME-input active graph classification uses eps*amax^2/amin<eta^2 only: opposite-edge products contradict eps*amax<eta, and any directed two-edge path forces its first posterior beloweta. No column-mass or diagonal-posterior floor is needed.",
+    "Each discarded row has mass e_i<2eta. Retained renormalization has exact L1 distance2e_i<4eta.",
+    "For probability rows p,q, diag difference has norm<=|p-q|_2 and ppT-qqT=(p-q)pT+q(p-q)T has norm<=2|p-q|_2. The three-row actual Hessian error is therefore at most36eta.",
+    "A wall contributes at most1/2I; a fork has only one possibly three-valued row and contributes at most1/2I. A star is bounded by one quarter the three-node two-edge path Laplacian, whose displayed sum-of-squares proves norm<=3/4.",
+    "eta=1/288 gives36eta=1/8 and eta^2=1/82944. The stated actual global upper Hessian7/8 and strictly positive pointwise lower form follow for every mean-zero input.",
+    "No uniform lower spectral gap on the noncompact plane, coefficient-free eps threshold, terminal entry, whole-history convergence or specialized Lean result is asserted by this lemma."
+  ],
+  "pins": [
+    {
+      "path": "proofs/3x3/global_near_diagonal_convergence/EXPLICIT_CURVATURE_BOUND.md",
+      "sha256": "17ce568014c473030256fadd2f1a11beb129acca454181c6047bf5144dc14c66"
+    },
+    {
+      "path": "proofs/general/two_reversible_row_metrics/NONFAST_POSTERIOR_TREE_REDUCTION.md",
+      "sha256": "8c6125e0fe6619e24dfe2d6b4434fdcc05650422f9fad5124beb98c87de72815"
+    }
+  ],
+  "execution": "Complete paper and source hash inspection, with independent hand algebra and norm comparisons only; no arithmetic-control, numerical, interval, compiler or solver execution."
+}

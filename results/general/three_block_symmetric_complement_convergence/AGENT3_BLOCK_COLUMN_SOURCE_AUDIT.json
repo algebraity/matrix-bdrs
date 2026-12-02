@@ -1,0 +1,17 @@
+{
+  "recorded_utc": "2026-11-17T07:58:37.781793+00:00",
+  "reviewer": "Agent3",
+  "status": "PASS_FULL_149_LINE_FINITE_GENERIC_COLUMN_BODY_MATH_ACTUAL_API_AND_SCOPE_PREREAD",
+  "source": "lean/general/three_block_symmetric_complement_convergence/BlockColumnAlgebra.lean",
+  "sha256": "6150d6131ccf574c7b7cbf02c7acb2e5483c2450cfa5628a5ae7735b73a8ee57",
+  "lines": 149,
+  "checks": [
+    "All actual definitions agree with closed802e Section3; arbitrary finite group labels, original column weights and marginals.",
+    "Positive fiber mass uses a surjective witnessed positive term; push/lift/weight positivity guards complete.",
+    "Exact push-lift inversion and row/column denominator grouping use finite sum_fibers with no arbitrary ratio-of-sums assumption.",
+    "Actual sinkhorn response and image statements hold on EVERY positive input, with all mass and denominator cancellations guarded.",
+    "Extrapolation intertwining restricted to positive LIFTED histories, not arbitrary unproduced original pairs.",
+    "No original state-lift/constant-auxiliary premise, Fin2 restriction, total normalization or dynamical premise is smuggled in."
+  ],
+  "compiler_attribution": "Root71998 actual PASS0 consumed; no Agent3 compiler for this helper. Whole-family/final-freeze gates pending."
+}

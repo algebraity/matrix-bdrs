@@ -1,0 +1,13 @@
+{
+  "recorded_utc": "2026-11-17T11:13:12.256299+00:00",
+  "author": "Agent4",
+  "status": "PEER_REQUESTED_ENDPOINT_SCOPE_CLARIFICATION_ONLY",
+  "old_sha256": "ab597d282c2346d734e4abe8406e27ce267d2276b85cbc44718c06f5b5bcbe20",
+  "archive": ".work/agent4-path-vanishing-quiet-work-initial-ab597d28.md",
+  "new_sha256": "6d1c65e29b8fafc6d68f94c7a9bc3d3326bcebb42d842631a0197872b83f9ff4",
+  "source": ".work/agent4-path-vanishing-quiet-work.md",
+  "sole_delta": "Added strictly positive before finite incoming/outgoing raw velocity limits in the two-sided finite-entropy corollary. All finite interval bounds/entire uniform allowance unchanged.",
+  "reason": "Finite raw limits may be zero and do not alone imply finite real projective L endpoints.",
+  "frozen_packets_changed": false,
+  "execution": false
+}

@@ -1,0 +1,18 @@
+{
+  "recorded_utc": "2026-11-17T03:13:57.669079+00:00",
+  "reviewer": "Agent3",
+  "status": "PASS FULL FIVE-SECTION BEFORE-USE MATHEMATICAL AND SEMANTIC REVIEW",
+  "source": "proofs/general/two_reversible_row_metrics/NONFAST_POSTERIOR_TREE_REDUCTION.md",
+  "sha256": "8c6125e0fe6619e24dfe2d6b4434fdcc05650422f9fad5124beb98c87de72815",
+  "sections": 5,
+  "lines": 194,
+  "checks": [
+    "Same physical posterior ratio products exclude opposite active edges. Conditionepsilon*amax\u00b2/amin<eta\u00b2 impliesepsilonamax<eta\u00b2<=eta. A SAME-row comparison at a directed two-edge path givespi_ij<=epsilonamax\u00b2/(etaamin)<eta, excluding that path and hence directed cycles.",
+    "On three labels the remaining nonself graphs are exactlyidentity/6wall/3fork/3star=13, with every positive diagonal retained. The retained literal KG is fixed onceG selected; no independent switched matrix sequence or limiting diagonal hypothesis is used.",
+    "Discarded row mass ei<2eta and at mosttwo omitted incoming terms yield actual nu-2eta<=nuG<=nu/(1-2eta). Under actualcolumnfloor a andeta<=a/4, exact response ratio gives allcomponentlogerrors<=4eta/a and anchored<=8eta/a, uniformly in bare ratios/incoming speeds.",
+    "Exact positive tree gauges make all retained coefficients1, conjugate SAME actual uniform-target ordinary and inertial maps and preserve multiplicative velocities. No transpose-equivalence assumption. Fixed-tree prefix needs only actual omitted-edge/floor conditions, then global pairLip6 yields stated finite error without assumptions on referenceinputs.",
+    "NonfastKL<=log7 givesproductnu>=1/343 andeachnu>=1/3087; complementary actual produced fast steps carry exactpositive J0loss. Scaleeta=exp(-L^.9),epsilon=exp(-L),T=O(L^.75) meets smallness/error conditions eventually, but supplies neither a persistent tree nor temporalmatching/budget. Whole-history rank-three convergence remains OPEN."
+  ],
+  "numeric_symbolic_solver_or_compiler_jobs_started_by_review": 0,
+  "actual_global_time_block_decomposition_claimed": false
+}

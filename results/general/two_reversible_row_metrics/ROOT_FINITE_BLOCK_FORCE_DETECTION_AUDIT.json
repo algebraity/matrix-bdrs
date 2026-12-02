@@ -1,0 +1,18 @@
+{
+  "recorded_utc": "2026-11-17T03:28:41.364835+00:00",
+  "reviewer": "root",
+  "status": "PASS_FULL_MATHEMATICAL_AND_PHYSICAL_SEMANTIC_REVIEW_BEFORE_USE",
+  "source": "proofs/general/two_reversible_row_metrics/FINITE_BLOCK_FORCE_DETECTION.md",
+  "sha256": "984057276608de9f39e4597e377925714a271e6301c521a2b6930089221882fc",
+  "lines_read": 209,
+  "sections_read": 6,
+  "independent_checks": [
+    "N=ceil2048sqrt3B+1 andfutureNforces<=d derive actualfirstoutgoing<=2Rpos/N+(N+1)d<=5/4096<1/256 fromexactpositiontelescoping andtrueabsorber.",
+    "Physicalcyclecancellationf83 givesEoff<=12d+9epsamax<=tau/64. Actualoutputratiosatmosttwicebare; Woutput<=384d+288epsamax<=tau/2. TogetherderivedvelocitygivesFIRSToutputterminalenergy<=tau.",
+    "EveryterminalavoidingNblockmusthaveforce>d. Exact3colentropyfloorandcosh/log inequalities yieldsumKL>=d\u00b2/72; no particularfastvelocitycomponent/fixedtreepremise.",
+    "AnyACTUALGamma>=Gmin withperstepKL/2-e, e<=d\u00b2/(288N), thenloses>=d\u00b2/288 pereachavoidingblock; finiteentryfollowsbylowerbound. Thissourceexplicitlyrequiresseparatelyderivedphysical\u0393.",
+    "ForFIXEDsixcoeffs epsilon=e^-L/eta=e^-L^.9, N~L/d~1/L anderrorfixedCeta/a+Ceps=o L^-3 meetallconstant/curvature/activedomainconstraints simultaneouslyforallsufficientlysmallpositiveepsilon."
+  ],
+  "numeric_symbolic_or_compiler_executions": 0,
+  "unconditional_original_convergence_claimed_by_this_receipt_alone": false
+}

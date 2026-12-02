@@ -1,0 +1,27 @@
+{
+  "recorded_utc": "2026-11-17T08:28:57.925328+00:00",
+  "status": "FROZEN_COMPLETE_ANALYTIC_PROOFS_AND_ALL_FULL_SOURCE_GATES",
+  "scope": "Every finite N>=1,b>=0,positive K=J+bI,arbitrary positive original auxiliary and cumulative pair,BOTH uniform original margins C/N at ANY C>0: actual limit C/[N(N+b)]K with explicit positive factors and BOTH margins. Exact positive row/column gauges and entire s=t positive3x3 circulant edge derived.",
+  "proof_lines": 489,
+  "files": {
+    "proofs/general/diagonal_dominant_symmetric_convergence/PROOF.md": "0f21fad376061440afbd4252b3962781e085348c88842bc1b18591260746ff03",
+    "proofs/general/diagonal_dominant_symmetric_convergence/TRACE_ENTROPY_INEQUALITY.md": "18ada92a2cccb2e8c6d9f8cfc119c04b763119e428d754a73a25ead533906f59",
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+    "results/general/diagonal_dominant_symmetric_convergence/AUTHOR_SOURCE_CHECK.json": "1be5e65e90d7bb8778ab1c1a8dc1f99f914f3b6a4e69cd3a3a6050cf3ec13b67",
+    "results/general/diagonal_dominant_symmetric_convergence/TRACE_ENTROPY_SOURCE_RECORD.json": "1c03382530b6242a422002a40c3e695e0593477aa09cd95dfb398da3d78e4979",
+    "results/general/diagonal_dominant_symmetric_convergence/TRACE_ENTROPY_FINAL_GATES.json": "fdb16103def491547cdc34d9d1152138d0c5b875ce6abbf17bef50f5619625c3",
+    "results/general/diagonal_dominant_symmetric_convergence/AGENT2_TRACE_ENTROPY_AUDIT.json": "925a37814ddb6483bce733a5a5328fd053e3e85a024c79cf51bc5a5b1e06a54e",
+    "results/general/diagonal_dominant_symmetric_convergence/AGENT3_TRACE_ENTROPY_AUDIT.json": "67e04bf8fe51296f2b02fb4aa3e9c374ce88b083930436767c305c08fe3a39a0",
+    "results/general/diagonal_dominant_symmetric_convergence/AGENT4_TRACE_ENTROPY_AUDIT.json": "6c86bb56f2aac78bc1252044a2b05627064f7d8b0e735e7702bcc04e86e68946",
+    "results/general/diagonal_dominant_symmetric_convergence/ROOT_ANALYTIC_AUDIT.json": "5946ae713aaa4dec76143e3ef3e3cbf36aa30fa0da40fb0cfb6107e95d7f3f47",
+    "results/general/diagonal_dominant_symmetric_convergence/AGENT3_ANALYTIC_AUDIT.json": "9af373af3d8d590b41b257121fe3bd08e77aba978dbbe5817811078fef1e429d",
+    "results/general/diagonal_dominant_symmetric_convergence/AGENT4_ANALYTIC_AUDIT.json": "2c013260f7b2cb9f66b6b92b7d158f6ea8a4ad741a3b4334e31768a17bd79c82",
+    "results/general/diagonal_dominant_symmetric_convergence/REPORT.md": "a15e6f5737c7318d5b76be415119b3042258697eff52320d4091db50daac84ab",
+    "results/general/diagonal_dominant_symmetric_convergence/ANALYTIC_FINAL_GATES.json": "25d05fcde81687525b6c6e10378520c0597f48a3b8b0fb55fbf46c3769ca881b"
+  },
+  "specialized_Lean": "PENDING",
+  "new_numerical_symbolic_solver_control_or_compiler_execution": false,
+  "unrestricted_positive3x3_3xn_mx3": "OPEN"
+}

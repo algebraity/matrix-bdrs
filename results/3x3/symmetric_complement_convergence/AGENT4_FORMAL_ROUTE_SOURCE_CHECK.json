@@ -1,0 +1,214 @@
+{
+  "recorded_utc": "2026-11-17T06:20:27.979075+00:00",
+  "reviewer": "agent4_literature",
+  "scope": "Read-only exact source authentication accompanying the full paper/API review; no code, compiler or mathematical control execution.",
+  "route": "proofs/3x3/symmetric_complement_convergence/FORMAL_ROUTE.md",
+  "route_sha256": "afd0b926f12643bf561860e496f790c424a774903c0107e802aa3364b73052fd",
+  "direct_checks": {
+    "mathematical_sources": [
+      {
+        "path": "proofs/3x3/symmetric_complement_convergence/PROOF.md",
+        "expected": "52b6b36b8a8f8ab72dfac0c9177b77d6b9488b5161022d61d916d5b66908dbdd",
+        "actual": "52b6b36b8a8f8ab72dfac0c9177b77d6b9488b5161022d61d916d5b66908dbdd",
+        "matches": true
+      },
+      {
+        "path": "proofs/3x3/circulant_cycle_convergence/TRANSVERSE_CONTRACTION_AND_FIXED_LABEL_CONVERGENCE.md",
+        "expected": "6b9e65e895c46379358bc436108d881e49217ac49d08b689cbfbae7c58f4aa6a",
+        "actual": "6b9e65e895c46379358bc436108d881e49217ac49d08b689cbfbae7c58f4aa6a",
+        "matches": true
+      },
+      {
+        "path": "proofs/3x3/circulant_cycle_convergence/UNIFORM_SYMMETRIC_HISTORY_ABSORBER.md",
+        "expected": "48db093456dc0b3802164564ee039d6e959574f43db3c8870add0742a16e1d80",
+        "actual": "48db093456dc0b3802164564ee039d6e959574f43db3c8870add0742a16e1d80",
+        "matches": true
+      },
+      {
+        "path": "proofs/3x3/circulant_cycle_convergence/UNIFORM_SYMMETRIC_LOCAL_BASIN.md",
+        "expected": "72b4101d08801300f231ecd91e6ad387b625293a86f13b5af746ae73e1b8604c",
+        "actual": "72b4101d08801300f231ecd91e6ad387b625293a86f13b5af746ae73e1b8604c",
+        "matches": true
+      }
+    ],
+    "actual_project_api_sources": [
+      {
+        "path": "lean/general/dynamics/Cycle.lean",
+        "expected": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+        "actual": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+        "matches": true
+      },
+      {
+        "path": "lean/general/projective_reduction/ProjectiveReduction.lean",
+        "expected": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+        "actual": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+        "matches": true
+      },
+      {
+        "path": "lean/2x2/implicit_energy/ScalarBridge.lean",
+        "expected": "df3c13c90e41e7b8ea1ac691a5fe4e6df20b8719cd31ae93518ff090d0ab410b",
+        "actual": "df3c13c90e41e7b8ea1ac691a5fe4e6df20b8719cd31ae93518ff090d0ab410b",
+        "matches": true
+      },
+      {
+        "path": "lean/general/rank_two_neighborhood_convergence/ModalEnergy.lean",
+        "expected": "452b21ca9d5ef8b2c95b401398643e8fd9d45ab136b3e3d1773b1f35980075d6",
+        "actual": "452b21ca9d5ef8b2c95b401398643e8fd9d45ab136b3e3d1773b1f35980075d6",
+        "matches": true
+      },
+      {
+        "path": "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean",
+        "expected": "994f1e0ecb38e8c5f63aee4a9444b01bdf2d74abfeeb1ec5e1cfcb5c1bbfecdf",
+        "actual": "994f1e0ecb38e8c5f63aee4a9444b01bdf2d74abfeeb1ec5e1cfcb5c1bbfecdf",
+        "matches": true
+      },
+      {
+        "path": "lean/general/rank_two_neighborhood_convergence/UniformAbsorber.lean",
+        "expected": "03f2b6f65d5735597720e89771a16204031b67efb3d51bd6433325ca9c6cc874",
+        "actual": "03f2b6f65d5735597720e89771a16204031b67efb3d51bd6433325ca9c6cc874",
+        "matches": true
+      },
+      {
+        "path": "lean/general/rank_two_neighborhood_convergence/PhysicalSmoothFamily.lean",
+        "expected": "05253e4536d2848108c49c5e81167c523536b106d4f26c883050ac2291028c02",
+        "actual": "05253e4536d2848108c49c5e81167c523536b106d4f26c883050ac2291028c02",
+        "matches": true
+      },
+      {
+        "path": "lean/general/rank_two_neighborhood_convergence/PhysicalPairSmooth.lean",
+        "expected": "448165befdaa02aaf60c87a2da4bef07ffef6926b07bc7405732fd85ce160160",
+        "actual": "448165befdaa02aaf60c87a2da4bef07ffef6926b07bc7405732fd85ce160160",
+        "matches": true
+      },
+      {
+        "path": "lean/general/rank_two_neighborhood_convergence/CoordinateConjugacy.lean",
+        "expected": "383718b8e9c4dd1f7e48fec01f80b4afe15b775326f183d543ce59ee7164596c",
+        "actual": "383718b8e9c4dd1f7e48fec01f80b4afe15b775326f183d543ce59ee7164596c",
+        "matches": true
+      },
+      {
+        "path": "lean/general/rank_two_neighborhood_convergence/ConjugatedPhysicalFamily.lean",
+        "expected": "45e7390a533f7e631634c83ced2cd9f6655f43150a750a5b44d678073299c0a2",
+        "actual": "45e7390a533f7e631634c83ced2cd9f6655f43150a750a5b44d678073299c0a2",
+        "matches": true
+      },
+      {
+        "path": "lean/general/rank_two_neighborhood_convergence/PhysicalLocalCoordinates.lean",
+        "expected": "88a649a40fa16b15e0fc3822257a33d10fe5f206cb899f12a9cd6b06f46d545c",
+        "actual": "88a649a40fa16b15e0fc3822257a33d10fe5f206cb899f12a9cd6b06f46d545c",
+        "matches": true
+      },
+      {
+        "path": "lean/general/rank_two_neighborhood_convergence/FixedBallAttraction.lean",
+        "expected": "4102f2e027b548cf2d5d11dc70fc3e9b64fbcc22571c12d6db15d31230913941",
+        "actual": "4102f2e027b548cf2d5d11dc70fc3e9b64fbcc22571c12d6db15d31230913941",
+        "matches": true
+      },
+      {
+        "path": "lean/general/rank_two_neighborhood_convergence/GenericNeighborhood.lean",
+        "expected": "b3326c0a18d0aed8cd960d3931ee0a4fe3e053c76aab33e26d04e21bcb0f7ae4",
+        "actual": "b3326c0a18d0aed8cd960d3931ee0a4fe3e053c76aab33e26d04e21bcb0f7ae4",
+        "matches": true
+      },
+      {
+        "path": "lean/general/rank_two_neighborhood_convergence/OriginalNeighborhood.lean",
+        "expected": "477e9d46a3fe9015a217fa32b651617a0cfa2eff882cf4abff474c926f33026a",
+        "actual": "477e9d46a3fe9015a217fa32b651617a0cfa2eff882cf4abff474c926f33026a",
+        "matches": true
+      }
+    ],
+    "installed_api_source_pins": [
+      {
+        "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Convex/Deriv.lean",
+        "expected": "a00e3e856a4a4cc557d79436ff98632ac3a8721bf1db7b91b054dddcda3a0ca7",
+        "actual": "a00e3e856a4a4cc557d79436ff98632ac3a8721bf1db7b91b054dddcda3a0ca7",
+        "matches": true
+      },
+      {
+        "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Convex/Function.lean",
+        "expected": "909dc29c14a92dfe5519a0388d58dad48abe02b4947a4c7afb3d473b43d98320",
+        "actual": "909dc29c14a92dfe5519a0388d58dad48abe02b4947a4c7afb3d473b43d98320",
+        "matches": true
+      },
+      {
+        "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/MeanValue.lean",
+        "expected": "c709349e7ba8af5e2a959c1b40db6b6ba7e4b853e89afa3de30db8699d302f5d",
+        "actual": "c709349e7ba8af5e2a959c1b40db6b6ba7e4b853e89afa3de30db8699d302f5d",
+        "matches": true
+      },
+      {
+        "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/MeanValue.lean",
+        "expected": "0f10e5afeb80809192b023486b09e98939d0a6bd0920ab3882bddb41a715d947",
+        "actual": "0f10e5afeb80809192b023486b09e98939d0a6bd0920ab3882bddb41a715d947",
+        "matches": true
+      },
+      {
+        "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Order/ConditionallyCompleteLattice/Basic.lean",
+        "expected": "f464444b33d463cfa8502c20a2a8c619108b1337a9003ae430383dce22be641a",
+        "actual": "f464444b33d463cfa8502c20a2a8c619108b1337a9003ae430383dce22be641a",
+        "matches": true
+      },
+      {
+        "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/Compactness/Compact.lean",
+        "expected": "7ef84d960ea9d82555538957ff85cdfefd5e1814f626e95d5477810450c2cfd6",
+        "actual": "7ef84d960ea9d82555538957ff85cdfefd5e1814f626e95d5477810450c2cfd6",
+        "matches": true
+      },
+      {
+        "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/ClusterPt.lean",
+        "expected": "97256f9659e179ee0327e4601d3d1e01b520f0d5b8981849a0cd0d97b907c848",
+        "actual": "97256f9659e179ee0327e4601d3d1e01b520f0d5b8981849a0cd0d97b907c848",
+        "matches": true
+      },
+      {
+        "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean",
+        "expected": "11c6334aeb0f1a4919fce9e9b4b3a4cc65d53e3f19e65b02ae79d215f07aee4d",
+        "actual": "11c6334aeb0f1a4919fce9e9b4b3a4cc65d53e3f19e65b02ae79d215f07aee4d",
+        "matches": true
+      },
+      {
+        "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecificLimits/Normed.lean",
+        "expected": "eee44dfd62feb67bdf3ccc6cf57e8e101f38a7408dbb9c6347e0978ce2010d41",
+        "actual": "eee44dfd62feb67bdf3ccc6cf57e8e101f38a7408dbb9c6347e0978ce2010d41",
+        "matches": true
+      },
+      {
+        "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Data/Finset/Max.lean",
+        "expected": "620b0e39a5a7d623087b9e9777d85281321f99c501600048c9154d42aaf01a7d",
+        "actual": "620b0e39a5a7d623087b9e9777d85281321f99c501600048c9154d42aaf01a7d",
+        "matches": true
+      }
+    ]
+  },
+  "prior_frozen_packages": [
+    {
+      "manifest": "results/3x3/diagonal_trace_convergence/LEAN_SOURCE_MANIFEST.json",
+      "expected_manifest_sha256": "ac1b6a6f1a72969eee0f8d792f35098dbd3759ed09bab4c9ad1ab83d992bb4c5",
+      "actual_manifest_sha256": "ac1b6a6f1a72969eee0f8d792f35098dbd3759ed09bab4c9ad1ab83d992bb4c5",
+      "files_checked": 68,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/rank_two_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "expected_manifest_sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+      "actual_manifest_sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+      "files_checked": 132,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/produced_posterior_kinetic_payment/LEAN_SOURCE_MANIFEST.json",
+      "expected_manifest_sha256": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb",
+      "actual_manifest_sha256": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb",
+      "files_checked": 26,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/finite_iterate_convergence_certificate/TERMINAL_ENTRY_LEAN_SOURCE_MANIFEST.json",
+      "expected_manifest_sha256": "9c9901e6d3be7fdbafd4e775415dc01393e5f47b1865d91ec4b651f9df8dab09",
+      "actual_manifest_sha256": "9c9901e6d3be7fdbafd4e775415dc01393e5f47b1865d91ec4b651f9df8dab09",
+      "files_checked": 153,
+      "mismatches": []
+    }
+  ],
+  "all_match": true
+}

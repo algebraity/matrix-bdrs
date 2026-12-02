@@ -1,0 +1,783 @@
+{
+  "recorded_utc": "2026-11-17T05:09:29.749676+00:00",
+  "status": "PASS_COMPLETE_ACTUAL_POINTWISE_CRITERION_FORMAL_CLOSURE",
+  "manifest_sha256": "ac1b6a6f1a72969eee0f8d792f35098dbd3759ed09bab4c9ad1ab83d992bb4c5",
+  "module_count": 62,
+  "frozen_file_count": 68,
+  "new_body_count": 36,
+  "new_body_lines": 3833,
+  "named_top_count": 20,
+  "independent_actual_terminal_exit0_consumed": {
+    "author": true,
+    "root": true
+  },
+  "owner_confirmation": "Author43562 actual tool terminal exit0 consumed; root99190 actual terminal/consumed exit0 explicitly confirmed by root owner before this receipt. No handle was polled by another agent.",
+  "build_receipts": {
+    "AGENT3_LEAN_REBUILD.json": "49439b4f5a6e5aab990a425348eccf75a923abc9a6d3c20ac86f6026e151115b",
+    "ROOT_LEAN_REBUILD.json": "de27cfe8fb6070d4d45d2bbaa0bed099802b80560cbe7bca67df102cf9f3c437"
+  },
+  "source_semantic_gate_receipts": {
+    "AGENT3_FROZEN_SOURCE_CHECK.json": {
+      "sha256": "f9c0c0ae7e3223a6555e0f9ae25eb4848b1ddcddf0346107456ff88e6c5b4763",
+      "status": "PASS"
+    },
+    "ROOT_LEAN_SOURCE_AUDIT.json": {
+      "sha256": "b5c1d8164df8df4d158a473d5cd186bdd24f3277512d6e76dd0f4a2f0d346818",
+      "status": "PASS_FULL_ALL36_BODY_SEMANTIC_SOURCE_IMPORT_DRIVER_AND_PHYSICAL_ORIGINAL_SCOPE_REVIEW"
+    },
+    "AGENT2_LEAN_FROZEN_CHECK.json": {
+      "sha256": "3c15f79dea19f3c781f64e05d907ebde85471c82b6795e274c7de4080a004e6c",
+      "status": "PASS_FULL_36_BODY_SOURCE_AND_SEMANTIC_GATE"
+    },
+    "AGENT4_LEAN_FROZEN_CHECK.json": {
+      "sha256": "864fa29e71c31b9d9da8a35b20df35ca77bc495eba69696b255b3423fa10ae3a",
+      "status": "PASS_SOURCE_HASH_IMPORT_DRIVER_AND_PRIOR_FREEZE_GATE_COLD_BUILDS_SEPARATE"
+    }
+  },
+  "source_hash_checks": {
+    "main": {
+      "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean": true,
+      "lean/general/dynamics/Cycle.lean": true,
+      "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean": true,
+      "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorBasic.lean": true,
+      "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorWindow.lean": true,
+      "lean/general/produced_posterior_kinetic_payment/ProducedHarmonic.lean": true,
+      "lean/general/marginal_overlap_convergence/LogPath.lean": true,
+      "lean/general/dynamics/Dynamics.lean": true,
+      "lean/general/projective_reduction/ProjectiveReduction.lean": true,
+      "lean/general/no_period_two/NoPeriodTwo.lean": true,
+      "lean/general/no_period_three/NoPeriodThree.lean": true,
+      "lean/general/multiplicative_cycle_constraints/MultiplicativeCycle.lean": true,
+      "lean/general/output_log_convexity/OutputLogConvexity.lean": true,
+      "lean/general/transposition_four_cycle_exclusion/OutputLogEquality.lean": true,
+      "lean/general/auxiliary_log_drift/AuxiliaryLogGain.lean": true,
+      "lean/general/produced_posterior_kinetic_payment/ProducedKineticEntropy.lean": true,
+      "lean/general/produced_posterior_kinetic_payment/ProducedHistoryPayment.lean": true,
+      "lean/general/auxiliary_log_drift/OriginalAuxiliaryGain.lean": true,
+      "lean/general/produced_posterior_kinetic_payment/ProducedOriginalPayment.lean": true,
+      "lean/general/marginal_overlap_convergence/Oscillation.lean": true,
+      "lean/general/produced_posterior_kinetic_payment/ProducedKineticBounds.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceParameters.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceCentered.lean": true,
+      "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean": true,
+      "lean/2xn/conditional_kappa_sign/GramMoments.lean": true,
+      "lean/2xn/global_arc_reflection/ArcModel.lean": true,
+      "lean/2xn/global_arc_reflection/ArcCovarianceTools.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceCovariance.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TracePotential.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceCovariancePerturbation.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceGraph.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceTruncation.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceSupportVariance.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceCurvature.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceHessianNorm.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceCovarianceOperator.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceSoftmax.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceProjectiveMap.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceEntropyFloor.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceAbsorber.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceOffAlgebra.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TracePhysicalPrior.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceGamma.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceHistory.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceFiniteKinematics.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceSoftmaxTaylor.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceInverseStorage.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceSmoothBounds.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceActualEnergy.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceRowRatios.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceFlow.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceForcePotential.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceDetection.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceFiniteEntry.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceTerminal.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceStationaryUnique.lean": true,
+      "lean/2xn/balanced_logit_force_energy/CompactDescent.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceCompactTwoStep.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceTerminalConvergence.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceHistoryConvergence.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceOriginalConvergence.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceOriginalGamma.lean": true,
+      "code/3x3/diagonal_trace_convergence/check_lean.sh": true,
+      "code/general/lean/check.sh": true,
+      "proofs/3x3/diagonal_trace_convergence/PROOF.md": true,
+      "proofs/3x3/diagonal_trace_convergence/FORMAL_ROUTE.md": true,
+      "proofs/3x3/diagonal_trace_convergence/FLOW_ORDER_FORMAL_ROUTE.md": true,
+      "proofs/3x3/diagonal_trace_convergence/FORCE_POTENTIAL_IMPLEMENTATION_ROUTE.md": true
+    },
+    "author_copy": {
+      "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean": true,
+      "lean/general/dynamics/Cycle.lean": true,
+      "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean": true,
+      "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorBasic.lean": true,
+      "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorWindow.lean": true,
+      "lean/general/produced_posterior_kinetic_payment/ProducedHarmonic.lean": true,
+      "lean/general/marginal_overlap_convergence/LogPath.lean": true,
+      "lean/general/dynamics/Dynamics.lean": true,
+      "lean/general/projective_reduction/ProjectiveReduction.lean": true,
+      "lean/general/no_period_two/NoPeriodTwo.lean": true,
+      "lean/general/no_period_three/NoPeriodThree.lean": true,
+      "lean/general/multiplicative_cycle_constraints/MultiplicativeCycle.lean": true,
+      "lean/general/output_log_convexity/OutputLogConvexity.lean": true,
+      "lean/general/transposition_four_cycle_exclusion/OutputLogEquality.lean": true,
+      "lean/general/auxiliary_log_drift/AuxiliaryLogGain.lean": true,
+      "lean/general/produced_posterior_kinetic_payment/ProducedKineticEntropy.lean": true,
+      "lean/general/produced_posterior_kinetic_payment/ProducedHistoryPayment.lean": true,
+      "lean/general/auxiliary_log_drift/OriginalAuxiliaryGain.lean": true,
+      "lean/general/produced_posterior_kinetic_payment/ProducedOriginalPayment.lean": true,
+      "lean/general/marginal_overlap_convergence/Oscillation.lean": true,
+      "lean/general/produced_posterior_kinetic_payment/ProducedKineticBounds.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceParameters.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceCentered.lean": true,
+      "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean": true,
+      "lean/2xn/conditional_kappa_sign/GramMoments.lean": true,
+      "lean/2xn/global_arc_reflection/ArcModel.lean": true,
+      "lean/2xn/global_arc_reflection/ArcCovarianceTools.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceCovariance.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TracePotential.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceCovariancePerturbation.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceGraph.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceTruncation.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceSupportVariance.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceCurvature.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceHessianNorm.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceCovarianceOperator.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceSoftmax.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceProjectiveMap.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceEntropyFloor.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceAbsorber.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceOffAlgebra.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TracePhysicalPrior.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceGamma.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceHistory.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceFiniteKinematics.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceSoftmaxTaylor.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceInverseStorage.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceSmoothBounds.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceActualEnergy.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceRowRatios.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceFlow.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceForcePotential.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceDetection.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceFiniteEntry.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceTerminal.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceStationaryUnique.lean": true,
+      "lean/2xn/balanced_logit_force_energy/CompactDescent.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceCompactTwoStep.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceTerminalConvergence.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceHistoryConvergence.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceOriginalConvergence.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceOriginalGamma.lean": true,
+      "code/3x3/diagonal_trace_convergence/check_lean.sh": true,
+      "code/general/lean/check.sh": true,
+      "proofs/3x3/diagonal_trace_convergence/PROOF.md": true,
+      "proofs/3x3/diagonal_trace_convergence/FORMAL_ROUTE.md": true,
+      "proofs/3x3/diagonal_trace_convergence/FLOW_ORDER_FORMAL_ROUTE.md": true,
+      "proofs/3x3/diagonal_trace_convergence/FORCE_POTENTIAL_IMPLEMENTATION_ROUTE.md": true
+    },
+    "root_copy": {
+      "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean": true,
+      "lean/general/dynamics/Cycle.lean": true,
+      "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean": true,
+      "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorBasic.lean": true,
+      "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorWindow.lean": true,
+      "lean/general/produced_posterior_kinetic_payment/ProducedHarmonic.lean": true,
+      "lean/general/marginal_overlap_convergence/LogPath.lean": true,
+      "lean/general/dynamics/Dynamics.lean": true,
+      "lean/general/projective_reduction/ProjectiveReduction.lean": true,
+      "lean/general/no_period_two/NoPeriodTwo.lean": true,
+      "lean/general/no_period_three/NoPeriodThree.lean": true,
+      "lean/general/multiplicative_cycle_constraints/MultiplicativeCycle.lean": true,
+      "lean/general/output_log_convexity/OutputLogConvexity.lean": true,
+      "lean/general/transposition_four_cycle_exclusion/OutputLogEquality.lean": true,
+      "lean/general/auxiliary_log_drift/AuxiliaryLogGain.lean": true,
+      "lean/general/produced_posterior_kinetic_payment/ProducedKineticEntropy.lean": true,
+      "lean/general/produced_posterior_kinetic_payment/ProducedHistoryPayment.lean": true,
+      "lean/general/auxiliary_log_drift/OriginalAuxiliaryGain.lean": true,
+      "lean/general/produced_posterior_kinetic_payment/ProducedOriginalPayment.lean": true,
+      "lean/general/marginal_overlap_convergence/Oscillation.lean": true,
+      "lean/general/produced_posterior_kinetic_payment/ProducedKineticBounds.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceParameters.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceCentered.lean": true,
+      "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean": true,
+      "lean/2xn/conditional_kappa_sign/GramMoments.lean": true,
+      "lean/2xn/global_arc_reflection/ArcModel.lean": true,
+      "lean/2xn/global_arc_reflection/ArcCovarianceTools.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceCovariance.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TracePotential.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceCovariancePerturbation.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceGraph.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceTruncation.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceSupportVariance.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceCurvature.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceHessianNorm.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceCovarianceOperator.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceSoftmax.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceProjectiveMap.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceEntropyFloor.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceAbsorber.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceOffAlgebra.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TracePhysicalPrior.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceGamma.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceHistory.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceFiniteKinematics.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceSoftmaxTaylor.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceInverseStorage.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceSmoothBounds.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceActualEnergy.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceRowRatios.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceFlow.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceForcePotential.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceDetection.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceFiniteEntry.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceTerminal.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceStationaryUnique.lean": true,
+      "lean/2xn/balanced_logit_force_energy/CompactDescent.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceCompactTwoStep.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceTerminalConvergence.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceHistoryConvergence.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceOriginalConvergence.lean": true,
+      "lean/3x3/diagonal_trace_convergence/TraceOriginalGamma.lean": true,
+      "code/3x3/diagonal_trace_convergence/check_lean.sh": true,
+      "code/general/lean/check.sh": true,
+      "proofs/3x3/diagonal_trace_convergence/PROOF.md": true,
+      "proofs/3x3/diagonal_trace_convergence/FORMAL_ROUTE.md": true,
+      "proofs/3x3/diagonal_trace_convergence/FLOW_ORDER_FORMAL_ROUTE.md": true,
+      "proofs/3x3/diagonal_trace_convergence/FORCE_POTENTIAL_IMPLEMENTATION_ROUTE.md": true
+    }
+  },
+  "prior_frozen_checks": {
+    "results/general/finite_iterate_convergence_certificate/TERMINAL_ENTRY_LEAN_SOURCE_MANIFEST.json": {
+      "manifest_sha256": "9c9901e6d3be7fdbafd4e775415dc01393e5f47b1865d91ec4b651f9df8dab09",
+      "files_verified": 153,
+      "all_pins_match": true
+    },
+    "results/general/produced_posterior_kinetic_payment/LEAN_SOURCE_MANIFEST.json": {
+      "manifest_sha256": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb",
+      "files_verified": 26,
+      "all_pins_match": true
+    }
+  },
+  "actual_object_reconciliation": [
+    {
+      "source": "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean",
+      "author_bytes": 398328,
+      "root_bytes": 398328,
+      "author_sha256": "43f3013ab86c5eb10986ca837f3d936dd94db5ea8ba258b6b83aac77fde4f060",
+      "root_sha256": "43f3013ab86c5eb10986ca837f3d936dd94db5ea8ba258b6b83aac77fde4f060",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/general/dynamics/Cycle.lean",
+      "author_bytes": 257632,
+      "root_bytes": 257632,
+      "author_sha256": "61d873b90cbbec8d3e206db89355d2b291ad1bfb5651e662802c7eb227faef1a",
+      "root_sha256": "61d873b90cbbec8d3e206db89355d2b291ad1bfb5651e662802c7eb227faef1a",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean",
+      "author_bytes": 272936,
+      "root_bytes": 272936,
+      "author_sha256": "fce96f82591b9c5058e2d54d0564768256e05cb5d7054d1cf927741fd374c59d",
+      "root_sha256": "fce96f82591b9c5058e2d54d0564768256e05cb5d7054d1cf927741fd374c59d",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorBasic.lean",
+      "author_bytes": 210432,
+      "root_bytes": 210432,
+      "author_sha256": "040fbc95485e1d59beaadba1c5ada89546b38b840bb8adbf01644a3596408c11",
+      "root_sha256": "040fbc95485e1d59beaadba1c5ada89546b38b840bb8adbf01644a3596408c11",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorWindow.lean",
+      "author_bytes": 401464,
+      "root_bytes": 401464,
+      "author_sha256": "a6c3a4da5f496fe0627ef737056bf8e57a2a6e53169e94655d0e680fb653d82b",
+      "root_sha256": "a6c3a4da5f496fe0627ef737056bf8e57a2a6e53169e94655d0e680fb653d82b",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/general/produced_posterior_kinetic_payment/ProducedHarmonic.lean",
+      "author_bytes": 296792,
+      "root_bytes": 296792,
+      "author_sha256": "3e325607ef32f818e1ed754986872141ae596ba450130245e7e722aaa723cd35",
+      "root_sha256": "3e325607ef32f818e1ed754986872141ae596ba450130245e7e722aaa723cd35",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/general/marginal_overlap_convergence/LogPath.lean",
+      "author_bytes": 493176,
+      "root_bytes": 493176,
+      "author_sha256": "66ac2a99415214890d3aed5f85d1c8be07c8369146a1fb98a0e9bf5739798e2c",
+      "root_sha256": "66ac2a99415214890d3aed5f85d1c8be07c8369146a1fb98a0e9bf5739798e2c",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/general/dynamics/Dynamics.lean",
+      "author_bytes": 249920,
+      "root_bytes": 249920,
+      "author_sha256": "dab06c5e1f452590b3d5ae900276239e5ede618c8e587c6d78b9baf9e732f0a9",
+      "root_sha256": "dab06c5e1f452590b3d5ae900276239e5ede618c8e587c6d78b9baf9e732f0a9",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "author_bytes": 859224,
+      "root_bytes": 859224,
+      "author_sha256": "cecaa73ee626b1f59674e46e74f443b621b86b86a54766d58badc2ed0b872b15",
+      "root_sha256": "cecaa73ee626b1f59674e46e74f443b621b86b86a54766d58badc2ed0b872b15",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/general/no_period_two/NoPeriodTwo.lean",
+      "author_bytes": 559024,
+      "root_bytes": 559024,
+      "author_sha256": "e899f5defd9b4841f583a9f74a2e9557326d8ac6e827026358820f1e75642a5d",
+      "root_sha256": "e899f5defd9b4841f583a9f74a2e9557326d8ac6e827026358820f1e75642a5d",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/general/no_period_three/NoPeriodThree.lean",
+      "author_bytes": 1080024,
+      "root_bytes": 1080024,
+      "author_sha256": "56618a8e4bc95c5c8ae303c5833fb0b0248af94af0bc5c51c2a6ef95076ea252",
+      "root_sha256": "56618a8e4bc95c5c8ae303c5833fb0b0248af94af0bc5c51c2a6ef95076ea252",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/general/multiplicative_cycle_constraints/MultiplicativeCycle.lean",
+      "author_bytes": 379200,
+      "root_bytes": 379200,
+      "author_sha256": "d09751299c158d07d92f7da693ea69c5c03f4425f7cc1b9d716440f138b70015",
+      "root_sha256": "d09751299c158d07d92f7da693ea69c5c03f4425f7cc1b9d716440f138b70015",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/general/output_log_convexity/OutputLogConvexity.lean",
+      "author_bytes": 572152,
+      "root_bytes": 572152,
+      "author_sha256": "af1fa6f0a65e87475ee4ec68be34f05b35dba7ce17d598b3f998c6a30cc31ce9",
+      "root_sha256": "af1fa6f0a65e87475ee4ec68be34f05b35dba7ce17d598b3f998c6a30cc31ce9",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/general/transposition_four_cycle_exclusion/OutputLogEquality.lean",
+      "author_bytes": 401800,
+      "root_bytes": 401800,
+      "author_sha256": "ecfd0fcb5ec4683b0825e5b70cd61b8583e141d1c06a356c8cb6d0d2c49e3024",
+      "root_sha256": "ecfd0fcb5ec4683b0825e5b70cd61b8583e141d1c06a356c8cb6d0d2c49e3024",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/general/auxiliary_log_drift/AuxiliaryLogGain.lean",
+      "author_bytes": 287952,
+      "root_bytes": 287952,
+      "author_sha256": "bf3dcb06a2a6d94f61a62c78a802156fae84b1bb534efff710bc3a7fdc85c083",
+      "root_sha256": "bf3dcb06a2a6d94f61a62c78a802156fae84b1bb534efff710bc3a7fdc85c083",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/general/produced_posterior_kinetic_payment/ProducedKineticEntropy.lean",
+      "author_bytes": 462840,
+      "root_bytes": 462840,
+      "author_sha256": "c67ec7695eacb18a0f19d27648f7f2d8db69e806bdd0de514d9dcc6650ad08c3",
+      "root_sha256": "c67ec7695eacb18a0f19d27648f7f2d8db69e806bdd0de514d9dcc6650ad08c3",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/general/produced_posterior_kinetic_payment/ProducedHistoryPayment.lean",
+      "author_bytes": 43336,
+      "root_bytes": 43336,
+      "author_sha256": "0d993b70fdca209584e7d49bb2ad23d680d4d78d4a1ee5292349986117c877d6",
+      "root_sha256": "0d993b70fdca209584e7d49bb2ad23d680d4d78d4a1ee5292349986117c877d6",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/general/auxiliary_log_drift/OriginalAuxiliaryGain.lean",
+      "author_bytes": 60024,
+      "root_bytes": 60024,
+      "author_sha256": "8354a01a67b5668392b7b5a8fb75b718ac8735d8939cd2ab776312dfe04b8809",
+      "root_sha256": "8354a01a67b5668392b7b5a8fb75b718ac8735d8939cd2ab776312dfe04b8809",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/general/produced_posterior_kinetic_payment/ProducedOriginalPayment.lean",
+      "author_bytes": 301584,
+      "root_bytes": 301584,
+      "author_sha256": "fd3232d834dbb8ebb38a6952e37ce7b7fea0dc4616e704e7c048ccca3681b7f3",
+      "root_sha256": "fd3232d834dbb8ebb38a6952e37ce7b7fea0dc4616e704e7c048ccca3681b7f3",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/general/marginal_overlap_convergence/Oscillation.lean",
+      "author_bytes": 264680,
+      "root_bytes": 264680,
+      "author_sha256": "fddbed53ad4b184528dbfacc986d52a47706af93fe98b9e2460a2c6b17b8c1d7",
+      "root_sha256": "fddbed53ad4b184528dbfacc986d52a47706af93fe98b9e2460a2c6b17b8c1d7",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/general/produced_posterior_kinetic_payment/ProducedKineticBounds.lean",
+      "author_bytes": 503040,
+      "root_bytes": 503040,
+      "author_sha256": "c317bd9d5b2581ee843bb667f0f471cd3e0533f8f9cdb3ea35d369145e7f67f4",
+      "root_sha256": "c317bd9d5b2581ee843bb667f0f471cd3e0533f8f9cdb3ea35d369145e7f67f4",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceParameters.lean",
+      "author_bytes": 306992,
+      "root_bytes": 306992,
+      "author_sha256": "e24ba297afd68b83a9d5a5d8b8f2d5c6d5966a799aebd1ebca380175b73478e7",
+      "root_sha256": "e24ba297afd68b83a9d5a5d8b8f2d5c6d5966a799aebd1ebca380175b73478e7",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceCentered.lean",
+      "author_bytes": 600048,
+      "root_bytes": 600048,
+      "author_sha256": "0af4464669c7920a0c9a418d298f260d531794fb8e446d5278f529861d8f3c41",
+      "root_sha256": "0af4464669c7920a0c9a418d298f260d531794fb8e446d5278f529861d8f3c41",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean",
+      "author_bytes": 799328,
+      "root_bytes": 799328,
+      "author_sha256": "847c7485bfa239dd8e044d982e1f2991c42d7971ff94886e747e2767f543b334",
+      "root_sha256": "847c7485bfa239dd8e044d982e1f2991c42d7971ff94886e747e2767f543b334",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/2xn/conditional_kappa_sign/GramMoments.lean",
+      "author_bytes": 619672,
+      "root_bytes": 619672,
+      "author_sha256": "1b3dfd100a17949c7d44c3488e8aad43ff40acca843688341c17d4cee9210b73",
+      "root_sha256": "1b3dfd100a17949c7d44c3488e8aad43ff40acca843688341c17d4cee9210b73",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ArcModel.lean",
+      "author_bytes": 802512,
+      "root_bytes": 802512,
+      "author_sha256": "b1058e5e383616bcbf237692894b036a6c2d62d65cb8cf274e720aa0470091dd",
+      "root_sha256": "b1058e5e383616bcbf237692894b036a6c2d62d65cb8cf274e720aa0470091dd",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ArcCovarianceTools.lean",
+      "author_bytes": 339984,
+      "root_bytes": 339984,
+      "author_sha256": "8b9b204cfbfbb0cbb82b5e528713fa48dfcf1ba5e793da05c7aebd9bfdb34d40",
+      "root_sha256": "8b9b204cfbfbb0cbb82b5e528713fa48dfcf1ba5e793da05c7aebd9bfdb34d40",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceCovariance.lean",
+      "author_bytes": 791456,
+      "root_bytes": 791456,
+      "author_sha256": "056de245150cdbee7d908db3d28fbeb5babd90b6202d04961197bd32e44b5cbd",
+      "root_sha256": "056de245150cdbee7d908db3d28fbeb5babd90b6202d04961197bd32e44b5cbd",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TracePotential.lean",
+      "author_bytes": 604016,
+      "root_bytes": 604016,
+      "author_sha256": "f99ba1bbca850e094cb354ea925232c1752d966e10b99633f3347a5faf158e7d",
+      "root_sha256": "f99ba1bbca850e094cb354ea925232c1752d966e10b99633f3347a5faf158e7d",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceCovariancePerturbation.lean",
+      "author_bytes": 276640,
+      "root_bytes": 276640,
+      "author_sha256": "935ac126b6594f91d1e3b295a7cbb6c5f3a8722e884e4fb8b684a27aa77cb8c9",
+      "root_sha256": "935ac126b6594f91d1e3b295a7cbb6c5f3a8722e884e4fb8b684a27aa77cb8c9",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceGraph.lean",
+      "author_bytes": 717352,
+      "root_bytes": 717352,
+      "author_sha256": "d55283dd274c1a8fe3e83bdec265eae025f8db75634c9fdc5359a271c9b37fbf",
+      "root_sha256": "d55283dd274c1a8fe3e83bdec265eae025f8db75634c9fdc5359a271c9b37fbf",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceTruncation.lean",
+      "author_bytes": 293208,
+      "root_bytes": 293208,
+      "author_sha256": "4594360cfa1c4f574ea407cf10fda498f3ca3fc40abde0769175d9333611f9c2",
+      "root_sha256": "4594360cfa1c4f574ea407cf10fda498f3ca3fc40abde0769175d9333611f9c2",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceSupportVariance.lean",
+      "author_bytes": 1202520,
+      "root_bytes": 1202520,
+      "author_sha256": "883b094ed176d561b4aec712848689e3c4f2ca2b85f2411867074ab95230e668",
+      "root_sha256": "883b094ed176d561b4aec712848689e3c4f2ca2b85f2411867074ab95230e668",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceCurvature.lean",
+      "author_bytes": 228376,
+      "root_bytes": 228376,
+      "author_sha256": "62a4dc0ad4715a8b0759d51a62ca06a03f0daa3b363c460d457e3824ead7abcd",
+      "root_sha256": "62a4dc0ad4715a8b0759d51a62ca06a03f0daa3b363c460d457e3824ead7abcd",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceHessianNorm.lean",
+      "author_bytes": 216448,
+      "root_bytes": 216448,
+      "author_sha256": "6809b3d5619daa40d0ebb48aa8b5c58fd75daadad3dbd428cfaa713e1874b1ed",
+      "root_sha256": "6809b3d5619daa40d0ebb48aa8b5c58fd75daadad3dbd428cfaa713e1874b1ed",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceCovarianceOperator.lean",
+      "author_bytes": 331800,
+      "root_bytes": 331800,
+      "author_sha256": "e49d5e1152fd4e969ade950d456a46e45ecfc7775ebe4e1ee79847287ae86ecf",
+      "root_sha256": "e49d5e1152fd4e969ade950d456a46e45ecfc7775ebe4e1ee79847287ae86ecf",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceSoftmax.lean",
+      "author_bytes": 410096,
+      "root_bytes": 410096,
+      "author_sha256": "c315a43612843ed23d2ff39bdd41e05af8fc64d70dd86dcfd803edfe0ba5dd07",
+      "root_sha256": "c315a43612843ed23d2ff39bdd41e05af8fc64d70dd86dcfd803edfe0ba5dd07",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceProjectiveMap.lean",
+      "author_bytes": 184160,
+      "root_bytes": 184160,
+      "author_sha256": "b1a4658d069f886f2efc3da046ef6577769b62f07ded33c24a4b238a1644bbfb",
+      "root_sha256": "b1a4658d069f886f2efc3da046ef6577769b62f07ded33c24a4b238a1644bbfb",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceEntropyFloor.lean",
+      "author_bytes": 1130088,
+      "root_bytes": 1130088,
+      "author_sha256": "2a2f4f6714c09be520057c8bbc700f3e559fb46965e53cb52e59f141944035d6",
+      "root_sha256": "2a2f4f6714c09be520057c8bbc700f3e559fb46965e53cb52e59f141944035d6",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceAbsorber.lean",
+      "author_bytes": 194752,
+      "root_bytes": 194752,
+      "author_sha256": "06a7abd513458177c8b645b97132b236dd295d8a67ca898afdceee13f9fb2273",
+      "root_sha256": "06a7abd513458177c8b645b97132b236dd295d8a67ca898afdceee13f9fb2273",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceOffAlgebra.lean",
+      "author_bytes": 457520,
+      "root_bytes": 457520,
+      "author_sha256": "637817d3dcd9c3152262141eee6fa30a4accfcd92b285a3719fd459df488359e",
+      "root_sha256": "637817d3dcd9c3152262141eee6fa30a4accfcd92b285a3719fd459df488359e",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TracePhysicalPrior.lean",
+      "author_bytes": 257544,
+      "root_bytes": 257544,
+      "author_sha256": "27d3b38b8ce0f10adde8ff15697534c46ef35404ff92ec5af1981d80fbecf0a7",
+      "root_sha256": "27d3b38b8ce0f10adde8ff15697534c46ef35404ff92ec5af1981d80fbecf0a7",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceGamma.lean",
+      "author_bytes": 232032,
+      "root_bytes": 232032,
+      "author_sha256": "5d083398d348f4664cd5d93f340ada6a9288efbd39893ac2e4e5f98a8ca94594",
+      "root_sha256": "5d083398d348f4664cd5d93f340ada6a9288efbd39893ac2e4e5f98a8ca94594",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceHistory.lean",
+      "author_bytes": 81232,
+      "root_bytes": 81232,
+      "author_sha256": "b88dc75778fc71bcc81bfea53110b7ccd64062067a7f390554c938c77e2c63a7",
+      "root_sha256": "b88dc75778fc71bcc81bfea53110b7ccd64062067a7f390554c938c77e2c63a7",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceFiniteKinematics.lean",
+      "author_bytes": 356520,
+      "root_bytes": 356520,
+      "author_sha256": "ad333c984d8b53af0962a51f3b5e7d20af7ca1f8290d534673d93aa8b722ff69",
+      "root_sha256": "ad333c984d8b53af0962a51f3b5e7d20af7ca1f8290d534673d93aa8b722ff69",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceSoftmaxTaylor.lean",
+      "author_bytes": 205088,
+      "root_bytes": 205088,
+      "author_sha256": "cf186c17ff368cf2831ff965dad8db5265ca7a70f7dfa38e929138d09aaee970",
+      "root_sha256": "cf186c17ff368cf2831ff965dad8db5265ca7a70f7dfa38e929138d09aaee970",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceInverseStorage.lean",
+      "author_bytes": 657920,
+      "root_bytes": 657920,
+      "author_sha256": "f3a338184e0c0618d3fa7900fc542b3c245fcb20d03a499d737b4f270d27d635",
+      "root_sha256": "f3a338184e0c0618d3fa7900fc542b3c245fcb20d03a499d737b4f270d27d635",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceSmoothBounds.lean",
+      "author_bytes": 341408,
+      "root_bytes": 341408,
+      "author_sha256": "4cbcebba8e3f1dc81e3a873246e305305dc581addb05069a4e144b152a83ba8a",
+      "root_sha256": "4cbcebba8e3f1dc81e3a873246e305305dc581addb05069a4e144b152a83ba8a",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceActualEnergy.lean",
+      "author_bytes": 454616,
+      "root_bytes": 454616,
+      "author_sha256": "bc96b65f2d5d05f499c58a727d43ceb7cd6005d4cf8973a39cd9a63d972623ea",
+      "root_sha256": "bc96b65f2d5d05f499c58a727d43ceb7cd6005d4cf8973a39cd9a63d972623ea",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceRowRatios.lean",
+      "author_bytes": 510832,
+      "root_bytes": 510832,
+      "author_sha256": "09f0ffc12f5a917c0a11ac9a34a7cff2a08e6d4408056d0df8587cece4868b42",
+      "root_sha256": "09f0ffc12f5a917c0a11ac9a34a7cff2a08e6d4408056d0df8587cece4868b42",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceFlow.lean",
+      "author_bytes": 1179656,
+      "root_bytes": 1179656,
+      "author_sha256": "da57b02c061c35933fd95517b0310c0e2b31bff724bd7c9adcb222c2f947e581",
+      "root_sha256": "da57b02c061c35933fd95517b0310c0e2b31bff724bd7c9adcb222c2f947e581",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceForcePotential.lean",
+      "author_bytes": 570368,
+      "root_bytes": 570368,
+      "author_sha256": "a0579270b54321d14692511624bc6dacb0a5878d81dd7b1a8a0357bb54f0fb0d",
+      "root_sha256": "a0579270b54321d14692511624bc6dacb0a5878d81dd7b1a8a0357bb54f0fb0d",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceDetection.lean",
+      "author_bytes": 285776,
+      "root_bytes": 285776,
+      "author_sha256": "5c058bdce00cbeaec2e6d5ed2cb82871865dfc1ce1765578e1ee0488311fb1fc",
+      "root_sha256": "5c058bdce00cbeaec2e6d5ed2cb82871865dfc1ce1765578e1ee0488311fb1fc",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceFiniteEntry.lean",
+      "author_bytes": 358400,
+      "root_bytes": 358400,
+      "author_sha256": "74aa3be6525fb750cbf430efb6274fc61b5b5470542571055fc453a1f88c9593",
+      "root_sha256": "74aa3be6525fb750cbf430efb6274fc61b5b5470542571055fc453a1f88c9593",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceTerminal.lean",
+      "author_bytes": 575928,
+      "root_bytes": 575928,
+      "author_sha256": "ca74a17b1c4ed99298c1e3cfc279007fb9e0359bf4f4cc006615bd376cbcee82",
+      "root_sha256": "ca74a17b1c4ed99298c1e3cfc279007fb9e0359bf4f4cc006615bd376cbcee82",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceStationaryUnique.lean",
+      "author_bytes": 77952,
+      "root_bytes": 77952,
+      "author_sha256": "5e68f61ac9aa2fb5efd2f12713a3eb93eb5c1efaeb5d4bdb41f08a82fe550122",
+      "root_sha256": "5e68f61ac9aa2fb5efd2f12713a3eb93eb5c1efaeb5d4bdb41f08a82fe550122",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/CompactDescent.lean",
+      "author_bytes": 81200,
+      "root_bytes": 81200,
+      "author_sha256": "28c31d4a4dec189b76c68ef76238eba170c52eaa74faa21a1c7cdd74d49b905b",
+      "root_sha256": "28c31d4a4dec189b76c68ef76238eba170c52eaa74faa21a1c7cdd74d49b905b",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceCompactTwoStep.lean",
+      "author_bytes": 116536,
+      "root_bytes": 116536,
+      "author_sha256": "ac0b2039b0c48aae57ef7ef09a0c12959b2a5a5a33a54013e43d3253547055e0",
+      "root_sha256": "ac0b2039b0c48aae57ef7ef09a0c12959b2a5a5a33a54013e43d3253547055e0",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceTerminalConvergence.lean",
+      "author_bytes": 332968,
+      "root_bytes": 332968,
+      "author_sha256": "e9d7ab76285555b13482b799ca83b884157331afcc2e50d3cee2b0b50bac47bb",
+      "root_sha256": "e9d7ab76285555b13482b799ca83b884157331afcc2e50d3cee2b0b50bac47bb",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceHistoryConvergence.lean",
+      "author_bytes": 42056,
+      "root_bytes": 42056,
+      "author_sha256": "fcb213d91d8024bd8ff5d6bdbde0a90109c9002157f2e494c505d3db64ea7326",
+      "root_sha256": "fcb213d91d8024bd8ff5d6bdbde0a90109c9002157f2e494c505d3db64ea7326",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceOriginalConvergence.lean",
+      "author_bytes": 144336,
+      "root_bytes": 144336,
+      "author_sha256": "93a07295236ece5c89a4228f022620aadfb27051ca043027be9a8728c4fb21ac",
+      "root_sha256": "93a07295236ece5c89a4228f022620aadfb27051ca043027be9a8728c4fb21ac",
+      "byte_identical": true
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceOriginalGamma.lean",
+      "author_bytes": 169528,
+      "root_bytes": 169528,
+      "author_sha256": "fe3c1828000dcfc93027e9e1f73739211758a37b672c11173ad27552b8a27758",
+      "root_sha256": "fe3c1828000dcfc93027e9e1f73739211758a37b672c11173ad27552b8a27758",
+      "byte_identical": true
+    }
+  ],
+  "both_logs": [
+    {
+      "path": ".work/agent3-diagonal-trace-cold.log",
+      "sha256": "53c5856d532735d894e88485b729ab08016a7078425e685a549fbc6c40b05521",
+      "raw_axiom_reports": 150,
+      "unique_axiom_reports": 150,
+      "exact_Std3_tops": 20,
+      "ordered62_exits0_and_objects_verified": true
+    },
+    {
+      "path": ".work/root-diagonal-trace-cold-20261117.log",
+      "sha256": "53c5856d532735d894e88485b729ab08016a7078425e685a549fbc6c40b05521",
+      "raw_axiom_reports": 150,
+      "unique_axiom_reports": 150,
+      "exact_Std3_tops": 20,
+      "ordered62_exits0_and_objects_verified": true
+    }
+  ],
+  "logs_byte_identical": true,
+  "all_objects_byte_identical": true,
+  "scope": "For EVERY strictly positive original 3x3 H, EVERY common original total C>0 and EVERY positive original auxiliary v, if the actual row-normalized Kij=Hij/Hii satisfies the explicit finite EntryCriterion, proves convergence of the SAME original matrix history to positive row/column factors of SAME H with BOTH original uniform C/3 margins. EntryCriterion uses actual six-off-entry alpha/beta, chi=beta^2/alpha, tau=1/65536, B=log(1/alpha), N=ceil(2048sqrt3 B)+1, d=min(1/[4096(N+1)],tau/1536,1/16); requires chi<1/82944, beta<=tau/1152, 4chi<=d^2/(288N). ALL physical curvature, inverse storage, local terminal, stationary uniqueness, finite force/entropy detection, actual signed trace law, finite terminal entry and whole-history convergence premises are DERIVED. No supplied graph, factorization, scalar history, energy/work/entry budget, velocity decay, future tail or equilibrium premise remains. Includes literal ORIGINAL delayed trace/diagonal/auxiliary identity and full entropy-minus-4chi payment after honest original time1, with detector using BOTH-produced prefix. No unrestricted positive3x3, arbitrary targets, quantitative fixed-pattern epsilon threshold, larger quadratic-circulation criterion, or external checker/Python/solver claim.",
+  "no_new_axiom_or_sorry_or_external_PASS_premise": true,
+  "remaining_scope": "No unrestricted positive3x3 or arbitrary-target convergence theorem, quantitative fixed-pattern epsilon threshold, or stronger quadratic-circulation criterion is claimed.",
+  "root_public_final_reconciliation_authored_separately": true
+}

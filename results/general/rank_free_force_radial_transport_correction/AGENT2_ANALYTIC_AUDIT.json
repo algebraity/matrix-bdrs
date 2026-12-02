@@ -1,0 +1,29 @@
+{
+  "recorded_utc": "2026-11-17T14:24:43.467384+00:00",
+  "reviewer": "Agent2",
+  "status": "FULL_FOUR_SECTION_169_LINE_MATHEMATICAL_ACTUAL_HISTORY_AND_SCOPE_PASS",
+  "source": {
+    "path": ".work/agent3-force-radial-mass-cumulative-correction.md",
+    "sha256": "848825a01136e2d9aff9a5587a00ecb512f26fd4503aea5f26674510e837c7ed",
+    "sections": 4,
+    "lines": 169
+  },
+  "dependency_read": {
+    "path": "proofs/general/proximal_quiet_entry/EXACT_LOGMEAN_WORK.md",
+    "sha256": "6e9f0f8f8903b21d5b6aaa9f8b18a1db4d1abfb1703a97c61c9c0aa722ba424e",
+    "scope": "Entire canonical exact logmean work source read; actual p2/u/v indices, rank-free selected-subgradient identities, M positivity and universal output-ratio compactness checked."
+  },
+  "read_scope": "Every source line read. Independently derived the semidefinite minimality, both polarizations, force-null exact correction, endpoint constant and radial scalar binding. No code import, compiler, solver, CAS, parameter/coefficient calculation or numerical execution.",
+  "checks": [
+    "1: Actual p_n is bare-input intermediate column marginal; normalized original targets preserve S. Canonical source supplies u_n=gradPsi(p_n) from n2 and actual vnext=v-g_next plus P difference from n3, without inverse output map or rank premise.",
+    "1: Jeffreys strictness gives J>0 off p=c. A=ffT/J is PSD, kills constants and Ag=f. At p=c setting A=0 retains all algebraic identities without a direction or continuity assumption. Semidefinite Cauchy-Schwarz proves A<=every PSD B with Bg=f, in particular A<=M<=I/2.",
+    "2: Polarizing against A_next and actual velocity difference -g_next gives E_rad_next-E_rad=T_rad-J_next/2-DPsi(next,old), with exact unchanged next-weighted conditional KL and zero-force cases. E_rad>=0, but no terminal detection or kinetic definiteness asserted.",
+    "3: N=M-A PSD<=I/2 and N*g=0. Hence vnext Nnext vnext=v Nnext v exactly, so C_next-C=T-T_rad. Actual produced-output bounds from n2 give data-only velocity B from n3. Thus each C in[0,B^2/4], yielding absolute SIGNED block endpoint bound B^2/4, with no termwise absolute summability or entropy spending.",
+    "3: On the three-column mean-zero plane M is PD; off target, subtracting ffT/J removes exactly the M^(1/2)g direction, leaving rank one. At target N=M can rank two and source explicitly retains this case. No rank statement about original K.",
+    "4: Radial transport quotient uses literal actual f,J,v with zero-force convention. v_n.f_next=a_next+J_next follows v_n=vnext+g_next, and a_n=DeltaP+DP follows exact Fenchel work. Replacing into quotient only recovers energy law, not a free scalar Lyapunov or absorption.",
+    "4: Full cumulative strict absorption and radial cumulative strict absorption differ only by bounded C endpoint. The radial term remains explicitly unpaid; no global convergence, component history, new family, supplied stationarity or T sign is claimed."
+  ],
+  "mathematical_gap_found": false,
+  "own_mathematical_execution_or_frozen_edit": false,
+  "scope": "Exact rank-free force-radial mass replacement and duration-free force-null transport correction only. Remaining actual rank-one radial work is open."
+}

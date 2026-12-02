@@ -1,0 +1,10 @@
+{
+  "recorded_utc": "2026-11-17T07:48:43.717828+00:00",
+  "status": "PASS_FROZEN_WORK_DENSITY_PUBLICATION_HASH_CHECK",
+  "source_manifest": "results/general/two_reversible_row_metrics/WHOLE_HISTORY_WORK_DENSITY_SOURCE_MANIFEST.json",
+  "manifest_sha256": "e04ffd8076114068eb2de7e8701b71c34d333973d4287e663adec6c50ac244df",
+  "files_held": 18,
+  "report": "results/general/two_reversible_row_metrics/WHOLE_HISTORY_WORK_DENSITY_REPORT.md",
+  "scope": "All-shape/rank positive-kernel necessary bad-history positive WORK DENSITY and sufficient unproved nonpositive-average target, not an average-sign or unrestricted convergence theorem.",
+  "no_compiler_solver_or_numerical_execution": true
+}

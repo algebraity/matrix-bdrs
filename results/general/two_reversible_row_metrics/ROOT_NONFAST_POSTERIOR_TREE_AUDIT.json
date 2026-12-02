@@ -1,0 +1,17 @@
+{
+  "recorded_utc": "2026-11-17T03:24:55.149270+00:00",
+  "reviewer": "root",
+  "status": "PASS_FULL_ANALYTIC_SOURCE_REVIEW_BEFORE_USE",
+  "source": "proofs/general/two_reversible_row_metrics/NONFAST_POSTERIOR_TREE_REDUCTION.md",
+  "sha256": "8c6125e0fe6619e24dfe2d6b4434fdcc05650422f9fad5124beb98c87de72815",
+  "lines_read": 194,
+  "sections_read": 5,
+  "independent_checks": [
+    "PhysicalSAMEinputactiveposterioridentities andepsamax\u00b2/amin<eta\u00b2 excludeoppositecycles anddirected2paths, exactly13identity/wall/fork/star supports withoutlimitingdiagonalassumptions.",
+    "Discardedrowmass<2eta/columnmass<2eta derive nu-2eta<=nuG<=nu/(1-2eta), full logoutputerror4eta/a, anchored8eta/a underactualcolumnfloor a andeta<=a/4.",
+    "Fixedpositivegaugeonretainedtreeconjugatesliteralcanonicalmap withouttranspose. FixedGprefixonlyrequiresomittedACTUALedges<eta andactualnu>=a, yieldingtrue6Lipreferenceerrorbound.",
+    "KL<=log7 givesactualnu_min>=1/3087, complementaryproducedfastlaw paysKL-log7. Pointwisealphabetdoesnotprovefixedsupports orfulltemporalassembly."
+  ],
+  "numeric_or_compiler_executions": 0,
+  "unrestricted_rank_three_convergence_claimed": false
+}

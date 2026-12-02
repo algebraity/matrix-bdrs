@@ -1,0 +1,67 @@
+{
+  "recorded_utc": "2026-11-17T13:38:15.060976+00:00",
+  "reviewer": "Agent2",
+  "status": "FULL_ALL_11_BODY_1523_LINE_MATHEMATICAL_SEMANTIC_ACTUAL_API_DAG_DRIVER_AND_FROZEN_SOURCE_PASS",
+  "manifest": {
+    "path": "results/3x3/paired_column_synchronization_convergence/LEAN_SOURCE_MANIFEST.json",
+    "sha256": "1f75c0bc504993c4ff167d82b903ad250d08773899772feb1723fb8b93fa130b"
+  },
+  "read_scope": "Every final11 body/1523 line read. Previously fully read Parameters70, Root AxisMerge240 and HalfLog151 pinned unchanged and their complete bodies refreshed before freeze. All8 other new full bodies, canonical full136-module driver, unchanged shared31-line helper and proofVERIFICATION read. Relevant inherited actual APIs and all installed named derivative/MVT/compact/iteration APIs were read in full before-code route gatee927 and retained exact. No compiler or API probe run by reviewer.",
+  "body_checks": {
+    "SectorParameters.lean": "Actual ALL-positive-input sign+gain sector includes both sign branches and exact zero. Positive actual response derives literal equality-axis output tie via log/exp; no tie assumption at final sector theorem.",
+    "SectorAxisMerge.lean": "FULL240 component gate5c86403c. Exact positive column/target sum at SAME individual targets; scalar cross multiplication uses derived output tie. Matching anchors2/1, exp/log/extrap/current-first pair/every finite iterate semiconjugacy and BOTH-state axis-only inverse correct. No off-axis predecessor or original current reset.",
+    "SectorSynchronization.lean": "Positive/negative/zero quotient branches construct actual gain in[0,11/16] at actual bare exp(2current-previous). Dimension-free real pairStorage contraction gives whole history decay99/100^n for arbitrary initial pair. Current abs gap squeeze and genuine one-step shift derive previous gap limit as well; no local tube or label premise.",
+    "SectorLocalBasin.lean": "Every positive finite kernel at its actual positive normalized fixed column, no rank/PSD condition, derives contracting physical frame and NONZERO actual star. Conjugated derivative opnorm<1 and actual joint derivative continuity give CLOSED convex ball bound; zero actual drift meets fixed_center_ball_attraction. Banach uniqueness identifies its fixed point with actual center; pullback open ball yields full-system basin. No supplied local norm or entry.",
+    "SectorAllPairs.lean": "groupKernel rank<=Fin2 cardinality proved internally, actual rank_two_all_pairs_attracted derives positive common fixed u and all-axis attraction. Full arbitrary-pair compact absorber after2 updates supplies true tail cluster. Continuous actual gaps with zero whole-orbit limit force BOTH cluster gaps zero. Its own axis orbit attracts; actual generic attracted-cluster helper gives finite local entry/full attraction. No compactness-only convergence shortcut.",
+    "SectorOriginal.lean": "Actual current/previous raw cumulative-history conjugacy preserves arbitrary Q0/Q1 and log/exponential normalization. Rank-free original_converges_of_all_pairs_attracted preserves SAME K/v and BOTH individual original r/c with their raw common total. Generic final top honestly retains its literal all-input sector criterion.",
+    "PairedHalfLog.lean": "FULL151 component gatec12024ed. All-real actual log/exp derivative and global absolute MVT coefficient, including a<1 decreasing half. Positive denominator guards, both common-background order branches and ties correct. Ownership addendum only subdivides reviewed math.",
+    "PairedResponse.lean": "Exact physical first/second/third row denominators and col0/1 sums verified. Raw uniform targetsC/3 cancel by SAME factor and actual positivity. Two absolute common-background half bounds have squared gain; exact numerator(a-1)^2(z0-z1)/(m0m1) restores final sign even a<1. Positive/negative log input and ties become actual GlobalPairSector. Every positive e retained.",
+    "PairedScaling.lean": "Exact positive sqrt root, positive-root uniqueness and eR^2+R=a+1 proved. q=(1,1,R), H=a+1+R satisfy q_i(Kq)_i=H. Kernel symmetry gives literal fixed profile at raw totalC; exact homogeneity handles normalization. Generic ALL-pair fixed limit identified with explicit normalizedq by normalized positive fixed-column uniqueness. Output identity yields stated explicit matrix.",
+    "PairedClients.lean": "All positive recurrence histories and literal original constructor covered. R1 gives actual SAME original explicit limit C/(3H)diagq Kdiagq and BOTH C/3 margins, positive factors constructed. Final top assumptions only a,e,C>0, coefficient inequality and original aux>0. Interval1/5..5 and old positive b,d enhancements derived, no rank/work/local/entry field.",
+    "PairedGauge.lean": "All233 lines fully read. Exact row/column sums under simultaneous permutation and D/E scaling use finite equivalence sums. Actual arbitrary raw seeds transform Z_l=f_(sigma^-1l)Q_(sigma^-1l). Extrap commutes; response cancels only valid row/column factors. Moving anchor handled by dividing actual positive sigma(2) limiting coordinate after convergence. Literal original input/aux retained, explicit permuted matrix and D/E-cancelled positive factors/BOTH raw margins derived. Uniform target permutation is valid; no nonuniform-target extension claimed."
+  },
+  "source_hashes": {
+    "lean/3x3/paired_column_synchronization_convergence/PairedClients.lean": "315018ebf59a58305a1c6419573b8df4685d98a4027dce16516c36b40f25f12b",
+    "lean/3x3/paired_column_synchronization_convergence/PairedGauge.lean": "cb290b5e0203dbe041b402794ba8ec0430c49e9fbd885e5216cd8cfcdb69b5fd",
+    "lean/3x3/paired_column_synchronization_convergence/PairedHalfLog.lean": "d5f3d8dd1310e02c1abdd6dae371444641a9e1835cb916cbfa42f39478d20217",
+    "lean/3x3/paired_column_synchronization_convergence/PairedResponse.lean": "5812b22eaba0cf43801be3de461c65952c4e43695f5a48b3eedfa06c78e5aa7b",
+    "lean/3x3/paired_column_synchronization_convergence/PairedScaling.lean": "e04dc42bfefb5c5b8f32371f1aa081b5dbfee56c5db0bd8792e4d63d66212f47",
+    "lean/3x3/paired_column_synchronization_convergence/SectorAllPairs.lean": "ea6290c7fd63b352213433085e6ebdee9e17463aebfc202cb1f0495a9e81b300",
+    "lean/3x3/paired_column_synchronization_convergence/SectorAxisMerge.lean": "1efcebb256d2cb0b77a84d7dabb2f1caac240763081189cfc4f7ff6c0b73324f",
+    "lean/3x3/paired_column_synchronization_convergence/SectorLocalBasin.lean": "31e5a98674897f614813ad7118e455e2fb3d5c7f0f3df8138573e6e5efd2d5a8",
+    "lean/3x3/paired_column_synchronization_convergence/SectorOriginal.lean": "8472616e3751c5e6b231528c1c899daca6f162c71831591e153e866213d08222",
+    "lean/3x3/paired_column_synchronization_convergence/SectorParameters.lean": "2da23d2e42bc5bec49cc848e07ab47a9ea3292e0e9877e2e424591b25dc87320",
+    "lean/3x3/paired_column_synchronization_convergence/SectorSynchronization.lean": "bd0a6e71c7f02e5a4b312ea112160e5f68b24a4e3a1fcb010f344e38c5b17c56"
+  },
+  "static_frozen_and_driver_audit": {
+    "path": "results/3x3/paired_column_synchronization_convergence/AGENT2_FROZEN_CHECK.json",
+    "sha256": "b5ac4c9a0d9f2001c13979514690bc48119507bcb082ea6696573bf2d80b472a",
+    "files": 155,
+    "modules": 136,
+    "new_lines": 1523,
+    "inherited": 125,
+    "local_edges": 205,
+    "tops": 36,
+    "prior_entries_with_overlap": 1292,
+    "errors": []
+  },
+  "actual_api_gate": {
+    "path": "results/3x3/paired_column_synchronization_convergence/AGENT2_FORMAL_ROUTE_AUDIT.json",
+    "sha256": "e927889227029f6e0c9b50730d4a5dae3bf576d7821c88b02868f52f335db63b"
+  },
+  "canonical_driver": {
+    "path": "code/3x3/paired_column_synchronization_convergence/check_lean.sh",
+    "sha256": "ea65deb13ef6b13d7a2318d64306f9f508c2f1182d0f331ea7a2cbbe9a98a9df",
+    "scope": "Exact full136 local-import ancestral closure in topological order, unique module basenames; sequential unchanged shared Lean helper, one compiler per invocation. NO driver/check execution from me."
+  },
+  "verification_interface": {
+    "path": "proofs/3x3/paired_column_synchronization_convergence/VERIFICATION.md",
+    "sha256": "2be1cf1fd071d9484a58a90fee18e6220788ea767e1deabf1570820ef8da9888",
+    "scope": "Accurate concrete/generic hypothesis split, original factors/margins, a<1 and moving-anchor gauge scope. Runtime closure explicitly separate; zero entries, arbitrary contrasts/unrestricted shapes not claimed."
+  },
+  "axiom_scope": "Source contains no sorry/admit/newaxiom/unsafe. Exactly36 new named print requests match manifest; inherited bodies pinned to already-reviewed source packages. Actual complete printed Std3 reports and BOTH independent EMPTY-cache build/object/log gates remain separately required.",
+  "mathematical_or_scope_gap_found": false,
+  "own_compiler_solver_CAS_project_import_API_probe_or_numerical_execution": false,
+  "frozen_source_or_README_edit": false,
+  "formal_promotion": "PENDING separate root/author complete cold receipts and runtime/object/source/axiom reconciliation; this is a full source gate only. New analytic reflected-row/weighted-target clients are not specialized formal tops here."
+}

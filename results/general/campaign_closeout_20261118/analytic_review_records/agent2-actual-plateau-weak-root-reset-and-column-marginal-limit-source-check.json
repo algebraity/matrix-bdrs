@@ -1,0 +1,78 @@
+{
+  "recorded_utc": "2026-11-17T23:37:43.948441+00:00",
+  "author": "Agent2 /root/agent2_analysis; Root explicitly requested ONE complete actual-domain plateau guard and normalized whole-reset/column-marginal limit after431/328. No other source ownership duplicated.",
+  "status": "COMPLETE_PRIVATE_BEFORE_USE_ACTUAL_HONEST_PLATEAU_POSITIVE_SEEDS_WEAK_ROOT_WHOLE_RESET_AND_COLUMN_MARGINAL_LIMIT_PENDING_THREE_FULL_PEER_GATES",
+  "source": {
+    "path": ".work/agent2-actual-plateau-weak-root-reset-and-column-marginal-limit.md",
+    "sha256": "5e4b1ed3bea4c1313a61dd5a6239550d5f9ed42dee1490cb03e0dd6fedbff8b2",
+    "lines": 356
+  },
+  "sections": 7,
+  "dependencies": [
+    {
+      "path": ".work/root-four-direction-balanced-label-lift-and-half-root-work.md",
+      "sha256": "febdb9c2d11e4b42a2355405bd49e5c61166feda2d5b7e6bb38bf82cf460cd59",
+      "lines": 431
+    },
+    {
+      "path": ".work/agent4-weak-contrast-binary-chord-convexity-and-literal-port-gain.md",
+      "sha256": "276eeb3f57c5f3c2130e7b37e5b500789045add4fa1bfada5e8b5ba9243543e9",
+      "lines": 328
+    },
+    {
+      "path": ".work/agent2-binary-chord-force-and-actual-momentum-calibration.md",
+      "sha256": "a458497b40fa12c459137f28d23dd00bfc25d850b2d4e16a052517347db67345",
+      "lines": 234
+    },
+    {
+      "path": ".work/agent4-four-row-aggregate-root-loss-and-failure-work-reduction.md",
+      "sha256": "24215108839b55874c1eca99910893a15f0f3a9e14df75be6abdb0b6675e34f2",
+      "lines": 383
+    },
+    {
+      "path": "proofs/2xn/global_arc_reflection/CHORD_ENERGY_GLOBAL_CONVERGENCE.md",
+      "sha256": "5b53d553d7bbe857000ea9549ea763da257b8036d7d6a3d7cdced8189f31d85e",
+      "lines": 411
+    },
+    {
+      "path": "proofs/general/explicit_local_basin/PROOF.md",
+      "sha256": "dee8594ee4df2459a1cc95c7119abe4cfdf437965f985c1f2d3cba0b26c3d3ce",
+      "lines": 235
+    },
+    {
+      "path": "proofs/general/local_convergence/PROOF.md",
+      "sha256": "41fc182def36d9bafeb5a5fdf7a595fda5644627290bc9c43f36b02f181bca99",
+      "lines": 238
+    }
+  ],
+  "manual_proof_checks": [
+    "Positive fixed K=(J+I)/20, original uniform4 targets, literal exact local positive inverse S and finite FOUR-step backwards prefix reproduce honest n4 plateau at true raw scales. No reseeding or first-output relabeling. Original seeds/localstate converge to ones asdelta0, hence actual history lies in the existing local basin.",
+    "Canonical start is explicit: original Korig=K diag(Q1), Qcan_k=Qk/Q1, Qcan1=ones, auxiliaryv_init=Q1/Q0>0. Positive fullrank/distinctdirections and balancedscaledmatrix K hold; fixed column conjugacy preserves all a,J,A,p,v, root H/Port/reset and original localconvergence. No canonical M0=balancedreference K is claimed.",
+    "Exact first variations of a4,Y,a5,p5 and original Hadamard Uforce manually expanded: p5-c=(6delta/625)H1, cutforce at coherentNEXT=-6delta/3125. All Taylor errors on one fixed small compact delta neighborhood. No finite coefficient evaluated by a mathematical program.",
+    "At true plateau z3=z4 and y3=y4, every current-model OLD output equalscurrent, so SAME actual and unforced nextinput coincide. Literal Port and its328 COLUMN Bregman are EXACTzero at honestn4 for EVERYepsilon.",
+    "Actual Rplus has ErRplus1 and weightedcutmean m=EcB. Exact frozenfuture COLUMN marginal c(1-4eps^2mB)/(1-4eps^2m^2) tendsc, while actualp5 fixed!=c. BothKL limits strictlypositive, explicit delta^2 coefficient72/390625 follows entropyTaylor with normH1=1.",
+    "Normalized current-relative rootposterior logistic formula defines smootheven G_eps=B+t/4+O(eps^2). Local positive-support projection IFT atoriginalstar has nonzero derivative and commonbranch; balanced tstar=-4m+O(eps^2). Only scalar VALUE along shrinking physicalrootinterval is used, no unrestricted C2model assertion.",
+    "Integrating the SAME234 matched COLUMN force from its OWN moving minimum gives V_current=eps^2 W_l(a)+O(eps^4), W positiveiffcutmean m!=0. Exact normalized328 derivative gives W>=2cminm^2 and local W=2m^2+O(norm(a-1)m^2). CoherentNEXT l1 coefficient72/9765625 manually follows.",
+    "Frozenfuture targetforce from Theta_bar=.5+eps(B-m)/(1-4eps^2Bm) is O(eps^3); uniform positiveordinary derivative puts it O(eps^3) from same-modelbalancedratio, hence V_unforced=O(eps^6). Every physical weakroot columnkinetic is O(eps^4), both models/true lags.",
+    "Literal wholeReset=eps^2W_l(a5)+O(eps^4), with positive l1 limit after fixing small originaldelta thenlettingeps0. PortBregman remainszero, so it ALONE cannotpayreset. No exclusionofsamecanonicalDP, softposteriorKL, actualsignedfiniteblock cancellation or globalweaklift is inferred; originalhistory converges and no BDRSfailureclaimed."
+  ],
+  "mathematical_native_execution": false,
+  "metadata_hash_JSON_only": true,
+  "README_edited": false,
+  "universal_at_most_four_row_direction_convergence": "OPEN",
+  "canonical_revision": {
+    "path": ".work/agent2-actual-plateau-weak-root-reset-and-column-marginal-limit-canonical-revision.json",
+    "sha256": "f2807d5b2fe61a3dec0209297e6d9d35e8d544a73e261f8c7f390d45032aee57",
+    "lines": 23
+  },
+  "initial_source": {
+    "path": ".work/agent2-actual-plateau-weak-root-reset-and-column-marginal-limit-initial-334-1cb2fedb.md",
+    "sha256": "1cb2fedb20d40beb3fc1393d20f094de8215b3e30ab1c87cff81372381cb3187",
+    "lines": 334
+  },
+  "initial_author": {
+    "path": ".work/agent2-actual-plateau-weak-root-reset-and-column-marginal-limit-initial-author-b14bd52f.json",
+    "sha256": "b14bd52f8dd36c1e5b815347584956f07079724cc6512ae17336f9a6f99ef396",
+    "lines": 62
+  }
+}

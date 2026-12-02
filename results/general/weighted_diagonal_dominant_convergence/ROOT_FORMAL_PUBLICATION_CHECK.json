@@ -1,0 +1,185 @@
+{
+  "recorded_utc": "2026-11-17T09:49:53.502317+00:00",
+  "status": "PASS_NEW_FORMAL_AND_ANALYTIC_PUBLICATIONS_ALL_FROZEN_PINS_LINKS_AND_README",
+  "manifest_checks": [
+    {
+      "manifest": "results/general/weighted_diagonal_dominant_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "b1c251027c1e561726ef6180e0852e785e7c42f99f31a9d76761cdef050e2f17",
+      "pins": 41
+    },
+    {
+      "manifest": "results/general/weighted_diagonal_dominant_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "dd6d79e2c6749087712d78b966f1c29be1139d35f170468e6d19d1cc19d4a429",
+      "pins": 13
+    },
+    {
+      "manifest": "results/general/diagonal_dominant_symmetric_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "f519435d9461edba05dfbb2807f0336c3213fdd29a37244a2496db63a5c41380",
+      "pins": 16
+    },
+    {
+      "manifest": "results/general/weighted_diagonal_complement_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "cf04bf266ec79a059b13064c3c30c6a8ac91da1747557483ebab31c214997151",
+      "pins": 14
+    },
+    {
+      "manifest": "results/general/heterogeneous_delayed_storage_increase/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "203ca5bb008ff31596d492de673650db4edfe466751548cc1b4ae07d86a3d1b9",
+      "pins": 19
+    }
+  ],
+  "standalone_public_prerequisites": 3,
+  "validated_links": 35,
+  "links": [
+    {
+      "document": "results/general/weighted_diagonal_dominant_convergence/FORMAL_REPORT.md",
+      "target": "LEAN_SOURCE_MANIFEST.json"
+    },
+    {
+      "document": "results/general/weighted_diagonal_dominant_convergence/FORMAL_REPORT.md",
+      "target": "REPORT.md"
+    },
+    {
+      "document": "results/general/weighted_diagonal_dominant_convergence/FORMAL_REPORT.md",
+      "target": "LEAN_AUDIT.md"
+    },
+    {
+      "document": "results/general/weighted_diagonal_dominant_convergence/FORMAL_REPORT.md",
+      "target": "AGENT3_LEAN_REBUILD.json"
+    },
+    {
+      "document": "results/general/weighted_diagonal_dominant_convergence/FORMAL_REPORT.md",
+      "target": "ROOT_LEAN_REBUILD.json"
+    },
+    {
+      "document": "results/general/weighted_diagonal_dominant_convergence/FORMAL_REPORT.md",
+      "target": "AGENT3_FINAL_GATES.json"
+    },
+    {
+      "document": "results/general/weighted_diagonal_dominant_convergence/FORMAL_REPORT.md",
+      "target": "../../../proofs/general/weighted_diagonal_dominant_convergence/VERIFICATION.md"
+    },
+    {
+      "document": "results/general/weighted_diagonal_dominant_convergence/LEAN_AUDIT.md",
+      "target": "AGENT3_FINAL_GATES.json"
+    },
+    {
+      "document": "results/general/weighted_diagonal_dominant_convergence/LEAN_AUDIT.md",
+      "target": "LEAN_SOURCE_MANIFEST.json"
+    },
+    {
+      "document": "results/general/weighted_diagonal_dominant_convergence/LEAN_AUDIT.md",
+      "target": "ROOT_LEAN_SOURCE_AUDIT.json"
+    },
+    {
+      "document": "results/general/weighted_diagonal_dominant_convergence/LEAN_AUDIT.md",
+      "target": "AGENT2_LEAN_SOURCE_AUDIT.json"
+    },
+    {
+      "document": "results/general/weighted_diagonal_dominant_convergence/LEAN_AUDIT.md",
+      "target": "AGENT3_LEAN_SOURCE_AUDIT.json"
+    },
+    {
+      "document": "results/general/weighted_diagonal_dominant_convergence/LEAN_AUDIT.md",
+      "target": "AGENT4_LEAN_AUDIT.json"
+    },
+    {
+      "document": "results/general/weighted_diagonal_dominant_convergence/LEAN_AUDIT.md",
+      "target": "AGENT3_LEAN_REBUILD.json"
+    },
+    {
+      "document": "results/general/weighted_diagonal_dominant_convergence/LEAN_AUDIT.md",
+      "target": "ROOT_LEAN_REBUILD.json"
+    },
+    {
+      "document": "results/general/weighted_diagonal_dominant_convergence/LEAN_AUDIT.md",
+      "target": "AGENT3_BOTH_BUILD_RECONCILIATION.json"
+    },
+    {
+      "document": "results/general/weighted_diagonal_dominant_convergence/LEAN_AUDIT.md",
+      "target": "../../../proofs/general/weighted_diagonal_dominant_convergence/VERIFICATION.md"
+    },
+    {
+      "document": "proofs/general/weighted_diagonal_dominant_convergence/VERIFICATION.md",
+      "target": "../../../results/general/weighted_diagonal_dominant_convergence/LEAN_SOURCE_MANIFEST.json"
+    },
+    {
+      "document": "proofs/general/weighted_diagonal_dominant_convergence/VERIFICATION.md",
+      "target": "../../../lean/general/weighted_diagonal_dominant_convergence/WeightedConvergence.lean"
+    },
+    {
+      "document": "proofs/general/weighted_diagonal_dominant_convergence/VERIFICATION.md",
+      "target": "../../../lean/general/weighted_diagonal_dominant_convergence/WeightedAllPairs.lean"
+    },
+    {
+      "document": "proofs/general/weighted_diagonal_dominant_convergence/VERIFICATION.md",
+      "target": "../../../lean/general/weighted_diagonal_dominant_convergence/WeightedOriginal.lean"
+    },
+    {
+      "document": "proofs/general/weighted_diagonal_dominant_convergence/VERIFICATION.md",
+      "target": "../../../results/general/weighted_diagonal_dominant_convergence/AGENT3_FINAL_GATES.json"
+    },
+    {
+      "document": "proofs/general/weighted_diagonal_dominant_convergence/VERIFICATION.md",
+      "target": "../../../results/general/weighted_diagonal_dominant_convergence/FORMAL_REPORT.md"
+    },
+    {
+      "document": "results/general/diagonal_dominant_symmetric_convergence/FORMAL_REPORT.md",
+      "target": "REPORT.md"
+    },
+    {
+      "document": "results/general/diagonal_dominant_symmetric_convergence/FORMAL_REPORT.md",
+      "target": "../../../lean/general/weighted_diagonal_dominant_convergence/WeightedSymmetricClients.lean"
+    },
+    {
+      "document": "results/general/diagonal_dominant_symmetric_convergence/FORMAL_REPORT.md",
+      "target": "../weighted_diagonal_dominant_convergence/LEAN_SOURCE_MANIFEST.json"
+    },
+    {
+      "document": "results/general/diagonal_dominant_symmetric_convergence/FORMAL_REPORT.md",
+      "target": "../weighted_diagonal_dominant_convergence/FORMAL_REPORT.md"
+    },
+    {
+      "document": "results/general/diagonal_dominant_symmetric_convergence/FORMAL_REPORT.md",
+      "target": "../weighted_diagonal_dominant_convergence/AGENT3_FINAL_GATES.json"
+    },
+    {
+      "document": "results/general/diagonal_dominant_symmetric_convergence/FORMAL_REPORT.md",
+      "target": "../../../proofs/general/weighted_diagonal_dominant_convergence/VERIFICATION.md"
+    },
+    {
+      "document": "results/general/weighted_diagonal_complement_convergence/REPORT.md",
+      "target": "../../../proofs/general/weighted_diagonal_complement_convergence/PROOF.md"
+    },
+    {
+      "document": "proofs/general/weighted_diagonal_complement_convergence/PROOF.md",
+      "target": "../../3x3/symmetric_complement_convergence/PROOF.md"
+    },
+    {
+      "document": "proofs/general/heterogeneous_delayed_storage_increase/PUBLIC_PREREQUISITES.md",
+      "target": "RETENTION_TRACE_REDUCTION.md"
+    },
+    {
+      "document": "proofs/general/heterogeneous_delayed_storage_increase/PUBLIC_PREREQUISITES.md",
+      "target": "PROOF.md"
+    },
+    {
+      "document": "proofs/general/heterogeneous_delayed_storage_increase/PUBLIC_PREREQUISITES.md",
+      "target": "PRODUCED_PRIOR_DOMAIN.md"
+    },
+    {
+      "document": "proofs/general/heterogeneous_delayed_storage_increase/PUBLIC_PREREQUISITES.md",
+      "target": "INDEPENDENT_PRIOR_RELAXATION_OBSTRUCTION.md"
+    }
+  ],
+  "current_navigation_updated": [
+    "PROBLEM.md",
+    "results/general/research_status/REPORT.md"
+  ],
+  "new_formal": "weighted positive diagonal and uniform all-dimensional shared closureb1c25102",
+  "new_analytic": "weighted complementary all-dimensionaldb3106d2/cf04bf26",
+  "new_energy_guard": "actual heterogeneous pointwise obstructione5621eb2/203ca5bb",
+  "unrestricted_positive_three_columns": "OPEN",
+  "README_held": true,
+  "root_live_handles": []
+}

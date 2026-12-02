@@ -1,0 +1,20 @@
+{
+  "title": "A mirror inertial forward-reflected-backward splitting: Global convergence and linesearch extension beyond convexity and Lipschitz smoothness",
+  "authors": [
+    "Ziyuan Wang",
+    "Andreas Themelis",
+    "Hongjia Ou",
+    "Xianfu Wang"
+  ],
+  "identifier": "arXiv:2212.01504v1",
+  "primary_urls": [
+    "https://arxiv.org/abs/2212.01504",
+    "https://arxiv.org/html/2212.01504v1"
+  ],
+  "read_scope": "Abstract, Algorithm 1, assumptions, Theorem 3.6, Remarks 3.7/3.8, Corollaries 3.9-3.11 and the stated dependence of Theorem 4.1; not a full-paper proof verification.",
+  "license": "arXiv perpetual non-exclusive license displayed; no independent repository-redistribution permission identified; no paper copy stored.",
+  "adoption": "No theorem adopted; no Lean or actual-recurrence premise discharge.",
+  "recorded_utc": "2026-11-17T14:54:47.966606+00:00",
+  "reviewer": "Agent4",
+  "execution": "Read-only primary web inspection; no mathematical program, solver or compiler."
+}

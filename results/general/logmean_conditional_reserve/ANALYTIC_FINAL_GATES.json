@@ -1,0 +1,29 @@
+{
+  "recorded_utc": "2026-11-17T05:48:12.958670+00:00",
+  "status": "CLOSED_COMPLETE_ANALYTIC_THREE_INDEPENDENT_FULL_MATHEMATICAL_REVIEWS",
+  "proof": "proofs/general/logmean_conditional_reserve/PROOF.md",
+  "proof_sha256": "0ec19bb94b887a6b3ebacbf04ab3efb2a91570c3394928fcbf8e64486d714c5a",
+  "proof_lines": 200,
+  "source_manifest_sha256": "07321483e6fe88f4331ce533f9a490911bc6135b9cb9764a1b62ebc7055f1dd7",
+  "audits": {
+    "AGENT2_ANALYTIC_AUDIT.json": {
+      "sha256": "97feee980e53699008203de612c328710bd714499929c51329ea0c27d39eba76",
+      "status": "PASS_FULL_ANALYTIC_SOURCE_REVIEW",
+      "original_receipt": "results/general/two_reversible_row_metrics/AGENT2_LOGMEAN_CONDITIONAL_RESERVE_AUDIT.json"
+    },
+    "AGENT3_ANALYTIC_AUDIT.json": {
+      "sha256": "1f5c02ad0ab74551b0a6c9490a9a0ef717b04946aeaf9d8aa0fcd9e39416c791",
+      "status": "PASS_FULL_FOUR_SECTION_MATHEMATICAL_SEMANTIC_REVIEW",
+      "original_receipt": "results/general/two_reversible_row_metrics/AGENT3_LOGMEAN_CONDITIONAL_RESERVE_AUDIT.json"
+    },
+    "AGENT4_ANALYTIC_AUDIT.json": {
+      "sha256": "1f334553cd6fa1494e9c40a276080017c07f2cdcbd56327103f89635d6230d3b",
+      "status": "PASS_FULL_FOUR_SECTION_MATHEMATICAL_AND_SEMANTIC_REVIEW",
+      "original_receipt": ".work/agent4-logmean-conditional-reserve-audit.json"
+    }
+  },
+  "specialized_Lean_verification": "PENDING_NOT_CLAIMED",
+  "finite_parameter_evaluation_or_experiment": false,
+  "unrestricted_convergence_claimed": false,
+  "README_changed": false
+}

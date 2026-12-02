@@ -1,0 +1,32 @@
+{
+  "recorded_utc": "2026-11-17T13:47:28.839753+00:00",
+  "status": "FROZEN_ANALYTIC_ALL_SIX_FULL_PEER_GATES_CLOSED",
+  "scope": "Two concrete ALL-start positive three-column convergence clients with explicit SAME-original positive factors/BOTH prescribed margins; no rank/PSD/dynamical-entry/work assumption. Reflected finite rows and unequal matching-target paired retentions; unrestricted small-shape goal remains OPEN. Specialized client Lean PENDING.",
+  "proof_bodies": 2,
+  "proof_lines": 457,
+  "independent_full_math_gates": 6,
+  "files": {
+    "proofs/general/three_column_sector_clients_convergence/PROOF.md": "fae1f3dbe9e831c61dcaaf4456cb508d9a67a066f4f3305727ae2054a9b32b46",
+    "proofs/general/three_column_sector_clients_convergence/WEIGHTED_PAIRED_RETENTIONS.md": "e03dde2aa0a00ce9a1f0a0ae9c58c1055aee1a012ad82ffa37a8046e11666083",
+    "results/general/three_column_sector_clients_convergence/REPORT.md": "4c10c4e57208471bb2f7663fbaa31594e9be75c781bcc6d5a69041bc9940bb26",
+    "results/general/three_column_sector_clients_convergence/VERIFICATION.md": "675c537715ff382ff39d0c0fc3cae2ed9abd3c991ec462535f70239d784673e7",
+    "results/general/three_column_sector_clients_convergence/AGENT3_REFLECTED_ROWS_AUDIT.json": "53b81b239b121381a2a35db5ab6bdd89c8f2062de4a1afa51601ccda59d47070",
+    "results/general/three_column_sector_clients_convergence/AGENT3_WEIGHTED_RETENTIONS_AUDIT.json": "f34dd7d9862a2ce0450fc95dac4d966e119b8069f93b8d78c93ae94a7645e917",
+    "results/general/three_column_sector_clients_convergence/AGENT4_REFLECTED_ROWS_AUDIT.json": "c566ce2191f75067d1975f6bb51b175a2730310423798e794d4ac246aa62a85f",
+    "results/general/three_column_sector_clients_convergence/AGENT4_WEIGHTED_RETENTIONS_AUDIT.json": "ca172bace0552d6216595db0aaa5073c59d1ef8f6ee3d44e49cf80cf8e24e679",
+    "results/general/three_column_sector_clients_convergence/ROOT_REFLECTED_ROWS_AUDIT.json": "ed7784efed274b47e6214bcef1db886888d5e947a2aba4b0b52d4545c0ead653",
+    "results/general/three_column_sector_clients_convergence/ROOT_WEIGHTED_RETENTIONS_AUDIT.json": "35160b5e8ca2563c6bccd9e509d1fce92a4308e2459fe31660fc1b89f701a32e",
+    "results/general/three_column_sector_clients_convergence/PUBLIC_SOURCE_EQUIVALENCE.json": "1d2090c46d2ec4fbec0e10155805975e62db86c2bd854aeaeb52c0020ab02bd5",
+    "results/general/three_column_sector_clients_convergence/ANALYTIC_FINAL_GATES.json": "e5f2efc1cba969aad0a8e03ed3497322fb8e35a267b360ef5efaf34e042accc6",
+    "results/general/three_column_sector_clients_convergence/AUTHOR_SOURCE_CHECK.json": "a85a5de9410b82538b7411f387716ff4882ccbe4d13281fd04d4d63d7e27ed35",
+    "proofs/3x3/paired_column_synchronization_convergence/SECTOR_CRITERION.md": "acc8ddfe02148b8a5c31219adb51ca31008f9e9a6fecd1ef4740552d8a5f4631",
+    "proofs/general/rank_two_neighborhood_convergence/PROOF.md": "c851c8119524d4dd66123787112d303a3eccd65d92eb7cec3e772feba9972f30",
+    "lean/3x3/symmetric_complement_convergence/ComplementPairStorage.lean": "01ea13bbe75daae73cd60558e4eeaf142ccf134ed8275a619bb6dc65e311393b",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "results/3x3/paired_column_synchronization_convergence/ANALYTIC_SOURCE_MANIFEST.json": "a04c239736f3f3c93c0c781be68f09611d56abf4c0cd2605b6914549149f5792"
+  },
+  "no_execution_for_result": true,
+  "README_unchanged": true
+}

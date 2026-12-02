@@ -1,0 +1,136 @@
+{
+  "recorded_utc": "2026-11-17T10:45:03.463741+00:00",
+  "status": "PASS_SEPARATE_FORMAL_DOCS_LOCAL_LINKS_AND_FROZEN_SOURCE_PUBLICATION_CHECK",
+  "docs": {
+    "results/general/weighted_diagonal_complement_convergence/FORMAL_REPORT.md": "a3a006684262a4f583c8e11195df304974b87db36608d1f49d2dd7e9f9caaefb",
+    "results/general/weighted_diagonal_complement_convergence/LEAN_AUDIT.md": "17bf7d0705b4a5442093f5c9dfc76f83a1f1c4bcf2cbf32cb21aae397029dd24",
+    "proofs/general/weighted_diagonal_complement_convergence/VERIFICATION.md": "da93b39c12b267509c2da8790f855e9ef436dffea10be5549d041834d0acf63a"
+  },
+  "links": [
+    {
+      "from": "results/general/weighted_diagonal_complement_convergence/FORMAL_REPORT.md",
+      "target": "LEAN_SOURCE_MANIFEST.json",
+      "exists": true
+    },
+    {
+      "from": "results/general/weighted_diagonal_complement_convergence/FORMAL_REPORT.md",
+      "target": "REPORT.md",
+      "exists": true
+    },
+    {
+      "from": "results/general/weighted_diagonal_complement_convergence/FORMAL_REPORT.md",
+      "target": "LEAN_AUDIT.md",
+      "exists": true
+    },
+    {
+      "from": "results/general/weighted_diagonal_complement_convergence/FORMAL_REPORT.md",
+      "target": "AGENT3_LEAN_REBUILD.json",
+      "exists": true
+    },
+    {
+      "from": "results/general/weighted_diagonal_complement_convergence/FORMAL_REPORT.md",
+      "target": "ROOT_LEAN_REBUILD.json",
+      "exists": true
+    },
+    {
+      "from": "results/general/weighted_diagonal_complement_convergence/FORMAL_REPORT.md",
+      "target": "AGENT3_FINAL_GATES.json",
+      "exists": true
+    },
+    {
+      "from": "results/general/weighted_diagonal_complement_convergence/FORMAL_REPORT.md",
+      "target": "AGENT3_BOTH_BUILD_RECONCILIATION.json",
+      "exists": true
+    },
+    {
+      "from": "results/general/weighted_diagonal_complement_convergence/FORMAL_REPORT.md",
+      "target": "../../../proofs/general/weighted_diagonal_complement_convergence/VERIFICATION.md",
+      "exists": true
+    },
+    {
+      "from": "results/general/weighted_diagonal_complement_convergence/LEAN_AUDIT.md",
+      "target": "AGENT3_FINAL_GATES.json",
+      "exists": true
+    },
+    {
+      "from": "results/general/weighted_diagonal_complement_convergence/LEAN_AUDIT.md",
+      "target": "AGENT3_BOTH_BUILD_RECONCILIATION.json",
+      "exists": true
+    },
+    {
+      "from": "results/general/weighted_diagonal_complement_convergence/LEAN_AUDIT.md",
+      "target": "LEAN_SOURCE_MANIFEST.json",
+      "exists": true
+    },
+    {
+      "from": "results/general/weighted_diagonal_complement_convergence/LEAN_AUDIT.md",
+      "target": "ROOT_LEAN_SOURCE_AUDIT.json",
+      "exists": true
+    },
+    {
+      "from": "results/general/weighted_diagonal_complement_convergence/LEAN_AUDIT.md",
+      "target": "AGENT2_LEAN_SOURCE_AUDIT.json",
+      "exists": true
+    },
+    {
+      "from": "results/general/weighted_diagonal_complement_convergence/LEAN_AUDIT.md",
+      "target": "AGENT3_LEAN_SOURCE_AUDIT.json",
+      "exists": true
+    },
+    {
+      "from": "results/general/weighted_diagonal_complement_convergence/LEAN_AUDIT.md",
+      "target": "AGENT4_LEAN_AUDIT.json",
+      "exists": true
+    },
+    {
+      "from": "results/general/weighted_diagonal_complement_convergence/LEAN_AUDIT.md",
+      "target": "ROOT_COMPONENT_FINAL_GATES.json",
+      "exists": true
+    },
+    {
+      "from": "results/general/weighted_diagonal_complement_convergence/LEAN_AUDIT.md",
+      "target": "AGENT3_LEAN_REBUILD.json",
+      "exists": true
+    },
+    {
+      "from": "results/general/weighted_diagonal_complement_convergence/LEAN_AUDIT.md",
+      "target": "ROOT_LEAN_REBUILD.json",
+      "exists": true
+    },
+    {
+      "from": "proofs/general/weighted_diagonal_complement_convergence/VERIFICATION.md",
+      "target": "../../../results/general/weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "exists": true
+    },
+    {
+      "from": "proofs/general/weighted_diagonal_complement_convergence/VERIFICATION.md",
+      "target": "../../../code/general/weighted_diagonal_complement_convergence/check_lean.sh",
+      "exists": true
+    },
+    {
+      "from": "proofs/general/weighted_diagonal_complement_convergence/VERIFICATION.md",
+      "target": "FORMAL_ROUTE.md",
+      "exists": true
+    },
+    {
+      "from": "proofs/general/weighted_diagonal_complement_convergence/VERIFICATION.md",
+      "target": "../../../results/general/weighted_diagonal_complement_convergence/AGENT3_FINAL_GATES.json",
+      "exists": true
+    },
+    {
+      "from": "proofs/general/weighted_diagonal_complement_convergence/VERIFICATION.md",
+      "target": "../../../results/general/weighted_diagonal_complement_convergence/FORMAL_REPORT.md",
+      "exists": true
+    },
+    {
+      "from": "proofs/general/weighted_diagonal_complement_convergence/VERIFICATION.md",
+      "target": "../../../results/general/weighted_diagonal_complement_convergence/REPORT.md",
+      "exists": true
+    }
+  ],
+  "local_links_checked": 24,
+  "all166_frozen_files_held": true,
+  "all1064_prior_entries_held_by_final_reconciliation": true,
+  "old_negative14_and_positive41_held": true,
+  "README_held": true
+}

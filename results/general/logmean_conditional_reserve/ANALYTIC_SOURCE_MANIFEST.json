@@ -1,0 +1,13 @@
+{
+  "recorded_utc": "2026-11-17T05:48:12.958670+00:00",
+  "status": "FROZEN_ANALYTIC_PROOF_AND_THREE_FULL_INDEPENDENT_MATH_GATES",
+  "source_original": ".work/root-logmean-conditional-reserve.md",
+  "proof_original_mtime_utc": "2026-11-17T05:36:22.706800+00:00",
+  "files": {
+    "proofs/general/logmean_conditional_reserve/PROOF.md": "0ec19bb94b887a6b3ebacbf04ab3efb2a91570c3394928fcbf8e64486d714c5a",
+    "results/general/logmean_conditional_reserve/AGENT2_ANALYTIC_AUDIT.json": "97feee980e53699008203de612c328710bd714499929c51329ea0c27d39eba76",
+    "results/general/logmean_conditional_reserve/AGENT3_ANALYTIC_AUDIT.json": "1f5c02ad0ab74551b0a6c9490a9a0ef717b04946aeaf9d8aa0fcd9e39416c791",
+    "results/general/logmean_conditional_reserve/AGENT4_ANALYTIC_AUDIT.json": "1f334553cd6fa1494e9c40a276080017c07f2cdcbd56327103f89635d6230d3b"
+  },
+  "no_specialized_implementation_execution_or_Lean_claim": true
+}

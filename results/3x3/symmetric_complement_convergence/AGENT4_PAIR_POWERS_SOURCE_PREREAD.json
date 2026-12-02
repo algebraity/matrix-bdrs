@@ -1,0 +1,19 @@
+{
+  "recorded_utc": "2026-11-17T06:32:29+00:00",
+  "reviewer": "agent4_literature",
+  "status": "PASS_FULL_235_LINE_MATHEMATICAL_SEMANTIC_AND_SOURCE_API_PREREAD",
+  "source": "lean/3x3/symmetric_complement_convergence/ComplementPairPowers.lean",
+  "sha256": "be8d3e323864d093bd227428c00c052013791a5656c87ad81d1e9791ed071613",
+  "unchanged_import": {
+    "lean/general/rank_two_neighborhood_convergence/ModalEnergy.lean": "452b21ca9d5ef8b2c95b401398643e8fd9d45ab136b3e3d1773b1f35980075d6"
+  },
+  "checks": [
+    "All tube constants, actual pair operation and real function iterates match the fully gated afd0 route. Linearity, base-index shift, unrestricted gain decomposition and rank-one zero-gain representation are derived algebraically.",
+    "The actual ModalEnergy identity derives the ALL-power quadratic formula and lower bound. The normalized-power denominator identity and positivity guards give each term bound without a spectral or sampled-power premise.",
+    "BddAbove is proved for the entire nonempty real term range using the nonnegative quadratic square-root bound. No new norm structure or Euclidean/product-norm identification is assumed.",
+    "The zero-gain bound checks n=0,1,2 exactly and proves the complete n>=3 tail from the decreasing tubeRatio power and one exact rational base comparison.",
+    "The sharp 11/5 initial-square bound checks all three exceptional powers and the full modal tail, retaining B>=0, absolute-value signs and all positive denominators. The final squared comparison uses the correct positive multiplication cancellation API."
+  ],
+  "scope": "Generic finite real pair-power foundation only. No actual gain synchronization, physical original convergence, final whole-source freeze or cold-build result is inferred from this preread.",
+  "no_compiler_solver_control_or_numerical_execution_by_reviewer": true
+}

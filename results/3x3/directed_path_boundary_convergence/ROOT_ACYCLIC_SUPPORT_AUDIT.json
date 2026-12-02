@@ -1,0 +1,29 @@
+{
+  "recorded_utc": "2026-11-17T07:23:40.656564+00:00",
+  "reviewer": "root",
+  "status": "PASS_FULL_CORRECTED_FIVE_SECTION_219_LINE_MATHEMATICAL_AND_SAME_ORIGINAL_GATE",
+  "source": "proofs/3x3/directed_path_boundary_convergence/ACYCLIC_SUPPORT_EXTENSION.md",
+  "sha256": "d9601901ba4b59718431159346e268d97e91d59bcaaa37aa30cb59ace6a6e664",
+  "lines_fully_read": 219,
+  "sections_fully_read": 5,
+  "checks": [
+    "Literal shortcut Kd output/column sums and produced variables checked. Correct 2v+dq<1 gives z2<2C/(1-dq), with BOTH current wall domains derived at q<=1/16,dq<=1/2; the path-only z2<2C estimate is not reused.",
+    "For d>0, exact increasing outer r has increment u*h+d*q*k. No r>k would bound both outer velocities positively and force q->0, contradicting its positive monotonicity. d=0 uses the complete path theorem. Thus actual current q and bare b decay exponentially after finite crossing.",
+    "Same actual alpha*beta<b and shortcut gamma<=d*b imply eta=sqrtb+d*b removes the shortcut and permits at most ONE adjacent active wall. Omitted row/column mass, nonfast floors, reference output/KL comparison and guarded same-past work retain the correct coefficients.",
+    "Exact next-edge memory remains alpha/nu1 and beta/nu2+qplus with qplus<=bareb. Every next support switch is charged and the CURRENT-fast reserve is paid. Summable eta/b error closes the actual entropy sum without an infinite-time positive limit exchange.",
+    "Vanishing actual column KL forces all three nonnegative off-diagonal posterior weights to zero and SAME Kd matrix output to I; C/3 and all positive original auxiliaries follow by literal finite-prefix original reconstruction.",
+    "Every acyclic3-node support is topologically upper triangular. All diagonal normalization and fixed positive gauges are explicit BEFORE unit-edge guards: wall E_l=1,E_h=1/a; fork E=(1,1/a,1/b); star E=(b,c,1). Direct E^-1 H E checks give unit edges, Qprime=E^-1Q and Qprime_h/Qprime_l=H_lh Qh/Ql. Whole actual response/pair/output conjugacy transfers arbitrary original starts and I limit. No unweighted raw-ratio bound remains.",
+    "Scope is structural-zero/nonnegative positive-diagonal matrices, uniform BOTH margins, every positive start, matrix limit(C/3)I. No cyclic/positive-epsilon convergence, finite positive factors or uniform crossing/radius is inferred."
+  ],
+  "dependency_path_proof_sha256": "2ece2c629b90e9dad391c1f45dd1fee3b641911a2a27cd048793887380b830c4",
+  "specialized_Lean_status": "PENDING_NOT_CLAIMED",
+  "no_numerical_solver_interval_or_compiler_execution_for_this_mathematical_gate": true,
+  "review_method": "Complete initial five-section mathematical review, exact byte equality of Sections1--4, complete corrected Section5/gauge binding re-read. All previous core proofs retained at unchanged bytes.",
+  "superseded_gate": {
+    "old_source_sha256": "4177699627f74f7007a24e69b990ce3825f971a1d72ff7c269beca1218b59343",
+    "old_audit_preserved": ".work/root-acyclic-4177-initial-pass-audit.json",
+    "old_source_preserved": ".work/agent2-acyclic-support-extension-initial-41776996.md",
+    "reason": "A3 identified missing explicit residual unit-edge gauges before applying wall/fork/star ratio guards. Root initially interpreted normalized coordinates without requiring their binding explicitly. Initial PASS was superseded before final correction/publication; no code/run used it."
+  },
+  "correction_complete": true
+}

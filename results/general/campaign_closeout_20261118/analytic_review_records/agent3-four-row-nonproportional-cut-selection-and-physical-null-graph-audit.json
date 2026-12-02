@@ -1,0 +1,46 @@
+{
+  "recorded_utc": "2026-11-18T00:12:33Z",
+  "reviewer": "Agent3 /root/agent3_verification",
+  "status": "PASS_FULL_INDEPENDENT_MATHEMATICAL_ACTUAL_HISTORY_DOMAIN_AND_SCOPE_REVIEW",
+  "source": {
+    "path": ".work/root-four-row-nonproportional-cut-selection-and-physical-null-graph.md",
+    "sha256": "93429092cf5c47653624949ee63f804581ba0e799f2722794fec3c69d208c6a5",
+    "lines": 283,
+    "sections": 6,
+    "entire_body_read": true
+  },
+  "author": {
+    "path": ".work/root-four-row-nonproportional-cut-selection-and-physical-null-graph-source-check.json",
+    "sha256": "d0483816ff30c04f6d6cc5869ca92f64248b13b58517c0ea05842b236037ac9d",
+    "entire_record_read": true
+  },
+  "all_six_dependencies_exact_hash_and_lines_authenticated": true,
+  "independent_checks": [
+    "The complete six-section body was read. The exact 431 gauged clone lift preserves the original kernel history, targets, auxiliary, initialization, full matrices and information. Deleting a comparison cut deletes no original state or row.",
+    "For arbitrary positive a, proportionality means A^T b is constant k strictly between its two label values. K^T[a*(b-k)] then vanishes with full support and the exact two-plus/two-minus cut pattern. Rank four excludes it; at rank three the one-dimensional nullspace permits at most its unique unordered Hadamard sign cut. The stronger arbitrary-a argument does not use the produced equality A p=r off the produced domain.",
+    "All retained models are nonproportional on every positive factor, including auxiliary compact boxes. Positive continuous oscillation has a uniform lower bound there. The logit derivative bounds independently give 4*epsilon*osc M <= d <= 64*epsilon*osc M/15 for epsilon<=1/8. No proportional model or epsilon-zero extension of Pi is assumed.",
+    "The genuine produced equation v^T(r/a)=0, including astar, gives the exact omitted-coordinate graph y_m=log P-log N with two positive exponentials in each group. Implicit derivatives have denominator M and row l1 norm max(|p0-p1|,|n2-n3|)/M<1. Positive compactness of the explicit graph on a projected rectangle gives one strict kappa<1; graph interpolation is not claimed produced.",
+    "The actual NEW increment and the current position relative to astar obey the strict omitted-axis graph bound. Thus a nonzero dominant axis is always retained, with ties allowed among retained axes; no iterate or target is projected onto the auxiliary graph.",
+    "For u=v/a, u^T A=0, u^T r=0 and u^T f=0 use the true null equation and current produced row. The old harmonic defect zeta=r/R-r E_r(1/R) is also annihilated by u only after using BOTH actual current and old produced constraints. The exact u^T H_missing=one-half sum |u| is positive. Kept force zeros and kept true OLD harmonic-moment zeros therefore recover the omitted components and yield full f=0 and common R.",
+    "The true OLD root factors alpha/B use the fixed original cut target weights. B_plus-B_minus=4*epsilon*E_r(b/R) and the root force epsilon H^T f have the correct original r factors. Both COLUMN H and Pi+Jhalf vanish exactly at their own balanced current root and equal old/current ratios; retained nonproportionality justifies each converse.",
+    "Common selected storage or strict H-loss zero implies the ORIGINAL row pair is (0,0). This is not a false current bare-column fiber identity: balanced current/old row factors give balanced ordinary output directions, so the original forward/local capture criterion applies. The closed 246 compact-tail argument is retained as the convergence-entry prerequisite, rather than an unproved inverse at rank deficiency.",
+    "For each fixed epsilon, the selected positive model compact has contrast bounded away from zero, positive current/OLD input margins, and a positive-support scalar projection equation. Continuous bounded Pi and H therefore need no extension through proportional roots. Positive selected H-loss on any remaining nonconvergent tail uses this actual compact domain and the original local basin.",
+    "The shared-copy 311 representation of a genuine three-row rank-three model has a null vector with zeros, hence all three selected cuts remain nonproportional and its original initialization remains exact. Rank<=2 is expressly a separate already closed result.",
+    "No new unforced Efibre contraction from pending 309 is used. Its future Port/reset and units are explicitly separate from H, 328 COLUMN Bregman and the 387 epsilon-squared conditional price. There is no mean work sign, universal convergence or necessary-five theorem inferred."
+  ],
+  "scope": {
+    "original_four_row_rank_three_and_four": true,
+    "all_positive_original_targets_and_starts": true,
+    "proportional_original_rows_allowed": true,
+    "retained_comparison_models_nonproportional": true,
+    "no_proportional_Pi_extension": true,
+    "pending_309_not_adopted": true,
+    "signed_Port_reset_mean": "OPEN",
+    "universal_at_most_four_direction_convergence": "OPEN"
+  },
+  "source_and_dependencies_unchanged": true,
+  "no_mathematical_native_execution": true,
+  "metadata_hash_json_only": true,
+  "no_compiler_solver_numerical_or_foreign_process": true,
+  "README_sha256": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b"
+}

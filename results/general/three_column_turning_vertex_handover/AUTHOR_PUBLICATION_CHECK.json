@@ -1,0 +1,58 @@
+{
+  "recorded_utc": "2026-11-17T15:16:19.309959+00:00",
+  "author": "Agent3",
+  "status": "PASS_FINAL_POST_FREEZE_SOURCES_COPIED_GATES_SCOPE_AND_LOCAL_LINKS",
+  "manifest": {
+    "path": "results/general/three_column_turning_vertex_handover/ANALYTIC_SOURCE_MANIFEST.json",
+    "sha256": "f3199b68cb7e4581ac6783dca34cf856d44142f8fe805c5cc80ee35a0dfc053d",
+    "lines": 261
+  },
+  "frozen_files_authenticated": 14,
+  "public_private_source_and_four_receipts_byte_identical": true,
+  "all_prior_manifests_authenticated": 33,
+  "all_prior_reference_entries_with_overlap_checked": 1716,
+  "final_local_links_checked": 9,
+  "local_links": [
+    {
+      "from": "results/general/three_column_turning_vertex_handover/REPORT.md",
+      "target": "../three_column_force_cell_work/REPORT.md"
+    },
+    {
+      "from": "results/general/three_column_turning_vertex_handover/REPORT.md",
+      "target": "../../../proofs/general/three_column_turning_vertex_handover/PROOF.md"
+    },
+    {
+      "from": "results/general/three_column_turning_vertex_handover/REPORT.md",
+      "target": "../three_column_force_cell_reserve_and_crossing/REPORT.md"
+    },
+    {
+      "from": "results/general/three_column_turning_vertex_handover/REPORT.md",
+      "target": "FINAL_MATH_GATES.json"
+    },
+    {
+      "from": "results/general/three_column_turning_vertex_handover/REPORT.md",
+      "target": "AUTHOR_SOURCE_RECORD.json"
+    },
+    {
+      "from": "results/general/three_column_turning_vertex_handover/REPORT.md",
+      "target": "PUBLIC_SOURCE_EQUIVALENCE.json"
+    },
+    {
+      "from": "results/general/three_column_turning_vertex_handover/REPORT.md",
+      "target": "AUTHOR_SOURCE_CHECK.json"
+    },
+    {
+      "from": "results/general/three_column_turning_vertex_handover/REPORT.md",
+      "target": "VERIFICATION.md"
+    },
+    {
+      "from": "results/general/three_column_turning_vertex_handover/REPORT.md",
+      "target": "ANALYTIC_SOURCE_MANIFEST.json"
+    }
+  ],
+  "README_held": true,
+  "all_owned_runtime_handles": [],
+  "mathematical_execution": "NOT_RUN_METADATA_ONLY",
+  "global_general_goal": "ACTIVE_OPEN",
+  "errors": []
+}

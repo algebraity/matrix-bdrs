@@ -1,0 +1,32 @@
+{
+  "recorded_utc": "2026-11-17T11:01:43.186428+00:00",
+  "status": "FULL_ANALYTIC_GATE_CLOSED_ALL_FOUR_BODIES_THREE_INDEPENDENT_FULL_REVIEWS_EACH",
+  "author_check_sha256": "461f7625d2b6ec8917458b7d2e7222bce7daa363aacc18c63890e13dbd8c3e49",
+  "proof_pins": {
+    "proofs/3x3/directed_path_coercive_scattering/VELOCITY_BOTTLENECK.md": "2ba8315bbbad880fecbd15cb7f4a5a61726759c59226ee0f1c34db7f9461de1d",
+    "proofs/3x3/directed_path_coercive_scattering/POSTCROSS_FORCE_CONTROL.md": "330f165abc6607cdedc3109b9107364a7e96ab680782265e063479c7b7163f23",
+    "proofs/3x3/directed_path_coercive_scattering/DEEP_EXCURSION_PAYMENT.md": "bfd2e9dcde8781b37641e60477e12f418c48208c30899fecae7a58b25ab69654",
+    "proofs/3x3/directed_path_coercive_scattering/PROOF.md": "bb6ef90797b0fa80deaee45aef8ae014d9e0b8c9c981bc26b7ca3e99d975cc1f"
+  },
+  "all12_peer_gate_pins": {
+    "results/3x3/directed_path_coercive_scattering/ROOT_VELOCITY_BOTTLENECK_AUDIT.json": "40ce8ae25d98bd0dae8a095a2219aed1a83c4dcec0c44ab62a601ad195abfe3e",
+    "results/3x3/directed_path_coercive_scattering/ROOT_POSTCROSS_FORCE_CONTROL_AUDIT.json": "acfbaf05637dc6cea5dd440d7bf4e02ac089405b8f7008649382eb6d8b968511",
+    "results/3x3/directed_path_coercive_scattering/ROOT_DEEP_EXCURSION_PAYMENT_AUDIT.json": "b726a37d1ad79e41cd78e09dc1f9721a366a47c8443ebe8c8d65a1cf5e1e3b24",
+    "results/3x3/directed_path_coercive_scattering/ROOT_COARSE_ENDPOINT_PAYMENT_AUDIT.json": "b4982d3b46c3a720260b72f97a08504e2bcd4c133006117dc83400f91970890e",
+    "results/3x3/directed_path_coercive_scattering/AGENT2_VELOCITY_BOTTLENECK_AUDIT.json": "8bcb2d30a7ebade0540226ef71d5a03538e00c1131746ad93ceac2e8627a6e8f",
+    "results/3x3/directed_path_coercive_scattering/AGENT2_POSTCROSS_FORCE_CONTROL_AUDIT.json": "94c509f351ac073970a967f2584c5af6e419ed0d5a52d05492bc00535f39bbcc",
+    "results/3x3/directed_path_coercive_scattering/AGENT2_DEEP_EXCURSION_PAYMENT_AUDIT.json": "7b9af300de0e42a4eb21f0fd94434173278bbe0773b38daa4d525dfb64c166c2",
+    "results/3x3/directed_path_coercive_scattering/AGENT2_COARSE_ENDPOINT_PAYMENT_AUDIT.json": "61fa3869b993e1659a03410dc159d7dab508dba814315079a007b44bba6bb5e9",
+    "results/3x3/directed_path_coercive_scattering/AGENT3_VELOCITY_BOTTLENECK_AUDIT.json": "cb328cb062e1d82aaec76734ecea40fa2c9e43f04f6aa627ffebad58a47f9a91",
+    "results/3x3/directed_path_coercive_scattering/AGENT3_POSTCROSS_FORCE_CONTROL_AUDIT.json": "7b91e0c1cdbec6ac2232f597b27b460e5413fb62b572007581ecc45e4e7941ad",
+    "results/3x3/directed_path_coercive_scattering/AGENT3_DEEP_EXCURSION_PAYMENT_AUDIT.json": "1f2e43de1ddb4eb1a89b1f28734efb36f2f95490f45539d466cc0f90fec07a93",
+    "results/3x3/directed_path_coercive_scattering/AGENT3_COARSE_ENDPOINT_PAYMENT_AUDIT.json": "23548241f0c16eff4b47fd0a71d41d07d51b366dfd12f2fa13ebf7668b5d5fd2"
+  },
+  "formalization": "PENDING_NOT_CLAIMED",
+  "scope_exclusions": [
+    "No Lout<=Lin for every bounded incoming gap.",
+    "No uniform positive loss for every prescribed small gap.",
+    "No positive-wrap approximation/event itinerary/switch payment.",
+    "No new unrestricted3x3/3xn/mx3 convergence or failure theorem."
+  ]
+}

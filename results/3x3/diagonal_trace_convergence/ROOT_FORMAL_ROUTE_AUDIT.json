@@ -1,0 +1,79 @@
+{
+  "recorded_utc": "2026-11-17T04:08:32.591739+00:00",
+  "status": "PASS_FULL_TEN_SECTION_MATHEMATICAL_AND_INSTALLED_API_REVIEW",
+  "reviewer": "root",
+  "route": "proofs/3x3/diagonal_trace_convergence/FORMAL_ROUTE.md",
+  "route_sha256": "8ee62c41125a161fa469fd1a58ef72573190407fbe8f5b4b18b449f1fdd63fe6",
+  "sections_read": 10,
+  "lines_read": 433,
+  "review": {
+    "curvature": "Re-derived finite13graph classification: two directed paths/opposite pairs excluded by literal actual posterior cycle identities. One ternary row <=1/2; two binary incoming edges <=3/4 by displayed sum of squares. Three covariance errors <=36/288=1/8. Actual Frechet Hessian and Euclidean operator norm yield global7/8 Lipschitz, pointwise strict E-convexity.",
+    "Banach_W": "Ambient complete EuclideanR3 contraction x+G has unique Y; preserves mean. Upper V quadratic proves exact supremum and1/16 remainder. Nonnegative V and7/8 smoothness give gradient self-bound and V<=W<=8V. Translated maximizer gives both support inequalities without inverse derivatives.",
+    "actual_energy": "Verified9/2 derivative Lipschitz/9/4 softmax remainder; actual output inverse error18||g||\u00b2 and energy loss coefficient1/2-18||vnext||. Terminal33/4096<1/72 derived from actual E bound.",
+    "two_step_completion": "Both zero forces give two stationary bare positions equal by strict E-convexity, forcing zero velocity. Compact produced-position set and monotone energy imply every cluster point is the unique fixed pair. No false one-step strictness or supplied stationary point.",
+    "detector": "Actual flow two/three-cycle removal <=9beta, acyclic level divergence controls leftover L1. Small force gives Eoff<=12d+9beta, Wout<=tau/2. Literal finite kinematics controls first outgoing speed5/4096; selected force entropy gapd\u00b2/72 and every-step trace error4chi prove finite terminal entry.",
+    "trace_and_original": "Reindexed actual delayed w/D/R identity and retained negative square before4chi bound. n=k+2 maps originalt=k+1; literal original diagonal/auxiliary trace checked. Original H recurrence retained; R1_original applied directly to same original H/seed using centered-log convergence, gives both margins/positive factors. Final top has only physical positivity and explicit criterion."
+  },
+  "actual_installed_api_signatures_read": [
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/MetricSpace/Contracting.lean",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/MeanValue.lean",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Gradient/Basic.lean",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/Compactness/Compact.lean"
+  ],
+  "api_notes": "Checked fixedPoint existence/uniqueness/completeness and distance estimate; full fderiv MVT; HasGradientAt/toDual application; actual L2 sum; interval vector FTC and variable majorant; compact eventual membership and unique mapClusterPt convergence; actual R1_original/original_has_recurrence bodies/types.",
+  "verified_before_use_pins": {
+    "mathematical_sources": {
+      "count": 6,
+      "all_current_hashes_match": true,
+      "pins": {
+        "proofs/3x3/diagonal_trace_convergence/PROOF.md": "35135063a166b238325abe4c22277cbfcc5a14ab69ffe8005529d267045da092",
+        "proofs/3x3/global_near_diagonal_convergence/EXPLICIT_CURVATURE_BOUND.md": "17ce568014c473030256fadd2f1a11beb129acca454181c6047bf5144dc14c66",
+        "proofs/general/two_reversible_row_metrics/GLOBAL_NEAR_DIAGONAL_CURVATURE.md": "0dfcff243573495e24c120bf0d3422e007c5e089e2397fa56c156284966fc4e3",
+        "proofs/general/two_reversible_row_metrics/GLOBAL_ENERGY_TERMINAL_SUBLEVEL.md": "3e4297a6fe9d42dcdf981be7ddcca79f253edd54b48a09d8d5984c5927d054d1",
+        "proofs/general/two_reversible_row_metrics/FINITE_BLOCK_FORCE_DETECTION.md": "984057276608de9f39e4597e377925714a271e6301c521a2b6930089221882fc",
+        "proofs/general/two_reversible_row_metrics/NEAR_DIAGONAL_POSTERIOR_CONTROL.md": "f83ffddc451923d0beac436554e1e03053a4f3645ce60d82efdfa5cb6adf7baa"
+      }
+    },
+    "primary_existing_apis_read": {
+      "count": 7,
+      "all_current_hashes_match": true,
+      "pins": {
+        "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+        "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorBasic.lean": "45ae9e99ba3190ca09ab8fe77fc56b6634894b6bfbacc754677432ef975187df",
+        "lean/general/produced_posterior_kinetic_payment/ProducedKineticEntropy.lean": "8f4c75a5fb546f5a52f687123aaf5965515a1f4549a120c107d3dab0e6f3a745",
+        "lean/general/produced_posterior_kinetic_payment/ProducedOriginalPayment.lean": "1bbbec48d1993e5f3d5d67d1d825860bd8bc3019ea073fa2b02dc10f28d989e2",
+        "lean/general/rank_two_neighborhood_convergence/PhysicalSmoothFamily.lean": "05253e4536d2848108c49c5e81167c523536b106d4f26c883050ac2291028c02",
+        "lean/general/rank_two_neighborhood_convergence/PhysicalLogDerivative.lean": "2fbcf611dd17602e1126f6ff4bb85388895fd1bf9d2e198c0b7742d0d5be4533",
+        "lean/2xn/balanced_logit_force_energy/CompactDescent.lean": "69a2e283b689f205762a42bece001df3823e3b5031809131a4351efb2ed10a9c"
+      }
+    },
+    "installed_api_sources_inspected": {
+      "count": 7,
+      "all_current_hashes_match": true,
+      "pins": {
+        "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/MetricSpace/Contracting.lean": "078df008c514927dd5f581a458cf95f5d66823f5324173db816ddbd1bf4ebcc5",
+        "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/MeanValue.lean": "0f10e5afeb80809192b023486b09e98939d0a6bd0920ab3882bddb41a715d947",
+        "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Gradient/Basic.lean": "52a94655b439839348d23602e2e71d2b696a99b5ce45e03a21a17d602230342f",
+        "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/InnerProductSpace/PiL2.lean": "09f7411be71df0ce97a761db4551b3d9cf090fd5d771492a570dfa8b6c1de57a",
+        "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean": "3a2bb690305c3345d6c99ee2a4fcb104e3759a178f1fac41db5e721106ca14b8",
+        "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean": "85ca810c4adc1236fa7d057ff48cf7ae69d2bacf1ac2413b02ba9ac530de1e0b",
+        "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/Compactness/Compact.lean": "7ef84d960ea9d82555538957ff85cdfefd5e1814f626e95d5477810450c2cfd6"
+      }
+    }
+  },
+  "prior_freezes_held": {
+    "results/general/finite_iterate_convergence_certificate/TERMINAL_ENTRY_LEAN_SOURCE_MANIFEST.json": {
+      "sha256": "9c9901e6d3be7fdbafd4e775415dc01393e5f47b1865d91ec4b651f9df8dab09",
+      "files_checked": 153
+    },
+    "results/general/produced_posterior_kinetic_payment/LEAN_SOURCE_MANIFEST.json": {
+      "sha256": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb",
+      "files_checked": 26
+    }
+  },
+  "new_code_compiler_or_numerical_run": false,
+  "scope": "Frozen351 finite sufficient positive3x3 original uniform-target criterion. All curvature/storage/entry/limit premises DERIVED; unrestricted3x3 open."
+}

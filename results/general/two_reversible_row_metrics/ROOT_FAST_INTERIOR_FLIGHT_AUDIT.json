@@ -1,0 +1,16 @@
+{
+  "recorded_utc": "2026-11-17T03:24:55.149270+00:00",
+  "reviewer": "root",
+  "status": "PASS_FULL_ANALYTIC_SOURCE_REVIEW_BEFORE_USE",
+  "source": "proofs/general/two_reversible_row_metrics/FAST_INTERIOR_FLIGHT_BOUND.md",
+  "sha256": "8cdee5d4a51790560bfa79a57b09df0aced7f176500ef57ea485f9f9838a879f",
+  "lines_read": 154,
+  "sections_read": 5,
+  "independent_checks": [
+    "Produced quotient is a positive weighted average of row ratios, giving true log-gap absorber B=L+2A at every actual ordinary output.",
+    "Actual quiet bare ratios<=1/M give rawcolumns1+-2/M and forceEuclidean<=8/M. N=ceil8B/h andM>=16N/h force a nonquiet input beforeN quietupdates while retainingthefastgap.",
+    "Velocityimpulse8N/M is actualfinite-epsilon. CompatibleJ=L^.75/R=L^.9 scales andfinite-prefixSTARamplification do not imply temporalcoverage/phasecontrol."
+  ],
+  "numeric_or_compiler_executions": 0,
+  "unrestricted_rank_three_convergence_claimed": false
+}

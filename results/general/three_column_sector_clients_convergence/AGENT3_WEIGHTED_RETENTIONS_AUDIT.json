@@ -1,0 +1,21 @@
+{
+  "reviewer": "Agent3",
+  "status": "PASS",
+  "reviewed_at_utc": "2026-11-17T13:36:37.977886+00:00",
+  "source": ".work/agent2-weighted-paired-retention-sector-convergence.md",
+  "sha256": "e03dde2aa0a00ce9a1f0a0ae9c58c1055aee1a012ad82ffa37a8046e11666083",
+  "full_read": true,
+  "sections": 5,
+  "lines": 226,
+  "mathematical_checks": [
+    "H=w_j+diag(b,b,d) is strictly positive from b>-min(w0,w1),d>-w2; raw original targets lambda*w and transpose are retained.",
+    "Exact column denominator lambda*w_j*(V+b_j/m_j) cancels prescribed matching targets, with positivity supplied by actual H^T(r/m), including signed b,d.",
+    "All-real positive fractional-linear derivative has denominator bounded by (sqrt(A)+sqrt(B))^2 and absolute slope chi. Each actual common positive background contracts the absolute log ratio.",
+    "Input/output half maps have same cross products A=(w0+b)(w1+b),B=w0*w1. Both reverse for b<0; exact output numerator difference b^2(z0-z1)/(m0*m1) restores sign and proves the ALL-input criterion including ties.",
+    "Unique positive root of (v+d)R^2+(u-v)R-(u+b)=0 gives q=(1,1,R),positiveh0 and q_i*(Hq)_i=h0. Fixed w-self-adjointness produces exact fixed column at BOTH lambda*w targets.",
+    "Generic ALL-pair sector and stationary-pair limit identify common normalized q; literal original constructor/R1 yields explicit positive left/right and BOTH individual margins for SAME H/auxiliary/total.",
+    "Exact diagonal gauge transfers both arbitrary cumulative seeds, including canonical B/v_initial,B. Literal J+diag(beta) column scaling by w gives H iff beta0*w0=beta1*w1; coefficient formula and unrestricted beta2>-1 follow."
+  ],
+  "scope": "Separate analytic concrete matching-target client only. No new specialized Lean/source scope, no generic three-clock or unrestricted small-shape conclusion.",
+  "execution": "No compiler, solver, CAS, numerical evaluation or frozen-source edit."
+}

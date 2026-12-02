@@ -1,0 +1,23 @@
+{
+  "recorded_utc": "2026-11-17T12:47:23.663993+00:00",
+  "reviewer": "Agent2",
+  "status": "PASS_FULL_THREE_SECTION_147_LINE_ACTUAL_ORIGINAL_POSITIVE_EPISODE_QUIET_BRANCH_CONVERGENCE_AND_CONDITIONAL_EXIT_PAYMENT",
+  "source": {
+    "path": ".work/agent4-circulant-episode-quiet-entry.md",
+    "sha256": "2b2a1b894804e814f71bf2625315b2621942af77cd7d1f7505956447cc7d9e66",
+    "lines": 147
+  },
+  "full_checks": [
+    "Exact original similarity gauge gives every additional PATH coefficient<=delta, including st<=delta*t^3<=delta. It preserves each current row odds, RAW velocity and literal matrix output with unchanged original targets.",
+    "The observed time n>=3 and all later n+m are honest actual output states. Constructed reference prehistory is used only for finite comparison, never as the original preinput in the quiet criterion.",
+    "Reference endpoint component ratio<=16/epsilon and the derived anchored tube imply actual current ratio<=32/epsilon. Two omitted terms per row at most give total<=64delta/epsilon<=rho, independently of sign/relative size of B.",
+    "Retained PATH current odds are U,V<=2rho, so EVERY actual transformed/original row sum<=3rho. These are CURRENT positions, not bare-input approximations.",
+    "For N3, tau=1/10368, e0=3/2^21 and velocity square<=1/16384 satisfy all literal target-only entry guards by the displayed exact integer inequalities. Root465e then derives future invariance and whole SAME-original positive-factor/BOTH-C/3-marginal convergence.",
+    "Alternative exit is only q_actual<2epsilon unless its same finite reference prefix meets fixed overlap; under that extra explicit test and tolerances, both-interface contact loss>=kstar/2 follows. Weak exits are not declared paid.",
+    "The additional row-odds tolerance is polynomial for epsilon=L^-p and retains exponentially small chiral perturbation compatibility. Global episode occurrence, weak exits, arbitrary amplitudes and repeated itinerary remain OPEN."
+  ],
+  "execution_boundary": {
+    "Agent2_import_control_solver_CAS_compiler_or_numeric_runs": 0,
+    "frozen_bytes_changed": []
+  }
+}

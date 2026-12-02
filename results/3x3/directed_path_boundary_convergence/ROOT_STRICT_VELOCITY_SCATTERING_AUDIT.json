@@ -1,0 +1,21 @@
+{
+  "recorded_utc": "2026-11-17T07:35:22.944587+00:00",
+  "reviewer": "root",
+  "status": "PASS_FULL_FOUR_SECTION_211_LINE_MATHEMATICAL_AND_SAME_ORIGINAL_SEMANTIC_REVIEW",
+  "source": "proofs/3x3/directed_path_boundary_convergence/STRICT_VELOCITY_SCATTERING.md",
+  "sha256": "3b8427523d2ecc8c6709287694cc2386dad2f0972433105c6e169e20924f8833",
+  "sections_fully_read": 4,
+  "lines_fully_read": 211,
+  "checks": [
+    "Closed corrected d960 budget applies to the SAME actual Kd and every positive starting pair. Gamma upper/L bound implies velocity ratio control; monotone outer velocities then derive positive finite bounds for ALL raw r/h/k, without a supplied middle-velocity or asymptotic hypothesis.",
+    "Exact shortcut produced recurrence h/hprev=(1-u)(1-v-dq)/(1-2v-dq) rederived from literal row/column denominators. All denominator guards follow from actual2v+dq<1. Telescoping outer increments gives summable u/v and exponential q; exact log bound2u+4v+2dq gives finite TV and weak limiting order.",
+    "For D=logr-logh, actual Ddiff>=u-3v follows from the late guard and logarithm inequalities. Assuming rinf=hinf makes v<=w exponential via the separated third velocity; summing to Dinf0 gives ONLY the needed one-sided exponential UPPER bound on D. Its exact negative is the increment of logu, yielding a summable lower allowance and contradiction with u->0. No D positivity or unjustified absolute bound is used.",
+    "For E=logh-logk, exact cancellation gives Ediff=log(1-u)-log(1-2v-dq)>=2v-2u. Assuming hinf=kinf makes u exponential, and the same ONE-SIDED tail estimate keeps logw bounded below contrary to w->0. Positive shortcut terms are discarded only in the favorable direction. BOTH strict adjacent outgoing gaps are derived.",
+    "Strict gaps and exact profile ratios derive exponential u/w/v, q at doubled exponent and all velocity log errors. Absolute summable log errors yield positive finite Qhat amplitudes with true exponential asymptotics; these amplitudes are not claimed as finite balancing factors.",
+    "Actual bare/posterior ratios and the SAME explicit original matrix reconstruction give exponential whole matrix limit(C/3)I for ANY positive original auxiliary. Fixed positive column gauges preserve raw velocities and transfer to weighted paths containing BOTH adjacent edges. Missing-edge graphs are not assigned three strict gaps.",
+    "All constants/rates depend on fixed d and the actual starting pair. No uniform scattering gap/rate, incoming-amplitude-independent impulse estimate, positive-epsilon/cyclic transfer, unrestricted positive matrix convergence or specialized formal claim is inferred."
+  ],
+  "dependency_final_acyclic_sha256": "d9601901ba4b59718431159346e268d97e91d59bcaaa37aa30cb59ace6a6e664",
+  "no_numerical_solver_interval_or_compiler_execution_for_gate": true,
+  "specialized_Lean_status": "PENDING_NOT_CLAIMED"
+}

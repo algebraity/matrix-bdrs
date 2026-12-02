@@ -1,0 +1,81 @@
+{
+  "status": "PASS",
+  "reason": "ENTIRE root box entered proved local basin",
+  "entry_step": 112,
+  "global_entry_upper_bound_after_two_step_absorption": 114,
+  "failed_state_advance": null,
+  "parameters": [
+    [
+      0,
+      324518553658426726783156020576256
+    ],
+    [
+      0,
+      324518553658426726783156020576256
+    ],
+    [
+      0,
+      324518553658426726783156020576256
+    ]
+  ],
+  "precision_bits": 128,
+  "scale": "340282366920938463463374607431768211456",
+  "delta": "1/1048576",
+  "max_entry_steps": 256,
+  "source_coordinates": 7,
+  "accepted_leaves": 1,
+  "root_state_bounds": [
+    [
+      "1/10",
+      "10"
+    ],
+    [
+      "-1/1048576",
+      "1/1048576"
+    ],
+    [
+      "1/10",
+      "10"
+    ],
+    [
+      "-1/1048576",
+      "1/1048576"
+    ]
+  ],
+  "parameter_bounds": [
+    [
+      "0",
+      "1/1048576"
+    ],
+    [
+      "0",
+      "1/1048576"
+    ],
+    [
+      "0",
+      "1/1048576"
+    ]
+  ],
+  "subdivisions": 0,
+  "derivative_return_products": 0,
+  "started_utc": "2026-11-17T02:38:03.317703+00:00",
+  "stopped_utc": "2026-11-17T02:38:03.440140+00:00",
+  "spec_sha256": "8ce661fd4c26a61ee5ae94697a8d6c170dc76c3e86cd06ad13654871316ae885",
+  "trace_sha256": "5f2b705da4b64dc3be3a94d82ee7f9293d6b00466df6db6a73957e312355078e",
+  "source_manifest_sha256": "dae3aa35a6a0dbd674eba48e79eaf150072d81b03b4751c85a239d68d9c53b28",
+  "mathematical_manifest_sha256": "432cb0a2180e2cb1eb07115d5759f0f419c8336fb8822d29145dadb63da48ddc",
+  "all_source_and_input_pins_held_after_execution": true,
+  "independent_replay_completed": false,
+  "complete_physical_Lean_client": false,
+  "scope": "SINGLE ENTIRE7-input root-box trace only; independent replay and physical Lean binding required before promotion.",
+  "recorded_utc": "2026-11-17T02:42:48.103575+00:00",
+  "owner": "root",
+  "actual_tool_exit_code": 0,
+  "tool_chunk_id": "f67f4f",
+  "terminal_consumed_by_owner": true,
+  "restarts": 0,
+  "sole_whole_root_run": true,
+  "raw_directory": ".work/vertex-entire-root-20261117-k20-p128-N256",
+  "controls": "VERTEX_CONTROLS.json",
+  "scope_classification": "Source-reviewed interval CANDIDATE whole-box PASS. Independent rational replay and complete physical Lean binding pending. No unrestricted rank-three claim."
+}

@@ -1,0 +1,26 @@
+{
+  "recorded_utc": "2026-11-17T07:07:27.389168+00:00",
+  "reviewer": "agent4_literature",
+  "status": "PASS_FULL_FIVE_SECTION_303_LINE_ANALYTIC_AND_LITERAL_HISTORY_GATE",
+  "proof": "proofs/3x3/directed_path_boundary_convergence/PROOF.md",
+  "sha256": "2ece2c629b90e9dad391c1f45dd1fee3b641911a2a27cd048793887380b830c4",
+  "lines": 303,
+  "scope": "Literal nonnegative upper-triangular directed PATH K=[[1,1,0],[0,1,1],[0,0,1]], every positive cumulative starting pair and every positive original auxiliary, raw uniform targets or arbitrary original common total C. Whole actual matrix history tends to (C/3)I. No finite positive scaling factors, positive-epsilon transfer, positive circulant or unrestricted3x3 conclusion.",
+  "checks": [
+    "Recomputed literal ordinary S and all positive denominators at the structural-zero boundary. Universal fast7 law and original cumulative identity are passed only at each FIXED finite index through K+epsilon J, with same fixed positive seeds and positive limiting denominators; no infinite-limit interchange.",
+    "Derived exact produced u,v,w,q identities, 0<u<1,0<v<1/2, and actual u,w<1/2+q bounds. Verified the n>=2 versus n>=1 indices in r growth, k decay, middle h ratio and reciprocal r ratio.",
+    "If monotone outer velocities never cross, their positive bounded logarithmic telescopes sum v and u*hprev/h; the exact middle ratio gives hprev/h>=1/2 once v<=1/4, hence sums u. This contradicts positive nondecreasing q. Crossing yields a fixed rho<1 and exponential decay of BOTH q and bare b without bounding h.",
+    "At every actual bare input alpha*beta<b; eta_n=sqrt b therefore retains at most ONE wall. Its exponential square-root decay is summable. Enlarging the tail gives BOTH candidate produced position domains <=3/4, independently of which wall previously generated an output.",
+    "Arbitrary-old-pair NEXT-wall laws derive Aplus=T+u Rh and Aplus-A=-Rh*u^2/(1-u), the reference KL payment, interaction<=log4 and same-past eight-Lipschitz comparison on the complete convex log segment. No fabricated produced tree past or omitted prefix charge.",
+    "Exact time-directed next-edge memory is u01(Qplus)=alpha/nu1 and u12(Qplus)=beta/nu2+remainder<=beta/nu2+b. At a CURRENT nonfast step every omitted NEW edge at the NEXT pair is <=eta_n/a0+b_n. This does not require any relation between consecutive cutoffs.",
+    "Full next-support change passes through intersection identity: deletion is free, adding a weak wall costs at most16 per edge. The stated32 allowance,68 output/KL error and resulting100eta/a0+32b bound are conservative and valid. Current-fast identity plus full following log4 reserve yields K/2, avoiding a previous-fast handoff gap.",
+    "Actual Gamma>=log3 and SUMMABLE e_n imply total actual KL finite. Nu has sum3 and product->1, so the compact AM-GM equality argument gives nu->ones and both physical alpha,beta->0. Literal SAME-output Pi diag(1/nu) then tends to I; original arbitrary C rescales to C/3 I.",
+    "No positive limiting profile or finite positive factors are inferred. Exponential outer ordering and summable switch error are proved for THIS path and are not imposed on a circulating positive model."
+  ],
+  "source_pins": {
+    "proofs/3x3/directed_path_boundary_convergence/PROOF.md": "2ece2c629b90e9dad391c1f45dd1fee3b641911a2a27cd048793887380b830c4",
+    "proofs/general/two_reversible_row_metrics/ACTUAL_TREE_SWITCH_KINETIC_PAYMENT.md": "e122ca353e7d00628b5cd7160225133a714323ea466f30d359d1ddb4775b7e02",
+    "proofs/general/two_reversible_row_metrics/ACTUAL_FAST_STEP_KINETIC_PAYMENT.md": "c5628cde6035a318c35697b2df9eedac542325b6a3109542eade0764a762dfa9"
+  },
+  "execution": "Full paper/unchanged identity review only; no code, compiler, solver, numerical/control/energy or trajectory execution."
+}

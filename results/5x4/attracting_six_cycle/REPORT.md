@@ -3,6 +3,13 @@
 Claude Code, 2026-11-16. Certificate generated **18:31:31 UTC**, stability test **18:59:11 UTC**,
 report written 19:00 UTC.
 
+**Lean verification, 2026-12-02.** The exact attracting example now has a
+Lean proof of least tail period six and six distinct matrix phases. Lean
+also checks that the spectral radius of the six-step return derivative is
+strictly below 0.966 and proves local attraction in the normalized pair
+coordinates.
+[Verification and replay](../../../lean/5x4/attracting_six_cycle/VERIFICATION.md)
+
 **Result.** For one exact positive rational 5×4 kernel K with positive probability marginals
 r, c, the normalized BDRS pair map has a period-six point with six distinct phases, and that
 periodic point is **linearly attracting**: every multiplier of the six-step return map has

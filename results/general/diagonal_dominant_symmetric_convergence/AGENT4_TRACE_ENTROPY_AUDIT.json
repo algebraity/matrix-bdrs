@@ -1,0 +1,27 @@
+{
+  "recorded_utc": "2026-11-17T08:21:18.934918+00:00",
+  "reviewer": "Agent4",
+  "status": "PASS_FULL_SIX_SECTION_213_LINE_MATHEMATICAL_AND_LITERAL_ACTUAL_MARGINAL_GATE",
+  "source": {
+    "path": "proofs/general/diagonal_dominant_symmetric_convergence/TRACE_ENTROPY_INEQUALITY.md",
+    "sha256": "18ada92a2cccb2e8c6d9f8cfc119c04b763119e428d754a73a25ead533906f59",
+    "lines": 213,
+    "sections_fully_read": 6
+  },
+  "scope": "For every finite n>=2,b>=0 and ANY independent strictly positive probability vectors p,z, the SAME raw J+bI row-projection marginal nu satisfies A/B>=GM(nu), strictly unless BOTH p,z are uniform. n1 is immediate. This finite inequality is not itself the actual delayed-storage/history/global convergence theorem.",
+  "checks": [
+    "Independently rederived Kz=1+bz and raw marginal nu_j=z_j(W+b/(1+bz_j)) with W=sum1/(1+bz_i). Its total is exactlyn, and Cauchy gives W>=n^2/(n+b). No normalized probability/RAW mass confusion occurs in the target KL.",
+    "A=t+2b+b^2q and B=n+2b+b^2q are exact for normalized p,z. The two Cauchy inequalities are t>=H^2 and tq>=1, H=sum sqrtz. At t<n the denominatorB>=S^2/n, and the NEGATIVE sign of t-n yields the displayed lower bound A/B>=1-n(n-H^2)/S^2. At t>=n the same bound follows trivially. Right side remains strictly positive.",
+    "Keep the original W FIXED throughout the auxiliary real-variable MVT. With v=(1+bx^2)^-1, direct differentiation gives hprime=(W+bv^2)/sqrt(W+bv). Its square is increasing inW because its derivative numerator is(W+bv^2)(W+2bv-bv^2)>0.",
+    "At W0=n^2/S, independently expanded the exact cleared gap as(b/S)[n^4+2n^2X^2-n^3X+(b/S)X^4], X=Sv. Completing the square gives precisely the stated2n^2(X-n/4)^2+7n^4/8 term. This proves hprime>=n^(3/2)/S in ALL dimensions, strict b>0; b0 equality is separately correct.",
+    "Pairwise MVT with h(sqrtz)=sqrtnu and sum nu=n yields dnu>=n^3 dz/S^2. AMGM applied to sqrt(nu) gives GM(nu)<=(mean sqrtnu)^2=1-dnu/n^2. Combined with the independent p-free A/B bound this proves the desired finite inequality.",
+    "Nonuniform z gives strictness either from strict hprime when b>0 or strict square-root AMGM when b0. Uniform z has nu=ones; t=(1/n)sum1/p>=n with equality ONLY p uniform, yielding the full equality characterization. The n1 case has p=z=1 and ratio/marginal1.",
+    "Log loss is exactly log(A/B)-mean lognu=log((A/B)/GMnu), with fixed-target KL(ones/n||nu/n) orientation. All denominators/log arguments are positive and finite; continuity plus compactness gives a positive minimum away from the unique zero pair without a claimed evaluated constant.",
+    "ANY independent p,z are quantified; no fabricated actual predecessor, inverse dual chart or nonuniform-target assumption is used. Literal delayed trace binding, honest produced storage/compactness and SAME-original completion remain separate obligations before a global theorem. No nonsymmetric/general-kernel or arbitrary-PSD conclusion is inferred."
+  ],
+  "source_record": {
+    "path": "results/general/diagonal_dominant_symmetric_convergence/TRACE_ENTROPY_SOURCE_RECORD.json",
+    "sha256": "1c03382530b6242a422002a40c3e695e0593477aa09cd95dfb398da3d78e4979"
+  },
+  "execution": "Manual finite analytic read/rederivation, exact source byte/hash authentication and audit serialization only. No numerical/symbolic coefficient evaluation, project import, solver, compiler, control, interval or trajectory execution."
+}

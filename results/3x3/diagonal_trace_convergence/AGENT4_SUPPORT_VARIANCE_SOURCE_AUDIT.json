@@ -1,0 +1,45 @@
+{
+  "status": "PASS_FULL_SUPPORT_VARIANCE_HELPER_SOURCE_AND_SEMANTIC_GATE",
+  "reviewer": "Agent4",
+  "reviewed_utc": "2026-11-17T04:26:52.161120+00:00",
+  "source": "lean/3x3/diagonal_trace_convergence/TraceSupportVariance.lean",
+  "sha256": "417d6031e7818a02caa3291da700233147e5464828353e37c9a1c4ec55b13f55",
+  "lines_read": 141,
+  "additional_full_body_prereads": [
+    "TraceCovariance.lean",
+    "TraceCentered.lean"
+  ],
+  "checks": [
+    "The exact finite pairwise probability variance identity follows with rowsum1; support reduction proves the literal binary p_a*p_b coefficient and its quarter-edge upper bound, with every distinct-index guard present.",
+    "Deterministic-support variance vanishes exactly; common-source support has one potentially nonzero probability row and is bounded by the independently read global one-row1/2 covariance SOS.",
+    "The full ambient Euclidean path bound sum_i(x_i-x_a)^2<=3|x|^2 is the exact three-label half-sum-of-squares identity for every possible head.",
+    "Common-head support makes each non-head row binary and the head deterministic, so the literal quarter-path sum is<=3/4|x|^2. No missing factor or mean-zero-only bound is substituted.",
+    "The final star_support_variance_bound consumes the actual common-source/common-head proposition and nonnegative probability row sums; no unsupported graph/stochastic map or global dynamics premise is supplied.",
+    "TraceCovariance full body uses the actual continuous L2 covariance map, exact inner-product identity, positive probability Cauchy-Schwarz, full-support strictness on the mean-zero plane and exact1/2 SOS.",
+    "TraceCentered full body explicitly converts function coordinates to EuclideanSpace, derives the actual orthogonal mean projection/norm loss and raw/centered ordinary/bare log identities with positivity guards.",
+    "The named helper source hash matches and all supporting API bodies were read; final-family frozen hashes/import closure and cold compiler evidence remain separate."
+  ],
+  "pins": [
+    {
+      "path": "lean/3x3/diagonal_trace_convergence/TraceSupportVariance.lean",
+      "sha256": "417d6031e7818a02caa3291da700233147e5464828353e37c9a1c4ec55b13f55",
+      "lines": 141
+    },
+    {
+      "path": "lean/3x3/diagonal_trace_convergence/TraceCovariance.lean",
+      "sha256": "f67de370587b312abe22da7ef00349aa514e8df4db3430d2df94e0be6ecce785",
+      "lines": 139
+    },
+    {
+      "path": "lean/3x3/diagonal_trace_convergence/TraceCentered.lean",
+      "sha256": "874204ca4688ad4b8902c07f2a1a132e9d8ee045b97d16b24c1493417d3adb24",
+      "lines": 120
+    },
+    {
+      "path": "lean/3x3/diagonal_trace_convergence/TraceParameters.lean",
+      "sha256": "0d33d68d5a929665d2a8a92254780b99d887d1cd4fa05c794374fc95e0e90160",
+      "lines": 129
+    }
+  ],
+  "execution": "Complete source and actual API/hash inspection with independent hand algebra only; no compiler, source import, arithmetic-control, numerical, interval or solver execution."
+}

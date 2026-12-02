@@ -1,0 +1,36 @@
+{
+  "recorded_utc": "2026-11-17T13:04:55.530734+00:00",
+  "reviewer": "Root",
+  "status": "PASS_INDEPENDENT_PUBLICATION_BYTES_DEPENDENCIES_AND_SCOPE_CHECK",
+  "manifest": {
+    "path": "results/3x3/paired_column_synchronization_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+    "sha256": "a04c239736f3f3c93c0c781be68f09611d56abf4c0cd2605b6914549149f5792",
+    "entries_checked": 18
+  },
+  "canonical_private_copies": {
+    "proofs/3x3/paired_column_synchronization_convergence/PROOF.md": ".work/agent2-pair-symmetric-positive-global-extension.md",
+    "proofs/3x3/paired_column_synchronization_convergence/SECTOR_CRITERION.md": ".work/agent2-paired-diagonal-global-synchronization.md"
+  },
+  "prior_frozen_manifests": [
+    {
+      "path": "results/general/weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "0b99faec6905966a35e29d5e2e5daced99203709885ecdbd607d2c3870132533",
+      "entries_checked": 166
+    },
+    {
+      "path": "results/3x3/directed_path_strict_endpoint_payment/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "117ef1464af3df155323fd3d12f0aefa9ae15d0728ccc51351b5b7cac56a2e61",
+      "entries_checked": 25
+    },
+    {
+      "path": "results/general/proximal_quiet_entry/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "22d02541a428d10003d3c29bcefa9edab40cad1814b9517bf617b81cd48410b8",
+      "entries_checked": 19
+    }
+  ],
+  "local_links_checked": 11,
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "semantic_report_and_verification_read_in_full": true,
+  "scope": "Complete independently reviewed analytic results; specialized Lean pending. Conditional entry/contact hypotheses remain explicit; only the paired-column concrete family is a new unconditional all-start family theorem. General positive3x3/3xn/mx3 remains open.",
+  "mathematical_solver_CAS_numeric_or_compiler_execution": false
+}

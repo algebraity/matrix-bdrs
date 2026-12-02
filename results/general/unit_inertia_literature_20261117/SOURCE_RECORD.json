@@ -1,0 +1,25 @@
+{
+  "recorded_utc": "2026-11-17T05:25:39.118547+00:00",
+  "status": "BOUNDED_PRIMARY_APPLICABILITY_REJECTION_NO_THEOREM_IMPORTED",
+  "reviewer": "Agent4",
+  "files": {
+    "references/general/chen_2026_dual_inertial_safeguarding/paper_v3.pdf": "3719161884e98a3cd4dd219303c5cb7c0734af2bfe36778bf3a3169704b23fbc",
+    "references/general/chen_2026_dual_inertial_safeguarding/metadata.md": "1147c717e41eed81c2706183f57b72dbd8cea1dd0bbae92356b33b8f5531c134",
+    "references/general/chen_2026_dual_inertial_safeguarding/REVIEW_20261117.md": "315c232335920db15f125016cc04dda01cf671f52764bc92a734d28fd6c7bd8f",
+    "references/general/chen_2026_dual_inertial_safeguarding/COPY_AND_REVIEW_20261117.json": "40cec7090d071e269b3984d274a21a8931b839841198a6b9137596bd98e2e2b2",
+    "references/general/yamashita_takahashi_takeda_2026_dual_bpg/metadata.md": "e2811b41320e933bed6d9967bcf2a4b02b588f1ee4775b2c0b656cca3f32d904",
+    "results/general/unit_inertia_literature_20261117/REPORT.md": "ecf9ec99bac79990f7b00ae6c776ec1f9cbf3bda0787226fdcacc272b7aa444b"
+  },
+  "primary_sources": [
+    "https://arxiv.org/pdf/2610.20420v3",
+    "https://arxiv.org/abs/2610.20420",
+    "https://arxiv.org/html/2609.34773v1",
+    "https://arxiv.org/abs/2609.34773"
+  ],
+  "license_sources": [
+    "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "https://arxiv.org/licenses/nonexclusive-distrib/1.0/license.html"
+  ],
+  "scope": "Specific algorithms, hypotheses, weight schedules, conditional drift/acceptance claims were read; full paper proof checking was not required for rejecting these direct matches and is NOT claimed.",
+  "execution": "Web primary source reading, unmodified licensed PDF download/copy, file hash and prose provenance only. No solver/compiler/numerical/control/algorithm change."
+}

@@ -1,0 +1,54 @@
+{
+  "reviewer": "Agent2",
+  "reviewed_at_utc": "2026-11-17T06:51:29.187321+00:00",
+  "status": "PASS_FULL_BODY_MATHEMATICAL_SEMANTIC_AND_ACTUAL_API_SOURCE_REVIEW",
+  "closed_before_code_route": {
+    "path": "proofs/3x3/symmetric_complement_convergence/FORMAL_ROUTE.md",
+    "sha256": "afd0b926f12643bf561860e496f790c424a774903c0107e802aa3364b73052fd",
+    "lines": 520
+  },
+  "execution_attribution": {
+    "reviewer_compiler": false,
+    "solver": false,
+    "controls_or_numerics": false,
+    "production_import": false,
+    "only_source_read_hash_and_audit_serialization": true
+  },
+  "scope_note": "Component source gate only; physical global family integration, complete frozen closure and independent cold builds remain separate.",
+  "source": "lean/3x3/symmetric_complement_convergence/ComplementClusterEntry.lean",
+  "sha256": "6bfac6fcec61b5878516041750d631a1b83ae7859f508e5e247a616d4d791531",
+  "lines_fully_read": 31,
+  "checks": [
+    "Fully read all 31 lines and installed MapClusterPt.frequently and natural-shift API statements. The theorem is generic for a topological space and a continuous map; no separation, sequence-compactness or inverse-domain property is silently required.",
+    "Convergence of the actual cluster-point orbit gives a finite iterate inside the OPEN local basin. Continuity of that finite iterate pulls the basin back to an actual neighborhood of the cluster point.",
+    "MapClusterPt.frequently supplies a genuine index of the ORIGINAL orbit in this preimage neighborhood. The iterate-add identity gives actual finite entry at m+n; no global convergence conclusion is inferred from compactness alone.",
+    "The local-basin hypothesis then yields attraction of the whole forward tail. The installed tendsto_add_atTop_iff_nat statement has the required n+shift orientation and removes the finite prefix.",
+    "Its basin, actual cluster point and cluster-orbit attraction remain explicit generic hypotheses; the physical client must derive all three. This component itself does not claim complementary-family global convergence."
+  ],
+  "actual_dependencies_and_installed_api_pins": [
+    {
+      "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/ClusterPt.lean",
+      "sha256": "97256f9659e179ee0327e4601d3d1e01b520f0d5b8981849a0cd0d97b907c848",
+      "lines": 361
+    },
+    {
+      "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Dynamics/FixedPoints/Topology.lean",
+      "sha256": "08fc9c950a0c8efc502d91c3fd49811c40e5b360946d0b4f135a9802c6d8e314",
+      "lines": 43
+    },
+    {
+      "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/Instances/Nat.lean",
+      "sha256": "7be8e6e7de6947007d163dddfbb044044e3d707056dcece1f222d5e237be188c",
+      "lines": 69
+    },
+    {
+      "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Order/Filter/AtTopBot/Basic.lean",
+      "sha256": "936dd41357a7cf62d95006ec15d8b38d259a3f9df3214d108ee4b856b005260e",
+      "lines": 402
+    }
+  ],
+  "printed_tops": [
+    "attracted_cluster_implies_attraction"
+  ],
+  "route_packet_existing_project_and_installed_api_pins_verified": 26
+}

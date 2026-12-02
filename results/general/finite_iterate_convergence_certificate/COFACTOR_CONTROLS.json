@@ -1,0 +1,25 @@
+{
+  "started_utc": "2026-11-17T02:12:53.156415+00:00",
+  "stopped_utc": "2026-11-17T02:12:53.947679+00:00",
+  "control_process_exit_code": 0,
+  "source_manifest_sha256": "5340daeb678368ac8168ed42bb4b97afc7d2a6d499504ea00bdeaec8c6ed7b62",
+  "all30_source_pins_held_before_and_after": true,
+  "raw_stdout": ".work/cofactor-controls-20261117/stdout.json",
+  "raw_stderr": ".work/cofactor-controls-20261117/stderr.txt",
+  "controls": {
+    "status": "PASS EXACT COFACTOR AND PHYSICAL CONTROLS ONLY",
+    "started_utc": "2026-11-17T02:12:53.259859+00:00",
+    "stopped_utc": "2026-11-17T02:12:53.934592+00:00",
+    "generic_quotient_cases": 16,
+    "generic_derivative_entries": 48,
+    "calibration_minor_entries": 48,
+    "A12_d1_regression": true,
+    "exact_midpoint_column_cancellation": true,
+    "ordered_physical_product_cases": 18,
+    "ordered_physical_product_entries": 288,
+    "uncertain_parameter_and_signed_state_vertices": 128,
+    "coarse_positive_guard_rejection": true,
+    "complete_cover_evaluated": false,
+    "actual_global_instance": false
+  }
+}

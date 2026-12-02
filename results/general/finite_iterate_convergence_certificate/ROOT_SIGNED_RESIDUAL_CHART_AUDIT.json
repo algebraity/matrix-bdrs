@@ -1,0 +1,23 @@
+{
+  "recorded_utc": "2026-11-17T01:15:02.889526+00:00",
+  "reviewer": "root",
+  "status": "PASS FULL BEFORE-CODE MATHEMATICAL AND SEMANTIC REVIEW",
+  "source": "proofs/general/finite_iterate_convergence_certificate/SIGNED_RESIDUAL_CHART.md",
+  "sha256": "400d26dea43757fb3cb22d29fa27fe70bb17cf1473730c8bb7d7707d91abcf4d",
+  "sections_read": 8,
+  "lines_read": 354,
+  "checks": [
+    "Exact inverse-profile chart is nonsingular on x>0 and (x+1)/2+e>0; all four actual state coordinates are retained.",
+    "Column residual eta=(-d0/2,d1,-d2/2) and small-numerator update are literal identities for SAME extrapolated input and independent diagonal perturbations.",
+    "Positive weighted-ratio bounds give x output in [1/10,10] and signed e output in [-delta,delta] for EVERY positive input; full thick convex rectangle has s>=1/20 and absorbs pairs after two updates.",
+    "Explicit z derivatives, quotient-rule DH, bottom identities, constant-parameter AD rules and ordered product are actual ORDINARY signed-chart derivatives; old LOG companion product is not substituted.",
+    "Full closed cover plus exact induced-infinity norm<=1/2 gives Banach, one-step commutation, all residues and SAME original matrix with both marginals; no period bound.",
+    "Completeness first derives uniform derivative decay on fixed thick B_(1/2) at rank-two source, then shrinks only parameter box and finally restricts to thin state box.",
+    "Signed/zero-valued coordinates use fixed positive scales and maximum absolute weighted widths; both exact closed children retained, maximum halves after at most s splits.",
+    "All positive reciprocal guards, precision and mesh fairness are mandatory; insufficient budgets and unresolved branches remain INCONCLUSIVE. No numerical delta, actual certificate or unrestricted rank-three theorem supplied."
+  ],
+  "compiler_runs": 0,
+  "solver_runs": 0,
+  "interval_graph_evaluations": 0,
+  "scope": "Complete mathematical derivation only; implementation/source/replay and physical Lean gates separate."
+}

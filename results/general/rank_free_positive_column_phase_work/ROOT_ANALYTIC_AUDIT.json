@@ -1,0 +1,28 @@
+{
+  "recorded_utc": "2026-11-17T15:26:44.012569+00:00",
+  "reviewer": "Root",
+  "status": "FULL_FIVE_SECTION_275_LINE_ANY_SHAPE_ACTUAL_FIXED_SUPERTARGET_COLUMN_PHASE_LOSS_LINEAR_LABEL_CORRECTION_AND_ORIGINAL_SCOPE_PASS",
+  "source": {
+    "path": ".work/agent3-positive-column-phase-work-budget.md",
+    "sha256": "08cbd607e289aad8b729d1d46fa2da7adc1a45ebc259679455779173a10aa132",
+    "sections": 5,
+    "lines": 275
+  },
+  "read_scope": "All275 lines read in two complete chunks. Every raw/centered clock, ordinary output/bare floor index, loss coercivity constant, softmax remainder, exact slack identity, linear-label correction sign and original completion independently rederived by hand. No mathematical program, compiler, CAS or numerical run.",
+  "checks": [
+    "1: ANYfinitepositiveK/positiveprobabilitynormalizedr,c/arbitrarypositiveQ0,Q1, actualp2firstphysicalmarginal. RawRnext/R=c/pnext exact fromS(bare)/bare; fixedtargetweightedzeta=logR-Ec logR=v-Ecv, notmovingmarginalcentering. ExactDelta zeta_j=-hnext_j-Knext, K=-Ec h>=0.",
+    "1: Fixedselectedjwithpnext_j>=cj makeshnext_j>=0 onEACHobservedblockstep, soEXACTsum(K+h_j)=zeta_start-zeta_end, noforcepattern/order/velocityorstrictmargin assumption.",
+    "2: Positiveweighteddenominatorratiogivesordinaryoutputq_j/q_k<=R withR>=1includingorderedj=k. Q2firstoutput; n>=3bothQn,Qprevproduced. ThusEuclideanu compact, ||v||<=B=2sqrtN logR, target-centeredzeta in[-2logR,2logR], wholephaseKL<=4logR.",
+    "2: NEXTbareatn>=3 hasR\u00b3spread; minnormalizationusedONLYforhomogeneousmarginalestimate. Kmin/[N Kmax R\u00b3] givesactualnextp4floor epsilon, neverassignedtoinitialp2/p3. rho>=epsilon sincecj<=1, rho<=U=1/mu. Taylorphi/logmeanvalue bounds yieldEXACTCg=2U\u00b2/(mu epsilon\u00b2) andCJ=2U\u00b2/epsilon, controlling||g||\u00b2andJeffbySAMEKL.",
+    "3: Actualp=softmax_c(g) becausecenteringcancelsnormalizer; secondpathderivativeL1<=2Var<=||g||\u00b2 usingCov<=I/2. Taylorremainderintegral givesglobal||e||<=.5||g||\u00b2. ExactfixedC_cquadraticworkDeltaQ=e\u00b7vplus-.5gTCg-DP verifiedbyactualpolarization; noall-stepdescentclaimed.",
+    "3: P finiteconvexwholequotient givesderivedPmaxonoutputcompactset; Qmax=Pmax+B\u00b2/4. SlacksA=(CJ K-J)/2,Bslack=BCgK/2-e\u00b7vplus,Cslack=.5gTCg nonnegative. Lambda=(CJ+B Cg)/2 andEXACTL=-DeltaQ+Lambda K-D validatedwithoutlossduplication. ThuswholefixedsupertargetphaseFULLJeff/2+DP<=Qmax+4Lambda logR.",
+    "4: ANYpositivecolumnlabelj_nexistsbecausep,cprobabilities; phaseinitialj_e maybebookkeepingjwithoutpositivep_e, onlyNEXTpositivityused. SameoldvelocityW=zeta_n,jnext-zeta_n,jcur=v_n,jnext-v_n,jcur, b=hnext_selected>=0. DeltaZ=W-K-b exact.",
+    "4: CanonicalT=DeltaE+L theninsertL andK=W-b-DeltaZ givesEXACTT=LambdaW+DeltaF-Lambda b-D withF=E-Q-LambdaZ. PotentialsCANCEL; M,C between0andI/2 implyqdiffin\u00b1B\u00b2/4, FwidthB\u00b2/2+4Lambda logR. No T>=0 orabsolute-transport/signedWsum bound asserted.",
+    "5: EventualfixedsupertargetcolumngivesfiniteKLtail, actualcompactpositivep anduniqueKLzero givep->c. Selectedu=gradPsi(p) smoothinterior givesu->gradPsi(c), v->0. Atc targetentropyprojectedgradient0 sofixedu=bareLog(c), nu(exp u)=c. OriginalmatrixC diag(r/(Kq))Kdiagq haspositiveSAME-KfactorsandBOTHCr,Cc margins, originalC/auxcoveredbytruebothseeds. No rank/inversePsi/suppliedfixedpoint.",
+    "5: Onecolumnzero-workcaseconsistent. Nonconvergentm3musthaveeverycolumnbelowtargetarbitrarilylate, strongerthanfullcellchanges; doesNOTderiveeventualpositivecolumnorlinearWpayment. No finite-label/pigeonhole shortcut, unprovedglobalpolicy, externalcomponenttargets, futureentry or generalall-startconvergencetheorem."
+  ],
+  "mathematical_gap_found": false,
+  "mathematical_program_solver_CAS_compiler_numeric_execution": false,
+  "metadata_hash_integrity_only": true,
+  "scope": "ANYpositivefinite matrix, allrank/shapes/targets/positivepairs: wholeactualfixedsupertargetcolumnphaseKL+Jeff+DP+signedTallowance, exactboundedcorrectiontolabelswitchW, eventualfixedcolumntrueoriginalconvergence. GlobalchanginglabelWremainsopen."
+}

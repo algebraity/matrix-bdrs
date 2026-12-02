@@ -1,0 +1,13 @@
+{
+  "status": "PASS INDEPENDENT REPLAY FAILURE CONTROLS ONLY",
+  "started_utc": "2026-11-17T02:50:53.806816+00:00",
+  "stopped_utc": "2026-11-17T02:50:53.811760+00:00",
+  "rejected_cases": 14,
+  "full_accepted_trace_replayed": false,
+  "production_evaluator_imports": 0,
+  "owner": "root",
+  "source_manifest_sha256": "9fa10ddb1e5b146b3d9e1c3cb817f997985cb30aab7772504f8298f0508b08a3",
+  "all38_source_pins_held_before_and_after": true,
+  "raw_stdout": ".work/vertex-replay-controls-20261117/stdout.json",
+  "raw_stdout_sha256": "f52edb8942e46ab987d62180957572ef06e12ab3a1a6b484f51edcf5ad16fe52"
+}

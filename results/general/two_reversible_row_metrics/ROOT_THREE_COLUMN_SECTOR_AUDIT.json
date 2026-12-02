@@ -1,0 +1,17 @@
+{
+  "recorded_utc": "2026-11-17T04:17:43.739747+00:00",
+  "status": "PASS_FULL_SIX_SECTION_INDEPENDENT_ANALYTIC_REVIEW",
+  "reviewer": "root",
+  "source": "proofs/general/two_reversible_row_metrics/THREE_COLUMN_SECTOR_AND_ENDPOINT_TRANSPORT.md",
+  "sha256": "bd2e9981e7a51c4ac3271bc584a4ed2ef694f5761c1e29baea3897d52337a18e",
+  "lines": 239,
+  "sections": 6,
+  "independent_checks": {
+    "sector": "Balance yields one signed circulation a; each symmetric edge>=|a|. Recomputed E-basis D entries/offsign, determinant3(uv+vw+wu)>=9a\u00b2; 2x2 determinant identity gives sharp1/sqrt3. Singular a0 separate; directed cycle equality correct.",
+    "physical_Gram": "Actual positive row posteriors have crossGram marginals p(x),p(y), symmetric PSD G, exact diagonal exponential similarity and zero cycle affinity. No fixed metric assumption.",
+    "completion": "d=p-q, E=dminus\u2297dplus/t has correct rows/cols, no diagonal, totalmassTV; nonnegative H balanced. Energy_E<=t||f||\u00b2 and projected skew coefficient signedcycles/(2sqrt3) <=t/(2sqrt3) verified.",
+    "block": "Summing SAME physical flows leaves endpoint imbalance only; general-mass completion applies with tEnd<=1. Both fixed-test energies sum exactly; no absolute perstep-TV telescoping assumed.",
+    "Abel_transport": "Re-expanded finite sum fn^T(Sn-Sn-1)gn to finalendpoint plus both varying-test differences. Normbound correct, and Sk need not be uniform. Transport explicitly UNPAID."
+  },
+  "scope": "Exact m-by3 physical cross-time sector/endpoint inequalities only; NO convergence work-budget or unrestrictedsmallshape proof. No compiler/numerical use."
+}

@@ -1,0 +1,19 @@
+{
+  "recorded_utc": "2026-11-17T03:33:11.196008+00:00",
+  "reviewer": "Agent3",
+  "status": "PASS FULL FOUR-SECTION INDEPENDENT MATHEMATICAL AND SEMANTIC REVIEW",
+  "source": "proofs/3x3/global_near_diagonal_convergence/EXPLICIT_CURVATURE_BOUND.md",
+  "sha256": "17ce568014c473030256fadd2f1a11beb129acca454181c6047bf5144dc14c66",
+  "sections": 4,
+  "lines": 131,
+  "checks": [
+    "ActualHessV=sum3rowcovariances onmean-zero plane followsliteralpotentialgradient; active-edge13classification isunconditionalincolumnmass/input under epsilonamax\u00b2/amin<eta\u00b2. Truncatingoffmass ei<2eta andrenormalizingretainedrows givesEXACTl1distance2ei<4eta, no derivativeofdiscontinuousgraph is taken.",
+    "Finitecovariance difference diagd-(d pT+q dT) hasoperatornorm<=norm2d+2norm2d<=3l1d becauseprobabilityEuclideannorm<=1. ThreeACTUALrows thus payatmost36eta; no falseuniformrowapproximationor missingdimensionfactor.",
+    "Identity/wall covariancebounds trivial/binary. Star2mixedrows sharecenterandgiveone-quarterpathLaplacian; independently expanded displayedSOSidentity3norm\u00b2-pathsum=sum(w0+2wleaf)\u00b2/2. Forkone3-wayrow variance<=range\u00b2/4<=norm\u00b2/2 via midpoint/finitecoordinateCauchy. All13retainedsums<=3/4I.",
+    "Eta1/288 yields36eta1/8 andeta\u00b21/82944, henceexplicitactualglobalupper7/8 wheneverepsilonamax\u00b2/amin<1/82944. Actualfull-supportprobabilities givepointwiseSTRICTpositivevarianceonlyonmean-zero nonzerovectors, not a uniform lowergap.",
+    "Curvaturecriterionremainsdistinctfromglobalstorage/switch/detectionhypotheses anddoesnotitselfprovewholehistoryconvergence. Criterionmay becheckedforvaryingarraysbutisnotimpliedbymaxoffsmallalone. No numericthreshold search, trajectory orcompiler."
+  ],
+  "numeric_symbolic_solver_or_compiler_jobs_started_by_review": 0,
+  "new_curvature_criterion_mathematically_reviewed": true,
+  "global_convergence_from_curvature_alone_claimed": false
+}

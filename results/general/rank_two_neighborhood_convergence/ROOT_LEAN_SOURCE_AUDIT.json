@@ -1,0 +1,170 @@
+{
+  "recorded_utc": "2026-11-17T01:33:53.232692+00:00",
+  "reviewer": "root",
+  "status": "PASS FULL SOURCE AND MATHEMATICAL SEMANTICS; COLD REBUILD PENDING",
+  "manifest_sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+  "new_sources_fully_read": {
+    "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean": {
+      "sha256": "994f1e0ecb38e8c5f63aee4a9444b01bdf2d74abfeeb1ec5e1cfcb5c1bbfecdf",
+      "lines": 123
+    },
+    "lean/general/rank_two_neighborhood_convergence/PhysicalSmoothFamily.lean": {
+      "sha256": "05253e4536d2848108c49c5e81167c523536b106d4f26c883050ac2291028c02",
+      "lines": 91
+    },
+    "lean/general/rank_two_neighborhood_convergence/PhysicalPairSmooth.lean": {
+      "sha256": "448165befdaa02aaf60c87a2da4bef07ffef6926b07bc7405732fd85ce160160",
+      "lines": 58
+    },
+    "lean/general/rank_two_neighborhood_convergence/CoordinateConjugacy.lean": {
+      "sha256": "383718b8e9c4dd1f7e48fec01f80b4afe15b775326f183d543ce59ee7164596c",
+      "lines": 54
+    },
+    "lean/general/rank_two_neighborhood_convergence/ConjugatedPhysicalFamily.lean": {
+      "sha256": "45e7390a533f7e631634c83ced2cd9f6655f43150a750a5b44d678073299c0a2",
+      "lines": 45
+    },
+    "lean/general/rank_two_neighborhood_convergence/UniformAbsorber.lean": {
+      "sha256": "03f2b6f65d5735597720e89771a16204031b67efb3d51bd6433325ca9c6cc874",
+      "lines": 127
+    },
+    "lean/general/rank_two_neighborhood_convergence/ParameterBox.lean": {
+      "sha256": "e3fe1f85f1f428649f850e3b831010420953242d6c3247817d5524b8f1f20e1a",
+      "lines": 131
+    },
+    "lean/general/rank_two_neighborhood_convergence/CompactFiniteEntry.lean": {
+      "sha256": "21807b5ee669d8f75c4987a43ba6ac56796a921611bccccc77148f2116c6acf8",
+      "lines": 64
+    },
+    "lean/general/finite_iterate_convergence_certificate/FixedPowerConvergence.lean": {
+      "sha256": "afdd3e8eabad1857d61342c8bc3dafc7586944237f409da0e5fb718d9f0ce870",
+      "lines": 104
+    },
+    "lean/general/rank_two_neighborhood_convergence/FixedBallAttraction.lean": {
+      "sha256": "4102f2e027b548cf2d5d11dc70fc3e9b64fbcc22571c12d6db15d31230913941",
+      "lines": 42
+    },
+    "lean/general/rank_two_neighborhood_convergence/GenericNeighborhood.lean": {
+      "sha256": "b3326c0a18d0aed8cd960d3931ee0a4fe3e053c76aab33e26d04e21bcb0f7ae4",
+      "lines": 105
+    },
+    "lean/general/rank_two_neighborhood_convergence/PhysicalLogDerivative.lean": {
+      "sha256": "2fbcf611dd17602e1126f6ff4bb85388895fd1bf9d2e198c0b7742d0d5be4533",
+      "lines": 80
+    },
+    "lean/general/rank_two_neighborhood_convergence/BalancedDerivative.lean": {
+      "sha256": "c233e39b4eb2f18467de319a58bb2dc00e657ad268cf642b2a1a2288a6efb072",
+      "lines": 101
+    },
+    "lean/general/rank_two_neighborhood_convergence/BalancedSymmetric.lean": {
+      "sha256": "92e6f1f387587fc7737894bca233c40fbe2d9428253b804c4544d920db8fbc6d",
+      "lines": 65
+    },
+    "lean/general/rank_two_neighborhood_convergence/PositiveStochasticSpectrum.lean": {
+      "sha256": "c3c03b3142afd9a64670ed3bb06779d8fbfa7df37f348ac61a0bf0d077003da1",
+      "lines": 67
+    },
+    "lean/general/rank_two_neighborhood_convergence/BalancedMeanZero.lean": {
+      "sha256": "6816cc9172eecbd7baa794df1f09765682150a89066540f38dbf208876f412f7",
+      "lines": 126
+    },
+    "lean/general/rank_two_neighborhood_convergence/WeightedAnchorCoordinates.lean": {
+      "sha256": "f7e6ed65994794405975d197dadf0eda7cbb692bcd8d5ff6a11f7aaab50bffae",
+      "lines": 127
+    },
+    "lean/general/rank_two_neighborhood_convergence/AnchoredPairDerivative.lean": {
+      "sha256": "cc075332b509187a6d76ad35b946397b35b1fec3e75151c8f8fc3a86c3693104",
+      "lines": 93
+    },
+    "lean/general/rank_two_neighborhood_convergence/ModalEnergy.lean": {
+      "sha256": "452b21ca9d5ef8b2c95b401398643e8fd9d45ab136b3e3d1773b1f35980075d6",
+      "lines": 90
+    },
+    "lean/general/rank_two_neighborhood_convergence/ModalCoordinates.lean": {
+      "sha256": "5695a52d22ac461299d7d4aad68476aec391d6673878dafbd461e23d3f6c5704",
+      "lines": 91
+    },
+    "lean/general/rank_two_neighborhood_convergence/BalancedSpectralCoordinates.lean": {
+      "sha256": "ea7d3fc19f1b61b22f07e1cf7b8aad1579634e0ea874d65e5c0cbfa929b652d6",
+      "lines": 85
+    },
+    "lean/general/rank_two_neighborhood_convergence/WeightedDerivativeConjugacy.lean": {
+      "sha256": "231faaf6938dbd501d7df8f5857874b7085d82ad50194765d04a60cfdca37424",
+      "lines": 120
+    },
+    "lean/general/rank_two_neighborhood_convergence/RankTwoAllPairs.lean": {
+      "sha256": "7f50ed14aa40ce35a4fc8358cc40892189b3bb367b8219d18da37b1ea17794a4",
+      "lines": 97
+    },
+    "lean/general/rank_two_neighborhood_convergence/PositiveFixedDirection.lean": {
+      "sha256": "4a2c1470b9141984f8e8ea5a7474bdf540378bbd331eba0b3bbff223e5f58b9a",
+      "lines": 83
+    },
+    "lean/general/rank_two_neighborhood_convergence/RankTwoGlobalAttraction.lean": {
+      "sha256": "2ff4abc3bb2c27e256f30d34f86a3f634a169e6ce949343da86bfa94e88c0ef2",
+      "lines": 50
+    },
+    "lean/general/rank_two_neighborhood_convergence/PhysicalLocalCoordinates.lean": {
+      "sha256": "88a649a40fa16b15e0fc3822257a33d10fe5f206cb899f12a9cd6b06f46d545c",
+      "lines": 50
+    },
+    "lean/general/rank_two_neighborhood_convergence/PhysicalNeighborhood.lean": {
+      "sha256": "6f33a5bc44945b5749a5f667c2d66bebf6c27b7fff236515edc121cb873e675d",
+      "lines": 95
+    },
+    "lean/general/rank_two_neighborhood_convergence/OriginalNeighborhood.lean": {
+      "sha256": "477e9d46a3fe9015a217fa32b651617a0cfa2eff882cf4abff474c926f33026a",
+      "lines": 82
+    },
+    "lean/general/rank_two_neighborhood_convergence/UniformNeighborhood.lean": {
+      "sha256": "51ccdb09218fdef5f72915f31bd733235da53e2c96d03bc07cc3ac9a0354832f",
+      "lines": 84
+    }
+  },
+  "new_source_line_count": 2530,
+  "all132_frozen_pins_match": true,
+  "actual_modules": 123,
+  "actual_local_import_edges": 180,
+  "actual_graph_matches_manifest_and_driver": true,
+  "named_tops": [
+    "BDRS.RankTwoNeighborhood.positive_rank_two_history_has_profile_limit",
+    "BDRS.RankTwoNeighborhood.rank_two_all_pairs_attracted",
+    "BDRS.RankTwoNeighborhood.common_compact_absorber",
+    "BDRS.RankTwoNeighborhood.pair_state_derivative_continuousAt",
+    "BDRS.RankTwoNeighborhood.logVector_hasFDerivAt",
+    "BDRS.RankTwoNeighborhood.logJacobian_at_balanced_scaling",
+    "BDRS.RankTwoNeighborhood.balanced_mean_pair_has_contraction_frame",
+    "BDRS.RankTwoNeighborhood.weightedAnchor_intertwines",
+    "BDRS.RankTwoNeighborhood.positive_fixed_column_has_contracting_pair_frame",
+    "BDRS.RankTwoNeighborhood.global_attraction_neighborhood",
+    "BDRS.RankTwoNeighborhood.rank_two_has_all_pairs_neighborhood",
+    "BDRS.RankTwoNeighborhood.original_converges_of_all_pairs_attracted",
+    "BDRS.RankTwoNeighborhood.positive_rank_two_has_original_convergence_neighborhood",
+    "BDRS.RankTwoNeighborhood.rank_two_original_convergence_radius",
+    "BDRS.RankTwoNeighborhood.compact_rank_two_uniform_original_neighborhood",
+    "BDRS.FiniteIterateCertificate.converges_on_closed_invariant_set"
+  ],
+  "inherited_source_hash_checks": 196,
+  "checks": [
+    "Full29-body semantic and installed API review completed, every2,530line read. Both canonical driver and helper fully read; imports/actual dependency graph parsed from frozen sources.",
+    "AnchoredLogDynamics realizes EVERY real anchored current/previous pair by a positive recurrence and proves literal iterate correspondence, not only the original-current-one slice.",
+    "RankTwoAllPairs applies frozen arbitrary-rank<=2 theorem to literal K diag(Q1), auxiliary Q1/Q0. Positive actual matrix-row ratios recover the SAME original K cumulative column direction. Rank scaling bound and all target totals retained.",
+    "PositiveFixedDirection strict maximum-ratio/positive-denominator argument derives normalized fixed-direction uniqueness; RankTwoGlobalAttraction derives one common limit for EVERY anchored pair.",
+    "Actual joint C1 in raw matrix,row targets,column targets and fixed anchored pair space is derived from positive rational/exponential/log graph. Frechet derivatives are identified only after actual C1, not from directional existence alone.",
+    "UniformAbsorber and open ParameterBox derive fixed compact positive two-step absorber uniformly for ALL initial states and all positive raw parameters in one open box. Positivity of row targets suffices, no trajectory bound substituted.",
+    "BalancedDerivative identifies literal posterior derivative with actual balanced positive Gram channel; BalancedSymmetric and BalancedMeanZero derive PSD, reversible similarity, mean-zero invariance and strict eigenvalues<1.",
+    "WeightedAnchorCoordinates constructs actual invertible anchored/weighted mean-zero map. AnchoredPairDerivative and WeightedDerivativeConjugacy prove actual current-first(2A,-A;I,0) and intertwining.",
+    "ModalEnergy adds strictly positive lag weight; ModalCoordinates derives fixed Euclidean contracting frame including zero modes. BalancedSpectralCoordinates includes0 in finite eigenvalue maximum, retaining one-column/zero-dimensional cases.",
+    "PhysicalLocalCoordinates builds SAME actual balanced scaling from the positive fixed column and derives contraction of the actual pair Frechet derivative, without supplied spectral, Gram, invertibility, rank or local-norm premises.",
+    "CompactFiniteEntry derives uniform finite entry from individual convergence and invariant OPEN target, then joint finite-iterate tube continuity. FixedBallAttraction derives selfmapping/Banach from fixed-center drift; GenericNeighborhood combines actual common absorber/all-base-pair attraction/local derivative bound.",
+    "PhysicalNeighborhood discharges EVERY generic premise using SAME raw family and fixed coordinate frame, then maps an open positive-box subtype to an ambient OPEN parameter set. Nearby rank may be full; equal masses imposed only where original margins concluded.",
+    "OriginalNeighborhood uses literal original_has_recurrence Q for SAME K/v, exponential of actual pair limit and frozen R1_original. Both original margins and arbitrary positive original total retained, no literal scalar-factor limit asserted.",
+    "UniformNeighborhood qualitative fixed-coordinate norm radius and distance tube about supplied compact positive rank<=2/equal-total source family are actual original properties. Explicit Frobenius/smallest-singular-value specializations, numeric radius/interval checker binding/generalrank3 remain outside formal scope.",
+    "FixedPowerConvergence generic finite iterate contraction/commutation/residue/Banach layer states all hypotheses. No production numerical checker or accepted interval cover has silently been supplied.",
+    "All132frozen main files,123unique ordered modules,180actual local edges,16named top metadata, and all196inherited source checks pass; complete cold rebuild outcomes remain separate pending gates."
+  ],
+  "scope": "For EVERY strictly positive finite ORIGINAL matrix K0 of ordinary Matrix.rank<=2 and EVERY positive equal-total target pair r0,c0, derives a genuinely OPEN ambient joint raw (K,r,c) neighborhood in which EVERY actual anchored log-pair history converges to a common fixed pair. The SAME-original top covers every nearby equal-total datum and EVERY positive original auxiliary start, returning positive factors of the SAME nearby K and BOTH original prescribed margins at their original common total. All-pairs base attraction is derived by literal R3 seed, uniqueness by strict positive averaging; the actual joint C1 family, reversible balanced Gram derivative, zero-safe spectral frame/fixed norm, common compact two-step absorber, fixed-center Banach and finite-entry perturbation are all proved. No supplied factorization/scalar/basin/local-norm/forcing/energy-budget/convergence premise remains. Nearby matrices may have full rank. A qualitative fixed-coordinate norm radius and one positive distance threshold around any supplied COMPACT positive rank-two equal-total family are included. No explicit numerical radius/rate, Frobenius bounded-locus or smallest-singular-value specialization, production interval checker binding, accepted finite cover, particular diagonal perturbation or universal full-rank-three convergence is claimed.",
+  "compiler_jobs_started_by_this_audit": 0,
+  "independent_cold_replay_owner_session": 40438,
+  "cold_replay_status_at_this_audit": "LIVE from owned launch; terminal evidence separate"
+}

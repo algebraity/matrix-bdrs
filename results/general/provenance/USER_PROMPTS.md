@@ -88,3 +88,58 @@ Verbatim human prompt; observation/archive time recorded during active work.
 Verbatim human prompt; first observed before the 20:28:28 UTC clock read. Exact delivery time unavailable.
 
 > What is the purpose of what you're doing?
+
+## Prompt observed 2026-11-17T02:36:29.054016+00:00
+
+Verbatim human prompt; observation/archive time recorded during active work.
+
+> What does it mean if this result passes?
+
+
+## Prompt observed 2026-11-17T04:01:13.160102+00:00
+
+Verbatim human prompt; observation/archive time recorded during active work. Exact delivery time unavailable.
+
+> What is the current update?
+
+
+## Prompt archived 2026-11-17T14:37:04.117812+00:00
+
+Verbatim human prompt, observed during active work before the14:36:15UTC clock read. Exact delivery time unavailable.
+
+> Are you converging to a general 3xn or mx3 proof yet?
+
+
+## Prompt observed 2026-11-17T15:46:21.429963+00:00
+
+Verbatim human prompt; exact delivery time unavailable.
+
+> Okay, I think we should change our direction a bit. Do you think it is more feasible to prove that every counterexample requires at least 5 rows, 4 being light and 1 being heavy as in the previous examples?
+
+
+## Prompt observed 2026-11-17T16:10:43.361204+00:00
+
+Verbatim human instruction during active research; exact delivery time unavailable.
+
+> I want the team to start working on developing a proof that five distinct row directions are necessary.
+
+
+## Prompt observed 2026-11-17T18:48:41.397496+00:00
+
+Verbatim human status question during active research; exact delivery time unavailable.
+
+> How much progress have you made and how close are you?
+
+
+## Prompt observed 2026-11-18T00:19:06+00:00
+
+Verbatim human instruction; observation time from the next captured clock. Exact delivery time unavailable.
+
+> What is the status and how close are you now?
+
+
+## Prompt observed 2026-11-18T00:20:25+00:00
+
+Verbatim human instruction; observation time from the next captured clock. Exact delivery time unavailable.
+
+> I think you have come very close to closing the gap. Now I would like for you to write a detailed report and close things down in the next 30 minutes. Finish all current reasoning tasks and processes and write up a detailed final time-stamped report for this 48-ish-hour campaign.

@@ -1,0 +1,209 @@
+{
+  "recorded_utc": "2026-11-17T03:54:45.994232+00:00",
+  "status": "PASS_AUTHOR_COMPLETE_SEVEN_BODY_SEMANTIC_SOURCE_GATE",
+  "manifest": "results/general/produced_posterior_kinetic_payment/LEAN_SOURCE_MANIFEST.json",
+  "manifest_sha256": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb",
+  "new_bodies_fully_read": [
+    "lean/general/produced_posterior_kinetic_payment/ProducedHarmonic.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedHistoryPayment.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedKineticBounds.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedKineticEntropy.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedOriginalPayment.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorBasic.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorWindow.lean"
+  ],
+  "new_lines": 843,
+  "frozen_file_checks": {
+    "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean": true,
+    "lean/general/dynamics/Cycle.lean": true,
+    "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean": true,
+    "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorBasic.lean": true,
+    "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorWindow.lean": true,
+    "lean/general/produced_posterior_kinetic_payment/ProducedHarmonic.lean": true,
+    "lean/general/marginal_overlap_convergence/LogPath.lean": true,
+    "lean/general/dynamics/Dynamics.lean": true,
+    "lean/general/projective_reduction/ProjectiveReduction.lean": true,
+    "lean/general/no_period_two/NoPeriodTwo.lean": true,
+    "lean/general/no_period_three/NoPeriodThree.lean": true,
+    "lean/general/multiplicative_cycle_constraints/MultiplicativeCycle.lean": true,
+    "lean/general/output_log_convexity/OutputLogConvexity.lean": true,
+    "lean/general/transposition_four_cycle_exclusion/OutputLogEquality.lean": true,
+    "lean/general/auxiliary_log_drift/AuxiliaryLogGain.lean": true,
+    "lean/general/produced_posterior_kinetic_payment/ProducedKineticEntropy.lean": true,
+    "lean/general/produced_posterior_kinetic_payment/ProducedHistoryPayment.lean": true,
+    "lean/general/auxiliary_log_drift/OriginalAuxiliaryGain.lean": true,
+    "lean/general/produced_posterior_kinetic_payment/ProducedOriginalPayment.lean": true,
+    "lean/general/marginal_overlap_convergence/Oscillation.lean": true,
+    "lean/general/produced_posterior_kinetic_payment/ProducedKineticBounds.lean": true,
+    "code/general/produced_posterior_kinetic_payment/check_lean.sh": true,
+    "code/general/lean/check.sh": true,
+    "proofs/general/produced_posterior_kinetic_payment/FORMAL_ROUTE.md": true,
+    "proofs/general/two_reversible_row_metrics/PRODUCED_STATE_POSTERIOR_BOUNDS.md": true,
+    "proofs/general/two_reversible_row_metrics/ACTUAL_FAST_STEP_KINETIC_PAYMENT.md": true
+  },
+  "module_order": [
+    "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean",
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorBasic.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorWindow.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedHarmonic.lean",
+    "lean/general/marginal_overlap_convergence/LogPath.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean",
+    "lean/general/no_period_two/NoPeriodTwo.lean",
+    "lean/general/no_period_three/NoPeriodThree.lean",
+    "lean/general/multiplicative_cycle_constraints/MultiplicativeCycle.lean",
+    "lean/general/output_log_convexity/OutputLogConvexity.lean",
+    "lean/general/transposition_four_cycle_exclusion/OutputLogEquality.lean",
+    "lean/general/auxiliary_log_drift/AuxiliaryLogGain.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedKineticEntropy.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedHistoryPayment.lean",
+    "lean/general/auxiliary_log_drift/OriginalAuxiliaryGain.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedOriginalPayment.lean",
+    "lean/general/marginal_overlap_convergence/Oscillation.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedKineticBounds.lean"
+  ],
+  "actual_import_edges": [
+    [
+      "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean",
+      "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean"
+    ],
+    [
+      "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean",
+      "lean/general/dynamics/Cycle.lean"
+    ],
+    [
+      "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorBasic.lean",
+      "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean"
+    ],
+    [
+      "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorWindow.lean",
+      "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorBasic.lean"
+    ],
+    [
+      "lean/general/produced_posterior_kinetic_payment/ProducedHarmonic.lean",
+      "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorWindow.lean"
+    ],
+    [
+      "lean/general/marginal_overlap_convergence/LogPath.lean",
+      "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean"
+    ],
+    [
+      "lean/general/dynamics/Dynamics.lean",
+      "lean/general/dynamics/Cycle.lean"
+    ],
+    [
+      "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "lean/general/dynamics/Dynamics.lean"
+    ],
+    [
+      "lean/general/no_period_two/NoPeriodTwo.lean",
+      "lean/general/projective_reduction/ProjectiveReduction.lean"
+    ],
+    [
+      "lean/general/no_period_three/NoPeriodThree.lean",
+      "lean/general/no_period_two/NoPeriodTwo.lean"
+    ],
+    [
+      "lean/general/multiplicative_cycle_constraints/MultiplicativeCycle.lean",
+      "lean/general/no_period_three/NoPeriodThree.lean"
+    ],
+    [
+      "lean/general/output_log_convexity/OutputLogConvexity.lean",
+      "lean/general/marginal_overlap_convergence/LogPath.lean"
+    ],
+    [
+      "lean/general/output_log_convexity/OutputLogConvexity.lean",
+      "lean/general/no_period_three/NoPeriodThree.lean"
+    ],
+    [
+      "lean/general/output_log_convexity/OutputLogConvexity.lean",
+      "lean/general/multiplicative_cycle_constraints/MultiplicativeCycle.lean"
+    ],
+    [
+      "lean/general/transposition_four_cycle_exclusion/OutputLogEquality.lean",
+      "lean/general/output_log_convexity/OutputLogConvexity.lean"
+    ],
+    [
+      "lean/general/auxiliary_log_drift/AuxiliaryLogGain.lean",
+      "lean/general/transposition_four_cycle_exclusion/OutputLogEquality.lean"
+    ],
+    [
+      "lean/general/produced_posterior_kinetic_payment/ProducedKineticEntropy.lean",
+      "lean/general/produced_posterior_kinetic_payment/ProducedHarmonic.lean"
+    ],
+    [
+      "lean/general/produced_posterior_kinetic_payment/ProducedKineticEntropy.lean",
+      "lean/general/auxiliary_log_drift/AuxiliaryLogGain.lean"
+    ],
+    [
+      "lean/general/produced_posterior_kinetic_payment/ProducedHistoryPayment.lean",
+      "lean/general/produced_posterior_kinetic_payment/ProducedKineticEntropy.lean"
+    ],
+    [
+      "lean/general/produced_posterior_kinetic_payment/ProducedHistoryPayment.lean",
+      "lean/general/projective_reduction/ProjectiveReduction.lean"
+    ],
+    [
+      "lean/general/auxiliary_log_drift/OriginalAuxiliaryGain.lean",
+      "lean/general/auxiliary_log_drift/AuxiliaryLogGain.lean"
+    ],
+    [
+      "lean/general/produced_posterior_kinetic_payment/ProducedOriginalPayment.lean",
+      "lean/general/produced_posterior_kinetic_payment/ProducedHistoryPayment.lean"
+    ],
+    [
+      "lean/general/produced_posterior_kinetic_payment/ProducedOriginalPayment.lean",
+      "lean/general/auxiliary_log_drift/OriginalAuxiliaryGain.lean"
+    ],
+    [
+      "lean/general/marginal_overlap_convergence/Oscillation.lean",
+      "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean"
+    ],
+    [
+      "lean/general/produced_posterior_kinetic_payment/ProducedKineticBounds.lean",
+      "lean/general/produced_posterior_kinetic_payment/ProducedOriginalPayment.lean"
+    ],
+    [
+      "lean/general/produced_posterior_kinetic_payment/ProducedKineticBounds.lean",
+      "lean/general/marginal_overlap_convergence/Oscillation.lean"
+    ]
+  ],
+  "named_tops": [
+    "BDRS.ProducedPosterior.actual_next_posterior",
+    "BDRS.ProducedPosterior.actual_output_mass_window",
+    "BDRS.ProducedPosterior.actual_output_mass_ratio",
+    "BDRS.ProducedPosterior.actual_harmonic_velocity",
+    "BDRS.ProducedPosterior.actual_produced_trace_bound",
+    "BDRS.ProducedPosterior.kineticLog_eq_logJ0",
+    "BDRS.ProducedPosterior.kineticLog_lower",
+    "BDRS.ProducedPosterior.actual_product_KL_gain",
+    "BDRS.ProducedPosterior.actual_produced_kinetic_payment",
+    "BDRS.ProducedPosterior.actual_constructed_history_window",
+    "BDRS.ProducedPosterior.actual_constructed_history_payment",
+    "BDRS.ProducedPosterior.original_mass_from_history",
+    "BDRS.ProducedPosterior.originalKL_from_history",
+    "BDRS.ProducedPosterior.actual_original_has_produced_history",
+    "BDRS.ProducedPosterior.actual_original_uniform_kinetic_payment",
+    "BDRS.ProducedPosterior.actual_original_fast_loss",
+    "BDRS.ProducedPosterior.actual_original_KL_nonneg",
+    "BDRS.ProducedPosterior.actual_output_mass_log_osc",
+    "BDRS.ProducedPosterior.harmonic_velocity_lower",
+    "BDRS.ProducedPosterior.actual_produced_force_payment",
+    "BDRS.ProducedPosterior.actual_produced_rare_column_payment",
+    "BDRS.ProducedPosterior.actual_original_finite_ledger"
+  ],
+  "semantic_checks": [
+    "Every posterior and harmonic channel is computed from the SAME positive physical K; next row projection identified exactly.",
+    "Output window concerns produced Q=S(z), not the bare extrapolated input; no incorrect originalMass window asserted.",
+    "Exact kinetic storage is log(sumR/(prodR)^(1/3)), all logarithm and power positivity guards derived.",
+    "Entropy is normalized raw-total3 posterior and literal original normalized relative entropy, equality proven at every original time.",
+    "Actual cumulative Q is constructed from the original start, seed kept exact, original aux equals Q(n+1)/Qn.",
+    "Trace payment requires produced current; final original step begins at time1, constructed paper index>=2.",
+    "Harmonic lower and upper bounds, change-of-log-velocity payment and rare bare-column threshold match analytic statements.",
+    "Finite actual ledger retains EVERY nonfast positive increase; no infinite budget, convergence, incoming-speed payment or near-diagonal assumption added."
+  ],
+  "own_cold_receipt": "results/general/produced_posterior_kinetic_payment/AGENT3_LEAN_REBUILD.json",
+  "scope": "For EVERY strictly positive 3x3 kernel, proves the literal ordinary-output raw row-projection column window [3/7,15/7], log oscillation <=log5, the actual harmonic next-velocity identity and both extremal comparisons, and produced-current trace growth <=7. The exact SAME kinetic J0 and actual product-KL gain yield KL_bare-log7 <= logJ0_current-logJ0_next. Actual positive cumulative histories are constructed from arbitrary positive starts. For EVERY common original total C>0 and arbitrary positive ORIGINAL auxiliary start, the SAME original matrix history is linked exactly: literal original column mass=(C/3)*nu_bare, normalized original entropy=KL_bare, and payment holds starting at original time1 (paper n>=2). Derives actual force-CHANGE and rare-bare-column payments and a finite original ledger retaining EVERY nonfast increase. No rank, near-diagonal, contrast, local stability, supplied cumulative history, asymptotic regularity, convergence, infinite work-budget or Python-checker hypothesis is used. Does NOT prove unrestricted convergence, incoming-speed payment, near-diagonal support bounds, or infinite summability."
+}

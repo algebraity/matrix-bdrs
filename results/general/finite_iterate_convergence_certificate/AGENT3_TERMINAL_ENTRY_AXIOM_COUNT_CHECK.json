@@ -1,0 +1,15 @@
+{
+  "recorded_utc": "2026-11-17T03:11:15.375444+00:00",
+  "status": "PASS COUNT-SCOPE RECONCILIATION; NO RECOMPILE",
+  "log": ".work/agent3-terminal-entry-cold.log",
+  "sha256": "0a5c8c30364a382433eb3c3fe549c76e0a1f38df7edaf7a03dc56aca8f3d8405",
+  "raw_axiom_report_count": 379,
+  "unique_theorem_name_count": 377,
+  "duplicate_inherited_prints": {
+    "BDRS.GlobalArc.Model.chordProjection_length_comparison_right": 2,
+    "BDRS.GlobalArc.Model.chordProjection_length_comparison_left": 2
+  },
+  "all_repeated_reports_have_standard_three": true,
+  "reason": "Both inherited ChordProjection length-comparison names are printed in more than one inherited module; each duplicate is Std3. Raw lists and unique names are separately recorded in own cold receipt.",
+  "new_compiler_jobs": 0
+}

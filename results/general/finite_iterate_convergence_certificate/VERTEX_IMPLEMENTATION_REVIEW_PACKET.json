@@ -1,0 +1,16 @@
+{
+  "recorded_utc": "2026-11-17T02:29:35.717068+00:00",
+  "status": "UNEXECUTED; ASTPASS; fullsourcegatesbeforecontrols/wholeboxrun",
+  "mathematical_manifest_sha256": "432cb0a2180e2cb1eb07115d5759f0f419c8336fb8822d29145dadb63da48ddc",
+  "files": {
+    "code/general/finite_iterate_convergence_certificate/vertex_graph.py": {
+      "sha256": "d8bbe030ab16aeb4fe4de49ecfa64d4ab1d9829d1f73cbd1165986abf5a24371",
+      "lines": 145
+    },
+    "code/general/finite_iterate_convergence_certificate/check_vertex_graph.py": {
+      "sha256": "3318da31a3b8efeb1a68aa18df4da050bacbc5910cfc6c95963039f0ece0f19a",
+      "lines": 134
+    }
+  },
+  "old30_source_pins_unchanged": true
+}

@@ -1,0 +1,20 @@
+{
+  "reviewer": "Agent3",
+  "status": "PASS",
+  "reviewed_at_utc": "2026-11-17T13:31:06.616182+00:00",
+  "source": ".work/agent2-row-involution-sector-convergence.md",
+  "sha256": "fae1f3dbe9e831c61dcaaf4456cb508d9a67a066f4f3305727ae2054a9b32b46",
+  "line_count": 231,
+  "full_read": true,
+  "sections": 5,
+  "checks": [
+    "Every actual same-input reflected denominator and preserved individual row target retained; no representative selection or parity assumption.",
+    "Both scalar half maps have coefficient abs(a-b)/(a+b), including reversal a<b and exact tie a=b; their composition has restored sign and coefficient square.",
+    "V-U=r_i*(a-b)^2*(z0-z1)/(m*mprime); involution reindexing gives sums U=2D0,V=2D1, with equal individual column targets used only for response ratio.",
+    "Generic all-pair sector, compact cluster and derived rank-at-most-two fixed column are applied to arbitrary positive seeds; stationary full pair identifies the explicit scalar root.",
+    "F(R) strictly increasing from zero to C, d between endpoints; exact q=(1,1,R) response and literal original matrix/factors preserve every r_i and columns c,c,d.",
+    "Positive gauge conjugacy transforms arbitrary actual pairs to B*Q with honest original Z0=B/v,Z1=B; row gauges cancel and SAME original factors/margins follow."
+  ],
+  "scope": "Analytic reflected-row concrete client only. No change to current paired-column Lean implementation scope; no unrestricted positive-kernel conclusion.",
+  "execution": "Read-only mathematical/source review; no compiler, solver, CAS or numerical evaluation."
+}

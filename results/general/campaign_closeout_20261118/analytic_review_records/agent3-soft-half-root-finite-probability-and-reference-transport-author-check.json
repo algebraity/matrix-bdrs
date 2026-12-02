@@ -1,0 +1,71 @@
+{
+  "recorded_utc": "2026-11-17T23:33:55.101518+00:00",
+  "author": "Agent3 /root/agent3_verification; Root explicitly requested ONE complete431 companion combining finite SAME-probability RMS/Bregman, literal392 odd-gradient harmonic/arithmetic reset, and Agent2 supplied frozen/coherent posterior estimate.",
+  "status": "COMPLETE_PRIVATE_BEFORE_USE_TRUE_PROBABILITY_AVERAGE_RMS_FINITE_CONTRACTION_EXACT_ODD_MODEL_RESET_AND_SMALL_SAME_LOSS_POSTERIOR_REPAIR_PENDING_THREE_FULL_PEER_GATES",
+  "source": {
+    "path": ".work/agent3-soft-half-root-finite-probability-and-reference-transport.md",
+    "sha256": "bf7bdf91c03c1cc86e021abcf577af2a27ef420300c7f0140acf1da52eec419b",
+    "lines": 403
+  },
+  "sections": 8,
+  "dependencies": [
+    {
+      "path": ".work/root-four-direction-balanced-label-lift-and-half-root-work.md",
+      "sha256": "febdb9c2d11e4b42a2355405bd49e5c61166feda2d5b7e6bb38bf82cf460cd59",
+      "lines": 431
+    },
+    {
+      "path": ".work/agent3-actual-finite-even-kinetic-target-power-and-root-parity-ledger.md",
+      "sha256": "2822f73a7e088d6dd765ebe8d549d7456e7d6c32b9b96d3d350ac5d7cccde72e",
+      "lines": 338
+    },
+    {
+      "path": ".work/agent3-binary-finite-excess-and-physical-old-root-reset.md",
+      "sha256": "1b8cf0add17975e22059f24c0850130384190bf7611ae06bb160377fc4d0a977",
+      "lines": 327
+    },
+    {
+      "path": ".work/agent2-actual-normalization-clock-finite-odd-momentum-cancellation.md",
+      "sha256": "8796fe51ae5877dae6ce76ba53affef5e3235f066421febf5078811e67997afb",
+      "lines": 392
+    },
+    {
+      "path": ".work/agent2-actual-reciprocal-row-tilt-current-metric-even-response.md",
+      "sha256": "f59647d1d06ec32e2e8ccf21eee7212d0c152cdd7b68ec415f957dc619a1fafe",
+      "lines": 279
+    },
+    {
+      "path": ".work/agent2-actual-unit-even-bregman-and-reciprocal-odd-allocation.md",
+      "sha256": "d02cb6553055d26a656d96c65e22b795ba9fb7645d53b5025ae144bf9163593e",
+      "lines": 361
+    },
+    {
+      "path": ".work/agent2-actual-frozen-future-normal-and-input-reset-unit-budget.md",
+      "sha256": "6c1433b0e28650f4cc2916758b89f9b13cdc7197f76de4a95f6e251345bae2c7",
+      "lines": 321
+    },
+    {
+      "path": ".work/agent3-four-row-matching-physical-old-rms-even-clock-gain.md",
+      "sha256": "4885ba04122d7d0a48acac2175ea9158b2a628df9ccd2e8b18b84056452baaad",
+      "lines": 302
+    }
+  ],
+  "manual_checks": [
+    "ONE fixed431 gauged lift with epsilon<=min(1/8,rmin/(8sqrtGamma)), originalr,c,seeds/rawhistory unchanged. Positive and reciprocal real momentum states lie in convex original honest probabilitybox r/Gamma<=h<=Gamma r; no rawRscale bound or originaluniformtarget claimed.",
+    "Exact proper probability kinetic Hessian diag(f\u00b2/h\u00b3)/B-vvT/(4B\u00b3) and weightedCauchy give lower3/(4B)diag. On honestbox B<=sqrtGamma, h<=1 yields uniformmF3rmin\u00b2/(4sqrtGamma). No logcoordinate Bregman substituted.",
+    "Fixed six-outputT hasTruniform1/6 and halfcutC_l. Tangentnorms sum||Cldelta||\u00b2=2eps\u00b2||delta||\u00b2 and||Tdelta||\u00b2=2eps\u00b2||delta||\u00b2/9. Probabilitykinetic Hessupper bounds give SAME4eps\u00b2/[3(1-2eps)^3] upper for both uniformaverage andRMS coarsefunctions.",
+    "Finite tangentsegment integration gives BOTH D_Kbar,D_Krms<=etaB D_Fr atSAME trueprobability endpoints, etaB<=16/(243sqrtGamma). ExactRMS normBregman keeps movingomega_l=B_l/(3Bbar); directaveragebound avoids anyweightreplacement.",
+    "Actual OLDproperhalfrootmomentum=swap(C_l h_n), arithmeticpreviousfrozenfuture=C_l s_n. Their firstprobabilitydifference=-eps H_lTgradOdd_r(w_n), exactly the SAMEoriginal392oddgradient andnoDrinverse. Neither original/clonedfullr isuniformized.",
+    "Actual positive338 properP finiteDslot controls arithmetic-family rootBregmans bylinearmaps; reciprocal-familybound hasitsOWN h references. Samefrozenrootoldbase needs exactthreepoint D(b,a)=D(b,c)+D(c,a)+(gradF(c)-gradF(a)).(b-c), with signedreset fromOdd retained. Positive338finiteD notdamping.",
+    "Originalrowconditional likelihoodratios globally in[1/Gamma,Gamma] yieldcommonresetcoefficient1/Gamma,provedbyKLconvexity/data processing. Truefuturepositive tilt chain givesDplus>=Jplus/Gamma; reciprocalCURRENT chain givesDminus>=Jminus/Gamma, with explicitreal t_n,u_next references. Gamma1 direct.",
+    "A2 exactfrozenfutureTheta=.5+eps(B-m)/(1-4eps\u00b2Bm), coherentNEXT=.5+epsBnext, andexactdifference expanded. Rangeb1/Pinsker yieldsDeltaB\u00b2<=KL(Anext||Acur)/2 andm\u00b2<=Jplus/2. TrueNEXTp weighting givesdeltaRefDplus, deltaRef<=481/43200<1/80. Reversebinaryerrorfactor4/3 retained.",
+    "OLD analogue usesreciprocalh_n, truepreviouscoherentposterior andpprev/Dminus_n, notcurrentorNEXTweight. Allcutaverages1/3 shareONEfullconditionalcost.",
+    "Exactcategoricalthreepoint formulasretain posteriorcrosses andchangingcolumnmarginals: frozenNEXTpbar conditional cost isnotoriginalpnextcoherentcost; reverseDback currentp notNEXT. The smallposteriorboundonlypays displayederrorpiece, notsignedcrossormarginaltransport.",
+    "At epsilon0 frozenfuturecolumnpbar=normalize[z_next KTa_current]=t_n, generallydistinctoriginalpnext whilebothlabelposteriorshalf. Therefore smallposteriorKLdoesnotgive O(eps\u00b2)column/wholeH/Port repair. No actualnextorrootmatchedreference replaced.",
+    "No multiplebudget, netforce/Portsign, scalarforcecalibration swap, unitmodelreset, uniformHevenextension, newenergytrial or universalconvergence/minimumfive inferred. Genuine431 and392 signedmean targets remainopen. Allproofalgebrahandderived; Pythononlyhash/JSON/linecounts, no native mathematical computation."
+  ],
+  "mathematical_native_execution": false,
+  "metadata_hash_JSON_only": true,
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "universal_at_most_four_row_direction_convergence": "OPEN"
+}

@@ -1,0 +1,14 @@
+{
+  "recorded_utc": "2026-11-17T06:50:15.189113+00:00",
+  "status": "PASS_FULL_31_LINE_MATHEMATICAL_AND_ACTUAL_FILTER_API_SOURCE_REVIEW",
+  "reviewer": "Agent3",
+  "source": "lean/3x3/symmetric_complement_convergence/ComplementClusterEntry.lean",
+  "sha256": "6bfac6fcec61b5878516041750d631a1b83ae7859f508e5e247a616d4d791531",
+  "checks": [
+    "Axis-cluster forward convergence provides a FINITE iterate m in the open basin through its actual neighborhood filter.",
+    "Continuity of F^[m] and MapClusterPt.frequently produce an actual ORIGINAL orbit index n with F^[m](F^[n]p) in that basin.",
+    "iterate_add_apply and exact finite-tail Tendsto equivalence prove WHOLE-orbit attraction.",
+    "Only topological hypotheses in the generic helper; no Hausdorff, compactness, periodicity or original-entry conclusion assumed. Actual all-pairs client derives its compact cluster and axis attraction separately."
+  ],
+  "new_compiler_or_source_edits_by_reviewer": false
+}

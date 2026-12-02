@@ -1,0 +1,1688 @@
+{
+  "recorded_utc": "2026-11-17T09:43:40.872388+00:00",
+  "status": "PASS_AUTHOR_INDEPENDENT_MAIN_BOTH_PRIVATE_SOURCES_ACTUAL_LEDGERS_OBJECTS_AND_RAW_LOG_RECONCILIATION",
+  "manifest_sha256": "b1c251027c1e561726ef6180e0852e785e7c42f99f31a9d76761cdef050e2f17",
+  "main_source_checks": {
+    "lean/general/dynamics/Cycle.lean": true,
+    "lean/general/dynamics/Dynamics.lean": true,
+    "lean/general/projective_reduction/ProjectiveReduction.lean": true,
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedParameters.lean": true,
+    "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean": true,
+    "lean/2xn/conditional_kappa_sign/GramMoments.lean": true,
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteSums.lean": true,
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedResponse.lean": true,
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteTrace.lean": true,
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedHistory.lean": true,
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedSqrtResponse.lean": true,
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteLoss.lean": true,
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedContinuity.lean": true,
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedCompact.lean": true,
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedStorageLower.lean": true,
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedTrace.lean": true,
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedConvergence.lean": true,
+    "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean": true,
+    "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean": true,
+    "lean/general/marginal_overlap_convergence/LogPath.lean": true,
+    "lean/general/marginal_overlap_convergence/Oscillation.lean": true,
+    "lean/general/marginal_overlap_convergence/GlobalConvergence.lean": true,
+    "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean": true,
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedAllPairs.lean": true,
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedOriginal.lean": true,
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedGauge.lean": true,
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedRank.lean": true,
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedSymmetricClients.lean": true,
+    "code/general/weighted_diagonal_dominant_convergence/check_lean.sh": true,
+    "code/general/lean/check.sh": true,
+    "proofs/general/weighted_diagonal_dominant_convergence/PROOF.md": true,
+    "proofs/general/weighted_diagonal_dominant_convergence/FORMAL_ROUTE.md": true,
+    "proofs/general/diagonal_dominant_symmetric_convergence/TRACE_ENTROPY_INEQUALITY.md": true,
+    "proofs/general/diagonal_dominant_symmetric_convergence/PROOF.md": true,
+    "results/general/weighted_diagonal_dominant_convergence/ANALYTIC_SOURCE_MANIFEST.json": true,
+    "results/general/diagonal_dominant_symmetric_convergence/ANALYTIC_SOURCE_MANIFEST.json": true,
+    "results/general/weighted_diagonal_dominant_convergence/AGENT3_FORMAL_ROUTE_SOURCE_CHECK.json": true,
+    "results/general/weighted_diagonal_dominant_convergence/ROOT_FORMAL_ROUTE_FINAL_GATES.json": true,
+    "results/general/weighted_diagonal_dominant_convergence/ROOT_FORMAL_ROUTE_AUDIT.json": true,
+    "results/general/weighted_diagonal_dominant_convergence/AGENT2_FORMAL_ROUTE_AUDIT.json": true,
+    "results/general/weighted_diagonal_dominant_convergence/AGENT4_FORMAL_ROUTE_AUDIT.json": true
+  },
+  "both_private_source_checks": {
+    "Agent3": {
+      "lean/general/dynamics/Cycle.lean": true,
+      "lean/general/dynamics/Dynamics.lean": true,
+      "lean/general/projective_reduction/ProjectiveReduction.lean": true,
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedParameters.lean": true,
+      "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean": true,
+      "lean/2xn/conditional_kappa_sign/GramMoments.lean": true,
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteSums.lean": true,
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedResponse.lean": true,
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteTrace.lean": true,
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedHistory.lean": true,
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedSqrtResponse.lean": true,
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteLoss.lean": true,
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedContinuity.lean": true,
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedCompact.lean": true,
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedStorageLower.lean": true,
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedTrace.lean": true,
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedConvergence.lean": true,
+      "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean": true,
+      "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean": true,
+      "lean/general/marginal_overlap_convergence/LogPath.lean": true,
+      "lean/general/marginal_overlap_convergence/Oscillation.lean": true,
+      "lean/general/marginal_overlap_convergence/GlobalConvergence.lean": true,
+      "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean": true,
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedAllPairs.lean": true,
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedOriginal.lean": true,
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedGauge.lean": true,
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedRank.lean": true,
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedSymmetricClients.lean": true,
+      "code/general/weighted_diagonal_dominant_convergence/check_lean.sh": true,
+      "code/general/lean/check.sh": true,
+      "proofs/general/weighted_diagonal_dominant_convergence/PROOF.md": true,
+      "proofs/general/weighted_diagonal_dominant_convergence/FORMAL_ROUTE.md": true,
+      "proofs/general/diagonal_dominant_symmetric_convergence/TRACE_ENTROPY_INEQUALITY.md": true,
+      "proofs/general/diagonal_dominant_symmetric_convergence/PROOF.md": true,
+      "results/general/weighted_diagonal_dominant_convergence/ANALYTIC_SOURCE_MANIFEST.json": true,
+      "results/general/diagonal_dominant_symmetric_convergence/ANALYTIC_SOURCE_MANIFEST.json": true,
+      "results/general/weighted_diagonal_dominant_convergence/AGENT3_FORMAL_ROUTE_SOURCE_CHECK.json": true,
+      "results/general/weighted_diagonal_dominant_convergence/ROOT_FORMAL_ROUTE_FINAL_GATES.json": true,
+      "results/general/weighted_diagonal_dominant_convergence/ROOT_FORMAL_ROUTE_AUDIT.json": true,
+      "results/general/weighted_diagonal_dominant_convergence/AGENT2_FORMAL_ROUTE_AUDIT.json": true,
+      "results/general/weighted_diagonal_dominant_convergence/AGENT4_FORMAL_ROUTE_AUDIT.json": true
+    },
+    "Root": {
+      "lean/general/dynamics/Cycle.lean": true,
+      "lean/general/dynamics/Dynamics.lean": true,
+      "lean/general/projective_reduction/ProjectiveReduction.lean": true,
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedParameters.lean": true,
+      "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean": true,
+      "lean/2xn/conditional_kappa_sign/GramMoments.lean": true,
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteSums.lean": true,
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedResponse.lean": true,
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteTrace.lean": true,
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedHistory.lean": true,
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedSqrtResponse.lean": true,
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteLoss.lean": true,
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedContinuity.lean": true,
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedCompact.lean": true,
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedStorageLower.lean": true,
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedTrace.lean": true,
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedConvergence.lean": true,
+      "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean": true,
+      "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean": true,
+      "lean/general/marginal_overlap_convergence/LogPath.lean": true,
+      "lean/general/marginal_overlap_convergence/Oscillation.lean": true,
+      "lean/general/marginal_overlap_convergence/GlobalConvergence.lean": true,
+      "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean": true,
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedAllPairs.lean": true,
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedOriginal.lean": true,
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedGauge.lean": true,
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedRank.lean": true,
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedSymmetricClients.lean": true,
+      "code/general/weighted_diagonal_dominant_convergence/check_lean.sh": true,
+      "code/general/lean/check.sh": true,
+      "proofs/general/weighted_diagonal_dominant_convergence/PROOF.md": true,
+      "proofs/general/weighted_diagonal_dominant_convergence/FORMAL_ROUTE.md": true,
+      "proofs/general/diagonal_dominant_symmetric_convergence/TRACE_ENTROPY_INEQUALITY.md": true,
+      "proofs/general/diagonal_dominant_symmetric_convergence/PROOF.md": true,
+      "results/general/weighted_diagonal_dominant_convergence/ANALYTIC_SOURCE_MANIFEST.json": true,
+      "results/general/diagonal_dominant_symmetric_convergence/ANALYTIC_SOURCE_MANIFEST.json": true,
+      "results/general/weighted_diagonal_dominant_convergence/AGENT3_FORMAL_ROUTE_SOURCE_CHECK.json": true,
+      "results/general/weighted_diagonal_dominant_convergence/ROOT_FORMAL_ROUTE_FINAL_GATES.json": true,
+      "results/general/weighted_diagonal_dominant_convergence/ROOT_FORMAL_ROUTE_AUDIT.json": true,
+      "results/general/weighted_diagonal_dominant_convergence/AGENT2_FORMAL_ROUTE_AUDIT.json": true,
+      "results/general/weighted_diagonal_dominant_convergence/AGENT4_FORMAL_ROUTE_AUDIT.json": true
+    }
+  },
+  "actual_private_compiler_ledgers": {
+    "Agent3": {
+      "ordered_modules": [
+        "lean/general/dynamics/Cycle.lean",
+        "lean/general/dynamics/Dynamics.lean",
+        "lean/general/projective_reduction/ProjectiveReduction.lean",
+        "lean/general/weighted_diagonal_dominant_convergence/WeightedParameters.lean",
+        "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean",
+        "lean/2xn/conditional_kappa_sign/GramMoments.lean",
+        "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteSums.lean",
+        "lean/general/weighted_diagonal_dominant_convergence/WeightedResponse.lean",
+        "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteTrace.lean",
+        "lean/general/weighted_diagonal_dominant_convergence/WeightedHistory.lean",
+        "lean/general/weighted_diagonal_dominant_convergence/WeightedSqrtResponse.lean",
+        "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteLoss.lean",
+        "lean/general/weighted_diagonal_dominant_convergence/WeightedContinuity.lean",
+        "lean/general/weighted_diagonal_dominant_convergence/WeightedCompact.lean",
+        "lean/general/weighted_diagonal_dominant_convergence/WeightedStorageLower.lean",
+        "lean/general/weighted_diagonal_dominant_convergence/WeightedTrace.lean",
+        "lean/general/weighted_diagonal_dominant_convergence/WeightedConvergence.lean",
+        "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean",
+        "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean",
+        "lean/general/marginal_overlap_convergence/LogPath.lean",
+        "lean/general/marginal_overlap_convergence/Oscillation.lean",
+        "lean/general/marginal_overlap_convergence/GlobalConvergence.lean",
+        "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean",
+        "lean/general/weighted_diagonal_dominant_convergence/WeightedAllPairs.lean",
+        "lean/general/weighted_diagonal_dominant_convergence/WeightedOriginal.lean",
+        "lean/general/weighted_diagonal_dominant_convergence/WeightedGauge.lean",
+        "lean/general/weighted_diagonal_dominant_convergence/WeightedRank.lean",
+        "lean/general/weighted_diagonal_dominant_convergence/WeightedSymmetricClients.lean"
+      ],
+      "ordered_exits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "literal_order_and_28_zero_exits": true
+    },
+    "Root": {
+      "ordered_modules": [
+        "lean/general/dynamics/Cycle.lean",
+        "lean/general/dynamics/Dynamics.lean",
+        "lean/general/projective_reduction/ProjectiveReduction.lean",
+        "lean/general/weighted_diagonal_dominant_convergence/WeightedParameters.lean",
+        "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean",
+        "lean/2xn/conditional_kappa_sign/GramMoments.lean",
+        "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteSums.lean",
+        "lean/general/weighted_diagonal_dominant_convergence/WeightedResponse.lean",
+        "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteTrace.lean",
+        "lean/general/weighted_diagonal_dominant_convergence/WeightedHistory.lean",
+        "lean/general/weighted_diagonal_dominant_convergence/WeightedSqrtResponse.lean",
+        "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteLoss.lean",
+        "lean/general/weighted_diagonal_dominant_convergence/WeightedContinuity.lean",
+        "lean/general/weighted_diagonal_dominant_convergence/WeightedCompact.lean",
+        "lean/general/weighted_diagonal_dominant_convergence/WeightedStorageLower.lean",
+        "lean/general/weighted_diagonal_dominant_convergence/WeightedTrace.lean",
+        "lean/general/weighted_diagonal_dominant_convergence/WeightedConvergence.lean",
+        "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean",
+        "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean",
+        "lean/general/marginal_overlap_convergence/LogPath.lean",
+        "lean/general/marginal_overlap_convergence/Oscillation.lean",
+        "lean/general/marginal_overlap_convergence/GlobalConvergence.lean",
+        "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean",
+        "lean/general/weighted_diagonal_dominant_convergence/WeightedAllPairs.lean",
+        "lean/general/weighted_diagonal_dominant_convergence/WeightedOriginal.lean",
+        "lean/general/weighted_diagonal_dominant_convergence/WeightedGauge.lean",
+        "lean/general/weighted_diagonal_dominant_convergence/WeightedRank.lean",
+        "lean/general/weighted_diagonal_dominant_convergence/WeightedSymmetricClients.lean"
+      ],
+      "ordered_exits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "literal_order_and_28_zero_exits": true
+    }
+  },
+  "all28_nonempty_objects": {
+    "Agent3": {
+      "lean/general/dynamics/Cycle.lean": {
+        "sha256": "61d873b90cbbec8d3e206db89355d2b291ad1bfb5651e662802c7eb227faef1a",
+        "bytes": 257632
+      },
+      "lean/general/dynamics/Dynamics.lean": {
+        "sha256": "dab06c5e1f452590b3d5ae900276239e5ede618c8e587c6d78b9baf9e732f0a9",
+        "bytes": 249920
+      },
+      "lean/general/projective_reduction/ProjectiveReduction.lean": {
+        "sha256": "cecaa73ee626b1f59674e46e74f443b621b86b86a54766d58badc2ed0b872b15",
+        "bytes": 859224
+      },
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedParameters.lean": {
+        "sha256": "908f2e6b0d64381dd05fdf82b6e71409e988f3dac4ebc6210c4507492ee69677",
+        "bytes": 189472
+      },
+      "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean": {
+        "sha256": "847c7485bfa239dd8e044d982e1f2991c42d7971ff94886e747e2767f543b334",
+        "bytes": 799328
+      },
+      "lean/2xn/conditional_kappa_sign/GramMoments.lean": {
+        "sha256": "1b3dfd100a17949c7d44c3488e8aad43ff40acca843688341c17d4cee9210b73",
+        "bytes": 619672
+      },
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteSums.lean": {
+        "sha256": "7ccc11400e4ca39431bef5e366c5dc9b6b3239a9a1125fc9c683cf9457a61325",
+        "bytes": 365720
+      },
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedResponse.lean": {
+        "sha256": "17f140d8f0a6e65b07d1454e973d7ff78cc67a4c43be3d996c845a1bddd66d62",
+        "bytes": 417680
+      },
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteTrace.lean": {
+        "sha256": "0ea51fe80fe38fb7e6b3d708952c645a5d392fb2a7473cd5517e5bf092cc640d",
+        "bytes": 556968
+      },
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedHistory.lean": {
+        "sha256": "43c0c2c5466e50d5cc712c4d241c8d211e56bce8eaffece456e510825436be36",
+        "bytes": 248992
+      },
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedSqrtResponse.lean": {
+        "sha256": "d8917f33bbbbbc64071b56967268666fe4ad2134e416ca7370ddef876679b9c1",
+        "bytes": 1259496
+      },
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteLoss.lean": {
+        "sha256": "5f06baf25f637ba46e53eeefad16ecb808ebb552cdfd0ed0bcb4ee7f92cd48c7",
+        "bytes": 572472
+      },
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedContinuity.lean": {
+        "sha256": "eff6f1e8082cf48ff985a2718c3b7f939a3af8b636e38cfb553258d7dd8df3e7",
+        "bytes": 135504
+      },
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedCompact.lean": {
+        "sha256": "1688283baa782ba6c5aea69134523142d7c71b3bfebdd1489f7ac16a3150f566",
+        "bytes": 476232
+      },
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedStorageLower.lean": {
+        "sha256": "99511f5ac35bdeaad0359ec2f70e1065140d329d5a0314baddaef15cf5a3769e",
+        "bytes": 251400
+      },
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedTrace.lean": {
+        "sha256": "e1602094c615798b1d4d00792d24dd9b93fce052f80fa52621e19ea46eb5e0de",
+        "bytes": 417000
+      },
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedConvergence.lean": {
+        "sha256": "8a9d36c43db4cc8e2994daeee388541448fad03afd77f1a2c44b10a4ec84cb2f",
+        "bytes": 190264
+      },
+      "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean": {
+        "sha256": "43f3013ab86c5eb10986ca837f3d936dd94db5ea8ba258b6b83aac77fde4f060",
+        "bytes": 398328
+      },
+      "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean": {
+        "sha256": "fce96f82591b9c5058e2d54d0564768256e05cb5d7054d1cf927741fd374c59d",
+        "bytes": 272936
+      },
+      "lean/general/marginal_overlap_convergence/LogPath.lean": {
+        "sha256": "66ac2a99415214890d3aed5f85d1c8be07c8369146a1fb98a0e9bf5739798e2c",
+        "bytes": 493176
+      },
+      "lean/general/marginal_overlap_convergence/Oscillation.lean": {
+        "sha256": "fddbed53ad4b184528dbfacc986d52a47706af93fe98b9e2460a2c6b17b8c1d7",
+        "bytes": 264680
+      },
+      "lean/general/marginal_overlap_convergence/GlobalConvergence.lean": {
+        "sha256": "17f598c1edcf9e936578f532bf207fc10514b689bfd9de27f6e50c6363ea17f0",
+        "bytes": 358784
+      },
+      "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean": {
+        "sha256": "562d92bcdbeafc4fcb971382809033a9f653a95c8a0a448f5227cc025dc3a78b",
+        "bytes": 199696
+      },
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedAllPairs.lean": {
+        "sha256": "b02d622d83c9279e36bff2b191d6acbfd31c762b5185823aeeb4753dcb45c208",
+        "bytes": 96744
+      },
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedOriginal.lean": {
+        "sha256": "3f102116e447084b3291c1927b693caeea154b3b97ab3a8796f7b7b781227673",
+        "bytes": 182128
+      },
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedGauge.lean": {
+        "sha256": "07c58cfa7827e5b138894c9d4decc5ef3e523cfc9e761dce6e7dc09da11e581e",
+        "bytes": 427920
+      },
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedRank.lean": {
+        "sha256": "d0449d02c2f05ee25c4b782498d58417513e3ce9bfdcdbab8d08122923b95118",
+        "bytes": 244688
+      },
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedSymmetricClients.lean": {
+        "sha256": "e2612805e8c46bb94d040ca266ac53e9cc12aa790189f7157b36440715b38915",
+        "bytes": 449136
+      }
+    },
+    "Root": {
+      "lean/general/dynamics/Cycle.lean": {
+        "sha256": "61d873b90cbbec8d3e206db89355d2b291ad1bfb5651e662802c7eb227faef1a",
+        "bytes": 257632
+      },
+      "lean/general/dynamics/Dynamics.lean": {
+        "sha256": "dab06c5e1f452590b3d5ae900276239e5ede618c8e587c6d78b9baf9e732f0a9",
+        "bytes": 249920
+      },
+      "lean/general/projective_reduction/ProjectiveReduction.lean": {
+        "sha256": "cecaa73ee626b1f59674e46e74f443b621b86b86a54766d58badc2ed0b872b15",
+        "bytes": 859224
+      },
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedParameters.lean": {
+        "sha256": "908f2e6b0d64381dd05fdf82b6e71409e988f3dac4ebc6210c4507492ee69677",
+        "bytes": 189472
+      },
+      "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean": {
+        "sha256": "847c7485bfa239dd8e044d982e1f2991c42d7971ff94886e747e2767f543b334",
+        "bytes": 799328
+      },
+      "lean/2xn/conditional_kappa_sign/GramMoments.lean": {
+        "sha256": "1b3dfd100a17949c7d44c3488e8aad43ff40acca843688341c17d4cee9210b73",
+        "bytes": 619672
+      },
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteSums.lean": {
+        "sha256": "7ccc11400e4ca39431bef5e366c5dc9b6b3239a9a1125fc9c683cf9457a61325",
+        "bytes": 365720
+      },
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedResponse.lean": {
+        "sha256": "17f140d8f0a6e65b07d1454e973d7ff78cc67a4c43be3d996c845a1bddd66d62",
+        "bytes": 417680
+      },
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteTrace.lean": {
+        "sha256": "0ea51fe80fe38fb7e6b3d708952c645a5d392fb2a7473cd5517e5bf092cc640d",
+        "bytes": 556968
+      },
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedHistory.lean": {
+        "sha256": "43c0c2c5466e50d5cc712c4d241c8d211e56bce8eaffece456e510825436be36",
+        "bytes": 248992
+      },
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedSqrtResponse.lean": {
+        "sha256": "d8917f33bbbbbc64071b56967268666fe4ad2134e416ca7370ddef876679b9c1",
+        "bytes": 1259496
+      },
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteLoss.lean": {
+        "sha256": "5f06baf25f637ba46e53eeefad16ecb808ebb552cdfd0ed0bcb4ee7f92cd48c7",
+        "bytes": 572472
+      },
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedContinuity.lean": {
+        "sha256": "eff6f1e8082cf48ff985a2718c3b7f939a3af8b636e38cfb553258d7dd8df3e7",
+        "bytes": 135504
+      },
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedCompact.lean": {
+        "sha256": "1688283baa782ba6c5aea69134523142d7c71b3bfebdd1489f7ac16a3150f566",
+        "bytes": 476232
+      },
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedStorageLower.lean": {
+        "sha256": "99511f5ac35bdeaad0359ec2f70e1065140d329d5a0314baddaef15cf5a3769e",
+        "bytes": 251400
+      },
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedTrace.lean": {
+        "sha256": "e1602094c615798b1d4d00792d24dd9b93fce052f80fa52621e19ea46eb5e0de",
+        "bytes": 417000
+      },
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedConvergence.lean": {
+        "sha256": "8a9d36c43db4cc8e2994daeee388541448fad03afd77f1a2c44b10a4ec84cb2f",
+        "bytes": 190264
+      },
+      "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean": {
+        "sha256": "43f3013ab86c5eb10986ca837f3d936dd94db5ea8ba258b6b83aac77fde4f060",
+        "bytes": 398328
+      },
+      "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean": {
+        "sha256": "fce96f82591b9c5058e2d54d0564768256e05cb5d7054d1cf927741fd374c59d",
+        "bytes": 272936
+      },
+      "lean/general/marginal_overlap_convergence/LogPath.lean": {
+        "sha256": "66ac2a99415214890d3aed5f85d1c8be07c8369146a1fb98a0e9bf5739798e2c",
+        "bytes": 493176
+      },
+      "lean/general/marginal_overlap_convergence/Oscillation.lean": {
+        "sha256": "fddbed53ad4b184528dbfacc986d52a47706af93fe98b9e2460a2c6b17b8c1d7",
+        "bytes": 264680
+      },
+      "lean/general/marginal_overlap_convergence/GlobalConvergence.lean": {
+        "sha256": "17f598c1edcf9e936578f532bf207fc10514b689bfd9de27f6e50c6363ea17f0",
+        "bytes": 358784
+      },
+      "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean": {
+        "sha256": "562d92bcdbeafc4fcb971382809033a9f653a95c8a0a448f5227cc025dc3a78b",
+        "bytes": 199696
+      },
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedAllPairs.lean": {
+        "sha256": "b02d622d83c9279e36bff2b191d6acbfd31c762b5185823aeeb4753dcb45c208",
+        "bytes": 96744
+      },
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedOriginal.lean": {
+        "sha256": "3f102116e447084b3291c1927b693caeea154b3b97ab3a8796f7b7b781227673",
+        "bytes": 182128
+      },
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedGauge.lean": {
+        "sha256": "07c58cfa7827e5b138894c9d4decc5ef3e523cfc9e761dce6e7dc09da11e581e",
+        "bytes": 427920
+      },
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedRank.lean": {
+        "sha256": "d0449d02c2f05ee25c4b782498d58417513e3ce9bfdcdbab8d08122923b95118",
+        "bytes": 244688
+      },
+      "lean/general/weighted_diagonal_dominant_convergence/WeightedSymmetricClients.lean": {
+        "sha256": "e2612805e8c46bb94d040ca266ac53e9cc12aa790189f7157b36440715b38915",
+        "bytes": 449136
+      }
+    }
+  },
+  "all28_object_bytes_identical": true,
+  "both_raw_logs": {
+    "Agent3": {
+      "path": ".work/agent3-weighted-cold.log",
+      "sha256": "f9f3771462bcfd5d1e4dad66a0b07df5222c4374862dc6045854576f9a7f2997",
+      "raw_reports": [
+        {
+          "name": "BDRS.ProjectiveReduction.R1_original",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.ProjectiveReduction.R2_original",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.ProjectiveReduction.R3_orbit",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.ProjectiveReduction.R3_start",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.ProjectiveReduction.original_has_recurrence",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.kernel_pos",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.kernel_rowDen",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.ConditionalMoments.three_minor_identities",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.ConditionalMoments.quotient_numerator_identity",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.ConditionalMoments.quadratic_product_identity",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.ConditionalMoments.gram_posSemidef",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.ConditionalMoments.minor_pos",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.ConditionalMoments.hankel_nonneg",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.ConditionalMoments.hankel_pos",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.cauchy_sqrt_div",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.cauchy_ratio_product",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.log_mean_eq_constant",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.weighted_response",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.responseRatio_mean",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.response_input_ratio",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.reciprocalMean_lower",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.finiteTrace_lower",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.history_produced",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.historyA_as_ratio",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.history_next_ratio",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.sqrtResponse_hasDerivAt",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.sqrtResponseSlope_lower",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.sqrtResponse_strictMono",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.sqrtResponse_sq_gap",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.response_rootDefect_bound",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.finiteLoss_nonneg",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.finiteLoss_eq_zero_iff",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.finiteLoss_continuousAt",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.history_pair_mem_tail",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.log_reciprocal_row_lower",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.mean_log_reciprocal_row_lower",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.storage_lower",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.historyGamma_drift",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.historyGamma_lower",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.history_loss_tendsto_zero",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.history_pair_converges",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.weighted_history_profile_converges",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.OverlapPrimitives.common_row_difference_bound",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.OverlapPrimitives.inertial_error_tendsto_zero",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.OverlapPrimitives.inertial_error_geometric",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.PosteriorOverlap.posterior_jacobian_difference_bound",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.PosteriorOverlap.logMap_difference_bound",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.Oscillation.normalized_inertial_converges",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.MarginalOverlap.marginal_overlap_bdrs_converges",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.RankTwoNeighborhood.logPairMap_iterate_history",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.RankTwoNeighborhood.anchoredLog_tendsto_of_profile_limit",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.RankTwoNeighborhood.every_pair_has_positive_history",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.weighted_all_pairs_attracted",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.weighted_original_limit",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.weighted_original_converges",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.gauged_response",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.gauged_history_profile_converges",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.weighted_gauged_original_limit",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.weighted_gauged_original_converges",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.weighted_kernel_rank",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.weighted_gauged_rank",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.heterogeneous_original_limit",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.heterogeneous_limit_positive_factors",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.heterogeneous_kernel_rank",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.uniform_original_limit",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.uniform_limit_positive_factors",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.uniform_kernel_rank",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "raw_report_count": 67,
+      "unique_report_count": 67,
+      "all45_named_tops_exact_Std3": true
+    },
+    "Root": {
+      "path": ".work/root-weighted-cold-20261117.log",
+      "sha256": "f9f3771462bcfd5d1e4dad66a0b07df5222c4374862dc6045854576f9a7f2997",
+      "raw_reports": [
+        {
+          "name": "BDRS.ProjectiveReduction.R1_original",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.ProjectiveReduction.R2_original",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.ProjectiveReduction.R3_orbit",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.ProjectiveReduction.R3_start",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.ProjectiveReduction.original_has_recurrence",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.kernel_pos",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.kernel_rowDen",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.ConditionalMoments.three_minor_identities",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.ConditionalMoments.quotient_numerator_identity",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.ConditionalMoments.quadratic_product_identity",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.ConditionalMoments.gram_posSemidef",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.ConditionalMoments.minor_pos",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.ConditionalMoments.hankel_nonneg",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.ConditionalMoments.hankel_pos",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.cauchy_sqrt_div",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.cauchy_ratio_product",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.log_mean_eq_constant",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.weighted_response",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.responseRatio_mean",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.response_input_ratio",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.reciprocalMean_lower",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.finiteTrace_lower",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.history_produced",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.historyA_as_ratio",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.history_next_ratio",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.sqrtResponse_hasDerivAt",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.sqrtResponseSlope_lower",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.sqrtResponse_strictMono",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.sqrtResponse_sq_gap",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.response_rootDefect_bound",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.finiteLoss_nonneg",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.finiteLoss_eq_zero_iff",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.finiteLoss_continuousAt",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.history_pair_mem_tail",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.log_reciprocal_row_lower",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.mean_log_reciprocal_row_lower",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.storage_lower",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.historyGamma_drift",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.historyGamma_lower",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.history_loss_tendsto_zero",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.history_pair_converges",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.weighted_history_profile_converges",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.OverlapPrimitives.common_row_difference_bound",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.OverlapPrimitives.inertial_error_tendsto_zero",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.OverlapPrimitives.inertial_error_geometric",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.PosteriorOverlap.posterior_jacobian_difference_bound",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.PosteriorOverlap.logMap_difference_bound",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.Oscillation.normalized_inertial_converges",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.MarginalOverlap.marginal_overlap_bdrs_converges",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.RankTwoNeighborhood.logPairMap_iterate_history",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.RankTwoNeighborhood.anchoredLog_tendsto_of_profile_limit",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.RankTwoNeighborhood.every_pair_has_positive_history",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.weighted_all_pairs_attracted",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.weighted_original_limit",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.weighted_original_converges",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.gauged_response",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.gauged_history_profile_converges",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.weighted_gauged_original_limit",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.weighted_gauged_original_converges",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.weighted_kernel_rank",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.weighted_gauged_rank",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.heterogeneous_original_limit",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.heterogeneous_limit_positive_factors",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.heterogeneous_kernel_rank",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.uniform_original_limit",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.uniform_limit_positive_factors",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "BDRS.WeightedDiagonalDominant.uniform_kernel_rank",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "raw_report_count": 67,
+      "unique_report_count": 67,
+      "all45_named_tops_exact_Std3": true
+    }
+  },
+  "logs_and_all67_raw_reports_byte_identical": true,
+  "prior_frozen_checks": [
+    {
+      "manifest": "results/general/symmetric_complement_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "80a6e0440329db5ba1cb249c32a73832adaf320916f11e24ff6202b695dbd7a6",
+      "entries_checked": 153,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/3x3/symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "08a6001fc7cb630386127e5cffe2919291a57c1f05e93a979651a1d5281c4f98",
+      "entries_checked": 141,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/symmetric_complement_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "be1bda886e58d497ac9e8b56c66a17f2d4d4a90bf5faf923c16d07c9b281d841",
+      "entries_checked": 13,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/3x3/directed_path_boundary_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "6e58d9fdfbc6c18026526c3ad3e898ea95f194efe96c1d371292fba46f0c1b42",
+      "entries_checked": 24,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/3x3/diagonal_trace_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "ac1b6a6f1a72969eee0f8d792f35098dbd3759ed09bab4c9ad1ab83d992bb4c5",
+      "entries_checked": 68,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/rank_two_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+      "entries_checked": 132,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/finite_iterate_convergence_certificate/TERMINAL_ENTRY_LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c9901e6d3be7fdbafd4e775415dc01393e5f47b1865d91ec4b651f9df8dab09",
+      "entries_checked": 153,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/produced_posterior_kinetic_payment/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb",
+      "entries_checked": 26,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/three_block_symmetric_complement_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "ca79a1d36a5f1d2fe576f64a901a9227fa12e2c72347df8a43c6b0672d02ae53",
+      "entries_checked": 8,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/three_block_symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "8aef531f417cfd7bbe7685e2e9d5d66c7949e368f9e1df7805fa0cef18a042cd",
+      "entries_checked": 183,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/mxn/positive_column_splitting/LEAN_ALL_SHAPES_SOURCE_MANIFEST.json",
+      "sha256": "572df8054054e5bc4e077345cd721a9d1b2b75a8e64a5dbe1aaa18256e09bea8",
+      "entries_checked": 79,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/diagonal_dominant_symmetric_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "f519435d9461edba05dfbb2807f0336c3213fdd29a37244a2496db63a5c41380",
+      "entries_checked": 16,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/weighted_diagonal_dominant_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "dd6d79e2c6749087712d78b966f1c29be1139d35f170468e6d19d1cc19d4a429",
+      "entries_checked": 13,
+      "mismatches": []
+    }
+  ],
+  "prior_reference_entries_checked_with_overlap": 1009,
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "process_terminal_ownership": {
+    "Agent3": {
+      "handle": 75840,
+      "actual_exit": 0,
+      "terminal_consumed": true,
+      "started_utc": "2026-11-17T09:34:55.757827Z",
+      "stopped_utc": "2026-11-17T09:36:40.193639Z",
+      "evidence": "Actual owned tool terminal result consumed by Agent3."
+    },
+    "Root": {
+      "handle": 34937,
+      "actual_exit": 0,
+      "terminal_consumed": true,
+      "started_utc": "2026-11-17T09:39:20.017589Z",
+      "stopped_utc": "2026-11-17T09:41:04.765706Z",
+      "evidence": "Explicit parent owner terminal/consumption message plus actual root rebuild/final gate; Agent3 did not poll root handle."
+    }
+  }
+}

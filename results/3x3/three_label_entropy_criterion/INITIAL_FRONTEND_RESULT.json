@@ -1,0 +1,28 @@
+{
+  "stage": "UNKNOWN",
+  "owner": "Root",
+  "started_utc": "2026-11-17T11:40:28.364637+00:00",
+  "pid": 3,
+  "route_sha256": "1433efe527a1fcd97e53dd6edc3db96fb1f8dd5c2bbdc73b9f9c2ef74fa3be07",
+  "source_pins": {
+    ".work/root-three-label-entropy-query.py": "daefaf8cf884667961e494ac80593552f525ba9c00eb4549a8ea3139229503a4",
+    ".work/root-three-label-entropy-replay.py": "0ea5d4a443be8a86f765d9d9de95a8ec6811dfd25c22f5beb8dc807a728c6567"
+  },
+  "solver": "Z3 native NLSAT",
+  "solver_version": "5.4.1",
+  "real_variables": 11,
+  "assertions": 27,
+  "planned_solver_checks": 1,
+  "assertion_sha256": "c1776149be914f7f5a6f29f0058c358bc0ae39721df098e324ebd0a815453efd",
+  "solving_workers": 1,
+  "solver_timeout_ms": 300000,
+  "max_memory_mb": 2048,
+  "scope": "One strict finite sufficient entropy criterion; no dynamical/orbit/convergence result.",
+  "solver_stopped_utc": "2026-11-17T11:40:28.367802+00:00",
+  "solver_checks_completed": 1,
+  "solver_elapsed_seconds": 0.000798536988440901,
+  "actual_solver_answer": "unknown",
+  "reason_unknown": "convert goal into cnf before applying nlsat",
+  "verification": "No truth inference and no restart.",
+  "stopped_utc": "2026-11-17T11:40:28.367828+00:00"
+}

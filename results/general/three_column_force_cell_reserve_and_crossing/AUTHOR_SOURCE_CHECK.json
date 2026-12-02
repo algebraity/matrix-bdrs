@@ -1,0 +1,56 @@
+{
+  "recorded_utc": "2026-11-17T15:11:01.916331+00:00",
+  "author_publisher": "Root",
+  "status": "COMPLETE_THREE_PROOF_ACTUAL_RESERVE_AND_CROSSING_PUBLICATION_ALL_NINE_FULL_MATH_CHAINS_SOURCE_SCOPE_PASS",
+  "primary_proofs": [
+    {
+      "path": "proofs/general/three_column_force_cell_reserve_and_crossing/THIRD_TARGET_RESERVE.md",
+      "sha256": "07870a8c34a51dc7173069305a9d1c73d4cce13de39fd0834188a7573a21ae11",
+      "lines": 154,
+      "sections": 4
+    },
+    {
+      "path": "proofs/general/three_column_force_cell_reserve_and_crossing/GUARDED_CROSSING.md",
+      "sha256": "0caf6239757ffa8e1d5e097c38e681bcecee39e67bb7c3913d832b58f8764fb5",
+      "lines": 155,
+      "sections": 4
+    },
+    {
+      "path": "proofs/general/three_column_force_cell_reserve_and_crossing/ORDERED_CROSSING.md",
+      "sha256": "d7e9f303bd6a70645afdd0179c4df21774e0b027d9150fd10459cd4233fe0220",
+      "lines": 162,
+      "sections": 4
+    }
+  ],
+  "historical_initial_source": {
+    "path": "proofs/general/three_column_force_cell_reserve_and_crossing/INITIAL_GUARDED_CROSSING.md",
+    "sha256": "36c1dd7d9ca50b070e4a2f3fda8589d44bc4cc01795e27dcf001379b7e0a3e9a",
+    "lines": 155
+  },
+  "exact_copies_checked": 23,
+  "full_independent_peer_math_chains": 9,
+  "reviewer_sets": {
+    "THIRD_TARGET": [
+      "Agent2",
+      "Agent3",
+      "Agent4"
+    ],
+    "GUARDED": [
+      "Agent2",
+      "Agent3",
+      "Agent4"
+    ],
+    "ORDERED": [
+      "Root",
+      "Agent2",
+      "Agent3"
+    ]
+  },
+  "guarded_revision_scope": "Initial155 source andtwo full initialpeerreviews retained; exactone-sentencewordingclarification, finalpinchainscomplete. No mathematicaldelta.",
+  "full_REPORT_and_VERIFICATION_read": true,
+  "prior_manifests_checked": 32,
+  "prior_reference_entries_with_overlap_checked": 1687,
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "scope": "Actualrankfreepositive m-by-3 extraalphaJeff/2 reserveinsideoldD; observedguardedandwholeorderedhalfcellretainedstepspayfullL+wronggapreserve. Noautomaticguards, globalpolicy orcumulativeS-Dabsorption.",
+  "mathematical_program_solver_CAS_compiler_or_numeric_execution": false
+}

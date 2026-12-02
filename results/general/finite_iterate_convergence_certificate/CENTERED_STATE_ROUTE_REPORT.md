@@ -3,7 +3,8 @@
 Agent2, 2026-11-17 UTC. Full derivation:
 [CENTERED_STATE_ENCLOSURE.md](../../../proofs/general/finite_iterate_convergence_certificate/CENTERED_STATE_ENCLOSURE.md).
 Proof SHA256: `01d3156a8d5a28320ac765a97d9a80a67b7d73c047de5d84832d9b84e7c2ad9a`.
-Independent full paper gates are pending; no new graph code or run.
+Agent3 and Agent4 completed full independent paper gates; root's
+review is recorded separately. No new graph code or run by Agent2.
 
 At each state rectangle, retain the actual natural B and output range,
 evaluate the natural output at its exact dyadic state center with ALL

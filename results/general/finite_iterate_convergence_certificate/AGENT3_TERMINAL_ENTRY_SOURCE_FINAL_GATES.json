@@ -1,0 +1,37 @@
+{
+  "recorded_utc": "2026-11-17T03:03:58.561862+00:00",
+  "status": "ALL THREE COMPLETE SOURCE GATES CLOSED; TWO INDEPENDENT CANONICAL COLD BUILDS RUNNING",
+  "manifest": "results/general/finite_iterate_convergence_certificate/TERMINAL_ENTRY_LEAN_SOURCE_MANIFEST.json",
+  "manifest_sha256": "9c9901e6d3be7fdbafd4e775415dc01393e5f47b1865d91ec4b651f9df8dab09",
+  "all153_frozen_files_unchanged": true,
+  "module_count": 142,
+  "new_body_count": 20,
+  "new_line_count": 2253,
+  "actual_local_import_edges": 205,
+  "named_top_count": 14,
+  "source_gate_receipts": {
+    "ROOT_TERMINAL_ENTRY_LEAN_SOURCE_AUDIT.json": {
+      "sha256": "6764417d88e31f13216c47e471b9699d5a0b01cc8bab9b97660ada995478f0b4",
+      "reported_status": "PASS_FULL_ALL20_BODY_SOURCE_MATH_SCOPE_AND_CANONICAL_CLOSURE_REVIEW"
+    },
+    "AGENT2_TERMINAL_ENTRY_LEAN_AUDIT.md": {
+      "sha256": "6cd18e08bc1901212be6d375f2b05a6e0556519f73f74485b59661fe352a90b7"
+    },
+    "AGENT2_TERMINAL_ENTRY_LEAN_FROZEN_CHECK.json": {
+      "sha256": "c76def0b80711b57dc45435c1407ab29ef79812cbae5853f99bf05805239658a",
+      "reported_status": "PASS"
+    },
+    "AGENT4_TERMINAL_ENTRY_LEAN_AUDIT.json": {
+      "sha256": "b99d211f7552399b50ab4b73a76f159482f0b21f20ce1261cb46c142a31889c5",
+      "reported_status": "PASS_FULL_SEMANTIC_SOURCE_GATE"
+    },
+    "AGENT4_TERMINAL_ENTRY_FROZEN_CHECK.json": {
+      "sha256": "a9263d3017aa908f02342e2f5041216146442f91ec41e868d88eb608f82e29ea",
+      "reported_status": "PASS_ALL_FROZEN_FILES_AND_IMPORTS"
+    }
+  },
+  "own_cold_owned_handle": 37903,
+  "root_cold_owned_handle_reported_by_parent": 39047,
+  "cold_result_claimed": false,
+  "runtime_trace_or_delta20_binding_claimed": false
+}

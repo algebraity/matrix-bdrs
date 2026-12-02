@@ -1,0 +1,9 @@
+{
+  "recorded_utc": "2026-11-17T05:50:50.464681+00:00",
+  "status": "NOTATION_ONLY_ORIGINAL_STEP_INDEX_CLARIFICATION",
+  "source": "proofs/3x3/circulant_cycle_convergence/UNIFORM_SYMMETRIC_LOCAL_BASIN.md",
+  "initial_sha256": "a6a71e7aa343843daefe0a24bbe07605b2898d8793763fa8fa05b41eb0563d85",
+  "final_sha256": "72b4101d08801300f231ecd91e6ad387b625293a86f13b5af746ae73e1b8604c",
+  "initial_archive": ".work/agent3-uniform-symmetric-local-basin-initial-a6a71e7a.md",
+  "sole_delta": "Explicitly defines bare_n=Q_(n+1)^2/Q_n at zero-based original step n>=0, matching the unchanged displayed formula. No mathematical change/code."
+}

@@ -1,0 +1,39 @@
+{
+  "status": "PASS_FULL_SOURCE_COPY_AND_THREE_FINAL_PEER_GATES",
+  "recorded_utc": "2026-11-17T14:42:49.536679+00:00",
+  "proof": {
+    "path": "proofs/general/three_column_force_cell_work/PROOF.md",
+    "sha256": "f4198c25202dfb401cff92d3475ac8e7502b2b1e1001fcc607f0f5ae254c46d8",
+    "lines": 178,
+    "sections": 4
+  },
+  "exact_private_source": {
+    "path": ".work/agent3-three-column-force-cell-work-payment.md",
+    "sha256": "f4198c25202dfb401cff92d3475ac8e7502b2b1e1001fcc607f0f5ae254c46d8"
+  },
+  "copied_receipts": {
+    "ROOT_ANALYTIC_AUDIT.json": {
+      "original": ".work/root-three-column-force-cell-work-payment-audit.json",
+      "sha256": "7f5856664e20200f501576b09ba5caa9e6e3aa682f4ff808686dec2c82efc8d0"
+    },
+    "AGENT2_ANALYTIC_AUDIT.json": {
+      "original": ".work/agent2-three-column-force-cell-work-payment-audit.json",
+      "sha256": "e25715f009dc6da5379ce09b7a9a2ff3c06053d82504f6d5c2089ec2184b555b"
+    },
+    "AGENT4_ANALYTIC_AUDIT.json": {
+      "original": ".work/agent4-three-column-force-cell-work-payment-audit.json",
+      "sha256": "de8f474fa4fb54025739dcb405a3e836fedf6a6a055af164c7e082f18c4d1047"
+    },
+    "AUTHOR_DERIVATION_CHECK.json": {
+      "original": ".work/agent3-three-column-force-cell-work-author-check.json",
+      "sha256": "da7d6201c72f6f0371d56b72cd0b251cf3a1ebceb5539bddef34c4e7d8fd9e1e"
+    },
+    "NOTATION_REVISION.json": {
+      "original": ".work/agent3-force-cell-work-notation-revision.json",
+      "sha256": "b3a9b7017837fcc4338d416b5e6d68df7ad89589bc39c8d37e8fc29201f0a706"
+    }
+  },
+  "revision": "Initial12710986 archived exact; sole prose plus-byte deletion, no mathematics/scope/linecount delta. All three full gates pin FINALf419.",
+  "no_compiler_solver_CAS_or_numerical_execution": true,
+  "old_frozen_source_or_README_edit": false
+}

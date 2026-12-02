@@ -1,0 +1,34 @@
+{
+  "recorded_utc": "2026-11-17T15:01:17.960122+00:00",
+  "reviewer": "Root",
+  "status": "FULL_ACTUAL_WEIGHTED_ENTROPY_RESERVE_PUBLICATION_MATH_SCOPE_COPIES_PINS_OLD_FREEZES_AND_LINKS_PASS",
+  "manifest": {
+    "path": "results/general/weighted_complete_mean_entropy_reserve/ANALYTIC_SOURCE_MANIFEST.json",
+    "sha256": "61692b1f04d2ac71b4f2cd69e7beec786ec77914392e8338725655386efb3559"
+  },
+  "all229line_independent_full_math_history_gate": {
+    "path": ".work/root-weighted-complete-mean-entropy-reserve-audit.json",
+    "sha256": "b07c8108583a36dac55b6eb2f132fe47a684489bb1f5c304e6f2002e358f40fd"
+  },
+  "full_REPORT_and_VERIFICATION_read": true,
+  "files_checked": 14,
+  "proof_and_three_original_peer_copies_byte_identical": true,
+  "all_three_full_math_peer_gates": true,
+  "prior_manifests_checked": 30,
+  "prior_reference_entries_with_overlap_checked": 1653,
+  "weighted_original_analytic13_and_formal41_pins_held": true,
+  "final_local_document_links_checked": 8,
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "scope_checks": [
+    "LiteralallNpositiveweights/b>=0/H_ij=cj+bdelta/matchingoriginalC*c/arbitrarypositivebothseedsandauxiliary/gauges.",
+    "Sameactualrho andcommonWZscale; monomialAMGMrefinespositivecomplete-meanbaselinewithoutmixedrho substitution.",
+    "Honestn>=2 actualKLGammareserve andwholehistoryfiniteness; firstn1onlyfiniteforownstart.",
+    "Uniformdata-onlytailallowanceonlyn>=3 afterTWOproducedprofiles, noactualscale reset.",
+    "Actualsquaredcenteredforceincrementsbudget, notvelocityL1orrawcomponentlimit.",
+    "Separateanalyticquantitativecompanion/Leanpending; completedcoreformaltheoremdoesnotcertifynewbudget.",
+    "Noarbitrarythreeclock/kernelmixture/global signedtransport/forcecellswitchpayment inferred."
+  ],
+  "mathematical_program_solver_CAS_compiler_numeric_execution": false,
+  "metadata_integrity_only": true,
+  "errors": []
+}

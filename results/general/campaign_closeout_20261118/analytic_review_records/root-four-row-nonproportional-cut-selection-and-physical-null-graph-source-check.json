@@ -1,0 +1,58 @@
+{
+  "recorded_utc": "2026-11-18T00:10:33.513723+00:00",
+  "author": "Root /root; Agent4 independently checked the proposed physical-null graph and retained force/old-moment arguments during development; complete proof now supplied before use.",
+  "status": "COMPLETE_PRIVATE_BEFORE_USE_FOUR_ROW_RANK_THREE_NONPROPORTIONAL_CUT_SELECTION_ACTUAL_DOMINANT_AXIS_RETENTION_AND_FIXED_PAIR_OBSERVABILITY_PENDING_THREE_FULL_PEER_GATES",
+  "source": {
+    "path": ".work/root-four-row-nonproportional-cut-selection-and-physical-null-graph.md",
+    "sha256": "93429092cf5c47653624949ee63f804581ba0e799f2722794fec3c69d208c6a5",
+    "lines": 283
+  },
+  "sections": 6,
+  "dependencies": [
+    {
+      "path": ".work/root-four-direction-balanced-label-lift-and-half-root-work.md",
+      "sha256": "febdb9c2d11e4b42a2355405bd49e5c61166feda2d5b7e6bb38bf82cf460cd59",
+      "lines": 431
+    },
+    {
+      "path": ".work/agent4-four-row-hadamard-moving-balanced-point-gain.md",
+      "sha256": "db3ec822c14e350dd33c9ad774db64932bb11f60b0888ddea70cde94468cfc98",
+      "lines": 269
+    },
+    {
+      "path": ".work/agent2-three-row-shared-copy-half-root-reduction.md",
+      "sha256": "16f07d3226b4232f78be7556bacc4bd3b185eea72fccba502eef664fb9c428f1",
+      "lines": 311
+    },
+    {
+      "path": ".work/agent2-binary-chord-force-and-actual-momentum-calibration.md",
+      "sha256": "a458497b40fa12c459137f28d23dd00bfc25d850b2d4e16a052517347db67345",
+      "lines": 234
+    },
+    {
+      "path": "proofs/2xn/global_arc_reflection/CHORD_ENERGY_GLOBAL_CONVERGENCE.md",
+      "sha256": "5b53d553d7bbe857000ea9549ea763da257b8036d7d6a3d7cdced8189f31d85e",
+      "lines": 411
+    },
+    {
+      "path": "proofs/4xn/vanishing_temporal_null_convergence/PROOF.md",
+      "sha256": "fca4ae0aa6d03785749e3aa10c5f0076211f961b68d4b5f730d20bfd7ca82e43",
+      "lines": 246
+    }
+  ],
+  "manual_checks": [
+    "At arbitrary positive a, a root is proportional iff A(a)^T b is constantk. Positivity puts k strictlybetween the TWO b values, so a*(b-k) is a nonzero FULLSUPPORT2+2 nullvector. No accidental use of produced E_pB=0 at unproduced rowbox points. Rank4 rules thisout; rank3 admits atmostone unordered Hadamard nullsigncut.",
+    "Fixed J retainsallcuts unless rank3 nullvector hasfullsupport2+2, inwhichcase exactlythatpossiblecutisomitted. Everyretainedmodel nonproportional onALLpositivefactorstates. Compactoriginalrowbox gives oscA^Tb>=s0, hence 4epss0<=d<=64eps/15 byactualposteriorodds. No Pi proportionalextensionused.",
+    "Exact producedconstraint vT(r/a)=0 holdsatEVERYactualpositiveinput andastar. InHadamardcoords omittedcoordinate solves y_m=logP(yJ)-logN(yJ) globally. Graphpoint t haspositivegroups ofequalmassM, giving exact rowl1derivative max(abs(p0-p1),abs(n2-n3))/M<1. Uniformoncompactprojectedrectangle; straightgraphsegments neednotproduced.",
+    "EveryactualNEWincrement obeys |h_m|<=kappa||hJ||inf withkappa<1, so a dominantnonzeroaxis isALWAYSkept. Sameforpositionrelativeastar. No actualstep or target is changed.",
+    "Actualu=v/a annihilatesA,r andf. Italsoannihilates zeta=r/R-rEr1/R using BOTHproduceda/aold constraints. uTHmissing=.5sumabsu>0. KeptHadamardforcezeros thereforegivefullf0; kepttrueOLDharmonicmoments giveRcommon, allr/noheavypremise.",
+    "Both existing COLUMNH and staticEfibre=Pi+Jhalf havezeroexactlycurrentbalanceandtrueOLDlag=current. Positiveaverages overfixedJ haveuniqueoriginalfixedpairzero. Nonpropcompactmodels/trueinputmargins allowcontinuousboundedEfibre WITHOUTa proportionalvalueextension. Existing411Hstrictloss likewise hasuniquezero; originalcompacttail/localbasincriterion remainsliteral.",
+    "No scalarEfibre unforcedcontraction is assumed here; separatelyannouncedA2309isNOTusedbeforefullgates. Its futurestrictloss mayapplytothedomainonlyafterownproof; HPort/387epsilonbudgetcannotbesubstituted. No signedmean or universalconvergenceclaimed.",
+    "Exactgaugecopy311 handlesgenuinethreerowrank3withfourrownullsupportzeros, soallcutskept. Rank<=2alreadyhandledbyseparatecompleteanalyticLeanproof. Fullatmostfourdirectionobjective remainsopen."
+  ],
+  "mathematical_native_execution": false,
+  "metadata_hash_JSON_only": true,
+  "README_edited": false,
+  "specialized_Lean": false,
+  "universal_at_most_four_row_direction_convergence": "OPEN"
+}

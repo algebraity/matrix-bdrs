@@ -1,0 +1,18 @@
+{
+  "recorded_utc": "2026-11-17T02:43:56.509686+00:00",
+  "reviewer": "root",
+  "status": "PASS_FULL_ANALYTIC_BEFORE_USE",
+  "source": "proofs/general/two_reversible_row_metrics/UNIFORM_CORNER_IMPULSE_BOUNDS.md",
+  "sha256": "0e45f715ac44df60fea5972341dbe1dab2566be3c7360d2926e9cd34e2998fd2",
+  "lines_read": 193,
+  "sections_read": 6,
+  "checks": [
+    "Expanded A_next-2A+A_prev>=2+(A-A_prev)^2/A_prev; finite-subinterval minimum, outward first differences and exact telescoping reciprocal comparison give universal7/2 on every finite block, hence infinite sums.",
+    "Literal star/fork update yields A_i,next>B_i+2 and producedA>2, including the other wall. Domain/prefix indices n>=2 valid on every forward history.",
+    "Star p_i=(1+p0+p1)/A_i,next<3/A_i,next gives common-high total log impulse<=21. Fork w_i=u_i,next/(1-u_i,next)<2/A_i,next gives each high impulse<=7.",
+    "Backward escape derives incoming ordering; decreasing actual trace plus star outgoing ordering gives absolute outgoing diameter<=21+log3 for complete collisions, irrespective of incoming amplitude.",
+    "Fork retains incoming high-high velocity spread. Complete-collision premises and finite-positive/sector transition gaps are explicit; no all-start positive family or unrestrictedrank3 theorem inferred."
+  ],
+  "numeric_or_compiler_executions": 0,
+  "positive_epsilon_global_convergence_claimed": false
+}

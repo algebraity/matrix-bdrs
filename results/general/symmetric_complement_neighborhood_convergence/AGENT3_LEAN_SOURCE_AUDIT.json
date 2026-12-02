@@ -1,0 +1,74 @@
+{
+  "recorded_utc": "2026-11-17T07:34:45.017496+00:00",
+  "reviewer": "Agent3 author",
+  "status": "PASS_COMPLETE_THREE_BODY_SEMANTIC_ACTUAL_API_DRIVER_IMPORT_AND_SOURCE_GATE",
+  "manifest_sha256": "80a6e0440329db5ba1cb249c32a73832adaf320916f11e24ff6202b695dbd7a6",
+  "new_sources_fully_read": {
+    "lean/general/symmetric_complement_neighborhood_convergence/ComplementNeighborhood.lean": {
+      "sha256": "473a440fa027c25755de7cc489b920a67b59d3371fcb1bdde1bb4c6fe5a9a7c6",
+      "line_count": 54
+    },
+    "lean/general/symmetric_complement_neighborhood_convergence/ComplementTargetScale.lean": {
+      "sha256": "b1078fe97a55fa96a29080b0ae0e24c7e746ef1146f7d47ab4c8784020927003",
+      "line_count": 55
+    },
+    "lean/general/symmetric_complement_neighborhood_convergence/PhysicalNeighborhoodFromAllPairs.lean": {
+      "sha256": "c1fd832ef992d8b93310f1e1392eb15c43c41ace648147bff058a8a3e117ae97",
+      "line_count": 98
+    }
+  },
+  "frozen_file_count": 153,
+  "module_count": 142,
+  "actual_local_edges": 215,
+  "actual_dependency_order_verified": true,
+  "canonical_driver_syntax_and_exact_order_verified": true,
+  "top_declaration_and_print_checks": {
+    "BDRS.ComplementNeighborhood.physical_neighborhood_from_allpairs": true,
+    "BDRS.ComplementNeighborhood.uniform_logColumnMap_eq": true,
+    "BDRS.ComplementNeighborhood.uniform_logPairMap_eq": true,
+    "BDRS.ComplementNeighborhood.complement_uniform_fixed_column": true,
+    "BDRS.ComplementNeighborhood.complement_uniform_all_pairs_attracted": true,
+    "BDRS.ComplementNeighborhood.symmetric_complement_all_pairs_neighborhood": true,
+    "BDRS.ComplementNeighborhood.symmetric_complement_original_convergence_neighborhood": true
+  },
+  "inherited_frozen_checks": [
+    {
+      "manifest": "results/3x3/symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "08a6001fc7cb630386127e5cffe2919291a57c1f05e93a979651a1d5281c4f98",
+      "files_checked": 141,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/rank_two_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+      "files_checked": 132,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/symmetric_complement_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "be1bda886e58d497ac9e8b56c66a17f2d4d4a90bf5faf923c16d07c9b281d841",
+      "files_checked": 13,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/finite_iterate_convergence_certificate/TERMINAL_ENTRY_LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c9901e6d3be7fdbafd4e775415dc01393e5f47b1865d91ec4b651f9df8dab09",
+      "files_checked": 153,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/produced_posterior_kinetic_payment/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb",
+      "files_checked": 26,
+      "mismatches": []
+    }
+  ],
+  "semantic_checks": [
+    "Generic actual physical implication explicitly assumes actual base fixed column/ALL-pair attraction and derives physical C1 frame, common absorber, open parameter box, finite robust entry and ambient-open neighborhood.",
+    "Common uniform target scaling cancels exactly in the whole anchored-log pair function, BOTH output and anchor, at every input/anchor.",
+    "Literal positive Ka base derives every helper premise at its ORIGINAL C via fully closed08a6.",
+    "Final nearby original top has only0<=a<1,C>0,derived neighborhood membership,equality of nearby target totals and arbitrary original positive v; SAME H/factors/both individual margins follow from actual canonical history/R1.",
+    "No analytic block-lift6aa or boundarya1/radius/global positive3x3 premise is imported."
+  ],
+  "full_cold_status": "OWN_CANONICAL142_RUNNING_ROOT_SEPARATE"
+}

@@ -1,0 +1,23 @@
+{
+  "status": "PASS_FULL_SEVEN_BODY_SEMANTIC_AND_FROZEN_SOURCE_GATE",
+  "reviewer": "Agent4",
+  "reviewed_utc": "2026-11-17T03:52:49.346773+00:00",
+  "manifest": "results/general/produced_posterior_kinetic_payment/LEAN_SOURCE_MANIFEST.json",
+  "manifest_sha256": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb",
+  "new_sources_read": 7,
+  "new_source_lines_read": 843,
+  "checks": [
+    "ProducedPosteriorBasic derives literal raw mass positivity/sum3, S=z/nu, both actual projections and their SAME-kernel next-row identity with all denominator guards.",
+    "ProducedPosteriorWindow proves projected row mass<=7/3 by missing mass, actual output nu>=3/7 and<=15/7 by finiteFin3 sums, and exact mass ratio<=5 without a rank or contrast premise.",
+    "ProducedHarmonic binds the actual row weighted mean to the bare/current row denominator ratio; exact harmonic response and actual produced trace<=7 follow, with no incoming velocity or bare-column floor premise.",
+    "ProducedKineticEntropy binds the SAME projective J0 through positive rpow/log identities, proves kineticLog>=log3 by normalized entropy, exact product gain exp(3KL), signed work identity, and produced-current payment>=KL-log7.",
+    "ProducedHistoryPayment constructs the actual positive recurrence for every positive initial pair. Its shifted n+1/n+2 payment retains the honest first-produced-current prefix and does not assert the trace bound at arbitrary Q1.",
+    "ProducedOriginalPayment derives common-total response cancellation, literal seed and R3 auxiliary identity at every original time includingzero, originalMass=(C/3)*bareNu and normalized originalKL=bareKL. Its final actual payment applies at original time n+1 for EVERY positive K,C,v, with no supplied history or dynamical budget premise.",
+    "ProducedKineticBounds derives raw KL nonnegativity, actual output log oscillation<=log5, lower harmonic comparison, FORCE-CHANGE and rare-column payments, and a finite original signed ledger keeping EVERY nonfast positive injection.",
+    "The actual OriginalAuxiliaryGain body and reused positivity/mass/recurrence API sources were read. No conditional convergence or asymptotic assumption enters the final physical step theorems.",
+    "All26 frozen hashes,21 driver modules,26 actual local import edges and22 printed tops match; dependency order is topological. All prior153 and elementary17 file pins remain exact. No sorry/admit/customaxiom/unsafe/native_decide source construct occurs."
+  ],
+  "scope": "Universal positive3x3 uniform-target actual produced posterior/harmonic/kinetic/entropy/prefix/original/finite-ledger laws only. No whole-history convergence, incoming-speed coercivity, nearI retention, infinite budget or decay theorem is certified by this package.",
+  "build_status": "This receipt performs no compiler run. Independent whole21 cold rebuild evidence is owned by Root and Agent3 and remains separate.",
+  "execution": "Read-only source/manifest/hash/import scans; no Lean compiler, source imports, numerical, arithmetic-control, interval or solver execution."
+}

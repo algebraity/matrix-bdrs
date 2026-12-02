@@ -1,0 +1,35 @@
+{
+  "recorded_utc": "2026-11-17T11:54:46.054067+00:00",
+  "status": "INCONCLUSIVE_EXACT_FINITE_CRITERION_DIAGNOSTIC_UNKNOWN_NO_MATHEMATICAL_INFERENCE",
+  "files": {
+    "results/3x3/three_label_entropy_criterion/INITIAL_FRONTEND_RESULT.json": "ae5956b52382361cc1ebc87d46268e1a5220069d007ce9c85874b73e0b5977e5",
+    "results/3x3/three_label_entropy_criterion/REPORT.md": "dbb0de7ce561b08bc6f7eca9bb2a02b5c9ed6dd3485f9dbade85551d83d3af74",
+    "results/3x3/three_label_entropy_criterion/CORRECTED_KNOWN_CONTROLS.json": "239528ec02099fcfe448d3ab0a1fe142b9bcc065dc999b6629bf1623e2bb6069",
+    "results/3x3/three_label_entropy_criterion/CORRECTED_RESULT.json": "d5838f0691c8924b9ef16ccf729e817fe3bf49c5874a884b6eab1508f9e9a1ed",
+    "results/3x3/three_label_entropy_criterion/CORRECTED_TERMINAL.json": "1b723904faabf66a77f61932c11973468c29a6a7a945b8564ddc0ff90da535bd",
+    "results/3x3/three_label_entropy_criterion/INITIAL_KNOWN_CONTROLS.json": "2bf8546343804b0debefbda1e9e1d1c15150f28ef9d2b187176ee06dd8c8b825"
+  },
+  "sources_and_gates": {
+    ".work/root-three-label-entropy-query.py": "daefaf8cf884667961e494ac80593552f525ba9c00eb4549a8ea3139229503a4",
+    ".work/root-three-label-entropy-replay.py": "0ea5d4a443be8a86f765d9d9de95a8ec6811dfd25c22f5beb8dc807a728c6567",
+    ".work/root-three-label-entropy-code-final-gates.json": "f0f84cd48fdc913381b772198736edddda902c11799c278717369ed2d1348a49",
+    ".work/root-three-label-entropy-cnf-query.py": "adedf91c040869695d9112c346ba6f8d260674bc3b619074b582459e74fc8265",
+    ".work/root-three-label-entropy-cnf-replay.py": "d2181a590f11ea10a79d6562128531e96f1478c50185a95fd1660511da2bc37f",
+    ".work/root-three-label-entropy-cnf-code-final-gates.json": "f45f11262b23c12ad41f17e2678d5349fc7b8ad65159a17dcf98a99e6914b6b8"
+  },
+  "observed_corrected_process_exit": 0,
+  "actual_solver_answer": "unknown",
+  "reason": "max. memory exceeded",
+  "SAT_candidate_or_candidate_replay": false,
+  "restarts_or_successor_backends": false,
+  "local_links_checked": [
+    ".work/root-three-label-entropy-query-route.md",
+    ".work/agent2-uniform-target-heterogeneous-trace-elimination.md",
+    "results/3x3/three_label_entropy_criterion/INITIAL_FRONTEND_RESULT.json",
+    "results/3x3/three_label_entropy_criterion/CORRECTED_RESULT.json",
+    "results/3x3/three_label_entropy_criterion/CORRECTED_TERMINAL.json",
+    "references/general/z3_native_cnf_preprocessing/FETCH_MANIFEST.json",
+    ".work/root-three-label-entropy-cnf-final-source-manifest.json",
+    ".work/root-three-label-entropy-cnf-code-final-gates.json"
+  ]
+}

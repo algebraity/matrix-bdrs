@@ -1,0 +1,34 @@
+{
+  "recorded_utc": "2026-11-17T08:04:16.042669+00:00",
+  "author": "Root",
+  "status": "COMPLETE_BEFORE_USE_ANALYTIC_PROOF_INDEPENDENT_FULL_GATES_PENDING",
+  "proof": "proofs/3x3/fixed_target_quadratic_energy_increase/PROOF.md",
+  "sha256": "786a6cf88650e6df06fefe011e1484ff2aa2805d57e5adab28aade7b9cf7fe20",
+  "lines": 241,
+  "sections": 6,
+  "claimed_scope": "SAME actual canonical positive complementary3x3 family delta=U^-8, original targets(S,S,S), rational positive auxiliary: precise fixed-target QUADRATIC energy Q5-Q4 divided by logU tends to2/3-(4/9)log(4099/1024)>0. No BDRS nonconvergence or cumulative-work failure.",
+  "dependency_pins": {
+    "proofs/general/two_reversible_row_metrics/RANK_FREE_FIXED_TARGET_SLOW_WORK.md": "a1b46be3bf44d9abd3ac32d5b6bcc3bb73facfcd44cc96764aa50345fd108aa1",
+    "proofs/general/two_reversible_row_metrics/ENTROPIC_COLUMN_WORK.md": "10b98fb6cb7d93c2d7bf299c8a20f43088e71beae9953cb961fcebef33074645",
+    "proofs/general/two_reversible_row_metrics/FIXED_TARGET_CONDITIONAL_CORRELATION_BUDGET.md": "a22167dd56e45d917135c3261c0474c53965947e1f7d5ee227a04998ccc463c4",
+    "proofs/3x3/entropic_column_energy_increase/PROOF.md": "62eb03cb5a57c19f0329f4d6a7e2fb4afc3ecdd00bad74afe19c9170129e4b10",
+    "results/3x3/symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json": "08a6001fc7cb630386127e5cffe2919291a57c1f05e93a979651a1d5281c4f98",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8"
+  },
+  "author_checks": [
+    "Exact ordinary f and canonical original initialization are inherited from already fully reviewed62eb source, restated and checked in full.",
+    "Fixed-target OLD P is exactly conditional information of balanced Pi^c relative to current conditionals, with FIXED c weights. Formula(7) follows from exact row/column sums.",
+    "Uniform-target kinetic factor is1/9 times squared actual output-ratio increment. Honest mathcalQ3/4 equal priorproofQ4/5 and use actual outputs.",
+    "Rational limits yield extra outputconstant4099; exact difference-of-squares factoring avoids cancellation of log-squared terms.",
+    "Positive kappa uses only exp(3/2)>67/16>4099/1024; no approximate logarithm or finite parameter evaluation."
+  ],
+  "execution": {
+    "new_source_code": false,
+    "compiler": false,
+    "solver": false,
+    "symbolic_or_numerical_coefficient_evaluation": false,
+    "controls_or_orbit_experiment": false,
+    "only_mathematical_source_write_and_hash_serialization": true
+  },
+  "formal_status": "Not claimed; full independent analytic gates pending."
+}

@@ -1,0 +1,32 @@
+{
+  "recorded_utc": "2026-11-17T04:28:18.450054+00:00",
+  "status": "PASS_INCREMENTAL_COMPONENTS_ONLY_NOT_FULL_CONVERGENCE_FAMILY",
+  "files": {
+    "lean/3x3/diagonal_trace_convergence/TraceGraph.lean": {
+      "sha256": "a75150415d8b698a8b13d9c47a09460397a4cf6c264c36fd1775f9374b97bd2c",
+      "lines": 179
+    },
+    "lean/3x3/diagonal_trace_convergence/TraceFlow.lean": {
+      "sha256": "61848797da19c73693362a4b6af1c2ac5d46606b8554ac75e66b9c7bf8e17aec",
+      "lines": 174
+    },
+    "lean/3x3/diagonal_trace_convergence/TraceSupportVariance.lean": {
+      "sha256": "417d6031e7818a02caa3291da700233147e5464828353e37c9a1c4ec55b13f55",
+      "lines": 141
+    }
+  },
+  "completed_owned_compilers": {
+    "TraceGraph": 88512,
+    "TraceFlow": 59102,
+    "TraceSupportVariance": 90836
+  },
+  "all_actual_tool_exit_codes_zero_and_terminal_consumed_by_root": true,
+  "named_printed_axioms_exact_standard_three": true,
+  "cache": "Shared existing project cache; INCREMENTAL not cold or independent-whole-closure",
+  "before_code_routes": [
+    "8ee62c41125a161fa469fd1a58ef72573190407fbe8f5b4b18b449f1fdd63fe6",
+    "d08ec2142fcbe220acbde3ffda366f41b415beafd55317794c3035d6784b49d6"
+  ],
+  "source_peer_gates": "Graph/Flow full A2/A4 passes, SupportVariance fullA2/A4 passes; finalcompletefamilyfreezeandtwoindependentcoldspending",
+  "full_positive3x3_convergence_formalized": false
+}

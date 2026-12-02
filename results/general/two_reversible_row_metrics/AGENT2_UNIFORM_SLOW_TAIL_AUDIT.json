@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "agent": "Agent2",
+  "completed_at_utc": "2026-11-17 01:55:56 UTC",
+  "audit_kind": "full_independent_analytic_read_before_use",
+  "source": ".work/agent4-uniform-slow-tail-payment.md",
+  "source_sha256": "1b218aff9dd3cc7038132cc5e1b1b7a9be8bf7d62e0c9776e8978f48d5e732c5",
+  "sections_fully_read": 6,
+  "verdict": "PASS",
+  "checks": [
+    "The SAME physical V=sum log(1+R_i) has exact mean-zero gradient d=3nu-1 and Hessian equal to the sum of the actual row-posterior covariances.",
+    "The convex set C with R_i<=1/100 is nonempty and compact on the mean-zero plane. Its covariance bound is Hess V<=6/100 I<I/4, with the coordinate-difference norm factor two correct.",
+    "Under both actual late velocity bounds, force norm is at most 2h. The reviewed SAME-state posterior bound gives Eoff<=33h<1/1000 and R_i<=1/999<delta/4. An entire radius1/10 ball lies in int C independently of position.",
+    "The fixed function A=norm squared/2-V on C is strongly convex. Its constrained conjugate is globally finite, uniquely attained and continuous. Smoothness and convexity of W=Astar-norm squared/2 are claimed only after proving that the maximizer is interior.",
+    "The softmax covariance norm bound gives ||d||<=3||g||/2; the signed logarithm remainder gives ||g-d||<=9||g|| squared/4. Constants and zero-force case are valid.",
+    "The local fixed-ball map x+grad V proves the interior inverse before differentiating the conjugate. Strong monotonicity of F0 then gives the exact same-storage error ||g0(x)-g||<=3||g|| squared, with no tau times linear-force term.",
+    "Every point of the actual step segment has an interior maximizer by the separate radius-ball argument centered at the bare input producing the old state. Thus the oriented Bregman remainder at the NEW point is nonnegative along the whole segment.",
+    "The exact kinetic identity for v_next=v-g gives E_next-E=-||g|| squared/2-D_W+(g0_next-g) dot v_next. The quadratic error and ||v_next||<=h pay at least ||g|| squared/4.",
+    "The fixed positive-kernel absorber makes W bounded below along the actual tail. Summability, strict convexity/coercivity of V and compactness yield entire bare/state convergence and the SAME-original positive scaling limit with the original uniform total.",
+    "The nonconvergent alternative is recurrent velocity norm greater than h. Its oscillation consequence uses the strict comparison with two times oscillation only on nonzero velocities, where it is valid.",
+    "No eventual small-velocity entry, large-corner scattering, unrestricted near-diagonal convergence or general full-rank-three conclusion is assumed."
+  ],
+  "execution_attribution": {
+    "source_text_and_sha256_reads_only": true,
+    "production_imports_or_controls": 0,
+    "interval_or_numeric_evaluations": 0,
+    "trajectory_or_solver_runs": 0,
+    "compiler_runs": 0
+  },
+  "scope": "Closed actual conditional whole-tail force-square payment for uniform-target positive3x3 with offdiagonal/diagonal ratios<=1e-5 and eventual Euclidean log-velocity norm<=1e-5. The global large-velocity entry/payment obligation remains open."
+}

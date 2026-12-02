@@ -1,0 +1,41 @@
+{
+  "recorded_utc": "2026-11-17T14:28:27.152169+00:00",
+  "reviewer": "Root",
+  "status": "FULL_PUBLIC_REPORT_VERIFICATION_MATH_SOURCE_COPY_GATES_PINS_PRIOR_FREEZES_LINKS_AND_SCOPE_PASS",
+  "manifest": {
+    "path": "results/general/rank_free_force_radial_transport_correction/ANALYTIC_SOURCE_MANIFEST.json",
+    "sha256": "3db8bc0b5ebbf7837382d31fc604bbbd0a71ce50357de6029fb07ab445b39f9f"
+  },
+  "proof": {
+    "path": "proofs/general/rank_free_force_radial_transport_correction/PROOF.md",
+    "sha256": "848825a01136e2d9aff9a5587a00ecb512f26fd4503aea5f26674510e837c7ed",
+    "lines": 169,
+    "sections": 4
+  },
+  "all169_lines_full_independent_math_gate": {
+    "path": ".work/root-force-radial-mass-cumulative-correction-audit.json",
+    "sha256": "6cebf8951848a7f1eba3350474c8311cd1d363e2cfee351767da877b57ae4d00"
+  },
+  "full_REPORT_and_VERIFICATION_read": true,
+  "pinned_files_checked": 12,
+  "proof_and_four_receipt_private_copies_byte_identical": true,
+  "independent_full_peer_gates": 3,
+  "prior_manifests_checked": 26,
+  "prior_source_reference_entries_with_overlap_checked": 1597,
+  "all_actual_public_local_document_links_checked": 10,
+  "frozen_manifest_recorded_link_count": 9,
+  "final_author_link_count": 10,
+  "link_count_scope": "Final actual docs have10 valid local links, independently all checked, agreeing with final authorpublicationcheck. Frozen manifest records9 from its earlier check; no source bytes changed. This receipt states the complete current10-link scope.",
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "scope_checks": [
+    "Actual anyrank positivefiniteK/originalpositiveequal-totalr,c/commonprobabilitynormalization and honestn>=3.",
+    "Canonicalmass replaces only force-null part by minimalPSDactual force-radialmass; zero-forcecase explicitlydefined, no continuity assumed.",
+    "EXACT bounded signed endpointC_next-C=T-Tr withunspentL; noabsolute termwise summability orglobalworkpayment.",
+    "Correction boundB^2/4 derivesordinaryproducedvelocitybound independently ofpositivepair; N3rankoneexceptionatp=c retained.",
+    "Remaining radialquotient retainsactualforces/powers/entropy andfuture/pastindices; nofree scalartrajectory oranothermatrix.",
+    "Analytic only, specializedLean pending, no invariantterminal or unrestrictedconvergence claim."
+  ],
+  "new_mathematical_program_solver_CAS_compiler_numeric_execution": false,
+  "metadata_integrity_only": true,
+  "errors": []
+}

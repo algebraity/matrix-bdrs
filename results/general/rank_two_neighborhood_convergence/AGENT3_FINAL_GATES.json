@@ -1,0 +1,81 @@
+{
+  "recorded_utc": "2026-11-17T01:44:23.900359+00:00",
+  "status": "COMPLETE VERIFIED PRINCIPAL ACTUAL NEIGHBORHOOD / ORIGINAL AND COMPACT-FAMILY SCOPE",
+  "manifest_sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+  "modules": 123,
+  "files": 132,
+  "new_sources": 29,
+  "new_lines": 2530,
+  "local_import_edges": 180,
+  "named_tops": 16,
+  "all_three_independent_full_source_gates": {
+    "Agent2": {
+      "receipt": "results/general/rank_two_neighborhood_convergence/AGENT2_LEAN_FROZEN_CHECK.json",
+      "sha256": "ef2d7fe105a687f10e4f567951303f2d36b3a66aaa1cf86425d5c508923b2665",
+      "status": "PASS"
+    },
+    "Agent4": {
+      "receipt": "results/general/rank_two_neighborhood_convergence/AGENT4_FROZEN_CHECK.json",
+      "sha256": "23a26f668154a9923da799a33a6a141b3a86ee24ab4ff9b1a1a8170dcd81919c",
+      "status": "PASS"
+    },
+    "root": {
+      "receipt": "results/general/rank_two_neighborhood_convergence/ROOT_LEAN_SOURCE_AUDIT.json",
+      "sha256": "32c6b3e7553623fac3b1c0bb3db2c4022a70fa25ccbab94849efd03c68159e21",
+      "status": "PASS FULL SOURCE AND MATHEMATICAL SEMANTICS; COLD REBUILD PENDING"
+    }
+  },
+  "both_canonical_empty_project_cache_rebuilds_pass": true,
+  "actual_terminal_process_exits_consumed": {
+    "Agent3": 0,
+    "root": 0
+  },
+  "own_cold_interval": [
+    "2026-11-17T01:29:53.463939+00:00",
+    "2026-11-17T01:39:39.979325+00:00"
+  ],
+  "root_cold_interval": [
+    "2026-11-17T01:31:25.735625+00:00",
+    "2026-11-17T01:41:21.044335+00:00"
+  ],
+  "all132_main_and_both_private_copies_rechecked": {
+    "main": true,
+    "Agent3_private": true,
+    "root_private": true
+  },
+  "raw_axiom_reports_each_build": 338,
+  "unique_axiom_theorem_names_each_build": 336,
+  "all_raw_axiom_reports_checked_allowed": true,
+  "all16_named_tops_exact_Std3": true,
+  "axiom_count_schema_difference_fully_reconciled": true,
+  "both_logs_byte_identical": true,
+  "both_complete_log_sha256": "3a7ad069d2d76e38eeaafaa46fb8b72648af131a67111cc061e704f861037ed8",
+  "receipts": {
+    "AGENT3_LEAN_REBUILD.json": "a0e3409df70e4db9bf9eaebfa42a4a6d82a0cc98a383a4971f9c94cff6d301ad",
+    "ROOT_LEAN_REBUILD.json": "aa598580c132bdc4ea98c4e1e122bcb9d199da6e30cdb54a54af2be30309f40c",
+    "AGENT3_AXIOM_COUNT_RECONCILIATION.json": "9da5248197aaf4bd2f6cbfd9561376873cffbd715d9f86298b2ffc8621a3d26e",
+    "AGENT3_LEAN_SOURCE_CHECK.json": "9b162ed1e78b346ebce16db4251c8974df025369018eb9e29213ea7d658f68de"
+  },
+  "prior_frozen_packages_rechecked": {
+    "results/general/rank_two_arc_reflection/CHORD_LEAN_SOURCE_MANIFEST.json": {
+      "entries": 100,
+      "every_prior_hash_rechecked": true
+    },
+    "results/2xn/global_arc_reflection/CHORD_LEAN_SOURCE_MANIFEST.json": {
+      "entries": 85,
+      "every_prior_hash_rechecked": true
+    },
+    "results/general/biased_tropical_limit/ABSTRACT_LEAN_SOURCE_MANIFEST.json": {
+      "entries": 11,
+      "every_prior_hash_rechecked": true
+    }
+  },
+  "all196_prior_frozen_entries_held": true,
+  "scope": "For EVERY strictly positive finite ORIGINAL matrix K0 of ordinary Matrix.rank<=2 and EVERY positive equal-total target pair r0,c0, derives a genuinely OPEN ambient joint raw (K,r,c) neighborhood in which EVERY actual anchored log-pair history converges to a common fixed pair. The SAME-original top covers every nearby equal-total datum and EVERY positive original auxiliary start, returning positive factors of the SAME nearby K and BOTH original prescribed margins at their original common total. All-pairs base attraction is derived by literal R3 seed, uniqueness by strict positive averaging; the actual joint C1 family, reversible balanced Gram derivative, zero-safe spectral frame/fixed norm, common compact two-step absorber, fixed-center Banach and finite-entry perturbation are all proved. No supplied factorization/scalar/basin/local-norm/forcing/energy-budget/convergence premise remains. Nearby matrices may have full rank. A qualitative fixed-coordinate norm radius and one positive distance threshold around any supplied COMPACT positive rank-two equal-total family are included. No explicit numerical radius/rate, Frobenius bounded-locus or smallest-singular-value specialization, production interval checker binding, accepted finite cover, particular diagonal perturbation or universal full-rank-three convergence is claimed.",
+  "Frobenius_and_smallest_singular_value_specializations_formalized": false,
+  "numeric_radius_or_interval_certificate_claimed": false,
+  "universal_full_rank_three_convergence_claimed": false,
+  "readme_edits": false,
+  "owned_compilers_active": 0,
+  "new_solver_or_numerical_jobs": 0
+}

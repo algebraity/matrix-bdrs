@@ -1,0 +1,36 @@
+{
+  "recorded_utc": "2026-11-18T00:26:02.165603+00:00",
+  "owner": "Agent3 /root/agent3_verification",
+  "user_close_order_observed_via_root_utc": "2026-11-18T00:20:25Z",
+  "hard_deadline_utc": "2026-11-18T00:50:25Z",
+  "state": "CLOSED_AT_USER_REQUEST_NO_OWNED_LIVE_RESEARCH_PROCESS_OR_NATIVE_HANDLE",
+  "owned_live_handles": [],
+  "current_owned_compiler": null,
+  "owned_solver_or_numerical_jobs": [],
+  "ownership_registry_evidence": {
+    "path": ".work/agent3-current-checkpoint-before-campaign-closeout-20261118.json",
+    "sha256": "4efc86556336cde4105290e37a3ea16de88ceb5e1671a6a692a729598f7498b0",
+    "lines": 1021
+  },
+  "last_owned_canonical_session": {
+    "session_id": 49491,
+    "native_terminal_record": {
+      "path": ".work/agent3-paired-column-whole-terminal-tool-result.json",
+      "sha256": "267b0b8309c78284aa8368f966a9b7842a2ef289d82bbd474d5f9004421ea560",
+      "lines": 12
+    },
+    "actual_exit_code": 0,
+    "terminal_consumed": true,
+    "recorded_stopped_utc": "2026-11-17T13:47:34.531932+00:00"
+  },
+  "incremental_state": {
+    "all_incremental_modules_actual_exit0_consumed": true,
+    "legacy_terminal_progress_current_owned_compiler": null
+  },
+  "verification_method": "Read saved OWN native terminal tool result, final rebuild/final-gate receipts and current ownership registry. All closeout exec calls are completed filesystem/metadata/report operations; no research job is started. No consumed handle is repolled. No foreign process is inspected, signaled or managed.",
+  "stop_action": "None required: no confirmed owned live research job exists.",
+  "new_mathematics_compiler_solver_or_numerics_after_close_order": false,
+  "README_sha256": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "mathematical_objective": "UNPROVED universal positive three-column and at-most-four-row-direction convergence; work ended by user order, not mathematical completion.",
+  "final_shutdown_confirmation_utc": "2026-11-18T00:29:49Z"
+}

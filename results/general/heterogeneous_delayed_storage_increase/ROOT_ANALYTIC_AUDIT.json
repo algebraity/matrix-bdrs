@@ -1,0 +1,19 @@
+{
+  "recorded_utc": "2026-11-17T09:19:11.372912+00:00",
+  "reviewer": "Root",
+  "status": "PASS_FULL_SIX_SECTION_172_LINE_ACTUAL_PRODUCED_HISTORY_ANALYTIC_GUARD",
+  "source": ".work/agent2-heterogeneous-actual-trace-guard.md",
+  "sha256": "e5621eb2e4b07ac83ca8a503a6a6679567424e904c564a8d5cb15a51f5928018",
+  "read_scope": "Every line; independent manual algebra, limits, strict rational and exponential-series bounds, actual-history/gauge scope.",
+  "mathematical_checks": [
+    "H positive symmetric definite and matching pi actual stationary columnones.",
+    "Canonical normalized p(M) from the SAME preceding y; limiting positive w and bounds epsilon<p2<3epsilon, p0<3epsilon, p1<3.",
+    "A-B limit N/3 with N<-1/8; B/M limit D/3,0<D<4epsilon; MlogA/B limit N/D<-625/2.",
+    "Literal current z and SAME pi,rho with exact Epi rho1; high-clock scaled KL vanishes; third ratio epsilon^2/2<R<2epsilon^2.",
+    "Strict series exp1>2,exp3>13>10 imply DlogR<log2+8log10<25 and scaled KL<50.",
+    "Total limit M*Loss<-525/2, hence all sufficiently large M actual Gamma increases.",
+    "q=S(y),Q1=q^2/z,Q0=Q1^2/y binds EXACT bare0=y,bare1=z of one positive history.",
+    "Hprime=HdiagQ1 with original v=Q1/Q0 realizes the history under exact column gauge; only pulled-back storage asserted."
+  ],
+  "limitations": "One-step monotonicity of this storage is false on exact physical prior domain. No finite M selected, matrix nonconvergence, infinite energy increase, canonical-ungauged Q1ones, or identical raw gauged trace claim. Does not change frozen weighted/uniform results. Full final public-source/peer gates remain separate."
+}

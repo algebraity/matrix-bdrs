@@ -1,0 +1,126 @@
+{
+  "recorded_utc": "2026-11-17T07:25:32.153891+00:00",
+  "status": "ALL_THREE_SOURCES_HAVE_ALL_THREE_INDEPENDENT_FULL_MATHEMATICAL_AND_SAME_ORIGINAL_GATES_CLOSED",
+  "kind": "ANALYTIC_ONLY",
+  "sources": {
+    "proofs/3x3/directed_path_boundary_convergence/PROOF.md": "2ece2c629b90e9dad391c1f45dd1fee3b641911a2a27cd048793887380b830c4",
+    "proofs/3x3/directed_path_boundary_convergence/ACYCLIC_SUPPORT_EXTENSION.md": "d9601901ba4b59718431159346e268d97e91d59bcaaa37aa30cb59ace6a6e664",
+    "proofs/3x3/directed_path_boundary_convergence/FINITE_IMPULSE_COROLLARY.md": "35eb46ddf9f666f56ab51dbbffd1c387610cad58b4b60d0c7e7dc88347c1b55e"
+  },
+  "source_line_counts": {
+    "proofs/3x3/directed_path_boundary_convergence/PROOF.md": 303,
+    "proofs/3x3/directed_path_boundary_convergence/ACYCLIC_SUPPORT_EXTENSION.md": 219,
+    "proofs/3x3/directed_path_boundary_convergence/FINITE_IMPULSE_COROLLARY.md": 108
+  },
+  "peer_gates": [
+    {
+      "reviewer": "root",
+      "source": "proofs/3x3/directed_path_boundary_convergence/PROOF.md",
+      "source_sha256": "2ece2c629b90e9dad391c1f45dd1fee3b641911a2a27cd048793887380b830c4",
+      "receipt": "results/3x3/directed_path_boundary_convergence/ROOT_ANALYTIC_AUDIT.json",
+      "receipt_sha256": "0e063e46faf8d4d236766b6351212dc9e47f7479933bcdb5fb2d7125350472f3",
+      "status": "PASS_FULL_FINAL_SOURCE"
+    },
+    {
+      "reviewer": "root",
+      "source": "proofs/3x3/directed_path_boundary_convergence/ACYCLIC_SUPPORT_EXTENSION.md",
+      "source_sha256": "d9601901ba4b59718431159346e268d97e91d59bcaaa37aa30cb59ace6a6e664",
+      "receipt": "results/3x3/directed_path_boundary_convergence/ROOT_ACYCLIC_SUPPORT_AUDIT.json",
+      "receipt_sha256": "fd656252e273429bf5397f52f22e477f9cf4a61834c3e7dd49a6a74b70fdb40a",
+      "status": "PASS_FULL_FINAL_SOURCE"
+    },
+    {
+      "reviewer": "root",
+      "source": "proofs/3x3/directed_path_boundary_convergence/FINITE_IMPULSE_COROLLARY.md",
+      "source_sha256": "35eb46ddf9f666f56ab51dbbffd1c387610cad58b4b60d0c7e7dc88347c1b55e",
+      "receipt": "results/3x3/directed_path_boundary_convergence/ROOT_FINITE_IMPULSE_AUDIT.json",
+      "receipt_sha256": "0e4680e7eca552431174429ec26ddd91d645a21fa33deccc21d09da8b7e2990c",
+      "status": "PASS_FULL_FINAL_SOURCE"
+    },
+    {
+      "reviewer": "Agent3",
+      "source": "proofs/3x3/directed_path_boundary_convergence/PROOF.md",
+      "source_sha256": "2ece2c629b90e9dad391c1f45dd1fee3b641911a2a27cd048793887380b830c4",
+      "receipt": "results/3x3/directed_path_boundary_convergence/AGENT3_ANALYTIC_AUDIT.json",
+      "receipt_sha256": "7766eaa3067ebc3e0b3ebe5d9ef9200af7b7b9c8cf1005d7989d7ea00f90d2fe",
+      "status": "PASS_FULL_FINAL_SOURCE"
+    },
+    {
+      "reviewer": "Agent3",
+      "source": "proofs/3x3/directed_path_boundary_convergence/ACYCLIC_SUPPORT_EXTENSION.md",
+      "source_sha256": "d9601901ba4b59718431159346e268d97e91d59bcaaa37aa30cb59ace6a6e664",
+      "receipt": "results/3x3/directed_path_boundary_convergence/AGENT3_ACYCLIC_SUPPORT_EXTENSION_AUDIT.json",
+      "receipt_sha256": "d6685e2aed85fa1363bc96b449ab65f1b3af9308bf2f94900941076a447c1b00",
+      "status": "PASS_FULL_FINAL_SOURCE"
+    },
+    {
+      "reviewer": "Agent3",
+      "source": "proofs/3x3/directed_path_boundary_convergence/FINITE_IMPULSE_COROLLARY.md",
+      "source_sha256": "35eb46ddf9f666f56ab51dbbffd1c387610cad58b4b60d0c7e7dc88347c1b55e",
+      "receipt": "results/3x3/directed_path_boundary_convergence/AGENT3_FINITE_IMPULSE_COROLLARY_AUDIT.json",
+      "receipt_sha256": "502f30dc0663c68a0765ada8028e74c7d50b35424014a29be3f3716c992892d4",
+      "status": "PASS_FULL_FINAL_SOURCE"
+    },
+    {
+      "reviewer": "agent4_literature",
+      "source": "proofs/3x3/directed_path_boundary_convergence/PROOF.md",
+      "source_sha256": "2ece2c629b90e9dad391c1f45dd1fee3b641911a2a27cd048793887380b830c4",
+      "receipt": "results/3x3/directed_path_boundary_convergence/AGENT4_ANALYTIC_AUDIT.json",
+      "receipt_sha256": "b407acd13129fb7472b40ec91dbcb8ee9ff34d2b02ec6a4083cc77cc4d4dc82d",
+      "status": "PASS_FULL_FINAL_SOURCE"
+    },
+    {
+      "reviewer": "agent4_literature",
+      "source": "proofs/3x3/directed_path_boundary_convergence/ACYCLIC_SUPPORT_EXTENSION.md",
+      "source_sha256": "d9601901ba4b59718431159346e268d97e91d59bcaaa37aa30cb59ace6a6e664",
+      "receipt": "results/3x3/directed_path_boundary_convergence/AGENT4_ACYCLIC_EXTENSION_FINAL_AUDIT.json",
+      "receipt_sha256": "4bf2d00b4ccd1793f58052a08ae50785846ce88995b29a59a72dc17f98ebbc4e",
+      "status": "PASS_FULL_FINAL_SOURCE"
+    },
+    {
+      "reviewer": "agent4_literature",
+      "source": "proofs/3x3/directed_path_boundary_convergence/FINITE_IMPULSE_COROLLARY.md",
+      "source_sha256": "35eb46ddf9f666f56ab51dbbffd1c387610cad58b4b60d0c7e7dc88347c1b55e",
+      "receipt": "results/3x3/directed_path_boundary_convergence/AGENT4_FINITE_IMPULSE_AUDIT.json",
+      "receipt_sha256": "5c11284ac0ea7a947a0193eb55af51f40b575653737f224f08821ecd3372c8dd",
+      "status": "PASS_FULL_FINAL_SOURCE"
+    }
+  ],
+  "correction": {
+    "initial_source_archive": ".work/agent2-acyclic-support-extension-initial-41776996.md",
+    "initial_sha256": "4177699627f74f7007a24e69b990ce3825f971a1d72ff7c269beca1218b59343",
+    "final_source": "proofs/3x3/directed_path_boundary_convergence/ACYCLIC_SUPPORT_EXTENSION.md",
+    "final_sha256": "d9601901ba4b59718431159346e268d97e91d59bcaaa37aa30cb59ace6a6e664",
+    "exact_scope": "Sole residual-support paragraph expansion in Section 5 supplies explicit unit-edge gauges and weighted ratios after diagonal normalization. Sections 1-4 unchanged. Initial raw-ratio wording is superseded; old proof/audits preserved; no old use in code/run/promotion."
+  },
+  "scope": "Every nonnegative3x3 matrix with positive diagonal and acyclic off-diagonal support, BOTH targets C/3, EVERY original positive auxiliary, matrix limit (C/3)I. Main path finite raw log-impulse separately derived. No finite positive factors or positive-cyclic/epsilon-transfer theorem.",
+  "prior_frozen_packages_checked": [
+    {
+      "manifest": "results/3x3/symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "08a6001fc7cb630386127e5cffe2919291a57c1f05e93a979651a1d5281c4f98",
+      "files_checked": 141,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/finite_iterate_convergence_certificate/TERMINAL_ENTRY_LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c9901e6d3be7fdbafd4e775415dc01393e5f47b1865d91ec4b651f9df8dab09",
+      "files_checked": 153,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/produced_posterior_kinetic_payment/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb",
+      "files_checked": 26,
+      "mismatches": []
+    }
+  ],
+  "execution_attribution": {
+    "compiler": false,
+    "solver": false,
+    "production_import": false,
+    "numerical_or_interval_controls": false,
+    "energy_or_orbit_evaluation": false,
+    "only_mathematical_text_source_reads_hashes_and_audit_serialization": true
+  },
+  "formal_status": "NO specialized Lean theorem or machine-checked certificate supplied."
+}

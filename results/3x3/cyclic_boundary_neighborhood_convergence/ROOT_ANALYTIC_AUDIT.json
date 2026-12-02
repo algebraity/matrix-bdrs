@@ -1,0 +1,43 @@
+{
+  "recorded_utc": "2026-11-17T13:27:05.034699+00:00",
+  "reviewer": "Root",
+  "status": "PASS_FULL_SEVEN_SECTION_ANALYTIC_MATHEMATICAL_ACTUAL_HISTORY_TARGET_AND_ORIGINAL_REVIEW",
+  "source": {
+    "path": "proofs/3x3/cyclic_boundary_neighborhood_convergence/PROOF.md",
+    "sha256": "1433bfff47c95b83fe6bd57f776868acaa603245f75f62267204d55d7067adf1",
+    "lines": 324
+  },
+  "dependencies": [
+    {
+      "path": "proofs/3x3/symmetric_complement_convergence/PROOF.md",
+      "sha256": "52b6b36b8a8f8ab72dfac0c9177b77d6b9488b5161022d61d916d5b66908dbdd"
+    },
+    {
+      "path": ".work/agent4-unequal-reverse-cycle-history-absorber.md",
+      "sha256": "a3871fd2db069a5a51fefd4fdcce698c4a855c80bdef9f04e48c4d17b82eea65"
+    },
+    {
+      "path": "proofs/3x3/circulant_uniform_history_absorber/PROOF.md",
+      "sha256": "18bda7975c8d7504da0eb3c7ba4bad74dce42ab1425988458b79dcc29dfb8679"
+    },
+    {
+      "path": "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "sha256": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8"
+    }
+  ],
+  "checks": [
+    "Read allseven sections/full324lines. Final statement is a genuine ambient OPEN neighborhood of (I+P,ones,ones) with ALLpositive physical triples/equal original target totals/ALLpositivepairs. General three-coordinate problem remains open; only analytic result claimed.",
+    "Fresh full read of immutable52b6b36b confirms ALLa\u2208[0,1] analytic theorem includinga1 and every positive pair. Exact row permutationP(I+P)=J-I leaves SAME raw-one column map and both arbitrary starting profiles unchanged; no extension of the a<1 Lean top is used.",
+    "Local proof at ZERO-entry base derives positive denominator guards on an open joint parameter/state neighborhood, then actual C1 map there. Literal derivativeK0transposeK0/4=(I+J)/4 anchors toI/4; weighted complete pair norm max(||x||infty,2||y||infty/3) has derivative norm<=7/8.",
+    "Joint derivative continuity gives ENTIRE closed small convex Nball derivative<=15/16. Drift<=a/64 gives selfmap norm<=61a/64<a, fixed point bounda/4 and whole-ball Banach attraction. For positive equal-total triples the fixed-pair components agree and exact total mass forces physical scaling eigenvalue1.",
+    "Nearby row-diagonal normalization retains targets; forwardfi in(1/2,2) gives t in(1/2,2),Eentries in(1/16,16), ratio<256. All reverse entries<1/2048 transform to<1/8. For t<=1 this fits companion t\u00b2/2.",
+    "For t>=1 independently multiplied Hprime=Jreverse P\u00b2H Jreverse/t: diagonal1, forward1/t and permuted reverse/t. Explicit rprime=Jreverse P\u00b2r,cprime=Jreverse c,Qprime=Jreverse Qhat yield exact actual conjugacy and preserve nonuniform target ranges/totals. Since t<=2<4 all reverse bounds fit (1/t)\u00b2/2.",
+    "Companion target-robust bound is monotone on tprime\u2208[1/2,1], so Brobust(1/2)+log256+1 supplies ONE actual ORIGINAL tail box for every positive nearby triple/start. Entry times may vary; no arbitrary-box invariance is inferred. Pair indices are eventually both produced and bounded.",
+    "Each point of fixed compactD has a FINITE base iterate entering a/4 by known allpair boundary attraction. Joint continuity of that finite iterate follows from base positive denominators at every finite intermediate state; finite product neighborhoods/cover give one parameter neighborhood and actual subsequent local entry for every late original state inD.",
+    "Finite cover does not exchange infinite limits, assume uniform attraction on unbounded image, supply original entry, or assign a component past. Combined actual-tail absorption and derived local Banach prove whole ALLpair convergence to SAME parameter fixed point.",
+    "Actual canonical original auxiliary Q0=1/v,Q1=ones and original R1 completion supply positive factors r/(Kb),b and BOTH original margins. Common target normalization3/C cancels inS only; physical matrix conclusion uses original r,c. Qualitative fixed positive width in t near1 and reverse s down0, arbitrary nonsymmetric entry/target perturbations and positive D/E gauges valid; no evaluated radius or unrestricted/chiral-global/T sign claim."
+  ],
+  "own_solver_CAS_numeric_interval_experiment_for_this_result": false,
+  "specialized_Lean": "PENDING_NOT_CLAIMED",
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b"
+}

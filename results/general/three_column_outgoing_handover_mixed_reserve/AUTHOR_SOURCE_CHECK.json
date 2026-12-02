@@ -1,0 +1,105 @@
+{
+  "recorded_utc": "2026-11-17T15:23:28.432762+00:00",
+  "author": "Agent4",
+  "status": "PASS_EXACT_PUBLIC_COPY_ALL_THREE_FULL_REVIEW_CHAINS_PRIOR_FREEZES_AND_DECLARED_SCOPE",
+  "source": {
+    "path": "proofs/general/three_column_outgoing_handover_mixed_reserve/PROOF.md",
+    "sha256": "cfe19d081efafd3bab81738b1691a5b35c460cd5975eaa1050e17b26fba20f7f"
+  },
+  "public_private_copies": [
+    {
+      "public": "proofs/general/three_column_outgoing_handover_mixed_reserve/PROOF.md",
+      "private": ".work/agent4-outgoing-handover-mixed-reserve.md",
+      "sha256": "cfe19d081efafd3bab81738b1691a5b35c460cd5975eaa1050e17b26fba20f7f"
+    },
+    {
+      "public": "results/general/three_column_outgoing_handover_mixed_reserve/AUTHOR_SOURCE_RECORD.json",
+      "private": ".work/agent4-outgoing-handover-mixed-reserve-source-check.json",
+      "sha256": "b4690695bb8669f2aa78dbe896d7235202efcb3b5ede88ceff258181f09bc0dc"
+    },
+    {
+      "public": "results/general/three_column_outgoing_handover_mixed_reserve/ROOT_ANALYTIC_AUDIT.json",
+      "private": ".work/root-outgoing-handover-mixed-reserve-audit.json",
+      "sha256": "4dad46f84adf169182867c462ca90719910dae888e7686dc5b3e65359c6664b0"
+    },
+    {
+      "public": "results/general/three_column_outgoing_handover_mixed_reserve/AGENT2_ANALYTIC_AUDIT.json",
+      "private": ".work/agent2-outgoing-handover-mixed-reserve-audit.json",
+      "sha256": "efd23cb4900fb7b1bd018f3df948a0ae6e8c5ef14876418adc6e6f923780a8fb"
+    },
+    {
+      "public": "results/general/three_column_outgoing_handover_mixed_reserve/AGENT3_ANALYTIC_AUDIT.json",
+      "private": ".work/agent3-outgoing-handover-mixed-reserve-audit.json",
+      "sha256": "3f33a8a4422fa22808e3113fb3f8753d46b914d15a62ea12dbfa910b0b838b18"
+    }
+  ],
+  "gates": [
+    {
+      "reviewer": "ROOT",
+      "path": "results/general/three_column_outgoing_handover_mixed_reserve/ROOT_ANALYTIC_AUDIT.json",
+      "sha256": "4dad46f84adf169182867c462ca90719910dae888e7686dc5b3e65359c6664b0"
+    },
+    {
+      "reviewer": "AGENT2",
+      "path": "results/general/three_column_outgoing_handover_mixed_reserve/AGENT2_ANALYTIC_AUDIT.json",
+      "sha256": "efd23cb4900fb7b1bd018f3df948a0ae6e8c5ef14876418adc6e6f923780a8fb"
+    },
+    {
+      "reviewer": "AGENT3",
+      "path": "results/general/three_column_outgoing_handover_mixed_reserve/AGENT3_ANALYTIC_AUDIT.json",
+      "sha256": "3f33a8a4422fa22808e3113fb3f8753d46b914d15a62ea12dbfa910b0b838b18"
+    }
+  ],
+  "scope": "All-target all-sign actual ordered-handover mixed ledger; uniform tau+ coordinate kinetic payment and fixed-phase monotone resource only. Phase-entry sum/negative clock/global policy remain open.",
+  "prior_manifests_checked": 34,
+  "prior_entries_with_overlap_checked": 1730,
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "local_document_links_checked": [
+    {
+      "from": "results/general/three_column_outgoing_handover_mixed_reserve/REPORT.md",
+      "target": "../three_column_turning_vertex_handover/REPORT.md",
+      "resolves_after_final_record": true
+    },
+    {
+      "from": "results/general/three_column_outgoing_handover_mixed_reserve/REPORT.md",
+      "target": "../../../proofs/general/three_column_outgoing_handover_mixed_reserve/PROOF.md",
+      "resolves_after_final_record": true
+    },
+    {
+      "from": "results/general/three_column_outgoing_handover_mixed_reserve/REPORT.md",
+      "target": "ANALYTIC_FINAL_GATES.json",
+      "resolves_after_final_record": true
+    },
+    {
+      "from": "results/general/three_column_outgoing_handover_mixed_reserve/REPORT.md",
+      "target": "PUBLIC_SOURCE_EQUIVALENCE.json",
+      "resolves_after_final_record": true
+    },
+    {
+      "from": "results/general/three_column_outgoing_handover_mixed_reserve/REPORT.md",
+      "target": "AUTHOR_SOURCE_RECORD.json",
+      "resolves_after_final_record": true
+    },
+    {
+      "from": "results/general/three_column_outgoing_handover_mixed_reserve/REPORT.md",
+      "target": "DIRECT_DEPENDENCIES.json",
+      "resolves_after_final_record": true
+    },
+    {
+      "from": "results/general/three_column_outgoing_handover_mixed_reserve/REPORT.md",
+      "target": "VERIFICATION.md",
+      "resolves_after_final_record": true
+    },
+    {
+      "from": "results/general/three_column_outgoing_handover_mixed_reserve/REPORT.md",
+      "target": "AUTHOR_SOURCE_CHECK.json",
+      "resolves_after_final_record": true
+    },
+    {
+      "from": "results/general/three_column_outgoing_handover_mixed_reserve/REPORT.md",
+      "target": "ANALYTIC_SOURCE_MANIFEST.json",
+      "resolves_after_final_record": true
+    }
+  ],
+  "execution": "Manual source/proof/report review and exact metadata hashing/copy/link checks only; no mathematical program, solver/CAS, coefficient/numerical/trajectory/interval or compiler."
+}

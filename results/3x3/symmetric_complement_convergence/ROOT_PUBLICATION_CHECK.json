@@ -1,0 +1,22 @@
+{
+  "recorded_utc": "2026-11-17T06:07:49.977029+00:00",
+  "status": "PASS_ANALYTIC_PUBLICATION_PINS_AND_OLD_FORMAL_SOURCES_UNCHANGED",
+  "new_global_manifest_sha256": "c236e12eb49d183a2246ccf8e6835fbfc7667d6e6cb4bb03395b8186bad17203",
+  "old_packages": {
+    "results/3x3/diagonal_trace_convergence/LEAN_SOURCE_MANIFEST.json": {
+      "manifest_sha256": "ac1b6a6f1a72969eee0f8d792f35098dbd3759ed09bab4c9ad1ab83d992bb4c5",
+      "files_unchanged": 68
+    },
+    "results/general/finite_iterate_convergence_certificate/TERMINAL_ENTRY_LEAN_SOURCE_MANIFEST.json": {
+      "manifest_sha256": "9c9901e6d3be7fdbafd4e775415dc01393e5f47b1865d91ec4b651f9df8dab09",
+      "files_unchanged": 153
+    },
+    "results/general/produced_posterior_kinetic_payment/LEAN_SOURCE_MANIFEST.json": {
+      "manifest_sha256": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb",
+      "files_unchanged": 26
+    }
+  },
+  "README_sha256": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "root_live_execution_handles": [],
+  "new_specialized_execution": false
+}

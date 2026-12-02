@@ -1,0 +1,37 @@
+{
+  "recorded_utc": "2026-11-17T04:37:15.063035+00:00",
+  "status": "PASS_FIVE_INCREMENTAL_HELPERS_NOT_FULL_ORIGINAL_CONVERGENCE_CLOSURE",
+  "sources": {
+    "TraceGraph": {
+      "lines": 179,
+      "sha256": "a75150415d8b698a8b13d9c47a09460397a4cf6c264c36fd1775f9374b97bd2c"
+    },
+    "TraceFlow": {
+      "lines": 174,
+      "sha256": "61848797da19c73693362a4b6af1c2ac5d46606b8554ac75e66b9c7bf8e17aec"
+    },
+    "TraceSupportVariance": {
+      "lines": 141,
+      "sha256": "417d6031e7818a02caa3291da700233147e5464828353e37c9a1c4ec55b13f55"
+    },
+    "TraceInverseStorage": {
+      "lines": 165,
+      "sha256": "3849a197cfcb9aaea39a5cb22b23d82459e5dbb27d27426b7a312e89b8503a5d"
+    },
+    "TraceSmoothBounds": {
+      "lines": 124,
+      "sha256": "99319afc59e83ed5d2537437bbf17cbbbca28391d256575916b6db94e3740b8c"
+    }
+  },
+  "compiled_owned_handles_consumed_exit0": {
+    "TraceGraph": 88512,
+    "TraceFlow": 59102,
+    "TraceSupportVariance": 90836,
+    "TraceInverseStorage": 93975,
+    "TraceSmoothBounds": 32945
+  },
+  "all_named_printed_axiom_lists_exact_standard_three": true,
+  "full_family_freeze_and_two_independent_cold_builds_complete": false,
+  "actual_original_convergence_top_complete": false,
+  "next_root_component": "TraceEntropyFloor.lean underclosed8ee route; not yet written"
+}

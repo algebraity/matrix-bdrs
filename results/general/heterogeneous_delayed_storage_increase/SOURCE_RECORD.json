@@ -1,0 +1,26 @@
+{
+  "recorded_utc": "2026-11-17T09:23:15.346099+00:00",
+  "author": "Agent2",
+  "status": "COMPLETE_ANALYTIC_GUARD_ALL_THREE_FULL_GATES_CLOSED",
+  "public_source": {
+    "path": "proofs/general/heterogeneous_delayed_storage_increase/PROOF.md",
+    "sha256": "e5621eb2e4b07ac83ca8a503a6a6679567424e904c564a8d5cb15a51f5928018",
+    "sections": 6,
+    "lines": 172
+  },
+  "exact_audited_private_source": {
+    "path": ".work/agent2-heterogeneous-actual-trace-guard.md",
+    "sha256": "e5621eb2e4b07ac83ca8a503a6a6679567424e904c564a8d5cb15a51f5928018",
+    "byte_identical": true
+  },
+  "dependency_pins": {
+    ".work/agent2-heterogeneous-retention-trace-reduction.md": "a88482beadd79ad5532b8bacbd997e31fd6e9d19a4583dfb84ee388ada1a7712",
+    ".work/agent2-heterogeneous-produced-prior-domain.md": "66dee5b4b6370c3b83bf457b4f1a2ce058815784c22c9d569115cd473a91118b",
+    ".work/agent2-heterogeneous-independent-prior-guard.md": "2e8f8f64b0e0dfd1f245446779bbbc38431e317436090a3dd3edfba3767b84df",
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8"
+  },
+  "scope": "Genuine canonical-produced-prior positive-pair history of heterogeneous H=J/3+diag(M,epsilon^4 M,1), matching stationary targets. The actual normalized delayed-storage loss has M-scaled limit<-525/2. Canonical original column-gauged realization is explicit. No canonical-ungauged raw-trace, nonconvergence or deeper-image conclusion.",
+  "new_numerical_symbolic_control_solver_or_compiler_execution": false
+}

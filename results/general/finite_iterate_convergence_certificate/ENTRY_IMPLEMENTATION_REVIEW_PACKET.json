@@ -1,0 +1,20 @@
+{
+  "recorded_utc": "2026-11-17T01:41:33.833657+00:00",
+  "status": "WRITTEN UNEXECUTED; AST PASS; full source gates pending",
+  "mathematical_manifest_sha256": "4c9efe3b19ddbba481234554227a5b92e17c64837bfc5519181716fc1bbf2252",
+  "files": {
+    "code/general/finite_iterate_convergence_certificate/entry_certificate.py": {
+      "sha256": "90c5578146401e19b67e644d4054be9b58e68eb3b34698d3778a3f211d052327",
+      "lines": 153
+    },
+    "code/general/finite_iterate_convergence_certificate/run_entry_candidate.py": {
+      "sha256": "f7f0a2a3231f8b07ff9d09c71dbc446c5d1c219f4a3e5641c5ddc24dd826d651",
+      "lines": 140
+    },
+    "code/general/finite_iterate_convergence_certificate/check_entry_certificate.py": {
+      "sha256": "0fd2b1ee0af3e59bbcfb58a70d9ff8b3be23b33464c56e34fa446a8ea75e93e7",
+      "lines": 142
+    }
+  },
+  "all_old20_source_pins_unchanged": true
+}

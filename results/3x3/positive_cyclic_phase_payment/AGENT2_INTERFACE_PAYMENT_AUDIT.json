@@ -1,0 +1,34 @@
+{
+  "recorded_utc": "2026-11-17T11:57:42.741858+00:00",
+  "reviewer": "Agent2",
+  "status": "PASS_FULL_FOUR_SECTION_163_LINE_MATHEMATICAL_ACTUAL_PAIR_AND_BOTH_INTERFACE_FINITE_POSITIVE_KERNEL_PAYMENT_REVIEW_ONLY",
+  "source": {
+    "path": ".work/agent4-path-positive-core-interface-payment.md",
+    "sha256": "337d7e6bf6b308079734276e76d3dd03e0b10941b9cd35bc3d2a367663bb553e",
+    "lines": 163
+  },
+  "dependencies": {
+    ".work/agent4-path-uniform-active-core-transfer.md": "a97a30b64a0bb28f9973d1c9cae01204ee9c34b93a85be2316310d89b07c62a1",
+    ".work/agent2-path-uniform-active-core-transfer-audit.json": "cc1e9eeff4e8c2fe5f80d7b87cfd0f41df675668529098876f6fad0da24a2c5d"
+  },
+  "full_mathematical_checks": [
+    "Fixed qstar gives a true current with actual bare alpha>=astar and KL>=kstar independent of smaller epsilon. The one log-concave epsilon core contains that state, so its literal full trace loss>=kstar.",
+    "On the arbitrary declared pair domain, eta=sqrt(q*k/r)<=sqrt(30 epsilon)<1/2. Exact alpha*beta<eta^2 forbids two retained edges even at the >= cutoff.",
+    "Each omitted bare edge odds is <=2eta; velocity ratio<=6 derives the omitted POSITION U or V<=12eta without a wall-produced predecessor.",
+    "All three wall traces are positive and >=T. Identity cost<=48eta, wall01<=24eta; exact signed wall12 difference is bounded by (2h+6k)U<=6TU, giving <=72eta. Hence either endpoint matching cost<=432sqrt(epsilon).",
+    "The a97 finite physical bootstrap is unchanged except using the proved stronger reference loss kstar. Its exact qtol/initial/delta bounds derive full tube persistence and true actual F-entry minus F-exit>=kstar/2.",
+    "Reference entry q<4epsilon and exit q<epsilon plus anchored tube imply actual q<5epsilon. Reference U,v<9/25,V<=9/16 and the whole tube derive actual U,v<1/2,V<=9/14<3/4 and velocity ratio<16/3<6. Thus every static matching guard is derived at BOTH endpoints.",
+    "Two matching costs total<=864sqrt(epsilon)<kstar/4 by the stated strict cutoff. The SAME actual fixed positive kernel therefore has net endpoint wall-functional loss>=kstar/4 across entry, finite core and exit.",
+    "Graph choices are declared functions of the actual same bare input using PATH odds, not substituted physical row posteriors for Kdelta. Endpoint wall functionals require only the proved pair domain, not a fabricated prior projection."
+  ],
+  "scope_limitations": [
+    "Finite actual positive-kernel block and both interfaces only.",
+    "Reference matching, entry tolerance and G<GammaBar remain explicit.",
+    "No long-flight work, switch assembly, arbitrary positive entry, larger-amplitude coverage, all-history positive convergence or failure."
+  ],
+  "execution_boundary": {
+    "Agent2_import_control_solver_CAS_compiler_or_numeric_runs": 0,
+    "owned_live_handles": [],
+    "frozen_sources_changed": []
+  }
+}

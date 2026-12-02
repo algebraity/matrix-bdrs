@@ -1,0 +1,35 @@
+{
+  "recorded_utc": "2026-11-17T13:26:29.730903+00:00",
+  "reviewer": "Agent2",
+  "status": "FULL_240_LINE_COMPONENT_BODY_MATHEMATICAL_SEMANTIC_AND_ACTUAL_API_PASS",
+  "source": {
+    "path": "lean/3x3/paired_column_synchronization_convergence/SectorAxisMerge.lean",
+    "sha256": "1efcebb256d2cb0b77a84d7dabb2f1caac240763081189cfc4f7ff6c0b73324f",
+    "lines": 240
+  },
+  "complete_dependency_read": {
+    "path": "lean/3x3/paired_column_synchronization_convergence/SectorParameters.lean",
+    "sha256": "2da23d2e42bc5bec49cc848e07ab47a9ea3292e0e9877e2e424591b25dc87320",
+    "lines": 70
+  },
+  "checks": [
+    "All240 helper lines and complete SectorParameters body read. Actual generic finite nonempty row type and literal Fin3/Fin2 columns/anchors2/1 retained. No solver/compiler/project import executed.",
+    "Positive group kernel/targets, exact total and rowDen/colDen identities fully checked. Individual targets c0,c1 need not equal and are not silently replaced; supplied actual AxisOutputTie gives correct c0/D0=c1/D1 cross multiplication and grouped positive denominator. Both copied coordinates and original third response match literally.",
+    "SectorParameters derives AxisOutputTie from actual all-input sign/gain sector including the exact zero branch and positive response. No output tie is assumed in final sector theorem; this lower component accurately takes it as an explicit reusable input.",
+    "profileLift_extrap exact coordinate copying, continuous linear anchored log/pair lifts and inertia compatibility checked. Exp/log normalization anchors match including removed anchor. All physical response uses have positive denominators; positivity-free copied algebra statements merely compare identical totalized operations.",
+    "Actual response equality gives exact ordinary normalized-log semiconjugacy, actual current-first pair semiconjugacy and EVERY finite iterate by induction. No unrelated component history/current-one initialization supplied.",
+    "axisPairLift_preimage requires BOTH actual current and previous ties. Construction restricts coordinates0,2, uses anchored2=0, and restores all3 coordinates with correct orientations. No inverse on off-axis pairs asserted.",
+    "Nine named axiom exports accurately identify this component; kernel result and final complete family/two-empty-cache rebuild gates remain separate. No fixed point, rank, local basin, entry, work or convergence theorem is assumed or claimed here."
+  ],
+  "before_code_route": {
+    "path": "proofs/3x3/paired_column_synchronization_convergence/FORMAL_ROUTE.md",
+    "sha256": "0969978af7489c8d340abab868129afbf749f4879f3b15eda608e5685c2cbd6a"
+  },
+  "root_incremental_receipt": {
+    "path": ".work/root-sector-axis-merge-incremental-2-terminal.json",
+    "sha256": "2ea77f4adfb403fdb12b6cea5f494021bc36e8618eb9d4c0ca309fa04e847f1e"
+  },
+  "own_compiler_solver_CAS_API_probe_or_numerical_execution": false,
+  "frozen_source_or_README_edit": false,
+  "mathematical_gap_found": false
+}

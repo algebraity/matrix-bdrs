@@ -1,0 +1,48 @@
+{
+  "status": "PASS_FULL_PROTOTYPE_SOURCE_BEFORE_EXECUTION",
+  "reviewer": "Agent4",
+  "reviewed_utc": "2026-11-17T02:48:54.541658+00:00",
+  "new_sources": {
+    "code/general/finite_iterate_convergence_certificate/replay_vertex_trace.py": "3b4141899237feabb98eb4938333c0c89b5bb482a29d17aef064d94733a3ea3c",
+    "code/general/finite_iterate_convergence_certificate/check_replay_vertex_trace.py": "24b95ebc60fd5363081a1a6141e596e6c3425cdba05dfc6584fc598284fff266"
+  },
+  "lines_read": {
+    "replay_vertex_trace.py": 276,
+    "check_replay_vertex_trace.py": 79
+  },
+  "review_packet_sha256": "e39d1c8676b1ac0d3f7c8bd986a4e4ec29a791923bb4a7321c451fde53517daa",
+  "math_manifest_sha256": "24c1022d1b975057e0ef954988261f4c433072cac76001c4d21a347d786eb9a4",
+  "math_files_checked": 16,
+  "peer_math_pins": {
+    "AGENT2_INDEPENDENT_VERTEX_REPLAY_ROUTE_AUDIT.json": "234044c1b1df08c6ed3bd7d8e782ad35db4617099523e57201877f9ed82b6720",
+    "AGENT3_INDEPENDENT_VERTEX_REPLAY_ROUTE_AUDIT.json": "dc06b3993337e99f4c2a087af606e443fe64362d13c6d86c0c97b41bea21340b",
+    "AGENT4_INDEPENDENT_VERTEX_REPLAY_ROUTE_AUDIT.json": "c4cb1986ec156d7fcc2f1e0cd454874e173552db929b782a633da3783800c9d7"
+  },
+  "prior_manifest_pins": {
+    "results/general/finite_iterate_convergence_certificate/COFACTOR_IMPLEMENTATION_SOURCE_MANIFEST.json": {
+      "sha256": "5340daeb678368ac8168ed42bb4b97afc7d2a6d499504ea00bdeaec8c6ed7b62",
+      "files": 30
+    },
+    "results/general/finite_iterate_convergence_certificate/ENTRY_IMPLEMENTATION_SOURCE_MANIFEST.json": {
+      "sha256": "438dc654bcb22975b05582163954852bde96c917b258b60837cc7b7809e0b8f7",
+      "files": 26
+    },
+    "results/general/rank_two_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json": {
+      "sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+      "files": 132
+    }
+  },
+  "checked": [
+    "Replay imports only Python standard library; there are no production arithmetic, graph, parser, predicate or evaluator imports.",
+    "Exact signed Fraction endpoint add/neg/four-product multiplication, strictly positive reciprocal, intersection and scalar physical quotient contain their intended real values.",
+    "Own natural actual independent-parameter graph retains eta and proven X/E ranges; all16 exact reference endpoints and the rigorous kappa^2 allowance refine only X.",
+    "Strict duplicate/float/nonfinite JSON rejection, exact integer types excluding bool, literal recipe/key/target/shape/anchor and counts identify the correct seven-input target.",
+    "Independent exact signed floor/ceil reconstruct full outward root and parameter boxes; all four state coordinates and all three independent parameters are required.",
+    "Every supplied link is recomputed and checked by exact endpoint inclusion; old-lag equality, j<=N, j+1 states and safe j+2 original entry count are independently enforced.",
+    "Final x,s,y,t intervals are computed independently and tested inward against exact10000/10001 and10001/10000; no PASS/hash supplies the argument.",
+    "CLI authenticates source and complete trace before and after, creates fresh exclusive.work output, and reports exact terminal enclosures and physical Lean binding pending.",
+    "All14 failure controls were source-reviewed, including false terminal/root omission/coordinate omission/parameter omission/bool/reversed box/broken link/lag/horizon/JSON/reciprocal/residual failures; these are not treated as an accepted trace."
+  ],
+  "final_packet_obligation": "verify_packet does not recursively read math-manifest files. Root has been told that ALL16 math files must be direct members of the final implementation manifest (or separately recursively verified). Final frozen packet closure remains to be checked.",
+  "scope": "Source-only prototype gate. No module import, control suite, full replay, interval value, trajectory, compiler or solver was executed by Agent4. No112-link certificate acceptance is asserted by this receipt."
+}

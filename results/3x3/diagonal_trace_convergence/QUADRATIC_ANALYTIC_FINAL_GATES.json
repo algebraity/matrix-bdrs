@@ -1,0 +1,27 @@
+{
+  "recorded_utc": "2026-11-17T04:09:55.021649+00:00",
+  "status": "CLOSED_ALL_THREE_FULL_ANALYTIC_REVIEWS",
+  "source": "proofs/3x3/diagonal_trace_convergence/QUADRATIC_CIRCULATION_BOUND.md",
+  "sha256": "6f317b4d7b8b78c82499a555d4ba73406008a2538d1c3cf1f119fadfb8d32188",
+  "sections": 4,
+  "lines": 204,
+  "full_independent_reviews": {
+    "AGENT2_QUADRATIC_CIRCULATION_AUDIT.json": {
+      "sha256": "80f89796f6551b4ab3291424cab332b9c6e838b3f8d7a41b20811ae986584dcf",
+      "status": "FULL_FOUR_SECTION_ANALYTIC_PASS"
+    },
+    "AGENT3_QUADRATIC_CIRCULATION_BOUND_AUDIT.json": {
+      "sha256": "83619da99cf8d1d3da0274f283d0ca55a59d57fa0a0c478c9d58093319727cac",
+      "status": "PASS_FULL_FOUR_SECTION_INDEPENDENT_ANALYTIC_REVIEW"
+    },
+    "AGENT4_QUADRATIC_CIRCULATION_AUDIT.json": {
+      "sha256": "7d386fda20118889981035595b203561f987dd4056652ee881775b14e85dad64",
+      "status": "PASS_FULL_ANALYTIC_BEFORE_USE"
+    }
+  },
+  "source_manifest_sha256": "a593e40fc38517231b8b7c2fb48672dd6ee5a9ed70b8a3189d42e2a1851cba3e",
+  "numerical_evaluation_or_new_code_used": false,
+  "specialized_Lean_complete": false,
+  "universal_square_scope": "Actual Gamma step law KL-log(1+delta), no input-size/w-ratio bound; no unrestricted convergence conclusion",
+  "convergence_scope": "Positive3x3 original uniform C/3, ANYC>0/allpositiveoriginalaux/SAMEH/positivefactors/BOTHmargins, finite criterionchi<1/82944,beta<=tau/1152,delta<=d\u00b2/(144N)"
+}

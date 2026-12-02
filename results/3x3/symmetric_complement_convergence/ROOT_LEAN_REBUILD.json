@@ -1,0 +1,1073 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-17T06:57:30.503337+00:00",
+  "stopped_utc": "2026-11-17T07:05:18.979515+00:00",
+  "driver_process_exit_code": 0,
+  "manifest_sha256": "08a6001fc7cb630386127e5cffe2919291a57c1f05e93a979651a1d5281c4f98",
+  "files_checked": 141,
+  "all_main_and_copied_hashes_match": true,
+  "fresh_project_cache": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean",
+  "external_mathlib_cache_reused": true,
+  "canonical_whole_driver_run": true,
+  "private_cache_empty_before": true,
+  "entrypoint": "code/3x3/symmetric_complement_convergence/check_lean.sh",
+  "custom_import_closure_checked": 134,
+  "ordered_modules": [
+    "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean",
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean",
+    "lean/general/marginal_overlap_convergence/LogPath.lean",
+    "lean/general/marginal_overlap_convergence/Oscillation.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean",
+    "lean/general/marginal_overlap_convergence/GlobalConvergence.lean",
+    "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementParameters.lean",
+    "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+    "lean/2x2/implicit_energy/ScalarBridge.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementAxisScalar.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementResponseAlgebra.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementResponse.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementResponseBounds.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementSector.lean",
+    "lean/general/rank_two_neighborhood_convergence/ModalEnergy.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementPairPowers.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementPairStorage.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementLogResponse.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementSynchronization.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementFiveLabels.lean",
+    "lean/general/rank_two_neighborhood_convergence/UniformAbsorber.lean",
+    "lean/general/rank_two_neighborhood_convergence/PhysicalSmoothFamily.lean",
+    "lean/general/rank_two_neighborhood_convergence/PhysicalPairSmooth.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementAxis.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementProducedSynchronization.lean",
+    "lean/general/rank_two_neighborhood_convergence/PhysicalLogDerivative.lean",
+    "lean/general/rank_two_neighborhood_convergence/BalancedDerivative.lean",
+    "lean/general/rank_two_neighborhood_convergence/BalancedSymmetric.lean",
+    "lean/general/rank_two_neighborhood_convergence/PositiveStochasticSpectrum.lean",
+    "lean/general/rank_two_neighborhood_convergence/BalancedMeanZero.lean",
+    "lean/general/rank_two_neighborhood_convergence/WeightedAnchorCoordinates.lean",
+    "lean/general/rank_two_neighborhood_convergence/AnchoredPairDerivative.lean",
+    "lean/general/rank_two_neighborhood_convergence/ModalCoordinates.lean",
+    "lean/general/rank_two_neighborhood_convergence/BalancedSpectralCoordinates.lean",
+    "lean/general/rank_two_neighborhood_convergence/WeightedDerivativeConjugacy.lean",
+    "lean/general/rank_two_arc_reflection/RankTwoFactorization.lean",
+    "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean",
+    "lean/2xn/conditional_kappa_sign/GramMoments.lean",
+    "lean/2xn/global_arc_reflection/ArcModel.lean",
+    "lean/2xn/global_arc_reflection/ArcCovarianceTools.lean",
+    "lean/2xn/conditional_kappa_sign/PowerMoments.lean",
+    "lean/2xn/global_arc_reflection/ArcDifferentiation.lean",
+    "lean/2xn/global_arc_reflection/ArcRealLine.lean",
+    "lean/2xn/global_arc_reflection/ArcHilbertArc.lean",
+    "lean/2xn/global_arc_reflection/ArcMeanInverse.lean",
+    "lean/2xn/global_arc_reflection/EndpointProbability.lean",
+    "lean/2xn/global_arc_reflection/CorrelationAlgebra.lean",
+    "lean/2xn/global_arc_reflection/CorrelationMoments.lean",
+    "lean/2xn/global_arc_reflection/ActualCorrelation.lean",
+    "lean/2xn/global_arc_reflection/EndpointCovarianceCalculus.lean",
+    "lean/2xn/global_arc_reflection/CorrelationMonotonicity.lean",
+    "lean/2xn/global_arc_reflection/ChordTP2Algebra.lean",
+    "lean/2xn/global_arc_reflection/ChordTP2Moments.lean",
+    "lean/2xn/global_arc_reflection/ArcMatch.lean",
+    "lean/2xn/global_arc_reflection/ArcEffectiveInput.lean",
+    "lean/2xn/global_arc_reflection/ArcCoordinates.lean",
+    "lean/2xn/global_arc_reflection/ArcSOSAlgebra.lean",
+    "lean/2xn/global_arc_reflection/ArcSOSGap.lean",
+    "lean/2xn/global_arc_reflection/ArcPhysicalCovariance.lean",
+    "lean/2xn/global_arc_reflection/ArcReflection.lean",
+    "lean/2xn/global_arc_reflection/CorrelationReflection.lean",
+    "lean/2xn/global_arc_reflection/ArcRowResponse.lean",
+    "lean/2x3/arc_minimum_convergence/HilbertDiagonal.lean",
+    "lean/2x3/arc_minimum_convergence/ThreeMasses.lean",
+    "lean/2x3/arc_minimum_convergence/ThreeSpeed.lean",
+    "lean/2xn/threshold_jump_energy/ForcedOutputEnergy.lean",
+    "lean/2xn/threshold_jump_energy/PullbackOutputPotential.lean",
+    "lean/2x3/arc_minimum_convergence/DampedPullback.lean",
+    "lean/2x3/arc_minimum_convergence/FactorizedConvergence.lean",
+    "lean/2x3/arc_minimum_convergence/ArcMinimumDiagonal.lean",
+    "lean/2xn/global_arc_reflection/CorrelationDiagonal.lean",
+    "lean/2xn/global_arc_reflection/ChordCurve.lean",
+    "lean/2xn/global_arc_reflection/ChordFiniteCalculus.lean",
+    "lean/2xn/global_arc_reflection/MonotoneRangeInverse.lean",
+    "lean/general/rank_two_arc_reflection/MixedArcResponse.lean",
+    "lean/general/rank_two_arc_reflection/MixedRows.lean",
+    "lean/general/rank_two_arc_reflection/MixedRowResponse.lean",
+    "lean/general/rank_two_arc_reflection/MixedProfile.lean",
+    "lean/2xn/global_arc_reflection/ChordKernelWork.lean",
+    "lean/2xn/global_arc_reflection/PhysicalImplicitGeometry.lean",
+    "lean/2xn/global_arc_reflection/ChordPotential.lean",
+    "lean/2xn/global_arc_reflection/ChordTurnPayments.lean",
+    "lean/2xn/global_arc_reflection/ImplicitSpeedWork.lean",
+    "lean/2xn/global_arc_reflection/ImplicitWorkOrder.lean",
+    "lean/2xn/global_arc_reflection/ChordSpeedDescent.lean",
+    "lean/2xn/row_ratio_reduction/RowRatio.lean",
+    "lean/2x3/arc_minimum_convergence/PhysicalScalarChart.lean",
+    "lean/2xn/global_arc_reflection/PhysicalCorrelationWork.lean",
+    "lean/2xn/global_arc_reflection/ChordGlobalDescent.lean",
+    "lean/2xn/balanced_logit_force_energy/CompactDescent.lean",
+    "lean/2xn/global_arc_reflection/ChordContinuity.lean",
+    "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean",
+    "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+    "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+    "lean/2xn/no_period_four/TwoRowProperties.lean",
+    "lean/2xn/no_period_four/TwoRowDiagonal.lean",
+    "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean",
+    "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean",
+    "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean",
+    "lean/2xn/scalar_convergence_transfer/TwoRowConvergenceTransfer.lean",
+    "lean/2xn/global_arc_reflection/OriginalCorrelationWork.lean",
+    "lean/2xn/global_arc_reflection/ChordPhysicalAbsorber.lean",
+    "lean/2xn/global_arc_reflection/GeneralCorrelationWork.lean",
+    "lean/2xn/bernoulli_momentum/BernoulliMoments.lean",
+    "lean/2xn/bernoulli_momentum/BernoulliDegenerate.lean",
+    "lean/2xn/global_arc_reflection/ChordScalarConvergence.lean",
+    "lean/general/rank_two_arc_reflection/MixedPhysicalMap.lean",
+    "lean/general/rank_two_arc_reflection/MixedChordKernelWork.lean",
+    "lean/general/rank_two_arc_reflection/MixedChordPotential.lean",
+    "lean/general/rank_two_arc_reflection/MixedChordTurnPayments.lean",
+    "lean/general/rank_two_arc_reflection/MixedArcSpeed.lean",
+    "lean/general/rank_two_arc_reflection/MixedChordSpeedDescent.lean",
+    "lean/general/rank_two_arc_reflection/MixedChordGlobalDescent.lean",
+    "lean/general/rank_two_arc_reflection/MixedChordCompact.lean",
+    "lean/general/rank_two_arc_reflection/MixedScalarConvergence.lean",
+    "lean/general/rank_two_arc_reflection/MixedOriginalConvergence.lean",
+    "lean/mx2/implicit_energy_extension/MatrixBridge.lean",
+    "lean/mxn/two_column_directions/RankOne.lean",
+    "lean/general/rank_two_arc_reflection/RankTwoConvergence.lean",
+    "lean/general/rank_two_neighborhood_convergence/RankTwoAllPairs.lean",
+    "lean/general/rank_two_neighborhood_convergence/PositiveFixedDirection.lean",
+    "lean/general/rank_two_neighborhood_convergence/RankTwoGlobalAttraction.lean",
+    "lean/general/rank_two_neighborhood_convergence/PhysicalLocalCoordinates.lean",
+    "lean/general/rank_two_neighborhood_convergence/CoordinateConjugacy.lean",
+    "lean/general/rank_two_neighborhood_convergence/ConjugatedPhysicalFamily.lean",
+    "lean/general/finite_iterate_convergence_certificate/FixedPowerConvergence.lean",
+    "lean/general/rank_two_neighborhood_convergence/FixedBallAttraction.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementLocalBasin.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementClusterEntry.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementAllPairs.lean",
+    "lean/3x3/symmetric_complement_convergence/ComplementOriginalConvergence.lean"
+  ],
+  "ordered_module_exit_codes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "module_objects": [
+    {
+      "source": "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/OverlapPrimitives.olean",
+      "bytes": 398328
+    },
+    {
+      "source": "lean/general/dynamics/Cycle.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/Cycle.olean",
+      "bytes": 257632
+    },
+    {
+      "source": "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/PosteriorOverlap.olean",
+      "bytes": 272936
+    },
+    {
+      "source": "lean/general/marginal_overlap_convergence/LogPath.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/LogPath.olean",
+      "bytes": 493176
+    },
+    {
+      "source": "lean/general/marginal_overlap_convergence/Oscillation.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/Oscillation.olean",
+      "bytes": 264680
+    },
+    {
+      "source": "lean/general/dynamics/Dynamics.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/Dynamics.olean",
+      "bytes": 249920
+    },
+    {
+      "source": "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ProjectiveReduction.olean",
+      "bytes": 859224
+    },
+    {
+      "source": "lean/general/marginal_overlap_convergence/GlobalConvergence.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/GlobalConvergence.olean",
+      "bytes": 358784
+    },
+    {
+      "source": "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/AnchoredLogDynamics.olean",
+      "bytes": 199696
+    },
+    {
+      "source": "lean/3x3/symmetric_complement_convergence/ComplementParameters.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ComplementParameters.olean",
+      "bytes": 433288
+    },
+    {
+      "source": "lean/2x2/implicit_energy/ImplicitEnergy.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ImplicitEnergy.olean",
+      "bytes": 879488
+    },
+    {
+      "source": "lean/2x2/implicit_energy/ScalarBridge.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ScalarBridge.olean",
+      "bytes": 375496
+    },
+    {
+      "source": "lean/3x3/symmetric_complement_convergence/ComplementAxisScalar.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ComplementAxisScalar.olean",
+      "bytes": 496904
+    },
+    {
+      "source": "lean/3x3/symmetric_complement_convergence/ComplementResponseAlgebra.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ComplementResponseAlgebra.olean",
+      "bytes": 1531600
+    },
+    {
+      "source": "lean/3x3/symmetric_complement_convergence/ComplementResponse.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ComplementResponse.olean",
+      "bytes": 658328
+    },
+    {
+      "source": "lean/3x3/symmetric_complement_convergence/ComplementResponseBounds.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ComplementResponseBounds.olean",
+      "bytes": 935352
+    },
+    {
+      "source": "lean/3x3/symmetric_complement_convergence/ComplementSector.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ComplementSector.olean",
+      "bytes": 620824
+    },
+    {
+      "source": "lean/general/rank_two_neighborhood_convergence/ModalEnergy.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ModalEnergy.olean",
+      "bytes": 354016
+    },
+    {
+      "source": "lean/3x3/symmetric_complement_convergence/ComplementPairPowers.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ComplementPairPowers.olean",
+      "bytes": 817240
+    },
+    {
+      "source": "lean/3x3/symmetric_complement_convergence/ComplementPairStorage.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ComplementPairStorage.olean",
+      "bytes": 234576
+    },
+    {
+      "source": "lean/3x3/symmetric_complement_convergence/ComplementLogResponse.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ComplementLogResponse.olean",
+      "bytes": 160288
+    },
+    {
+      "source": "lean/3x3/symmetric_complement_convergence/ComplementSynchronization.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ComplementSynchronization.olean",
+      "bytes": 257720
+    },
+    {
+      "source": "lean/3x3/symmetric_complement_convergence/ComplementFiveLabels.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ComplementFiveLabels.olean",
+      "bytes": 799360
+    },
+    {
+      "source": "lean/general/rank_two_neighborhood_convergence/UniformAbsorber.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/UniformAbsorber.olean",
+      "bytes": 250936
+    },
+    {
+      "source": "lean/general/rank_two_neighborhood_convergence/PhysicalSmoothFamily.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/PhysicalSmoothFamily.olean",
+      "bytes": 268496
+    },
+    {
+      "source": "lean/general/rank_two_neighborhood_convergence/PhysicalPairSmooth.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/PhysicalPairSmooth.olean",
+      "bytes": 228184
+    },
+    {
+      "source": "lean/3x3/symmetric_complement_convergence/ComplementAxis.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ComplementAxis.olean",
+      "bytes": 524584
+    },
+    {
+      "source": "lean/3x3/symmetric_complement_convergence/ComplementProducedSynchronization.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ComplementProducedSynchronization.olean",
+      "bytes": 89176
+    },
+    {
+      "source": "lean/general/rank_two_neighborhood_convergence/PhysicalLogDerivative.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/PhysicalLogDerivative.olean",
+      "bytes": 343320
+    },
+    {
+      "source": "lean/general/rank_two_neighborhood_convergence/BalancedDerivative.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/BalancedDerivative.olean",
+      "bytes": 241192
+    },
+    {
+      "source": "lean/general/rank_two_neighborhood_convergence/BalancedSymmetric.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/BalancedSymmetric.olean",
+      "bytes": 205568
+    },
+    {
+      "source": "lean/general/rank_two_neighborhood_convergence/PositiveStochasticSpectrum.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/PositiveStochasticSpectrum.olean",
+      "bytes": 122616
+    },
+    {
+      "source": "lean/general/rank_two_neighborhood_convergence/BalancedMeanZero.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/BalancedMeanZero.olean",
+      "bytes": 373304
+    },
+    {
+      "source": "lean/general/rank_two_neighborhood_convergence/WeightedAnchorCoordinates.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/WeightedAnchorCoordinates.olean",
+      "bytes": 651600
+    },
+    {
+      "source": "lean/general/rank_two_neighborhood_convergence/AnchoredPairDerivative.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/AnchoredPairDerivative.olean",
+      "bytes": 322760
+    },
+    {
+      "source": "lean/general/rank_two_neighborhood_convergence/ModalCoordinates.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ModalCoordinates.olean",
+      "bytes": 322200
+    },
+    {
+      "source": "lean/general/rank_two_neighborhood_convergence/BalancedSpectralCoordinates.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/BalancedSpectralCoordinates.olean",
+      "bytes": 456920
+    },
+    {
+      "source": "lean/general/rank_two_neighborhood_convergence/WeightedDerivativeConjugacy.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/WeightedDerivativeConjugacy.olean",
+      "bytes": 446616
+    },
+    {
+      "source": "lean/general/rank_two_arc_reflection/RankTwoFactorization.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/RankTwoFactorization.olean",
+      "bytes": 485008
+    },
+    {
+      "source": "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/HankelAlgebra.olean",
+      "bytes": 799328
+    },
+    {
+      "source": "lean/2xn/conditional_kappa_sign/GramMoments.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/GramMoments.olean",
+      "bytes": 619672
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ArcModel.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ArcModel.olean",
+      "bytes": 802512
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ArcCovarianceTools.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ArcCovarianceTools.olean",
+      "bytes": 339984
+    },
+    {
+      "source": "lean/2xn/conditional_kappa_sign/PowerMoments.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/PowerMoments.olean",
+      "bytes": 458472
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ArcDifferentiation.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ArcDifferentiation.olean",
+      "bytes": 641480
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ArcRealLine.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ArcRealLine.olean",
+      "bytes": 280808
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ArcHilbertArc.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ArcHilbertArc.olean",
+      "bytes": 127416
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ArcMeanInverse.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ArcMeanInverse.olean",
+      "bytes": 324064
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/EndpointProbability.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/EndpointProbability.olean",
+      "bytes": 537688
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/CorrelationAlgebra.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/CorrelationAlgebra.olean",
+      "bytes": 780568
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/CorrelationMoments.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/CorrelationMoments.olean",
+      "bytes": 347872
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ActualCorrelation.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ActualCorrelation.olean",
+      "bytes": 341648
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/EndpointCovarianceCalculus.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/EndpointCovarianceCalculus.olean",
+      "bytes": 543696
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/CorrelationMonotonicity.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/CorrelationMonotonicity.olean",
+      "bytes": 154736
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ChordTP2Algebra.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ChordTP2Algebra.olean",
+      "bytes": 496224
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ChordTP2Moments.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ChordTP2Moments.olean",
+      "bytes": 404144
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ArcMatch.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ArcMatch.olean",
+      "bytes": 502688
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ArcEffectiveInput.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ArcEffectiveInput.olean",
+      "bytes": 353304
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ArcCoordinates.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ArcCoordinates.olean",
+      "bytes": 347112
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ArcSOSAlgebra.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ArcSOSAlgebra.olean",
+      "bytes": 586568
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ArcSOSGap.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ArcSOSGap.olean",
+      "bytes": 622120
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ArcPhysicalCovariance.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ArcPhysicalCovariance.olean",
+      "bytes": 516248
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ArcReflection.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ArcReflection.olean",
+      "bytes": 332552
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/CorrelationReflection.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/CorrelationReflection.olean",
+      "bytes": 314648
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ArcRowResponse.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ArcRowResponse.olean",
+      "bytes": 459792
+    },
+    {
+      "source": "lean/2x3/arc_minimum_convergence/HilbertDiagonal.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/HilbertDiagonal.olean",
+      "bytes": 456688
+    },
+    {
+      "source": "lean/2x3/arc_minimum_convergence/ThreeMasses.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ThreeMasses.olean",
+      "bytes": 661104
+    },
+    {
+      "source": "lean/2x3/arc_minimum_convergence/ThreeSpeed.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ThreeSpeed.olean",
+      "bytes": 587936
+    },
+    {
+      "source": "lean/2xn/threshold_jump_energy/ForcedOutputEnergy.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ForcedOutputEnergy.olean",
+      "bytes": 1282304
+    },
+    {
+      "source": "lean/2xn/threshold_jump_energy/PullbackOutputPotential.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/PullbackOutputPotential.olean",
+      "bytes": 513944
+    },
+    {
+      "source": "lean/2x3/arc_minimum_convergence/DampedPullback.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/DampedPullback.olean",
+      "bytes": 618328
+    },
+    {
+      "source": "lean/2x3/arc_minimum_convergence/FactorizedConvergence.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/FactorizedConvergence.olean",
+      "bytes": 43400
+    },
+    {
+      "source": "lean/2x3/arc_minimum_convergence/ArcMinimumDiagonal.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ArcMinimumDiagonal.olean",
+      "bytes": 250232
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/CorrelationDiagonal.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/CorrelationDiagonal.olean",
+      "bytes": 583224
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ChordCurve.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ChordCurve.olean",
+      "bytes": 392488
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ChordFiniteCalculus.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ChordFiniteCalculus.olean",
+      "bytes": 516704
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/MonotoneRangeInverse.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/MonotoneRangeInverse.olean",
+      "bytes": 64240
+    },
+    {
+      "source": "lean/general/rank_two_arc_reflection/MixedArcResponse.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/MixedArcResponse.olean",
+      "bytes": 616440
+    },
+    {
+      "source": "lean/general/rank_two_arc_reflection/MixedRows.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/MixedRows.olean",
+      "bytes": 681872
+    },
+    {
+      "source": "lean/general/rank_two_arc_reflection/MixedRowResponse.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/MixedRowResponse.olean",
+      "bytes": 1044776
+    },
+    {
+      "source": "lean/general/rank_two_arc_reflection/MixedProfile.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/MixedProfile.olean",
+      "bytes": 304832
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ChordKernelWork.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ChordKernelWork.olean",
+      "bytes": 227792
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/PhysicalImplicitGeometry.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/PhysicalImplicitGeometry.olean",
+      "bytes": 292488
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ChordPotential.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ChordPotential.olean",
+      "bytes": 270792
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ChordTurnPayments.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ChordTurnPayments.olean",
+      "bytes": 160600
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ImplicitSpeedWork.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ImplicitSpeedWork.olean",
+      "bytes": 672640
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ImplicitWorkOrder.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ImplicitWorkOrder.olean",
+      "bytes": 656080
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ChordSpeedDescent.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ChordSpeedDescent.olean",
+      "bytes": 561920
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/RowRatio.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/RowRatio.olean",
+      "bytes": 461688
+    },
+    {
+      "source": "lean/2x3/arc_minimum_convergence/PhysicalScalarChart.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/PhysicalScalarChart.olean",
+      "bytes": 830232
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/PhysicalCorrelationWork.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/PhysicalCorrelationWork.olean",
+      "bytes": 256000
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ChordGlobalDescent.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ChordGlobalDescent.olean",
+      "bytes": 118344
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/CompactDescent.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/CompactDescent.olean",
+      "bytes": 81200
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ChordContinuity.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ChordContinuity.olean",
+      "bytes": 107824
+    },
+    {
+      "source": "lean/2xn/one_sided_orbit_convergence/OneSidedOrder.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/OneSidedOrder.olean",
+      "bytes": 191344
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/ColumnEquations.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ColumnEquations.olean",
+      "bytes": 474712
+    },
+    {
+      "source": "lean/mx2/implicit_energy_extension/TwoColumn.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/TwoColumn.olean",
+      "bytes": 886768
+    },
+    {
+      "source": "lean/2xn/no_period_four/TwoRowProperties.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/TwoRowProperties.olean",
+      "bytes": 336224
+    },
+    {
+      "source": "lean/2xn/no_period_four/TwoRowDiagonal.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/TwoRowDiagonal.olean",
+      "bytes": 470784
+    },
+    {
+      "source": "lean/2xn/one_sided_orbit_convergence/PhysicalOneSided.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/PhysicalOneSided.olean",
+      "bytes": 336032
+    },
+    {
+      "source": "lean/2xn/row_ratio_reduction/TwoRowOriginal.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/TwoRowOriginal.olean",
+      "bytes": 167096
+    },
+    {
+      "source": "lean/2xn/one_sided_orbit_convergence/OriginalOneSided.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/OriginalOneSided.olean",
+      "bytes": 328848
+    },
+    {
+      "source": "lean/2xn/scalar_convergence_transfer/TwoRowConvergenceTransfer.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/TwoRowConvergenceTransfer.olean",
+      "bytes": 305336
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/OriginalCorrelationWork.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/OriginalCorrelationWork.olean",
+      "bytes": 146288
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ChordPhysicalAbsorber.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ChordPhysicalAbsorber.olean",
+      "bytes": 222728
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/GeneralCorrelationWork.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/GeneralCorrelationWork.olean",
+      "bytes": 168976
+    },
+    {
+      "source": "lean/2xn/bernoulli_momentum/BernoulliMoments.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/BernoulliMoments.olean",
+      "bytes": 381552
+    },
+    {
+      "source": "lean/2xn/bernoulli_momentum/BernoulliDegenerate.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/BernoulliDegenerate.olean",
+      "bytes": 255624
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ChordScalarConvergence.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ChordScalarConvergence.olean",
+      "bytes": 161032
+    },
+    {
+      "source": "lean/general/rank_two_arc_reflection/MixedPhysicalMap.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/MixedPhysicalMap.olean",
+      "bytes": 566272
+    },
+    {
+      "source": "lean/general/rank_two_arc_reflection/MixedChordKernelWork.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/MixedChordKernelWork.olean",
+      "bytes": 145088
+    },
+    {
+      "source": "lean/general/rank_two_arc_reflection/MixedChordPotential.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/MixedChordPotential.olean",
+      "bytes": 270744
+    },
+    {
+      "source": "lean/general/rank_two_arc_reflection/MixedChordTurnPayments.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/MixedChordTurnPayments.olean",
+      "bytes": 161160
+    },
+    {
+      "source": "lean/general/rank_two_arc_reflection/MixedArcSpeed.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/MixedArcSpeed.olean",
+      "bytes": 261040
+    },
+    {
+      "source": "lean/general/rank_two_arc_reflection/MixedChordSpeedDescent.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/MixedChordSpeedDescent.olean",
+      "bytes": 570064
+    },
+    {
+      "source": "lean/general/rank_two_arc_reflection/MixedChordGlobalDescent.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/MixedChordGlobalDescent.olean",
+      "bytes": 118304
+    },
+    {
+      "source": "lean/general/rank_two_arc_reflection/MixedChordCompact.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/MixedChordCompact.olean",
+      "bytes": 101720
+    },
+    {
+      "source": "lean/general/rank_two_arc_reflection/MixedScalarConvergence.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/MixedScalarConvergence.olean",
+      "bytes": 154352
+    },
+    {
+      "source": "lean/general/rank_two_arc_reflection/MixedOriginalConvergence.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/MixedOriginalConvergence.olean",
+      "bytes": 388888
+    },
+    {
+      "source": "lean/mx2/implicit_energy_extension/MatrixBridge.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/MatrixBridge.olean",
+      "bytes": 411752
+    },
+    {
+      "source": "lean/mxn/two_column_directions/RankOne.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/RankOne.olean",
+      "bytes": 271472
+    },
+    {
+      "source": "lean/general/rank_two_arc_reflection/RankTwoConvergence.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/RankTwoConvergence.olean",
+      "bytes": 166504
+    },
+    {
+      "source": "lean/general/rank_two_neighborhood_convergence/RankTwoAllPairs.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/RankTwoAllPairs.olean",
+      "bytes": 243512
+    },
+    {
+      "source": "lean/general/rank_two_neighborhood_convergence/PositiveFixedDirection.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/PositiveFixedDirection.olean",
+      "bytes": 188760
+    },
+    {
+      "source": "lean/general/rank_two_neighborhood_convergence/RankTwoGlobalAttraction.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/RankTwoGlobalAttraction.olean",
+      "bytes": 137920
+    },
+    {
+      "source": "lean/general/rank_two_neighborhood_convergence/PhysicalLocalCoordinates.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/PhysicalLocalCoordinates.olean",
+      "bytes": 211840
+    },
+    {
+      "source": "lean/general/rank_two_neighborhood_convergence/CoordinateConjugacy.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/CoordinateConjugacy.olean",
+      "bytes": 122968
+    },
+    {
+      "source": "lean/general/rank_two_neighborhood_convergence/ConjugatedPhysicalFamily.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ConjugatedPhysicalFamily.olean",
+      "bytes": 164720
+    },
+    {
+      "source": "lean/general/finite_iterate_convergence_certificate/FixedPowerConvergence.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/FixedPowerConvergence.olean",
+      "bytes": 121472
+    },
+    {
+      "source": "lean/general/rank_two_neighborhood_convergence/FixedBallAttraction.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/FixedBallAttraction.olean",
+      "bytes": 203816
+    },
+    {
+      "source": "lean/3x3/symmetric_complement_convergence/ComplementLocalBasin.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ComplementLocalBasin.olean",
+      "bytes": 314928
+    },
+    {
+      "source": "lean/3x3/symmetric_complement_convergence/ComplementClusterEntry.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ComplementClusterEntry.olean",
+      "bytes": 31992
+    },
+    {
+      "source": "lean/3x3/symmetric_complement_convergence/ComplementAllPairs.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ComplementAllPairs.olean",
+      "bytes": 208976
+    },
+    {
+      "source": "lean/3x3/symmetric_complement_convergence/ComplementOriginalConvergence.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117/.work/lean/ComplementOriginalConvergence.olean",
+      "bytes": 196992
+    }
+  ],
+  "top_axiom_lists": {
+    "BDRS.SymmetricComplement.ordinary_ratio_envelope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.SymmetricComplement.produced_low_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.SymmetricComplement.phi_sector": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.SymmetricComplement.bootstrap_log_margin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.SymmetricComplement.pairTerm_bdd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.SymmetricComplement.pairTerm_zero_gain_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.SymmetricComplement.pairTerm_box_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.SymmetricComplement.pairStorage_gain_contract": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.SymmetricComplement.actual_pair_gain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.SymmetricComplement.real_tube_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.SymmetricComplement.actual_history_gap_converges_of_tail": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.SymmetricComplement.five_labels_small_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.SymmetricComplement.actual_history_some_pair_synchronizes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.SymmetricComplement.axis_scalar_orbit_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.SymmetricComplement.ordinary_axis_logGap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.SymmetricComplement.exact_axis_attracted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.SymmetricComplement.actual_open_local_basin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.SymmetricComplement.attracted_cluster_implies_attraction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.SymmetricComplement.complement_all_pairs_attracted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.SymmetricComplement.actual_symmetric_complement_original_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.SymmetricComplement.actual_symmetric_complement_positive_scaling_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "all_reported_axiom_lists_checked": 364,
+  "unique_axiom_report_count": 362,
+  "log_sha256": "89097090fb50dc7ca19d004c8a6021a10bf49fb829eb923796ce0284b334a86d",
+  "all_top_axiom_lists_exact_standard_three": true,
+  "errors": [],
+  "log": "/hdd/math/matrix-bdrs/.work/root-symmetric-complement-cold-20261117.log",
+  "scope": "EVERY literal strictly positive symmetric complement kernel K=J-aI with0<=a<1, arbitrary positive original auxiliary and arbitrary positive common total C/uniformC/3targets. Derives ALL anchored-pair attraction and SAME original matrix convergence to C/[3(3-a)]*K, positive scaling factors and BOTH original margins. No supplied scalar, energy/work, rank, local stability/entry or future-tail premise. a=0 included; nonnegative a=1 remains separately analytic only. No unrestricted positive3x3/3xn/mx3 claim."
+}

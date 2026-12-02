@@ -1,0 +1,37 @@
+{
+  "recorded_utc": "2026-11-17T15:30:49.043493+00:00",
+  "author": "Agent3",
+  "status": "PASS_COMPLETE_DERIVATION_ORIGINAL_SCOPE_AND_PUBLICATION_SOURCE_AUTHENTICATION",
+  "source": {
+    "path": "proofs/general/rank_free_positive_column_phase_work/PROOF.md",
+    "sha256": "08cbd607e289aad8b729d1d46fa2da7adc1a45ebc259679455779173a10aa132",
+    "lines": 275
+  },
+  "sections": 5,
+  "all_three_full_gates": [
+    {
+      "path": "results/general/rank_free_positive_column_phase_work/ROOT_ANALYTIC_AUDIT.json",
+      "sha256": "c1ec19afe91451c22db917e04649594456d1be754733b14cc8c956f50c20efa3",
+      "lines": 28
+    },
+    {
+      "path": "results/general/rank_free_positive_column_phase_work/AGENT2_ANALYTIC_AUDIT.json",
+      "sha256": "ebef25c2a4729d217c78a013997b8416d81f279a618bd6cd45cceeb846829600",
+      "lines": 32
+    },
+    {
+      "path": "results/general/rank_free_positive_column_phase_work/AGENT4_ANALYTIC_AUDIT.json",
+      "sha256": "6851a39a77d8442a1be47a6989a03ff25f5de3f1c518a4b3000aac311b27ae6b",
+      "lines": 33
+    }
+  ],
+  "all_public_private_source_record_copies_exact": true,
+  "data_only_prefix": "Q2 first produced; actual v,zeta bound n>=3; next bare uses TWO produced profiles and has compact p4 floor. Arbitrary initial p2/p3 not given a data-only floor.",
+  "loss_allocation": "Actual fixed-c clock pays sum(KL+h_j); fixed-target quadratic work uses THREE nonnegative slacks and counts full NEXT conditional DP once. No small-velocity premise.",
+  "bounded_correction": "T=Lambda*W+DeltaF-Lambda*b-D; same-current-velocity W; F=E-Qenergy-LambdaZ with positional potential canceled; F interval width B^2/2+4Lambda logR. W has no assigned global sign.",
+  "conditional_completion": "Eventual one actual column >=target implies finite KL and actual p->c; derived bareLog(c)=gradPsi(c), positive qstar, SAME original K/C/aux factors/BOTH margins. General positive-label persistence remains open.",
+  "prior_manifests_authenticated": 35,
+  "prior_reference_entries_overlap_authenticated": 1747,
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "execution": "Full manual mathematics and metadata hashing/copy/link checks only. No mathematical program, numerical probe, solver, CAS or compiler."
+}

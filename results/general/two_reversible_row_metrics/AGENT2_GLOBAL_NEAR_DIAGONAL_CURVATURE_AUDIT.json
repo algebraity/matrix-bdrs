@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "agent": "Agent2",
+  "completed_at_utc": "2026-11-17 02:13:17 UTC",
+  "audit_kind": "full_independent_analytic_read_before_use",
+  "source": ".work/agent4-global-near-diagonal-curvature.md",
+  "source_sha256": "0dfcff243573495e24c120bf0d3422e007c5e089e2397fa56c156284966fc4e3",
+  "sections_fully_read": 6,
+  "verdict": "PASS",
+  "checks": [
+    "The SAME physical near-identity family has six FIXED positive off-diagonal coefficients. Uniform original targets and common row factors retain the actual posterior and column map.",
+    "If one limiting posterior row has two positive off-diagonal entries, their column-input ratio has a finite positive limit, forcing both other rows to their own diagonal masses. The remaining covariance norm is at most1/2.",
+    "In the other case every nondeterministic row is binary on its diagonal and one off-diagonal entry. Three mixed rows would force a directed cycle, contradicted by the SAME-input epsilon-power quotient identity. Two mixed rows cannot use opposite edges.",
+    "The two possible distinct unordered binary edges form a path. Each binary covariance is at most one quarter its edge Laplacian; the exact displayed squares give path norm<=3. Vanishing-diagonal and deterministic off-diagonal limits are covered.",
+    "Compactness of probability rows and continuity of covariance/operator norm make the limiting bound uniform over ALL input sequences, even unbounded log inputs. The fixed-a hypothesis is not weakened to an unsupported upper ratio bound.",
+    "The explicit high-column construction gives the exact one-quarter path Laplacian limit, hence sharp supremum limit3/4. A qualitative epsilon0 then gives the global7/8 upper bound; no uniform positive lower Hessian bound is asserted.",
+    "A=norm squared/2-V has global Hessian between1/8 and1, hence its affine tilts are strongly convex/coercive and have unique minimizers. Its gradient has a global8-Lipschitz inverse and local inverse regularity joins into a smooth global inverse.",
+    "The single unconstrained-conjugate storage W has nonnegative Hessian globally. Evaluating the maximum at its argument gives W>=V>=0, and the fixed positive-kernel minimum-to-maximum estimate proves coercivity.",
+    "The derivative of softmax covariance has operator norm at most3||u||/2; thus Dd is9/2-Lipschitz, with Dd(0)=I on the mean-zero plane. The global Taylor remainder is exactly bounded by9||g|| squared/4.",
+    "The actual output and reference gradient output differ by d-g, and the global inverse bound gives ||g0(actual output)-g||<=18||g|| squared, without any small-force or input-position premise.",
+    "At the actual NEW force, the exact kinetic/Bregman identity gives the displayed drift. Global convexity of W pays the oriented remainder. Outgoing velocity<=1/72 alone gives loss at least||g|| squared/4.",
+    "If outgoing velocities are eventually below that threshold, summability and the physical compact absorber imply entire state convergence to the unique stationary point and the SAME-original matrix limit with both original uniform margins. Eventual slow entry and large-step cumulative work remain unproved."
+  ],
+  "scope": {
+    "proved": "Qualitative global SAME-V Hessian gap for fixed-coefficient positive3x3 near-identity families, one global convex/coercive storage, every-state outgoing-slow force-square payment, and conditional entire-tail/original convergence.",
+    "not_proved": [
+      "an effective epsilon0",
+      "eventual slow velocities for every start",
+      "payment of all larger wall/corner/sector steps",
+      "an all-start theorem for the family",
+      "unrestricted full-rank-three convergence"
+    ]
+  },
+  "execution_attribution": {
+    "source_text_and_sha256_reads_only": true,
+    "production_module_imports_or_controls": 0,
+    "interval_or_numeric_evaluations": 0,
+    "trajectory_or_solver_runs": 0,
+    "compiler_runs": 0
+  }
+}

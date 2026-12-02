@@ -1,0 +1,28 @@
+{
+  "recorded_utc": "2026-11-17T10:57:51.255947+00:00",
+  "status": "PASS_FULL_FIVE_SECTION_228_LINE_INDEPENDENT_MATHEMATICAL_ACTUAL_HISTORY_FULL_BLOCK_AND_SCOPE_REVIEW",
+  "source": {
+    "path": ".work/agent4-path-coarse-endpoint-payment.md",
+    "sha256": "bb6ef90797b0fa80deaee45aef8ae014d9e0b8c9c981bc26b7ca3e99d975cc1f",
+    "lines": 228
+  },
+  "prerequisites": {
+    ".work/agent4-path-deep-excursion-kinetic-payment.md": "bfd2e9dcde8781b37641e60477e12f418c48208c30899fecae7a58b25ab69654",
+    ".work/agent4-path-velocity-bottleneck.md": "2ba8315bbbad880fecbd15cb7f4a5a61726759c59226ee0f1c34db7f9461de1d",
+    ".work/agent4-path-postcross-force-control.md": "330f165abc6607cdedc3109b9107364a7e96ab680782265e063479c7b7163f23",
+    "proofs/3x3/directed_path_boundary_convergence/PROOF.md": "2ece2c629b90e9dad391c1f45dd1fee3b641911a2a27cd048793887380b830c4"
+  },
+  "checks": [
+    "Actual ordered produced l>=2 and q_l<=q0 retained; finite first crossing, finite positive velocity limits and q->0 imported only from already fully reviewed literal PATH theorem.",
+    "Nonfast raw entropy gives nu_j>=a0, and exact qnext=b nu0/nu2 plus NEXTquiet yields b<=a0^2/16. Both current/NEXT produced wall domains hold with SAMEpast; no fictitious wall-generated predecessor.",
+    "Fast identity reserve and arbitrary last-state identity deletion valid; interval telescope gives growth<=log4+sum actual errors without assuming invalid outgoing truncation.",
+    "Exact f=log(nu2/nu0), nonfast f<=F0 and eta<=exp(F0/2)sqrt(qnext). f>=eta/4 proof correctly uses monotonic log when bare ratio exceeds1, and log(1+x)>=x/2 only on [0,1].",
+    "Four monotone-D classes cover ALL nonfast quiet transitions. Two geometric sums survive nonconsecutive retained times; middle sum<=4(2+F0), and only one crossing overshoot. Thus ENTIRE error allowance Cq finite independent duration/amplitude.",
+    "Qualified band uses TWO produced q>=q0 states; only one inbound unqualified state. Counts use monotone D spacing or geometric q within fixed log-width. Both upper force M0 and lower m0 applied at correct current index; Nb+7 arithmetic matches all three groups.",
+    "Strict concavity of logq yields at most one deep visit/two quiet intervals and at most four remaining interface transitions, including band-skipping jumps. All outside growth charged by2Q+(Nb+4)log7; no perstep infinite positive term dropped.",
+    "Deep e..exit E uses true bfd2 block and outside nonnegative allowances with rho=31/32. No-deep uses true bottleneck at N and only future quiet/band growth. Common Cstar covers both; quiet two-sided incoming limit legitimate only when such actual collision exists.",
+    "Only coarse large-amplitude full forward endpoint payment proved. Bounded-gap strict decrease, positive cyclic itinerary/approximation/switch costs remain open; no new positive convergence/failure/evaluation/formal client."
+  ],
+  "own_symbolic_numeric_compiler_execution_for_paper": false,
+  "frozen_sources_edited": false
+}

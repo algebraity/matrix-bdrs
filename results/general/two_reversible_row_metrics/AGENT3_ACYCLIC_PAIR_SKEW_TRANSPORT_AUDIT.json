@@ -1,0 +1,17 @@
+{
+  "recorded_utc": "2026-11-17T04:30:56.056245+00:00",
+  "reviewer": "Agent3",
+  "status": "PASS_FULL_PAPER_INDEPENDENT_ANALYTIC_REVIEW",
+  "source": "proofs/general/two_reversible_row_metrics/ACYCLIC_PAIR_SKEW_TRANSPORT.md",
+  "sha256": "e7961e5b88edaa988d84939cbc17a1b21bd947a988f869c00a6569c8c2f7e518",
+  "sections_read": 3,
+  "lines_read": 154,
+  "checks": [
+    "Recomputed d=(X+Z,Y-X,-Y-Z),TV=Z+max(X,Y), projected skew coefficient(X+Y-Z)/(2sqrt3) and all constants including sharp directed path.",
+    "Physical M has symmetric positive Gram core, and net edges have the exact order of x-y. Ties yieldzero net edges, so acyclicity and p-difference norm bound hold without rank/contrast/size assumptions.",
+    "Balanced physical pair implies all net edgeszero and then projectively equal inputs by strictly positive G entries. A sum of different physical pairs need not retain one order.",
+    "Actual uniform bare marginals are softmax(g), Lip1/2 yields factor1/4, and v_next=v-g gives exact consecutive-velocity skew cancellation. No cumulative payment or total-energy identification is inferred."
+  ],
+  "compiler_solver_numerical_or_arithmetic_control_run": false,
+  "scope": "Structural mathematical paper only; no specialized Lean promotion or unrestricted convergence claim."
+}

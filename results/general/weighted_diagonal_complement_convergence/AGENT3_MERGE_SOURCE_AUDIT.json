@@ -1,0 +1,19 @@
+{
+  "recorded_utc": "2026-11-17T10:24:13.833236+00:00",
+  "status": "PASS_FULL_268_LINE_COMPONENT_MATHEMATICS_ACTUAL_API_AND_SAME_MODEL_REVIEW",
+  "source": {
+    "path": "lean/general/weighted_diagonal_complement_convergence/WeightedComplementMerge.lean",
+    "sha256": "ecf88a53bd315b5a259d73e232acf84b19f43767f25979e2d120ae751d3a5919",
+    "lines": 268
+  },
+  "review": [
+    "Read every finite-fiber, actual ordinary/sinkhorn, anchored-log, semiconjugacy, iterate, proper-subtype and preimage proof body.",
+    "Merged weights are literal fiber sums, positive and a-bounded by actual witnesses; total and all-input mean/den/recip identities exact.",
+    "Unit-target ordinary identity and arbitrary positive SAME-C sinkhorn identity retain same a, kernel and profiles; no proportional-row assumption.",
+    "Continuous zero-preserving lifts at arbitrary g(j0), exact Semiconj orientation and iterate_right match installed types.",
+    "Proper subtype inclusion proves strict card drop; exact axis preimage handles removed anchor through equality of both coordinates.",
+    "Only actual input/finite-axis hypotheses in appropriate intermediate statements; no final orbit or local basin field assumed."
+  ],
+  "scope": "MERGE_COMPONENT_ONLY; actual cardinal induction and original clients remain pending",
+  "own_compiler_or_replay": false
+}

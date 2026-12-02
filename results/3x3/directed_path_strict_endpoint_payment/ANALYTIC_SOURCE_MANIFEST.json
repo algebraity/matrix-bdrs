@@ -1,0 +1,79 @@
+{
+  "recorded_utc": "2026-11-17T11:47:40.695636+00:00",
+  "status": "FROZEN_FINAL_THREE_PROOF_FULL_ANALYTIC_STRICT_ENDPOINT_PACKET_ALL_NINE_PEER_GATES_CLOSED",
+  "size": "3x3",
+  "kernel": [
+    [
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "targets": "BothuniformC/3, anycommonC>0; rawonesordinaryresponse.",
+  "main_theorem": "Actual completequietcollision with positivefinite rawendpoints andstrictlyorderedincomingR: Lin<log3+(1/3)log25/16 implies Lin-Lout>=sumactualK>0 forarbitraryoverlap; fixedpositivegap givesuniformfloor.",
+  "additional_theorem": "Atprescribedboundednonzeroincominggap, explicit supq separationcutoff gives uniformpositive endpointloss; totalquieterror vanishes asCweak*epsilon^1/4.",
+  "new_proof_bodies": 3,
+  "new_proof_lines": 445,
+  "full_independent_peer_gates": 9,
+  "specialized_Lean": "NOT_IMPLEMENTED_NOT_CLAIMED",
+  "solver": "NOT_RUN",
+  "period": "NOT_SEARCHED",
+  "interval_CAS_numeric_symbolic_arithmetic": "NOT_RUN",
+  "files": {
+    "proofs/3x3/directed_path_strict_endpoint_payment/INFORMATION_FLOOR.md": "4d476fcff7d5fbcf84d38d378c7240a2b15eaedf50d27b1105ca783eba592653",
+    "proofs/3x3/directed_path_strict_endpoint_payment/PROOF.md": "d06316124aba8b3873d6c0c786d36af54f6172f011a2c613adf1f3ed3e056bc1",
+    "proofs/3x3/directed_path_strict_endpoint_payment/VANISHING_QUIET_WORK.md": "6d1c65e29b8fafc6d68f94c7a9bc3d3326bcebb42d842631a0197872b83f9ff4",
+    "results/3x3/directed_path_strict_endpoint_payment/AGENT2_ENHANCED_TRACE_BARRIER_AUDIT.json": "37ac6ccc3add3d0eb659b3037edaf54744fe4d5043e4ff14d454b16ff717b936",
+    "results/3x3/directed_path_strict_endpoint_payment/AGENT2_INFORMATION_FLOOR_AUDIT.json": "5c3159722936f85ae5aef7964bc5904cfc9be28b09851d6aaff2c931ad3f427b",
+    "results/3x3/directed_path_strict_endpoint_payment/AGENT2_VANISHING_QUIET_WORK_AUDIT.json": "09d8d9070c6af81dea4126fcd23967e585d8adbfe6fc6ba704f06d2cba6a8dd5",
+    "results/3x3/directed_path_strict_endpoint_payment/AGENT3_ENHANCED_TRACE_BARRIER_AUDIT.json": "16f2afadb3fc9c6ed7464f560e8f26c1434261f017edb145d99d1d3dbe2ffb87",
+    "results/3x3/directed_path_strict_endpoint_payment/AGENT3_INFORMATION_FLOOR_AUDIT.json": "624269cbcd7fde4d5ac09e1b99352536ebb8044d40d5855ff96693f12bdcadf5",
+    "results/3x3/directed_path_strict_endpoint_payment/AGENT3_VANISHING_QUIET_WORK_AUDIT.json": "d76907158ec0a9bace6b07214e7bc4ac663c5f5cf829f400c9c3671a3613454d",
+    "results/3x3/directed_path_strict_endpoint_payment/ANALYTIC_FINAL_GATES.json": "6f6656f18eab9654d71d26344c1c181fc0733987aca8255bdde0a51267787810",
+    "results/3x3/directed_path_strict_endpoint_payment/AUTHOR_SOURCE_CHECK.json": "606bdd3557df52f549f63e8c5f658fbced3586648f232fb3852a79a374ef751c",
+    "results/3x3/directed_path_strict_endpoint_payment/PRIOR_COERCIVE_PUBLICATION_CHECK.json": "d4939b050dc917633137f60606cada9b590b2c9993ee61cd84f44c74e01d41ee",
+    "results/3x3/directed_path_strict_endpoint_payment/QUIET_SCOPE_CLARIFICATION.json": "6dd43cc498d8e2f62c620894f2ba25a7a56df36e2a8aae463abdc819dbbe7ca9",
+    "results/3x3/directed_path_strict_endpoint_payment/REPORT.md": "ba5ad6b647643e47d2519184fc112d6356260197ff0f6a4928b2383b06e65269",
+    "results/3x3/directed_path_strict_endpoint_payment/ROOT_ENHANCED_TRACE_BARRIER_AUDIT.json": "964219b7636d244edc59f3b83c4e1ab7f6c1bdf43ba9fe7df9268a3a75d14875",
+    "results/3x3/directed_path_strict_endpoint_payment/ROOT_INFORMATION_FLOOR_AUDIT.json": "c9a9866db87c8b3a7b38d7de4c3dedc4a8cd42753c30899c60917f08facf0456",
+    "results/3x3/directed_path_strict_endpoint_payment/ROOT_VANISHING_QUIET_WORK_AUDIT.json": "9f4444206e2a73c973c73a68553792d28aad7a579b04484d00a110a83966157d",
+    "results/3x3/directed_path_strict_endpoint_payment/VERIFICATION.md": "46600e1aff7bf7191e7077fa116226e398057e35e6cb42fac1d8f9d0c3d183b8",
+    "proofs/3x3/directed_path_coercive_scattering/PROOF.md": "bb6ef90797b0fa80deaee45aef8ae014d9e0b8c9c981bc26b7ca3e99d975cc1f",
+    "proofs/3x3/directed_path_coercive_scattering/VELOCITY_BOTTLENECK.md": "2ba8315bbbad880fecbd15cb7f4a5a61726759c59226ee0f1c34db7f9461de1d",
+    "proofs/3x3/directed_path_coercive_scattering/POSTCROSS_FORCE_CONTROL.md": "330f165abc6607cdedc3109b9107364a7e96ab680782265e063479c7b7163f23",
+    "proofs/3x3/directed_path_boundary_convergence/PROOF.md": "2ece2c629b90e9dad391c1f45dd1fee3b641911a2a27cd048793887380b830c4",
+    "proofs/3x3/directed_path_boundary_convergence/FINITE_IMPULSE_COROLLARY.md": "35eb46ddf9f666f56ab51dbbffd1c387610cad58b4b60d0c7e7dc88347c1b55e",
+    "proofs/general/two_reversible_row_metrics/ACTUAL_TREE_SWITCH_KINETIC_PAYMENT.md": "e122ca353e7d00628b5cd7160225133a714323ea466f30d359d1ddb4775b7e02",
+    "proofs/general/two_reversible_row_metrics/ACTUAL_FAST_STEP_KINETIC_PAYMENT.md": "c5628cde6035a318c35697b2df9eedac542325b6a3109542eade0764a762dfa9"
+  },
+  "prior_frozen_manifests_held": [
+    {
+      "path": "results/3x3/directed_path_boundary_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "6e58d9fdfbc6c18026526c3ad3e898ea95f194efe96c1d371292fba46f0c1b42",
+      "entries_unchanged": 24
+    },
+    {
+      "path": "results/3x3/directed_path_coercive_scattering/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "8d58750eb14174c0677c83a7a5b88c647f82f157a385cab375a031be25a381ae",
+      "entries_unchanged": 24
+    },
+    {
+      "path": "results/general/weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "0b99faec6905966a35e29d5e2e5daced99203709885ecdbd607d2c3870132533",
+      "entries_unchanged": 166
+    }
+  ],
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "local_document_links_checked": 16,
+  "remaining": "Largeramplitude genuinelyoverlapping endpointpayment andactualpositivecycliccoverage/transfer/switch remainOPEN; no unrestrictedpositive3x3/3xn/mx3convergence claim."
+}

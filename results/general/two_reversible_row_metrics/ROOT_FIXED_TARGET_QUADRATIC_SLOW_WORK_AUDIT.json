@@ -1,0 +1,18 @@
+{
+  "recorded_utc": "2026-11-17T06:45:56.388520+00:00",
+  "reviewer": "root",
+  "status": "PASS_FULL_MATHEMATICAL_AND_SAME_ORIGINAL_SEMANTIC_REVIEW",
+  "source": "proofs/general/two_reversible_row_metrics/FIXED_TARGET_QUADRATIC_SLOW_WORK.md",
+  "sha256": "f5fdfde3700005e55bf20ab236e35d9a94c908d6e61b101916a6291e3fc0f58f",
+  "lines_fully_read": 192,
+  "sections_fully_read": 5,
+  "checks": [
+    "Fixed target covariance is bounded below by cmin times Euclidean squared norm on the UNWEIGHTED mean-zero plane, by minimizing the weighted variance over constants.",
+    "Dimension-free pair variance bound <=||h||^2/2 and exact softmax second derivative yield vector remainder norm <=||g||^2/2 for EVERY g, without small-force or local-curvature assumptions.",
+    "Exact Fenchel potential difference uses new||old conditional divergence; kinetic vnext=v-g expansion gives R(g) dot vnext - .5g^T Cc g - Dpsi(new,old), with every sign/orientation checked.",
+    "Outgoing velocity <=cmin/2 pays cmin||g||^2/4. Eventual slow tail gives g->0, actual p=softmax_c(g)->c, physical output gradPsi(p)->ustar and SAME-original positive factors/BOTH margins. No entry or large-velocity budget is asserted."
+  ],
+  "specialized_Lean_status": "PENDING_NOT_CLAIMED",
+  "no_numerical_solver_interval_or_compiler_execution_for_this_mathematical_gate": true,
+  "general_all_start_convergence_claimed": false
+}

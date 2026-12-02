@@ -1,0 +1,20 @@
+{
+  "recorded_utc": "2026-11-17T01:35:50.477035+00:00",
+  "reviewer": "root",
+  "status": "PASS FULL SIX-SECTION BEFORE-CODE MATHEMATICAL REVIEW",
+  "source": "proofs/general/finite_iterate_convergence_certificate/SIGNED_TERMINAL_ENTRY_ROUTE.md",
+  "sha256": "046ad536c3aa01881f988fcc0857fd2b334267c036f0dc6af449719390e62e43",
+  "sections_read": 6,
+  "lines_read": 198,
+  "checks": [
+    "Same positive uniform-original matrix target and all seven independent parameter/state inputs on true signed global absorber, no residual deletion.",
+    "Exact inverse-symmetric terminal membership for x,s,y,t uses inward integer comparisons10001*l>=10000*S and10000*u<=10001*S. Signed residuals are not tested positive or inI.",
+    "Cell tests stages0throughN inclusive and uses N genuine state advances. Whole-P OLD-DG centered STATE enclosure remains exact; no derivative return product or sampled midpoint substituted.",
+    "Each accepted leaf entryj is a uniform upper bound, not a literal first-hitting-time assertion. Different j<=N suffice by fixed local invariance and full seven-input closed-tree coverage.",
+    "Budget/depth/guard/precision unresolved nodes fail closed; actual normalized profiles plus homogeneous continuous SAME-original completion retain both unnormalized original target margins.",
+    "Completeness fixes thick B_delta0 first, applies actual rank-two all-pairs and invariant smaller open log cube to get uniform finite entry, then jointC0 parameter shrink with strict terminal margin before restricting to B_delta.",
+    "Finite expression/centered subinterval consistency and mesh+precision fairness detect some finite certificate. No numerical N, accepted cover or positive GLOBAL delta supplied by proof."
+  ],
+  "new_entry_code_or_runs": 0,
+  "scope": "Mathematical sufficient certificate and completeness only; no concrete global certificate or physical Lean client."
+}

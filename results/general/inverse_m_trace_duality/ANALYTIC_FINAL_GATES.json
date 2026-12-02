@@ -1,0 +1,95 @@
+{
+  "recorded_utc": "2026-11-17T15:06:28.859764+00:00",
+  "status": "ALL_NINE_FULL_INDEPENDENT_COMPLETE_FINITE_MATH_AND_SCOPE_GATES_CLOSED",
+  "sources": [
+    {
+      "path": "proofs/general/inverse_m_trace_duality/PROOF.md",
+      "private": ".work/agent2-inverse-m-trace-quadratic-dual.md",
+      "sha256": "39f3a0781017e1867c21d53a0466e8d0548e1e7c9cf6a6eb7ca6334a7fbac898",
+      "sections": 4,
+      "lines": 161
+    },
+    {
+      "path": "proofs/general/inverse_m_trace_duality/SCALAR_DUAL.md",
+      "private": ".work/agent2-inverse-m-trace-scalar-dual.md",
+      "sha256": "c00dadeb2c610b8f6ffdcfb2703fd4b51da5b3c4d31f6b51784540395355d3a0",
+      "sections": 4,
+      "lines": 160
+    },
+    {
+      "path": "proofs/general/inverse_m_trace_duality/LOCAL_RESERVE.md",
+      "private": ".work/agent2-inverse-m-quarter-entropy-local-reserve.md",
+      "sha256": "bf0194b2d142c54cc6b93c36f5a572215e73617a24286d3cf6fb296a497ec001",
+      "sections": 4,
+      "lines": 187
+    }
+  ],
+  "gates": [
+    {
+      "body": "QUADRATIC",
+      "reviewer": "root",
+      "path": "results/general/inverse_m_trace_duality/QUADRATIC_ROOT_AUDIT.json",
+      "sha256": "ae0788457bdc89de2f0cf321b61ccb4d3b5a0b67ff7ac6d098a4579e0ec98702",
+      "status": "FULL_FOUR_SECTION_161_LINE_FINITE_VARIATIONAL_AND_SCOPE_MATHEMATICAL_PASS"
+    },
+    {
+      "body": "QUADRATIC",
+      "reviewer": "agent3",
+      "path": "results/general/inverse_m_trace_duality/QUADRATIC_AGENT3_AUDIT.json",
+      "sha256": "207502e23325244e664f49b6ec009837d378051d973a8dd83d04023749012a43",
+      "status": "PASS_FULL_FOUR_SECTION_161_LINE_MANUAL_FINITE_MATH_AND_ACTUAL_SCOPE_REVIEW"
+    },
+    {
+      "body": "QUADRATIC",
+      "reviewer": "agent4",
+      "path": "results/general/inverse_m_trace_duality/QUADRATIC_AGENT4_AUDIT.json",
+      "sha256": "0bf64c770d1b19961ef2d042555ac38744cd2d8474cecb2d304288c60f460505",
+      "status": "PASS_FULL_FINITE_MATHEMATICAL_SOURCE_AND_EXACT_DOMAIN_SCOPE_REVIEW"
+    },
+    {
+      "body": "SCALAR",
+      "reviewer": "root",
+      "path": "results/general/inverse_m_trace_duality/SCALAR_ROOT_AUDIT.json",
+      "sha256": "4b4116aeac09a4fab9741aaad1a45e5b2ff2ffd5b490dae7eb4c2b62d60a6c4d",
+      "status": "FULL_FOUR_SECTION_160_LINE_FINITE_SCALAR_DUAL_BRANCH_OPTIMUM_RECOVERY_AND_SCOPE_MATHEMATICAL_PASS"
+    },
+    {
+      "body": "SCALAR",
+      "reviewer": "agent3",
+      "path": "results/general/inverse_m_trace_duality/SCALAR_AGENT3_AUDIT.json",
+      "sha256": "d2690cf264f13b709420d368f6b309a1e6378997ab55210aa335cf603c2e7b73",
+      "status": "PASS_FULL_FOUR_SECTION_160_LINE_MANUAL_FINITE_MATH_BRANCH_AND_SCOPE_REVIEW"
+    },
+    {
+      "body": "SCALAR",
+      "reviewer": "agent4",
+      "path": "results/general/inverse_m_trace_duality/SCALAR_AGENT4_AUDIT.json",
+      "sha256": "a4b1714c5b216e171fc386503b7ddfacee497cda0918ee0526b71f5840f67686",
+      "status": "PASS_FULL_FINITE_MATHEMATICAL_SOURCE_AND_EXACT_DOMAIN_SCOPE_REVIEW"
+    },
+    {
+      "body": "LOCAL",
+      "reviewer": "root",
+      "path": "results/general/inverse_m_trace_duality/LOCAL_ROOT_AUDIT.json",
+      "sha256": "f18da1934581e258b51a7cef5bf6e84d725d31e9151f05bc948ee56833d4f880",
+      "status": "FULL_FOUR_SECTION_187_LINE_UNWEAKENED_LOCAL_QUARTER_ENTROPY_MINIMIZER_TAYLOR_SCOPE_MATHEMATICAL_PASS"
+    },
+    {
+      "body": "LOCAL",
+      "reviewer": "agent3",
+      "path": "results/general/inverse_m_trace_duality/LOCAL_AGENT3_AUDIT.json",
+      "sha256": "73205b1770554c08f6fbde1970f91fcfbd8a8df4f45e034341c308029c22e680",
+      "status": "PASS_FULL_FOUR_SECTION_187_LINE_MANUAL_FINITE_LOCAL_MATH_AND_ACTUAL_SCOPE_REVIEW"
+    },
+    {
+      "body": "LOCAL",
+      "reviewer": "agent4",
+      "path": "results/general/inverse_m_trace_duality/LOCAL_AGENT4_AUDIT.json",
+      "sha256": "bb342179512e401aa3ba2c6eddc3008521c4302a9f58e6815ec46d00f50c43f1",
+      "status": "PASS_FULL_FOUR_SECTION_187_LINE_FINITE_LOCAL_QUARTER_ENTROPY_REVIEW"
+    }
+  ],
+  "shared_entropy_global_feasibility": "OPEN_NOT_INFERRED",
+  "specialized_Lean": "PENDING_NOT_CLAIMED",
+  "own_mathematical_program_compiler_solver_CAS_or_numeric": "NOT_RUN"
+}

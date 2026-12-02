@@ -1,0 +1,29 @@
+{
+  "reviewer": "Agent4",
+  "reviewed_utc": "2026-11-17T12:18:51.094950+00:00",
+  "title": "Some inequalities related to M-matrices",
+  "authors": [
+    "Miroslav Fiedler",
+    "Vlastimil Ptak"
+  ],
+  "year": 1998,
+  "journal": "Mathematical Inequalities & Applications",
+  "volume": 1,
+  "issue": 2,
+  "pages": "171-176",
+  "primary_url": "https://files.ele-math.com/articles/mia-01-15.pdf",
+  "full_primary_read": {
+    "pages": 6,
+    "indexed_lines": 312,
+    "proofs_and_references_included": true
+  },
+  "paper_copy": "Not redistributed: article-specific permission not established; publisher copyright shown, no CC notice in inspected article.",
+  "rights_pages_consulted": [
+    "https://mia.ele-math.com/submission",
+    "https://mia.ele-math.com/open-access"
+  ],
+  "adopted_theorems": [],
+  "dynamical_premise_match": "None established. No actual inertia, finite-pair channel or signed transport bound in paper.",
+  "future_gate": "Explicit same-kernel reduction, complete proof and independent Lean verification before external result use.",
+  "own_execution": "Web primary-source read and metadata only; no mathematical program, solver/CAS/interval/compiler or production execution."
+}

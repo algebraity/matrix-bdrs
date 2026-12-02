@@ -1,0 +1,33 @@
+{
+  "recorded_utc": "2026-11-17T15:22:22.570522+00:00",
+  "reviewer": "Root",
+  "status": "FULL_ACTUAL_SIGNED_HANDOVER_PUBLICATION_MATH_SCOPE_SOURCE_COPIES_GATES_PINS_PRIOR_FREEZES_AND_LINKS_PASS",
+  "manifest": {
+    "path": "results/general/three_column_turning_vertex_handover/ANALYTIC_SOURCE_MANIFEST.json",
+    "sha256": "f3199b68cb7e4581ac6783dca34cf856d44142f8fe805c5cc80ee35a0dfc053d"
+  },
+  "full_REPORT_and_VERIFICATION_read": true,
+  "full224line_independent_math_history_gate": {
+    "path": ".work/root-three-column-turning-vertex-handover-audit.json",
+    "sha256": "f82e60b98bb9deaa39b45f694aaf54222e95f18151fc7aaef6ed2db4075d8a2e"
+  },
+  "files_checked": 14,
+  "exact_proof_author_and_three_peer_copies": 5,
+  "all_three_full_math_peer_gates": true,
+  "prior_manifests_checked": 33,
+  "prior_reference_entries_with_overlap_checked": 1716,
+  "all_final_local_document_links_checked": 9,
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "scope_checks": [
+    "Anypositivefinite m-by-3/arbitraryoriginalequal-totalr,c/rank-freeactualP/honestn>=3/NEXTintermedp/physicalDP.",
+    "Observedraw-orderhalfcellandOUTGOINGtau*vplus_j<=0, fixedEuclideancenter, no oldretainedvelocityguard orautomaticturn.",
+    "LiteralOLD-current\u2192NEW-outgoingbranchhandoverpaysetaJeff+ALLDP witheta>3/8/uniform15/32.",
+    "ActualS-D_NEWretainedtogether, positiveSallowed; uniformboundJeff/32 andfournonnegativeremaindersallocatedonce.",
+    "Truefullsharedflowmergedtargetcap/algebraicscalarqDchoiceandallvelocity/equal-forcecasesclear, no fakecomponentedge.",
+    "Persistentpositiveoutgoingcoordinate/raworderreversal/phase-entry/globalpolicy/cumulativeS-Dstillopen.",
+    "Analyticonly/specializedLeanpending/nofutureentry/fullgeneralconvergence/solverclaim, allpriorfreezesheld."
+  ],
+  "mathematical_program_solver_CAS_compiler_numeric_execution": false,
+  "metadata_integrity_only": true,
+  "errors": []
+}

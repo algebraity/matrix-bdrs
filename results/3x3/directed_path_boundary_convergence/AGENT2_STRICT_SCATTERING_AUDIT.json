@@ -1,0 +1,49 @@
+{
+  "reviewer": "Agent2",
+  "recorded_utc": "2026-11-17T07:45:12.403258+00:00",
+  "status": "PASS_FULL_FOUR_SECTION_MATHEMATICAL_AND_ACTUAL_HISTORY_SEMANTIC_REVIEW",
+  "source": {
+    "path": "proofs/3x3/directed_path_boundary_convergence/STRICT_VELOCITY_SCATTERING.md",
+    "sha256": "3b8427523d2ecc8c6709287694cc2386dad2f0972433105c6e169e20924f8833",
+    "lines": 211
+  },
+  "checks": [
+    "All211 lines fully read; SAME literal Kd and arbitrary positive starting pair retained, with main d960 actual finite work budget/crossing derived rather than supplied extra dynamical premise.",
+    "Bounded Gamma and nonnegative interaction derive bounded L, every raw velocity ratio and then positive finite outer/middle bounds. Outer limits satisfy rInf>kInf before any strict-adjacent argument.",
+    "Exact shortcut middle identity and k/kprev=1-v-dq derived with all produced positive denominators. Outer monotone increments yield summed u/v, and already exponential q yields full finite middle log-variation; weak order is then derived from actual u/w ratios.",
+    "Late v+dq<=1/4 makes t=v/(1-v-dq)<=4v/3<=1/3. Hence log(1-t)>=-2t and monotone r give the valid stronger DeltaD>=u-3v with no dropped shortcut error. DeltaE=log(1-u)-log(1-2v-dq)>=2v-2u is also valid.",
+    "If one adjacent endpoint gap vanishes, the opposite strict outer gap makes the other position/interaction exponential. Summing the corresponding signed DeltaD/DeltaE bound toward its zero limit gives a summable one-sided exponential UPPER bound; the exact log-position increment then has summable negative part, contradicting its zero position limit. Positive instantaneous D/E is never presumed.",
+    "Both strict gaps imply exponential u/w, then actual log-velocity tails and positive exponential column-profile prefactors. The exact posterior/matrix formulas give exponential SAME-original matrix convergence to (C/3)I, with history/d-dependent rate only.",
+    "Fixed positive gauges preserve raw velocities and strict ordering for supports containing BOTH path edges. No strict gaps are imposed on identity/wall/star/fork missing a path, no uniform impulse/rate or finite positive factors are claimed, and no positive-epsilon/cyclic theorem is inferred."
+  ],
+  "dependencies": [
+    {
+      "path": "proofs/3x3/directed_path_boundary_convergence/PROOF.md",
+      "sha256": "2ece2c629b90e9dad391c1f45dd1fee3b641911a2a27cd048793887380b830c4",
+      "lines": 303
+    },
+    {
+      "path": "proofs/3x3/directed_path_boundary_convergence/ACYCLIC_SUPPORT_EXTENSION.md",
+      "sha256": "d9601901ba4b59718431159346e268d97e91d59bcaaa37aa30cb59ace6a6e664",
+      "lines": 219
+    },
+    {
+      "path": "proofs/3x3/directed_path_boundary_convergence/FINITE_IMPULSE_COROLLARY.md",
+      "sha256": "35eb46ddf9f666f56ab51dbbffd1c387610cad58b4b60d0c7e7dc88347c1b55e",
+      "lines": 108
+    }
+  ],
+  "old_boundary_packet": {
+    "manifest": "results/3x3/directed_path_boundary_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+    "sha256": "6e58d9fdfbc6c18026526c3ad3e898ea95f194efe96c1d371292fba46f0c1b42",
+    "all24_pins_held": true
+  },
+  "execution_attribution": {
+    "compiler": false,
+    "solver": false,
+    "production_import": false,
+    "controls_or_numerics": false,
+    "source_edits": false,
+    "only_source_read_hash_and_audit_serialization": true
+  }
+}

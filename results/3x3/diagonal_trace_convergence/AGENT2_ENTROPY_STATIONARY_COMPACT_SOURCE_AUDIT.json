@@ -1,0 +1,37 @@
+{
+  "recorded_utc": "2026-11-17T04:52:33.675444+00:00",
+  "agent": "agent2_analysis",
+  "status": "FULL_THREE_SOURCE_SEMANTIC_PASS",
+  "sources": {
+    "lean/3x3/diagonal_trace_convergence/TraceEntropyFloor.lean": "37acf69a4981ca8d8fc4cdfba169cd92503f5eee6b50d4a84880b9ed04d2ff1c",
+    "lean/3x3/diagonal_trace_convergence/TraceStationaryUnique.lean": "7a157ac6ff7fdc8c8e1088494bd807526256eb99d886646ee93fa2c20115e449",
+    "lean/3x3/diagonal_trace_convergence/TraceCompactTwoStep.lean": "7ba6be9dd062c956de3ffe02c00d68d83bd29b48063de20b2e5b99b01e583f28"
+  },
+  "lines_fully_read": {
+    "lean/3x3/diagonal_trace_convergence/TraceEntropyFloor.lean": 144,
+    "lean/3x3/diagonal_trace_convergence/TraceStationaryUnique.lean": 36,
+    "lean/3x3/diagonal_trace_convergence/TraceCompactTwoStep.lean": 60
+  },
+  "checks": [
+    "Entropy: actual positive rawtotal3 only; exact pairproduct/cubicSOS and guarded log bounds give gap\u00b2/24",
+    "Actual L2 force norm gives pair loggap>d/sqrt3 and hence d\u00b2/72; no potential/history premise",
+    "Stationary uniqueness: full positive physical covariance strict on meanzero nonzero direction; full line derivative gives strictly increasing gradient pairing; existence not assumed",
+    "Compact two-step: orbit-only membership/recurrence and nonnegative energy derive antitone limit; two-step drop vanishes on every cluster; stricttwo-step and unique fixed derive actual star existence and WHOLE sequence convergence",
+    "No strictone-step fixedpoint claim and no supplied stationarypoint hidden in compact helper"
+  ],
+  "named_axiom_commands": {
+    "lean/3x3/diagonal_trace_convergence/TraceEntropyFloor.lean": [
+      "entropy_of_loggap",
+      "exists_loggap_of_force",
+      "entropy_floor_of_force"
+    ],
+    "lean/3x3/diagonal_trace_convergence/TraceStationaryUnique.lean": [
+      "actual_gradient_zero_unique"
+    ],
+    "lean/3x3/diagonal_trace_convergence/TraceCompactTwoStep.lean": [
+      "compact_two_step_converges"
+    ]
+  },
+  "no_compiler_or_project_import_or_control_or_numerical_evaluation": true,
+  "scope": "Three necessary helper source gates at exact pins, not complete family closure."
+}

@@ -1,0 +1,37 @@
+{
+  "recorded_utc": "2026-11-17T15:08:01.131516+00:00",
+  "reviewer": "Root",
+  "status": "FULL_FINITE_DUALITY_LOCAL_RESERVE_PUBLICATION_MATH_SCOPE_COPIES_GATES_PINS_OLD_FREEZES_AND_LINKS_PASS",
+  "manifest": {
+    "path": "results/general/inverse_m_trace_duality/ANALYTIC_SOURCE_MANIFEST.json",
+    "sha256": "77db781b91559aaf345bf91cece6e04fb0a9333512b52e4b8d0e838c00ccfddd"
+  },
+  "full_REPORT_and_VERIFICATION_read": true,
+  "full_math_reviews": {
+    "quadratic161": ".work/root-inverse-m-trace-quadratic-dual-audit.json",
+    "scalar160": ".work/root-inverse-m-trace-scalar-dual-audit.json",
+    "local187": ".work/root-inverse-m-quarter-entropy-local-reserve-audit.json"
+  },
+  "new_proof_lines": 508,
+  "proof_bodies": 3,
+  "files_checked": 20,
+  "all12body_and_full_peer_copies_byte_identical": true,
+  "full_independent_peer_gates": 9,
+  "prior_manifests_checked": 31,
+  "prior_reference_entries_with_overlap_checked": 1667,
+  "Root322_context_freeze_held": true,
+  "all_actual_final_local_links_checked": 10,
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "scope_checks": [
+    "Exactcompleted-squarepositivequadraticcertificateiffallpositivepriortracebound, attaineduniqueinterioroptimum; notphysicalproducedpriorassertion.",
+    "StrictclockONEscalarconcavemaximum hasprovenpositivebranch/exactradicanddomain/interiorattainmentandpriorrecovery, noentropyfeasibilitysign.",
+    "LocaltruequarterPRODUCTreservefixedpositive symmetricPSD N>=3 fromactualminimizerandSAMErhoexpansions, no globalsignoruniformreducibleboundaryradius.",
+    "ActualquarterENTROPYreserveonlyN3andliteralhonestdelayed-traceinterface, nofutureentry/wholehistorycontrol.",
+    "Normalform/stationaryRoot322separateheld; newpacketdoesnotexcludenegativewitnessesglobally.",
+    "Analyticonly/specializedLeanpending; oldmemoryUNKNOWNnotreinterpreted and no solver/root/CAS/coefficientevaluation.",
+    "Generalactualswitchbudgetandunrestricted3x3/3xn/mx3 remainopen."
+  ],
+  "mathematical_program_solver_CAS_compiler_numeric_execution": false,
+  "metadata_integrity_only": true,
+  "errors": []
+}

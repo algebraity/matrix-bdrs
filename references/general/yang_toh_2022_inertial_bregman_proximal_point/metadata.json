@@ -1,0 +1,18 @@
+{
+  "title": "Bregman Proximal Point Algorithm Revisited: A New Inexact Version and its Inertial Variant",
+  "authors": [
+    "Lei Yang",
+    "Kim-Chuan Toh"
+  ],
+  "identifier": "arXiv:2105.10370v3",
+  "primary_urls": [
+    "https://arxiv.org/abs/2105.10370",
+    "https://arxiv.org/html/2105.10370v3"
+  ],
+  "read_scope": "Abstract, exact BPPA setup and Section 5 Algorithm 2, estimate-sequence construction, quadrangle scaling definition and Lemma 5.2 parameter equation; not a full-paper proof verification.",
+  "license": "arXiv perpetual non-exclusive license displayed; no independent repository-redistribution permission identified; no paper copy stored.",
+  "adoption": "No theorem adopted; no actual-unit-inertia conjugacy supplied.",
+  "recorded_utc": "2026-11-17T14:54:47.966606+00:00",
+  "reviewer": "Agent4",
+  "execution": "Read-only primary web inspection; no mathematical program, solver or compiler."
+}

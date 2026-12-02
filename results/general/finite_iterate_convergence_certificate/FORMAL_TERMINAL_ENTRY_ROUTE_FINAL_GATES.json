@@ -1,0 +1,13 @@
+{
+  "recorded_utc": "2026-11-17T02:00:41.723387+00:00",
+  "status": "ALL FULL BEFORE-CODE ROUTE GATES PASS",
+  "source": "proofs/general/finite_iterate_convergence_certificate/FORMAL_TERMINAL_ENTRY_ROUTE.md",
+  "sha256": "354f8ee52625c7399cca41ba505605f51573d0ce6c72d10b21e7efd8572677f0",
+  "full_reviews": {
+    "ROOT_FORMAL_TERMINAL_ENTRY_ROUTE_AUDIT.json": "d78290588f927375c1217ecf141520e2973dcfc363f0c0f1a91926e8c2ffc253",
+    "AGENT2_FORMAL_TERMINAL_ENTRY_ROUTE_AUDIT.json": "9b6dfca39a9ed46926564d333f5c595451cee6ba79837000748cd7a9550ba800",
+    "AGENT4_FORMAL_TERMINAL_ENTRY_ROUTE_AUDIT.json": "6fec9a48764c4047fa05fdb3e7cf18341838a5dada47a76629d5c865f922d3f2"
+  },
+  "implementation_may_begin": true,
+  "actual_globaldelta_or_checker_binding_complete": false
+}

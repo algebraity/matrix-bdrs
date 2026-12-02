@@ -1,0 +1,44 @@
+{
+  "reviewer": "Root",
+  "recorded_utc": "2026-11-17T07:59:46.634589+00:00",
+  "status": "PASS_FULL_SEVEN_SECTION_370_LINE_ACTUAL_PHYSICAL_FORCE_MATHEMATICAL_AND_CORRECTED_SCOPE_GATE",
+  "source": {
+    "path": "proofs/3x3/circulant_cycle_convergence/CHIRAL_FORCE_FOCUS.md",
+    "sha256": "78a33e549db88a3793163fd668ae6dc7506f30b605a0376ff86a7bad9d1441cd",
+    "lines": 370,
+    "sections_fully_read": 7
+  },
+  "checks": [
+    "Orthonormal e1/e2 C-action orientation independently checked. The explicit lambda, mu, Im(lambda^3), full-rank determinant and positive signs follow from finite exact algebra.",
+    "Finite third row cumulant with its 1/6 Taylor coefficient gives F3 and complex-gradient conjugation gives B. Entropy quadratic/cubic coefficients follow from actual centered square/cube identities. Bare x and output u remain distinct.",
+    "Actual local inverse DT0=mu I, positive local HessPsi and old Fenchel potential give gradP=p-c. C3-invariant real quartic implies real gamma. Inverting T to quadratic order gives beta=B/mu^2-A V/mu^3 and the claimed Imbeta.",
+    "Literal new-output implicit force g=T^-1(u)-u has ImC=-alpha Im(lambda^3)/(2mu^3). All constants/signs in ell independently expanded; chi controls the same exact physical chiral coefficient.",
+    "Near-identity change z=w-Bforce conj(w)^2/(3a) eliminates quadratic term. Its cubic correction is purely imaginary, so radial coefficient stays ell. This auxiliary rotated-field focus is distinct from the actual discrete BDRS dynamics.",
+    "Averaging any hypothetical positive C2 scalar factor over C3 preserves its closedness equation. The averaged first derivative vanishes and quadratic jet is radial; its gradient remainder is o(r), so it cannot cancel4m0ell r^2. This rules out exactly the stated regular local scalar integrating factor, not arbitrary metrics or singular factors.",
+    "Actual static circle work sign is +2pi ImC r^4=-2pi ell r^4. It is not claimed to be a produced trajectory or a mean-work sign.",
+    "Explicit t1/2,s1/4 lambda^3,B,V,beta,ell independently checked by exact manual algebra. Both row and column likelihood spreads are8. The chord inequality and exact (M-3)^2/(8M) gap prove TV1/2 for any finite tilt spread<=9.",
+    "Both actual stochastic kernels U and V use the same literal K/r/bare input; ordinary derivative is VU and contracts oscillation1/4 globally by segment integration. Actual inertial pair two-step3/4 yields all-pair convergence and original C/(3S)K/BOTH margins. No TWO-ROW676/25 theorem is applied.",
+    "Actual BDRS multiplier roots, exact linear mechanical dissipation and small-epsilon coefficient asymptotics remain consistent with local convergence. No actual cycle, nonconvergence, all-amplitude comparison or cumulative payment is inferred."
+  ],
+  "initial_correction": {
+    "initial_archive": ".work/agent4-chiral-force-focus-initial-bac239b0.md",
+    "initial_sha256": "bac239b0e5b96b85df51dc78fe06a29d3261df80ce8bf3a55375205740cc97aa",
+    "final_sha256": "78a33e549db88a3793163fd668ae6dc7506f30b605a0376ff86a7bad9d1441cd",
+    "sections1_through5_and_entire_damping_asymptotic_tail_byte_identical": true,
+    "rejected_before_use": "Initial Section6 incorrectly applied TWO-ROW676/25 theorem to3x3. Earlier s=t,t>=5/26 coverage also withdrawn. Only final elementary all-shape replacement is approved here."
+  },
+  "dependency_pins_verified": {
+    "proofs/general/two_reversible_row_metrics/RANK_FREE_FIXED_TARGET_SLOW_WORK.md": "a1b46be3bf44d9abd3ac32d5b6bcc3bb73facfcd44cc96764aa50345fd108aa1",
+    "proofs/general/two_reversible_row_metrics/FIXED_TARGET_CONDITIONAL_CORRELATION_BUDGET.md": "a22167dd56e45d917135c3261c0474c53965947e1f7d5ee227a04998ccc463c4",
+    ".work/agent2-circulant-chiral-transport.md": "c075335c5086bc7cb7aeff23d0f77c2e4c93e0c8f819a6fc31cba37ec05a6fff"
+  },
+  "execution": {
+    "compiler": false,
+    "solver": false,
+    "numerical_or_symbolic_coefficient_evaluation": false,
+    "controls_or_orbit_experiment": false,
+    "only_source_read_hash_archive_comparison_and_audit_serialization": true
+  },
+  "general_positive3x3_3xn_mx3": "OPEN",
+  "specialized_Lean": "PENDING"
+}

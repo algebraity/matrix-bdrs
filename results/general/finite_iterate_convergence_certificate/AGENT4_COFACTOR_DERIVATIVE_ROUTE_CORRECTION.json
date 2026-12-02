@@ -1,0 +1,15 @@
+{
+  "status": "PRIOR_PASS_SUPERSEDED_TABLE_ERROR_HOLD",
+  "utc": "2026-11-17T01:57:29.804442+00:00",
+  "reviewer": "Agent4",
+  "prior_receipt": "AGENT4_COFACTOR_DERIVATIVE_ROUTE_AUDIT.json",
+  "prior_receipt_sha256": "08ce7314b4b773d4f19227c336c0f07de11acbfd8992a614e4e88b2b3ae5d169",
+  "old_proof_sha256": "764e5df30521d1859967fe626b2274e4c78003469d615a55963162daf83e8862",
+  "discovered_by": "Agent3, independently confirmed by hand by Agent4",
+  "error": "Section3 pair12 A mistakenly included -10*d1. A12=K10*K22-K20*K12=-99/2+(11/2)*d2 because d1 modifies K11, not K12.",
+  "exact_control": "At d=(0,1/2,0), actual A12=-99/2 while the old table reports -109/2.",
+  "affected_prior_claim": "My statement that all six minor polynomials were correct is retracted. Old source and old receipt are preserved as historical provenance.",
+  "unchanged_parts": "Generic paired quotient derivative, eta cancellation, other five table identities, all stated strict-negative upper bounds, M10 bound and ordinary state chain/enclosure logic.",
+  "required_next_gate": "Archive old source; corrected final proof hash and refreshed full table/source gate BEFORE cofactor implementation or use.",
+  "execution": "Hand source/algebra review only; no cofactor code/control/interval/solver/compiler execution by Agent4."
+}

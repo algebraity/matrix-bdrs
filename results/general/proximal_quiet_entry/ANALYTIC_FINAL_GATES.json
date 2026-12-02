@@ -1,0 +1,82 @@
+{
+  "recorded_utc": "2026-11-17T12:42:04.317868+00:00",
+  "status": "CLOSED_ALL_NINE_FULL_INDEPENDENT_MATH_ACTUAL_HISTORY_AND_SCOPE_GATES",
+  "proofs": [
+    {
+      "reviewed_private_source": ".work/root-rank-free-prox-quiet-entry.md",
+      "canonical_source": "proofs/general/proximal_quiet_entry/PROOF.md",
+      "sha256": "465e4a5b57bca47d15db03b25ca2f737699219f6a2a3a7c6796ff6b97a145911",
+      "lines": 198,
+      "byte_identical": true
+    },
+    {
+      "reviewed_private_source": ".work/root-rank-free-logmean-conditional-work.md",
+      "canonical_source": "proofs/general/proximal_quiet_entry/EXACT_LOGMEAN_WORK.md",
+      "sha256": "6e9f0f8f8903b21d5b6aaa9f8b18a1db4d1abfb1703a97c61c9c0aa722ba424e",
+      "lines": 192,
+      "byte_identical": true
+    },
+    {
+      "reviewed_private_source": ".work/root-three-label-time-marginal-entropy-budget.md",
+      "canonical_source": "proofs/general/proximal_quiet_entry/TIME_MARGINAL_BUDGET.md",
+      "sha256": "304ef32e26163e647be5bb9196ede0715e267a7c287a6560eb9f9229ee30873e",
+      "lines": 126,
+      "byte_identical": true
+    }
+  ],
+  "peers": {
+    "ENTRY": {
+      "Agent2": {
+        "path": "results/general/proximal_quiet_entry/AGENT2_ENTRY_AUDIT.json",
+        "sha256": "791d11ae7a25936032af0069af0423fd21c178b7721bba0863fc6f8425fd42d2",
+        "status": "PASS_FULL_FOUR_SECTION_198_LINE_ACTUAL_RANK_FREE_TARGET_ONLY_ENERGY_ENTRY_AND_CURRENT_QUIET_POSITION_CRITERION"
+      },
+      "Agent3": {
+        "path": "results/general/proximal_quiet_entry/AGENT3_ENTRY_AUDIT.json",
+        "sha256": "c15bda65afa3f0f3ce30a225a337187ec859bc8add6de2b0e9e2545afa052201",
+        "status": "PASS_FULL_INDEPENDENT_MATHEMATICAL_ACTUAL_HISTORY_AND_SCOPE_REVIEW"
+      },
+      "Agent4": {
+        "path": "results/general/proximal_quiet_entry/AGENT4_ENTRY_AUDIT.json",
+        "sha256": "86ff90e467a07649c5e5fdca2a421d7dda6278a01ed2055eef4cfebcaf30a55c",
+        "status": "PASS_FULL_FOUR_SECTION_MANUAL_MATHEMATICAL_ACTUAL_HISTORY_AND_ENTRY_REVIEW"
+      }
+    },
+    "LOGMEAN": {
+      "Agent2": {
+        "path": "results/general/proximal_quiet_entry/AGENT2_LOGMEAN_AUDIT.json",
+        "sha256": "c03d8b1732c17cf785c8bf80ce4e66e07c874a3c683e1971384163c5111aa859",
+        "status": "PASS_FULL_FIVE_SECTION_192_LINE_ALL_FINITE_POSITIVE_KERNEL_RANK_FREE_ACTUAL_LOGMEAN_AND_LATENT_WORK_IDENTITY_ONLY"
+      },
+      "Agent3": {
+        "path": "results/general/proximal_quiet_entry/AGENT3_LOGMEAN_AUDIT.json",
+        "sha256": "58932a286e8fbc2fca718f970530c0bdfe1f80362ca98bd6c89bed40bcebebea",
+        "status": "PASS_FULL_INDEPENDENT_MATHEMATICAL_ACTUAL_HISTORY_AND_SCOPE_REVIEW"
+      },
+      "Agent4": {
+        "path": "results/general/proximal_quiet_entry/AGENT4_LOGMEAN_AUDIT.json",
+        "sha256": "f33a825117c79468f645cf3e68ab3b6261179fd8e9178b5fea4c7d3c4b017112",
+        "status": "PASS_FULL_MANUAL_MATHEMATICAL_ACTUAL_HISTORY_AND_SCOPE_REVIEW"
+      }
+    },
+    "TIME_MARGINAL": {
+      "Agent2": {
+        "path": "results/general/proximal_quiet_entry/AGENT2_TIME_MARGINAL_AUDIT.json",
+        "sha256": "9200b16fb1848a7530392a47409cc171d7d5946fc7c7b0d169f3cb814cc5a24f",
+        "status": "PASS_FULL_THREE_SECTION_126_LINE_GLOBAL_SCALAR_AND_ACTUAL_FINITE_TIME_MARGINAL_LOSS_BUDGET_ONLY"
+      },
+      "Agent3": {
+        "path": "results/general/proximal_quiet_entry/AGENT3_TIME_MARGINAL_AUDIT.json",
+        "sha256": "89e03cc0aa136d9c4c0396a2b2aa0d54f62025eed3e6c20114eaaf904ebd66da",
+        "status": "PASS_FULL_THREE_SECTION_126_LINE_INDEPENDENT_ACTUAL_TIME_MARGINAL_AND_COMPONENT_ROW_INFORMATION_BUDGET_REVIEW"
+      },
+      "Agent4": {
+        "path": "results/general/proximal_quiet_entry/AGENT4_TIME_MARGINAL_AUDIT.json",
+        "sha256": "1fed5a97f7c6806ae6270a8a83b53837e8b82ecdb2b0c90964f9e2000d285ccc",
+        "status": "PASS_FULL_SOURCE_MANUAL_MATHEMATICAL_AND_ACTUAL_HISTORY_SCOPE_REVIEW"
+      }
+    }
+  },
+  "author_scope_check": "Full final mathematical derivations reread and canonical copies checked by Root.",
+  "specialized_Lean": "PENDING_NOT_CLAIMED"
+}

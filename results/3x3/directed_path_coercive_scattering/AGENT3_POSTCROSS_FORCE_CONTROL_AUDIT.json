@@ -1,0 +1,23 @@
+{
+  "recorded_utc": "2026-11-17T10:42:32.774791+00:00",
+  "status": "PASS_FULL_THREE_SECTION_104_LINE_INDEPENDENT_MATH_LITERAL_PRODUCED_HISTORY_AND_SCOPE_REVIEW",
+  "source": {
+    "path": ".work/agent4-path-postcross-force-control.md",
+    "sha256": "330f165abc6607cdedc3109b9107364a7e96ab680782265e063479c7b7163f23",
+    "lines": 104
+  },
+  "prerequisites": {
+    ".work/agent4-path-velocity-bottleneck.md": "2ba8315bbbad880fecbd15cb7f4a5a61726759c59226ee0f1c34db7f9461de1d",
+    "proofs/3x3/directed_path_boundary_convergence/PROOF.md": "2ece2c629b90e9dad391c1f45dd1fee3b641911a2a27cd048793887380b830c4"
+  },
+  "checks": [
+    "Exact tplus formula divided from literal path next velocities; r>=k implies tplus<=t+1/B with correct direction.",
+    "tplus>2 implies U<1/2 from strict h+(Vk)/2 denominator bound, then actual produced B>2(1-U)>1. Postcross B_next/B>=tplus retains the SAME next-time outer order.",
+    "A new >2 excursion starts below3 with first B>2, and subsequent reciprocal forcing is <1. The initial already-large excursion starts below36 with B_N>1 if it continues, and remaining increment <2. Therefore ALL postcross h/r in(1/6,38) with no endpoint comparison assumed.",
+    "Actual extrapolated bare a=U h/r and b=V k/h retained. The two U halves give literal raw nu0>1/39, nu1>1/13, nu2>1; no produced-current marginal window misapplied to bare.",
+    "Raw entropy upper log507/3 follows from product lower bound, and exact positive outer log kick is <log39+log2=log78.",
+    "Last k can separate and cumulative positional release/endpoint damping/positive wrap remain open. No global positive convergence, new numerical instance or compiler claimed."
+  ],
+  "own_execution_for_paper": false,
+  "frozen_source_edits": false
+}

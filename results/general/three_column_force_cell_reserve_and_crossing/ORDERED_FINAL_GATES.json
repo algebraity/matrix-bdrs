@@ -1,0 +1,25 @@
+{
+  "recorded_utc": "2026-11-17T15:09:03.286225+00:00",
+  "status": "ALL_THREE_FULL_ORDERED_HALF_CELL_ACTUAL_MATH_HISTORY_GATES_CLOSED",
+  "source": {
+    "path": ".work/agent4-ordered-retained-force-cell.md",
+    "sha256": "d7e9f303bd6a70645afdd0179c4df21774e0b027d9150fd10459cd4233fe0220",
+    "lines": 162,
+    "sections": 4
+  },
+  "gates": [
+    {
+      "path": ".work/root-ordered-retained-force-cell-audit.json",
+      "sha256": "de57295b8ae66b2b18e67734e7347c3b283c6333c7fedbd4c14b5418a1021ea8"
+    },
+    {
+      "path": ".work/agent2-ordered-retained-force-cell-audit.json",
+      "sha256": "a2c51406420ac6ba0f6fc9331bbbb8500d38c2bae0ec7d2db2a4d7688acfdee1"
+    },
+    {
+      "path": ".work/agent3-ordered-retained-force-cell-audit.json",
+      "sha256": "9f765e50b774a086bd833a778b57923e314960fddcb921c3e1832da0ac563c0f"
+    }
+  ],
+  "scope": "WholeorderedhalfcellretentionwithSAMEactualvelocityguard; no unguardedfailingvelocity/globalS-Dclaim."
+}

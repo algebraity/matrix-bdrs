@@ -1,0 +1,38 @@
+{
+  "recorded_utc": "2026-11-17T08:37:26.849927+00:00",
+  "status": "CLOSED_COMPLETE_UNCONDITIONAL_ANALYTIC_WEIGHTED_FINITE_SIGN_ACTUAL_HISTORY_AND_SAME_ORIGINAL_CONVERGENCE_WITH_ALL_THREE_FULL_INDEPENDENT_GATES",
+  "proof": {
+    "path": "proofs/general/weighted_diagonal_dominant_convergence/PROOF.md",
+    "sha256": "3b79d19445683f2f7e0375d567198806b888d8cc368490d72976a9d87c5b66c8",
+    "lines": 281,
+    "sections": 6
+  },
+  "scope": "ANY finite positive probability weights c_i,b>=0,literal generally nonsymmetric H_ij=c_j+b*delta_ij,BOTH ORIGINAL targets C*c at ANY C>0,EVERY positive original auxiliary and cumulative pair: actual limit C*c_i*H_ij/(1+b),explicit positive factors and BOTH margins. Exact positive row/column gauges and J+diag(beta_i) at matching c_i proportional1/beta_i follow. No independent arbitrary targets/general positive kernel conclusion.",
+  "all_full_independent_actual_proof_gates": {
+    "results/general/weighted_diagonal_dominant_convergence/ROOT_ANALYTIC_AUDIT.json": {
+      "sha256": "aba0e09d651cb00ffb653fd25d021445549b307e489afe44b2bcda20c4e4cde9",
+      "status": "PASS_FULL_SIX_SECTION_281_LINE_WEIGHTED_FINITE_ACTUAL_HISTORY_AND_SAME_ORIGINAL_GATE",
+      "recorded_utc": "2026-11-17T08:33:15.409721+00:00"
+    },
+    "results/general/weighted_diagonal_dominant_convergence/AGENT3_ANALYTIC_AUDIT.json": {
+      "sha256": "cc644bddc8c3b3b487b9db502d0da8b11ae4853db212904b77a4b524f950afba",
+      "status": "PASS_FULL_SIX_SECTION_MATHEMATICAL_WEIGHTED_ACTUAL_HISTORY_AND_SAME_ORIGINAL_REVIEW",
+      "recorded_utc": "2026-11-17T08:36:30.178056+00:00"
+    },
+    "results/general/weighted_diagonal_dominant_convergence/AGENT4_ANALYTIC_AUDIT.json": {
+      "sha256": "36e5b30d90b55dbe50bffb44c7ae1f475ebd4380c4847b57d6a7a9b61979a6e6",
+      "status": "PASS_FULL_SIX_SECTION_281_LINE_WEIGHTED_FINITE_AND_LITERAL_ALL_HISTORY_ORIGINAL_GATE",
+      "recorded_utc": "2026-11-17T08:32:33.648138+00:00"
+    }
+  },
+  "strict_finite_sign_and_all_history_completion": "Fully derived in the SAME source: weighted Cauchy/sqrt-MVT/AMGM, literal Htranspose and c*wtilde, SAME old/next WZ traces, fixed-target rho/KL, sharp lower storage, honest two-produced compactness and original reconstruction.",
+  "residual_dynamical_or_work_premise": "NONE",
+  "preserved_core": {
+    "manifest": "results/general/diagonal_dominant_symmetric_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+    "sha256": "f519435d9461edba05dfbb2807f0336c3213fdd29a37244a2496db63a5c41380",
+    "all_sixteen_pins_held": 16
+  },
+  "specialized_Lean": "PENDING; author is preparing a separate complete before-code weighted/uniform route.",
+  "new_numerical_symbolic_solver_control_or_compiler_execution": false,
+  "unrestricted_positive3x3_3xn_mx3": "OPEN"
+}

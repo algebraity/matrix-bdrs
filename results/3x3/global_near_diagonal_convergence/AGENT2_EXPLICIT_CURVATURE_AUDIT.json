@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "agent": "Agent2",
+  "completed_at_utc": "2026-11-17 03:34:07 UTC",
+  "verdict": "PASS",
+  "source": {
+    "path": "proofs/3x3/global_near_diagonal_convergence/EXPLICIT_CURVATURE_BOUND.md",
+    "sha256": "17ce568014c473030256fadd2f1a11beb129acca454181c6047bf5144dc14c66",
+    "sections": 4,
+    "lines": 131
+  },
+  "checked": [
+    "The finite active-posterior graph classification is valid on every positive bare input and requires no column-mass floor or produced-history assumption. All actual diagonal entries remain positive and all discarded off entries have individual probability below eta.",
+    "Exact row renormalization gives L1 difference2ei<4eta with a positive retained mass>=1-2eta. No derivative of the discontinuously selected support is taken.",
+    "The outer-product identity d*pT+q*dT and norm bounds for probability rows give covariance difference operator norm<=3||p-q||2<=3||p-q||1. Three rows therefore contribute at most36eta, with every dimensional factor explicit.",
+    "All thirteen retained supports have the claimed covariance upper bounds: deterministic identity, one binary wall, two distinct binary star edges bounded by the path Laplacian3/4, and one possibly full-support fork row bounded by variance range squared/4<=norm squared/2. The displayed path-square identity was independently expanded.",
+    "Symmetric operator comparison then gives the actual global Hessian bound3/4+36eta. At eta1/288 it is7/8 and the precise active-threshold condition isepsilon*amax^2/amin<1/82944.",
+    "Pointwise strict lower positivity follows from the full support of every actual row and nonconstant nonzero mean-zero directions. No uniform positive lower spectral bound is claimed on the entire plane.",
+    "The explicit criterion works even for varying coefficient arrays only when the same finite inequality is actually satisfied. It does not follow from an off-diagonal upper bound alone. Global work/terminal hypotheses and full convergence remain separate; the final combined proof is unchanged."
+  ],
+  "execution_attribution": {
+    "paper_and_stdlib_source_hash_reads_only": true,
+    "code_symbolic_numeric_interval_or_trajectory_evaluations": 0,
+    "solver_or_compiler_runs": 0
+  },
+  "scope": "Full independent before-use analytic gate for the explicit global curvature bound. No new effective global convergence radius or physical Lean theorem is asserted by this receipt."
+}

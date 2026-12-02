@@ -1,0 +1,33 @@
+{
+  "recorded_utc": "2026-11-17T15:42:42.576919+00:00",
+  "reviewer": "Root",
+  "status": "FULL_ANY_SHAPE_ACTUAL_PHASE_BUDGET_AND_LINEAR_SELECTOR_WORK_PUBLICATION_MATH_SCOPE_COPIES_PINS_PRIOR_FREEZES_LINKS_PASS",
+  "manifest": {
+    "path": "results/general/rank_free_positive_column_phase_work/ANALYTIC_SOURCE_MANIFEST.json",
+    "sha256": "8dcb83c4681708b94620c3bac4952031799637a701e3fa3dba8d0b3ff64b10d2"
+  },
+  "full_REPORT_and_VERIFICATION_read": true,
+  "full275line_mathematical_history_gate": {
+    "path": ".work/root-positive-column-phase-work-budget-audit.json",
+    "sha256": "c1ec19afe91451c22db917e04649594456d1be754733b14cc8c956f50c20efa3"
+  },
+  "files_checked": 12,
+  "exact_proof_author_and_three_peer_copies": 5,
+  "all_three_full_math_peer_gates": true,
+  "prior_manifests_checked": 35,
+  "prior_reference_entries_with_overlap_checked": 1747,
+  "final_local_document_links_checked": 7,
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "scope_checks": [
+    "Any positive finite kernel and arbitrary positive equal-total original targets; honest n>=3 after two produced outputs.",
+    "Fixed actual super-target column on a block pays full same actual KL, Jeffreys and NEXT-weighted conditional information independently of other force/order/velocity changes.",
+    "Target-centered velocity bounded; raw mean log velocity need not be bounded; p4 onward floor only.",
+    "Exact signed T ledger retains LINEAR same-current-velocity label change W, positive selected next force and allocated nonnegative slacks. T itself need not be nonnegative.",
+    "Potential cancels in bounded E-Qenergy-Lambda Z correction; finite possible labels and bounded v do not bound cumulative W.",
+    "Whole original convergence is ONLY conditional on eventual one-column persistence; both original margins and positive factors are reconstructed.",
+    "General3x3,3xn,mx3 remain open; specialized Lean pending and no solver/compiler/math execution is claimed."
+  ],
+  "mathematical_program_solver_CAS_compiler_numeric_execution": false,
+  "metadata_integrity_only": true,
+  "errors": []
+}

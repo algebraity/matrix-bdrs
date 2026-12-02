@@ -39,7 +39,8 @@ def weightedAnchorLinear (j0 : J) (c : J → ℝ) (hc : ∀ j,0<c j) :
       rw [Finset.sum_sub_distrib,←Finset.sum_mul]
       change (∑ j,c j*(x:J → ℝ) j)-(∑ j,c j)*
         ((∑ j,c j*(x:J → ℝ) j)/(∑ j,c j))=0
-      field_simp [ne_of_gt (Finset.sum_pos (fun j _ => hc j) Finset.univ_nonempty)]⟩
+      field_simp [ne_of_gt (Finset.sum_pos (fun j _ => hc j) Finset.univ_nonempty)]
+      <;> ring⟩
   map_add' x y := by
     apply Subtype.ext
     ext j
@@ -68,7 +69,7 @@ theorem weightedAnchor_injective (j0 : J) (c : J → ℝ) (hc : ∀ j,0<c j) :
     have hh := congrArg (fun z : columnMeanZero c => (z:EuclideanSpace ℝ J) j) hxy
     change Real.sqrt (c j)*((x:J → ℝ) j-weightedMeanLinear c (x:J → ℝ))=
       Real.sqrt (c j)*((y:J → ℝ) j-weightedMeanLinear c (y:J → ℝ)) at hh
-    exact (mul_left_cancel₀ (ne_of_gt (Real.sqrt_pos.2 (hc j)))).1 hh
+    exact mul_left_cancel₀ (ne_of_gt (Real.sqrt_pos.2 (hc j))) hh
   have hx0 : (x:J → ℝ) j0=0 := x.property
   have hy0 : (y:J → ℝ) j0=0 := y.property
   have hm : weightedMeanLinear c (x:J → ℝ)=weightedMeanLinear c (y:J → ℝ) := by
@@ -104,6 +105,7 @@ theorem weightedAnchor_surjective (j0 : J) (c : J → ℝ) (hc : ∀ j,0<c j) :
     simp_rw [mul_sub]
     rw [Finset.sum_sub_distrib,hmeanv,←Finset.sum_mul]
     field_simp [hC,hs j0]
+    <;> ring
   refine ⟨x,?_⟩
   apply Subtype.ext
   ext j
@@ -112,6 +114,7 @@ theorem weightedAnchor_surjective (j0 : J) (c : J → ℝ) (hc : ∀ j,0<c j) :
   rw [hmeanx]
   dsimp [x]
   field_simp [hs j,hs j0]
+  <;> ring
 
 def weightedAnchorEquiv (j0 : J) (c : J → ℝ) (hc : ∀ j,0<c j) :
     anchorSpace j0 ≃L[ℝ] columnMeanZero c :=

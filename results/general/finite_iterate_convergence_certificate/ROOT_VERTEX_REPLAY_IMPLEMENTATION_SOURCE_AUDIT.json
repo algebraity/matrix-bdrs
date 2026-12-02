@@ -1,0 +1,29 @@
+{
+  "recorded_utc": "2026-11-17T02:49:21.391996+00:00",
+  "reviewer": "root",
+  "status": "PASS_FULL_355_LINE_SOURCE_REVIEW_BEFORE_EXECUTION",
+  "source_files": {
+    "replay_vertex_trace.py": "3b4141899237feabb98eb4938333c0c89b5bb482a29d17aef064d94733a3ea3c",
+    "check_replay_vertex_trace.py": "24b95ebc60fd5363081a1a6141e596e6c3425cdba05dfc6584fc598284fff266"
+  },
+  "complete_bodies_read": {
+    "replay_vertex_trace.py": 276,
+    "check_replay_vertex_trace.py": 79
+  },
+  "checks": [
+    "Only stdlib imports and literal independent Fraction endpoint arithmetic/raw graph; no production recipe/arithmetic/graph/terminal imports. Every rational operand derives from integer/Fraction values; no binary64 division.",
+    "Exact fixed independentP[0delta]^3 retained; whole actual natural X/E intervals and all16 EXACT rational K0 vertex values give SAME-output intersection; no uncertain actual residual replaced.",
+    "Full positive chart and residual>=-1/2 guards, exact outward root/parameter reconstruction, strict integers/no booleans and JSON nofloat/nonfinite/duplicate-key checks.",
+    "Every claimed state has exactly4closedvalidcoordinates. Exact OLD-lag equality and independentV(old)subsetclaimednext required for EVERYlink; no printed PASS or trace hash implies link validity.",
+    "Exact literal I inward inequalities independently reconstructed for x/s/y/t. All3independentparams/4states/rootcoverage, entry<=horizon/statecount and safeentry+2 metadata checked.",
+    "CLI authenticates replay source and trace before/after and writes exclusive.work output. FINALpacket must DIRECTLYincludeALL16mathfiles, so verify_packet authenticates complete mathematical closure without recursive assumptions.",
+    "All14failure-control cases meaningful: false terminal/root omission/coordinate/parameter/boolean/reversedbounds/narrowedlink/lag/horizon/duplicate/float/nonfinite/reciprocal/residual; no successful fulltrace evaluated by controls."
+  ],
+  "prior34_and_math16_and_neighborhood132_pins_held": true,
+  "execution": {
+    "new_module_imports": 0,
+    "controls": 0,
+    "full_replays": 0
+  },
+  "scope": "Source gate only, final full-source freeze and peer gates precede any new execution."
+}

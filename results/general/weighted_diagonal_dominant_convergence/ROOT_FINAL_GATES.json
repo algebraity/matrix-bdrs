@@ -1,0 +1,643 @@
+{
+  "recorded_utc": "2026-11-17T09:42:13.647371+00:00",
+  "status": "CLOSED_ALL_FULL_SOURCE_BODY_API_GATES_AND_TWO_INDEPENDENT_WHOLE_EMPTY_PROJECT_CACHE_KERNEL_BUILDS",
+  "manifest_sha256": "b1c251027c1e561726ef6180e0852e785e7c42f99f31a9d76761cdef050e2f17",
+  "scope": "ANY finite nonempty label type, arbitrary positive REAL probability weights c, b>=0 and C>0: literal H_ij=c_j+b*delta_ij at BOTH ORIGINAL targets C*c, EVERY positive original auxiliary and ALL positive cumulative pairs converge. Derives exact SAME-H limit C*c_i*H_ij/(1+b), positive factors and BOTH original margins. Exact arbitrary positive row/column gauges, heterogeneous symmetric J+diag(beta_i) at matching targets proportional1/beta_i, and literal uniform J+b_uniform I on ANY finite dimension are unconditional clients. Full ordinary rank is DERIVED for b>0. No supplied scalar/energy/inverse/entry/compactness/decay/velocity/work/budget/future-history or rank-only premise. No independent arbitrary targets or unrestricted positive-kernel convergence claim.",
+  "source_gates": {
+    "ROOT_LEAN_SOURCE_AUDIT.json": {
+      "sha256": "ec3d7c752ab36af2f29fcac125435cda71ec45ff8b8e3222a2fee71d5a586df2",
+      "status": "PASS_FULL_SEVENTEEN_FINAL_BODY_1915_LINE_MATHEMATICAL_ACTUAL_API_SCOPE_AND_DRIVER_GATE"
+    },
+    "AGENT2_LEAN_SOURCE_AUDIT.json": {
+      "sha256": "65009b38e0c90d9bf11e3dc90868538bd9617a8243ae15460257abe87d658b7e",
+      "status": "PASS_FULL_SEVENTEEN_BODY_ACTUAL_MATHEMATICAL_SEMANTIC_API_DRIVER_AND_FROZEN_CLOSURE_SOURCE_GATE"
+    },
+    "AGENT4_LEAN_AUDIT.json": {
+      "sha256": "f20f64d61b129c440917e37f2191279caa452d2645be3332d168f113ae514345",
+      "status": "FULL_FINAL_SOURCE_BODY_API_HASH_IMPORT_DRIVER_SCOPE_PASS_COLD_BUILDS_SEPARATE"
+    }
+  },
+  "new_source_count": 17,
+  "new_source_lines": 1915,
+  "frozen_files": 41,
+  "custom_import_closure": 28,
+  "local_import_edges": 34,
+  "exact_named_Std3_tops": 45,
+  "root_actual_session": {
+    "handle": 34937,
+    "exit": 0,
+    "terminal_consumed": true,
+    "started_utc": "2026-11-17T09:39:20.017589+00:00",
+    "stopped_utc": "2026-11-17T09:41:04.765706+00:00"
+  },
+  "author_actual_session": {
+    "handle": 75840,
+    "exit": 0,
+    "terminal_consumed": true,
+    "started_utc": "2026-11-17T09:34:55.757827+00:00",
+    "stopped_utc": "2026-11-17T09:36:40.193639+00:00"
+  },
+  "both_actual_private_ledgers_and_raw_logs_independently_reparsed": true,
+  "builds": {
+    "Root": {
+      "project": "/hdd/math/matrix-bdrs/.work/root-weighted-cold-20261117",
+      "files_checked": 41,
+      "actual_ordered_module_zero_exits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "module_objects": [
+        {
+          "source": "lean/general/dynamics/Cycle.lean",
+          "bytes": 257632,
+          "sha256": "61d873b90cbbec8d3e206db89355d2b291ad1bfb5651e662802c7eb227faef1a"
+        },
+        {
+          "source": "lean/general/dynamics/Dynamics.lean",
+          "bytes": 249920,
+          "sha256": "dab06c5e1f452590b3d5ae900276239e5ede618c8e587c6d78b9baf9e732f0a9"
+        },
+        {
+          "source": "lean/general/projective_reduction/ProjectiveReduction.lean",
+          "bytes": 859224,
+          "sha256": "cecaa73ee626b1f59674e46e74f443b621b86b86a54766d58badc2ed0b872b15"
+        },
+        {
+          "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedParameters.lean",
+          "bytes": 189472,
+          "sha256": "908f2e6b0d64381dd05fdf82b6e71409e988f3dac4ebc6210c4507492ee69677"
+        },
+        {
+          "source": "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean",
+          "bytes": 799328,
+          "sha256": "847c7485bfa239dd8e044d982e1f2991c42d7971ff94886e747e2767f543b334"
+        },
+        {
+          "source": "lean/2xn/conditional_kappa_sign/GramMoments.lean",
+          "bytes": 619672,
+          "sha256": "1b3dfd100a17949c7d44c3488e8aad43ff40acca843688341c17d4cee9210b73"
+        },
+        {
+          "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteSums.lean",
+          "bytes": 365720,
+          "sha256": "7ccc11400e4ca39431bef5e366c5dc9b6b3239a9a1125fc9c683cf9457a61325"
+        },
+        {
+          "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedResponse.lean",
+          "bytes": 417680,
+          "sha256": "17f140d8f0a6e65b07d1454e973d7ff78cc67a4c43be3d996c845a1bddd66d62"
+        },
+        {
+          "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteTrace.lean",
+          "bytes": 556968,
+          "sha256": "0ea51fe80fe38fb7e6b3d708952c645a5d392fb2a7473cd5517e5bf092cc640d"
+        },
+        {
+          "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedHistory.lean",
+          "bytes": 248992,
+          "sha256": "43c0c2c5466e50d5cc712c4d241c8d211e56bce8eaffece456e510825436be36"
+        },
+        {
+          "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedSqrtResponse.lean",
+          "bytes": 1259496,
+          "sha256": "d8917f33bbbbbc64071b56967268666fe4ad2134e416ca7370ddef876679b9c1"
+        },
+        {
+          "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteLoss.lean",
+          "bytes": 572472,
+          "sha256": "5f06baf25f637ba46e53eeefad16ecb808ebb552cdfd0ed0bcb4ee7f92cd48c7"
+        },
+        {
+          "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedContinuity.lean",
+          "bytes": 135504,
+          "sha256": "eff6f1e8082cf48ff985a2718c3b7f939a3af8b636e38cfb553258d7dd8df3e7"
+        },
+        {
+          "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedCompact.lean",
+          "bytes": 476232,
+          "sha256": "1688283baa782ba6c5aea69134523142d7c71b3bfebdd1489f7ac16a3150f566"
+        },
+        {
+          "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedStorageLower.lean",
+          "bytes": 251400,
+          "sha256": "99511f5ac35bdeaad0359ec2f70e1065140d329d5a0314baddaef15cf5a3769e"
+        },
+        {
+          "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedTrace.lean",
+          "bytes": 417000,
+          "sha256": "e1602094c615798b1d4d00792d24dd9b93fce052f80fa52621e19ea46eb5e0de"
+        },
+        {
+          "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedConvergence.lean",
+          "bytes": 190264,
+          "sha256": "8a9d36c43db4cc8e2994daeee388541448fad03afd77f1a2c44b10a4ec84cb2f"
+        },
+        {
+          "source": "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean",
+          "bytes": 398328,
+          "sha256": "43f3013ab86c5eb10986ca837f3d936dd94db5ea8ba258b6b83aac77fde4f060"
+        },
+        {
+          "source": "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean",
+          "bytes": 272936,
+          "sha256": "fce96f82591b9c5058e2d54d0564768256e05cb5d7054d1cf927741fd374c59d"
+        },
+        {
+          "source": "lean/general/marginal_overlap_convergence/LogPath.lean",
+          "bytes": 493176,
+          "sha256": "66ac2a99415214890d3aed5f85d1c8be07c8369146a1fb98a0e9bf5739798e2c"
+        },
+        {
+          "source": "lean/general/marginal_overlap_convergence/Oscillation.lean",
+          "bytes": 264680,
+          "sha256": "fddbed53ad4b184528dbfacc986d52a47706af93fe98b9e2460a2c6b17b8c1d7"
+        },
+        {
+          "source": "lean/general/marginal_overlap_convergence/GlobalConvergence.lean",
+          "bytes": 358784,
+          "sha256": "17f598c1edcf9e936578f532bf207fc10514b689bfd9de27f6e50c6363ea17f0"
+        },
+        {
+          "source": "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean",
+          "bytes": 199696,
+          "sha256": "562d92bcdbeafc4fcb971382809033a9f653a95c8a0a448f5227cc025dc3a78b"
+        },
+        {
+          "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedAllPairs.lean",
+          "bytes": 96744,
+          "sha256": "b02d622d83c9279e36bff2b191d6acbfd31c762b5185823aeeb4753dcb45c208"
+        },
+        {
+          "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedOriginal.lean",
+          "bytes": 182128,
+          "sha256": "3f102116e447084b3291c1927b693caeea154b3b97ab3a8796f7b7b781227673"
+        },
+        {
+          "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedGauge.lean",
+          "bytes": 427920,
+          "sha256": "07c58cfa7827e5b138894c9d4decc5ef3e523cfc9e761dce6e7dc09da11e581e"
+        },
+        {
+          "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedRank.lean",
+          "bytes": 244688,
+          "sha256": "d0449d02c2f05ee25c4b782498d58417513e3ce9bfdcdbab8d08122923b95118"
+        },
+        {
+          "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedSymmetricClients.lean",
+          "bytes": 449136,
+          "sha256": "e2612805e8c46bb94d040ca266ac53e9cc12aa790189f7157b36440715b38915"
+        }
+      ],
+      "raw_axiom_reports": 67,
+      "unique_axiom_reports": 67,
+      "exact_Std3_named_tops": 45,
+      "log": "/hdd/math/matrix-bdrs/.work/root-weighted-cold-20261117.log",
+      "log_sha256": "f9f3771462bcfd5d1e4dad66a0b07df5222c4374862dc6045854576f9a7f2997"
+    },
+    "Agent3": {
+      "project": "/hdd/math/matrix-bdrs/.work/agent3-weighted-cold-isolated",
+      "files_checked": 41,
+      "actual_ordered_module_zero_exits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "module_objects": [
+        {
+          "source": "lean/general/dynamics/Cycle.lean",
+          "bytes": 257632,
+          "sha256": "61d873b90cbbec8d3e206db89355d2b291ad1bfb5651e662802c7eb227faef1a"
+        },
+        {
+          "source": "lean/general/dynamics/Dynamics.lean",
+          "bytes": 249920,
+          "sha256": "dab06c5e1f452590b3d5ae900276239e5ede618c8e587c6d78b9baf9e732f0a9"
+        },
+        {
+          "source": "lean/general/projective_reduction/ProjectiveReduction.lean",
+          "bytes": 859224,
+          "sha256": "cecaa73ee626b1f59674e46e74f443b621b86b86a54766d58badc2ed0b872b15"
+        },
+        {
+          "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedParameters.lean",
+          "bytes": 189472,
+          "sha256": "908f2e6b0d64381dd05fdf82b6e71409e988f3dac4ebc6210c4507492ee69677"
+        },
+        {
+          "source": "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean",
+          "bytes": 799328,
+          "sha256": "847c7485bfa239dd8e044d982e1f2991c42d7971ff94886e747e2767f543b334"
+        },
+        {
+          "source": "lean/2xn/conditional_kappa_sign/GramMoments.lean",
+          "bytes": 619672,
+          "sha256": "1b3dfd100a17949c7d44c3488e8aad43ff40acca843688341c17d4cee9210b73"
+        },
+        {
+          "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteSums.lean",
+          "bytes": 365720,
+          "sha256": "7ccc11400e4ca39431bef5e366c5dc9b6b3239a9a1125fc9c683cf9457a61325"
+        },
+        {
+          "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedResponse.lean",
+          "bytes": 417680,
+          "sha256": "17f140d8f0a6e65b07d1454e973d7ff78cc67a4c43be3d996c845a1bddd66d62"
+        },
+        {
+          "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteTrace.lean",
+          "bytes": 556968,
+          "sha256": "0ea51fe80fe38fb7e6b3d708952c645a5d392fb2a7473cd5517e5bf092cc640d"
+        },
+        {
+          "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedHistory.lean",
+          "bytes": 248992,
+          "sha256": "43c0c2c5466e50d5cc712c4d241c8d211e56bce8eaffece456e510825436be36"
+        },
+        {
+          "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedSqrtResponse.lean",
+          "bytes": 1259496,
+          "sha256": "d8917f33bbbbbc64071b56967268666fe4ad2134e416ca7370ddef876679b9c1"
+        },
+        {
+          "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteLoss.lean",
+          "bytes": 572472,
+          "sha256": "5f06baf25f637ba46e53eeefad16ecb808ebb552cdfd0ed0bcb4ee7f92cd48c7"
+        },
+        {
+          "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedContinuity.lean",
+          "bytes": 135504,
+          "sha256": "eff6f1e8082cf48ff985a2718c3b7f939a3af8b636e38cfb553258d7dd8df3e7"
+        },
+        {
+          "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedCompact.lean",
+          "bytes": 476232,
+          "sha256": "1688283baa782ba6c5aea69134523142d7c71b3bfebdd1489f7ac16a3150f566"
+        },
+        {
+          "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedStorageLower.lean",
+          "bytes": 251400,
+          "sha256": "99511f5ac35bdeaad0359ec2f70e1065140d329d5a0314baddaef15cf5a3769e"
+        },
+        {
+          "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedTrace.lean",
+          "bytes": 417000,
+          "sha256": "e1602094c615798b1d4d00792d24dd9b93fce052f80fa52621e19ea46eb5e0de"
+        },
+        {
+          "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedConvergence.lean",
+          "bytes": 190264,
+          "sha256": "8a9d36c43db4cc8e2994daeee388541448fad03afd77f1a2c44b10a4ec84cb2f"
+        },
+        {
+          "source": "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean",
+          "bytes": 398328,
+          "sha256": "43f3013ab86c5eb10986ca837f3d936dd94db5ea8ba258b6b83aac77fde4f060"
+        },
+        {
+          "source": "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean",
+          "bytes": 272936,
+          "sha256": "fce96f82591b9c5058e2d54d0564768256e05cb5d7054d1cf927741fd374c59d"
+        },
+        {
+          "source": "lean/general/marginal_overlap_convergence/LogPath.lean",
+          "bytes": 493176,
+          "sha256": "66ac2a99415214890d3aed5f85d1c8be07c8369146a1fb98a0e9bf5739798e2c"
+        },
+        {
+          "source": "lean/general/marginal_overlap_convergence/Oscillation.lean",
+          "bytes": 264680,
+          "sha256": "fddbed53ad4b184528dbfacc986d52a47706af93fe98b9e2460a2c6b17b8c1d7"
+        },
+        {
+          "source": "lean/general/marginal_overlap_convergence/GlobalConvergence.lean",
+          "bytes": 358784,
+          "sha256": "17f598c1edcf9e936578f532bf207fc10514b689bfd9de27f6e50c6363ea17f0"
+        },
+        {
+          "source": "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean",
+          "bytes": 199696,
+          "sha256": "562d92bcdbeafc4fcb971382809033a9f653a95c8a0a448f5227cc025dc3a78b"
+        },
+        {
+          "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedAllPairs.lean",
+          "bytes": 96744,
+          "sha256": "b02d622d83c9279e36bff2b191d6acbfd31c762b5185823aeeb4753dcb45c208"
+        },
+        {
+          "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedOriginal.lean",
+          "bytes": 182128,
+          "sha256": "3f102116e447084b3291c1927b693caeea154b3b97ab3a8796f7b7b781227673"
+        },
+        {
+          "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedGauge.lean",
+          "bytes": 427920,
+          "sha256": "07c58cfa7827e5b138894c9d4decc5ef3e523cfc9e761dce6e7dc09da11e581e"
+        },
+        {
+          "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedRank.lean",
+          "bytes": 244688,
+          "sha256": "d0449d02c2f05ee25c4b782498d58417513e3ce9bfdcdbab8d08122923b95118"
+        },
+        {
+          "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedSymmetricClients.lean",
+          "bytes": 449136,
+          "sha256": "e2612805e8c46bb94d040ca266ac53e9cc12aa790189f7157b36440715b38915"
+        }
+      ],
+      "raw_axiom_reports": 67,
+      "unique_axiom_reports": 67,
+      "exact_Std3_named_tops": 45,
+      "log": "/hdd/math/matrix-bdrs/.work/agent3-weighted-cold.log",
+      "log_sha256": "f9f3771462bcfd5d1e4dad66a0b07df5222c4374862dc6045854576f9a7f2997"
+    }
+  },
+  "top_axiom_lists": {
+    "BDRS.WeightedDiagonalDominant.weighted_all_pairs_attracted": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.history_pair_mem_tail": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.finiteLoss_continuousAt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.history_pair_converges": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.weighted_history_profile_converges": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.response_rootDefect_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.finiteLoss_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.finiteLoss_eq_zero_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.cauchy_sqrt_div": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.cauchy_ratio_product": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.log_mean_eq_constant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.finiteTrace_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.gauged_response": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.gauged_history_profile_converges": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.weighted_gauged_original_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.weighted_gauged_original_converges": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.history_produced": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.historyA_as_ratio": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.history_next_ratio": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.weighted_original_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.weighted_original_converges": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.kernel_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.kernel_rowDen": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.weighted_kernel_rank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.weighted_gauged_rank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.weighted_response": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.responseRatio_mean": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.response_input_ratio": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.reciprocalMean_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.sqrtResponse_hasDerivAt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.sqrtResponseSlope_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.sqrtResponse_strictMono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.sqrtResponse_sq_gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.log_reciprocal_row_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.mean_log_reciprocal_row_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.storage_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.heterogeneous_original_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.heterogeneous_limit_positive_factors": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.heterogeneous_kernel_rank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.uniform_original_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.uniform_limit_positive_factors": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.uniform_kernel_rank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.historyGamma_drift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.historyGamma_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BDRS.WeightedDiagonalDominant.history_loss_tendsto_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "both_raw_logs_byte_identical": true,
+  "all_28_objects_byte_identical": true,
+  "common_log_sha256": "f9f3771462bcfd5d1e4dad66a0b07df5222c4374862dc6045854576f9a7f2997",
+  "all1009_prior_entries_held": 1009,
+  "README_held": true,
+  "root_live_handles": [],
+  "whole_rebuild_receipt_pins": {
+    "ROOT_LEAN_REBUILD.json": "32e84b6d1f7ae4d45320e72835acce7b714b95442b66fa163de1218331827ca8",
+    "AGENT3_LEAN_REBUILD.json": "9c045f6765004a104ee425ba3364d8f7b83abd1f4639e55f4d8d36c5d995ee8c"
+  },
+  "overall_research_goal": "ACTIVE; unrestricted positive3x3/3xn/mx3 remains OPEN."
+}

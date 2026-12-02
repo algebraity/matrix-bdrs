@@ -1,0 +1,21 @@
+{
+  "recorded_utc": "2026-11-17T10:48:44.605897+00:00",
+  "reviewer": "Agent2",
+  "status": "FULL_THREE_SECTION_104_LINE_MATHEMATICAL_SAME_HISTORY_AND_SCOPE_PASS",
+  "source": {
+    "path": ".work/agent4-path-postcross-force-control.md",
+    "sha256": "330f165abc6607cdedc3109b9107364a7e96ab680782265e063479c7b7163f23"
+  },
+  "checks": [
+    "At and after the first outer crossing r>=k, the exact t=h/r update is at most t+1/B. A next t>2 forces U<1/2 and the produced B>1 guard.",
+    "Outer order at the next time gives Bnext/B>=tnext, so all continuing above-two excursions double B. The later-start excursion bound<4 and initial<36 plus total increment<2 give t<38, with lower1/6 inherited from the already proved r/h<6.",
+    "The SAME extrapolated bare ratios a=Ut,b=V*k/h yield exactly raw nu=(1-alpha,1+alpha-beta,1+beta), with total3.",
+    "The U>=1/2 branch gives a>1/12 and nu1>1/13; U<1/2 gives produced V<1 and b<6, hence nu1>1/7. nu0>1/39 and nu2>1 are actual bare statements.",
+    "The entropy bound log507/3 and exact positive outer-gap increment<log78 follow with their literal next-step indices.",
+    "No control of the accumulated post-cross outer gap, final positional release, complete endpoint energy or positive cyclic transfer is inferred."
+  ],
+  "execution": {
+    "compiler_solver_numeric_symbolic_production_imports": 0,
+    "source_changes": []
+  }
+}

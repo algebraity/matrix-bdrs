@@ -1,0 +1,32 @@
+{
+  "recorded_utc": "2026-11-17T15:12:39.077041+00:00",
+  "reviewer": "Agent4",
+  "status": "PASS_FULL_FOUR_SECTION_224_LINE_ACTUAL_SIGNED_SWITCH_DAMPING_HANDOVER_REVIEW",
+  "source": {
+    "path": ".work/agent3-three-column-turning-vertex-handover.md",
+    "sha256": "d1a32823cc9919ad60f31d10608d6001c8671796e29c2684c27ff570aa449244",
+    "lines": 224,
+    "sections": 4
+  },
+  "hypotheses": [
+    "Any positive finite m-by-3 K and positive equal-total original targets commonly normalized to probability r,c; arbitrary positive pair; honest n>=3 actual rank-free variables.",
+    "Distinct old center i/new crossing j/staying k, tau signs with tau fi>0, tau fj>=0, tau fk<0 and SAME NEXT raw-force order tau(hi-hj)>=0.",
+    "Observed actual NEXT centered velocity xplus=tau*vplus_j<=0. No old retained velocity guard, automatic turning or global coverage is assumed."
+  ],
+  "checks": [
+    "Re-derived BOTH-sign relative-force order Fi/ci>=Fj/cj, the merged mass M=ci+cj and exact binary logodds integrals. D>=4F and Fi/F>=ci/M follow from the SAME actual p,c; equal ordered raw forces and zero Fj included.",
+    "Direct Euclidean centering gives tau*g_j=(2E-D)/3. Recomputed a=(y-3x)/2, bplus=(y+3x)/2-E=yplus/2+3xplus/2; xplus<=0 implies a-bplus=E-3x>=D-E>=0. Hinge transfer k(a)>=k(bplus) is therefore genuine, independent of old admissibility.",
+    "Exact force work is q*yplus+3Fj*xplus/2 with q=Fi+Fj/2. It is bounded above by q*yplus with the correct outgoing-sign test. q/D<=1/4 and theta=q/F lies in [1-cj/(2M),1].",
+    "The all-real scalar minimum from the reviewed reserve gives shared contribution k(y)-k(y-D)-q*yplus>=qD-2q^2. No physical edge or replacement process is assigned to the algebraic coefficient q/D.",
+    "D>=4F gives qD-2q^2>=FD theta(1-theta/2)>=eta_ij FD>=eta_ij Jeff. eta_ij>3/8 and uniform 15/32 were checked by direct exact arithmetic. All inequalities use nonnegative factors, J=Fi D+Fj E<=FD and E<=D.",
+    "Combining shared contribution, unshared hinge transfer and outgoing work term proves literal OLD-to-NEW branch energy loss eta Jeff+DP. Recomputed all four nonnegative H remainders and exact S-D_NEW=(1/2-eta)Jeff-sumH, including uniform J/32. Positive S is allowed and never bounded alone.",
+    "Both raw-order and next-velocity tests remain observed hypotheses. Persistent outgoing crossings and force-order changes stay explicitly unpaid; no free third-target reserve is counted twice, no component-generated old state or kernel/target substitution enters, and no general policy or convergence claim follows."
+  ],
+  "dependency_pins": {
+    ".work/agent4-ordered-retained-force-cell.md": "d7e9f303bd6a70645afdd0179c4df21774e0b027d9150fd10459cd4233fe0220",
+    ".work/root-three-column-third-target-force-cell-reserve.md": "07870a8c34a51dc7173069305a9d1c73d4cce13de39fd0834188a7573a21ae11",
+    ".work/agent3-three-column-force-cell-work-payment.md": "f4198c25202dfb401cff92d3475ac8e7502b2b1e1001fcc607f0f5ae254c46d8"
+  },
+  "execution": "Complete independent manual finite algebra, orientations and SAME-history review, with metadata hashing only; no mathematical program, solver/CAS, coefficient/trajectory/interval or compiler execution.",
+  "errors": []
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "agent": "Agent2",
+  "completed_at_utc": "2026-11-17 03:44:33 UTC",
+  "verdict": "PASS",
+  "source": {
+    "path": "proofs/3x3/global_near_diagonal_convergence/EXPLICIT_CONVERGENCE_THRESHOLD.md",
+    "sha256": "f659d32b6f4b8936b7a6c31bf5f6a01909e2426ce7a82f81d2f94d7e6a75296c",
+    "sections": 5,
+    "lines": 217
+  },
+  "checked": [
+    "The theorem retains the same six fixed positive coefficients, entire positive epsilon interval, arbitrary positive original auxiliary, all positive initial pairs and both original uniform targets at any common total. It is a quantitative companion to the same analytic class, not a changed model.",
+    "All eight star, eight fork and four wall positive monomial triples were compared term by term with the actual e122 produced-domain hypotheses. The six relabelings give120 listed constraints counting duplicates. Every mixed-power sum is bounded by two explicitly positive component allowances.",
+    "The finite maximum Ldomain yields every monomial inequality for all L above it, even when individual logarithms are negative. No per-orbit selection or implicit root computation occurs.",
+    "The explicit curvature1/82944 threshold, target tauE threshold, cutoff eta<=aCut/4 and active-tree condition with eta=epsilon^(1/4) have the correct log directions and strict/weak endpoints. The curvature threshold is a separate auxiliary truncation from the kinetic threshold.",
+    "The ceiling CN bound and every term in the minimum defining d give d>=cd/L and the actual lower allowancecw/L^3. At t=L/4, the fourth-order exponential comparison gives6144/L^4, hence the complete work errorCe/L^4 with614400/aCut+768Cedge. L>=Ce/cw pays the FULL positive per-step error.",
+    "The single finite maximum L0 includes all geometry, curvature, target, support and work requirements and1. Thus every0<epsilon<exp(-L0) satisfies all hypotheses simultaneously, without a subsequence or dropping an infinite error sum.",
+    "The final finite-block contradiction discharges entry and future-velocity premises and preserves the same original seed/kernel/factors and both raw margins. The formula is explicit mathematically, but has not been evaluated or certified numerically and full new Lean binding remains separate."
+  ],
+  "execution_attribution": {
+    "paper_and_stdlib_hash_reads_only": true,
+    "symbolic_numeric_interval_trajectory_or_control_evaluations": 0,
+    "solver_or_compiler_runs": 0
+  },
+  "scope": "Full independent analytic gate for the explicit sufficient threshold of the already reviewed same near-diagonal theorem. No practical numerical epsilon value, new formal theorem or unrestricted rank-three conclusion."
+}

@@ -1,0 +1,27 @@
+{
+  "recorded_utc": "2026-11-17T08:11:47.251030+00:00",
+  "status": "CLOSED_FULL_ANALYTIC_PROOF_AND_ALL_THREE_INDEPENDENT_MATH_SAME_ORIGINAL_GATES",
+  "manifest_sha256": "daf5b26ca6ffc542eadf83e6752d654447024ffe224995cb2df0cd2a7d589818",
+  "proof_sha256": "786a6cf88650e6df06fefe011e1484ff2aa2805d57e5adab28aade7b9cf7fe20",
+  "pinned_files": 12,
+  "peer_gates": {
+    "AGENT2_ANALYTIC_AUDIT.json": {
+      "sha256": "c981995241e530d54985e3a24458af2cdd940e5c6fa1d1fbdf24f70e4c264c8d",
+      "status": "PASS_FULL_SIX_SECTION_ANALYTIC_SAME_ORIGINAL_AND_INDEX_REVIEW",
+      "recorded_utc": "2026-11-17T08:10:58.151152+00:00"
+    },
+    "AGENT3_ANALYTIC_AUDIT.json": {
+      "sha256": "d0a7f30b9c390b1d3905b52cdcb1a56aa3102c9328a5f7cb9bf3386c4ead65a1",
+      "status": "PASS_FULL_SIX_SECTION_MATHEMATICAL_EXACT_ENERGY_AND_SAME_ORIGINAL_HISTORY_REVIEW",
+      "recorded_utc": "2026-11-17T08:07:19.214214+00:00"
+    },
+    "AGENT4_ANALYTIC_AUDIT.json": {
+      "sha256": "10db20e00fb4c4446a3b1496766851c8586589734a32cdbbad894febac224d05",
+      "status": "PASS_FULL_SIX_SECTION_241_LINE_MATHEMATICAL_SAME_ORIGINAL_AND_HONEST_INDEX_GATE",
+      "recorded_utc": "2026-11-17T08:05:20.802908+00:00"
+    }
+  },
+  "old141_pins_held": true,
+  "formal_Lean": "PENDING",
+  "runtime": "No new execution; root zero live handles."
+}

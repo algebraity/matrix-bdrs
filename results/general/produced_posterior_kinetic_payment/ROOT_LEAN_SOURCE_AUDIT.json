@@ -1,0 +1,29 @@
+{
+  "recorded_utc": "2026-11-17T03:56:40.901778+00:00",
+  "reviewer": "root",
+  "status": "PASS_FULL_ALL7_BODY_MATHEMATICAL_SOURCE_AND_PHYSICAL_SCOPE_REVIEW",
+  "manifest_sha256": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb",
+  "new_bodies_fully_read": {
+    "lean/general/produced_posterior_kinetic_payment/ProducedHarmonic.lean": "fb06d64748026261eedf7c6a25d7c00a9f20a0584476cb9d22930559da72aa23",
+    "lean/general/produced_posterior_kinetic_payment/ProducedHistoryPayment.lean": "ce9b7426a2ca0120fdac5fb1ba2e62d3fc610d436ee8d4703fa8a8370890a98d",
+    "lean/general/produced_posterior_kinetic_payment/ProducedKineticBounds.lean": "66d4a3214a8098bcf458cd81acf8434da78dcd97ccb82599c2a96520b09b8cbc",
+    "lean/general/produced_posterior_kinetic_payment/ProducedKineticEntropy.lean": "8f4c75a5fb546f5a52f687123aaf5965515a1f4549a120c107d3dab0e6f3a745",
+    "lean/general/produced_posterior_kinetic_payment/ProducedOriginalPayment.lean": "1bbbec48d1993e5f3d5d67d1d825860bd8bc3019ea073fa2b02dc10f28d989e2",
+    "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorBasic.lean": "45ae9e99ba3190ca09ab8fe77fc56b6634894b6bfbacc754677432ef975187df",
+    "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorWindow.lean": "ca313030964fd8299586f230caa24ab1a11124dd5e2e7af64cf7f57e7d764a8c"
+  },
+  "new_source_lines": 843,
+  "all26_source_pins_match": true,
+  "canonical21_driver_and_actual26imports_checked": true,
+  "all_closed153_and_elementary17_pins_held": true,
+  "semantic_checks": [
+    "Literal rowProb/colDen/SAME S(z) projection bound to two normalization stages; finitecolumnsum3and b_i<=7/3 deriveWHOLEactualproducedrawcolumnwindow3/7..15/7andratio5 forANYpositive3x3K.",
+    "Exactsamecurrentharmoniclawandrowmeans positivity bindnextVelocitytoS(Q\u00b2/previous)/Q. Producedcurrentlowercolumnboundderivestracegrowth<=7; lowerextremalharmoniccomparisonhonestconditionalfinitebound.",
+    "NormalizedrelativeEntropyones/3vsnu/3, kineticLog==logJ0, lowerlog3andactualproductexp3KL allguardedpositivefinitealgebra. StepKL-log7 maybenegative; noclaimallstepdecrease.",
+    "Actualconstructedhistory/positivearbitrarypairconstructorclientsderiveallQandrecurrence. Honestproducedprefixn>=2/paper vsinternaln>=1/originaltime>=1, no time0paymentclaim.",
+    "SAMEoriginalK,C,v recursions/Qseed/auxiliary EVERYtimeandliteral mass=(C/3)nu/entropydivC normalizationderived; principaloriginaltime1onward hasONLYhK/hC/hv, no suppliedhistory ornearI/rank/contrast/workpremise.",
+    "ActualforceCHANGEosc/log21andrarenu3087thresholdderivedfromnu<=3; incomingvelocitydiameterisnot substituted. OriginalactualKLnonnegativealltimesusesliteralpositivity/equalmasses.",
+    "FiniteoriginalledgerkeepsEVERYnonfastpositiveinjection; scalarfiniteinduction/signsplit/telescope andactualtime+1clients correct. No infinitesummability/convergenceclaim, runtime imports ornonstandardaxioms."
+  ],
+  "root_clean_build_status": "LIVE owned36233; finalpromotionrequiresactualterminalPASSandpeerfullgates"
+}

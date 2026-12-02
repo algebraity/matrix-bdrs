@@ -1,0 +1,70 @@
+{
+  "reviewer": "Agent2",
+  "reviewed_at_utc": "2026-11-17T06:59:58.549088+00:00",
+  "status": "PASS_FULL_FIVE_SECTION_MATHEMATICAL_AND_SAME_ORIGINAL_SEMANTIC_REVIEW",
+  "source": {
+    "path": "proofs/general/symmetric_complement_neighborhood_convergence/PROOF.md",
+    "sha256": "74251d4c8fdd84feaaf34fe69b8db2d8daf42670890e4588b781b0d179131dea",
+    "lines": 217
+  },
+  "sections_fully_read": 5,
+  "checks": [
+    "All five sections and 217 lines fully read. The base fixed positive column and EVERY-pair attraction are explicit generic hypotheses and are actually derived for both new complementary bases in Section 5.",
+    "The universal positive physical local frame and jointly continuous actual state derivative yield one FIXED conjugated norm and common closed contraction ball under joint H/r/c variation. The smaller drift budget yields a Banach fixed point within radius R/4; base radius R/2 forward invariance is correctly used.",
+    "The ordinary output quotient is a positive weighted average of SAME original row ratios. Simultaneous positive entry/target neighborhoods yield one fixed compact output box, invariant as a pair box and absorbing EVERY real pair after TWO steps; varying row masses do not affect the ratio endpoints.",
+    "Base all-pairs attraction plus continuity and finite compact subcover derive a uniform finite entry time by propagating all earlier entry times inside the invariant smaller ball. Joint finite-iterate continuity on the SAME compact box then transfers that entry to all nearby parameters.",
+    "Nearby anchored maps may be fixed even at unequal raw totals; exact original matrix reconstruction is asserted ONLY at equal original totals. On that locus unchanged R1_original supplies SAME original H/v positive factors and BOTH original r/c margins, without normalization of the prescribed total.",
+    "For literal J-aI with 0<=a<1, b0=ones is an actual ordinary fixed column and full base all-pairs convergence is the reviewed 52b theorem. For general three-block lifts the exact forced profile p=3c/(Ce) satisfies Gp=ones and S_H(p)=p, and the reviewed honest TWO-output grouped recurrence already gives all-pairs attraction.",
+    "The nearby conclusion permits nonsymmetry, arbitrary nearby full rank and broken block mass equalities, retaining only positivity/equal raw totals at original reconstruction. a=1 is excluded, there is no numerical/uniform radius, no unrestricted general rank-three conclusion and no new machine-proof claim."
+  ],
+  "actual_mathematical_and_project_api_sources": [
+    {
+      "path": "proofs/3x3/symmetric_complement_convergence/PROOF.md",
+      "sha256": "52b6b36b8a8f8ab72dfac0c9177b77d6b9488b5161022d61d916d5b66908dbdd",
+      "lines": 374
+    },
+    {
+      "path": "proofs/general/three_block_symmetric_complement_convergence/PROOF.md",
+      "sha256": "6aa6fe8d7601094e9ad5122d0ecac64c175b55d84c5224faf76c1af33bc5af53",
+      "lines": 260
+    },
+    {
+      "path": "proofs/general/global_convergence_openness/PROOF.md",
+      "sha256": "a4c37cf57e971186359d8fcad8d26417112b369fa7dca3e15f084ff483f41889",
+      "lines": 196
+    },
+    {
+      "path": "lean/general/rank_two_neighborhood_convergence/PhysicalLocalCoordinates.lean",
+      "sha256": "88a649a40fa16b15e0fc3822257a33d10fe5f206cb899f12a9cd6b06f46d545c",
+      "lines": 50
+    },
+    {
+      "path": "lean/general/rank_two_neighborhood_convergence/ConjugatedPhysicalFamily.lean",
+      "sha256": "45e7390a533f7e631634c83ced2cd9f6655f43150a750a5b44d678073299c0a2",
+      "lines": 45
+    },
+    {
+      "path": "lean/general/rank_two_neighborhood_convergence/FixedBallAttraction.lean",
+      "sha256": "4102f2e027b548cf2d5d11dc70fc3e9b64fbcc22571c12d6db15d31230913941",
+      "lines": 42
+    },
+    {
+      "path": "lean/general/rank_two_neighborhood_convergence/OriginalNeighborhood.lean",
+      "sha256": "477e9d46a3fe9015a217fa32b651617a0cfa2eff882cf4abff474c926f33026a",
+      "lines": 82
+    },
+    {
+      "path": "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "sha256": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+      "lines": 467
+    }
+  ],
+  "execution_attribution": {
+    "compiler": false,
+    "solver": false,
+    "production_import": false,
+    "numerical_or_interval_controls": false,
+    "source_edits": false,
+    "only_source_read_hash_and_audit_serialization": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "recorded_utc": "2026-11-17T03:56:40.901778+00:00",
+  "status": "CLOSED_ALL_THREE_FULL_ANALYTIC_GATES",
+  "source": "proofs/3x3/diagonal_trace_convergence/PROOF.md",
+  "sha256": "35135063a166b238325abe4c22277cbfcc5a14ab69ffe8005529d267045da092",
+  "lines": 217,
+  "sections": 6,
+  "independent_peer_review_hashes": {
+    "AGENT2_ANALYTIC_AUDIT.json": "36a3ddaa0ac24a95fc27a56c71018ee975f2929d3c51adf7cea6b1fe36de25f8",
+    "AGENT3_ANALYTIC_AUDIT.json": "c1300e35c688f27ba7aac7206b8f7c178264a9fff94cb421271ee258814f9b28",
+    "AGENT4_ANALYTIC_AUDIT.json": "252f1c60bec3e32bdd67fe6baac1da075f5a3dbf9700e53ac1f0e4d6a519f128"
+  },
+  "source_uses_matrix_inverse_or_arbitrary_channel": false,
+  "tree_or_switch_or_runtime_premise_remaining": false,
+  "scope": "FinitepointwiseconvergencecriterionforEVERYpositive3x3matrixwhoseunitdiagonalrow-normalizationpassesdisplayedalpha/beta/logN/dinequalities; ALLpositiveoriginalaux/C>0uniformmargins/SAMEinputpositivefactors. Exactdelayedphysicaltrace/currentoriginaldiagonalformula; no unrestricted3x3claim.",
+  "specialized_Lean_completed": false,
+  "numerical_evaluation_used": false
+}

@@ -1,0 +1,17 @@
+{
+  "recorded_utc": "2026-11-17T10:19:38.081972+00:00",
+  "status": "PASS_FULL_76_LINE_PURE_COMPONENT_MATHEMATICAL_ACTUAL_API_AND_SOURCE_REVIEW",
+  "source": {
+    "path": "lean/general/weighted_diagonal_complement_convergence/WeightedComplementCommonPair.lean",
+    "sha256": "3cdac6ad62ad14ff309ed7374b717de6cf3a15d9439ec053d6ad37ca533b1951",
+    "lines": 76
+  },
+  "review": [
+    "Read every body including private outside-three construction and both complete cardinal branches.",
+    "Card-three reindexes ONLY real observations and transfers all maximum/tie/strict-sign hypotheses through a genuine equivalence. No uniform weighted physical model is assumed.",
+    "Card>=4 selects two distinct labels outside both maxima using exact finite cardinality contradiction; low fields at times 0 and 1 suffice.",
+    "Output has exact n<=3, distinct labels and both adjacent bounds; no trajectory/scalar/period hypothesis.",
+    "Frozen Fin3 pure theorem and route signatures match; no own compiler or replay."
+  ],
+  "scope": "PURE_FINITE_LABEL_OBSERVATION_COMPONENT_ONLY; actual produced-prefix wrapper and full family remain pending"
+}

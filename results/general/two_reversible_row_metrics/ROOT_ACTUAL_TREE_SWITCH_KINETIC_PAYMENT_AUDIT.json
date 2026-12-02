@@ -1,0 +1,22 @@
+{
+  "recorded_utc": "2026-11-17T03:28:41.364835+00:00",
+  "reviewer": "root",
+  "status": "PASS_FULL_MATHEMATICAL_AND_PHYSICAL_SEMANTIC_REVIEW_BEFORE_USE",
+  "source": "proofs/general/two_reversible_row_metrics/ACTUAL_TREE_SWITCH_KINETIC_PAYMENT.md",
+  "sha256": "e122ca353e7d00628b5cd7160225133a714323ea466f30d359d1ddb4775b7e02",
+  "lines_read": 350,
+  "sections_read": 10,
+  "independent_checks": [
+    "Independently derivedALLactualproducedSTARsigma<=2/3+1/12,FORKandWALLu<=1/2+1/4 ineachfixedphysicalgauge, byrowmasscoefficientcomparison/reciprocalcolumnterm bounds. Finitecoeffconditionsholdsimultaneouslyforsmalleps; everycurrentproducedpairliesinALL13domains.",
+    "ArbitraryOLDpositivepairNEXTtreeidentities derive Aplus-A=-Rh sigma\u00b2/(1-sigma) or-sumhi ui\u00b2/(1-ui), directly; no reconstructedpastassumption. ProductKL givesexactEG lossandI in[0,log4].",
+    "EGvelocitygradientprobability-minus-uniform costs2d; coefficientgradientcosts<=6d. ActualandtreeNEXToutputsareinconvexlogstrongdomains, yieldingvalidSAMEPAST8Lipintegral independentincomingamplitude.",
+    "Re-expandedphysicaledge-memory epsilon*a_lh D_l/D_h: ownlowrow term EXACTpi_lh/nu_h, highrowremainder<=eps\u00b2a_lh a_hl, spectatorextra<=epsa_lh a_sl/a_sh. Allpositivephysicalterms retained.",
+    "Allgraphsintersectinsharedwall/identity/samegraph; I monotoneunderdeletion. Addingedgehasderivative<=16 onstrongdomains, soNEXTswitchcharge<=32(eta/a+epsCedge) usingCURRENTomittedposterior.",
+    "Actualmoderateoutputcomparisonanchored8eta/a timesEG8Lip gives64eta/a, KLcomparison4eta/a gives68. Nextsupportcharge32 yields100eta/a+32epsC. Nofixed-tree persistence or omittedswitchledger remains.",
+    "CURRENTbareGn selectionandGn=identityifKL>2log28 givesfast\u0393loss>=KL-log7-log4>=KL/2, includingnextinteractionreserve. Moderate-to-nextfastswitchdeletesonly; indicesn>=2 correct.",
+    "Thusactual\u0393>=log3 andEVERYstep\u0393n-\u0393next>=KL/2-[100eta/a+32epsCedge]. AllquantitiesONEfixedpositiveK/rawuniformtarget; targetC/3 cancels. Time-independentpositiveerrorisretainedforfiniteblockdetector, notdiscardedinfinitehistory.",
+    "Checkedfinitecoeffconditionsandeta=e^-L^.9 canholdsimultaneouslyforallsufficientlysmallpositiveeps=e^-L. No numericalthreshold/trajectory/code/formal/globalconvergencetheoremclaimedbythissourcealone."
+  ],
+  "numeric_symbolic_or_compiler_executions": 0,
+  "unconditional_original_convergence_claimed_by_this_receipt_alone": false
+}

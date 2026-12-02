@@ -1,0 +1,16 @@
+{
+  "recorded_utc": "2026-11-17T08:00:35.570041+00:00",
+  "reviewer": "Root",
+  "status": "PASS_FULL_CURRENT_PARAMETER_BODY_MATH_AND_ACTUAL_API_PREREAD",
+  "source": "lean/general/three_block_symmetric_complement_convergence/ThreeBlockParameters.lean",
+  "sha256": "f5328ca3f0830b6e973622993e04915237633303d76ccbeed1661b7d26014376",
+  "lines_fully_read": 99,
+  "checks": [
+    "Data fields are literal model/kernel/block-target hypotheses only, with no supplied dynamical field. Arbitrary finite types/surjective three-block maps, positive individual original marginals and original C retained.",
+    "Positive matrix/base/profile/left factors follow from actual positive kernel and guarded C,d,e,3-a.",
+    "Exact row grouping and actual row/column fiber mass function equalities use original targets. Both original totals C/equality are derived by finite sum primitives.",
+    "Displayed limit factorization preserves SAME original matrix and explicit factors; every cancellation is guarded."
+  ],
+  "compiler_attribution": "Author74007 reported actual exit0 consumed; no root compiler/poll for this body.",
+  "final_family_source_freeze_and_two_whole_builds": "PENDING"
+}

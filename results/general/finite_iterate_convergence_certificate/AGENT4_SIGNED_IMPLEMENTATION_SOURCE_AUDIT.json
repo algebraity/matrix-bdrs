@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-17T01:24:10.829803+00:00",
+  "reviewer": "Agent4",
+  "files_full_read": {
+    "code/general/finite_iterate_convergence_certificate/signed_graph.py": {
+      "sha256": "97c177e4febd1b26d0e4d92e0e8b68b735d5d96359667bdee0a7d5706283c281",
+      "lines": 139
+    },
+    "code/general/finite_iterate_convergence_certificate/signed_certificate.py": {
+      "sha256": "ea8877076b95ebdde645e9843f3339f8798b22388956ef22d6d884ab3b352853",
+      "lines": 175
+    },
+    "code/general/finite_iterate_convergence_certificate/run_signed_candidate.py": {
+      "sha256": "a04b4fbd2e7e271a338a37f766af7a6fc6da208dda09c9e42515c1a519017741",
+      "lines": 143
+    },
+    "code/general/finite_iterate_convergence_certificate/check_signed_graph.py": {
+      "sha256": "c062b8e61a0702f31c7b8a39495231583300775715937551f143a76234179fa2",
+      "lines": 210
+    }
+  },
+  "new_source_lines_full_read": 667,
+  "review_packet_sha256": "d7c01cf3aeb20110e75ea8808026928e8e2142e72838e36d998bdd16d25bd26a",
+  "mathematical_manifest_sha256": "05cc76af9eeafdf1c28391e807476d0dea1f9e1067becf6a58e670934867fc35",
+  "all_eight_mathematical_manifest_file_pins_match": true,
+  "all_three_centered_mathematical_review_pins_match": true,
+  "old_implementation_manifest_sha256": "f548e26fb39721b0db0b00de9f64c7a238a42aca3c4a9b2495469501962df8ff",
+  "all_old_eleven_file_pins_held": true,
+  "checks": {
+    "signed_graph.py": [
+      "Actual inverse-profile chart and physical extrapolation, independent K diagonal and explicit eta numerator; signed variables remain signed.",
+      "Full positive x/y/s/t reciprocal guards, actual raw denominators and valid global output caps; capped X/E used only as valid value enclosures in quotient derivatives.",
+      "All four ORDINARY top state derivatives and exact lag-copy bottom identity match (9)-(11); no old LOG B formula reused.",
+      "Signed p+1 center/displacement outward endpoints, whole uncertain parameter box retained, old full-domain DG for MVT; copied OLD current output.",
+      "Current return factor is OLD ordinary DG on OLD state; ordered left product has four top partials and OLD top-product bottom copy; M factors use only M-1 centered state advances."
+    ],
+    "signed_certificate.py": [
+      "Exact schema/shape/anchor/chart/target/version/contraction strings and strict integer/Fraction-string parsing; independent nonnegative diagonal and FULL signed four-state root identities enforced.",
+      "Seven fixed positive scales; exact weighted absolute width comparisons including negative and zero endpoints; deterministic first tie and rational midpoint.",
+      "Both CLOSED children pushed left-first; no actual cell omitted; guard/depth/time/node failure is INCONCLUSIVE with correct unresolved count.",
+      "Exact integer row-sum threshold and complete full-binary-tree accounting are necessary for PASS; traversal digest remains diagnostic.",
+      "Internal direct dataclass/cell APIs assume validated recipe/descendants; production CLI always uses from_payload and generated descendants."
+    ],
+    "run_signed_candidate.py": [
+      "Imports are definition-only except harmless exact constants; no cell/trajectory/solver runs before selected main check path.",
+      "Frozen math pin plus required implementation dependency set, strict duplicate/float/NaN rejection, exact spec hash and full recipe validation.",
+      "Artifact directory restricted to .work; emission performs zero cell evaluations; existing emit/result/runtime artifacts protected by exclusive creation.",
+      "Operational budgets and source/spec pins rechecked after computation before terminal result; PASS/INCONCLUSIVE status order preserved.",
+      "Runtime explicitly separates independent replay and complete physical Lean client; no solver invoked."
+    ],
+    "check_signed_graph.py": [
+      "Independent exact Fraction AD differentiates original full positive-profile update then inverse chart subtraction; it does not reuse production eta or ordinary quotient derivatives.",
+      "Whole-composition AD independently checks ordered multi-step products for four declared physical models at zero/unequal/nonzero/boundary perturbations and signed residuals.",
+      "Whole uncertain independent parameter box at point state checked on eight declared vertices, nondegenerate residual uncertainty required; sixteen odd signed-state vertices check midpoint and OLD-state copying.",
+      "Nonphysical denominator guard and omitted-coordinate rejection, weighted signed split, forced maximum-depth/node-budget failure semantics checked without declaring any passing complete cover.",
+      "Point/control source does not claim global coverage or actual positive radius; all execution remains root-owned and pending."
+    ]
+  },
+  "execution": "Full 667-line source review and hand formula/control audit; stdlib file hashing/receipt writing only. No implementation import, AST execution, arithmetic control, interval cell, cover, trajectory, solver, numerical or compiler run.",
+  "scope": "Source gate before root-owned controls/use. No control outcome, accepted full cover, positive numerical global delta or physical Lean certificate claimed."
+}

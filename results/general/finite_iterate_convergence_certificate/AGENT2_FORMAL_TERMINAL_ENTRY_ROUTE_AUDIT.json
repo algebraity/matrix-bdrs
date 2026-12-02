@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "agent": "Agent2",
+  "completed_at_utc": "2026-11-17 01:58:47 UTC",
+  "audit_kind": "full_independent_before_code_mathematical_and_local_API_review",
+  "source": "proofs/general/finite_iterate_convergence_certificate/FORMAL_TERMINAL_ENTRY_ROUTE.md",
+  "source_sha256": "354f8ee52625c7399cca41ba505605f51573d0ce6c72d10b21e7efd8572677f0",
+  "sections_fully_read": 12,
+  "lines": 513,
+  "verdict": "PASS",
+  "checks": [
+    "Literal Fin3 independent diagonal model, anchored MAX-norm pair space, exact delta0 and I, actual same-kernel map and physical common total are fixed at the outset. Final local statements contain no supplied local stability field.",
+    "The finite endpoint-sign scalar path proof preserves the L1 derivative constants without a coordinate dimension factor. End signs are fixed; no derivative of absolute value or sign is assumed.",
+    "Actual pi/alpha finite derivatives give state8 and parameter12 row-sum bounds. The explicit anchored coefficient table accounts for anchor subtraction before operator bounds, avoiding the entrywise matrix norm ambiguity.",
+    "The exact rational reference table and 5/16 bound imply the physical top pair derivative15/16. Positive path hypotheses hold for the whole actual interval; Frechet differentiability is already derived in the frozen family.",
+    "The simplified drift proof is exact: 32delta0/s=1/16896<1/10001<=log T, log(1+z)<=z. It derives the same a/16 drift, invariant closed cube and two-step15/16 contraction without an infinite-series formalization.",
+    "The frozen finite-power helper correctly yields one-step fixed point and full local history convergence. Profile I equivalence explicitly uses anchored positive profiles. Scaling both target vectors by C/3 leaves the actual column map unchanged.",
+    "Actual signed conjugacy, global full four-dimensional absorber and ordinary DG are derived with explicit positive guards. No logarithmic derivative is substituted for the ordinary state MVT.",
+    "The arithmetic interface correctly distinguishes exact source parameter constraints from outward dyadic parameter endpoints. Center evaluation retains all independent uncertainty, and OLD full-Y DG remains the segment bound even after the next-state intersection.",
+    "Every accepted leaf carries a finite trace with stage zero and the actual certified upper-bound stage. Both exact closed midpoint children, all seven source coordinates, literal integer terminal comparisons and full tree coverage are mandatory.",
+    "Actual all-pairs finite entry plus local uniqueness supplies the common limit and SAME-original completion at nonunit totals. The final finite-data premise is a complete checked cover, not an assumed dynamical basin.",
+    "Section10 explicitly leaves production438dc arithmetic refinement pending unless a pure proved Lean verifier or fully checked arithmetic proof trace is supplied. Runtime hashes, digests and Python PASS are not used as axioms.",
+    "The fixed-thick-box and joint finite-step continuity completeness proof includes both residual directions. No numerical successful recipe, global delta0 radius, production binding or unrestricted rank-three theorem is claimed."
+  ],
+  "installed_API_types_read": [
+    "Real.log_le_sub_one_of_pos: x>0 implies log x<=x-1",
+    "Real.one_sub_inv_le_log_of_pos: x>0 implies 1-x^-1<=log x",
+    "Convex.image_sub_le_mul_sub_of_deriv_le: continuous on convex real D, differentiable on its interior, derivative upper bound, ordered endpoints",
+    "norm_image_sub_le_of_norm_deriv_le_segment_01': HasDerivWithinAt on Icc0,1 and derivative norm bound on Ico0,1",
+    "Convex.lipschitzOnWith_of_nnnorm_hasFDerivWithin_le: actual within derivative and nnnorm bound on the convex set"
+  ],
+  "source_dependencies_rechecked": {
+    "production_entry_manifest_sha256": "438dc654bcb22975b05582163954852bde96c917b258b60837cc7b7809e0b8f7",
+    "all_production_entry_file_pins_held": 26,
+    "neighborhood_manifest_sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+    "all_neighborhood_file_pins_held": 132
+  },
+  "execution_attribution": {
+    "text_and_stdlib_hash_reads_only": true,
+    "new_Lean_sources_written": 0,
+    "compiler_or_driver_runs": 0,
+    "production_imports_or_controls": 0,
+    "interval_or_candidate_evaluations": 0,
+    "numeric_or_solver_runs": 0
+  },
+  "scope": "Before-code formal route gate. No new physical local-basin Lean theorem or arithmetic production binding is asserted as already completed."
+}

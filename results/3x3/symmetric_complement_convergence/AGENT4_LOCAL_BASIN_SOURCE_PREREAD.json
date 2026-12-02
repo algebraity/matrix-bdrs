@@ -1,0 +1,16 @@
+{
+  "recorded_utc": "2026-11-17T06:48:51+00:00",
+  "reviewer": "agent4_literature",
+  "status": "PASS_FULL_120_LINE_MATHEMATICAL_SEMANTIC_AND_ACTUAL_API_SOURCE_PREREAD",
+  "source": "lean/3x3/symmetric_complement_convergence/ComplementLocalBasin.lean",
+  "sha256": "968ce2895af89912e1348ca74aa2eb6eff5ba9adbd85bd39e51e294c1b931d76",
+  "checks": [
+    "The literal positive kernel and exact fixed ones derive zero as a fixed anchored log pair. The only parameter hypothesis is a<1; positivity, rather than a supplied rank or spectral condition, supplies the physical local API.",
+    "The full balanced fixed-column theorem derives the actual continuous linear equivalence and center contraction. Its base state is rewritten from anchored ones to the actual zero pair.",
+    "The real conjugated map has its actual Frechet derivative at every state. The derived frame bounds the center operator norm, and actual joint C1 derivative continuity supplies the open strict-norm neighborhood.",
+    "The closed radius-eps/2 ball lies inside the same derivative neighborhood. The installed convex mean-value API derives its strict Lipschitz bound, with a valid NNReal coefficient.",
+    "Fixed-center Banach is applied with derived zero drift. In-ball uniqueness identifies the returned fixed point with zero. Pulling back the OPEN ball and the exact conjugacy-iterate identity proves attraction of every actual point in that open neighborhood.",
+    "No global-attraction neighborhood theorem is used circularly, no anchored/Euclidean norm equality is assumed, and no local-basin premise is retained in the actual theorem. Physical global entry remains a later client obligation."
+  ],
+  "no_compiler_solver_control_or_numerical_execution_by_reviewer": true
+}

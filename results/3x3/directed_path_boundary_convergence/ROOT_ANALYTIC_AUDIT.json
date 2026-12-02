@@ -1,0 +1,24 @@
+{
+  "recorded_utc": "2026-11-17T07:10:54.611140+00:00",
+  "reviewer": "root",
+  "status": "PASS_FULL_FIVE_SECTION_303_LINE_MATHEMATICAL_AND_SAME_ORIGINAL_SEMANTIC_REVIEW",
+  "source": "proofs/3x3/directed_path_boundary_convergence/PROOF.md",
+  "sha256": "2ece2c629b90e9dad391c1f45dd1fee3b641911a2a27cd048793887380b830c4",
+  "lines_fully_read": 303,
+  "checks": [
+    "Literal nonnegative directed-path row and column denominators/output formulas checked. Positive diagonal preserves every finite denominator. Extension of positive-kernel7-law and original reconstruction uses fixed-index continuity only, without interchanging infinite limits.",
+    "Exact produced u/v/w/q identities, BOTH multiplicative velocity recurrences and rprev/r relation checked against the SAME output. These domains are never imposed on unproduced starts.",
+    "Monotone outer velocities force finite r>k: contrary bounded monotone limits plus exact log telescopes give summable v and u*hprev/h, hence summable u and q->0, contradicting nondecreasing positive q. Fixed rho then bounds BOTH current q and actual bare b exponentially without a middle velocity bound.",
+    "Actual edge product is STRICTLY below bare b, so eta=sqrtb permits at most ONE active adjacent wall even at >= cutoff. Both produced wall domains follow from q<=1/4, and eta/b errors are genuinely summable in time for THIS fixed boundary kernel.",
+    "Guarded arbitrary-old-pair NEXT-wall storage identity, full same-past8-Lipschitz segment, actual moderate output/KL comparison and the68 constant checked. Reference wall output and actual output are BOTH in the same strong domain.",
+    "Exact next-edge memory checked directly: first edge alpha/nu1, second beta/nu2+qnext, with qnext<=bareb. Old-missing edge bound is independent of next threshold. Current-bare support switch charge and fast following-reserve loss retain every possible increase.",
+    "Actual Gamma lower bound and summable e_n yield totalKL finite, compact probability-vector/product argument gives nu->ones, explicit SAME-input matrix X->I and honest original canonical Q0/Q1 completion yields(C/3)I/BOTH margins for ANY positive original auxiliary.",
+    "Structural-zero/decomposable boundary scope is explicit; no finite positive limit factors, positive-epsilon transfer, unrestricted positive3x3/3xn/mx3, solver or formal closure is inferred."
+  ],
+  "dependencies": {
+    "proofs/general/two_reversible_row_metrics/ACTUAL_FAST_STEP_KINETIC_PAYMENT.md": "c5628cde6035a318c35697b2df9eedac542325b6a3109542eade0764a762dfa9",
+    "proofs/general/two_reversible_row_metrics/ACTUAL_TREE_SWITCH_KINETIC_PAYMENT.md": "e122ca353e7d00628b5cd7160225133a714323ea466f30d359d1ddb4775b7e02"
+  },
+  "specialized_Lean_status": "PENDING_NOT_CLAIMED",
+  "no_numerical_solver_interval_or_compiler_execution_for_this_mathematical_gate": true
+}

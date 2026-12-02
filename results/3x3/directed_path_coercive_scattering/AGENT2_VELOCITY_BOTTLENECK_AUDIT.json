@@ -1,0 +1,22 @@
+{
+  "recorded_utc": "2026-11-17T10:38:19.172194+00:00",
+  "reviewer": "Agent2",
+  "status": "FULL_FIVE_SECTION_155_LINE_MATHEMATICAL_ACTUAL_HISTORY_AND_SCOPE_PASS",
+  "source": {
+    "path": ".work/agent4-path-velocity-bottleneck.md",
+    "sha256": "2ba8315bbbad880fecbd15cb7f4a5a61726759c59226ee0f1c34db7f9461de1d"
+  },
+  "checks": [
+    "The two ordinary-ratio formulas and produced A>1,B>2(1-1/A) retain actual bare alpha=A*a,beta=B*b; both additive adjacent-velocity bounds follow by direct division.",
+    "The last-below-two excursion argument has the correct first-step <4, positive preceding H>1 and geometric sum <2, giving <6 without a monotonicity premise.",
+    "For the b excursion before r<=k, a_next*b_next<=1 and a_next>1/A_old imply A_old>2 and hence B_old>1; the same geometric estimate then applies with honest indices.",
+    "At the first actual outer crossing, max previous velocity<6*k_previous, actual one-step maxima<=3*M, and k_next>k_previous/2 give the strict36 bounds. The global r/h<6 lower-bounds the middle by k_next/6.",
+    "The resulting velocity diameter<216 yields logJ0<log3+(2/3)log216=log108.",
+    "The hypotheses are a finite produced start with r<=h<=k and the already established finite outer crossing; the post-crossing position-energy release and full endpoint sign are explicitly unproved."
+  ],
+  "execution": {
+    "compiler_solver_numeric_symbolic_production_imports": 0,
+    "source_changes": []
+  },
+  "no_positive_wrap_or_global_convergence_inference": true
+}

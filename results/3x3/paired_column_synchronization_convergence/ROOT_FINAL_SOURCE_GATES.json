@@ -1,0 +1,31 @@
+{
+  "recorded_utc": "2026-11-17T13:40:21.972362+00:00",
+  "status": "ALL_FOUR_FULL_FINAL_SOURCE_GATES_AUTHENTICATED_BEFORE_ROOT_CANONICAL_COLD_BUILD",
+  "manifest": {
+    "path": "results/3x3/paired_column_synchronization_convergence/LEAN_SOURCE_MANIFEST.json",
+    "sha256": "1f75c0bc504993c4ff167d82b903ad250d08773899772feb1723fb8b93fa130b"
+  },
+  "gates": [
+    {
+      "path": "results/3x3/paired_column_synchronization_convergence/ROOT_LEAN_SOURCE_AUDIT.json",
+      "sha256": "e87e9cf552e9cbed4c72ae3cdcefca3bef5aad78bf67daa70a36b457a56d0659",
+      "status": "PASS_FULL_FINAL_ELEVEN_BODY_MATHEMATICAL_ACTUAL_API_SOURCE_DAG_DRIVER_TOP_AND_ORIGINAL_SEMANTIC_REVIEW"
+    },
+    {
+      "path": "results/3x3/paired_column_synchronization_convergence/AGENT2_LEAN_AUDIT.json",
+      "sha256": "8f3ef18ea99e895b8a9adb31db45309d04ef6a6281c7ab84787ab4a892bc116c",
+      "status": "FULL_ALL_11_BODY_1523_LINE_MATHEMATICAL_SEMANTIC_ACTUAL_API_DAG_DRIVER_AND_FROZEN_SOURCE_PASS"
+    },
+    {
+      "path": "results/3x3/paired_column_synchronization_convergence/AGENT4_FINAL_SOURCE_AUDIT.json",
+      "sha256": "d3f77b73500c56ebcf6ae5fd17c38811b61f046959a8cf206b3b299e3ad00270",
+      "status": "PASS_FULL_ELEVEN_BODY_1523_LINE_SOURCE_MATHEMATICAL_SEMANTIC_ACTUAL_API_DAG_DRIVER_AND_FROZEN_PIN_REVIEW"
+    },
+    {
+      "path": "results/3x3/paired_column_synchronization_convergence/AGENT3_LEAN_SOURCE_AUDIT.json",
+      "sha256": "178480fbe57758bc1fe86754b77359b88ca58da3c503cf42d8167353004acdba",
+      "status": "PASS"
+    }
+  ],
+  "note": "All individual source receipts already preceded author39:40UTC launch. This aggregation is recorded now without backdating; Root independent canonical cold starts only after it. Both actual whole runtime gates remain pending."
+}

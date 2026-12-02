@@ -1,0 +1,21 @@
+{
+  "recorded_utc": "2026-11-17T13:56:13.871024+00:00",
+  "reviewer": "Root",
+  "status": "PASS_FULL_INDEPENDENT_TWO_CLIENT_ANALYTIC_PUBLICATION_SOURCE_AND_SCOPE_CHECK",
+  "manifest": {
+    "path": "results/general/three_column_sector_clients_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+    "sha256": "4ea0591ced17d96735fd6641b373b46682105825a9f7896d9109dc7d1fe50d18",
+    "entries_checked": 20
+  },
+  "canonical_private_copies": {
+    "proofs/general/three_column_sector_clients_convergence/PROOF.md": ".work/agent2-row-involution-sector-convergence.md",
+    "proofs/general/three_column_sector_clients_convergence/WEIGHTED_PAIRED_RETENTIONS.md": ".work/agent2-weighted-paired-retention-sector-convergence.md"
+  },
+  "six_full_math_reviews_authenticate": true,
+  "complete_REPORT_and_VERIFICATION_read": true,
+  "current_formal155pins_and_prior1292_checked": true,
+  "local_links_checked": 7,
+  "scope": "Reflected-row m-by-3 and unequal-matching-target two-retention3x3 analytic all-start clients/explicit positivefactors/BOTH originalrawmargins/gauges. Specialized client Lean pending, no column-clone or unrestricted theorem added.",
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "Root_live_processes": []
+}

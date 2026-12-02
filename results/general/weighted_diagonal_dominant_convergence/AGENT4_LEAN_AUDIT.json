@@ -1,0 +1,220 @@
+{
+  "recorded_utc": "2026-11-17T09:36:09.553493+00:00",
+  "reviewer": "Agent4",
+  "status": "FULL_FINAL_SOURCE_BODY_API_HASH_IMPORT_DRIVER_SCOPE_PASS_COLD_BUILDS_SEPARATE",
+  "manifest": "results/general/weighted_diagonal_dominant_convergence/LEAN_SOURCE_MANIFEST.json",
+  "manifest_sha256": "b1c251027c1e561726ef6180e0852e785e7c42f99f31a9d76761cdef050e2f17",
+  "counts": {
+    "new_bodies": 17,
+    "new_lines": 1915,
+    "modules": 28,
+    "pins": 41,
+    "local_edges": 34,
+    "named_printed_tops": 45,
+    "inherited_bodies": 11,
+    "prior_entries_with_overlap": 1009
+  },
+  "scope": "ANY finite nonempty label type, arbitrary positive REAL probability weights c, b>=0 and C>0: literal H_ij=c_j+b*delta_ij at BOTH ORIGINAL targets C*c, EVERY positive original auxiliary and ALL positive cumulative pairs converge. Derives exact SAME-H limit C*c_i*H_ij/(1+b), positive factors and BOTH original margins. Exact arbitrary positive row/column gauges, heterogeneous symmetric J+diag(beta_i) at matching targets proportional1/beta_i, and literal uniform J+b_uniform I on ANY finite dimension are unconditional clients. Full ordinary rank is DERIVED for b>0. No supplied scalar/energy/inverse/entry/compactness/decay/velocity/work/budget/future-history or rank-only premise. No independent arbitrary targets or unrestricted positive-kernel convergence claim.",
+  "new_body_reviews": [
+    {
+      "path": "lean/general/weighted_diagonal_dominant_convergence/WeightedParameters.lean",
+      "sha256": "b0987a40fb69af66780a809f6bf4f8d3674660e7f1173c960750d138234490fe",
+      "lines": 79,
+      "status": "FULL_BODY_MATHEMATICS_SEMANTIC_API_READ_PASS"
+    },
+    {
+      "path": "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteSums.lean",
+      "sha256": "e3b986216fd1f3f5f4bbdd57d86c2112e6d4e93e4a3c8525b412285986c99049",
+      "lines": 109,
+      "status": "FULL_BODY_MATHEMATICS_SEMANTIC_API_READ_PASS"
+    },
+    {
+      "path": "lean/general/weighted_diagonal_dominant_convergence/WeightedResponse.lean",
+      "sha256": "62a4a9359955b7d43404e5214087576fc27b6badaccf1c069be6c2c89be1fdae",
+      "lines": 152,
+      "status": "FULL_BODY_MATHEMATICS_SEMANTIC_API_READ_PASS"
+    },
+    {
+      "path": "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteTrace.lean",
+      "sha256": "4f9bddbbed3ab2aceebb0b6f24b1c678df235b3a0b443aba7bf58acf7f3853d3",
+      "lines": 113,
+      "status": "FULL_BODY_MATHEMATICS_SEMANTIC_API_READ_PASS"
+    },
+    {
+      "path": "lean/general/weighted_diagonal_dominant_convergence/WeightedHistory.lean",
+      "sha256": "c0424a9d78180d6f810626e1128b645c34bea77dbd6ec6fccc6252e56cf524bc",
+      "lines": 101,
+      "status": "FULL_BODY_MATHEMATICS_SEMANTIC_API_READ_PASS"
+    },
+    {
+      "path": "lean/general/weighted_diagonal_dominant_convergence/WeightedSqrtResponse.lean",
+      "sha256": "113dc4ca24580f47b39d7306fc2094348a87f6ab5bd613a9bc7dd3c7275dc6ee",
+      "lines": 152,
+      "status": "FULL_BODY_MATHEMATICS_SEMANTIC_API_READ_PASS"
+    },
+    {
+      "path": "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteLoss.lean",
+      "sha256": "ea85b4c78bd9e3643df8b2470812686658c757d9ae0fa503676db317898f705d",
+      "lines": 200,
+      "status": "FULL_BODY_MATHEMATICS_SEMANTIC_API_READ_PASS"
+    },
+    {
+      "path": "lean/general/weighted_diagonal_dominant_convergence/WeightedContinuity.lean",
+      "sha256": "ac7b58e13041b2cded2c96eaeb2d41b3d8ce03c6f3753b85562214d39b21e00d",
+      "lines": 72,
+      "status": "FULL_BODY_MATHEMATICS_SEMANTIC_API_READ_PASS"
+    },
+    {
+      "path": "lean/general/weighted_diagonal_dominant_convergence/WeightedCompact.lean",
+      "sha256": "78edddec8354966ff135a71b0b5edfc01c7dbeaa45370c2b2a7a796852bc9027",
+      "lines": 169,
+      "status": "FULL_BODY_MATHEMATICS_SEMANTIC_API_READ_PASS"
+    },
+    {
+      "path": "lean/general/weighted_diagonal_dominant_convergence/WeightedStorageLower.lean",
+      "sha256": "3be84a1bf958e4a7ebbabe1f290b7e308c8390da9ad174e0a436d3aea6f1121e",
+      "lines": 69,
+      "status": "FULL_BODY_MATHEMATICS_SEMANTIC_API_READ_PASS"
+    },
+    {
+      "path": "lean/general/weighted_diagonal_dominant_convergence/WeightedTrace.lean",
+      "sha256": "b233b53490f6cc9ba474b5125b47fab6757efe2049cd0468ace04b75008e67e6",
+      "lines": 155,
+      "status": "FULL_BODY_MATHEMATICS_SEMANTIC_API_READ_PASS"
+    },
+    {
+      "path": "lean/general/weighted_diagonal_dominant_convergence/WeightedConvergence.lean",
+      "sha256": "02aca459cde37b27ded3d2bea46bf73b9a97e6be45a18d0a392980713550e3d9",
+      "lines": 67,
+      "status": "FULL_BODY_MATHEMATICS_SEMANTIC_API_READ_PASS"
+    },
+    {
+      "path": "lean/general/weighted_diagonal_dominant_convergence/WeightedAllPairs.lean",
+      "sha256": "ec329858043b8782b6fe33ce54d82ed25f3449100442a7098d165490dca13a03",
+      "lines": 38,
+      "status": "FULL_BODY_MATHEMATICS_SEMANTIC_API_READ_PASS"
+    },
+    {
+      "path": "lean/general/weighted_diagonal_dominant_convergence/WeightedOriginal.lean",
+      "sha256": "b67c7a83332e170f8dd4aece2501b10dfc8c7d0633290b059e4474c477a38440",
+      "lines": 71,
+      "status": "FULL_BODY_MATHEMATICS_SEMANTIC_API_READ_PASS"
+    },
+    {
+      "path": "lean/general/weighted_diagonal_dominant_convergence/WeightedGauge.lean",
+      "sha256": "6bab59929c1b479e5f72b186bad015f1116b8cad1afd64cb37d1f4556a71eeb6",
+      "lines": 152,
+      "status": "FULL_BODY_MATHEMATICS_SEMANTIC_API_READ_PASS"
+    },
+    {
+      "path": "lean/general/weighted_diagonal_dominant_convergence/WeightedRank.lean",
+      "sha256": "58ab71c4257c4db5285aa5a66c24ad07b187436353aa930ebbb670d470e78853",
+      "lines": 63,
+      "status": "FULL_BODY_MATHEMATICS_SEMANTIC_API_READ_PASS"
+    },
+    {
+      "path": "lean/general/weighted_diagonal_dominant_convergence/WeightedSymmetricClients.lean",
+      "sha256": "9503ef8c25956213bfef2947d2d78bc9e39c290e7ee5833321452504c6d34d2d",
+      "lines": 153,
+      "status": "FULL_BODY_MATHEMATICS_SEMANTIC_API_READ_PASS"
+    }
+  ],
+  "all_local_import_edges_match": true,
+  "all_45_named_tops_printed": true,
+  "driver_literal_complete_order_matches": true,
+  "inherited_11_authenticated_against_prior_union": true,
+  "prior_frozen_checks": [
+    {
+      "manifest": "results/general/symmetric_complement_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "80a6e0440329db5ba1cb249c32a73832adaf320916f11e24ff6202b695dbd7a6",
+      "entries_checked": 153,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/3x3/symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "08a6001fc7cb630386127e5cffe2919291a57c1f05e93a979651a1d5281c4f98",
+      "entries_checked": 141,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/symmetric_complement_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "be1bda886e58d497ac9e8b56c66a17f2d4d4a90bf5faf923c16d07c9b281d841",
+      "entries_checked": 13,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/3x3/directed_path_boundary_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "6e58d9fdfbc6c18026526c3ad3e898ea95f194efe96c1d371292fba46f0c1b42",
+      "entries_checked": 24,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/3x3/diagonal_trace_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "ac1b6a6f1a72969eee0f8d792f35098dbd3759ed09bab4c9ad1ab83d992bb4c5",
+      "entries_checked": 68,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/rank_two_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+      "entries_checked": 132,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/finite_iterate_convergence_certificate/TERMINAL_ENTRY_LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c9901e6d3be7fdbafd4e775415dc01393e5f47b1865d91ec4b651f9df8dab09",
+      "entries_checked": 153,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/produced_posterior_kinetic_payment/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb",
+      "entries_checked": 26,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/three_block_symmetric_complement_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "ca79a1d36a5f1d2fe576f64a901a9227fa12e2c72347df8a43c6b0672d02ae53",
+      "entries_checked": 8,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/three_block_symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "8aef531f417cfd7bbe7685e2e9d5d66c7949e368f9e1df7805fa0cef18a042cd",
+      "entries_checked": 183,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/mxn/positive_column_splitting/LEAN_ALL_SHAPES_SOURCE_MANIFEST.json",
+      "sha256": "572df8054054e5bc4e077345cd721a9d1b2b75a8e64a5dbe1aaa18256e09bea8",
+      "entries_checked": 79,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/diagonal_dominant_symmetric_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "f519435d9461edba05dfbb2807f0336c3213fdd29a37244a2496db63a5c41380",
+      "entries_checked": 16,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/weighted_diagonal_dominant_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "dd6d79e2c6749087712d78b966f1c29be1139d35f170468e6d19d1cc19d4a429",
+      "entries_checked": 13,
+      "mismatches": []
+    }
+  ],
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "semantic_checks": [
+    "ALL17 complete bodies read, including the two separately reviewed root scalar/storage bodies authenticated unchanged at their full-read pins.",
+    "Actual weighted transpose, both ORIGINAL C*c targets, exact common-C cancellation and c-mean-one rho are derived from literal Cycle/ProjectiveReduction definitions.",
+    "Weighted finite sums use general nonnegative Gram moments; scalar all-real derivative/slope and strict log-Jensen derive nonnegative finiteLoss with UNIQUE ZERO p=z=ones even b=0/singleton.",
+    "Actual zero-based traces use previous bare n and CURRENT bare n+1, identical raw WZ prefactors, complete signed entropy drift and derived sharp logS lower storage. No supplied work/decay premise.",
+    "Compact tail is DERIVED at exact n+1 auxiliary indices after TWO produced outputs. Positive cluster domain supplies all divisions/log continuity; unique cluster proves whole-time p,z/profile limit without an autonomous auxiliary-map assumption.",
+    "All-pair top constructs arbitrary real exp seeds through actual finite-generic APIs; Original top constructs literal SAME kernel/v recurrence and calls R1 at unnormalized original common C.",
+    "Gauge response applies to EVERY positive input, with exact e*Q extrapolation, honest arbitrary seeds and original matrix retained. Explicit positive factors of SAME gauged kernel and BOTH original margins are included.",
+    "Heterogeneous enhancement client restricts targets to reciprocal-beta weights. Uniform uses b_uniform/cardI and row gauge cardI, giving exact C*K/[N(N+b_uniform)]. Full ordinary ranks DERIVED by finite inverses/determinants, not premises.",
+    "Global strictConcaveOn_log_Ioi namespace in actual Lean is correct; frozen route Real-prefix typo recorded in manifest does not alter the actual API or proof."
+  ],
+  "execution": "No compiler, import, source evaluation, numerical/control/solver run. Source/API reads and byte/import/driver authentication only.",
+  "required_remaining_gates": "Author and Root distinct whole canonical EMPTY project-cache builds, terminal exits/objects/all printed axioms/exact45 tops and final mathematical-to-original verification publication. No full formal promotion from this source receipt alone."
+}

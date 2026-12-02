@@ -65,7 +65,8 @@ theorem pairDerivative_at_balanced_scaling {K P : I → J → ℝ} {r a : I → 
     apply Finset.sum_congr rfl
     intro h _
     ring
-  ext p
+  apply ContinuousLinearMap.ext
+  intro p
   apply Prod.ext
   · apply Subtype.ext
     funext j

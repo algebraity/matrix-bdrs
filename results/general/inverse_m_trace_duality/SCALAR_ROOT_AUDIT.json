@@ -1,0 +1,30 @@
+{
+  "recorded_utc": "2026-11-17T14:14:16.060108+00:00",
+  "reviewer": "Root",
+  "status": "FULL_FOUR_SECTION_160_LINE_FINITE_SCALAR_DUAL_BRANCH_OPTIMUM_RECOVERY_AND_SCOPE_MATHEMATICAL_PASS",
+  "source": {
+    "path": ".work/agent2-inverse-m-trace-scalar-dual.md",
+    "sha256": "c00dadeb2c610b8f6ffdcfb2703fd4b51da5b3c4d31f6b51784540395355d3a0",
+    "sections": 4,
+    "lines": 160
+  },
+  "dependency": {
+    "path": ".work/agent2-inverse-m-trace-quadratic-dual.md",
+    "sha256": "39f3a0781017e1867c21d53a0466e8d0548e1e7c9cf6a6eb7ca6334a7fbac898",
+    "Root_full_gate": "ae0788457bdc89de2f0cf321b61ccb4d3b5a0b67ff7ac6d098a4579e0ec98702"
+  },
+  "checks": [
+    "1: Positive diagonal d and a imply P strictly positive symmetric stochastic. Exact Hmin strict domain makes every radicand positive for any fixed real threshold s; negative H is not artificially excluded if admissible. All traces and actualrho retained.",
+    "2: x_i=d_i u_i+sqrtE positive; Hx=H0+sum a_i u_i sqrtE=Phi(H). Expanding coordinate square gives R_i-s v_i=(2a_i/k)(Hx-H), exactly. Completed-square weak dual proves constructive sufficient implication and strictly positive common margin2G min(a_i/v_i)/k whenG>0.",
+    "3: Prior quadratic dual has attained unique normalized positive primal minimizer and positive xstar. Rank-one P formula forces xstar_i-d_i u_i=a_i Ap u_i/(k pstar_i)>0, so no alternative square-root branch is discarded. R=sstar v gives positive E and G_sstar(Hstar)=0. Ifs<=sstar, keeping SAMEHstar increases all radicands and yieldsG_s(Hstar)>=0, strictfors<sstar.",
+    "3: Derivatives Gprime=sum a_i^2 u_i/(k sqrtE)-1 and Gsecond=-sum a_i^3 u_i/(k^2 E^(3/2)) checked directly. At lower boundary one radicand0 gives Gprime->+infinity; atinfinityGprime->-1 andG->-infinity. Strict concavity yields unique interior max; no omitted boundary equality. Strict construction and necessity yield exact threshold sign trichotomy.",
+    "3: At optimal threshold substituting positive branch sqrtE=a_i Ap u_i/(k pstar_i) gives derivative sum a_i pstar_i/Ap=1, soHstar is the scalar maximizer.",
+    "4: Recovery W andAp=1/W ensure sum p=1; derivative equation gives a dot p=Ap. Thenu_i(Pp)_i/p_i=d_i u_i+sqrtE, soR=s v is the actual gradient equation. Homogeneity/Euler and convexity onB=1 imply ratio=sstar=s. No independent actual endpoint or clock freed.",
+    "4: Shared THREE-label entropy sign G_s(Hhat)>=0 remains explicitly unproved. Reduction is exact for enlarged all-positive-prior problem, not a physical counterexample, actual cumulative transport budget, arbitraryPSD closure or convergence theorem."
+  ],
+  "all160_lines_independently_read": true,
+  "mathematical_gap_found": false,
+  "mathematical_program_solver_compiler_CAS_numeric_execution": false,
+  "metadata_hash_execution_only": true,
+  "scope": "Exact one-scalar concave criterion for all-positive-prior trace comparison in the displayed unequal-clock class; entropy-threshold and actual-history convergence remain open. Other full independent gates still required."
+}

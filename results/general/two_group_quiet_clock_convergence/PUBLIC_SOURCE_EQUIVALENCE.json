@@ -1,0 +1,33 @@
+{
+  "recorded_utc": "2026-11-17T17:26:57.137180+00:00",
+  "status": "ALL_FIVE_PUBLIC_COPIES_BYTE_IDENTICAL",
+  "copies": [
+    {
+      "source": ".work/root-two-group-quiet-clock-block-convergence.md",
+      "public": "proofs/general/two_group_quiet_clock_convergence/PROOF.md",
+      "sha256": "86383580f1abf7de873543f00e4e7dcf9bb560a5006e2605351ada545d803812"
+    },
+    {
+      "source": ".work/root-two-group-quiet-clock-block-convergence-author-check.json",
+      "public": "results/general/two_group_quiet_clock_convergence/AUTHOR_SOURCE_RECORD.json",
+      "sha256": "dde50f6ea3b914d815161a0ab7f9d31599fcf1ef57893f1a4d9503c178153228"
+    },
+    {
+      "source": ".work/agent2-two-group-quiet-clock-block-convergence-audit.json",
+      "public": "results/general/two_group_quiet_clock_convergence/AGENT2_ANALYTIC_AUDIT.json",
+      "sha256": "07f198484e2246980891724436a3f4a735bc6751e8229311bc033d794d50674c"
+    },
+    {
+      "source": ".work/agent3-two-group-quiet-clock-block-convergence-audit.json",
+      "public": "results/general/two_group_quiet_clock_convergence/AGENT3_ANALYTIC_AUDIT.json",
+      "sha256": "d055267489d67df5daacb15da4ce7fa0b1a25403d5c53c25085b6da0d5c6ccbd"
+    },
+    {
+      "source": ".work/agent4-two-group-quiet-clock-block-convergence-audit.json",
+      "public": "results/general/two_group_quiet_clock_convergence/AGENT4_ANALYTIC_AUDIT.json",
+      "sha256": "114db889467670176a5f82467871fd964263c045ecc817a4ecf96d089e5b9d06"
+    }
+  ],
+  "historical_before_use_header_preserved": true,
+  "current_review_status": "FINAL_MATH_GATES.json"
+}

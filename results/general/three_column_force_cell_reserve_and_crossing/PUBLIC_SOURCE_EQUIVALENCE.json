@@ -1,0 +1,124 @@
+{
+  "recorded_utc": "2026-11-17T15:11:01.916331+00:00",
+  "status": "ALL_TWENTY_THREE_COMPLETE_BODY_HISTORY_AUTHOR_REVIEW_CHAIN_AND_REVISION_COPIES_IDENTICAL",
+  "copies": [
+    {
+      "public": "proofs/general/three_column_force_cell_reserve_and_crossing/THIRD_TARGET_RESERVE.md",
+      "private": ".work/root-three-column-third-target-force-cell-reserve.md",
+      "sha256": "07870a8c34a51dc7173069305a9d1c73d4cce13de39fd0834188a7573a21ae11"
+    },
+    {
+      "public": "proofs/general/three_column_force_cell_reserve_and_crossing/GUARDED_CROSSING.md",
+      "private": ".work/root-three-column-guarded-retained-force-cell.md",
+      "sha256": "0caf6239757ffa8e1d5e097c38e681bcecee39e67bb7c3913d832b58f8764fb5"
+    },
+    {
+      "public": "proofs/general/three_column_force_cell_reserve_and_crossing/INITIAL_GUARDED_CROSSING.md",
+      "private": ".work/root-three-column-guarded-retained-force-cell-initial-36c1dd7d.md",
+      "sha256": "36c1dd7d9ca50b070e4a2f3fda8589d44bc4cc01795e27dcf001379b7e0a3e9a"
+    },
+    {
+      "public": "results/general/three_column_force_cell_reserve_and_crossing/THIRD_TARGET_AUTHOR_RECORD.json",
+      "private": ".work/root-three-column-third-target-force-cell-reserve-author.json",
+      "sha256": "9f6a5ccdbefc9a5080ceef6f4385fae4f485c2fc3dc4a99e6154b5d43c0cc3b2"
+    },
+    {
+      "public": "results/general/three_column_force_cell_reserve_and_crossing/GUARDED_AUTHOR_RECORD.json",
+      "private": ".work/root-three-column-guarded-retained-force-cell-author.json",
+      "sha256": "4f6231fbc407c0d9f7416404296635f9dac73a94ad975db8ce54328e72d13cf9"
+    },
+    {
+      "public": "results/general/three_column_force_cell_reserve_and_crossing/GUARDED_INITIAL_AUTHOR_RECORD.json",
+      "private": ".work/root-three-column-guarded-retained-force-cell-initial-author-397434f7.json",
+      "sha256": "397434f76ed5a49ef318e5ce17fd5ff721b6fa487ec9b8168b5ebf03c4759e44"
+    },
+    {
+      "public": "results/general/three_column_force_cell_reserve_and_crossing/THIRD_TARGET_FINAL_GATES.json",
+      "private": ".work/root-three-column-third-target-force-cell-reserve-final-math-gates.json",
+      "sha256": "0cb8c8d2c819309a99ca064b3f80a4f85b8ee9dd0a71139c0c95d81c4cf55232"
+    },
+    {
+      "public": "results/general/three_column_force_cell_reserve_and_crossing/GUARDED_FINAL_GATES.json",
+      "private": ".work/root-three-column-guarded-retained-force-cell-final-math-gates.json",
+      "sha256": "71cb86c92a3f83c9686361ad4234f7e525d52e480715f177965d488b842a084e"
+    },
+    {
+      "public": "results/general/three_column_force_cell_reserve_and_crossing/WORDING_REVISION.json",
+      "private": ".work/root-three-column-guarded-retained-force-cell-wording-revision.json",
+      "sha256": "87eaec3e0601fca23840435e431f7daf3e11f8d405f68633d20d5e9428a98cc6"
+    },
+    {
+      "public": "results/general/three_column_force_cell_reserve_and_crossing/THIRD_TARGET_AGENT2_AUDIT.json",
+      "private": ".work/agent2-three-column-third-target-force-cell-reserve-audit.json",
+      "sha256": "00dac14d72e0865f44735d9dd64a5f5eaabafa97068952691d4351476888f4db"
+    },
+    {
+      "public": "results/general/three_column_force_cell_reserve_and_crossing/THIRD_TARGET_AGENT3_AUDIT.json",
+      "private": ".work/agent3-three-column-third-target-force-cell-reserve-audit.json",
+      "sha256": "cecb3381032409c75e2f905ca50782ad2dc6748ab949e775c846ba9d9fea7cdf"
+    },
+    {
+      "public": "results/general/three_column_force_cell_reserve_and_crossing/THIRD_TARGET_AGENT4_AUDIT.json",
+      "private": ".work/agent4-third-target-force-cell-reserve-audit.json",
+      "sha256": "ec8783839b6acc27c7c43976cf25b44869b02e06073b9e1df2558e014705367a"
+    },
+    {
+      "public": "results/general/three_column_force_cell_reserve_and_crossing/GUARDED_AGENT2_AUDIT.json",
+      "private": ".work/agent2-three-column-guarded-retained-force-cell-audit.json",
+      "sha256": "db9110260056b41095e8099f9ace700d2328bc654661686baf02eae3c2aaadee"
+    },
+    {
+      "public": "results/general/three_column_force_cell_reserve_and_crossing/GUARDED_AGENT3_INITIAL_AUDIT.json",
+      "private": ".work/agent3-three-column-guarded-retained-force-cell-audit.json",
+      "sha256": "e1c1213a92226ad6d8d0748c6d423d3655c933e39408839176cfb7833b344042"
+    },
+    {
+      "public": "results/general/three_column_force_cell_reserve_and_crossing/GUARDED_AGENT3_FINAL_PIN.json",
+      "private": ".work/agent3-three-column-guarded-retained-force-cell-final-pin-audit.json",
+      "sha256": "330606987bfda69a1ef9c23e9c1653195bd38ed02587f7c2931c07f6cceffaf2"
+    },
+    {
+      "public": "results/general/three_column_force_cell_reserve_and_crossing/GUARDED_AGENT4_INITIAL_AUDIT.json",
+      "private": ".work/agent4-guarded-retained-force-cell-audit.json",
+      "sha256": "b5e520884eab6cfa13b7fee790ecf362a28b91b22c12811a73e0a1f4143b758a"
+    },
+    {
+      "public": "results/general/three_column_force_cell_reserve_and_crossing/GUARDED_AGENT4_FINAL_PIN.json",
+      "private": ".work/agent4-guarded-retained-force-cell-final-pin-audit.json",
+      "sha256": "a4c7a492e316d16bb3f12fd92f6fa6a1a13ef87fc4fdb975f66c9d640c3927b9"
+    },
+    {
+      "public": "proofs/general/three_column_force_cell_reserve_and_crossing/ORDERED_CROSSING.md",
+      "private": ".work/agent4-ordered-retained-force-cell.md",
+      "sha256": "d7e9f303bd6a70645afdd0179c4df21774e0b027d9150fd10459cd4233fe0220"
+    },
+    {
+      "public": "results/general/three_column_force_cell_reserve_and_crossing/ORDERED_AUTHOR_RECORD.json",
+      "private": ".work/agent4-ordered-retained-force-cell-source-check.json",
+      "sha256": "945f75a91360759d377b4b306a9c1c2773cda0bcffef878b1e38fb5b0ea6009d"
+    },
+    {
+      "public": "results/general/three_column_force_cell_reserve_and_crossing/ORDERED_FINAL_GATES.json",
+      "private": ".work/root-ordered-retained-force-cell-final-math-gates.json",
+      "sha256": "c4092e8911aa29a193b177486a4eb8d6a63ebb7f9bf63e4c80d7c501acf4a38b"
+    },
+    {
+      "public": "results/general/three_column_force_cell_reserve_and_crossing/ORDERED_ROOT_AUDIT.json",
+      "private": ".work/root-ordered-retained-force-cell-audit.json",
+      "sha256": "de57295b8ae66b2b18e67734e7347c3b283c6333c7fedbd4c14b5418a1021ea8"
+    },
+    {
+      "public": "results/general/three_column_force_cell_reserve_and_crossing/ORDERED_AGENT2_AUDIT.json",
+      "private": ".work/agent2-ordered-retained-force-cell-audit.json",
+      "sha256": "a2c51406420ac6ba0f6fc9331bbbb8500d38c2bae0ec7d2db2a4d7688acfdee1"
+    },
+    {
+      "public": "results/general/three_column_force_cell_reserve_and_crossing/ORDERED_AGENT3_AUDIT.json",
+      "private": ".work/agent3-ordered-retained-force-cell-audit.json",
+      "sha256": "9f765e50b774a086bd833a778b57923e314960fddcb921c3e1832da0ac563c0f"
+    }
+  ],
+  "primary_bodies": 3,
+  "primary_lines": 471,
+  "historical_initial_body_lines": 155
+}

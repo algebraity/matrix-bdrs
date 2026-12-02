@@ -1,0 +1,29 @@
+{
+  "recorded_utc": "2026-11-17T11:44:21.625733+00:00",
+  "reviewer": "Root",
+  "status": "PASS_PUBLISHED_FOUR_PROOF_COPY_IDENTITY_ALL12_PEER_GATES_AND_SCOPE_REVIEW",
+  "manifest": {
+    "path": "results/3x3/directed_path_coercive_scattering/ANALYTIC_SOURCE_MANIFEST.json",
+    "sha256": "8d58750eb14174c0677c83a7a5b88c647f82f157a385cab375a031be25a381ae",
+    "entries": 24
+  },
+  "canonical_private_body_copies": 4,
+  "full_independent_peer_receipts": 12,
+  "prior_frozen_entries": [
+    24,
+    166
+  ],
+  "resolved_local_links": [
+    "proofs/3x3/directed_path_coercive_scattering/PROOF.md",
+    "results/3x3/directed_path_boundary_convergence/REPORT.md",
+    "proofs/3x3/directed_path_coercive_scattering/VELOCITY_BOTTLENECK.md",
+    "proofs/3x3/directed_path_coercive_scattering/POSTCROSS_FORCE_CONTROL.md",
+    "proofs/3x3/directed_path_coercive_scattering/DEEP_EXCURSION_PAYMENT.md",
+    "proofs/3x3/directed_path_coercive_scattering/PROOF.md",
+    "results/3x3/directed_path_coercive_scattering/AUTHOR_SOURCE_CHECK.json",
+    "results/3x3/directed_path_coercive_scattering/ANALYTIC_FINAL_GATES.json",
+    "results/3x3/directed_path_coercive_scattering/VERIFICATION.md"
+  ],
+  "README_sha256": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "semantic_review": "Report and verification note fully read; correctly claims only actual produced ordered quiet-start Lout<=31Lin/32+Cstar for literal nonnegative PATH, fixed support-only finite unevaluated allowance, no positive wrap or bounded-gap strict theorem. Four689-line bodies independently reviewed earlier and canonical copies hash-identical. No specialized Lean/CAS/numerical check claimed."
+}

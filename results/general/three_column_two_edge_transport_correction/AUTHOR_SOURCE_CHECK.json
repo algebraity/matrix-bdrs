@@ -1,0 +1,33 @@
+{
+  "status": "PASS_IDENTICAL_PUBLIC_COPY_AND_ALL_THREE_FULL_MATH_GATES",
+  "recorded_utc": "2026-11-17T14:36:10.387718+00:00",
+  "source": {
+    "path": "proofs/general/three_column_two_edge_transport_correction/PROOF.md",
+    "sha256": "c4e4e8e7385e073e212626b9614106c10c2222a739d477a88d3d549928e2381d",
+    "lines": 162,
+    "sections": 3
+  },
+  "scratch_source": {
+    "path": ".work/agent3-three-column-two-edge-mass-correction.md",
+    "sha256": "c4e4e8e7385e073e212626b9614106c10c2222a739d477a88d3d549928e2381d"
+  },
+  "exact_copied_peer_receipts": {
+    "ROOT_ANALYTIC_AUDIT.json": {
+      "original": ".work/root-three-column-two-edge-mass-correction-audit.json",
+      "sha256": "8a49c7f0113b494bba8729a4d549be77b0d41bb1e3d73647dd25b0bdcb0bc86a"
+    },
+    "AGENT2_ANALYTIC_AUDIT.json": {
+      "original": ".work/agent2-three-column-two-edge-mass-correction-audit.json",
+      "sha256": "c5b5dec1a68cb3bed2bc4ca35533c9b86684de71219336ae0c21173bcd584c5d"
+    },
+    "AGENT4_ANALYTIC_AUDIT.json": {
+      "original": ".work/agent4-three-column-two-edge-mass-correction-audit.json",
+      "sha256": "2ea4424101abe3ddfe5b805f76ab412f0fb5e736fe3d8bbe7da36f5fc86af436"
+    },
+    "AUTHOR_DERIVATION_CHECK.json": {
+      "original": ".work/agent3-three-column-two-edge-mass-author-check.json",
+      "sha256": "614effa33d184f40e3097203bc5588c9a77e9daa4e129bc64fea5cb013405bd7"
+    }
+  },
+  "no_execution": "No code/compiler/CAS/solver/numerical evaluation or earlier frozen-source edit."
+}

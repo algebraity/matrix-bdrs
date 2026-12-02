@@ -1,0 +1,32 @@
+{
+  "recorded_utc": "2026-11-17T08:28:45.984615+00:00",
+  "status": "PASS_AUTHOR_FULL_KERNEL_AND_FINAL_BOTH_BUILD_ALL_SOURCE_RECONCILIATION",
+  "manifest_sha256": "8aef531f417cfd7bbe7685e2e9d5d66c7949e368f9e1df7805fa0cef18a042cd",
+  "owned_terminal_session": 52036,
+  "actual_tool_terminal_exit_code": 0,
+  "actual_tool_terminal_consumed": true,
+  "build_interval_utc": [
+    "2026-11-17T08:13:00.282430+00:00",
+    "2026-11-17T08:22:13.510311+00:00"
+  ],
+  "receipt_sha256": "ab30082c321cae6d71a677b771fcf3dbf97a8cf1dfdd0e1817fb129c53a44726",
+  "main_and_private_frozen_pins_rehashed": 183,
+  "exact_ordered_zero_exits_and_nonempty_objects_rehashed": 157,
+  "raw_allowed_report_count": 418,
+  "unique_allowed_report_count": 416,
+  "named_tops_exact_Std3": 25,
+  "duplicated_reports": {
+    "BDRS.GlobalArc.Model.chordProjection_length_comparison_right": {
+      "count": 2,
+      "all_sets_identical": true
+    },
+    "BDRS.GlobalArc.Model.chordProjection_length_comparison_left": {
+      "count": 2,
+      "all_sets_identical": true
+    }
+  },
+  "log_sha256": "f46b0303bbf5858b7de8cc42df4786294ca2ca888699ded2a8807d7888f01e63",
+  "independent_root_run": "Root27129 actual terminal EXIT0 consumed; authoritative ROOT_FINAL_GATES closes all source and whole-build gates.",
+  "errors": [],
+  "root_final_gate_sha256": "8370b709aecd633eca05add262233fa5b7c1b05d5743367b633791ab3a4b352b"
+}

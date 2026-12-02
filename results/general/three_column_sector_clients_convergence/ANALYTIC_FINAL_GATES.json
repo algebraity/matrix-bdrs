@@ -1,0 +1,23 @@
+{
+  "recorded_utc": "2026-11-17T13:47:28.773363+00:00",
+  "status": "ALL_SIX_INDEPENDENT_FULL_MATHEMATICAL_ACTUAL_HISTORY_AND_ORIGINAL_SCOPE_GATES_CLOSED",
+  "scope": "Two concrete whole-history ALL-positive-pair/ALL-positive-original-auxiliary global convergence clients. Reflected rows at targets(c,c,d), and weighted paired retentions at matching lambda*w. Every static coefficient/target premise explicit; no supplied local/entry/work/velocity/rank/PSD premise.",
+  "sources": {
+    "proofs/general/three_column_sector_clients_convergence/PROOF.md": "fae1f3dbe9e831c61dcaaf4456cb508d9a67a066f4f3305727ae2054a9b32b46",
+    "proofs/general/three_column_sector_clients_convergence/WEIGHTED_PAIRED_RETENTIONS.md": "e03dde2aa0a00ce9a1f0a0ae9c58c1055aee1a012ad82ffa37a8046e11666083"
+  },
+  "independent_full_math_gates": {
+    "results/general/three_column_sector_clients_convergence/AGENT3_REFLECTED_ROWS_AUDIT.json": "53b81b239b121381a2a35db5ab6bdd89c8f2062de4a1afa51601ccda59d47070",
+    "results/general/three_column_sector_clients_convergence/AGENT3_WEIGHTED_RETENTIONS_AUDIT.json": "f34dd7d9862a2ce0450fc95dac4d966e119b8069f93b8d78c93ae94a7645e917",
+    "results/general/three_column_sector_clients_convergence/AGENT4_REFLECTED_ROWS_AUDIT.json": "c566ce2191f75067d1975f6bb51b175a2730310423798e794d4ac246aa62a85f",
+    "results/general/three_column_sector_clients_convergence/AGENT4_WEIGHTED_RETENTIONS_AUDIT.json": "ca172bace0552d6216595db0aaa5073c59d1ef8f6ee3d44e49cf80cf8e24e679",
+    "results/general/three_column_sector_clients_convergence/ROOT_REFLECTED_ROWS_AUDIT.json": "ed7784efed274b47e6214bcef1db886888d5e947a2aba4b0b52d4545c0ead653",
+    "results/general/three_column_sector_clients_convergence/ROOT_WEIGHTED_RETENTIONS_AUDIT.json": "35160b5e8ca2563c6bccd9e509d1fce92a4308e2459fe31660fc1b89f701a32e"
+  },
+  "proof_lines": 457,
+  "canonical_private_bytes_exact": true,
+  "all_original_source_and_receipt_bytes_preserved": true,
+  "specialized_Lean": "PENDING; no client-specific code or compiler execution supplied here",
+  "unrestricted_goal": "OPEN and active",
+  "README_edited": false
+}

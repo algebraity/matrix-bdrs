@@ -1,0 +1,31 @@
+{
+  "stage": "UNKNOWN",
+  "owner": "Root",
+  "started_utc": "2026-11-17T11:51:58.548502+00:00",
+  "pid": 3,
+  "route_sha256": "d481ce6930ab2031e90ae7b4d0d6102bb4ad63182ef7fd35ff74f31d1c97df21",
+  "source_pins": {
+    ".work/root-three-label-entropy-cnf-query.py": "adedf91c040869695d9112c346ba6f8d260674bc3b619074b582459e74fc8265",
+    ".work/root-three-label-entropy-cnf-replay.py": "d2181a590f11ea10a79d6562128531e96f1478c50185a95fd1660511da2bc37f"
+  },
+  "solver": "Z3 native NLSAT",
+  "solver_version": "5.4.1",
+  "real_variables": 11,
+  "assertions": 27,
+  "planned_solver_checks": 1,
+  "count_scope": "ORIGINAL input; internal CNF Boolean names/clauses not counted.",
+  "tactic_pipeline": "simplify;propagate-values;tseitin-cnf;nlsat(inline_vars=False)",
+  "frontend_revision": "Explicit CNF integration fix; original immediate UNKNOWN preserved.",
+  "assertion_sha256": "c1776149be914f7f5a6f29f0058c358bc0ae39721df098e324ebd0a815453efd",
+  "solving_workers": 1,
+  "solver_timeout_ms": 300000,
+  "max_memory_mb": 2048,
+  "scope": "One strict finite sufficient entropy criterion; no dynamical/orbit/convergence result.",
+  "solver_stopped_utc": "2026-11-17T11:52:18.649247+00:00",
+  "solver_checks_completed": 1,
+  "solver_elapsed_seconds": 20.10055048399954,
+  "actual_solver_answer": "unknown",
+  "reason_unknown": "max. memory exceeded",
+  "verification": "No truth inference and no restart.",
+  "stopped_utc": "2026-11-17T11:52:18.649456+00:00"
+}

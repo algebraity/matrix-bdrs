@@ -1,0 +1,35 @@
+{
+  "recorded_utc": "2026-11-18T00:18:09.426007+00:00",
+  "status": "ALL_THREE_FULL_INDEPENDENT_ACTUAL_MATHEMATICAL_HISTORY_DOMAIN_AND_UNIT_GATES_CLOSED_SAME_SOURCE_BYTES",
+  "source": {
+    "path": ".work/agent2-soft-root-force-crossing-and-next-conditional-budget.md",
+    "sha256": "dd58816282bf6572fabeaf34fe8401116449623d9ee526cd321cb86fa548c102",
+    "lines": 387
+  },
+  "author": {
+    "path": ".work/agent2-soft-root-force-crossing-and-next-conditional-budget-source-check.json",
+    "sha256": "aaa364d1ceca4f35de39eb66f5afaa0ad59c126a3b6c755b376e9e3ab9b73d79",
+    "lines": 64
+  },
+  "independent_full_gates": [
+    {
+      "path": ".work/root-soft-root-force-crossing-and-next-conditional-budget-audit.json",
+      "sha256": "4a430adf3a2e808dab0f6592d016323073a6634a651a6c2d92dc6817dc63001e",
+      "lines": 67
+    },
+    {
+      "path": ".work/agent3-soft-root-force-crossing-and-next-conditional-budget-audit.json",
+      "sha256": "e4ddb8da378f66b80626e11286050979b66d4c37f78048b16e320869338784fe",
+      "lines": 48
+    },
+    {
+      "path": ".work/agent4-soft-root-force-crossing-and-next-conditional-budget-audit.json",
+      "sha256": "da53bd2e696e8fe78a3e82a7e3bda416a82132663f07c3b17b9ec6095f086db9",
+      "lines": 84
+    }
+  ],
+  "complete_review_bodies_read_and_exact_pins_authenticated": true,
+  "mathematical_native_execution": false,
+  "scope": "Actual COLUMN crossingpositiveReset/combinedSupply consumes an arbitrarily small fraction of SAME NEXTDplus via ONE fixedepsilon; noncrosssignedsupplies andcanonicalTremain. Genericcheapprice notitselfrowthreshold.",
+  "universal_at_most_four_row_direction_convergence": "OPEN"
+}

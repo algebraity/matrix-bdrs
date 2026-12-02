@@ -1,0 +1,17 @@
+{
+  "recorded_utc": "2026-11-17T01:35:50.477035+00:00",
+  "reviewer": "root",
+  "status": "PASS FULL SIX-SECTION BEFORE-CODE MATHEMATICAL REVIEW",
+  "source": "proofs/general/finite_iterate_convergence_certificate/LOCAL_TERMINAL_BOX.md",
+  "sha256": "bd63fc711b255b31b74091eb808c048467173437b9604ff582b580921ceb8ac8",
+  "sections_read": 6,
+  "lines_read": 177,
+  "checks": [
+    "Full canonical177-line source is byte-identical to the previously root-full-read scratch. Explicit actual normalized B0 and universal state8/parameter12 posterior derivative bounds valid.",
+    "Exact rational36/121+24/10000+12/32768<5/16 and finite binomial center-drift bound imply closed profile I^4 invariance and actual logF\u00b2 Lip<=15/16.",
+    "Zero mode retained; Banach+commutation yields entire local basin convergence at SAME physical parameters, not global entry. Uniform raw target factorC/3 cancels.",
+    "Explicit delta2^-15 is ONLY local cap; no full-cover or numerical global radius inferred."
+  ],
+  "new_entry_code_or_runs": 0,
+  "scope": "Mathematical sufficient certificate and completeness only; no concrete global certificate or physical Lean client."
+}

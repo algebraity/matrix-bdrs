@@ -1,0 +1,42 @@
+{
+  "recorded_utc": "2026-11-17T14:59:26.149133+00:00",
+  "reviewer": "Agent2",
+  "status": "FULL_FOUR_SECTION_155_LINE_ACTUAL_GUARDED_RETAINED_CELL_MATH_HISTORY_SCOPE_AND_FINAL_DELTA_PASS",
+  "source": {
+    "path": ".work/root-three-column-guarded-retained-force-cell.md",
+    "sha256": "0caf6239757ffa8e1d5e097c38e681bcecee39e67bb7c3913d832b58f8764fb5",
+    "lines": 155,
+    "sections": 4
+  },
+  "initial_complete_read": {
+    "path": ".work/root-three-column-guarded-retained-force-cell-initial-36c1dd7d.md",
+    "sha256": "36c1dd7d9ca50b070e4a2f3fda8589d44bc4cc01795e27dcf001379b7e0a3e9a",
+    "sole_delta": "Its magnitude need not be bounded. -> No bound on its magnitude is used. Exact bytewise replacement verified; all155 lines, formulas and scope unchanged."
+  },
+  "dependencies": [
+    {
+      "path": "proofs/general/three_column_force_cell_work/PROOF.md",
+      "sha256": "f4198c25202dfb401cff92d3475ac8e7502b2b1e1001fcc607f0f5ae254c46d8",
+      "scope": "Full178-line actual force-cell proof already independently read/gated e25715f0."
+    },
+    {
+      "path": ".work/root-three-column-third-target-force-cell-reserve.md",
+      "sha256": "07870a8c34a51dc7173069305a9d1c73d4cce13de39fd0834188a7573a21ae11",
+      "scope": "Entire154-line sharp target pairmass reserve independently read/gated00dac14d."
+    }
+  ],
+  "read_scope": "All initial155 lines read and independently rederived, plus exact sole final wording delta. Both tau orientations, signed flows, shared coefficient bound and all scalar velocity regimes checked. No mathematical execution.",
+  "checks": [
+    "1-2: Observed next forces with same-sign weak j, strict centeri and oppositek plus |fj|/|fi|<=cj/(ci+ck) imply strict oriented h_i-h_j gap for BOTH tau signs by increasing log(1+x) or -log(1-x). Positive p guarantees all negative-relative-force arguments below1. Shared gap also strictly positive; zero j handled without division byzero.",
+    "2: True next shared edge flow |fi| has w_true<= (ci+ck)/4. Inflating to retained shared flow |fk|=|fi|+|fj| and actual ratio guard gives w_s<=1/4 exactly. Retained wrong flow is -|fj| and w_w<=0, explicitly not a PSD tree mass. Final wording correctly states no magnitude bound is USED, without falsely denying a possible data-dependent bound.",
+    "2: For tau+ arrows i->k,i->j and tau- arrows k->i,j->i reconstruct f with signed flows exactly. J=Fs ds+Fw dw retains negative contribution, and actual gap velocities satisfy tplus=t-d for each oriented edge. No invented physical component trajectory.",
+    "3: Scalar identity with q_w=k-wt^2/2 is exact for ANY realw. Positive sharedw in[0,1/4] gives nonnegative D_s by prior monotonicity. For wrongw=-a, guardt>=d/2 gives D_w>=(beta+a)d^2/2 in t>=d regime and >=beta d^2/8=d^2/32 in middle, all endpoints included.",
+    "3: Summing the signed scalar identities cancels literal f.vplus. Same fixed OLD branch energy pays full J/2+DP plus D_s+D_w, so displayed extra dw^2/32 follows. No negative weight treated as positive, no target entropy doublecount and no implicit velocity-smallness hypothesis.",
+    "4: Only observed force-fraction and current-velocity guards authorize retaining this old branch at one step; arbitrary histories/global retention policy are explicitly unproved. Other branch changes keep their true same-v switch charge. Admissible-next-tree third-target reserve is not transferred to this signed tree.",
+    "4: Original positive K/r/c, arbitrary rawtotal/auxiliary/cumulativepairs and honest n3 indices remain. No general S bound, all-start convergence, independent scalar dynamics, new terminal or specialized Lean claim. All old source bytes and README held."
+  ],
+  "mathematical_gap_found": false,
+  "own_compiler_solver_CAS_project_import_coefficient_or_numerical_execution": false,
+  "frozen_source_or_README_edit": false,
+  "scope": "Conditional observed guarded crossing pays FULL actual force-cell loss with unchanged OLD kinetic branch and explicit extra reserve. Global branch policy and remaining switches open."
+}

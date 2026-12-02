@@ -1,0 +1,15 @@
+{
+  "recorded_utc": "2026-11-17T02:44:47.612703+00:00",
+  "status": "PASS_ALL_THREE_FULL_BEFORE_CODE_MATH_AND_INSTALLED_API_GATES",
+  "source": "proofs/general/finite_iterate_convergence_certificate/FORMAL_EXPLICIT_DIAGONAL_ENTRY_ROUTE.md",
+  "sha256": "8cb4c667a7fe1720304515f07e10c4c0fae9c7aa4e6b6e20c3487306f5eedd1d",
+  "review_receipts": {
+    "ROOT_FORMAL_EXPLICIT_DIAGONAL_ENTRY_ROUTE_AUDIT.json": "2cb39dd86fa708ec7d839b2552c27fb5dcbedf4e55cc92105b7d31ee1b0e383e",
+    "AGENT2_FORMAL_EXPLICIT_DIAGONAL_ENTRY_ROUTE_AUDIT.json": "ad76d4a6122bc32926ac163288569b52f9793a103a16b6e7c7d34c12587abe71",
+    "AGENT4_FORMAL_EXPLICIT_DIAGONAL_ENTRY_ROUTE_AUDIT.json": "54411a551e7e7e17876f4de7754b104378d3a51057de79f5675a480c6c43c205"
+  },
+  "analytic_source_sha256": "d15103ed513b1eb24a98ffabaa8aba122da25a397770ea427fdb0af155ea30f3",
+  "implementation_authorized_by_existing_goal": true,
+  "actual_full_Lean_entry_closed": false,
+  "scope": "Analytic global entry implementation permitted after these gates. All prior sources and production outcomes remain unchanged."
+}

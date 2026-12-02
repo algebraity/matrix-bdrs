@@ -1,0 +1,39 @@
+{
+  "recorded_utc": "2026-11-17T04:23:51.765098+00:00",
+  "agent": "agent2_analysis",
+  "status": "FULL_TWO_BODY_SEMANTIC_SOURCE_PASS",
+  "sources": {
+    "lean/3x3/diagonal_trace_convergence/TraceGraph.lean": "a75150415d8b698a8b13d9c47a09460397a4cf6c264c36fd1775f9374b97bd2c",
+    "lean/3x3/diagonal_trace_convergence/TraceFlow.lean": "61848797da19c73693362a4b6af1c2ac5d46606b8554ac75e66b9c7bf8e17aec"
+  },
+  "lines_fully_read": 353,
+  "dependency_api_fully_read": "lean/3x3/diagonal_trace_convergence/TraceParameters.lean",
+  "dependency_api_sha256": "0d33d68d5a929665d2a8a92254780b99d887d1cd4fa05c794374fc95e0e90160",
+  "checks": [
+    "Finite no-opposite/no-two-path graph classification into one source or one target, actual>=eta threshold and strict product contradiction",
+    "Actual posterior pair/path identities, input coefficient beta\u00b2/chi bounds and full criterion derives eta1/288 support",
+    "Six high-flow DAG orders with beta0 guarded product inequalities; incoming-minus-outgoing divergence sign",
+    "Exact order7beta estimate and unchanged public9beta bound",
+    "Actual posterior triangle identity/product bound, off-diagonal removal and flowDiv=mass-ones",
+    "Final actual_active_star/criterion_active_star/actual_off_flow_bound require only actual K/q positivity and displayed coefficient hypotheses, no supplied graph/flow field"
+  ],
+  "top_axiom_report_commands": [
+    "three_label_star",
+    "actual_active_star",
+    "criterion_active_star",
+    "three_flow_mass_bound",
+    "actual_off_flow_bound"
+  ],
+  "prior_freezes": {
+    "results/general/finite_iterate_convergence_certificate/TERMINAL_ENTRY_LEAN_SOURCE_MANIFEST.json": {
+      "sha256": "9c9901e6d3be7fdbafd4e775415dc01393e5f47b1865d91ec4b651f9df8dab09",
+      "files_held": 153
+    },
+    "results/general/produced_posterior_kinetic_payment/LEAN_SOURCE_MANIFEST.json": {
+      "sha256": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb",
+      "files_held": 26
+    }
+  },
+  "no_compiler_or_module_import_or_control_or_numerical_evaluation": true,
+  "scope": "Preliminary two-source gate only. Complete family freeze, full closure and independent cold compiles remain separately required."
+}

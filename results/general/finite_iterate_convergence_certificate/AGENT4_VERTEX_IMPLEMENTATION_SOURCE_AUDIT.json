@@ -1,0 +1,53 @@
+{
+  "status": "PASS_FULL_SOURCE_ONLY_BEFORE_EXECUTION",
+  "reviewer": "Agent4",
+  "reviewed_utc": "2026-11-17T02:34:14.387733+00:00",
+  "review_packet_sha256": "6fd2dbb85fc6fc394213011ce5b2acb8cbd48a31b1e361aae30a6d0fe8e850b0",
+  "new_source_hashes": {
+    "code/general/finite_iterate_convergence_certificate/vertex_graph.py": "d8bbe030ab16aeb4fe4de49ecfa64d4ab1d9829d1f73cbd1165986abf5a24371",
+    "code/general/finite_iterate_convergence_certificate/check_vertex_graph.py": "3318da31a3b8efeb1a68aa18df4da050bacbc5910cfc6c95963039f0ece0f19a"
+  },
+  "all_bodies_read": {
+    "vertex_graph.py": 145,
+    "check_vertex_graph.py": 134
+  },
+  "dependency_review": "Actual natural_stage, terminal containment, source-authentication helpers and independent raw Fraction AD expectations re-read; inherited frozen dependencies match.",
+  "manifest_checks": [
+    {
+      "manifest": "results/general/finite_iterate_convergence_certificate/VERTEX_MATH_SOURCE_MANIFEST.json",
+      "sha256": "432cb0a2180e2cb1eb07115d5759f0f419c8336fb8822d29145dadb63da48ddc",
+      "file_count": 15
+    },
+    {
+      "manifest": "results/general/finite_iterate_convergence_certificate/COFACTOR_IMPLEMENTATION_SOURCE_MANIFEST.json",
+      "sha256": "5340daeb678368ac8168ed42bb4b97afc7d2a6d499504ea00bdeaec8c6ed7b62",
+      "file_count": 30
+    },
+    {
+      "manifest": "results/general/finite_iterate_convergence_certificate/ENTRY_IMPLEMENTATION_SOURCE_MANIFEST.json",
+      "sha256": "438dc654bcb22975b05582163954852bde96c917b258b60837cc7b7809e0b8f7",
+      "file_count": 26
+    },
+    {
+      "manifest": "results/general/rank_two_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+      "file_count": 132
+    }
+  ],
+  "mathematical_peer_review_pins": {
+    "AGENT2_VERTEX_STATE_ENCLOSURE_AUDIT.json": "ca456c6c9109f345d4a76bfa73864b11ddd1dc1e56bbf31c493e365edcd64e2f",
+    "AGENT3_VERTEX_STATE_ENCLOSURE_AUDIT.json": "71502e57df79299b979758dd7b11e2c8fa60ba612a609c23022a3c7d11ef0a51",
+    "AGENT4_VERTEX_STATE_ENCLOSURE_AUDIT.json": "1c8db152d48a824174552113f73f2d90ae222fdbef24666703511889cc5e5aba"
+  },
+  "checked": [
+    "Value-only natural graph evaluates the full uncertain diagonal box and signed state with positive guards; it preserves actual E and OLD-current lag.",
+    "All sixteen exact dyadic endpoint vertices are evaluated at reference K0; e/f full-rectangle >=-1/2 is guarded before using monotonicity.",
+    "Outward min/max of reference values and outward kappa^2 scaling enclose the exact target d_i<=delta; only X is intersected with this bound and proven range.",
+    "Whole-box runner validates integer precision/cap/horizon, covers the entire independent seven-input root source, tests stages0..N with N state advances and performs no subdivision or derivative product.",
+    "Exact terminal inward comparisons are inherited unchanged; guard/horizon failures remain INCONCLUSIVE and no partial trace is called accepted.",
+    "CLI validates required production/math dependencies before evaluation, creates a fresh .work output exclusively, pins generated recipe and rechecks math/source/spec after evaluation.",
+    "Complete state trace and its hash are written; independent replay and physical Lean binding are explicitly marked pending.",
+    "Independent controls use literal raw positive-profile Fraction AD, include signed ordinary derivative signs, 16 reference vertices/interior grids, unequal diagonal vertices and an interior parameter, old-lag preservation, uncertain-parameter prefixes and invalid guards/stage0."
+  ],
+  "scope": "Prototype source gate only. No source import, interval value, point control, trace, cover, compiler or solver was executed by Agent4; no passing whole-box result is asserted."
+}

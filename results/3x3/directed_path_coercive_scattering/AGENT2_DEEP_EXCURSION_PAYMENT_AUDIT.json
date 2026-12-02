@@ -1,0 +1,23 @@
+{
+  "recorded_utc": "2026-11-17T11:00:23.157021+00:00",
+  "reviewer": "Agent2",
+  "status": "FULL_MATHEMATICAL_ACTUAL_HISTORY_CONSTANT_AND_SCOPE_PASS",
+  "source": {
+    "path": ".work/agent4-path-deep-excursion-kinetic-payment.md",
+    "sha256": "bfd2e9dcde8781b37641e60477e12f418c48208c30899fecae7a58b25ab69654",
+    "sections": 5,
+    "lines": 202
+  },
+  "checks": [
+    "Actual q>=2 at two consecutive states forces both U in(4/5,1), giving the SAME bare a in(16/25,5/4) and exact outer force f with rational bounds16/33<f<5/3.",
+    "Unqualified first entry is excluded; depth y_e<v and y_s<2v, with remaining inward rectangle sum<=v_s^2/(2m), have correct current/next indices.",
+    "Outgoing square-energy increments through the last inside state sum against actual displacement; the exit force is charged separately, yielding55/16,20/3 and16 with the claimed5/3 addition.",
+    "The multiplicity-sensitive inequalities v<=3L_e+log6 and v_s<=1.5(L_e+log7)+.5log(5/4) use honest produced states, the universal trace7 and nonnegative product-entropy gain.",
+    "At actual exit the postcross1/6..38 comparison gives L_E<=D_E/3+log40+log6/3. All subsequent rational sqrt/log estimates prove31/32 L_e+60, including the single-state deep visit.",
+    "Only one actual finite declared deep block is paid; outside portions, bounded-gap exact loss and positive wrap are not inferred."
+  ],
+  "execution": {
+    "compiler_solver_numeric_symbolic_production_imports": 0,
+    "frozen_source_changes": []
+  }
+}

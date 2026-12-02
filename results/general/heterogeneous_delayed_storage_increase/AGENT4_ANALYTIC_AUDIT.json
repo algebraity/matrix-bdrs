@@ -1,0 +1,24 @@
+{
+  "reviewer": "Agent4",
+  "recorded_utc": "2026-11-17T09:13:59.002911+00:00",
+  "source": ".work/agent2-heterogeneous-actual-trace-guard.md",
+  "source_sha256": "e5621eb2e4b07ac83ca8a503a6a6679567424e904c564a8d5cb15a51f5928018",
+  "source_lines": 172,
+  "status": "FULL_SIX_SECTION_ANALYTIC_ACTUAL_HISTORY_AND_CANONICAL_GAUGE_PASS",
+  "checks": [
+    "Recomputed normalized y,z, matching pi and exact produced w(M),p(M), with w limit (1,epsilon^-1,2/(3-epsilon)).",
+    "Bounds p0<3epsilon, epsilon<p2<3epsilon and p1<3 give N<-1/8 and 0<D<4epsilon; hence M log(A/B)->N/D<-625/2.",
+    "SAME-current rho identity, exact pi-mean one, and Dlog expansion make both high-clock entropy contributions vanish after multiplying by M. Third limit R satisfies epsilon^2/2<R<2epsilon^2<1, so entropy limit<50 by explicit exponential-series log bounds.",
+    "Therefore lim M L<-525/2, a strict eventual increase of this actual delayed storage, not an evaluated finite-M orbit or global nonconvergence.",
+    "Exact positive seeds Q1=q^2/z,Q0=Q1^2/y generate bare0=y,Q2=q,bare1=z,Q3=S_H(z); both storage values use actual denominators after one produced output.",
+    "For literal canonical original realization Hprime=H*diag(Q1),v=Q1/Q0, exact e=Q1 column gauge maps canonical seeds to those H seeds. The storage is pulled back; no raw Hprime trace coefficient identity or ungauged canonical Q1=ones is asserted.",
+    "Common original C cancels from both target marginals; rational positive integer M gives entirely rational entries and auxiliary. Published weighted/uniform statements are unchanged."
+  ],
+  "limits": [
+    "This rejects ONE universal pointwise heterogeneous-storage sign, even on the exact produced-prior domain.",
+    "No finite M threshold/value, infinite increasing history, periodic orbit or convergence counterexample is proved.",
+    "No deeper image target, code, numerical or solver run was used.",
+    "Actual cumulative payment or another closed mechanism remains open."
+  ],
+  "execution": "Full source review, hand algebra and digest only."
+}

@@ -26,3 +26,6 @@ bounded physical trajectories alone do not remove these mismatches
 or prove the unpaid cumulative projection bound. This was a bounded
 primary-source comparison, not a complete proof review or exhaustive
 literature search.
+
+Update17 November2026: the requested bounded v3 refresh and licensed
+unmodified reference copy are recorded in [REVIEW_20261117.md](REVIEW_20261117.md).

@@ -1,0 +1,31 @@
+{
+  "recorded_utc": "2026-11-17T09:11:43.922775+00:00",
+  "reviewer": "Agent2",
+  "status": "PASS_FULL_152_LINE_COMPONENT_MATHEMATICAL_SEMANTIC_AND_ACTUAL_INSTALLED_API_SOURCE_GATE",
+  "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedSqrtResponse.lean",
+  "sha256": "113dc4ca24580f47b39d7306fc2094348a87f6ab5bd613a9bc7dd3c7275dc6ee",
+  "lines_fully_read": 152,
+  "checks": [
+    "Definitions are literal scalar h and its displayed slope, for ALL realx,b>=0,V>=1/(1+b). Base/radicand/positive sqrt guards are derived without restricting x or excluding b0.",
+    "Actual product/quotient/sqrt HasDerivAt chain independently checked; the exact square identity and b*u=b+b^2x^2 reduce raw derivative to the public slope. No V derivative is used.",
+    "The endpoint completed square and exact Q(V)-Q(V0) identity match the fully gated route. S>=1 andV>=1/S give nonnegative difference bracket; derived S^2N^2>=D and positive-square comparison prove slope>=1/S.",
+    "StrictMono uses the actual derivative equal to the proved slope and positive1/S. Global installed MVT gives both-order real gaps; squared estimate uses explicitly nonnegative sides and swaps endpoints correctly.",
+    "Four printed theorem names/statements match the required component API; actual source contains no custom assumption or dynamic/force/variance premise.",
+    "Read owner48686 consumedEXIT0/zero diagnostic/four exactStd3 evidence without executing it. This is a component source review only, not a whole closure or independent cold."
+  ],
+  "installed_import_api_pins": {
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Sqrt.lean": "38c916b763ade8ed7174488bad31aee40735d03877a1bf9e540c1cf0107ec1ab",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/MeanValue.lean": "c709349e7ba8af5e2a959c1b40db6b6ba7e4b853e89afa3de30db8699d302f5d",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/Inv.lean": "97bf4871f60ae5571aa9e1f84be6ccdc5bb7dfbfee5517fb7c927e9d5591947d",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/Pow.lean": "b2781c21c39de75badfc2a305a9f848c32329e384bb9e9f3ea220b3b41ce10ea"
+  },
+  "closed_before_code_route": {
+    "path": "proofs/general/weighted_diagonal_dominant_convergence/FORMAL_ROUTE.md",
+    "sha256": "8a4d0a08174d63f8735ef56951f084d612137ae3024a9aa2a55858f042e90b58"
+  },
+  "owner_incremental_evidence": {
+    "path": ".work/root-weighted-sqrt-compile-receipt.json",
+    "sha256": "cae7f3f72b1b1a56026e75e5bf87f6323034bc6f0470e2fa39b199a73a280572"
+  },
+  "execution": "Source/API text reading, stdlib hashing and audit serialization only. No compiler, project import, solver, coefficient program, interval/control or orbit execution."
+}

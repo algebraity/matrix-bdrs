@@ -1,0 +1,35 @@
+{
+  "recorded_utc": "2026-11-17T23:40:27.241982+00:00",
+  "status": "ALL_THREE_FULL_ACTUAL_MATH_HISTORY_PROBABILITY_AND_REFERENCE_TRANSPORT_GATES_CLOSED",
+  "source": {
+    "path": ".work/agent3-soft-half-root-finite-probability-and-reference-transport.md",
+    "sha256": "bf7bdf91c03c1cc86e021abcf577af2a27ef420300c7f0140acf1da52eec419b",
+    "lines": 403
+  },
+  "author": {
+    "path": ".work/agent3-soft-half-root-finite-probability-and-reference-transport-author-check.json",
+    "sha256": "a37e2da517cc731d99a95ca0f53e70e85fe6a8d7c2b16c15c3040a34e832e8a5",
+    "lines": 71
+  },
+  "full_peer_reviews": [
+    {
+      "path": ".work/root-soft-half-root-finite-probability-and-reference-transport-audit.json",
+      "sha256": "8275bc8507a0318771df273286a1d9950843c69f9d75bbd1c60489b4579c6bd1",
+      "lines": 74
+    },
+    {
+      "path": ".work/agent2-soft-half-root-finite-probability-and-reference-transport-audit.json",
+      "sha256": "ce9a05d2cdd46433fd6f69c691721e10a51e1c5d50442e8d302c6fa638186abb",
+      "lines": 75
+    },
+    {
+      "path": ".work/agent4-soft-half-root-finite-probability-and-reference-transport-audit.json",
+      "sha256": "023623125dad73e9e83c46c0c312c2173817e891cbf95037453274f6fec7881f",
+      "lines": 89
+    }
+  ],
+  "scope": "Finite BOTH-orientation uniformaverage/RMS proper-probability Bregman contraction on SAME honest states; exact harmonic/arithmetic odd-gradient reset; fixed original full-channel reset and small same-loss frozen/coherent POSTERIOR repair. Every real momentum/KL three-point cross and column-marginal transport retained, including O(1) frozen/coherent COLUMN discrepancy. No signed wholeH/Port/modelreset gain, target uniformization or second budget.",
+  "mathematical_native_execution": false,
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "universal_at_most_four_row_direction_convergence": "OPEN"
+}

@@ -1,0 +1,64 @@
+{
+  "status": "PASS_FULL_BEFORE_CODE_MATH_AND_INSTALLED_API_GATE",
+  "reviewer": "Agent4",
+  "reviewed_utc": "2026-11-17T04:07:47.060365+00:00",
+  "source": "proofs/3x3/diagonal_trace_convergence/FORMAL_ROUTE.md",
+  "sha256": "8ee62c41125a161fa469fd1a58ef72573190407fbe8f5b4b18b449f1fdd63fe6",
+  "sections_read": 10,
+  "lines_read": 433,
+  "checks": [
+    "The final entrywise criterion on the ROW-NORMALIZED actual H derives all positivity, beta<1, actual raw bounds and positive detector constants; original targets C/3 and arbitrary auxiliary are retained.",
+    "Raw cumulative trace indices k,currentQ(k+2),paper n=k+2,originaltime k+1 are consistent with every original mass/product identity. Centered logs are never substituted into unnormalized trace identities.",
+    "The full Frechet potential gradient/Hessian are actual finite posterior covariance sums. Exact13 active support classification, retained-row covariance3-L1 comparison and path/one-row norm bounds derive the global7/8 curvature, with strictness only on the mean-zero plane.",
+    "Global contraction z->x+G(z) yields Y and inverse U=id-G with8-Lipschitz bound on ambient EuclideanL2. The translated maximizer gives both W convex supports directly; no inverse derivative, Fenchel theorem, constrained domain or external scaling equilibrium is assumed.",
+    "The softmax covariance derivative yields full operator Lipschitz9/2 and Taylor9/4. The SAME actual raw masses give G(z)=d0(g), inverse error18g^2, and endpoint W support plus exact kinetic expansion gives outgoing-slow loss g^2/4.",
+    "Terminal energy<=2^-16 derives nextvelocity33/4096<1/72 and invariance. Compact completion correctly uses TWO consecutive forces: simultaneous zero forces imply equal stationary bare inputs, x=y, and a fixed pair. Cluster existence and strict stationary uniqueness then derive fixedpoint existence and whole-tail convergence.",
+    "Cycle-flow cancellation is an actual three-pair/one-triangle bound; residual DAG levels bound total mass by divergenceL1. Together with the exact N-force kinematic telescope it derives first-output terminal entry from a small-force block.",
+    "The raw three-column product maximization and elementary exp/log estimates give the explicit avoiding-block KL floor d^2/72. Positive actual delayed trace and exact signed circulation identity yield every-stepKL-4chi; bounded-below Gamma pays fixed errors and forces finite entry.",
+    "Actual original diagonal formula includes Hjj and cancels it exactly under Kij=Hij/Hii. The SAME originalH recurrence and deterministicseed feed frozen R1_original directly, giving positive factors and BOTH original equal-total margins without a supplied universal transfer hypothesis.",
+    "Installed Contracting fixedpoint/completeness, full differentiable MVT, HasGradientAt/Riesz, Euclidean L2 and compact unique-cluster API types were read, as was the exact R1_original statement. No compiler or new Lean source is certified by this route gate."
+  ],
+  "pins": [
+    {
+      "path": "proofs/3x3/diagonal_trace_convergence/FORMAL_ROUTE.md",
+      "sha256": "8ee62c41125a161fa469fd1a58ef72573190407fbe8f5b4b18b449f1fdd63fe6"
+    },
+    {
+      "path": "proofs/3x3/diagonal_trace_convergence/PROOF.md",
+      "sha256": "35135063a166b238325abe4c22277cbfcc5a14ab69ffe8005529d267045da092"
+    },
+    {
+      "path": "proofs/3x3/global_near_diagonal_convergence/EXPLICIT_CURVATURE_BOUND.md",
+      "sha256": "17ce568014c473030256fadd2f1a11beb129acca454181c6047bf5144dc14c66"
+    },
+    {
+      "path": "results/general/produced_posterior_kinetic_payment/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb"
+    },
+    {
+      "path": "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "sha256": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8"
+    },
+    {
+      "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/MetricSpace/Contracting.lean",
+      "sha256": "078df008c514927dd5f581a458cf95f5d66823f5324173db816ddbd1bf4ebcc5"
+    },
+    {
+      "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/MeanValue.lean",
+      "sha256": "0f10e5afeb80809192b023486b09e98939d0a6bd0920ab3882bddb41a715d947"
+    },
+    {
+      "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Gradient/Basic.lean",
+      "sha256": "52a94655b439839348d23602e2e71d2b696a99b5ce45e03a21a17d602230342f"
+    },
+    {
+      "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+      "sha256": "09f7411be71df0ce97a761db4551b3d9cf090fd5d771492a570dfa8b6c1de57a"
+    },
+    {
+      "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/Compactness/Compact.lean",
+      "sha256": "7ef84d960ea9d82555538957ff85cdfefd5e1814f626e95d5477810450c2cfd6"
+    }
+  ],
+  "execution": "Full paper and actual local API source review/hash inspection only; no Lean compiler, source import, arithmetic-control, numerical, interval or solver execution."
+}

@@ -1,0 +1,29 @@
+{
+  "status": "PASS_BEFORE_CODE_ROUTE",
+  "utc": "2026-11-17T01:59:26.304301+00:00",
+  "reviewer": "Agent4",
+  "proof": "proofs/general/finite_iterate_convergence_certificate/FORMAL_TERMINAL_ENTRY_ROUTE.md",
+  "sha256": "354f8ee52625c7399cca41ba505605f51573d0ce6c72d10b21e7efd8572677f0",
+  "sections_full_read": 12,
+  "lines_full_read": 513,
+  "checks": [
+    "Literal Fin3 independent-diagonal family, all ORIGINAL equal uniform totals and SAME K/v; fixed anchored MAX pair norm and exact closed I^4 correspondence.",
+    "Endpoint-sign finite-vector L1 path lemma avoids a dimension factor and uses only segment differentiability/positivity.",
+    "Actual pi/alpha derivatives give state8 and parameter12 row-sum sensitivities; reference B0, 5/16 and15/16 physical Frechet bounds correct.",
+    "Center-drift alternative uses log(1+z)<=z and32z=1/16896<1/10001<=logT; same strict a/16 constants without changing canonical paper.",
+    "Explicit local invariance and F^2 contraction retain zero mode and all residues; local theorem derives actual stability rather than assumes it.",
+    "Actual signed conjugacy/small eta/full four-state absorber and ordinary DG are separated from log derivatives.",
+    "Signed outward arithmetic/whole exact parameter domain/rounded parameter extension, full-Y DG and exact p+1 state center semantics are explicit.",
+    "Full seven-coordinate closed binary tree, stages0..N and N state advances, literal inward terminal inequalities, common local limit and SAME-original R1 completion.",
+    "Production438dc verifier/export binding explicitly PENDING: semantic interval traces or PASS/digest are not silently trusted; a kernel-checkable evaluator or complete expression tree is required.",
+    "Fixed-thick-base compactness/jointC0/refinement completeness is distinct from soundness and supplies no numerical global radius."
+  ],
+  "installed_primary_API_sources_read": {
+    "Analysis/Calculus/Deriv/MeanValue.lean": "Convex.image_sub_le_mul_sub_of_deriv_le: ContinuousOn closed convex D, DifferentiableOn interior D and scalar derivative bound there; no global differentiability needed.",
+    "Analysis/Calculus/MeanValue.lean": "norm_image_sub_le_of_norm_deriv_le_segment_01': HasDerivWithinAt on[0,1], derivative-norm bound on[0,1); Convex.lipschitzOnWith_of_nnnorm_hasFDerivWithin_le: full convex-set HasFDerivWithinAt and nnnorm bound.",
+    "Analysis/SpecialFunctions/Log/Basic.lean": "Real.log_le_sub_one_of_pos and Real.one_sub_inv_le_log_of_pos require only strict positive scalar."
+  },
+  "all_twenty_six_entry_source_pins_held": true,
+  "execution": "Full route, literal production/dependency source reads and installed Mathlib API source reads; hand mathematics/hash checks only. No new Lean source/compiler, interval/evaluator/control/trajectory/solver execution.",
+  "scope": "Implementation route gate only; no local Lean theorem or concrete global arithmetic certificate is declared already proved by this route."
+}

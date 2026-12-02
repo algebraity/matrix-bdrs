@@ -1,0 +1,34 @@
+{
+  "recorded_utc": "2026-11-17T17:34:14.212093+00:00",
+  "reviewer": "Agent2",
+  "status": "INDEPENDENT_PUBLICATION_SCOPE_ALL_PINS_EXACT_COPIES_DEPENDENCIES_AND_LINKS_PASS",
+  "manifest": {
+    "path": "results/general/two_group_quiet_clock_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+    "sha256": "ad365af38bd6f32c8dc854532d97f8a7692937ff9fb73617cd6aa6b44ce9b07c"
+  },
+  "new_pins_checked": 15,
+  "exact_public_copies_checked": 5,
+  "direct_dependencies_checked": 6,
+  "local_report_links_checked": [
+    "../../../proofs/general/two_group_quiet_clock_convergence/PROOF.md",
+    "FINAL_MATH_GATES.json",
+    "PUBLIC_SOURCE_EQUIVALENCE.json",
+    "VERIFICATION.md",
+    "ANALYTIC_SOURCE_MANIFEST.json",
+    "../row_clock_convergence_reductions/REPORT.md"
+  ],
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "prior_packet_independent_check": {
+    "path": "results/general/row_clock_convergence_reductions/AGENT2_PUBLICATION_CHECK.json",
+    "sha256": "4546af990977f1df8d49bf2094e5e4ab18f68cb30e9c3891b533187c7c88c8a1",
+    "old_scope": "23 pins/13 copies/37 prior manifests1772 overlapping entries already checked in the same review interval; no mathematical reruns"
+  },
+  "semantic_review": [
+    "Full REPORT and VERIFICATION read. The253-line all-rank criterion fixes <=2 ORIGINAL row groups; a sufficiently quiet actual block or zero subsequential average is a hypothesis, never assumed automatic. Constants are model-only qualitative.",
+    "All3pair+singleton or7four-row partitions have failure excitation; differing excitation times are explicit. The conditional chain uses NEXT actual group masses totaling Rg, with no target-column substitution or extra loss.",
+    "Every original positive start, arbitrary positive equal-total targets, same original matrix/factors/BOTH margins and aperiodic histories are covered conditionally. Specialized Lean PENDING and universal five-row lower bound OPEN.",
+    "All5 published proof/receipt copies equal the fully reviewed private sources. Historical pending headers and finalgates are separated. No frozen source/README mutation or math replay."
+  ],
+  "mathematical_program_solver_CAS_compiler_project_import_or_numerical_execution": false,
+  "errors": []
+}

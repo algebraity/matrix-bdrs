@@ -1,0 +1,21 @@
+{
+  "recorded_utc": "2026-11-17T02:57:47.274586+00:00",
+  "status": "PASS_COMPLETE_INDEPENDENTLY_REPLAYED_INTERVAL_ENTRY_CERTIFICATE",
+  "source_manifest_sha256": "9fa10ddb1e5b146b3d9e1c3cb817f997985cb30aab7772504f8298f0508b08a3",
+  "source_files": 38,
+  "all16_math_files_directly_authenticated": true,
+  "all132_prior_Lean_and20signed_and26entry_source_pins_held": true,
+  "receipt_hashes": {
+    "ROOT_VERTEX_REPLAY_IMPLEMENTATION_SOURCE_AUDIT.json": "45208f48614839acb66a1bcd5a9969e408f2436e9f9cecf420fe1fe80d7800bd",
+    "AGENT2_VERTEX_REPLAY_IMPLEMENTATION_SOURCE_AUDIT.json": "a8c7b55abe07e337658409f5c5615d23d9319f528e534db6f38508750e2ce614",
+    "AGENT4_VERTEX_REPLAY_IMPLEMENTATION_SOURCE_AUDIT.json": "95e0e5edac3132db0e70e136ed262fd68491045d8cf1685c4b6ed9c31505b5f8",
+    "AGENT4_VERTEX_REPLAY_FROZEN_CHECK.json": "8caeb81091060e90ce77a134c5a23266915262985428e2cf88a9d6edc3df33f0",
+    "VERTEX_CONTROLS.json": "1d87eed199996d69be013432227636b178f15beb252f6605f1003c7ec35a6d09",
+    "VERTEX_REPLAY_CONTROLS.json": "14ddc847546f5139ce95ee185a3ad40ab9fee262664b3b8e76ed2d0aa2fe6564",
+    "VERTEX_ROOT_TRACE_CANDIDATE.json": "5e14b06925094dfccef8ab5e95b2afceb27bbe34b2c91ece7651e678c810037a",
+    "VERTEX_INDEPENDENT_REPLAY_RESULT.json": "bc0fdb1b6d4e53ae7d87dee87833f3b910525287a30456d7b2107078a9837f4d"
+  },
+  "exact_scope": "Specified3x3 K0+diag(d), ALL independent0<=d_i<=2^-20, every positive original auxiliary start, BOTH uniform original marginals C/3 at arbitrary C>0. All112links/all113boxes/all16referencevertices and literal I checked independently using unroundedFraction intervals. Safe114entry fromarbitrarypositivepair.",
+  "completed_specialized_Lean_client": false,
+  "unrestricted_rank_three_convergence": false
+}

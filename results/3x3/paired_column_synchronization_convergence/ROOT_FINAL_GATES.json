@@ -1,0 +1,38 @@
+{
+  "recorded_utc": "2026-11-17T13:52:11.515911+00:00",
+  "status": "PASS_COMPLETE_SPECIALIZED_FORMAL_FAMILY_AND_GENERIC_SECTOR_ALL_REQUIRED_SOURCE_AND_TWO_CANONICAL_COLD_GATES_CLOSED",
+  "manifest": {
+    "path": "results/3x3/paired_column_synchronization_convergence/LEAN_SOURCE_MANIFEST.json",
+    "sha256": "1f75c0bc504993c4ff167d82b903ad250d08773899772feb1723fb8b93fa130b"
+  },
+  "root_rebuild": {
+    "path": "results/3x3/paired_column_synchronization_convergence/ROOT_LEAN_REBUILD.json",
+    "sha256": "588ff436ac690e176eca3b94770a5c913b73349f581a9c6b3b34712efb691c37"
+  },
+  "author_rebuild": {
+    "path": "results/3x3/paired_column_synchronization_convergence/AGENT3_LEAN_REBUILD.json",
+    "sha256": "853b21b51987e4c7ba629d7383c6144b0f1a5b1ca27317d011df2a0116d3d385"
+  },
+  "author_independent_both_build_reconciliation": {
+    "path": "results/3x3/paired_column_synchronization_convergence/AGENT3_BOTH_BUILD_RECONCILIATION.json",
+    "sha256": "7d4ccf1f3fe64b59d5d5a2228e762faca13dccb808066e73cba521abfe2a3881"
+  },
+  "modules_in_each": 136,
+  "frozen_files_in_main_and_each_copy": 155,
+  "new_sources": 11,
+  "new_lines": 1523,
+  "raw_axiom_reports_each": 383,
+  "unique_axiom_reports_each": 381,
+  "all36_named_tops_exact_Std3": true,
+  "all136_objects_and_full_raw_logs_byte_identical": true,
+  "common_log_sha256": "bd76c5bcfb13cce9fd57eed1fe0fa7c69c63246a37a451af8e06c452b4dbf794",
+  "main_source_gate": {
+    "path": "results/3x3/paired_column_synchronization_convergence/ROOT_FINAL_SOURCE_GATES.json",
+    "sha256": "e4facf1e6e4a10b36f6c9c455e25cff556bdc4b91dc64350601a1cef688aa52e"
+  },
+  "prior_references_held": 1292,
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "scope": "Generic ANY positive finite nonempty-row m-by-3 kernel at positive equal-total individual targets and arbitrary real anchored/current-previous positive pair: literal ALL-input fixed-pair sign-preserving log gain in [0,11/16] implies whole SAME-history/original convergence and BOTH margins. Concrete literal K=[[a,1,1],[1,a,1],[1,1,e]], ANY a,e>0 with (abs(a-1)/(a+1))^2<=11/16, ANY original total C>0/uniform C/3 targets, ALL positive original auxiliary: criterion derived, explicit positive root/profile/scaling limit. Includes a<1, all e>0, rank loss/indefinite matrices, interval1/5<=a<=5, old positive enhancement thin client, arbitrary positive row/column gauges and simultaneous permutations. No supplied fixed point, local basin, rank, entry, work, velocity or tail premise in concrete tops. Unrestricted positive small-shape goal remains open.",
+  "general_thread_goal": "ACTIVE_UNRESTRICTED_POSITIVE3x3_3xn_mx3_OPEN",
+  "required_remaining_for_this_formal_family": "Only separate public formal-report/validation-note publication with honest scope; no source edit or rebuild required."
+}

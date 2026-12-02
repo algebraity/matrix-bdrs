@@ -1,0 +1,18 @@
+{
+  "status": "CLOSED_ALL_THREE_INDEPENDENT_FULL_ANALYTIC_GATES",
+  "recorded_utc": "2026-11-17T14:27:09.524511+00:00",
+  "proof": {
+    "path": "proofs/general/rank_free_force_radial_transport_correction/PROOF.md",
+    "sha256": "848825a01136e2d9aff9a5587a00ecb512f26fd4503aea5f26674510e837c7ed",
+    "lines": 169,
+    "sections": 4
+  },
+  "reviews": {
+    "ROOT_ANALYTIC_AUDIT.json": "6cebf8951848a7f1eba3350474c8311cd1d363e2cfee351767da877b57ae4d00",
+    "AGENT2_ANALYTIC_AUDIT.json": "22eb82e00c749df51089252ac1e2a6e620a3ca44ebcb0e5cbb821f93f8115302",
+    "AGENT4_ANALYTIC_AUDIT.json": "05da1ed47e0b920d6588555fbf027308e8506546c8ebfb2c4f3545dd857e10e0"
+  },
+  "paid": "sum(T-T_rad)=C_end-C_start,0<=C<=B^2/4, no loss spent",
+  "unpaid": "Radial work remains tied to actual force/power/Jeff; no scalar dynamics inference or general convergence.",
+  "formal_verification": "PENDING; no specialized Lean requested or compiler run."
+}

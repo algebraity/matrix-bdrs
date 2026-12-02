@@ -1,0 +1,42 @@
+{
+  "recorded_shutdown_utc": "2026-11-18T00:28:02.335515+00:00",
+  "agent": "Agent4 /root/agent4_literature",
+  "closeout_order_utc": "2026-11-18T00:20:25+00:00",
+  "hard_deadline_utc": "2026-11-18T00:50:25+00:00",
+  "research_stopped": true,
+  "new_research_after_order": false,
+  "current_owned_native_jobs": [],
+  "current_owned_interactive_sessions": [],
+  "current_owned_running_exec_cells": [],
+  "ownership_check_basis": "Own session/tool history and current checkpoint; no global process-list inspection and no foreign handle access. Historical mathematical jobs are terminal and documented; none was restarted.",
+  "job_shutdown_action": "No confirmed owned live job required termination.",
+  "foreign_jobs_polled_or_controlled": false,
+  "consumed_terminal_handles_repolled": false,
+  "closeout_execution": "Bounded file reads, hashes, JSON and Markdown only; no numerical, symbolic-mathematics, solver, interval or compiler process.",
+  "report": {
+    "path": "results/general/campaign_closeout_20261118/AGENT4_RESEARCH_CLOSEOUT.md",
+    "sha256": "f07ef5d42d5094609d44704e677a42671f513687f489fc56beded96ab8b975cb",
+    "bytes": 35536,
+    "lines": 172,
+    "all_local_links_resolve": true
+  },
+  "source_inventory": {
+    "path": "results/general/campaign_closeout_20261118/AGENT4_SOURCE_INVENTORY.json",
+    "sha256": "e751731f78e0ca88b508f25104ec73cfdd9eb73a25ef55a02dfd3c104fc10d49"
+  },
+  "README": {
+    "sha256": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+    "expected_sha256": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+    "held": true,
+    "edited": false
+  },
+  "frozen_proofs_manifests_or_receipts_edited_for_closeout": false,
+  "git_commit_merge_or_push_performed": false,
+  "new_closeout_artifacts_only": [
+    "AGENT4_RESEARCH_CLOSEOUT.md",
+    "AGENT4_SOURCE_INVENTORY.json",
+    "AGENT4_SHUTDOWN.json"
+  ],
+  "universal_at_most_four_distinct_row_direction_convergence": "OPEN",
+  "next_action": "Send report and shutdown paths to Root, end turn, and remain idle under the user closeout order."
+}

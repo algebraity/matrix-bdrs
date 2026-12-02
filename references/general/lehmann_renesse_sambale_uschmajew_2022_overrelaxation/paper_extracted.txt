@@ -1,0 +1,597 @@
+Unmodified PDF text extraction; all 595 indexed lines. Article authors: Tobias Lehmann, Max-K. von Renesse, Alexander Sambale, Andre Uschmajew. DOI 10.1007/s11590-021-01830-0. Copyright The Author(s) 2021, licensed CC BY 4.0 https://creativecommons.org/licenses/by/4.0/. Original PDF: https://link.springer.com/content/pdf/10.1007/s11590-021-01830-0.pdf . Extractor control characters/line wraps retained; figures are not reproduced. This is a text extraction, not the original PDF bytes.
+
+L0@P0: Optimization Letters (2022) 16:2209–2220
+L1@P0: https://doi.org/10.1007/s11590-021-01830-0
+L2@P0: ORIGINAL PAPER
+L3@P0: A note on overrelaxation in the Sinkhorn algorithm
+L4@P0: Tobias Lehmann1 · Max-K. von Renesse1 · Alexander Sambale1 ·
+L5@P0: André Uschmajew2
+L6@P0: Received: 20 February 2021 / Accepted: 3 November 2021 / Published online: 14 December 2021
+L7@P0: © The Author(s) 2021
+L8@P0: Abstract
+L9@P0: We derive an a priori parameter range for overrelaxation of the Sinkhorn algorithm,
+L10@P0: which guarantees global convergence and a strictly faster asymptotic local convergence. Guided by the spectral analysis of the linearized problem we pursue a zero cost
+L11@P0: procedure to choose a near optimal relaxation parameter.
+L12@P0: Keywords Sinkhorn algorithm · Matrix scaling · Overrelaxation · Optimal transport
+L13@P0: 1 Introduction and statement of result
+L14@P0: The Sinkhorn algorithm is the benchmark approach to fast computation of the entropic
+L15@P0: regularization of optimal transportation [1]. Ultimately, one is faced with the following
+L16@P0: numerical problem: Given two probability vectors a ∈ Rm
+L17@P0: +, b ∈ Rn+ and a matrix
+L18@P0: K ∈ Rm×n + , the goal is to find a pair of vectors (u, v) ∈ Rm
+L19@P0: + × Rn+ such that
+L20@P0: u ◦ Kv = a and v ◦ KTu = b, (1)
+L21@P0: where x ◦ y denotes the componentwise multiplication (Hadamard product) of vectors
+L22@P0: of equal dimension. Here R+ refers to the positive reals. We assume min(m, n) ≥ 2.
+L23@P0: In the standard Sinkhorn algorithm an approximating sequence (u,v) starting
+L24@P0: from an initial vector v0 ∈ Rn
+L25@P0: + is constructed via the update rule
+L26@P0: u+1 = a
+L27@P0: Kv
+L28@P0: ,v+1 = b
+L29@P0: KTu+1
+L30@P0: ,
+L31@P0: B André Uschmajew
+L32@P0: uschmajew@mis.mpg.de
+L33@P0: Max-K. von Renesse
+L34@P0: renesse@uni-leipzig.de
+L35@P0: 1 Universität Leipzig, Fakultät für Mathematik und Informatik, Augustusplatz 10, 04109 Leipzig,
+L36@P0: Germany
+L37@P0: 2 Max Planck Institute for Mathematics in the Sciences, 04103 Leipzig, Germany
+L38@P0-1: 1232210 T. Lehmann et al.
+L39@P1: where x
+L40@P1: y denotes the componentwise division of vectors of equal dimension. It is a
+L41@P1: classic result by Sinkhorn [2] that for any initial point v0 ∈ Rn
+L42@P1: + the algorithm converges
+L43@P1: to a solution (u∗,v∗) of (1), which is unique modulo rescaling (tu∗, t−1v∗), t > 0.
+L44@P1: Moreover, the convergence, e.g. of suitably normalized iterates u/u and v/v,
+L45@P1: or using other equivalent distance measures like the Hilbert metric, is R-linear with
+L46@P1: an asymptotic rate at least (K)2, where (K)< 1 is the Birkhoff contraction ratio
+L47@P1: defined in (8) further below [3]. See also [4] for an overview.
+L48@P1: In this note we discuss a modified version of the Sinkhorn algorithm employing
+L49@P1: relaxation, which was recently proposed in [5,6]. It uses the update rule
+L50@P1: u+1 = u1−ω  ◦
+L51@P1:  a
+L52@P1: Kv
+L53@P1: ω
+L54@P1: ,v+1 = v1−ω  ◦
+L55@P1:  b
+L56@P1: KTu+1
+L57@P1: ω
+L58@P1: , (2)
+L59@P1: where ω> 0 is are suitably chosen relaxation parameter, and exponentiation is understood componentwise. In a log-domain formulation such as (7) further below, the
+L60@P1: relation to the classic concept of relaxation in (nonlinear) fixed point iterations will
+L61@P1: become immediately apparent. Note that the iteration (2) still has the solution of (1) as
+L62@P1: its unique (modulo scaling) fixed point. As illustrated in [5,6], choosing the parameter
+L63@P1: ω larger than one can significantly accelerate the convergence speed compared to the
+L64@P1: standard Sinkhorn method, which sometimes can be slow. For optimal transport, such
+L65@P1: an improvement could be in particular relevant in the regime of small regularization,
+L66@P1: or when a high target precision is needed, such as in applications in density functional
+L67@P1: theory [7].
+L68@P1: While global convergence for ω = 1 is not obvious anymore, local convergence
+L69@P1: of the modified method is ensured for all 0 <ω< 2, and the asymptotically optimal
+L70@P1: relaxation parameter can be determined from its linearization at a fixed point (u∗,v∗).
+L71@P1: In logarithmic coordinates, the linearization of the standard Sinkhorn method has the
+L72@P1: iteration matrix
+L73@P1: M = diag1
+L74@P1: a
+L75@P1: 
+L76@P1: P∗ diag1
+L77@P1: b
+L78@P1: 
+L79@P1: PT
+L80@P1: ∗ , where P∗ = diag(u∗)K diag(v∗). (3)
+L81@P1: The local convergence rate equals the second largest eigenvalue
+L82@P1: 0 ≤ ϑ2 < 1
+L83@P1: of that matrix; see [8]. Note that M has real and nonnegative eigenvalues since it is
+L84@P1: similar to a positive semidefinite matrix, and its largest eigenvalue equals one (the
+L85@P1: eigenvector having constant entries), which accounts for the scaling indeterminacy in
+L86@P1: the problem formulation. For the modified method with relaxation, the local rate is also
+L87@P1: related to ϑ2, which has been worked out in [5] and is summarized in the following
+L88@P1: theorem. For convenience, we provide a brief outline how this result can be obtained
+L89@P1: at the end of Sect. 2.
+L90@P1: Theorem 1 (cf. [5]) Assume ϑ2 > 0. For all choices of 0 <ω< 2 the modified
+L91@P1: Sinkhorn algorithm (2) is locally convergent in some neighborhood of (u∗,v∗). Its
+L92@P1-2: 123A note on overrelaxation in the Sinkhorn algorithm 2211
+L93@P2: asymptotic (R-linear) convergence rate is
+L94@P2: ρϑ (ω) :=
+L95@P2: ⎧
+L96@P2: ⎨
+L97@P2: ⎩
+L98@P2: 1
+L99@P2: 4
+L100@P2: 
+L101@P2: ωϑ + 
+L102@P2: ω2ϑ2 − 4(ω − 1)
+L103@P2: 	2
+L104@P2: , if 0 <ω ≤ ωopt,
+L105@P2: ω − 1, if ωopt ≤ ω< 2,
+L106@P2: (4)
+L107@P2: where
+L108@P2: ωopt = 2
+L109@P2: 1 + √1 − ϑ2
+L110@P2: > 1. (5)
+L111@P2: It holds ρϑ (ω) < 1 for all 0 <ω< 2, and ωopt provides the minimal possible rate
+L112@P2: (independent of the starting point) on that interval, namely
+L113@P2: ρopt = ωopt − 1 = 1 − √
+L114@P2: 1 − ϑ2
+L115@P2: 1 + √1 − ϑ2
+L116@P2: <ϑ2.
+L117@P2: By the above theorem, the optimal relaxation parameter ωopt is always larger than
+L118@P2: one (if ϑ2 > 0). In fact, by the exact formula (4) for the convergence rate, the range
+L119@P2: of ω for which the modified method is asymptotically strictly faster than the standard
+L120@P2: Sinkhorn method, that is, ρϑ (ω) < ϑ2 = ρϑ (1), is precisely the interval
+L121@P2: 1 <ω< 1 + ϑ2. (6)
+L122@P2: However, the value of ϑ2 depends on the solution and is therefore not known in
+L123@P2: advance. To deal with this problem, an adaptive procedure for choosing ω is proposed
+L124@P2: in [5].
+L125@P2: As our contribution, the main goal in this note is to provide an a priori interval for the
+L126@P2: relaxation parameterω for which the modified iteration is both globally convergent and
+L127@P2: locally faster than the standard Sinkhorn method. In Theorem 3 we first prove global
+L128@P2: convergence of the modified method for parameters in the interval 0 <ω< 2
+L129@P2: 1+(K).
+L130@P2: In Theorem 4 we then provide an a priori lower bound ϑ2 ≥ δK,a,b > 0, which
+L131@P2: depends only on the data of the problem, but requires a full rank assumption on K.
+L132@P2: By (6), any ω ∈ (1, 1 + δK,a,b) then satisfies ρϑ (ω) < ϑ2. Taken together this yields
+L133@P2: the following result.
+L134@P2: Theorem 2 Assume rank(K) = min(m, n) ≥ 2. For any 1 <ω< 1 + ϑ2 the asymptotic local convergence rate of the modified Sinkhorn method (2) is faster than for
+L135@P2: the standard Sinkhorn method. For 1 <ω< min 1 + δK,a,b, 2
+L136@P2: 1+(K)
+L137@P2: 
+L138@P2: the modified method is both globally convergent and asymptotically faster than the standard
+L139@P2: method.
+L140@P2: We remark that our derived a priori interval for ω is usually very small, and hence
+L141@P2: our result is of rather theoretical interest. In the relevant cases, when ϑ2 is close to
+L142@P2: one, significant acceleration is achieved only when ω is close to ωopt (which tends
+L143@P2: to two for ϑ2 → 1). A possible heuristic to select a nearly optimal relaxation is to
+L144@P2: approximate the second largest eigenvalue of M based on the current iterate. After a
+L145@P2-3: 1232212 T. Lehmann et al.
+L146@P3: similarity transform, this requires to compute the spectral norm of a symmetric matrix.
+L147@P3: An even simpler approach, as suggested in [5], is to directly estimate ϑ2, and hence
+L148@P3: ωopt, by monitoring the convergence rate of the standard Sinkhorn method in terms of a
+L149@P3: suitable residual. In the final Sect. 4 we include numerical illustrations, which indicate
+L150@P3: that in certain cases such heuristics can be quite precise already in the initial phase of
+L151@P3: the algorithm, resulting in the almost optimal convergence rate at almost no additional
+L152@P3: cost. This confirms that overrelaxation is a simple way to significantly accelerate the
+L153@P3: Sinkhorn method in cases where it is slow. For completeness, we should mention that
+L154@P3: alternative approaches for solving problem (1) and aiming at fast convergence have
+L155@P3: been proposed based on Newton’s method, see, e.g., [9,10] and references therein.
+L156@P3: The convergence analysis of the Sinkhorn method is usually carried out in a logdomain formulation [4]. We choose the closely related framework of compositional
+L157@P3: data space used, e.g., in statistics [11], which we think could be of independent interest
+L158@P3: in this context. In this space, which is introduced in the next section, the Sinkhorn
+L159@P3: algorithm with a positive matrix K reads as a nonlinear fixed point iteration for an
+L160@P3: essentially contractive iteration function, as is known from the Birkhoff–Hopf theorem.
+L161@P3: The main results are then presented in Sect. 3. Let us note that the assumption that
+L162@P3: K has strictly positive entries is not essential for all of the results. While global
+L163@P3: convergence of the standard Sinkhorn method to a unique (up to scaling) positive
+L164@P3: solution (u, v) of (1) can be shown under several weaker assumptions, most notably
+L165@P3: when a = b = 1 and K is square, nonnegative and has total support [12], we require
+L166@P3: the global contractivity of the process in Hilbert metric (which holds for positive K)
+L167@P3: in our proof that global convergence can still be ensured for some ω> 1 (Theorem 3).
+L168@P3: The idea of accelerating convergence by overrelaxation, on the other hand, is very
+L169@P3: general and the local spectral analysis provided by Theorem 1 applies whenever the
+L170@P3: iteration (2) is locally well defined around a (positive) fixed point(u∗,v∗) and ϑ2 < 1.
+L171@P3: Correspondingly, Theorem 4 on a lower bound for ϑ2 does not require K to be positive.
+L172@P3: Hence one has guaranteed acceleration of local convergence for 1 <ω< 1 + δK,a,b
+L173@P3: in several scenarios where K is only nonnegative.
+L174@P3: 2 Formulation in compositional data space
+L175@P3: The problem (1) as well as the Sinkhorn algorithm and its modified variant inherit a
+L176@P3: natural scaling indeterminacy of the variables u and v. It can be therefore formulated
+L177@P3: in a suitable equivalence space. Here we recast the algorithm in the framework of what
+L178@P3: is called compositional data space; see, e.g., [11,13]. To this aim, let
+L179@P3: Cm := Rm
+L180@P3: +/ ∼,
+L181@P3: where
+L182@P3: x ∼ x
+L183@P3:  :⇐⇒ ∃t > 0 : x = tx
+L184@P3: 
+L185@P3: .
+L186@P3-4: 123A note on overrelaxation in the Sinkhorn algorithm 2213
+L187@P4: The resulting equivalence class of x will be denoted by x. One specifies a vector
+L188@P4: addition and a scalar multiplication on Cm via
+L189@P4: x + y := x ◦ y,γ · x := xγ ,γ ∈ R,
+L190@P4: where xγ has the components (xγ
+L191@P4: 1 ,..., xγ
+L192@P4: n ). As a result (Cm, +, ·) becomes a real
+L193@P4: vector space of dimension m −1. In this space we consider the so called Hilbert norm
+L194@P4: xH := log max i,j
+L195@P4: xi
+L196@P4: x j
+L197@P4: ,
+L198@P4: turning (Cm, + , · , ·H ) into a finite dimensional Banach space. Note that this
+L199@P4: norm on the equivalence classes coincides with the well-known Hilbert distance on
+L200@P4: the representatives:
+L201@P4: dH (x, y) =x − yH .
+L202@P4: Similarly we construct a Banach space Cn = Rn
+L203@P4: +/ ∼.
+L204@P4: The modified Sinkhorn algorithm (2) can be interpreted as an iteration in the space
+L205@P4: Cm × Cn and reads
+L206@P4: u+1 = (1 − ω) · u + ω · a − ω · K(v),
+L207@P4: v+1 = (1 − ω) · v + ω · b − ω · KT(u+1), (7)
+L208@P4: where K: Cn → Cm and KT : Cm → Cn are now the nonlinear maps given by
+L209@P4: K(v) = Kv, KT(u) = KTu.
+L210@P4: The convergence of the standard Sinkhorn algorithm (ω = 1) is based on a famous
+L211@P4: result of Birkhoff and Hopf on the contractivity of K and KT. To state it, define the
+L212@P4: quantities
+L213@P4: η(K) := max
+L214@P4: i,j,k,
+L215@P4: KikK j
+L216@P4: K jkKi
+L217@P4: and (K) :=
+L218@P4: √η(K) − 1
+L219@P4: √η(K) + 1
+L220@P4: . (8)
+L221@P4: Then the following holds; for a proof, see, e.g., [14, Theorems 3.5 & 6.2].
+L222@P4: Theorem (Birkhoff–Hopf) For any K ∈ Rm×n + and v, v
+L223@P4:  ∈ Rn
+L224@P4: + let (K) be defined
+L225@P4: as above. Then
+L226@P4: sup
+L227@P4: v,v
+L228@P4: ∈Rm
+L229@P4: +
+L230@P4: dH (Kv, Kv
+L231@P4: )
+L232@P4: dH (v, v
+L233@P4: ) = (K).
+L234@P4: Note that (K) = (KT)< 1. As a result, both K and KT are contractive maps in
+L235@P4: the Hilbert norm with Lipschitz constant (K), which is also called the Birkhoff contraction ratio of K. Based on this, it is not difficult to establish the global convergence
+L236@P4: of the standard Sinkhorn algorithm in the space Cm × Cn at a rate O((K)2).
+L237@P4-5: 1232214 T. Lehmann et al.
+L238@P5: It is important to emphasize that studying the convergence in Cm × Cn, that is,
+L239@P5: convergence of equivalence classes, is sufficient for understanding the method in
+L240@P5: Rm
+L241@P5: + × Rn+. Indeed, a pair (u∗,v∗) is a fixed point of (7) if and only if for any choice
+L242@P5: of representatives (u∗,v∗) there exist λ,μ such that λu ◦ Kv = a and μv ◦ KTu = b.
+L243@P5: From 1T
+L244@P5: ma = 1Tnb (here 1 denotes a vector of all ones) it follows that λ = μ, and
+L245@P5: hence, e.g. u+ := λ−1/2u∗ and v+ := λ−1/2v∗ solve the initial problem (1), where
+L246@P5: λ = uTKv. Moreover, choosing representatives (u,v) of the iterates (u,v) such
+L247@P5: that 1T
+L248@P5: mu = 1Tnv = 1, and setting u+
+L249@P5:  := λ
+L250@P5: − 1
+L251@P5: 2
+L252@P5:  u, v+
+L253@P5:  := λ
+L254@P5: − 1
+L255@P5: 2
+L256@P5:  v with λ = uT
+L257@P5: Kv,
+L258@P5: yields a sequence which converges exponentially fast to (u∗,v∗).
+L259@P5: We now briefly outline how the local convergence analysis for (7) can be conducted [5], leading to Theorem 1. By combining both steps of the iteration (7) into a
+L260@P5: nonlinear fixed point iteration (u+1,v+1) = F(u,v) in the space Cm × Cn, one
+L261@P5: finds that its derivative at the fixed point (u∗,v∗) takes the form
+L262@P5: Mω := (Im+n − ω · L)
+L263@P5: −1[(1 − ω) · Im+n + ω · U], (9)
+L264@P5: where
+L265@P5: L =
+L266@P5:  00
+L267@P5: −K
+L268@P5: 
+L269@P5: T(u∗) 0
+L270@P5: 
+L271@P5: , U =
+L272@P5: 
+L273@P5: 0 −K
+L274@P5: 
+L275@P5: (v∗)
+L276@P5: 00 
+L277@P5: .
+L278@P5: Matrices of the form Mω are well known as error iteration matrices of block SOR
+L279@P5: methods for linear systems. The spectral radius of Mω can be computed exactly from
+L280@P5: formula (4), if the spectral radius ϑ of L + U is known; see [15, Sec. 6.2] or [16,
+L281@P5: Thm. 4.27]. The eigenvalues of L +U, however, are square roots of the eigenvalues of
+L282@P5: the composition of derivatives K
+L283@P5: 
+L284@P5: (v∗)K
+L285@P5: T(u∗), which is a linear map on Cm. It remains
+L286@P5: to show that the largest eigenvalue of that operator is precisely the second largest
+L287@P5: eigenvalue of the matrix M in (3). Indeed, by elementary calculations, M is the matrix
+L288@P5: representation of K
+L289@P5: 
+L290@P5: (v∗)K
+L291@P5: 
+L292@P5: T(u∗) under the isomorphism u → exp(u) between the
+L293@P5: subspace {u ∈ Rm : 1T
+L294@P5: mu = 0}⊆ Rm and Cm.
+L295@P5: 3 Main results
+L296@P5: We prove the global convergence of the modified method for a range of values ω larger
+L297@P5: than one.
+L298@P5: Theorem 3 Let  = (K) be the Birkhoff contraction ratio of K . For 0 <ω< 2
+L299@P5: 1+,
+L300@P5: the modified Sinkhorn algorithm (7) converges, for any starting point, to (u∗,v∗)
+L301@P5: exponentially fast.
+L302@P5-6: 123A note on overrelaxation in the Sinkhorn algorithm 2215
+L303@P6: Proof Starting from (7), using the triangle inequality and the contractivity of K and
+L304@P6: KT provided by the Birkhoff-Hopf theorem, we obtain
+L305@P6: u+1 − u∗H ≤|1 − ω|u − u∗H + ω v − v∗H ,
+L306@P6: v+1 − v∗H ≤|1 − ω| v − v∗H + ω u+1 − u∗H
+L307@P6: ≤
+L308@P6: 
+L309@P6: |1 − ω|+ (ω)2
+L310@P6: 
+L311@P6:  v − v∗H + ω|1 − ω|u − u∗H .
+L312@P6: As a consequence, for
+L313@P6: u := u+1−u∗H and
+L314@P6: v := v+1−v∗H we obtain
+L315@P6: 
+L316@P6: 
+L317@P6: u+1
+L318@P6: 
+L319@P6: v+1
+L320@P6: 
+L321@P6: ≤ Tω
+L322@P6: 
+L323@P6: 
+L324@P6: u
+L325@P6: 
+L326@P6: v
+L327@P6: 
+L328@P6: , where Tω =
+L329@P6:  |1 − ω| ω
+L330@P6: ω|1 − ω||1 − ω|+ (ω)2
+L331@P6: 
+L332@P6: ,
+L333@P6: and the vector inequality is understood entry-wise. Since all involved quantities are
+L334@P6: non-negative the inequality can be iterated, which gives
+L335@P6: 
+L336@P6: 
+L337@P6: u+1
+L338@P6: 
+L339@P6: v+1
+L340@P6: 
+L341@P6: ≤ (Tω)
+L342@P6: +1
+L343@P6: 
+L344@P6: 
+L345@P6: u0
+L346@P6: 
+L347@P6: v0
+L348@P6: 
+L349@P6: .
+L350@P6: Hence, to prove exponential convergence it suffices to show that the spectral radius
+L351@P6: of Tω is strictly less than one. Since the spectral radius equals |1 − ω|+ (ω)2
+L352@P6: 2 +
+L353@P6: (ω)4
+L354@P6: 4 + (ω)2|1 − ω| , this is the case if and only if 0 <ω< 2/(1 + ). 
+L355@P6: Next we provide a lower bound for the second largest eigenvalue ϑ2 of the matrix
+L356@P6: M in (3), which by (6) then yields an interval for ω such that the modified method has
+L357@P6: a strictly faster asymptotic convergence rate than the standard Sinkhorn method.
+L358@P6: Theorem 4 Let rank(K) = min(m, n) ≥ 2 and
+L359@P6: δ1 = amin
+L360@P6: bmax
+L361@P6: · 1 − bmax  K∞
+L362@P6: σmin(K)
+L363@P6: 	2
+L364@P6: − amin
+L365@P6: > 0,δ2 = bmin
+L366@P6: amax
+L367@P6: · 1 − amax  KT∞
+L368@P6: σmin(K)
+L369@P6: 	2
+L370@P6: − bmin
+L371@P6: > 0,
+L372@P6: where σmin(K) is the smallest positive singular value of K , K∞ = maxv∞=1
+L373@P6: Kv∞, and the subscripts min, max denote the smallest and largest entry of the
+L374@P6: corresponding vector. Then it holds
+L375@P6: ϑ2 ≥ δK,a,b :=
+L376@P6: ⎧
+L377@P6: ⎪⎨
+L378@P6: ⎪⎩
+L379@P6: δ1 if m > n,
+L380@P6: δ2 if m < n,
+L381@P6: max(δ1,δ2) if m = n.
+L382@P6: Note that for a positive matrix K∞ >σmin(K). Moreover, amin ≤ 1
+L383@P6: m ≤ 1n ≤
+L384@P6: bmax < 1 if m ≥ n, and vice versa if m ≤ n. Hence δK,a,b is indeed smaller than one,
+L385@P6: which is in line with the bound ϑ2 ≤ (K)2.
+L386@P6-7: 1232216 T. Lehmann et al.
+L387@P7: Proof We consider the case m ≥ n. Instead of matrix M we consider the positive
+L388@P7: semidefinite matrix
+L389@P7: H = diag u∗
+L390@P7: a1/2
+L391@P7: 
+L392@P7: K diagv∗ ◦ v∗
+L393@P7: b
+L394@P7: 
+L395@P7: KT diag u∗
+L396@P7: a1/2
+L397@P7: 
+L398@P7: ∈ Rm×m,
+L399@P7: which is obtained from M by a similarity transformation (and using (1)). Since the
+L400@P7: dominant eigenvector of H (with eigenvalue one) is a1/2, we have
+L401@P7: ϑ2 = max
+L402@P7: w, Hw
+L403@P7: w, w :w, a1/2= 0
+L404@P7: 
+L405@P7: 
+L406@P7: .
+L407@P7: By projecting on the orthogonal complement of a1/2, and noting that a1/22 = 1,
+L408@P7: we first rewrite this as
+L409@P7: ϑ2 = max
+L410@P7: w, Hw−w, a1/22
+L411@P7: w, w−w, a1/22 ,
+L412@P7: where the maximum is taken over all w that are not collinear to a1/2. For such w the
+L413@P7: numerator is always nonnegative and the denominator is positive. Next we substitute
+L414@P7: w = a−1/2 ◦ Kv∗ ◦ z
+L415@P7: with a new variable z. This yields
+L416@P7: ϑ2 = max
+L417@P7: KTz, v∗◦v∗
+L418@P7: b ◦ KTz−KTz,v∗2
+L419@P7: 
+L420@P7: z, Kv∗◦Kv∗
+L421@P7: a ◦ z
+L422@P7: 
+L423@P7: −KTz,v∗2 ,
+L424@P7: where the maximum is taken over allz not collinear with u∗ (the numerator is then nonnegative and the denominator is positive). To obtain a lower bound, we now evaluate
+L425@P7: the expression at z satisfying
+L426@P7: KTz = e j
+L427@P7: where e j denotes the j-th unit vector. Note that such z exists (KT has full row rank)
+L428@P7: and is indeed not collinear to u∗, since otherwise KTu∗ would be collinear with e j ,
+L429@P7: which contradicts KTu∗ ◦ v∗ = b. Therefore, using this z, we get
+L430@P7: ϑ2 ≥
+L431@P7:  1
+L432@P7: bmax − 1
+L433@P7: 
+L434@P7: (v∗)2
+L435@P7: j
+L436@P7: 
+L437@P7: z, Kv∗◦Kv∗
+L438@P7: a ◦ z
+L439@P7: 
+L440@P7: − (v∗)2
+L441@P7: j
+L442@P7: .
+L443@P7: We can choose j as the position of a largest entry of the vector v∗. Then in the
+L444@P7: denominator
+L445@P7: 
+L446@P7: z,
+L447@P7: Kv∗ ◦ Kv∗
+L448@P7: a ◦ z
+L449@P7: 
+L450@P7: ≤ max
+L451@P7: i
+L452@P7: (Kv∗)2
+L453@P7: i
+L454@P7: ai
+L455@P7: z2 ≤
+L456@P7: K2
+L457@P7: ∞(v∗)2
+L458@P7: j
+L459@P7: amin
+L460@P7: 1
+L461@P7: σmin(K)2 .
+L462@P7-8: 123A note on overrelaxation in the Sinkhorn algorithm 2217
+L463@P8: This leads to the asserted lower bound ϑ2 ≥ δ1.
+L464@P8: When m ≤ n, we can simply interchange the roles of K and KT, a and b, as well
+L465@P8: as u∗ and v∗ in this proof to obtain ϑ2 ≥ δ2. 
+L466@P8: Taken together, Theorems 3 and 4 result in Theorem 2.
+L467@P8: 4 Numerical illustration
+L468@P8: We illustrate the effect of overrelaxation by two numerical experiments related to
+L469@P8: optimal transport. The first is motivated by an application to color transfer between
+L470@P8: images [17]. The matrix K = Kε is generated as
+L471@P8: Kij = exp
+L472@P8: −xi − y j 2
+L473@P8: ε
+L474@P8: 
+L475@P8: where xi, y j ∈ R3 are RGB values (scaled to [0, 1]) of m = n = 1000 randomly
+L476@P8: sampled pixels in two different color images, respectively.1 The vectors a and b are
+L477@P8: chosen as uniform distributions, i.e. a = 1m/m and b = 1n/n. We choose ε = 0.01.
+L478@P8: In this scenario the standard Sinkhorn method is reasonably fast, but still can be
+L479@P8: accelerated using overrelaxation. A typical outcome for different relaxation strategies
+L480@P8: is shown in Fig. 1 left, where we plot for 500 iterations the 1-distance P − P∗1
+L481@P8: between the matrices P = diag(u)K diag(v) and a numerical reference solution
+L482@P8: P∗ = diag(u∗)K diag(v∗). This error corresponds to the total variation distance of the
+L483@P8: corresponding transport plan. Even if this quantity (specifically P∗) is not available in a
+L484@P8: practical computation it is a natural measure for the convergence of the method. Besides
+L485@P8: the standard Sinkhorn method (ω = 1), we run the method with a fixed relaxation
+L486@P8: ω = 1.5, and with the ‘optimal’ relaxation ωopt, which is computed via formula (5)
+L487@P8: from the second largest singular value ϑ of matrix diag(1/a1/2)P∗ diag(1/b1/2) [then
+L488@P8: ϑ2 is the second largest eigenvalue of (3)]. We do not consider relaxation based on
+L489@P8: the lower bound on ϑ2 in Theorem 4, since the resulting ω is too close to one. In all
+L490@P8: variants of the algorithm the same (uniformly) random starting vectors u0 and v0 are
+L491@P8: used.
+L492@P8: As can be seen, using ωopt significantly accelerates the convergence speed. Moreover, although ωopt only provides the optimal local rate, the positive effect shows quite
+L493@P8: immediately. However, the value of ωopt is a priori unknown in practice. Therefore we
+L494@P8: also tested a simple heuristic, similar to one suggested in [5]. It is known that the convergence of the Sinkhorn method can be monitored, e.g., through the error P1n−a1;
+L495@P8: cf. [4, Remark 4.14]. Therefore, since ϑ2 equals the asymptotic convergence rate of
+L496@P8: the standard Sinkhorn method, we may take
+L497@P8: ϑˆ 2 =
+L498@P8: 
+L499@P8: P1n − a1
+L500@P8: P−21n − a1
+L501@P8: 1 The setup follows the OT for image color adaptation example from the Python Optimal Transport toolbox [18]. The used images ocean_day.jpg and ocean_sunset.jpg are contained in the toolbox.
+L502@P8-9: 1232218 T. Lehmann et al.
+L503@P9: Fig. 1 Effect of different relaxation strategies in two examples
+L504@P9: as a current approximation for ϑ2. In the purple curve (diamond markers) in Fig. 1
+L505@P9: left, we updated ω a single time after 20 steps of the standard method based on this
+L506@P9: quantity, and using formula (5). This comes at almost no additional cost, but yields the
+L507@P9: near optimal rate in this example. Of course such a heuristic could be applied in a more
+L508@P9: systematic way, e.g., by monitoring the changes of  P1n−a1
+L509@P9: P−p1n−a1
+L510@P9: 	1/p
+L511@P9: for a suitable
+L512@P9: value of p over several iterations. We note that adapting ω in (linear and nonlinear)
+L513@P9: SOR methods based on currently observed convergence rates is a classical idea and
+L514@P9: has been proposed, e.g., in [15] or [19].
+L515@P9: As a second example we consider a 1D transport problem between two random
+L516@P9: measures a and b (generated from a uniform distribution) on an equidistant grid in
+L517@P9: [0, 1], and with 1-norm as a cost. The matrix K in this case is given as
+L518@P9: Kij = exp
+L519@P9: −| i
+L520@P9: m−1 − jn−1 |
+L521@P9: ε
+L522@P9: 
+L523@P9: .
+L524@P9: Again we choose m = n = 1000 and ε = 0.01, and then compare different
+L525@P9: relaxation strategies, but starting from the same random intitialization (u0,v0). As can
+L526@P9: be seen in Fig. 1 right, which shows 500 iterations with different relaxation strategies,
+L527@P9: this problems seems to be more difficult and the standard Sinkhorn method is extremely
+L528@P9: slow. A suitable relaxation compensates this and restores fast convergence, however,
+L529@P9: as illustrated by the slow convergence of the curve for ω = 1.5, the estimation of
+L530@P9: ωopt, and hence of ϑ2, needs to be rather precise. Since here the convergence rate
+L531@P9: of the standard method stabilizes later, we apply the above heuristic of estimating
+L532@P9: ϑ2 only after 200 iterations of the standard iteration, resulting in the purple curve
+L533@P9: (diamond markers). The oscillatory behavior occurs because ω is estimated larger
+L534@P9: than ωopt, in which case the spectral radius ω − 1 of the linearized iteration matrix
+L535@P9: Mω in (9) is achieved at complex eigenvalues. It is possible in this example to update
+L536@P9: ω earlier using computationally more expensive heuristics. For instance, the green
+L537@P9: curve (triangle markers) is obtained by computing after 50 iterations of the standard
+L538@P9: method an approximation of ϑ as the second largest singular value of the matrix
+L539@P9: diag(1/a1/2
+L540@P9:  )P diag(1/b
+L541@P9: 1/2
+L542@P9:  ), where a = u ◦ Kv and b = v ◦ KTu. This could
+L543@P9-10: 123A note on overrelaxation in the Sinkhorn algorithm 2219
+L544@P10: be done iteratively, we used the Matlab function svds. This results in an almost
+L545@P10: optimal convergence rate in this example. Of course, several similar strategies could
+L546@P10: be devised.
+L547@P10: Funding Open Access funding enabled and organized by Projekt DEAL.
+L548@P10: Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which
+L549@P10: permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give
+L550@P10: appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence,
+L551@P10: and indicate if changes were made. The images or other third party material in this article are included
+L552@P10: in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If
+L553@P10: material is not included in the article’s Creative Commons licence and your intended use is not permitted
+L554@P10: by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the
+L555@P10: copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/.
+L556@P10: References
+L557@P10: 1. Cuturi, M.: Sinkhorn distances: lightspeed computation of optimal transport. In: Burges, C.J.C., et al.
+L558@P10: (eds.) Advances in Neural Information Processing Systems, vol. 26. Curran Associates, Inc., pp. 2292–
+L559@P10: 2300 (2013)
+L560@P10: 2. Sinkhorn, R.: Diagonal equivalence to matrices with prescribed row and column sums. Am. Math.
+L561@P10: Monthly 74, 402–405 (1967)
+L562@P10: 3. Franklin, J., Lorenz, J.: On the scaling of multidimensional matrices. Linear Algebra Appl. 114(115),
+L563@P10: 717–735 (1989)
+L564@P10: 4. Peyré, G., Cuturi, M.: Computational optimal transport. Found. Trends Mach. Learn. 11(5–6), 355–607
+L565@P10: (2019)
+L566@P10: 5. Thibault, A., Chizat, L., Dossal, C., Papadakis, N.: Overrelaxed Sinkhorn–Knopp algorithm for regularized optimal transport. Algorithms 14(5), 143 (2021)
+L567@P10: 6. Peyré, G., Chizat, L., Vialard, F.-X., Solomon, J.: Quantum entropic regularization of matrix-valued
+L568@P10: optimal transport. Eur. J. Appl. Math. 30(6), 1079–1102 (2019)
+L569@P10: 7. Cotar, C., Friesecke, G., Klüppelberg, C.: Density functional theory and optimal transportation with
+L570@P10: Coulomb cost. Commun. Pure Appl. Math. 66(4), 548–599 (2013)
+L571@P10: 8. Knight, P.A.: The Sinkhorn–Knopp algorithm: convergence and applications. SIAM J. Matrix Anal.
+L572@P10: Appl. 30(1), 261–275 (2008)
+L573@P10: 9. Knight, P.A., Ruiz, D.: A fast algorithm for matrix balancing. IMA J. Numer. Anal. 33(3), 1029–1047
+L574@P10: (2013)
+L575@P10: 10. Brauer, C., Clason, C., Lorenz, D., Wirth, B.: A Sinkhorn–Newton method for entropic optimal transport. arXiv:1710.06635 (2017)
+L576@P10: 11. Pawlowsky-Glahn, V., Egozcue, J.J., Tolosana-Delgado, R.: Modeling and Analysis of Compositional
+L577@P10: Data. Wiley, Chichester (2015)
+L578@P10: 12. Sinkhorn, R., Knopp, P.: Concerning nonnegative matrices and doubly stochastic matrices. Pac. J.
+L579@P10: Math. 21, 343–348 (1967)
+L580@P10: 13. Barcelo-Vidal, C., Martin-Fernandez, J.-A.: The mathematics of compositional analysis. Aust. J. Stat.
+L581@P10: 45(4), 57–71 (2016)
+L582@P10: 14. Eveson, S.P., Nussbaum, R.D.: An elementary proof of the Birkhoff–Hopf theorem. Math. Proc. Cambridge Philos. Soc. 117(1), 31–55 (1995)
+L583@P10: 15. Young, D.M.: Iterative Solution of Large Linear Systems. Academic Press, New York (1971)
+L584@P10: 16. Hackbusch, W.: Iterative Solution of Large Sparse Systems of Equations, 2nd edn. Springer, Cham
+L585@P10: (2016)
+L586@P10: 17. Ferradans, S., Papadakis, N., Peyré, G., Aujol, J.-F.: Regularized discrete optimal transport. SIAM J.
+L587@P10: Imaging Sci. 7(3), 1853–1882 (2014)
+L588@P10: 18. Flamary, R., et al.: POT: python optimal transport. J. Mach. Learn. Res. 22(78), 1–8 (2021)
+L589@P10-11: 1232220 T. Lehmann et al.
+L590@P11: 19. Hageman, L.A., Porsching, T.A.: Aspects of nonlinear block successive overrelaxation. SIAM J.
+L591@P11: Numer. Anal. 12, 316–335 (1975)
+L592@P11: Publisher’s Note Springer Nature remains neutral with regard to jurisdictional claims in published maps
+L593@P11: and institutional affiliations.
+L594@P11: 123

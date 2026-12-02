@@ -1,0 +1,28 @@
+{
+  "recorded_utc": "2026-11-17T04:18:00.894137+00:00",
+  "status": "CLOSED_ALL_THREE_BEFORE_CODE_MATH_AND_ACTUAL_API_GATES",
+  "source": "proofs/3x3/diagonal_trace_convergence/FLOW_ORDER_FORMAL_ROUTE.md",
+  "sha256": "d08ec2142fcbe220acbde3ffda366f41b415beafd55317794c3035d6784b49d6",
+  "sections": 3,
+  "lines": 90,
+  "independent_full_reviews": {
+    "AGENT2_FLOW_ORDER_ROUTE_AUDIT.json": {
+      "sha256": "e873d98a1ec3dfebd38160740f22697920d8171d7ed47e4461b4a1ecc93e3c2e",
+      "status": "FULL_THREE_SECTION_MATHEMATICAL_AND_API_PASS"
+    },
+    "AGENT3_FLOW_ORDER_FORMAL_ROUTE_AUDIT.json": {
+      "sha256": "a284b085ba4b561e3c34aa328b65ded427d04dec9d56f1a21f1aebbf22cb8aef",
+      "status": "PASS_FULL_THREE_SECTION_ANALYTIC_AND_FINITE_API_REVIEW"
+    },
+    "AGENT4_FLOW_ORDER_FORMAL_ROUTE_AUDIT.json": {
+      "sha256": "013f330c7b936331ccfce21c2bf2fe370f5ad4baf6345e69a0576eabfc07710c",
+      "status": "PASS_FULL_BEFORE_CODE_MATH_AND_ACTUAL_API_GATE"
+    }
+  },
+  "api_pins": {
+    "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean": "913897ef7c56dd16d8aac7d5d42b2bb465871443eb6fc7d5232f57fadd3f7164",
+    "lean/3x3/diagonal_trace_convergence/TraceParameters.lean": "0d33d68d5a929665d2a8a92254780b99d887d1cd4fa05c794374fc95e0e90160"
+  },
+  "new_TraceFlow_code_may_start": true,
+  "scope": "Alternate proof of SAME9beta actualdetector interface from fully reviewed8ee; finalconditions/constantsunchanged"
+}

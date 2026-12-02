@@ -1,0 +1,12 @@
+{
+  "recorded_utc": "2026-11-17T03:34:24.757997+00:00",
+  "status": "PASS_ALL_THREE_COMPLETE_BEFORE_CODE_MATH_AND_INSTALLED_API_GATES",
+  "source": "proofs/general/produced_posterior_kinetic_payment/FORMAL_ROUTE.md",
+  "sha256": "99aa02dea2e72f2b8886ed89d48fe6c18a095ecd3d73eab464ffe93b724313aa",
+  "review_receipt_hashes": {
+    "ROOT_FORMAL_ROUTE_AUDIT.json": "0d6d15a5e8f0245f0a56f5673f7e8ea10aebd3ce3e74f70cc9e4c28bd4e22a18",
+    "AGENT2_FORMAL_ROUTE_AUDIT.json": "ba9c222466f726a7c7045e750956e4a527769730ef41d9eb4d018b0f3cfc90fe",
+    "AGENT4_FORMAL_ROUTE_AUDIT.json": "c56fe34fe9fe6d3615f2ce35ebf1566997624903b9f0518ddbb9eee471dcffb6"
+  },
+  "scope": "Universalpositive3x3producedposteriorwindow/actualkineticpayment withSAMEoriginalprefix. Noallstartconvergenceassertedbythisroute. Newcodeauthorizedbyexistingactivegoal; closed153sourcespreserved."
+}

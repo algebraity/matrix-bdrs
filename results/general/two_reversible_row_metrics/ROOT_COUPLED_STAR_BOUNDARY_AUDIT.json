@@ -1,0 +1,17 @@
+{
+  "recorded_utc": "2026-11-17T02:42:48.103575+00:00",
+  "reviewer": "root",
+  "status": "PASS_FULL_ANALYTIC_SOURCE_REVIEW",
+  "source": "proofs/general/two_reversible_row_metrics/COUPLED_STAR_BOUNDARY_STORAGE.md",
+  "sha256": "79b09b642ec36b8c7b5edc2b11f2036970009a442e27f342e6abbf76c2a9ce14",
+  "lines_read": 237,
+  "sections_read": 6,
+  "checks": [
+    "Literal triangular kernel quotient and positive generated domain sigma<1 derived after output, with exact R_Hn=R_Hprev(1-sigma).",
+    "Low increments and high previous shift give exact -R_Hprev*sigma^2 pair-storage loss, including simultaneous cross term; actual marginal entropy gives normalized projective J law.",
+    "Positive velocity bounds follow from decreasing storage/increasing product; monotone velocities have finite logarithmic variation, summed sigma finite and both position ratios escape.",
+    "Full two-sided collision uses explicit incoming positive limits/escape premises; literal boundary original matrix completion follows by direct diagonal-support induction, with no positive-factor limit or strictly-positive transfer claimed."
+  ],
+  "numeric_or_compiler_executions": 0,
+  "unrestricted_rank_three_convergence_claimed": false
+}

@@ -1,0 +1,39 @@
+{
+ "certificate": "results/19x6/low_cross_ratio_six_cycle/interval_certificate.json",
+ "certificate_sha256": "2a183415f9b332a5386ad710fee94b6a5c8b9e5f8a7ee8837ac13b2acdba6412",
+ "checker_sha256": "7a4f18a5c23231a733214594f2383e917b54506d5ac9469c79f2edfa4417a511",
+ "shape": [
+  19,
+  6
+ ],
+ "period": 6,
+ "interval_decimal_digits": 330,
+ "point_certificate": "PASS",
+ "widest_entry_of_A": "2.63e-16",
+ "numerical_multipliers_of_midpoint": [
+  "(0.790894 - 7.66384e-63j)",
+  "(-0.676157 - 5.19415e-63j)",
+  "(-0.590982 + 1.02451e-61j)",
+  "(-0.377739 + 0.180142j)",
+  "(-0.377739 - 0.180142j)",
+  "(3.27134e-5 + 0.00328841j)",
+  "(3.27134e-5 - 0.00328841j)",
+  "(0.000519088 - 1.05366e-62j)",
+  "(1.11853e-8 - 4.89471e-63j)",
+  "(4.90509e-9 + 2.9247e-62j)"
+ ],
+ "numerical_spectral_radius": "0.79089393",
+ "similarity": "identity",
+ "certified_power": 8,
+ "certified_norm_upper": "0.664172",
+ "certified_spectral_radius_upper": "0.95013447",
+ "inf_norm_upper_of_powers_1_2_4_...": [
+  "4.65839",
+  "3.40638",
+  "1.82338",
+  "0.664172"
+ ],
+ "status": "ATTRACTING: PASS",
+ "started_utc": "2026-11-17T03:20:14.072936+00:00",
+ "stopped_utc": "2026-11-17T03:20:15.060573+00:00"
+}

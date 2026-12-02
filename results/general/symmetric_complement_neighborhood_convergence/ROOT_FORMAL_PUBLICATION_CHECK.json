@@ -1,0 +1,89 @@
+{
+  "recorded_utc": "2026-11-17T07:41:58.058240+00:00",
+  "status": "PASS_FORMAL_PUBLICATION_AFTER_BOTH_FINAL_GATES",
+  "manifest_sha256": "80a6e0440329db5ba1cb249c32a73832adaf320916f11e24ff6202b695dbd7a6",
+  "files_held": 153,
+  "frozen_analytic_packets": [
+    {
+      "manifest": "results/general/symmetric_complement_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "be1bda886e58d497ac9e8b56c66a17f2d4d4a90bf5faf923c16d07c9b281d841",
+      "files": 13,
+      "held": true
+    },
+    {
+      "manifest": "results/3x3/directed_path_boundary_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "6e58d9fdfbc6c18026526c3ad3e898ea95f194efe96c1d371292fba46f0c1b42",
+      "files": 24,
+      "held": true
+    }
+  ],
+  "documentation_links_checked": [
+    {
+      "source": "results/general/symmetric_complement_neighborhood_convergence/FORMAL_REPORT.md",
+      "target": "../../../lean/general/symmetric_complement_neighborhood_convergence/ComplementNeighborhood.lean"
+    },
+    {
+      "source": "results/general/symmetric_complement_neighborhood_convergence/FORMAL_REPORT.md",
+      "target": "LEAN_SOURCE_MANIFEST.json"
+    },
+    {
+      "source": "results/general/symmetric_complement_neighborhood_convergence/FORMAL_REPORT.md",
+      "target": "ROOT_FINAL_GATES.json"
+    },
+    {
+      "source": "results/general/symmetric_complement_neighborhood_convergence/FORMAL_REPORT.md",
+      "target": "AGENT3_FINAL_GATES.json"
+    },
+    {
+      "source": "results/general/symmetric_complement_neighborhood_convergence/FORMAL_REPORT.md",
+      "target": "REPORT.md"
+    },
+    {
+      "source": "results/general/symmetric_complement_neighborhood_convergence/LEAN_AUDIT.md",
+      "target": "../../../code/general/symmetric_complement_neighborhood_convergence/check_lean.sh"
+    },
+    {
+      "source": "results/general/symmetric_complement_neighborhood_convergence/LEAN_AUDIT.md",
+      "target": "ROOT_LEAN_SOURCE_AUDIT.json"
+    },
+    {
+      "source": "results/general/symmetric_complement_neighborhood_convergence/LEAN_AUDIT.md",
+      "target": "AGENT2_LEAN_SOURCE_AUDIT.json"
+    },
+    {
+      "source": "results/general/symmetric_complement_neighborhood_convergence/LEAN_AUDIT.md",
+      "target": "AGENT4_LEAN_AUDIT.json"
+    },
+    {
+      "source": "results/general/symmetric_complement_neighborhood_convergence/LEAN_AUDIT.md",
+      "target": "AGENT3_LEAN_SOURCE_AUDIT.json"
+    },
+    {
+      "source": "results/general/symmetric_complement_neighborhood_convergence/LEAN_AUDIT.md",
+      "target": "AGENT3_BOTH_BUILD_RECONCILIATION.json"
+    },
+    {
+      "source": "results/general/symmetric_complement_neighborhood_convergence/LEAN_AUDIT.md",
+      "target": "ROOT_FINAL_GATES.json"
+    },
+    {
+      "source": "results/general/symmetric_complement_neighborhood_convergence/LEAN_AUDIT.md",
+      "target": "AGENT3_FINAL_GATES.json"
+    },
+    {
+      "source": "results/3x3/directed_path_boundary_convergence/REPORT.md",
+      "target": "../../../proofs/3x3/directed_path_boundary_convergence/PROOF.md"
+    },
+    {
+      "source": "results/3x3/directed_path_boundary_convergence/REPORT.md",
+      "target": "../../../proofs/3x3/directed_path_boundary_convergence/ACYCLIC_SUPPORT_EXTENSION.md"
+    },
+    {
+      "source": "results/3x3/directed_path_boundary_convergence/REPORT.md",
+      "target": "../../../proofs/3x3/directed_path_boundary_convergence/FINITE_IMPULSE_COROLLARY.md"
+    }
+  ],
+  "README_held": true,
+  "root_live_execution_handles": [],
+  "no_new_compiler_solver_or_numerical_execution_in_publication_check": true
+}

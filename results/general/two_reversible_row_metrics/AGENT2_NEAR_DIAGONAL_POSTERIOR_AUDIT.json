@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "agent": "Agent2",
+  "completed_at_utc": "2026-11-17 01:49:02 UTC",
+  "audit_kind": "full_independent_analytic_read_before_use",
+  "source": ".work/agent4-near-diagonal-posterior-control.md",
+  "source_sha256": "f83ffddc451923d0beac436554e1e03053a4f3645ce60d82efdfa5cb6adf7baa",
+  "sections_fully_read": 4,
+  "verdict": "PASS",
+  "checks": [
+    "The exact cycle product identity cancels every actual Q coordinate once. Its weighted-flow bottleneck bound retains the SAME positive row targets and gives tau*r_max for every two- or three-cycle.",
+    "Canceling three opposite pairs preserves divergence. The remaining orientation has at most one triangle; removing its minimum edge produces a DAG and removes at most an additional 3tau*r_max.",
+    "For the residual DAG, topological levels zero/one/two give total flow <=sum level_j*d_j<=2sum positive d=||d||_1, with the incoming-minus-outgoing sign correct. Thus the full 9tau*r_max bound is valid.",
+    "Uniform targets multiply the weighted flow bound by three and give exactly E<=||3nu-1||_1+9tau. The log-force oscillation controls every coordinate relative to zero because sum 3nu=3.",
+    "The actual posterior alpha is pi/(3nu). Splitting its diagonal channel deficit proves 1-P_jj<=E*(1+exp eta), and stochasticity gives the correct factor two in ||P-I||_infinity.",
+    "The literal unanchored uniform-target map is T(z)=z-log(3nu(z)). Its actual inertial force oscillation equals osc(v-v_next), unchanged by a common gauge. Both small-velocity assumptions are explicit before the 12h+9tau consequence.",
+    "No position radius enters the estimates. The paper does not infer small late velocities, global finite length, changing-channel contraction or cumulative work payment. Unequal row/column targets retain their mismatch."
+  ],
+  "execution_attribution": {
+    "source_text_and_hash_reads_only": true,
+    "production_module_imports": 0,
+    "numeric_or_interval_evaluations": 0,
+    "trajectory_or_solver_runs": 0,
+    "compiler_runs": 0
+  },
+  "scope": "A closed SAME-state all-positive-input inequality under the stated diagonal-dominance ratios, not a new convergence family or an all-history work bound."
+}

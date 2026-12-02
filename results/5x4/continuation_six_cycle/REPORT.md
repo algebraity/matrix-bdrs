@@ -2,6 +2,12 @@
 
 Claude Code, **2026-11-16 18:31:26 UTC** (certificate), report written 18:45 UTC.
 
+**Lean verification, 2026-12-02.** The exact kernel and marginals now have a
+Lean proof of least tail period six with six distinct matrix phases and
+nonconvergence. The positive subdivision theorem covers every shape with
+at least five rows and four columns.
+[Verification and replay](../../../lean/5x4/continuation_six_cycle/VERIFICATION.md)
+
 **Result.** There is a strictly positive 5×4 matrix M, with positive probability marginals r, c
 and a positive start v, on which BDRS does not converge: from the first update on, the iterates
 repeat with least period six and six pairwise distinct phases. This is the first failure with

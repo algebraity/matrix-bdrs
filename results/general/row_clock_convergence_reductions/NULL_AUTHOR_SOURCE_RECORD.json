@@ -1,0 +1,53 @@
+{
+  "recorded_utc": "2026-11-17T16:35:24.846395+00:00",
+  "author": "Agent4",
+  "status": "COMPLETE_SEVEN_SECTION_ACTUAL_VANISHING_NULL_TRANSPORT_CONVERGENCE_AND_MODEL_ONLY_FINITE_BLOCK_DETECTION_BEFORE_PEER_REVIEW",
+  "source": {
+    "path": ".work/agent4-four-row-vanishing-null-transport.md",
+    "sha256": "fca4ae0aa6d03785749e3aa10c5f0076211f961b68d4b5f730d20bfd7ca82e43",
+    "lines": 246
+  },
+  "dependencies": [
+    {
+      "path": "proofs/4xn/temporal_row_compression/PROOF.md",
+      "sha256": "7e476cb57bad2eb804c0fcf4fb0fbbbde51bcb9d6165927b419201e5209a6284",
+      "lines": 193
+    },
+    {
+      "path": "results/4xn/temporal_row_compression/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "341c3e3f4fdae9ed607dd8f078d42680d14eb5b62868f89bf9fe96b58de3db72",
+      "lines": 268
+    },
+    {
+      "path": "results/4xn/temporal_row_compression/FINAL_MATH_GATES.json",
+      "sha256": "485c1b7bb13a38a00f4a0fbd4d9369401a9e30cf5c094ea25b4f5dbb14e2281e",
+      "lines": 33
+    }
+  ],
+  "manual_checks": [
+    "Fixed-sign normalized left-null direction is homogeneous and continuous; its two-input zero defect is EXACTLY the horizontal posterior-rank3 condition, with no independent sign choices.",
+    "Literal response ratio bounds yield a model-only compact actual pair box after BOTH states are outputs, n>=3. The box is not assumed invariant for arbitrary states.",
+    "The original positive fixed column and a genuine open local basin are DERIVED from log-sum-exp coercivity, positive covariance, reversible PSD ordinary derivative eigenvalues in[0,1), actual pair modes and a C1 contraction norm. No local stability premise, positive-neighborhood theorem or rank assumption is imported.",
+    "If actual defect tends0, compact forward omega invariance and continuity give exact-zero defect on each omega forward orbit. Homogeneity lifts that orbit to the true raw S recurrence; canonical exact193 compression then sends it to the SAME unique original fixed pair. Closed omega supplies actual subsequence entry to the derived open basin.",
+    "A contradiction sequence of arbitrarily long 1/k-quiet ACTUAL blocks avoiding that basin gives a positive compact limit orbit with exact zero defect at EVERY fixed finite iterate. Exact193 forces entry and contradicts avoidance. Thus some model-only H,eta give the stated quiet-block convergence criterion, without an arbitrary-box selfmap or infinite-time perturbation interchange.",
+    "Any nonconvergent history has a delta>eta in every H-block, so its squared-defect lower Cesaro average is at least eta^2/H. Zero subsequential Cesaro average or finite total squared defect suffices for convergence, but neither is asserted universal.",
+    "Two Radon probability sides normalize the SAME signed null vector. Its norm>=1 for support<=4 and probability entropy Hessian>=Id give delta^2<=8 times the first-to-second two-side Radon KL. Failure therefore requires positive lower average of THAT temporal information; moving weights are not substituted for original r.",
+    "Whole pair convergence returns through degree-zero original matrix response to SAME K/auxiliary/common C and BOTH original margins, with positive original factors and correct qstar/Q1 column factor for a gauged input."
+  ],
+  "peer_review_status": "Root fully passed initial source; Agent2 all mathematics passed pending this exact coordinate clause; Agent3 full review pending. Final re-pins requested.",
+  "external_completely_positive_theorem_used": false,
+  "mathematical_program_solver_CAS_compiler_numerical_or_interval_execution": false,
+  "frozen_source_or_README_edit": false,
+  "scope": "Global actual convergence under vanishing/null-transport average criteria and a model-only finite-block alternative. Unconditional <=4-direction convergence remains OPEN.",
+  "revision": "Only clarify that the displayed pair Jacobian is in anchored LOGARITHMIC coordinates, as requested by Agent2. Eigenvalues, local basin proof, all other mathematics and line count unchanged.",
+  "initial_archive": {
+    "path": ".work/agent4-four-row-vanishing-null-transport-initial-3828baaf.md",
+    "sha256": "3828baaf9965bda70f508b33efd08a4f59d76358a45d1e7046d18f7bf74b355a",
+    "lines": 246
+  },
+  "initial_author_archive": {
+    "path": ".work/agent4-four-row-vanishing-null-transport-source-check-initial-3828baaf.json",
+    "sha256": "bac620ac0b4e806d406e8dba1b0c4029b638e4b74caa5f6e1c7540c1c9dfe4c2",
+    "lines": 42
+  }
+}

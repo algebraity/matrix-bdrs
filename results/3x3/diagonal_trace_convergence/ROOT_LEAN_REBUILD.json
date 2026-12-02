@@ -1,0 +1,564 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-17T05:03:56.734436+00:00",
+  "stopped_utc": "2026-11-17T05:08:07.625462+00:00",
+  "driver_process_exit_code": 0,
+  "manifest_sha256": "ac1b6a6f1a72969eee0f8d792f35098dbd3759ed09bab4c9ad1ab83d992bb4c5",
+  "files_checked": 68,
+  "all_main_and_copied_hashes_match": true,
+  "fresh_project_cache": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean",
+  "external_mathlib_cache_reused": true,
+  "canonical_whole_driver_run": true,
+  "private_cache_empty_before": true,
+  "entrypoint": "code/3x3/diagonal_trace_convergence/check_lean.sh",
+  "custom_import_closure_checked": 62,
+  "ordered_modules": [
+    "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean",
+    "lean/general/dynamics/Cycle.lean",
+    "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorBasic.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorWindow.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedHarmonic.lean",
+    "lean/general/marginal_overlap_convergence/LogPath.lean",
+    "lean/general/dynamics/Dynamics.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean",
+    "lean/general/no_period_two/NoPeriodTwo.lean",
+    "lean/general/no_period_three/NoPeriodThree.lean",
+    "lean/general/multiplicative_cycle_constraints/MultiplicativeCycle.lean",
+    "lean/general/output_log_convexity/OutputLogConvexity.lean",
+    "lean/general/transposition_four_cycle_exclusion/OutputLogEquality.lean",
+    "lean/general/auxiliary_log_drift/AuxiliaryLogGain.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedKineticEntropy.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedHistoryPayment.lean",
+    "lean/general/auxiliary_log_drift/OriginalAuxiliaryGain.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedOriginalPayment.lean",
+    "lean/general/marginal_overlap_convergence/Oscillation.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedKineticBounds.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceParameters.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceCentered.lean",
+    "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean",
+    "lean/2xn/conditional_kappa_sign/GramMoments.lean",
+    "lean/2xn/global_arc_reflection/ArcModel.lean",
+    "lean/2xn/global_arc_reflection/ArcCovarianceTools.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceCovariance.lean",
+    "lean/3x3/diagonal_trace_convergence/TracePotential.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceCovariancePerturbation.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceGraph.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceTruncation.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceSupportVariance.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceCurvature.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceHessianNorm.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceCovarianceOperator.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceSoftmax.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceProjectiveMap.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceEntropyFloor.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceAbsorber.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceOffAlgebra.lean",
+    "lean/3x3/diagonal_trace_convergence/TracePhysicalPrior.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceGamma.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceHistory.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceFiniteKinematics.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceSoftmaxTaylor.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceInverseStorage.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceSmoothBounds.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceActualEnergy.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceRowRatios.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceFlow.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceForcePotential.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceDetection.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceFiniteEntry.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceTerminal.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceStationaryUnique.lean",
+    "lean/2xn/balanced_logit_force_energy/CompactDescent.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceCompactTwoStep.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceTerminalConvergence.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceHistoryConvergence.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceOriginalConvergence.lean",
+    "lean/3x3/diagonal_trace_convergence/TraceOriginalGamma.lean"
+  ],
+  "ordered_module_exit_codes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "module_objects": [
+    {
+      "source": "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/OverlapPrimitives.olean",
+      "bytes": 398328
+    },
+    {
+      "source": "lean/general/dynamics/Cycle.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/Cycle.olean",
+      "bytes": 257632
+    },
+    {
+      "source": "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/PosteriorOverlap.olean",
+      "bytes": 272936
+    },
+    {
+      "source": "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorBasic.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/ProducedPosteriorBasic.olean",
+      "bytes": 210432
+    },
+    {
+      "source": "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorWindow.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/ProducedPosteriorWindow.olean",
+      "bytes": 401464
+    },
+    {
+      "source": "lean/general/produced_posterior_kinetic_payment/ProducedHarmonic.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/ProducedHarmonic.olean",
+      "bytes": 296792
+    },
+    {
+      "source": "lean/general/marginal_overlap_convergence/LogPath.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/LogPath.olean",
+      "bytes": 493176
+    },
+    {
+      "source": "lean/general/dynamics/Dynamics.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/Dynamics.olean",
+      "bytes": 249920
+    },
+    {
+      "source": "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/ProjectiveReduction.olean",
+      "bytes": 859224
+    },
+    {
+      "source": "lean/general/no_period_two/NoPeriodTwo.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/NoPeriodTwo.olean",
+      "bytes": 559024
+    },
+    {
+      "source": "lean/general/no_period_three/NoPeriodThree.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/NoPeriodThree.olean",
+      "bytes": 1080024
+    },
+    {
+      "source": "lean/general/multiplicative_cycle_constraints/MultiplicativeCycle.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/MultiplicativeCycle.olean",
+      "bytes": 379200
+    },
+    {
+      "source": "lean/general/output_log_convexity/OutputLogConvexity.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/OutputLogConvexity.olean",
+      "bytes": 572152
+    },
+    {
+      "source": "lean/general/transposition_four_cycle_exclusion/OutputLogEquality.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/OutputLogEquality.olean",
+      "bytes": 401800
+    },
+    {
+      "source": "lean/general/auxiliary_log_drift/AuxiliaryLogGain.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/AuxiliaryLogGain.olean",
+      "bytes": 287952
+    },
+    {
+      "source": "lean/general/produced_posterior_kinetic_payment/ProducedKineticEntropy.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/ProducedKineticEntropy.olean",
+      "bytes": 462840
+    },
+    {
+      "source": "lean/general/produced_posterior_kinetic_payment/ProducedHistoryPayment.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/ProducedHistoryPayment.olean",
+      "bytes": 43336
+    },
+    {
+      "source": "lean/general/auxiliary_log_drift/OriginalAuxiliaryGain.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/OriginalAuxiliaryGain.olean",
+      "bytes": 60024
+    },
+    {
+      "source": "lean/general/produced_posterior_kinetic_payment/ProducedOriginalPayment.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/ProducedOriginalPayment.olean",
+      "bytes": 301584
+    },
+    {
+      "source": "lean/general/marginal_overlap_convergence/Oscillation.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/Oscillation.olean",
+      "bytes": 264680
+    },
+    {
+      "source": "lean/general/produced_posterior_kinetic_payment/ProducedKineticBounds.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/ProducedKineticBounds.olean",
+      "bytes": 503040
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceParameters.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TraceParameters.olean",
+      "bytes": 306992
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceCentered.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TraceCentered.olean",
+      "bytes": 600048
+    },
+    {
+      "source": "lean/2xn/conditional_kappa_sign/HankelAlgebra.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/HankelAlgebra.olean",
+      "bytes": 799328
+    },
+    {
+      "source": "lean/2xn/conditional_kappa_sign/GramMoments.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/GramMoments.olean",
+      "bytes": 619672
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ArcModel.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/ArcModel.olean",
+      "bytes": 802512
+    },
+    {
+      "source": "lean/2xn/global_arc_reflection/ArcCovarianceTools.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/ArcCovarianceTools.olean",
+      "bytes": 339984
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceCovariance.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TraceCovariance.olean",
+      "bytes": 791456
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TracePotential.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TracePotential.olean",
+      "bytes": 604016
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceCovariancePerturbation.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TraceCovariancePerturbation.olean",
+      "bytes": 276640
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceGraph.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TraceGraph.olean",
+      "bytes": 717352
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceTruncation.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TraceTruncation.olean",
+      "bytes": 293208
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceSupportVariance.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TraceSupportVariance.olean",
+      "bytes": 1202520
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceCurvature.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TraceCurvature.olean",
+      "bytes": 228376
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceHessianNorm.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TraceHessianNorm.olean",
+      "bytes": 216448
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceCovarianceOperator.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TraceCovarianceOperator.olean",
+      "bytes": 331800
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceSoftmax.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TraceSoftmax.olean",
+      "bytes": 410096
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceProjectiveMap.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TraceProjectiveMap.olean",
+      "bytes": 184160
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceEntropyFloor.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TraceEntropyFloor.olean",
+      "bytes": 1130088
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceAbsorber.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TraceAbsorber.olean",
+      "bytes": 194752
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceOffAlgebra.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TraceOffAlgebra.olean",
+      "bytes": 457520
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TracePhysicalPrior.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TracePhysicalPrior.olean",
+      "bytes": 257544
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceGamma.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TraceGamma.olean",
+      "bytes": 232032
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceHistory.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TraceHistory.olean",
+      "bytes": 81232
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceFiniteKinematics.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TraceFiniteKinematics.olean",
+      "bytes": 356520
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceSoftmaxTaylor.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TraceSoftmaxTaylor.olean",
+      "bytes": 205088
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceInverseStorage.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TraceInverseStorage.olean",
+      "bytes": 657920
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceSmoothBounds.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TraceSmoothBounds.olean",
+      "bytes": 341408
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceActualEnergy.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TraceActualEnergy.olean",
+      "bytes": 454616
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceRowRatios.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TraceRowRatios.olean",
+      "bytes": 510832
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceFlow.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TraceFlow.olean",
+      "bytes": 1179656
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceForcePotential.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TraceForcePotential.olean",
+      "bytes": 570368
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceDetection.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TraceDetection.olean",
+      "bytes": 285776
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceFiniteEntry.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TraceFiniteEntry.olean",
+      "bytes": 358400
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceTerminal.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TraceTerminal.olean",
+      "bytes": 575928
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceStationaryUnique.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TraceStationaryUnique.olean",
+      "bytes": 77952
+    },
+    {
+      "source": "lean/2xn/balanced_logit_force_energy/CompactDescent.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/CompactDescent.olean",
+      "bytes": 81200
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceCompactTwoStep.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TraceCompactTwoStep.olean",
+      "bytes": 116536
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceTerminalConvergence.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TraceTerminalConvergence.olean",
+      "bytes": 332968
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceHistoryConvergence.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TraceHistoryConvergence.olean",
+      "bytes": 42056
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceOriginalConvergence.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TraceOriginalConvergence.olean",
+      "bytes": 144336
+    },
+    {
+      "source": "lean/3x3/diagonal_trace_convergence/TraceOriginalGamma.lean",
+      "object": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117/.work/lean/TraceOriginalGamma.olean",
+      "bytes": 169528
+    }
+  ],
+  "top_axiom_lists": {
+    "BDRS.DiagonalTrace.criterion_entry_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.ordinary_rowNormalized": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.exact_signed_trace_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_trace_growth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_gamma_payment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.criterion_active_star": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_off_flow_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_probability_curvature": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_gradient_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_inverse_storage_data": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_inverse_force_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_slow_step_payment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_terminal_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_terminal_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_small_force_storage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_small_block_entry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_finite_terminal_entry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_history_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_uniform_original_converges_of_entry_criterion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.DiagonalTrace.actual_original_delayed_trace_payment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "all_reported_axiom_lists_checked": 150,
+  "unique_axiom_report_count": 150,
+  "log_sha256": "53c5856d532735d894e88485b729ab08016a7078425e685a549fbc6c40b05521",
+  "all_top_axiom_lists_exact_standard_three": true,
+  "errors": [],
+  "log": "/hdd/math/matrix-bdrs/.work/root-diagonal-trace-cold-20261117.log",
+  "scope": "For EVERY strictly positive original 3x3 H, EVERY common original total C>0 and EVERY positive original auxiliary v, if the actual row-normalized Kij=Hij/Hii satisfies the explicit finite EntryCriterion, proves convergence of the SAME original matrix history to positive row/column factors of SAME H with BOTH original uniform C/3 margins. EntryCriterion uses actual six-off-entry alpha/beta, chi=beta^2/alpha, tau=1/65536, B=log(1/alpha), N=ceil(2048sqrt3 B)+1, d=min(1/[4096(N+1)],tau/1536,1/16); requires chi<1/82944, beta<=tau/1152, 4chi<=d^2/(288N). ALL physical curvature, inverse storage, local terminal, stationary uniqueness, finite force/entropy detection, actual signed trace law, finite terminal entry and whole-history convergence premises are DERIVED. No supplied graph, factorization, scalar history, energy/work/entry budget, velocity decay, future tail or equilibrium premise remains. Includes literal ORIGINAL delayed trace/diagonal/auxiliary identity and full entropy-minus-4chi payment after honest original time1, with detector using BOTH-produced prefix. No unrestricted positive3x3, arbitrary targets, quantitative fixed-pattern epsilon threshold, larger quadratic-circulation criterion, or external checker/Python/solver claim."
+}

@@ -1,0 +1,29 @@
+{
+  "recorded_utc": "2026-11-17T01:32:18.995347+00:00",
+  "author": "Agent4",
+  "status": "COMPLETE BEFORE CODE; peer mathematical gates pending",
+  "proof": "proofs/general/finite_iterate_convergence_certificate/SIGNED_TERMINAL_ENTRY_ROUTE.md",
+  "sha256": "046ad536c3aa01881f988fcc0857fd2b334267c036f0dc6af449719390e62e43",
+  "sections": 6,
+  "lines": 198,
+  "canonical_local_sha256": "bd63fc711b255b31b74091eb808c048467173437b9604ff582b580921ceb8ac8",
+  "scratch_byte_identical_and_unchanged": true,
+  "local_links": [
+    {
+      "target": "LOCAL_TERMINAL_BOX.md",
+      "sha256": "bd63fc711b255b31b74091eb808c048467173437b9604ff582b580921ceb8ac8"
+    },
+    {
+      "target": "SIGNED_RESIDUAL_CHART.md",
+      "sha256": "400d26dea43757fb3cb22d29fa27fe70bb17cf1473730c8bb7d7707d91abcf4d"
+    },
+    {
+      "target": "CENTERED_SIGNED_STATE_ENCLOSURE.md",
+      "sha256": "353911f082074621baa2096dcf6eb18bb7f47897529cbc8f2ee160393da77f07"
+    }
+  ],
+  "exact_scope": "Complete all-seven-input signed-state finite entry certificate soundness and semidecision completeness for SOME positive delta<=2^-15. Exact four inverse-profile terminal tests; different leaf entry upper bounds<=N; all histories/SAME original. The explicit2^-15 is LOCAL only.",
+  "execution": "Proof/source writing and file hashes only; no graph/control/state/interval/cover/trajectory/solver/compiler execution",
+  "actual_entry_certificate": false,
+  "global_numeric_delta": null
+}

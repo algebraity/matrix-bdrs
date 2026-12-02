@@ -1,0 +1,45 @@
+{
+  "recorded_utc": "2026-11-17T04:39:05.038669+00:00",
+  "agent": "agent2_analysis",
+  "status": "FULL_SMOOTH_HELPER_AND_THREE_DEPENDENCY_BODIES_SEMANTIC_API_PASS",
+  "source": "lean/3x3/diagonal_trace_convergence/TraceSmoothBounds.lean",
+  "sha256": "99319afc59e83ed5d2537437bbf17cbbbca28391d256575916b6db94e3740b8c",
+  "fully_read_sources": {
+    "lean/3x3/diagonal_trace_convergence/TraceSmoothBounds.lean": {
+      "sha256": "99319afc59e83ed5d2537437bbf17cbbbca28391d256575916b6db94e3740b8c",
+      "lines": 124
+    },
+    "lean/3x3/diagonal_trace_convergence/TracePotential.lean": {
+      "sha256": "8a0ad8087fa2de4380c7d6ae08ffb71aa3d9ce0e97f9dd72fc44f836ec4abc20",
+      "lines": 189
+    },
+    "lean/3x3/diagonal_trace_convergence/TraceHessianNorm.lean": {
+      "sha256": "190da8d0d2060bc9b26c882ce8fd52987577ff763c198a761ba49692cf7a742b",
+      "lines": 86
+    },
+    "lean/3x3/diagonal_trace_convergence/TraceCurvature.lean": {
+      "sha256": "186af4cb625f9e90c806f41d388df1ee4ba55990d6af1d72bdfbe47d44846892",
+      "lines": 56
+    }
+  },
+  "checks": [
+    "Literal potential/profile/gradient/Hessian; true differentiability is derived by ContDiff plus all lines, not inferred from lines alone",
+    "Actual criterion supplies covariance support/truncation3/4+36eta=7/8 and PSD, with full-support strictness only on meanzero plane",
+    "Finite Gram Cauchy quadratic form yields actual CLM operator norm bound; correct L2/MVT givesglobalG7/8Lip",
+    "Full actual gradient along affine lines, monotonic derivative from PSD and exact intervalFTC",
+    "Convex support via monotone integrand; upper7/16 via integrating linear-in-t7/8 majorant, not a constant upperbound",
+    "Final actual_inverse_storage_data constructs all four generic fields from K positivity/diagone/EntryCriterion only"
+  ],
+  "installed_FTC_MVT_api_pins": {
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean": "85ca810c4adc1236fa7d057ff48cf7ae69d2bacf1ac2413b02ba9ac530de1e0b",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean": "3a2bb690305c3345d6c99ee2a4fcb104e3759a178f1fac41db5e721106ca14b8",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/MeanValue.lean": "0f10e5afeb80809192b023486b09e98939d0a6bd0920ab3882bddb41a715d947"
+  },
+  "named_top_axiom_commands": [
+    "actual_potential_support",
+    "actual_potential_upper",
+    "actual_inverse_storage_data"
+  ],
+  "no_compiler_or_module_import_or_control_or_numerical_evaluation": true,
+  "scope": "Actual necessary helper source gates only; full final family freeze, top and two cold replays remain pending."
+}

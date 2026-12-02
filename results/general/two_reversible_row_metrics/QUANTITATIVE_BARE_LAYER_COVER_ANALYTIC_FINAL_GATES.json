@@ -1,0 +1,12 @@
+{
+  "recorded_utc": "2026-11-17T03:24:55.149270+00:00",
+  "status": "PASS_ALL_THREE_COMPLETE_BEFORE_USE_MATH_GATES",
+  "source": "proofs/general/two_reversible_row_metrics/QUANTITATIVE_BARE_LAYER_COVER.md",
+  "sha256": "06f8ef25befe355b6c8af9aa8ade12dd0556ab86b504c86726d4e8f4daaf3814",
+  "peer_review_hashes": {
+    "AGENT2_QUANTITATIVE_BARE_LAYER_COVER_AUDIT.json": "bb9d3de1202b5c59ff75cf338b05b69e7431e51891f1294b22c232e6fad80fab",
+    "AGENT3_QUANTITATIVE_BARE_LAYER_COVER_AUDIT.json": "76b034e6c4d57e690b99dd220fc963abbdf17196fabd7c0d7ff7bef880830320",
+    "AGENT4_QUANTITATIVE_BARE_LAYER_COVER_AUDIT.json": "330445a8decfe8f41dd6ff669c32035b22e5b6c487616f8d665f777b408d017d"
+  },
+  "scope": "Uniform conditional finite-prefix or instantaneous actual-input theorem, not an all-history convergence result. No specializedcode/execution."
+}

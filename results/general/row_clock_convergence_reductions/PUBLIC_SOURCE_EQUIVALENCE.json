@@ -1,0 +1,86 @@
+{
+  "recorded_utc": "2026-11-17T17:12:26.818997+00:00",
+  "status": "ALL_PUBLIC_COPIES_BYTE_IDENTICAL_TO_REVIEWED_SOURCES",
+  "copies": [
+    {
+      "source": ".work/root-asymptotic-row-clock-partition-convergence.md",
+      "public": "proofs/general/two_group_row_clock_convergence/PROOF.md",
+      "sha256": "009540ac3419e5de3433eadf0bdaae62447e636908b1fadb4237070c6b6f4723",
+      "bytes": 10539
+    },
+    {
+      "source": ".work/root-asymptotic-row-clock-partition-convergence-author-check.json",
+      "public": "results/general/row_clock_convergence_reductions/GROUP_AUTHOR_SOURCE_RECORD.json",
+      "sha256": "6f372f9432ace75827efd28bbc353416f427a4c5a5ba4b0375495849b9cd051d",
+      "bytes": 746
+    },
+    {
+      "source": ".work/agent2-asymptotic-row-clock-partition-convergence-audit.json",
+      "public": "results/general/row_clock_convergence_reductions/GROUP_AGENT2_ANALYTIC_AUDIT.json",
+      "sha256": "400c321f2387b450642d7468c082cbd1e9b8a9fb1858de8744ea68a861cbf7cf",
+      "bytes": 2930
+    },
+    {
+      "source": ".work/agent3-asymptotic-row-clock-partition-convergence-audit.json",
+      "public": "results/general/row_clock_convergence_reductions/GROUP_AGENT3_ANALYTIC_AUDIT.json",
+      "sha256": "29fc2c6e8fd16739b0a143a85e2a606933a7790dbbf1cc7277082733c71b6a3f",
+      "bytes": 3053
+    },
+    {
+      "source": ".work/agent4-asymptotic-row-clock-partition-convergence-audit.json",
+      "public": "results/general/row_clock_convergence_reductions/GROUP_AGENT4_ANALYTIC_AUDIT.json",
+      "sha256": "64fc76a66458366a79937e9176e5960f64ef068c46b0964ffb13898bfaafe7c9",
+      "bytes": 4043
+    },
+    {
+      "source": ".work/agent4-four-row-vanishing-null-transport.md",
+      "public": "proofs/4xn/vanishing_temporal_null_convergence/PROOF.md",
+      "sha256": "fca4ae0aa6d03785749e3aa10c5f0076211f961b68d4b5f730d20bfd7ca82e43",
+      "bytes": 11205
+    },
+    {
+      "source": ".work/agent4-four-row-vanishing-null-transport-source-check.json",
+      "public": "results/general/row_clock_convergence_reductions/NULL_AUTHOR_SOURCE_RECORD.json",
+      "sha256": "32ff0316aa397d3350117e7d87df06f618d6c3a1b043265489e43dece29504c3",
+      "bytes": 4454
+    },
+    {
+      "source": ".work/agent2-four-row-vanishing-null-transport-audit.json",
+      "public": "results/general/row_clock_convergence_reductions/NULL_AGENT2_ANALYTIC_AUDIT.json",
+      "sha256": "975cfeeb3310d6b518488bb451899a0c4d61d90b3757cac5f71350e39725344d",
+      "bytes": 3987
+    },
+    {
+      "source": ".work/agent3-four-row-vanishing-null-transport-audit.json",
+      "public": "results/general/row_clock_convergence_reductions/NULL_AGENT3_ANALYTIC_AUDIT.json",
+      "sha256": "b2fcb7612b8d87ceb2a345a36cee73c71898b37f4ebe80e70b6437678d6323e9",
+      "bytes": 3297
+    },
+    {
+      "source": ".work/root-four-row-vanishing-null-transport-final-audit.json",
+      "public": "results/general/row_clock_convergence_reductions/NULL_ROOT_FINAL_ANALYTIC_AUDIT.json",
+      "sha256": "5dbab8237c7ac344956baced31f247e95604f547489162945dbc95c6f91902fc",
+      "bytes": 1446
+    },
+    {
+      "source": ".work/root-four-row-vanishing-null-transport-audit.json",
+      "public": "results/general/row_clock_convergence_reductions/NULL_ROOT_INITIAL_ANALYTIC_AUDIT.json",
+      "sha256": "513914225f906619e0f6b274b95721aac3c007e1b12b94380f955d9aeb7ff02d",
+      "bytes": 3920
+    },
+    {
+      "source": ".work/agent4-four-row-vanishing-null-transport-initial-3828baaf.md",
+      "public": "proofs/4xn/vanishing_temporal_null_convergence/INITIAL_BEFORE_COORDINATE_CLARIFICATION.md",
+      "sha256": "3828baaf9965bda70f508b33efd08a4f59d76358a45d1e7046d18f7bf74b355a",
+      "bytes": 11178
+    },
+    {
+      "source": ".work/agent4-four-row-vanishing-null-transport-source-check-initial-3828baaf.json",
+      "public": "results/general/row_clock_convergence_reductions/NULL_INITIAL_AUTHOR_SOURCE_RECORD.json",
+      "sha256": "bac620ac0b4e806d406e8dba1b0c4029b638e4b74caa5f6e1c7540c1c9dfe4c2",
+      "bytes": 3661
+    }
+  ],
+  "historical_before_use_review_headers_retained": true,
+  "current_review_status": "FINAL_MATH_GATES.json"
+}

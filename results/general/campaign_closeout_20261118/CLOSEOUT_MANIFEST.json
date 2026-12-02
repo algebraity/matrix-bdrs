@@ -1,0 +1,467 @@
+{
+  "recorded_utc": "2026-11-18T00:34:50.322056+00:00",
+  "state": "CAMPAIGN_CLOSED_GOAL_PAUSED_BY_USER_REQUEST",
+  "purpose": "Final report, review archive and administrative receipt inventory. Hashes only, no mathematical or compiler execution.",
+  "includes_live_log_snapshot_at_closeout": true,
+  "self_digest_not_included": true,
+  "files": [
+    {
+      "path": ".work/ROOT_CURRENT.md",
+      "sha256": "897204b2f6e192512d08eae6d3b5cb9e5ee7e4c29bc7334673701707743e777f",
+      "bytes": 1873,
+      "lines": 13
+    },
+    {
+      "path": ".work/ROOT_CURRENT_before_campaign_closeout_20261118.md",
+      "sha256": "3e51c46ba198b450d51fb563eb5da329eb1c0f3ecede85e75e85ad3f62023b20",
+      "bytes": 14931,
+      "lines": 61
+    },
+    {
+      "path": "proofs/general/campaign_closeout_20261118_support/INDEX.md",
+      "sha256": "2447e767a49d578c7c87ba0d268096735cfa02b83c484090fa4dad9916f2719e",
+      "bytes": 2813,
+      "lines": 17
+    },
+    {
+      "path": "proofs/general/campaign_closeout_20261118_support/agent2-actual-plateau-weak-root-reset-and-column-marginal-limit.md",
+      "sha256": "5e4b1ed3bea4c1313a61dd5a6239550d5f9ed42dee1490cb03e0dd6fedbff8b2",
+      "bytes": 15156,
+      "lines": 356
+    },
+    {
+      "path": "proofs/general/campaign_closeout_20261118_support/agent2-soft-root-force-crossing-and-next-conditional-budget.md",
+      "sha256": "dd58816282bf6572fabeaf34fe8401116449623d9ee526cd321cb86fa548c102",
+      "bytes": 16261,
+      "lines": 387
+    },
+    {
+      "path": "proofs/general/campaign_closeout_20261118_support/agent2-weak-binary-input-fibre-unforced-contraction.md",
+      "sha256": "74bdcebe3e816b93d220227a6e2b3201bae64f2969604be9b38473ecf13ef106",
+      "bytes": 12652,
+      "lines": 309
+    },
+    {
+      "path": "proofs/general/campaign_closeout_20261118_support/agent3-actual-fixed-clock-balanced-product-and-small-row-sector.md",
+      "sha256": "da5ee52d92730c52dcca4e0ea4260365bb640ff738822ef6031f0ab2cdb76efe",
+      "bytes": 14603,
+      "lines": 363
+    },
+    {
+      "path": "proofs/general/campaign_closeout_20261118_support/agent3-soft-half-root-finite-probability-and-reference-transport.md",
+      "sha256": "bf7bdf91c03c1cc86e021abcf577af2a27ef420300c7f0140acf1da52eec419b",
+      "bytes": 16471,
+      "lines": 403
+    },
+    {
+      "path": "proofs/general/campaign_closeout_20261118_support/agent4-weak-contrast-binary-chord-convexity-and-literal-port-gain.md",
+      "sha256": "276eeb3f57c5f3c2130e7b37e5b500789045add4fa1bfada5e8b5ba9243543e9",
+      "bytes": 14121,
+      "lines": 328
+    },
+    {
+      "path": "proofs/general/campaign_closeout_20261118_support/agent4-weak-label-whole-reset-and-leading-supply-cancellation.md",
+      "sha256": "f59d79053b7a5556067a713460a201931f09949696989813417aa933237300fa",
+      "bytes": 14558,
+      "lines": 335
+    },
+    {
+      "path": "proofs/general/campaign_closeout_20261118_support/root-four-direction-balanced-label-lift-and-half-root-work.md",
+      "sha256": "febdb9c2d11e4b42a2355405bd49e5c61166feda2d5b7e6bb38bf82cf460cd59",
+      "bytes": 18242,
+      "lines": 431
+    },
+    {
+      "path": "proofs/general/campaign_closeout_20261118_support/root-four-row-nonproportional-cut-selection-and-physical-null-graph.md",
+      "sha256": "93429092cf5c47653624949ee63f804581ba0e799f2722794fec3c69d208c6a5",
+      "bytes": 12234,
+      "lines": 283
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/AGENT2_CLOSEOUT.md",
+      "sha256": "2645005802e9c3a55b4e6e5621141061452826d1625a6e85e699acb47ccfc379",
+      "bytes": 50156,
+      "lines": 242
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/AGENT2_CLOSEOUT_CHECK.json",
+      "sha256": "99700d44366168cf4558d41dd76487848b6ad90778aec9c3c20b6d065a467bdf",
+      "bytes": 24224,
+      "lines": 592
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/AGENT3_CLOSEOUT_CHECK.json",
+      "sha256": "fe0a2074968e662cb1e7e97f7c9d9ed1261db31904cca18e65ae95474eb49259",
+      "bytes": 2025,
+      "lines": 47
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/AGENT3_FORMAL_FREEZE_INVENTORY.json",
+      "sha256": "ffddbcfc7e14ae72697b641e530d2397308c9c46179b7e79366e9e0ba875b8a9",
+      "bytes": 635188,
+      "lines": 10902
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/AGENT3_RUNTIME_SHUTDOWN.json",
+      "sha256": "ba12929827eb53967e3db31c93ddd55e01137f2c09e2ea802deb1807682c9579",
+      "bytes": 1987,
+      "lines": 36
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/AGENT3_VERIFICATION_CLOSEOUT.md",
+      "sha256": "d87c5a80278180f1ee2bad6fd0114890fb5e03762f49a2c67aaf5dee538966e8",
+      "bytes": 29395,
+      "lines": 304
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/AGENT4_RESEARCH_CLOSEOUT.md",
+      "sha256": "f07ef5d42d5094609d44704e677a42671f513687f489fc56beded96ab8b975cb",
+      "bytes": 35536,
+      "lines": 172
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/AGENT4_SHUTDOWN.json",
+      "sha256": "1674669cd7a797fcd86fb2c61466b6652b1cdb42dc7b3710dbfc4d3b79b74960",
+      "bytes": 2076,
+      "lines": 42
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/AGENT4_SOURCE_INVENTORY.json",
+      "sha256": "e751731f78e0ca88b508f25104ec73cfdd9eb73a25ef55a02dfd3c104fc10d49",
+      "bytes": 10158,
+      "lines": 231
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/ANALYTIC_SUPPORT_MANIFEST.json",
+      "sha256": "e2e8d7a09ceeac2dd6d519b3e4088c69fcd4c0044d660f48970fc0249e3e8cb7",
+      "bytes": 50424,
+      "lines": 1116
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/CLOSEOUT_CHECKS.json",
+      "sha256": "e0c3671ffd83f3cf6fa9b00f66b4f7a8891d58d2d6df7a04155f53ea81550c29",
+      "bytes": 2248,
+      "lines": 56
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/GOAL_PAUSE_RECEIPT.json",
+      "sha256": "eb9ef08292dd6038facaadab14a02321c4140dad2c6874dae59945e7116056ea",
+      "bytes": 1460,
+      "lines": 13
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/PROCESS_SCAN.json",
+      "sha256": "fb3c54bc252aaf96165b5fe9a241dfe72e58c019ce3eb3b327104262c78ccc31",
+      "bytes": 633,
+      "lines": 13
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/REPORT.md",
+      "sha256": "8dc48b4c84648c347ec9a0b1a792ce40ac5234db50b41f385893bc88c5204ce7",
+      "bytes": 37575,
+      "lines": 543
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/ROOT_RUNTIME_SHUTDOWN.json",
+      "sha256": "e1566221c3eaac8461425230b8969f24a5d2a35ce69ac3669a82d5e8a44ca4b4",
+      "bytes": 2736,
+      "lines": 57
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/SHUTDOWN.json",
+      "sha256": "bd6fff109e1dd81ca99de19f5ca7807e1c5a8db4172468db4ebe8d56b5c66b9c",
+      "bytes": 4785,
+      "lines": 105
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/WIND_DOWN_STATE.json",
+      "sha256": "6c557bccb9ad908fdf046bdd4844cf859e6b6cf6dbe35ceb38bac19220c110d7",
+      "bytes": 766,
+      "lines": 11
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent2-actual-fixed-clock-balanced-product-and-small-row-sector-audit.json",
+      "sha256": "2fc81502f319c6ee1dbcc971ac27a4a833303316e9ba3b46eb0fdcc4a0193873",
+      "bytes": 4654,
+      "lines": 49
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent2-actual-plateau-weak-root-reset-and-column-marginal-limit-final-gates.json",
+      "sha256": "15275e1f154bffa6ef6f1afc98cfbedac414e96b20626e96c887bb3d537b6168",
+      "bytes": 2038,
+      "lines": 39
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent2-actual-plateau-weak-root-reset-and-column-marginal-limit-source-check.json",
+      "sha256": "674c9cdd386c951838d2833b8ff185e700cb038af16a2ac7aa3a7f545f930a3a",
+      "bytes": 5598,
+      "lines": 78
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent2-four-direction-balanced-label-lift-and-half-root-work-audit.json",
+      "sha256": "11c290b4bf34e1a7f4c50abbb7ed68e80027dfd0fe30cf9f4a061afb0cb69bca",
+      "bytes": 7005,
+      "lines": 86
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent2-four-row-nonproportional-cut-selection-and-physical-null-graph-audit.json",
+      "sha256": "35c82d5998fa70ede6e1b3f2ddd9cc36181c6a8fa4655fc0f14ca6e9b65513a1",
+      "bytes": 4931,
+      "lines": 64
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent2-soft-half-root-finite-probability-and-reference-transport-audit.json",
+      "sha256": "ce9a05d2cdd46433fd6f69c691721e10a51e1c5d50442e8d302c6fa638186abb",
+      "bytes": 5887,
+      "lines": 75
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent2-soft-root-force-crossing-and-next-conditional-budget-final-gates.json",
+      "sha256": "c8167a090bd531183291f1994de133362982f7c146023b7cbda17551340d589a",
+      "bytes": 1652,
+      "lines": 35
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent2-soft-root-force-crossing-and-next-conditional-budget-source-check.json",
+      "sha256": "aaa364d1ceca4f35de39eb66f5afaa0ad59c126a3b6c755b376e9e3ab9b73d79",
+      "bytes": 5209,
+      "lines": 64
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent2-weak-binary-input-fibre-unforced-contraction-final-gates.json",
+      "sha256": "ab3477f3633b2e43d34ed9abb13129492027b5d1e8eec716e88ac476c07aa5cd",
+      "bytes": 1599,
+      "lines": 35
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent2-weak-binary-input-fibre-unforced-contraction-source-check.json",
+      "sha256": "25438b848ee5df75859bef073cd215e0576b11152bdc6093ada88564e420bcba",
+      "bytes": 4457,
+      "lines": 59
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent2-weak-contrast-binary-chord-convexity-and-literal-port-gain-audit.json",
+      "sha256": "72f58a4e8fcd6b3a5097014bc50f6e9f1c9370068dc39c22d3ea73f7f5e349f3",
+      "bytes": 5476,
+      "lines": 64
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent2-weak-label-whole-reset-and-leading-supply-cancellation-audit.json",
+      "sha256": "c0e8cef3c7d1684d082f1b70d01bf3c1603a6d6a0d251691f8c292641bff32af",
+      "bytes": 5639,
+      "lines": 69
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent3-actual-fixed-clock-balanced-product-and-small-row-sector-final-gates.json",
+      "sha256": "00746f5f2327284403a75d008ad0f122303879108f94d56c6e3dd977e5dd1ccc",
+      "bytes": 2141,
+      "lines": 46
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent3-actual-fixed-clock-balanced-product-and-small-row-sector-source-check.json",
+      "sha256": "6a6f5e987e4bd88286dac41637aed52c2524b1e3903cba7d6cf42a2caacd7dca",
+      "bytes": 3966,
+      "lines": 45
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent3-actual-plateau-weak-root-reset-and-column-marginal-limit-audit.json",
+      "sha256": "e3526c280d006861711efc395b52a7f3a71b589166ad5fbd85b9b9d36d7c89bd",
+      "bytes": 7813,
+      "lines": 91
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent3-four-direction-balanced-label-lift-and-half-root-work-audit.json",
+      "sha256": "8847ba54e27c21bc60159601772e88c7560bc222a6c5282080aa5aed8028c104",
+      "bytes": 9095,
+      "lines": 92
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent3-four-row-nonproportional-cut-selection-and-physical-null-graph-audit.json",
+      "sha256": "5cc5183352d923c4d0d94a094be2f31019ef8739274995a7b6305cb942f10729",
+      "bytes": 5267,
+      "lines": 46
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent3-soft-half-root-finite-probability-and-reference-transport-author-check.json",
+      "sha256": "a37e2da517cc731d99a95ca0f53e70e85fe6a8d7c2b16c15c3040a34e832e8a5",
+      "bytes": 5854,
+      "lines": 71
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent3-soft-half-root-finite-probability-and-reference-transport-final-gates.json",
+      "sha256": "343b6ab455defb0f69c9c05304e081486b8cf90955b2fbee94548064be1b8644",
+      "bytes": 1913,
+      "lines": 35
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent3-soft-root-force-crossing-and-next-conditional-budget-audit.json",
+      "sha256": "e4ddb8da378f66b80626e11286050979b66d4c37f78048b16e320869338784fe",
+      "bytes": 6050,
+      "lines": 48
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent3-weak-binary-input-fibre-unforced-contraction-audit.json",
+      "sha256": "066e185b021392831761cb932dcff5afe80af2c528db7784220f534ba31cb4a4",
+      "bytes": 5215,
+      "lines": 45
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent3-weak-contrast-binary-chord-convexity-and-literal-port-gain-audit.json",
+      "sha256": "5c8ff5dde3955651aa7e9bd6210237f235efb669bb33fc0c4eb88c8c8e15773d",
+      "bytes": 6465,
+      "lines": 75
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent3-weak-label-whole-reset-and-leading-supply-cancellation-audit.json",
+      "sha256": "3379c92214b6020ab543662b4dcf287d60711b4d5b9fb97ea2d6d9421b8f8684",
+      "bytes": 7172,
+      "lines": 83
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent4-actual-fixed-clock-balanced-product-and-small-row-sector-audit.json",
+      "sha256": "e0aed6cb5a5ec310c0ee8b5c484db330b51714046507fe4e6166625cab299631",
+      "bytes": 5145,
+      "lines": 59
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent4-actual-plateau-weak-root-reset-and-column-marginal-limit-audit.json",
+      "sha256": "ff5449f0843bd9865311a88fd27764783efd4adec620d99963dfab58bec81d85",
+      "bytes": 6316,
+      "lines": 100
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent4-four-direction-balanced-label-lift-and-half-root-work-audit.json",
+      "sha256": "c5f6783c6f5adcbc69df40379d4329e3ed93e0de1ff181ad7c1c3c250f22b605",
+      "bytes": 7080,
+      "lines": 102
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent4-four-row-nonproportional-cut-selection-and-physical-null-graph-audit.json",
+      "sha256": "ac31f3670177057ada025cedc7e226e1da688a0d434e2305921e4cb3150dfa33",
+      "bytes": 5539,
+      "lines": 76
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent4-soft-half-root-finite-probability-and-reference-transport-audit.json",
+      "sha256": "023623125dad73e9e83c46c0c312c2173817e891cbf95037453274f6fec7881f",
+      "bytes": 6208,
+      "lines": 89
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent4-soft-root-force-crossing-and-next-conditional-budget-audit.json",
+      "sha256": "da53bd2e696e8fe78a3e82a7e3bda416a82132663f07c3b17b9ec6095f086db9",
+      "bytes": 6212,
+      "lines": 84
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent4-weak-binary-input-fibre-unforced-contraction-audit.json",
+      "sha256": "6324bcffd176b47bffe9465db92b4c3f9c523958dcda6aa2bee064369150d41f",
+      "bytes": 5032,
+      "lines": 76
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent4-weak-contrast-binary-chord-convexity-and-literal-port-gain-final-gates.json",
+      "sha256": "cae7e6122eb2282b64115ec5ceabbe878f40f38dab9a707cb7173f21278afab9",
+      "bytes": 2921,
+      "lines": 51
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent4-weak-contrast-binary-chord-convexity-and-literal-port-gain-source-check.json",
+      "sha256": "4064b1796b46d73ad468ffa89df9cc17fb79f87594f8141fb9dd39c1be076c35",
+      "bytes": 4945,
+      "lines": 67
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent4-weak-label-whole-reset-and-leading-supply-cancellation-final-gates.json",
+      "sha256": "0f2bd2b9fa1c2ac3a5910f99ca524ff7ed4215d84023bfa19724e35ff5a1f40b",
+      "bytes": 2399,
+      "lines": 45
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent4-weak-label-whole-reset-and-leading-supply-cancellation-source-check.json",
+      "sha256": "88f62bb2fd8b6d416d75d758cae30f485fdd63b4c98c7ac96f65e467323d375a",
+      "bytes": 5486,
+      "lines": 73
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/root-actual-fixed-clock-balanced-product-and-small-row-sector-audit.json",
+      "sha256": "d17f4d6d99038b85d64dc05706c917f35bd281d9f549bb28ce7f3c683f71046c",
+      "bytes": 3686,
+      "lines": 47
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/root-actual-plateau-weak-root-reset-and-column-marginal-limit-audit.json",
+      "sha256": "e5c9145a87d761b0fe1f83df9b4d65da820b675fb295527d8815fc24cdf5f967",
+      "bytes": 6287,
+      "lines": 89
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/root-four-direction-balanced-label-lift-and-half-root-work-final-gates.json",
+      "sha256": "11c1788bf5870accd83fe959e791e78b3c64ecd271ead7d95948c4b8199c345c",
+      "bytes": 2423,
+      "lines": 41
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/root-four-direction-balanced-label-lift-and-half-root-work-source-check.json",
+      "sha256": "38647102bb9d923ad0962ab16d73edcb1edcd71339a0f2a60d9504a07f7b9bbd",
+      "bytes": 4817,
+      "lines": 77
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/root-four-row-nonproportional-cut-selection-and-physical-null-graph-final-gates.json",
+      "sha256": "e4cc46034841d19d2c315d04c45014a2c4c7dc0e5db651c9a9fea2f220b87dcf",
+      "bytes": 2396,
+      "lines": 39
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/root-four-row-nonproportional-cut-selection-and-physical-null-graph-source-check.json",
+      "sha256": "d0483816ff30c04f6d6cc5869ca92f64248b13b58517c0ea05842b236037ac9d",
+      "bytes": 4295,
+      "lines": 58
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/root-soft-half-root-finite-probability-and-reference-transport-audit.json",
+      "sha256": "8275bc8507a0318771df273286a1d9950843c69f9d75bbd1c60489b4579c6bd1",
+      "bytes": 5331,
+      "lines": 74
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/root-soft-root-force-crossing-and-next-conditional-budget-audit.json",
+      "sha256": "4a430adf3a2e808dab0f6592d016323073a6634a651a6c2d92dc6817dc63001e",
+      "bytes": 4499,
+      "lines": 67
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/root-weak-binary-input-fibre-unforced-contraction-audit.json",
+      "sha256": "4162ba04d6525a2d989bd76ef24ce0047463beba56eca0c57594f08af44c3174",
+      "bytes": 4200,
+      "lines": 64
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/root-weak-contrast-binary-chord-convexity-and-literal-port-gain-audit.json",
+      "sha256": "b5e00adc21127e1619e93c06a8598c381c3a384a061959b36975243adc687c5e",
+      "bytes": 5423,
+      "lines": 66
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/analytic_review_records/root-weak-label-whole-reset-and-leading-supply-cancellation-audit.json",
+      "sha256": "3cf8e66fe4199f536e1463a72195d6bd4549817a6b9817f5b5656b130794911f",
+      "bytes": 5693,
+      "lines": 70
+    },
+    {
+      "path": "results/general/provenance/RESEARCH_LOG.md",
+      "sha256": "b4c280e6a06647bb4be909d17015caf0e4ba713720fda4f4be2d92fc6afbcdf7",
+      "bytes": 476479,
+      "lines": 1721
+    },
+    {
+      "path": "results/general/provenance/USER_PROMPTS.md",
+      "sha256": "9f60ac25c819e1cd4ab308aaf2964facb70488ff789ef8bc1564c9c67dd3e4e0",
+      "bytes": 8382,
+      "lines": 145
+    }
+  ],
+  "mathematical_objective": "OPEN; not marked complete",
+  "README_sha256": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b"
+}

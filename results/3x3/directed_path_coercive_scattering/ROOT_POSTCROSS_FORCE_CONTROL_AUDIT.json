@@ -1,0 +1,21 @@
+{
+  "recorded_utc": "2026-11-17T10:46:39.268868+00:00",
+  "reviewer": "Root",
+  "status": "PASS_FULL_THREE_SECTION_104_LINE_ACTUAL_PATH_POSTCROSS_VELOCITY_AND_BARE_FORCE_MATHEMATICAL_REVIEW_ONLY",
+  "source": {
+    "path": ".work/agent4-path-postcross-force-control.md",
+    "sha256": "330f165abc6607cdedc3109b9107364a7e96ab680782265e063479c7b7163f23",
+    "lines": 104,
+    "all_body_read": true
+  },
+  "checks": [
+    "Literal postcross t_next=(h+Vk)/(r+2Uh+UVk)<=t+1/B because r>=k. t_next>2 excludes U>=1/2 and thus actual produced B>1.",
+    "Outer order at n+1 gives B_next/B=h_next/k_next>=t_next, so B doubles throughout t>2 excursions. After t<=2, first excursion value<3/Bfirst>2 and tail rise<1; initial tN<36 excursion rises<2. Hence 1/6<h/r<38 on whole postcross tail.",
+    "Independently reconstructed literal SAME-bare row projection nu=(1-alpha,1+alpha-beta,1+beta),alpha=a/(1+a),beta=b/(1+b),a=U*h/r,b=V*k/h; total3 exact.",
+    "a<38 gives nu0>1/39 and nu2 in(1,2). If U>=1/2 then a>1/12 and nu1>alpha>1/13; if U<1/2 then V<1,k/h<=r/h<6 and nu1>1-beta>1/7. All nu>1/39.",
+    "Actual bare KL K=-mean(lognu)<log507/3; no independent current-window mass substituted for bare mass.",
+    "Exact positive outer-gap kick log(1+U h/r)+log((h+2Vk)/(h+Vk)) is strictly <log39+log2=log78.",
+    "No alltail last-velocity comparability, bounded total position release, incoming/outgoing entropy sign, positive-wrap continuation, new convergence or failure theorem inferred."
+  ],
+  "execution": "Manual full actual-recurrence proof challenge/source audit only; no numerical/solver/compiler/orbit experiment."
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "agent": "Agent2",
+  "completed_at_utc": "2026-11-17 02:41:09 UTC",
+  "verdict": "PASS",
+  "source": {
+    "path": "proofs/general/finite_iterate_convergence_certificate/INDEPENDENT_VERTEX_REPLAY_ROUTE.md",
+    "sha256": "ab82e0b10d8734a53bea3380414d2e66a92b6a8753872cc4ab1c15015dd80c52",
+    "sections": 6,
+    "lines": 162
+  },
+  "audit_kind": "full independent before-code mathematical and semantic review",
+  "checked": [
+    "The literal Kd, exact signed graph, two-output global absorber and local terminal basin match the unchanged physical target. The proposed replay does not depend on the separate analytic320-step paper.",
+    "Exact Fraction endpoint arithmetic encloses the full graph on a positive signed state rectangle and the entire three-independent-parameter source. Every denominator is guarded on the whole box and only proved output ranges may be intersected.",
+    "All sixteen exact K0 vertices, the e/f>=-1/2 hypotheses and the entrywise kappa-squared comparison yield a sound independent X enclosure. Actual uncertain E is retained and the lag is exactly OLD current.",
+    "The required rational inclusion V(P,Yold) subset Yclaimednext is the sound direction. It does not trust production rounding or require identical endpoints. Every link is checked separately with the same physical parameter source.",
+    "The root floor/ceil formula is correct for signed residuals and contains all of Bdelta. Exact source intervals [0,delta]^3 are retained even if encoded dyadic parameter intervals are larger. Duplicate metadata tuples never identify the independent parameters.",
+    "Strict integer/schema and recipe validation reject bools, floats, duplicates, missing dimensions and malformed boxes. Horizon, one-whole-root coverage, zero subdivisions and zero derivative products identify the actual certificate format. j+1 boxes, j<=N and the j+2 safe bound have the correct indices.",
+    "The literal rational terminal comparisons are inward tests against the exact local basin, with no dyadic enlargement. Together with all links and global absorption they prove the stated all-history, all-positive-original-start result for the same Kd and both original equal margins at arbitrary common mass.",
+    "Pre/post source and trace authentication records provenance rather than mathematical axioms. Source gates and actual replay must precede any independent-check claim; a complete physical Lean client remains separate. Failure controls cannot substitute for checking the complete supplied trace."
+  ],
+  "additional_consistency_check": "Each one-step independent exact graph starts from the claimed dyadic state box. For a genuine production trace, exact interval operations and exact parameter source are contained in their outward dyadic counterparts, and exact reference extrema are contained in the rounded reference bounds. Thus the independent containment requirement is compatible with the intended production trace without introducing tolerances.",
+  "execution_attribution": {
+    "text_and_stdlib_source_hash_reads_only": true,
+    "production_or_control_imports": 0,
+    "trace_link_or_interval_evaluations": 0,
+    "replay_control_or_candidate_runs": 0,
+    "solver_or_compiler_runs": 0
+  },
+  "scope": "The complete before-code replay route is sound. This receipt does not execute or accept the 112-link trace, establish an independent interval outcome, or close a physical Lean binding."
+}

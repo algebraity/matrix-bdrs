@@ -1,0 +1,33 @@
+{
+  "recorded_utc": "2026-11-17T16:20:15.841120+00:00",
+  "status": "CLOSED_ALL_THREE_FULL193_LINE_MATHEMATICAL_ACTUAL_INFINITE_TAIL_ORIGINAL_CONVERGENCE_GATES",
+  "source": {
+    "path": "proofs/4xn/temporal_row_compression/PROOF.md",
+    "sha256": "7e476cb57bad2eb804c0fcf4fb0fbbbde51bcb9d6165927b419201e5209a6284",
+    "lines": 193,
+    "sections": 6
+  },
+  "independent_full_peer_gates": [
+    {
+      "reviewer": "agent2",
+      "path": "results/4xn/temporal_row_compression/AGENT2_ANALYTIC_AUDIT.json",
+      "sha256": "13b6589118a533d387fd5c723664f9054db8b56f5fcec6781ae81f0e8b61dad7",
+      "full193line_mathematical_actual_history_original_completion_pass": true
+    },
+    {
+      "reviewer": "agent3",
+      "path": "results/4xn/temporal_row_compression/AGENT3_ANALYTIC_AUDIT.json",
+      "sha256": "8c1008cc5e9d5369d3341ed492e1e4419c53f5f0c9599b9f8b2a90b8b35b532c",
+      "full193line_mathematical_actual_history_original_completion_pass": true
+    },
+    {
+      "reviewer": "agent4",
+      "path": "results/4xn/temporal_row_compression/AGENT4_ANALYTIC_AUDIT.json",
+      "sha256": "5a5152d9f36987c60d9bccb200f9d16983540caea2234e90a165b8b3ba27894d",
+      "full193line_mathematical_actual_history_original_completion_pass": true
+    }
+  ],
+  "scope": "Positive4distinctrows/rank3/arbitraryfiniteN/allpositiveequal-totalr,c/originalstarts; eventualexactrank3adjacentposteriorconditionforceswholeoriginalconvergence. Conditionnotautomatic; universal<=4rows andminimum5 remainOPEN.",
+  "specialized_Lean": "PENDING",
+  "mathematical_execution": false
+}

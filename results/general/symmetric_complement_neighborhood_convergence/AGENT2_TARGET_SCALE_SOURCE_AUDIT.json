@@ -1,0 +1,53 @@
+{
+  "reviewer": "Agent2",
+  "reviewed_at_utc": "2026-11-17T07:20:42.669400+00:00",
+  "status": "PASS_FULL_BODY_MATHEMATICAL_SEMANTIC_AND_ACTUAL_API_SOURCE_REVIEW",
+  "source": {
+    "path": "lean/general/symmetric_complement_neighborhood_convergence/ComplementTargetScale.lean",
+    "sha256": "b1078fe97a55fa96a29080b0ae0e24c7e746ef1146f7d47ab4c8784020927003",
+    "lines": 55
+  },
+  "closed_before_code_route_sha256": "fe1a9d5c1cd26541af758fb4f582f820ff9bad73f64d825e2f253e13614e83ea",
+  "checks": [
+    "All55 lines fully read. Actual log response equality is proved for EVERY anchored real input and ANY chosen anchor, with exp input positive and actual positive-kernel/log-sinkhorn identities applied to both output and anchor coordinates.",
+    "BOTH original uniform targets C/3 cancel only through the frozen literal sinkhorn_uniform_eq theorem. No change of original matrix, auxiliary, raw target total, anchor or projective trajectory is presumed.",
+    "Whole current-first pair FUNCTION equality follows from column-function equality at actual extrapolated inputs. It therefore transfers every iterate, rather than only a diagonal value or a selected scalar history.",
+    "Original-C fixed ones column is derived from literal sinkhorn equality and ordinary_ones. ALL-pair attraction at original C then invokes the fully completed raw-ones theorem through exact pair-function equality; a0 is included and strict a<1 retained.",
+    "Allfour printed tops are exact scale/fixed/all-pair physical clients. They do not supply the final neighborhood theorem by themselves; generic adapter/integration/freeze/cold gates remain separate."
+  ],
+  "dependencies": [
+    {
+      "path": "lean/3x3/symmetric_complement_convergence/ComplementParameters.lean",
+      "sha256": "0000776adc225f36bb1b7b65347de6a53d176cd42792d9c5e9735fa7233c610e",
+      "lines": 93
+    },
+    {
+      "path": "lean/3x3/symmetric_complement_convergence/ComplementAllPairs.lean",
+      "sha256": "82badd2f0ee31283193b91b4d6cd9a36d18e31586842dd391b43d3b67fa4678b",
+      "lines": 117
+    },
+    {
+      "path": "lean/3x3/symmetric_complement_convergence/ComplementOriginalConvergence.lean",
+      "sha256": "38ee00243a63383d0ce7b8f822e04aef1dd334ff06ef57bfe4ca24737ae30b46",
+      "lines": 74
+    },
+    {
+      "path": "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean",
+      "sha256": "994f1e0ecb38e8c5f63aee4a9444b01bdf2d74abfeeb1ec5e1cfcb5c1bbfecdf",
+      "lines": 123
+    },
+    {
+      "path": "proofs/general/symmetric_complement_neighborhood_convergence/FORMAL_ROUTE.md",
+      "sha256": "fe1a9d5c1cd26541af758fb4f582f820ff9bad73f64d825e2f253e13614e83ea",
+      "lines": 333
+    }
+  ],
+  "execution_attribution": {
+    "compiler": false,
+    "solver": false,
+    "production_import": false,
+    "controls_or_numerics": false,
+    "source_edits": false,
+    "only_source_read_hash_and_audit_serialization": true
+  }
+}

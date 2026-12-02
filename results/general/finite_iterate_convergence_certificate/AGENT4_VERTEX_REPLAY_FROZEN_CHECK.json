@@ -1,0 +1,21 @@
+{
+  "status": "PASS_FINAL_FROZEN_SOURCE_CLOSURE",
+  "reviewer": "Agent4",
+  "checked_utc": "2026-11-17T02:52:51.745771+00:00",
+  "manifest": "results/general/finite_iterate_convergence_certificate/VERTEX_REPLAY_IMPLEMENTATION_SOURCE_MANIFEST.json",
+  "manifest_sha256": "9fa10ddb1e5b146b3d9e1c3cb817f997985cb30aab7772504f8298f0508b08a3",
+  "file_count": 38,
+  "all16_math_files_directly_authenticated": true,
+  "all34_prior_source_files_preserved": true,
+  "prototype_full_source_audit": "AGENT4_VERTEX_REPLAY_IMPLEMENTATION_SOURCE_AUDIT.json",
+  "authentication_obligation_resolved": "All mathematical source files are direct packet members; no recursive manifest assumption is needed.",
+  "root_owned_replay_result": {
+    "path": ".work/vertex-independent-rational-replay-20261117/result.json",
+    "sha256": "39371d53b606495f22012061b6840c2df953963d9c094a92fb40fcaa008f917d",
+    "links": 112,
+    "boxes": 113,
+    "vertices_per_link": 16,
+    "execution_author": "Root; Agent4 only read result metadata and authenticated source files."
+  },
+  "scope": "Full source/hash gate only. No production import, control suite, interval trace or replay was executed by Agent4. Complete specialized physical Lean binding remains separate."
+}

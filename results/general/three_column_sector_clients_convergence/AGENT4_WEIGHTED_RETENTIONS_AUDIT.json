@@ -1,0 +1,27 @@
+{
+  "recorded_utc": "2026-11-17T13:45:29.911168+00:00",
+  "reviewer": "Agent4",
+  "status": "PASS_FULL_FIVE_SECTION_226_LINE_MATHEMATICAL_ACTUAL_TRANSPOSE_HISTORY_AND_SAME_ORIGINAL_REVIEW",
+  "source": {
+    "path": ".work/agent2-weighted-paired-retention-sector-convergence.md",
+    "sha256": "e03dde2aa0a00ce9a1f0a0ae9c58c1055aee1a012ad82ffa37a8046e11666083",
+    "lines": 226
+  },
+  "checks": [
+    "Strict H positivity is exactly b>-min(w0,w1),d>-w2 with all w>0; matching lambda*w has literal arbitrary original common total.",
+    "General positive fractional-linear log derivative and AMGM denominator give the global chi coefficient. Equal numerator/denominator at1 gives full-real Lipschitz bound including decreasing and zero determinant branches.",
+    "Actual H^T(lambda*w/m) equals lambda*w_j[V+b_j/m_j]; final bracket positivity follows actual H. Both common backgrounds are positive and the same chi occurs, with A=(w0+b)(w1+b),B=w0w1.",
+    "Output numerator difference b\u00b2(z0-z1)/(m0m1) restores exact final sign including b<0,ties,b0. Thus generic all-input sector<=11/16 is genuinely derived, no produced-domain or local slope replacement.",
+    "The fixed quadratic has leading v+d>0 and negative constant -(u+b)<0, so unique positive root. qi(Hq)i=h0 and fixed w-self-adjointness imply literal fixed response at matching lambda*w.",
+    "Generic all-pair sector theorem identifies that explicit direction. Literal canonical original pair1/v,ones and R1 give left=lambda*w*q/h0,right=q, positive factors and BOTH original individual margins.",
+    "Positive gauges transform BOTH arbitrary raw seeds; original input is retained and no current-ones restart. H=Kdiag(w) exactly yields beta0*w0=beta1*w1, beta2 arbitrary positivity client and correct coefficient12.",
+    "Theorem is concrete possibly mixed-sign-retention but strictly positive reversible client. No three-unrelated-clock, chiral, unrestricted convergence or formal scope expansion claimed."
+  ],
+  "dependency_pins": {
+    "proofs/3x3/paired_column_synchronization_convergence/SECTOR_CRITERION.md": "acc8ddfe02148b8a5c31219adb51ca31008f9e9a6fecd1ef4740552d8a5f4631",
+    "proofs/3x3/paired_column_synchronization_convergence/PROOF.md": "ed4d7df74da9e9963845499155d97fb379adc3aa83f67e9106a6410c4f906a30",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8"
+  },
+  "execution": "Full manual analytic/source review and hashes only; no numerical/CAS/trajectory/interval/solver/compiler or mathematical program.",
+  "errors": []
+}

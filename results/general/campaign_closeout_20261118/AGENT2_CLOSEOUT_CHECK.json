@@ -1,0 +1,592 @@
+{
+  "status": "PASS_ADMINISTRATIVE_AGENT2_CLOSEOUT_RESEARCH_STOPPED_MAIN_THEOREM_OPEN",
+  "recorded_utc": "2026-11-18 00:30:42 UTC",
+  "author": "/root/agent2_analysis",
+  "user_order_observed_utc": "2026-11-18 00:20:25 UTC",
+  "hard_deadline_utc": "2026-11-18 00:50:25 UTC",
+  "report": {
+    "path": "results/general/campaign_closeout_20261118/AGENT2_CLOSEOUT.md",
+    "sha256": "2645005802e9c3a55b4e6e5621141061452826d1625a6e85e699acb47ccfc379",
+    "lines": 242,
+    "words": 5738
+  },
+  "latest_four_source_and_aggregate_pins": [
+    {
+      "path": ".work/root-four-row-nonproportional-cut-selection-and-physical-null-graph.md",
+      "sha256": "93429092cf5c47653624949ee63f804581ba0e799f2722794fec3c69d208c6a5",
+      "lines": 283,
+      "expected_pin_matches": true
+    },
+    {
+      "path": ".work/root-four-row-nonproportional-cut-selection-and-physical-null-graph-final-gates.json",
+      "sha256": "e4cc46034841d19d2c315d04c45014a2c4c7dc0e5db651c9a9fea2f220b87dcf",
+      "lines": 39,
+      "expected_pin_matches": true,
+      "status": "ALL_THREE_FULL_INDEPENDENT_MATH_ORIGINAL_PRODUCED_DOMAIN_DOMINANT_AXIS_AND_TRUE_OLD_OBSERVABILITY_GATES_CLOSED",
+      "recorded_utc": "2026-11-18T00:16:49.710750+00:00"
+    },
+    {
+      "path": ".work/agent2-weak-binary-input-fibre-unforced-contraction.md",
+      "sha256": "74bdcebe3e816b93d220227a6e2b3201bae64f2969604be9b38473ecf13ef106",
+      "lines": 309,
+      "expected_pin_matches": true
+    },
+    {
+      "path": ".work/agent2-weak-binary-input-fibre-unforced-contraction-final-gates.json",
+      "sha256": "ab3477f3633b2e43d34ed9abb13129492027b5d1e8eec716e88ac476c07aa5cd",
+      "lines": 35,
+      "expected_pin_matches": true,
+      "status": "ALL_THREE_FULL_INDEPENDENT_ACTUAL_MATHEMATICAL_HISTORY_DOMAIN_AND_UNIT_GATES_CLOSED_SAME_SOURCE_BYTES",
+      "recorded_utc": "2026-11-18T00:18:09.427801+00:00"
+    },
+    {
+      "path": ".work/agent3-actual-fixed-clock-balanced-product-and-small-row-sector.md",
+      "sha256": "da5ee52d92730c52dcca4e0ea4260365bb640ff738822ef6031f0ab2cdb76efe",
+      "lines": 363,
+      "expected_pin_matches": true
+    },
+    {
+      "path": ".work/agent3-actual-fixed-clock-balanced-product-and-small-row-sector-final-gates.json",
+      "sha256": "00746f5f2327284403a75d008ad0f122303879108f94d56c6e3dd977e5dd1ccc",
+      "lines": 46,
+      "expected_pin_matches": true,
+      "status": "ALL_THREE_FULL_INDEPENDENT_ACTUAL_HISTORY_MATHEMATICAL_DOMAIN_AND_FINITE_SIGN_GATES_PASS",
+      "recorded_utc": "2026-11-18T00:15:41.037234+00:00"
+    },
+    {
+      "path": ".work/agent2-soft-root-force-crossing-and-next-conditional-budget.md",
+      "sha256": "dd58816282bf6572fabeaf34fe8401116449623d9ee526cd321cb86fa548c102",
+      "lines": 387,
+      "expected_pin_matches": true
+    },
+    {
+      "path": ".work/agent2-soft-root-force-crossing-and-next-conditional-budget-final-gates.json",
+      "sha256": "c8167a090bd531183291f1994de133362982f7c146023b7cbda17551340d589a",
+      "lines": 35,
+      "expected_pin_matches": true,
+      "status": "ALL_THREE_FULL_INDEPENDENT_ACTUAL_MATHEMATICAL_HISTORY_DOMAIN_AND_UNIT_GATES_CLOSED_SAME_SOURCE_BYTES",
+      "recorded_utc": "2026-11-18T00:18:09.426007+00:00"
+    }
+  ],
+  "readme_sha256": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "readme_unchanged": true,
+  "local_links_checked": 101,
+  "missing_local_links": [],
+  "linked_file_pins_read_only": [
+    {
+      "path": ".work/agent2-actual-frozen-endpoint-covariance-and-burg-power-identity.md",
+      "sha256": "0275712254b323c2deca34f585fde6c7fde59c9c94a00fb011fbe583d6ed327d",
+      "bytes": 11769
+    },
+    {
+      "path": ".work/agent2-actual-frozen-future-normal-and-input-reset-unit-budget.md",
+      "sha256": "6c1433b0e28650f4cc2916758b89f9b13cdc7197f76de4a95f6e251345bae2c7",
+      "bytes": 13296
+    },
+    {
+      "path": ".work/agent2-actual-normalization-clock-finite-odd-momentum-cancellation.md",
+      "sha256": "8796fe51ae5877dae6ce76ba53affef5e3235f066421febf5078811e67997afb",
+      "bytes": 15380
+    },
+    {
+      "path": ".work/agent2-actual-plateau-weak-root-reset-and-column-marginal-limit-final-gates.json",
+      "sha256": "15275e1f154bffa6ef6f1afc98cfbedac414e96b20626e96c887bb3d537b6168",
+      "bytes": 2038
+    },
+    {
+      "path": ".work/agent2-actual-plateau-weak-root-reset-and-column-marginal-limit.md",
+      "sha256": "5e4b1ed3bea4c1313a61dd5a6239550d5f9ed42dee1490cb03e0dd6fedbff8b2",
+      "bytes": 15156
+    },
+    {
+      "path": ".work/agent2-actual-reciprocal-row-tilt-current-metric-even-response.md",
+      "sha256": "f59647d1d06ec32e2e8ccf21eee7212d0c152cdd7b68ec415f957dc619a1fafe",
+      "bytes": 11280
+    },
+    {
+      "path": ".work/agent2-actual-unit-even-bregman-and-reciprocal-odd-allocation.md",
+      "sha256": "d02cb6553055d26a656d96c65e22b795ba9fb7645d53b5025ae144bf9163593e",
+      "bytes": 13683
+    },
+    {
+      "path": ".work/agent2-bath-row-response-order-and-shared-clock.md",
+      "sha256": "0c741c6d97dde484dda7ca4a11cf27da8e47fb7e3b3266a889962fdff2c1ac17",
+      "bytes": 12822
+    },
+    {
+      "path": ".work/agent2-derived-capacity-global-convexity-obstruction.md",
+      "sha256": "bd5e8148dcec4da21db9856bec4b33488e658fb41f4dbee1708c5383fdd3c58a",
+      "bytes": 7645
+    },
+    {
+      "path": ".work/agent2-fourth-posterior-moment-row-count-obstruction.md",
+      "sha256": "b7dd01b33b43b5e1b3f1a1ee17f97d2cbbac7b5db79a6a51d0d62e16c4613295",
+      "bytes": 5791
+    },
+    {
+      "path": ".work/agent2-soft-root-force-crossing-and-next-conditional-budget-final-gates.json",
+      "sha256": "c8167a090bd531183291f1994de133362982f7c146023b7cbda17551340d589a",
+      "bytes": 1652
+    },
+    {
+      "path": ".work/agent2-soft-root-force-crossing-and-next-conditional-budget.md",
+      "sha256": "dd58816282bf6572fabeaf34fe8401116449623d9ee526cd321cb86fa548c102",
+      "bytes": 16261
+    },
+    {
+      "path": ".work/agent2-three-row-actual-dominant-phase-stitch-and-switch-budget.md",
+      "sha256": "f19f32145000da449c8bc2b43ab9616224352325773000b037d6001aeed960c0",
+      "bytes": 16385
+    },
+    {
+      "path": ".work/agent2-three-row-proper-even-burg-power-and-dominant-cones.md",
+      "sha256": "7a6811c3349bca284bcf14bd77127548b0eadebae2a4ca81342c1e43e08df348",
+      "bytes": 12368
+    },
+    {
+      "path": ".work/agent2-three-row-shared-copy-half-root-reduction.md",
+      "sha256": "16f07d3226b4232f78be7556bacc4bd3b185eea72fccba502eef664fb9c428f1",
+      "bytes": 14361
+    },
+    {
+      "path": ".work/agent2-three-row-shared-copy-strict-coarse-clock-gain.md",
+      "sha256": "4426e2ddc76e8ce89c2c0725f1cd9c74a24867849e7af45c5fe4be38faa3228d",
+      "bytes": 13183
+    },
+    {
+      "path": ".work/agent2-three-row-symmetric-full-output-chord-obstruction.md",
+      "sha256": "deec12dbba87811d71aed666fb14c80d94db7ca1494326a89416b2cc96be2b4f",
+      "bytes": 9124
+    },
+    {
+      "path": ".work/agent2-three-row-whole-kinetic-reset-cubic-budget.md",
+      "sha256": "97ad66ee6c81800e69bfa0cc042287b6ca43dba88b28c179c0a74fad290b496f",
+      "bytes": 10041
+    },
+    {
+      "path": ".work/agent2-three-row-whole-root-chord-model-reset-budget.md",
+      "sha256": "fb212507ea49809b74738509e5410957b8a6e695a215a633d777d224e364be04",
+      "bytes": 15593
+    },
+    {
+      "path": ".work/agent2-weak-binary-input-fibre-unforced-contraction-final-gates.json",
+      "sha256": "ab3477f3633b2e43d34ed9abb13129492027b5d1e8eec716e88ac476c07aa5cd",
+      "bytes": 1599
+    },
+    {
+      "path": ".work/agent2-weak-binary-input-fibre-unforced-contraction.md",
+      "sha256": "74bdcebe3e816b93d220227a6e2b3201bae64f2969604be9b38473ecf13ef106",
+      "bytes": 12652
+    },
+    {
+      "path": ".work/agent3-actual-fast-row-load-ceiling-obstruction.md",
+      "sha256": "fbfde6503e16f90f6168bad14f8d05bcac538cce09073da458f2aefb7098c964",
+      "bytes": 12355
+    },
+    {
+      "path": ".work/agent3-actual-fixed-clock-balanced-product-and-small-row-sector-final-gates.json",
+      "sha256": "00746f5f2327284403a75d008ad0f122303879108f94d56c6e3dd977e5dd1ccc",
+      "bytes": 2141
+    },
+    {
+      "path": ".work/agent3-actual-fixed-clock-balanced-product-and-small-row-sector.md",
+      "sha256": "da5ee52d92730c52dcca4e0ea4260365bb640ff738822ef6031f0ab2cdb76efe",
+      "bytes": 14603
+    },
+    {
+      "path": ".work/agent3-actual-outward-row-order-finite-block-work-payment.md",
+      "sha256": "3455e540deaa71008b50b67c665c73f4fc4eb2294bd8dd0db1fd77dfacc57c0a",
+      "bytes": 14412
+    },
+    {
+      "path": ".work/agent3-actual-row-gram-row-count-audit.md",
+      "sha256": "1ef9cccdf6c00fdd1c7f9627c38eb2db59b118b1d4078cf7f7dc1cdeca236fb1",
+      "bytes": 7964
+    },
+    {
+      "path": ".work/agent3-soft-half-root-finite-probability-and-reference-transport.md",
+      "sha256": "bf7bdf91c03c1cc86e021abcf577af2a27ef420300c7f0140acf1da52eec419b",
+      "bytes": 16471
+    },
+    {
+      "path": ".work/agent4-actual-inward-row-order-fixed-clock-and-return-ledger.md",
+      "sha256": "493c393aaa44b2a5f9c371eea2f4bc303c6e8bbbff520fd3af417425558dfb1a",
+      "bytes": 13261
+    },
+    {
+      "path": ".work/agent4-binary-chord-logit-monotonicity-obstruction.md",
+      "sha256": "59bcf09556ccdf633e613b474b18b379cc3a345e7e7a26f7c476208b8c47c813",
+      "bytes": 7270
+    },
+    {
+      "path": ".work/agent4-symmetric-old-e1-physical-guard.md",
+      "sha256": "6a4b6dfd0b7444ef5b85eeeea8b65695daf0198d3ccdfec4e69a12fd7ed08d8f",
+      "bytes": 6476
+    },
+    {
+      "path": ".work/agent4-weak-contrast-binary-chord-convexity-and-literal-port-gain.md",
+      "sha256": "276eeb3f57c5f3c2130e7b37e5b500789045add4fa1bfada5e8b5ba9243543e9",
+      "bytes": 14121
+    },
+    {
+      "path": ".work/agent4-weak-label-whole-reset-and-leading-supply-cancellation.md",
+      "sha256": "f59d79053b7a5556067a713460a201931f09949696989813417aa933237300fa",
+      "bytes": 14558
+    },
+    {
+      "path": ".work/root-four-direction-balanced-label-lift-and-half-root-work.md",
+      "sha256": "febdb9c2d11e4b42a2355405bd49e5c61166feda2d5b7e6bb38bf82cf460cd59",
+      "bytes": 18242
+    },
+    {
+      "path": ".work/root-four-row-nonproportional-cut-selection-and-physical-null-graph-final-gates.json",
+      "sha256": "e4cc46034841d19d2c315d04c45014a2c4c7dc0e5db651c9a9fea2f220b87dcf",
+      "bytes": 2396
+    },
+    {
+      "path": ".work/root-four-row-nonproportional-cut-selection-and-physical-null-graph.md",
+      "sha256": "93429092cf5c47653624949ee63f804581ba0e799f2722794fec3c69d208c6a5",
+      "bytes": 12234
+    },
+    {
+      "path": ".work/root-four-row-whole-chord-potential-cone-obstruction.md",
+      "sha256": "204a34492ee5297d5c7381cf5875abd526b9da9eeec240ef1e73702e76eb31ef",
+      "bytes": 8639
+    },
+    {
+      "path": ".work/root-minimum-row-structure-feasibility.md",
+      "sha256": "22871dbe92db0329e4731d64cd70c261e3d45ad93e28b47a1bf2f4dab58d826b",
+      "bytes": 8597
+    },
+    {
+      "path": ".work/root-minimum-row-structure-terminology.md",
+      "sha256": "837d271229ec116fe49c6956d1476776045c6ef55751d575944fdabe0bdc2728",
+      "bytes": 736
+    },
+    {
+      "path": ".work/root-rank-free-logmean-conditional-work.md",
+      "sha256": "6e9f0f8f8903b21d5b6aaa9f8b18a1db4d1abfb1703a97c61c9c0aa722ba424e",
+      "bytes": 7619
+    },
+    {
+      "path": ".work/root-uniform-small-row-even-curvature-and-inward-work.md",
+      "sha256": "8bf6f3f4803b0e578deeabdc2860537175f4dce27e2ffa5398f1a4cbef24435b",
+      "bytes": 8622
+    },
+    {
+      "path": "proofs/2xn/global_arc_reflection/CHORD_ENERGY_GLOBAL_CONVERGENCE.md",
+      "sha256": "5b53d553d7bbe857000ea9549ea763da257b8036d7d6a3d7cdced8189f31d85e",
+      "bytes": 16771
+    },
+    {
+      "path": "proofs/3x3/cyclic_boundary_neighborhood_convergence/PROOF.md",
+      "sha256": "1433bfff47c95b83fe6bd57f776868acaa603245f75f62267204d55d7067adf1",
+      "bytes": 14454
+    },
+    {
+      "path": "proofs/3x3/global_near_diagonal_convergence/PROOF.md",
+      "sha256": "fd6f8f9be2f3b377f14438e59efbdefba331bceb0756fba2e80c3ba9df0f6f8b",
+      "bytes": 13040
+    },
+    {
+      "path": "proofs/3x3/paired_column_synchronization_convergence/PROOF.md",
+      "sha256": "ed4d7df74da9e9963845499155d97fb379adc3aa83f67e9106a6410c4f906a30",
+      "bytes": 6285
+    },
+    {
+      "path": "proofs/3x3/paired_column_synchronization_convergence/SECTOR_CRITERION.md",
+      "sha256": "acc8ddfe02148b8a5c31219adb51ca31008f9e9a6fecd1ef4740552d8a5f4631",
+      "bytes": 11045
+    },
+    {
+      "path": "proofs/3xn/column_cluster_cyclic_neighborhood_convergence/PROOF.md",
+      "sha256": "7dd819ad59f285ee805d5a82c013479d1d1ffb37ca1d50c0a924874dac36adb8",
+      "bytes": 16948
+    },
+    {
+      "path": "proofs/4xn/vanishing_temporal_null_convergence/PROOF.md",
+      "sha256": "fca4ae0aa6d03785749e3aa10c5f0076211f961b68d4b5f730d20bfd7ca82e43",
+      "bytes": 11205
+    },
+    {
+      "path": "proofs/general/column_overlap_convergence/PROOF.md",
+      "sha256": "a38438083a4fd58835acc24419e8cc3942914f5330ec81ed9b7ef51b27febe21",
+      "bytes": 7542
+    },
+    {
+      "path": "proofs/general/diagonal_dominant_symmetric_convergence/PROOF.md",
+      "sha256": "0f21fad376061440afbd4252b3962781e085348c88842bc1b18591260746ff03",
+      "bytes": 10874
+    },
+    {
+      "path": "proofs/general/explicit_local_basin/PROOF.md",
+      "sha256": "dee8594ee4df2459a1cc95c7119abe4cfdf437965f985c1f2d3cba0b26c3d3ce",
+      "bytes": 7542
+    },
+    {
+      "path": "proofs/general/hybrid_overlap_convergence/PROOF.md",
+      "sha256": "16ec6078dd6aea1070bc7a75021900f508877a7d29c02742fb7ec27704d700db",
+      "bytes": 12172
+    },
+    {
+      "path": "proofs/general/inverse_m_trace_duality/PROOF.md",
+      "sha256": "39f3a0781017e1867c21d53a0466e8d0548e1e7c9cf6a6eb7ca6334a7fbac898",
+      "bytes": 6765
+    },
+    {
+      "path": "proofs/general/local_convergence/PROOF.md",
+      "sha256": "41fc182def36d9bafeb5a5fdf7a595fda5644627290bc9c43f36b02f181bca99",
+      "bytes": 8211
+    },
+    {
+      "path": "proofs/general/marginal_overlap_convergence/PROOF.md",
+      "sha256": "6781a062c587f46e2ed580ea8169d1eb3e3c1a60406ba86e86762e51e9a034f9",
+      "bytes": 8022
+    },
+    {
+      "path": "proofs/general/proximal_quiet_entry/PROOF.md",
+      "sha256": "465e4a5b57bca47d15db03b25ca2f737699219f6a2a3a7c6796ff6b97a145911",
+      "bytes": 7645
+    },
+    {
+      "path": "proofs/general/rank_two_arc_reflection/CHORD_GLOBAL_CONVERGENCE.md",
+      "sha256": "c769cd100024b83d3ee815b57239c538d4719df473ccad8002d1d2f22aa045de",
+      "bytes": 13159
+    },
+    {
+      "path": "proofs/general/rank_two_neighborhood_convergence/PROOF.md",
+      "sha256": "c851c8119524d4dd66123787112d303a3eccd65d92eb7cec3e772feba9972f30",
+      "bytes": 14662
+    },
+    {
+      "path": "proofs/general/three_column_sector_clients_convergence/PROOF.md",
+      "sha256": "fae1f3dbe9e831c61dcaaf4456cb508d9a67a066f4f3305727ae2054a9b32b46",
+      "bytes": 10013
+    },
+    {
+      "path": "proofs/general/two_group_quiet_clock_convergence/PROOF.md",
+      "sha256": "86383580f1abf7de873543f00e4e7dcf9bb560a5006e2605351ada545d803812",
+      "bytes": 11786
+    },
+    {
+      "path": "proofs/general/two_group_row_clock_convergence/PROOF.md",
+      "sha256": "009540ac3419e5de3433eadf0bdaae62447e636908b1fadb4237070c6b6f4723",
+      "bytes": 10539
+    },
+    {
+      "path": "proofs/general/weighted_complete_mean_entropy_reserve/PROOF.md",
+      "sha256": "94925af22fc7c6795a003b1139179338ca2166e2bad4a6d84a7be023ad360094",
+      "bytes": 8990
+    },
+    {
+      "path": "proofs/general/weighted_diagonal_complement_convergence/PROOF.md",
+      "sha256": "db3106d2c6209d3041a9a9bd4e1e4688f39d67f6eb85807e1d953d7fad83a160",
+      "bytes": 14094
+    },
+    {
+      "path": "proofs/general/weighted_diagonal_dominant_convergence/PROOF.md",
+      "sha256": "3b79d19445683f2f7e0375d567198806b888d8cc368490d72976a9d87c5b66c8",
+      "bytes": 10470
+    },
+    {
+      "path": "proofs/mx2/implicit_energy_extension/PROOF.md",
+      "sha256": "e18d8fd6334eecc02e38b82684654f0ebbebb219633abf3c6d24310f567319ed",
+      "bytes": 9027
+    },
+    {
+      "path": "proofs/mx3/row_cluster_cyclic_neighborhood_convergence/PROOF.md",
+      "sha256": "1d0b462f32e66a8628a05ae84e03f8e6ab46b931844520c08521d75cce39a383",
+      "bytes": 14833
+    },
+    {
+      "path": "results/2xn/global_arc_reflection/CHORD_GLOBAL_REPORT.md",
+      "sha256": "5ccd98bebd5e72ae39537bdc0323c701af1462066766ff09d23297180efac05b",
+      "bytes": 5842
+    },
+    {
+      "path": "results/2xn/global_arc_reflection/CHORD_LEAN_AUDIT.md",
+      "sha256": "f53b4add754d9eb921e6253f9fdc3a98b33f65a66bfccfba90d6b837352d67df",
+      "bytes": 4123
+    },
+    {
+      "path": "results/3x3/cyclic_boundary_neighborhood_convergence/REPORT.md",
+      "sha256": "3758b21aa5dd0417180196b2cb1c55d5de2e26db5f35f84962a2941f894786b9",
+      "bytes": 5801
+    },
+    {
+      "path": "results/3x3/global_near_diagonal_convergence/REPORT.md",
+      "sha256": "55ea4959044bf352d6b70f9ea6fe78da4b69c483da3e22ecd1aab7384d004607",
+      "bytes": 3780
+    },
+    {
+      "path": "results/3x3/inverse_m_trace_reductions/REPORT.md",
+      "sha256": "f8433bdd40faf172534b3382b1a6b4539bf8f797fc77c62c12d2fb75a31e1825",
+      "bytes": 3671
+    },
+    {
+      "path": "results/3x3/paired_column_synchronization_convergence/FORMAL_REPORT.md",
+      "sha256": "13683288e658d80d52087dfd1b01c5cf8ceac9b85ec44d5132d0c56a2d7952b0",
+      "bytes": 3886
+    },
+    {
+      "path": "results/3xn/column_cluster_cyclic_neighborhood_convergence/REPORT.md",
+      "sha256": "5854a58f958fbf9b31095a87e3fc2739afa35bfb0795a6caebe30f28b1edd474",
+      "bytes": 6113
+    },
+    {
+      "path": "results/5x4/attracting_six_cycle/REPORT.md",
+      "sha256": "4fe36d109d0d18a90f1f88b1681774f53039424d1fc8439f36e9c5c8368cee48",
+      "bytes": 8132
+    },
+    {
+      "path": "results/7x5/compact_state_six_cycle/REPORT.md",
+      "sha256": "81667fba62cacc705d2ceae04b8009f44d162e00add8d6b676c7a9b32e430340",
+      "bytes": 6556
+    },
+    {
+      "path": "results/8x5/compact_state_six_cycle/REPORT.md",
+      "sha256": "f5f63ca22ceaa6ae7f67d7e21fcd244a2a4cba1f74380b95cd6e754df8d0bd1b",
+      "bytes": 4562
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/PROCESS_SCAN.json",
+      "sha256": "fb3c54bc252aaf96165b5fe9a241dfe72e58c019ce3eb3b327104262c78ccc31",
+      "bytes": 633
+    },
+    {
+      "path": "results/general/diagonal_dominant_symmetric_convergence/FORMAL_REPORT.md",
+      "sha256": "1feb013dda8cf57d6f6b2d23bc8b81f44fab483fe2b73fb344abcdc3fb4d1f96",
+      "bytes": 2328
+    },
+    {
+      "path": "results/general/explicit_local_basin/REPORT.md",
+      "sha256": "15fd5d223f5fea1bf65405f1b9f4ebecab65bd03417ef1693e7841ec1fdc7100",
+      "bytes": 1655
+    },
+    {
+      "path": "results/general/hybrid_overlap_convergence/REPORT.md",
+      "sha256": "cfc3ec33f12abb061ab07f3f109c1ed246a6c5625f1ae93b1c81e41ae9c65fcc",
+      "bytes": 3340
+    },
+    {
+      "path": "results/general/inverse_m_trace_duality/REPORT.md",
+      "sha256": "6973854ca63615943f2d087ce25b016300a4bc4d8b3dbc9f7e54468f90b9bb58",
+      "bytes": 4758
+    },
+    {
+      "path": "results/general/local_convergence/REPORT.md",
+      "sha256": "b05a148dc059c188856cac7cceebd8e427c4e7d44a2fb8daeb5969ca3317bbac",
+      "bytes": 1846
+    },
+    {
+      "path": "results/general/provenance/AGENT2.md",
+      "sha256": "548a4a86e40f0438e79c2608549f453323eaeecb901f576c57c7ab47e8940da2",
+      "bytes": 324950
+    },
+    {
+      "path": "results/general/proximal_quiet_entry/REPORT.md",
+      "sha256": "33308b3740e9f19c9e7d1b9a71e7ce51000fdafa380ef13f414c38ca96bcd0b1",
+      "bytes": 5268
+    },
+    {
+      "path": "results/general/rank_free_positive_column_phase_work/REPORT.md",
+      "sha256": "6e60daf54843e4ff260ed0f22699877a3d076717967893191f923e7773d3676e",
+      "bytes": 5597
+    },
+    {
+      "path": "results/general/rank_two_arc_reflection/CHORD_EXACT_CHECK.json",
+      "sha256": "f721d629f154714f2c5b04fa26963b36be889c35b1448abaf42cd067d657b1f6",
+      "bytes": 2615
+    },
+    {
+      "path": "results/general/rank_two_arc_reflection/CHORD_GLOBAL_REPORT.md",
+      "sha256": "5e319d6c35d25cd44160401eeed3bac2635ccc2ef89984398d31e9eee05ce752",
+      "bytes": 6151
+    },
+    {
+      "path": "results/general/rank_two_arc_reflection/CHORD_LEAN_AUDIT.md",
+      "sha256": "df1ad0d4263b90244855a427cca44d558c641d1c4a0b6166a4af9e224541bcf2",
+      "bytes": 4040
+    },
+    {
+      "path": "results/general/rank_two_neighborhood_convergence/REPORT.md",
+      "sha256": "832f6a324aad412919b4d5aa7d4efc12c9c50c1bf0bc93a60da66e6af33f0b1a",
+      "bytes": 5506
+    },
+    {
+      "path": "results/general/row_clock_convergence_reductions/REPORT.md",
+      "sha256": "7160870159983f053cc8d297c3f52d38fcbfc21f908f8804caa8a06a62a03362",
+      "bytes": 5028
+    },
+    {
+      "path": "results/general/three_column_force_cell_reserve_and_crossing/REPORT.md",
+      "sha256": "9892effb920e5ca5fbec06ec3f649523dd71efe963f5cb7760e3d912eed28e89",
+      "bytes": 5591
+    },
+    {
+      "path": "results/general/three_column_force_cell_work/REPORT.md",
+      "sha256": "8593e7366ee4d572aee44e5d10675b504b1b6f664c64d1f6a47249d559b690f1",
+      "bytes": 2829
+    },
+    {
+      "path": "results/general/three_column_outgoing_handover_mixed_reserve/REPORT.md",
+      "sha256": "97f7a5c4a16286a7972a0514560a6e1599ccd5da8e6161623ddfda97188b7d8b",
+      "bytes": 4549
+    },
+    {
+      "path": "results/general/three_column_sector_clients_convergence/REPORT.md",
+      "sha256": "4c10c4e57208471bb2f7663fbaa31594e9be75c781bcc6d5a69041bc9940bb26",
+      "bytes": 4133
+    },
+    {
+      "path": "results/general/three_column_turning_vertex_handover/REPORT.md",
+      "sha256": "5d71b0ecfbff23feaf631d9ec2bc4ece4f4861fb3c33f538ff61bc0e5cb8ec65",
+      "bytes": 4720
+    },
+    {
+      "path": "results/general/weighted_complete_mean_entropy_reserve/REPORT.md",
+      "sha256": "da5e5b9dbe1e350d07a30fa9189d37ed254102cd674273aa5438df2121df6054",
+      "bytes": 4387
+    },
+    {
+      "path": "results/general/weighted_diagonal_complement_convergence/FORMAL_REPORT.md",
+      "sha256": "a3a006684262a4f583c8e11195df304974b87db36608d1f49d2dd7e9f9caaefb",
+      "bytes": 3427
+    },
+    {
+      "path": "results/general/weighted_diagonal_dominant_convergence/FORMAL_REPORT.md",
+      "sha256": "844d6730f14660afc07bd0a4919c91e42365c3fac69addac307fc43680b8c3ad",
+      "bytes": 2974
+    },
+    {
+      "path": "results/mx2/implicit_energy_extension/REPORT.md",
+      "sha256": "6c28e75a74ebb8a02c1281aacfef5cca2ecfdda2df09605e4b9f865f627048eb",
+      "bytes": 2623
+    },
+    {
+      "path": "results/mx3/row_cluster_cyclic_neighborhood_convergence/REPORT.md",
+      "sha256": "73ccce0a88f023e5964ce3e56e684408d5e8563bb46e728ef2bca241c02f2532",
+      "bytes": 5461
+    },
+    {
+      "path": "results/mx5/uniform_marginal_eventual_failure/REPORT.md",
+      "sha256": "411043570f01b2388e9b0e11b00cadbad2efedc04640e7d44c5974a1461e7214",
+      "bytes": 3896
+    }
+  ],
+  "runtime_ownership": {
+    "basis": "Agent2 own tool/session inventory and recorded terminal exits; not a scan or management of foreign processes",
+    "owned_live_native_processes": [],
+    "owned_live_pty_sessions": [],
+    "owned_yielded_exec_cells": [],
+    "signals_sent": 0,
+    "consumed_terminal_handles_repolled": false,
+    "foreign_or_claude_processes_inspected_or_managed": false,
+    "new_mathematical_runtimes_started_during_closeout": 0,
+    "historical_exact_check_receipt": "results/general/rank_two_arc_reflection/CHORD_EXACT_CHECK.json",
+    "historical_exact_check_terminal_utc": "2026-11-16T22:56:19.439372+00:00"
+  },
+  "shutdown_actions": "Only bounded text/path/SHA/JSON/clock reads and creation of AGENT2_CLOSEOUT.md plus this administrative record. No frozen source edits, README edits, proof packet, compiler/solver/certificate replay, commit or push.",
+  "verification_limits": "Administrative link/hash success does not upgrade analytic or HAND material. The all-positive <=4-distinct-row convergence theorem and cumulative signed-work absorption remain OPEN.",
+  "post_handoff_state": "End turn and remain idle under user closure order; no research scheduled."
+}

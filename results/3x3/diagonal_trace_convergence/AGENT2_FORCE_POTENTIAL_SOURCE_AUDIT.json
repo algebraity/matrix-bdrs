@@ -1,0 +1,28 @@
+{
+  "recorded_utc": "2026-11-17T04:59:39.287801+00:00",
+  "agent": "agent2_analysis",
+  "status": "FULL_147_LINE_SOURCE_SEMANTIC_PASS",
+  "source": "lean/3x3/diagonal_trace_convergence/TraceForcePotential.lean",
+  "sha256": "6ff4be945c1bfe04a493eeac2fd00f950679fd08a140e94e62d27f84cce49bc1",
+  "lines_fully_read": 147,
+  "before_code_route": {
+    "path": "proofs/3x3/diagonal_trace_convergence/FORCE_POTENTIAL_IMPLEMENTATION_ROUTE.md",
+    "sha256": "3e5bf339fdd8d631105672fb5cedfc2184ef6f59c2aa3b7812407e127b4bb2cf",
+    "agent2_full_gate": "AGENT2_FORCE_POTENTIAL_ROUTE_AUDIT.json"
+  },
+  "checks": [
+    "Actual Taylor remainder and meanzero force give normG<=2d, coordinateL2 estimates giveL1<=6d<=12d",
+    "Actual positive posterior off-diagonal decomposition and SAME9beta flow source",
+    "Exact guarded diagonal identity converts offmass<=1/2 into rowratio<=2offmass",
+    "Coefficientcriterion derives Eoff<=tau64, actual outputshift norm<=1/4 doubles rowratios",
+    "Potential logsum bound plus derived SAME W<=8V gives Woutput<=tau2",
+    "Final top uses actual positivity/diagone/criterion/forcesmall only; no history/velocity/basin/work premise"
+  ],
+  "named_axiom_commands": [
+    "small_force_mass_l1",
+    "row_ratio_total_le_twice_off",
+    "actual_small_force_storage"
+  ],
+  "no_compiler_or_project_import_or_control_or_numerical_evaluation": true,
+  "scope": "Actual necessary small-force helper only; full final family gate remains separate."
+}

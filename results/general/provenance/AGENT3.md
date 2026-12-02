@@ -6572,3 +6572,1259 @@
 - 2026-11-17 01:01:22 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/WeightedAnchorCoordinates.olean lean/general/rank_two_neighborhood_convergence/WeightedAnchorCoordinates.lean
 
 - 2026-11-17 01:01:26 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 01:03:19 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/WeightedAnchorCoordinates.olean lean/general/rank_two_neighborhood_convergence/WeightedAnchorCoordinates.lean
+
+- 2026-11-17 01:03:23 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 01:04:25 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/AnchoredPairDerivative.olean lean/general/rank_two_neighborhood_convergence/AnchoredPairDerivative.lean
+
+- 2026-11-17 01:04:29 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 01:05:28 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/AnchoredPairDerivative.olean lean/general/rank_two_neighborhood_convergence/AnchoredPairDerivative.lean
+
+- 2026-11-17 01:05:32 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 01:06:14 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/WeightedDerivativeConjugacy.olean lean/general/rank_two_neighborhood_convergence/WeightedDerivativeConjugacy.lean
+
+- 2026-11-17 01:06:18 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 01:09:15 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/WeightedDerivativeConjugacy.olean lean/general/rank_two_neighborhood_convergence/WeightedDerivativeConjugacy.lean
+
+- 2026-11-17 01:09:20 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 01:10:12 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/PhysicalLocalCoordinates.olean lean/general/rank_two_neighborhood_convergence/PhysicalLocalCoordinates.lean
+
+- 2026-11-17 01:10:15 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 01:11:37 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/CompactFiniteEntry.olean lean/general/rank_two_neighborhood_convergence/CompactFiniteEntry.lean
+
+- 2026-11-17 01:11:40 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 01:13:26 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/CompactFiniteEntry.olean lean/general/rank_two_neighborhood_convergence/CompactFiniteEntry.lean
+
+- 2026-11-17 01:13:29 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 01:15:12 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/FixedBallAttraction.olean lean/general/rank_two_neighborhood_convergence/FixedBallAttraction.lean
+
+- 2026-11-17 01:15:17 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 01:20:15 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/CoordinateConjugacy.olean lean/general/rank_two_neighborhood_convergence/CoordinateConjugacy.lean
+
+- 2026-11-17 01:20:19 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 01:20:36 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/GenericNeighborhood.olean lean/general/rank_two_neighborhood_convergence/GenericNeighborhood.lean
+
+- 2026-11-17 01:20:45 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 01:20:54 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/GenericNeighborhood.olean lean/general/rank_two_neighborhood_convergence/GenericNeighborhood.lean
+
+- 2026-11-17 01:21:00 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 01:21:40 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/ConjugatedPhysicalFamily.olean lean/general/rank_two_neighborhood_convergence/ConjugatedPhysicalFamily.lean
+
+- 2026-11-17 01:21:46 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 01:22:20 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/ParameterBox.olean lean/general/rank_two_neighborhood_convergence/ParameterBox.lean
+
+- 2026-11-17 01:22:25 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 01:22:48 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/ParameterBox.olean lean/general/rank_two_neighborhood_convergence/ParameterBox.lean
+
+- 2026-11-17 01:22:53 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 01:23:19 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/ParameterBox.olean lean/general/rank_two_neighborhood_convergence/ParameterBox.lean
+
+- 2026-11-17 01:23:22 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 01:23:38 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/ParameterBox.olean lean/general/rank_two_neighborhood_convergence/ParameterBox.lean
+
+- 2026-11-17 01:23:42 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 01:24:31 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/ParameterBox.olean lean/general/rank_two_neighborhood_convergence/ParameterBox.lean
+
+- 2026-11-17 01:24:35 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 01:25:04 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/PhysicalNeighborhood.olean lean/general/rank_two_neighborhood_convergence/PhysicalNeighborhood.lean
+
+- 2026-11-17 01:25:09 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 01:25:21 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/PhysicalNeighborhood.olean lean/general/rank_two_neighborhood_convergence/PhysicalNeighborhood.lean
+
+- 2026-11-17 01:25:28 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 01:25:39 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/OriginalNeighborhood.olean lean/general/rank_two_neighborhood_convergence/OriginalNeighborhood.lean
+
+- 2026-11-17 01:25:44 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 01:25:55 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/OriginalNeighborhood.olean lean/general/rank_two_neighborhood_convergence/OriginalNeighborhood.lean
+
+- 2026-11-17 01:26:00 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 01:26:13 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/UniformNeighborhood.olean lean/general/rank_two_neighborhood_convergence/UniformNeighborhood.lean
+
+- 2026-11-17 01:26:17 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 01:27:05 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/UniformNeighborhood.olean lean/general/rank_two_neighborhood_convergence/UniformNeighborhood.lean
+
+- 2026-11-17 01:27:10 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 01:27:23 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/UniformNeighborhood.olean lean/general/rank_two_neighborhood_convergence/UniformNeighborhood.lean
+
+- 2026-11-17 01:27:27 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 01:28:20 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/UniformNeighborhood.olean lean/general/rank_two_neighborhood_convergence/UniformNeighborhood.lean
+
+- 2026-11-17 01:28:25 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 01:28:38 UTC: Started Lean module: -R lean/general/rank_two_neighborhood_convergence -o .work/lean/UniformNeighborhood.olean lean/general/rank_two_neighborhood_convergence/UniformNeighborhood.lean
+
+- 2026-11-17 01:28:41 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 02:02:40 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalCalibration.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalCalibration.lean
+
+- 2026-11-17 02:02:51 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 02:04:17 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalCalibration.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalCalibration.lean
+
+- 2026-11-17 02:04:29 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 02:04:38 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalCalibration.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalCalibration.lean
+
+- 2026-11-17 02:04:48 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 02:05:01 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalProbabilitySensitivity.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalProbabilitySensitivity.lean
+
+- 2026-11-17 02:05:06 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 02:05:46 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalJacobianSensitivity.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalJacobianSensitivity.lean
+
+- 2026-11-17 02:05:50 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 02:07:24 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalJacobianSensitivity.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalJacobianSensitivity.lean
+
+- 2026-11-17 02:07:29 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 02:07:49 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalJacobianSensitivity.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalJacobianSensitivity.lean
+
+- 2026-11-17 02:07:52 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 02:09:42 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalPathJacobian.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalPathJacobian.lean
+
+- 2026-11-17 02:09:45 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 02:10:23 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalAnchoredSensitivity.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalAnchoredSensitivity.lean
+
+- 2026-11-17 02:10:26 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 02:13:04 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalAnchoredSensitivity.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalAnchoredSensitivity.lean
+
+- 2026-11-17 02:13:08 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 02:14:01 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalLocalBounds.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalLocalBounds.lean
+
+- 2026-11-17 02:14:06 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 02:16:43 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalLocalBounds.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalLocalBounds.lean
+
+- 2026-11-17 02:16:47 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 02:17:47 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalLogBasin.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalLogBasin.lean
+
+- 2026-11-17 02:17:58 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 02:19:51 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalLogBasin.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalLogBasin.lean
+
+- 2026-11-17 02:19:58 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 02:21:14 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalLogBasin.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalLogBasin.lean
+
+- 2026-11-17 02:21:25 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 02:23:32 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalSignedGeometry.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalSignedGeometry.lean
+
+- 2026-11-17 02:23:37 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 02:24:50 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalProfileBasin.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalProfileBasin.lean
+
+- 2026-11-17 02:24:58 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 02:25:55 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalProfileBasin.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalProfileBasin.lean
+
+- 2026-11-17 02:26:01 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 02:27:51 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalProfileBasin.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalProfileBasin.lean
+
+- 2026-11-17 02:27:54 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 02:28:23 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalSignedConjugacy.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalSignedConjugacy.lean
+
+- 2026-11-17 02:28:26 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 02:33:05 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalSignedConjugacy.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalSignedConjugacy.lean
+
+- 2026-11-17 02:33:08 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 02:34:17 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalSignedConjugacy.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalSignedConjugacy.lean
+
+- 2026-11-17 02:34:20 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 02:35:27 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalSignedAbsorber.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalSignedAbsorber.lean
+
+- 2026-11-17 02:35:31 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 02:41:56 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalSignedAbsorber.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalSignedAbsorber.lean
+
+- 2026-11-17 02:42:00 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 02:42:26 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalSignedAbsorber.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalSignedAbsorber.lean
+
+- 2026-11-17 02:42:33 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 02:42:40 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalOriginalBasin.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalOriginalBasin.lean
+
+- 2026-11-17 02:42:45 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 02:43:24 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalOriginalBasin.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalOriginalBasin.lean
+
+- 2026-11-17 02:43:28 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 02:45:49 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalBasePolynomial.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalBasePolynomial.lean
+
+- 2026-11-17 02:45:56 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 02:46:22 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalBasePolynomial.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalBasePolynomial.lean
+
+- 2026-11-17 02:46:26 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 02:47:13 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalPhiBudget.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalPhiBudget.lean
+
+- 2026-11-17 02:47:18 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 02:47:33 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalPhiBudget.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalPhiBudget.lean
+
+- 2026-11-17 02:47:39 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 02:48:17 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalPhiBudget.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalPhiBudget.lean
+
+- 2026-11-17 02:48:26 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 02:49:03 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalPositiveComparison.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalPositiveComparison.lean
+
+- 2026-11-17 02:49:08 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 02:49:35 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalPositiveComparison.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalPositiveComparison.lean
+
+- 2026-11-17 02:49:40 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 02:50:21 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalBaseDerivative.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalBaseDerivative.lean
+
+- 2026-11-17 02:50:31 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 02:51:39 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalBaseDerivative.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalBaseDerivative.lean
+
+- 2026-11-17 02:51:49 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 02:52:20 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalBaseDerivative.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalBaseDerivative.lean
+
+- 2026-11-17 02:52:25 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 02:53:46 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalBaseMonotonicity.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalBaseMonotonicity.lean
+
+- 2026-11-17 02:53:50 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 02:54:38 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalResidualComparison.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalResidualComparison.lean
+
+- 2026-11-17 02:54:51 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 02:55:21 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalResidualComparison.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalResidualComparison.lean
+
+- 2026-11-17 02:55:28 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 02:55:56 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalResidualComparison.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalResidualComparison.lean
+
+- 2026-11-17 02:56:04 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 02:56:48 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalWholeEnvelope.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalWholeEnvelope.lean
+
+- 2026-11-17 02:56:55 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 02:57:41 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalWholeEnvelope.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalWholeEnvelope.lean
+
+- 2026-11-17 02:57:47 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 02:58:11 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalFiniteEntry.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalFiniteEntry.lean
+
+- 2026-11-17 02:58:17 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 02:58:35 UTC: Started Lean module: -R lean/general/finite_iterate_convergence_certificate/terminal_entry -o .work/lean/TerminalFiniteEntry.olean lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalFiniteEntry.lean
+
+- 2026-11-17 02:58:43 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 03:35:51 UTC: Started Lean module: -R lean/general/produced_posterior_kinetic_payment -o .work/lean/ProducedPosteriorBasic.olean lean/general/produced_posterior_kinetic_payment/ProducedPosteriorBasic.lean
+
+- 2026-11-17 03:35:54 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 03:37:03 UTC: Started Lean module: -R lean/general/produced_posterior_kinetic_payment -o .work/lean/ProducedPosteriorWindow.olean lean/general/produced_posterior_kinetic_payment/ProducedPosteriorWindow.lean
+
+- 2026-11-17 03:37:07 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 03:38:39 UTC: Started Lean module: -R lean/general/produced_posterior_kinetic_payment -o .work/lean/ProducedPosteriorWindow.olean lean/general/produced_posterior_kinetic_payment/ProducedPosteriorWindow.lean
+
+- 2026-11-17 03:38:43 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 03:39:12 UTC: Started Lean module: -R lean/general/produced_posterior_kinetic_payment -o .work/lean/ProducedHarmonic.olean lean/general/produced_posterior_kinetic_payment/ProducedHarmonic.lean
+
+- 2026-11-17 03:39:15 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 03:40:10 UTC: Started Lean module: -R lean/general/produced_posterior_kinetic_payment -o .work/lean/ProducedHarmonic.olean lean/general/produced_posterior_kinetic_payment/ProducedHarmonic.lean
+
+- 2026-11-17 03:40:14 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 03:41:08 UTC: Started Lean module: -R lean/general/produced_posterior_kinetic_payment -o .work/lean/ProducedKineticEntropy.olean lean/general/produced_posterior_kinetic_payment/ProducedKineticEntropy.lean
+
+- 2026-11-17 03:41:12 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 03:41:46 UTC: Started Lean module: -R lean/general/produced_posterior_kinetic_payment -o .work/lean/ProducedKineticEntropy.olean lean/general/produced_posterior_kinetic_payment/ProducedKineticEntropy.lean
+
+- 2026-11-17 03:41:50 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 03:43:00 UTC: Started Lean module: -R lean/general/produced_posterior_kinetic_payment -o .work/lean/ProducedHistoryPayment.olean lean/general/produced_posterior_kinetic_payment/ProducedHistoryPayment.lean
+
+- 2026-11-17 03:43:03 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 03:44:14 UTC: Started Lean module: -R lean/general/produced_posterior_kinetic_payment -o .work/lean/ProducedOriginalPayment.olean lean/general/produced_posterior_kinetic_payment/ProducedOriginalPayment.lean
+
+- 2026-11-17 03:44:17 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 03:45:53 UTC: Started Lean module: -R lean/general/produced_posterior_kinetic_payment -o .work/lean/ProducedOriginalPayment.olean lean/general/produced_posterior_kinetic_payment/ProducedOriginalPayment.lean
+
+- 2026-11-17 03:45:56 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 03:46:27 UTC: Started Lean module: -R lean/general/produced_posterior_kinetic_payment -o .work/lean/ProducedKineticBounds.olean lean/general/produced_posterior_kinetic_payment/ProducedKineticBounds.lean
+
+- 2026-11-17 03:46:31 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 03:47:31 UTC: Started Lean module: -R lean/general/produced_posterior_kinetic_payment -o .work/lean/ProducedKineticBounds.olean lean/general/produced_posterior_kinetic_payment/ProducedKineticBounds.lean
+
+- 2026-11-17 03:47:35 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 03:48:34 UTC: Started Lean module: -R lean/general/produced_posterior_kinetic_payment -o .work/lean/ProducedKineticBounds.olean lean/general/produced_posterior_kinetic_payment/ProducedKineticBounds.lean
+
+- 2026-11-17 03:48:38 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:09:48 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceParameters.olean lean/3x3/diagonal_trace_convergence/TraceParameters.lean
+
+- 2026-11-17 04:09:51 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:10:11 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceParameters.olean lean/3x3/diagonal_trace_convergence/TraceParameters.lean
+
+- 2026-11-17 04:10:14 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:11:51 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceOffAlgebra.olean lean/3x3/diagonal_trace_convergence/TraceOffAlgebra.lean
+
+- 2026-11-17 04:11:54 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:12:37 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceOffAlgebra.olean lean/3x3/diagonal_trace_convergence/TraceOffAlgebra.lean
+
+- 2026-11-17 04:12:40 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:12:55 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceOffAlgebra.olean lean/3x3/diagonal_trace_convergence/TraceOffAlgebra.lean
+
+- 2026-11-17 04:12:58 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:13:55 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceCentered.olean lean/3x3/diagonal_trace_convergence/TraceCentered.lean
+
+- 2026-11-17 04:13:59 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:14:16 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceGraph.olean lean/3x3/diagonal_trace_convergence/TraceGraph.lean
+
+- 2026-11-17 04:15:05 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:15:08 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceCentered.olean lean/3x3/diagonal_trace_convergence/TraceCentered.lean
+
+- 2026-11-17 04:15:12 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:15:29 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TracePhysicalPrior.olean lean/3x3/diagonal_trace_convergence/TracePhysicalPrior.lean
+
+- 2026-11-17 04:15:32 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:15:37 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceGraph.olean lean/3x3/diagonal_trace_convergence/TraceGraph.lean
+
+- 2026-11-17 04:15:51 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:16:03 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TracePhysicalPrior.olean lean/3x3/diagonal_trace_convergence/TracePhysicalPrior.lean
+
+- 2026-11-17 04:16:06 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:16:54 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceGraph.olean lean/3x3/diagonal_trace_convergence/TraceGraph.lean
+
+- 2026-11-17 04:17:07 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:18:29 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceCovariance.olean lean/3x3/diagonal_trace_convergence/TraceCovariance.lean
+
+- 2026-11-17 04:18:33 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:19:11 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceGamma.olean lean/3x3/diagonal_trace_convergence/TraceGamma.lean
+
+- 2026-11-17 04:19:14 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:19:48 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceFlow.olean lean/3x3/diagonal_trace_convergence/TraceFlow.lean
+
+- 2026-11-17 04:19:55 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:20:34 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceGamma.olean lean/3x3/diagonal_trace_convergence/TraceGamma.lean
+
+- 2026-11-17 04:20:37 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:20:45 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceFlow.olean lean/3x3/diagonal_trace_convergence/TraceFlow.lean
+
+- 2026-11-17 04:20:51 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:21:43 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceTruncation.olean lean/3x3/diagonal_trace_convergence/TraceTruncation.lean
+
+- 2026-11-17 04:21:46 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:22:16 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceFlow.olean lean/3x3/diagonal_trace_convergence/TraceFlow.lean
+
+- 2026-11-17 04:22:23 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:22:32 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceTruncation.olean lean/3x3/diagonal_trace_convergence/TraceTruncation.lean
+
+- 2026-11-17 04:22:35 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:23:06 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceSupportVariance.olean lean/3x3/diagonal_trace_convergence/TraceSupportVariance.lean
+
+- 2026-11-17 04:23:12 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:23:22 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceTruncation.olean lean/3x3/diagonal_trace_convergence/TraceTruncation.lean
+
+- 2026-11-17 04:23:25 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:23:47 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceCovariancePerturbation.olean lean/3x3/diagonal_trace_convergence/TraceCovariancePerturbation.lean
+
+- 2026-11-17 04:23:50 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:24:08 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceSupportVariance.olean lean/3x3/diagonal_trace_convergence/TraceSupportVariance.lean
+
+- 2026-11-17 04:24:14 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:25:21 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceCovariancePerturbation.olean lean/3x3/diagonal_trace_convergence/TraceCovariancePerturbation.lean
+
+- 2026-11-17 04:25:25 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:26:01 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceCovariancePerturbation.olean lean/3x3/diagonal_trace_convergence/TraceCovariancePerturbation.lean
+
+- 2026-11-17 04:26:05 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:27:26 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceCurvature.olean lean/3x3/diagonal_trace_convergence/TraceCurvature.lean
+
+- 2026-11-17 04:27:29 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:28:03 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceInverseStorage.olean lean/3x3/diagonal_trace_convergence/TraceInverseStorage.lean
+
+- 2026-11-17 04:28:07 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:28:23 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TracePotential.olean lean/3x3/diagonal_trace_convergence/TracePotential.lean
+
+- 2026-11-17 04:28:28 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:28:40 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceInverseStorage.olean lean/3x3/diagonal_trace_convergence/TraceInverseStorage.lean
+
+- 2026-11-17 04:28:45 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:29:23 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TracePotential.olean lean/3x3/diagonal_trace_convergence/TracePotential.lean
+
+- 2026-11-17 04:29:28 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:29:47 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceHessianNorm.olean lean/3x3/diagonal_trace_convergence/TraceHessianNorm.lean
+
+- 2026-11-17 04:29:50 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:31:06 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceHessianNorm.olean lean/3x3/diagonal_trace_convergence/TraceHessianNorm.lean
+
+- 2026-11-17 04:31:09 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:31:51 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceHessianNorm.olean lean/3x3/diagonal_trace_convergence/TraceHessianNorm.lean
+
+- 2026-11-17 04:31:54 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:32:46 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceSmoothBounds.olean lean/3x3/diagonal_trace_convergence/TraceSmoothBounds.lean
+
+- 2026-11-17 04:32:51 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:33:39 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceSmoothBounds.olean lean/3x3/diagonal_trace_convergence/TraceSmoothBounds.lean
+
+- 2026-11-17 04:33:43 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:33:47 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceCovarianceOperator.olean lean/3x3/diagonal_trace_convergence/TraceCovarianceOperator.lean
+
+- 2026-11-17 04:33:52 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:34:02 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceSmoothBounds.olean lean/3x3/diagonal_trace_convergence/TraceSmoothBounds.lean
+
+- 2026-11-17 04:34:07 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:34:38 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceCovarianceOperator.olean lean/3x3/diagonal_trace_convergence/TraceCovarianceOperator.lean
+
+- 2026-11-17 04:34:42 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:34:46 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceSmoothBounds.olean lean/3x3/diagonal_trace_convergence/TraceSmoothBounds.lean
+
+- 2026-11-17 04:34:51 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:35:18 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceSoftmax.olean lean/3x3/diagonal_trace_convergence/TraceSoftmax.lean
+
+- 2026-11-17 04:35:22 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:35:59 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceSoftmax.olean lean/3x3/diagonal_trace_convergence/TraceSoftmax.lean
+
+- 2026-11-17 04:36:00 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceSmoothBounds.olean lean/3x3/diagonal_trace_convergence/TraceSmoothBounds.lean
+
+- 2026-11-17 04:36:03 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:36:04 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:36:49 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceSoftmaxTaylor.olean lean/3x3/diagonal_trace_convergence/TraceSoftmaxTaylor.lean
+
+- 2026-11-17 04:36:53 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:38:06 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceSoftmaxTaylor.olean lean/3x3/diagonal_trace_convergence/TraceSoftmaxTaylor.lean
+
+- 2026-11-17 04:38:10 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:39:04 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceProjectiveMap.olean lean/3x3/diagonal_trace_convergence/TraceProjectiveMap.lean
+
+- 2026-11-17 04:39:15 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:39:41 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceProjectiveMap.olean lean/3x3/diagonal_trace_convergence/TraceProjectiveMap.lean
+
+- 2026-11-17 04:39:45 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:40:25 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceActualEnergy.olean lean/3x3/diagonal_trace_convergence/TraceActualEnergy.lean
+
+- 2026-11-17 04:40:29 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:41:46 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceEntropyFloor.olean lean/3x3/diagonal_trace_convergence/TraceEntropyFloor.lean
+
+- 2026-11-17 04:42:03 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceRowRatios.olean lean/3x3/diagonal_trace_convergence/TraceRowRatios.lean
+
+- 2026-11-17 04:42:04 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:42:07 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:42:40 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceRowRatios.olean lean/3x3/diagonal_trace_convergence/TraceRowRatios.lean
+
+- 2026-11-17 04:42:45 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:42:58 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceEntropyFloor.olean lean/3x3/diagonal_trace_convergence/TraceEntropyFloor.lean
+
+- 2026-11-17 04:43:16 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:43:32 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceTerminal.olean lean/3x3/diagonal_trace_convergence/TraceTerminal.lean
+
+- 2026-11-17 04:43:37 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:43:38 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceStationaryUnique.olean lean/3x3/diagonal_trace_convergence/TraceStationaryUnique.lean
+
+- 2026-11-17 04:43:41 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:44:24 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceTerminal.olean lean/3x3/diagonal_trace_convergence/TraceTerminal.lean
+
+- 2026-11-17 04:44:25 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceStationaryUnique.olean lean/3x3/diagonal_trace_convergence/TraceStationaryUnique.lean
+
+- 2026-11-17 04:44:28 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:44:29 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:44:58 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceAbsorber.olean lean/3x3/diagonal_trace_convergence/TraceAbsorber.lean
+
+- 2026-11-17 04:45:01 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:45:59 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceCompactTwoStep.olean lean/3x3/diagonal_trace_convergence/TraceCompactTwoStep.lean
+
+- 2026-11-17 04:46:02 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:48:04 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceTerminalConvergence.olean lean/3x3/diagonal_trace_convergence/TraceTerminalConvergence.lean
+
+- 2026-11-17 04:48:08 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:49:13 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceTerminalConvergence.olean lean/3x3/diagonal_trace_convergence/TraceTerminalConvergence.lean
+
+- 2026-11-17 04:49:17 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:50:20 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceFiniteKinematics.olean lean/3x3/diagonal_trace_convergence/TraceFiniteKinematics.lean
+
+- 2026-11-17 04:50:24 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:51:43 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceFiniteKinematics.olean lean/3x3/diagonal_trace_convergence/TraceFiniteKinematics.lean
+
+- 2026-11-17 04:51:47 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:52:20 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceHistory.olean lean/3x3/diagonal_trace_convergence/TraceHistory.lean
+
+- 2026-11-17 04:52:23 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:55:09 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceForcePotential.olean lean/3x3/diagonal_trace_convergence/TraceForcePotential.lean
+
+- 2026-11-17 04:55:14 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:55:33 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceHistory.olean lean/3x3/diagonal_trace_convergence/TraceHistory.lean
+
+- 2026-11-17 04:55:36 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:55:48 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceHistory.olean lean/3x3/diagonal_trace_convergence/TraceHistory.lean
+
+- 2026-11-17 04:55:51 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:56:35 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceForcePotential.olean lean/3x3/diagonal_trace_convergence/TraceForcePotential.lean
+
+- 2026-11-17 04:56:39 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:57:13 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceDetection.olean lean/3x3/diagonal_trace_convergence/TraceDetection.lean
+
+- 2026-11-17 04:57:17 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:57:26 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceFiniteEntry.olean lean/3x3/diagonal_trace_convergence/TraceFiniteEntry.lean
+
+- 2026-11-17 04:57:29 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:58:10 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceFiniteEntry.olean lean/3x3/diagonal_trace_convergence/TraceFiniteEntry.lean
+
+- 2026-11-17 04:58:14 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:58:36 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceHistoryConvergence.olean lean/3x3/diagonal_trace_convergence/TraceHistoryConvergence.lean
+
+- 2026-11-17 04:58:39 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:58:58 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceHistoryConvergence.olean lean/3x3/diagonal_trace_convergence/TraceHistoryConvergence.lean
+
+- 2026-11-17 04:59:01 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:59:10 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceOriginalConvergence.olean lean/3x3/diagonal_trace_convergence/TraceOriginalConvergence.lean
+
+- 2026-11-17 04:59:12 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 04:59:26 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceOriginalConvergence.olean lean/3x3/diagonal_trace_convergence/TraceOriginalConvergence.lean
+
+- 2026-11-17 04:59:29 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 04:59:38 UTC: Started Lean module: -R lean/3x3/diagonal_trace_convergence -o .work/lean/TraceOriginalGamma.olean lean/3x3/diagonal_trace_convergence/TraceOriginalGamma.lean
+
+- 2026-11-17 04:59:41 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 06:23:50 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementParameters.olean lean/3x3/symmetric_complement_convergence/ComplementParameters.lean
+
+- 2026-11-17 06:23:54 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 06:25:19 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementResponseAlgebra.olean lean/3x3/symmetric_complement_convergence/ComplementResponseAlgebra.lean
+
+- 2026-11-17 06:25:25 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 06:26:28 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementPairPowers.olean lean/3x3/symmetric_complement_convergence/ComplementPairPowers.lean
+
+- 2026-11-17 06:26:32 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 06:27:34 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementResponse.olean lean/3x3/symmetric_complement_convergence/ComplementResponse.lean
+
+- 2026-11-17 06:27:37 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 06:28:36 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementResponseBounds.olean lean/3x3/symmetric_complement_convergence/ComplementResponseBounds.lean
+
+- 2026-11-17 06:28:39 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 06:28:53 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementPairPowers.olean lean/3x3/symmetric_complement_convergence/ComplementPairPowers.lean
+
+- 2026-11-17 06:28:56 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementResponseBounds.olean lean/3x3/symmetric_complement_convergence/ComplementResponseBounds.lean
+
+- 2026-11-17 06:28:58 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 06:29:00 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 06:29:38 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementPairPowers.olean lean/3x3/symmetric_complement_convergence/ComplementPairPowers.lean
+
+- 2026-11-17 06:29:40 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementResponseBounds.olean lean/3x3/symmetric_complement_convergence/ComplementResponseBounds.lean
+
+- 2026-11-17 06:29:43 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 06:29:44 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 06:30:15 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementResponseBounds.olean lean/3x3/symmetric_complement_convergence/ComplementResponseBounds.lean
+
+- 2026-11-17 06:30:19 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 06:31:39 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementPairStorage.olean lean/3x3/symmetric_complement_convergence/ComplementPairStorage.lean
+
+- 2026-11-17 06:31:42 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 06:32:11 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementSector.olean lean/3x3/symmetric_complement_convergence/ComplementSector.lean
+
+- 2026-11-17 06:32:15 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 06:32:42 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementPairStorage.olean lean/3x3/symmetric_complement_convergence/ComplementPairStorage.lean
+
+- 2026-11-17 06:32:45 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 06:33:28 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementSector.olean lean/3x3/symmetric_complement_convergence/ComplementSector.lean
+
+- 2026-11-17 06:33:31 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 06:34:19 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementSector.olean lean/3x3/symmetric_complement_convergence/ComplementSector.lean
+
+- 2026-11-17 06:34:23 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 06:36:38 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementFiveLabels.olean lean/3x3/symmetric_complement_convergence/ComplementFiveLabels.lean
+
+- 2026-11-17 06:36:42 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 06:36:55 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementLogResponse.olean lean/3x3/symmetric_complement_convergence/ComplementLogResponse.lean
+
+- 2026-11-17 06:36:58 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 06:37:15 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementLogResponse.olean lean/3x3/symmetric_complement_convergence/ComplementLogResponse.lean
+
+- 2026-11-17 06:37:18 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 06:38:52 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementSynchronization.olean lean/3x3/symmetric_complement_convergence/ComplementSynchronization.lean
+
+- 2026-11-17 06:38:55 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 06:40:32 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementSynchronization.olean lean/3x3/symmetric_complement_convergence/ComplementSynchronization.lean
+
+- 2026-11-17 06:40:35 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 06:41:47 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementProducedSynchronization.olean lean/3x3/symmetric_complement_convergence/ComplementProducedSynchronization.lean
+
+- 2026-11-17 06:41:50 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 06:42:26 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementAxisScalar.olean lean/3x3/symmetric_complement_convergence/ComplementAxisScalar.lean
+
+- 2026-11-17 06:42:31 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 06:43:47 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementAxisScalar.olean lean/3x3/symmetric_complement_convergence/ComplementAxisScalar.lean
+
+- 2026-11-17 06:43:52 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 06:44:31 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementAxis.olean lean/3x3/symmetric_complement_convergence/ComplementAxis.lean
+
+- 2026-11-17 06:44:34 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 06:44:46 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementLocalBasin.olean lean/3x3/symmetric_complement_convergence/ComplementLocalBasin.lean
+
+- 2026-11-17 06:44:52 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 06:45:11 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementLocalBasin.olean lean/3x3/symmetric_complement_convergence/ComplementLocalBasin.lean
+
+- 2026-11-17 06:45:17 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 06:46:17 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementAxis.olean lean/3x3/symmetric_complement_convergence/ComplementAxis.lean
+
+- 2026-11-17 06:46:20 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 06:46:42 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementAxis.olean lean/3x3/symmetric_complement_convergence/ComplementAxis.lean
+
+- 2026-11-17 06:46:46 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 06:47:30 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementAxis.olean lean/3x3/symmetric_complement_convergence/ComplementAxis.lean
+
+- 2026-11-17 06:47:34 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 06:47:57 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementClusterEntry.olean lean/3x3/symmetric_complement_convergence/ComplementClusterEntry.lean
+
+- 2026-11-17 06:47:58 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 06:49:21 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementAllPairs.olean lean/3x3/symmetric_complement_convergence/ComplementAllPairs.lean
+
+- 2026-11-17 06:49:25 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 06:50:13 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementAllPairs.olean lean/3x3/symmetric_complement_convergence/ComplementAllPairs.lean
+
+- 2026-11-17 06:50:17 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 06:50:52 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementAllPairs.olean lean/3x3/symmetric_complement_convergence/ComplementAllPairs.lean
+
+- 2026-11-17 06:50:55 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 06:51:24 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementOriginalConvergence.olean lean/3x3/symmetric_complement_convergence/ComplementOriginalConvergence.lean
+
+- 2026-11-17 06:51:27 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 06:52:49 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementOriginalConvergence.olean lean/3x3/symmetric_complement_convergence/ComplementOriginalConvergence.lean
+
+- 2026-11-17 06:52:52 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 06:53:36 UTC: Started Lean module: -R lean/3x3/symmetric_complement_convergence -o .work/lean/ComplementOriginalConvergence.olean lean/3x3/symmetric_complement_convergence/ComplementOriginalConvergence.lean
+
+- 2026-11-17 06:53:39 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 07:18:57 UTC: Started Lean module: -R lean/general/symmetric_complement_neighborhood_convergence -o .work/lean/ComplementTargetScale.olean lean/general/symmetric_complement_neighborhood_convergence/ComplementTargetScale.lean
+
+- 2026-11-17 07:19:00 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 07:19:00 UTC: Started Lean module: -R lean/general/symmetric_complement_neighborhood_convergence -o .work/lean/PhysicalNeighborhoodFromAllPairs.olean lean/general/symmetric_complement_neighborhood_convergence/PhysicalNeighborhoodFromAllPairs.lean
+
+- 2026-11-17 07:19:04 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 07:22:37 UTC: Started Lean module: -R lean/general/symmetric_complement_neighborhood_convergence -o .work/lean/ComplementNeighborhood.olean lean/general/symmetric_complement_neighborhood_convergence/ComplementNeighborhood.lean
+
+- 2026-11-17 07:22:40 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 07:23:49 UTC: Started Lean module: -R lean/general/symmetric_complement_neighborhood_convergence -o .work/lean/ComplementNeighborhood.olean lean/general/symmetric_complement_neighborhood_convergence/ComplementNeighborhood.lean
+
+- 2026-11-17 07:23:51 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 07:57:14 UTC: Started Lean module: -R lean/general/three_block_symmetric_complement_convergence -o .work/lean/BlockColumnAlgebra.olean lean/general/three_block_symmetric_complement_convergence/BlockColumnAlgebra.lean
+
+- 2026-11-17 07:57:17 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 07:57:43 UTC: Started Lean module: -R lean/general/three_block_symmetric_complement_convergence -o .work/lean/BlockColumnAlgebra.olean lean/general/three_block_symmetric_complement_convergence/BlockColumnAlgebra.lean
+
+- 2026-11-17 07:57:46 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 07:57:46 UTC: Started Lean module: -R lean/general/three_block_symmetric_complement_convergence -o .work/lean/ThreeBlockParameters.olean lean/general/three_block_symmetric_complement_convergence/ThreeBlockParameters.lean
+
+- 2026-11-17 07:57:49 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 07:59:48 UTC: Started Lean module: -R lean/general/three_block_symmetric_complement_convergence -o .work/lean/ThreeBlockResponse.olean lean/general/three_block_symmetric_complement_convergence/ThreeBlockResponse.lean
+
+- 2026-11-17 07:59:51 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 08:01:06 UTC: Started Lean module: -R lean/general/three_block_symmetric_complement_convergence -o .work/lean/ThreeBlockResponse.olean lean/general/three_block_symmetric_complement_convergence/ThreeBlockResponse.lean
+
+- 2026-11-17 08:01:09 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 08:02:27 UTC: Started Lean module: -R lean/general/three_block_symmetric_complement_convergence -o .work/lean/ThreeBlockHistory.olean lean/general/three_block_symmetric_complement_convergence/ThreeBlockHistory.lean
+
+- 2026-11-17 08:02:30 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 08:03:23 UTC: Started Lean module: -R lean/general/three_block_symmetric_complement_convergence -o .work/lean/ThreeBlockHistory.olean lean/general/three_block_symmetric_complement_convergence/ThreeBlockHistory.lean
+
+- 2026-11-17 08:03:26 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 08:04:18 UTC: Started Lean module: -R lean/general/three_block_symmetric_complement_convergence -o .work/lean/ThreeBlockConvergence.olean lean/general/three_block_symmetric_complement_convergence/ThreeBlockConvergence.lean
+
+- 2026-11-17 08:04:20 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 08:05:54 UTC: Started Lean module: -R lean/general/three_block_symmetric_complement_convergence -o .work/lean/ThreeBlockRank.olean lean/general/three_block_symmetric_complement_convergence/ThreeBlockRank.lean
+
+- 2026-11-17 08:05:57 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 08:06:32 UTC: Started Lean module: -R lean/general/three_block_symmetric_complement_convergence -o .work/lean/ThreeBlockRank.olean lean/general/three_block_symmetric_complement_convergence/ThreeBlockRank.lean
+
+- 2026-11-17 08:06:35 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 08:07:54 UTC: Started Lean module: -R lean/general/three_block_symmetric_complement_convergence -o .work/lean/ThreeBlockRank.olean lean/general/three_block_symmetric_complement_convergence/ThreeBlockRank.lean
+
+- 2026-11-17 08:07:57 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 08:09:11 UTC: Started Lean module: -R lean/general/three_block_symmetric_complement_convergence -o .work/lean/ThreeBlockRank.olean lean/general/three_block_symmetric_complement_convergence/ThreeBlockRank.lean
+
+- 2026-11-17 08:09:14 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 08:09:48 UTC: Started Lean module: -R lean/general/three_block_symmetric_complement_convergence -o .work/lean/ThreeBlockNeighborhood.olean lean/general/three_block_symmetric_complement_convergence/ThreeBlockNeighborhood.lean
+
+- 2026-11-17 08:09:50 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 09:02:56 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedParameters.olean lean/general/weighted_diagonal_dominant_convergence/WeightedParameters.lean
+
+- 2026-11-17 09:02:59 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 09:03:09 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedParameters.olean lean/general/weighted_diagonal_dominant_convergence/WeightedParameters.lean
+
+- 2026-11-17 09:03:12 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 09:03:51 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedSqrtResponse.olean lean/general/weighted_diagonal_dominant_convergence/WeightedSqrtResponse.lean
+
+- 2026-11-17 09:03:59 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 09:04:18 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedFiniteSums.olean lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteSums.lean
+
+- 2026-11-17 09:04:22 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 09:05:25 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedFiniteSums.olean lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteSums.lean
+
+- 2026-11-17 09:05:28 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 09:05:56 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedResponse.olean lean/general/weighted_diagonal_dominant_convergence/WeightedResponse.lean
+
+- 2026-11-17 09:05:59 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 09:07:31 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedSqrtResponse.olean lean/general/weighted_diagonal_dominant_convergence/WeightedSqrtResponse.lean
+
+- 2026-11-17 09:07:40 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedFiniteTrace.olean lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteTrace.lean
+
+- 2026-11-17 09:07:40 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 09:07:45 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 09:08:26 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedFiniteTrace.olean lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteTrace.lean
+
+- 2026-11-17 09:08:32 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 09:08:38 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedSqrtResponse.olean lean/general/weighted_diagonal_dominant_convergence/WeightedSqrtResponse.lean
+
+- 2026-11-17 09:08:47 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 09:09:35 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedHistory.olean lean/general/weighted_diagonal_dominant_convergence/WeightedHistory.lean
+
+- 2026-11-17 09:09:38 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 09:09:51 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedSqrtResponse.olean lean/general/weighted_diagonal_dominant_convergence/WeightedSqrtResponse.lean
+
+- 2026-11-17 09:10:00 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 09:10:23 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedHistory.olean lean/general/weighted_diagonal_dominant_convergence/WeightedHistory.lean
+
+- 2026-11-17 09:10:26 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 09:11:47 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedFiniteLoss.olean lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteLoss.lean
+
+- 2026-11-17 09:11:50 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 09:14:17 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedFiniteLoss.olean lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteLoss.lean
+
+- 2026-11-17 09:14:24 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 09:14:30 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedStorageLower.olean lean/general/weighted_diagonal_dominant_convergence/WeightedStorageLower.lean
+
+- 2026-11-17 09:14:33 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 09:15:30 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedStorageLower.olean lean/general/weighted_diagonal_dominant_convergence/WeightedStorageLower.lean
+
+- 2026-11-17 09:15:33 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 09:16:29 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedContinuity.olean lean/general/weighted_diagonal_dominant_convergence/WeightedContinuity.lean
+
+- 2026-11-17 09:16:32 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 09:18:14 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedContinuity.olean lean/general/weighted_diagonal_dominant_convergence/WeightedContinuity.lean
+
+- 2026-11-17 09:18:17 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 09:18:39 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedStorageLower.olean lean/general/weighted_diagonal_dominant_convergence/WeightedStorageLower.lean
+
+- 2026-11-17 09:18:43 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 09:20:00 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedContinuity.olean lean/general/weighted_diagonal_dominant_convergence/WeightedContinuity.lean
+
+- 2026-11-17 09:20:03 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 09:20:38 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedCompact.olean lean/general/weighted_diagonal_dominant_convergence/WeightedCompact.lean
+
+- 2026-11-17 09:20:42 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 09:22:04 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedCompact.olean lean/general/weighted_diagonal_dominant_convergence/WeightedCompact.lean
+
+- 2026-11-17 09:22:08 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 09:23:03 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedTrace.olean lean/general/weighted_diagonal_dominant_convergence/WeightedTrace.lean
+
+- 2026-11-17 09:23:07 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 09:23:27 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedConvergence.olean lean/general/weighted_diagonal_dominant_convergence/WeightedConvergence.lean
+
+- 2026-11-17 09:23:30 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 09:24:44 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedConvergence.olean lean/general/weighted_diagonal_dominant_convergence/WeightedConvergence.lean
+
+- 2026-11-17 09:24:47 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 09:25:33 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedAllPairs.olean lean/general/weighted_diagonal_dominant_convergence/WeightedAllPairs.lean
+
+- 2026-11-17 09:25:34 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 09:25:47 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedConvergence.olean lean/general/weighted_diagonal_dominant_convergence/WeightedConvergence.lean
+
+- 2026-11-17 09:25:50 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 09:26:13 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedAllPairs.olean lean/general/weighted_diagonal_dominant_convergence/WeightedAllPairs.lean
+
+- 2026-11-17 09:26:16 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 09:26:16 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedOriginal.olean lean/general/weighted_diagonal_dominant_convergence/WeightedOriginal.lean
+
+- 2026-11-17 09:26:18 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 09:27:37 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedOriginal.olean lean/general/weighted_diagonal_dominant_convergence/WeightedOriginal.lean
+
+- 2026-11-17 09:27:39 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 09:28:00 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedGauge.olean lean/general/weighted_diagonal_dominant_convergence/WeightedGauge.lean
+
+- 2026-11-17 09:28:04 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 09:28:58 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedRank.olean lean/general/weighted_diagonal_dominant_convergence/WeightedRank.lean
+
+- 2026-11-17 09:29:01 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 09:30:00 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedRank.olean lean/general/weighted_diagonal_dominant_convergence/WeightedRank.lean
+
+- 2026-11-17 09:30:03 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 09:30:40 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedRank.olean lean/general/weighted_diagonal_dominant_convergence/WeightedRank.lean
+
+- 2026-11-17 09:30:43 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 09:30:59 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedSymmetricClients.olean lean/general/weighted_diagonal_dominant_convergence/WeightedSymmetricClients.lean
+
+- 2026-11-17 09:31:02 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 09:31:57 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedSymmetricClients.olean lean/general/weighted_diagonal_dominant_convergence/WeightedSymmetricClients.lean
+
+- 2026-11-17 09:32:00 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 09:32:30 UTC: Started Lean module: -R lean/general/weighted_diagonal_dominant_convergence -o .work/lean/WeightedSymmetricClients.olean lean/general/weighted_diagonal_dominant_convergence/WeightedSymmetricClients.lean
+
+- 2026-11-17 09:32:33 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 10:13:43 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementCommonPair.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementCommonPair.lean
+
+- 2026-11-17 10:13:46 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 10:16:23 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementParameters.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementParameters.lean
+
+- 2026-11-17 10:16:26 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 10:16:35 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementParameters.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementParameters.lean
+
+- 2026-11-17 10:16:37 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 10:17:23 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementParameters.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementParameters.lean
+
+- 2026-11-17 10:17:26 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 10:18:01 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementResponse.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementResponse.lean
+
+- 2026-11-17 10:18:05 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 10:18:27 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementResponse.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementResponse.lean
+
+- 2026-11-17 10:18:30 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 10:18:38 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementRatioAlgebra.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementRatioAlgebra.lean
+
+- 2026-11-17 10:18:43 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 10:18:45 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementCommonPair.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementCommonPair.lean
+
+- 2026-11-17 10:18:47 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 10:19:23 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementRatioAlgebra.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementRatioAlgebra.lean
+
+- 2026-11-17 10:19:27 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 10:19:36 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementReciprocalGeometry.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementReciprocalGeometry.lean
+
+- 2026-11-17 10:19:40 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 10:20:16 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementReciprocalGeometry.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementReciprocalGeometry.lean
+
+- 2026-11-17 10:20:19 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 10:20:52 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementEnvelope.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementEnvelope.lean
+
+- 2026-11-17 10:20:55 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 10:21:17 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementEnvelope.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementEnvelope.lean
+
+- 2026-11-17 10:21:21 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 10:21:54 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementLowCluster.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementLowCluster.lean
+
+- 2026-11-17 10:21:58 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 10:22:06 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementMerge.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementMerge.lean
+
+- 2026-11-17 10:22:09 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 10:22:16 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementLowCluster.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementLowCluster.lean
+
+- 2026-11-17 10:22:20 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 10:23:06 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementLowCluster.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementLowCluster.lean
+
+- 2026-11-17 10:23:08 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementMerge.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementMerge.lean
+
+- 2026-11-17 10:23:10 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 10:23:11 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 10:23:34 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementMerge.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementMerge.lean
+
+- 2026-11-17 10:23:38 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 10:23:45 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementLowCluster.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementLowCluster.lean
+
+- 2026-11-17 10:23:49 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 10:24:04 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementLowCluster.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementLowCluster.lean
+
+- 2026-11-17 10:24:07 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 10:24:17 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementLogResponse.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementLogResponse.lean
+
+- 2026-11-17 10:24:20 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 10:25:14 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementSynchronization.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementSynchronization.lean
+
+- 2026-11-17 10:25:17 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 10:25:27 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementProducedSynchronization.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementProducedSynchronization.lean
+
+- 2026-11-17 10:25:29 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 10:26:05 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementBasin.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementBasin.lean
+
+- 2026-11-17 10:26:08 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 10:26:50 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementBasin.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementBasin.lean
+
+- 2026-11-17 10:26:54 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 10:27:12 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementCompact.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementCompact.lean
+
+- 2026-11-17 10:27:15 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 10:27:33 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementCompact.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementCompact.lean
+
+- 2026-11-17 10:27:37 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 10:28:26 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementSmallCard.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementSmallCard.lean
+
+- 2026-11-17 10:28:29 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 10:28:33 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementInduction.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementInduction.lean
+
+- 2026-11-17 10:28:33 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 10:28:45 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementSmallCard.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementSmallCard.lean
+
+- 2026-11-17 10:28:48 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 10:28:56 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementInduction.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementInduction.lean
+
+- 2026-11-17 10:28:59 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 10:29:18 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementInduction.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementInduction.lean
+
+- 2026-11-17 10:29:21 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 10:29:36 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementOriginal.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementOriginal.lean
+
+- 2026-11-17 10:29:39 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 10:29:58 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementOriginal.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementOriginal.lean
+
+- 2026-11-17 10:30:01 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 10:30:11 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementSigned.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementSigned.lean
+
+- 2026-11-17 10:30:11 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 10:30:24 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementOriginal.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementOriginal.lean
+
+- 2026-11-17 10:30:27 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 10:30:30 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementSigned.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementSigned.lean
+
+- 2026-11-17 10:30:36 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 10:31:14 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementSigned.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementSigned.lean
+
+- 2026-11-17 10:31:17 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 10:31:17 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementGauge.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementGauge.lean
+
+- 2026-11-17 10:31:21 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 10:31:21 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementRank.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementRank.lean
+
+- 2026-11-17 10:31:24 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 10:31:24 UTC: Started Lean module: -R lean/general/weighted_diagonal_complement_convergence -o .work/lean/WeightedComplementClients.olean lean/general/weighted_diagonal_complement_convergence/WeightedComplementClients.lean
+
+- 2026-11-17 10:31:27 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 13:10:01 UTC: Started Lean module: -R lean/3x3/paired_column_synchronization_convergence -o .work/lean/SectorParameters.olean lean/3x3/paired_column_synchronization_convergence/SectorParameters.lean
+
+- 2026-11-17 13:10:04 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 13:10:54 UTC: Started Lean module: -R lean/3x3/paired_column_synchronization_convergence -o .work/lean/SectorParameters.olean lean/3x3/paired_column_synchronization_convergence/SectorParameters.lean
+
+- 2026-11-17 13:10:57 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 13:11:58 UTC: Started Lean module: -R lean/3x3/paired_column_synchronization_convergence -o .work/lean/SectorSynchronization.olean lean/3x3/paired_column_synchronization_convergence/SectorSynchronization.lean
+
+- 2026-11-17 13:12:01 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 13:12:57 UTC: Started Lean module: -R lean/3x3/paired_column_synchronization_convergence -o .work/lean/SectorSynchronization.olean lean/3x3/paired_column_synchronization_convergence/SectorSynchronization.lean
+
+- 2026-11-17 13:13:00 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 13:13:09 UTC: Started Lean module: -R lean/3x3/paired_column_synchronization_convergence -o .work/lean/SectorAxisMerge.olean lean/3x3/paired_column_synchronization_convergence/SectorAxisMerge.lean
+
+- 2026-11-17 13:13:13 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 13:13:34 UTC: Started Lean module: -R lean/3x3/paired_column_synchronization_convergence -o .work/lean/SectorLocalBasin.olean lean/3x3/paired_column_synchronization_convergence/SectorLocalBasin.lean
+
+- 2026-11-17 13:13:39 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 13:14:07 UTC: Started Lean module: -R lean/3x3/paired_column_synchronization_convergence -o .work/lean/SectorAxisMerge.olean lean/3x3/paired_column_synchronization_convergence/SectorAxisMerge.lean
+
+- 2026-11-17 13:14:12 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 13:16:25 UTC: Started Lean module: -R lean/3x3/paired_column_synchronization_convergence -o .work/lean/SectorAllPairs.olean lean/3x3/paired_column_synchronization_convergence/SectorAllPairs.lean
+
+- 2026-11-17 13:16:28 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 13:17:16 UTC: Started Lean module: -R lean/3x3/paired_column_synchronization_convergence -o .work/lean/SectorOriginal.olean lean/3x3/paired_column_synchronization_convergence/SectorOriginal.lean
+
+- 2026-11-17 13:17:19 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 13:19:47 UTC: Started Lean module: -R lean/3x3/paired_column_synchronization_convergence -o .work/lean/PairedHalfLog.olean lean/3x3/paired_column_synchronization_convergence/PairedHalfLog.lean
+
+- 2026-11-17 13:19:50 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 13:21:29 UTC: Started Lean module: -R lean/3x3/paired_column_synchronization_convergence -o .work/lean/PairedHalfLog.olean lean/3x3/paired_column_synchronization_convergence/PairedHalfLog.lean
+
+- 2026-11-17 13:21:32 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 13:23:04 UTC: Started Lean module: -R lean/3x3/paired_column_synchronization_convergence -o .work/lean/PairedHalfLog.olean lean/3x3/paired_column_synchronization_convergence/PairedHalfLog.lean
+
+- 2026-11-17 13:23:08 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 13:26:22 UTC: Started Lean module: -R lean/3x3/paired_column_synchronization_convergence -o .work/lean/PairedHalfLog.olean lean/3x3/paired_column_synchronization_convergence/PairedHalfLog.lean
+
+- 2026-11-17 13:26:26 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 13:27:53 UTC: Started Lean module: -R lean/3x3/paired_column_synchronization_convergence -o .work/lean/PairedResponse.olean lean/3x3/paired_column_synchronization_convergence/PairedResponse.lean
+
+- 2026-11-17 13:27:58 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 13:30:44 UTC: Started Lean module: -R lean/3x3/paired_column_synchronization_convergence -o .work/lean/PairedResponse.olean lean/3x3/paired_column_synchronization_convergence/PairedResponse.lean
+
+- 2026-11-17 13:30:48 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 13:31:19 UTC: Started Lean module: -R lean/3x3/paired_column_synchronization_convergence -o .work/lean/PairedScaling.olean lean/3x3/paired_column_synchronization_convergence/PairedScaling.lean
+
+- 2026-11-17 13:31:23 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 13:31:37 UTC: Started Lean module: -R lean/3x3/paired_column_synchronization_convergence -o .work/lean/PairedScaling.olean lean/3x3/paired_column_synchronization_convergence/PairedScaling.lean
+
+- 2026-11-17 13:31:42 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 13:33:05 UTC: Started Lean module: -R lean/3x3/paired_column_synchronization_convergence -o .work/lean/PairedClients.olean lean/3x3/paired_column_synchronization_convergence/PairedClients.lean
+
+- 2026-11-17 13:33:09 UTC: Lean module stopped, exit 0.
+
+- 2026-11-17 13:33:25 UTC: Started Lean module: -R lean/3x3/paired_column_synchronization_convergence -o .work/lean/PairedGauge.olean lean/3x3/paired_column_synchronization_convergence/PairedGauge.lean
+
+- 2026-11-17 13:33:29 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 13:33:51 UTC: Started Lean module: -R lean/3x3/paired_column_synchronization_convergence -o .work/lean/PairedGauge.olean lean/3x3/paired_column_synchronization_convergence/PairedGauge.lean
+
+- 2026-11-17 13:33:55 UTC: Lean module stopped, exit 1.
+
+- 2026-11-17 13:34:05 UTC: Started Lean module: -R lean/3x3/paired_column_synchronization_convergence -o .work/lean/PairedGauge.olean lean/3x3/paired_column_synchronization_convergence/PairedGauge.lean
+
+- 2026-11-17 13:34:09 UTC: Lean module stopped, exit 0.

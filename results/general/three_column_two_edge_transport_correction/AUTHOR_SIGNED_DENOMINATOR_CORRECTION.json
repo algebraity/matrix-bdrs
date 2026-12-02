@@ -1,0 +1,22 @@
+{
+  "recorded_utc": "2026-11-17T14:38:11.172299+00:00",
+  "status": "IMMUTABLE_PUBLICATION_PROSE_CORRECTION_NO_MATH_DELTA",
+  "frozen12_manifest": {
+    "path": "results/general/three_column_two_edge_transport_correction/ANALYTIC_SOURCE_MANIFEST.json",
+    "sha256": "5a283ae8fe54f0168268ea3b5d43e22b1646ebcbfbc945801ecf75c3303e4538"
+  },
+  "all12_bytes_held": true,
+  "affected_prose": {
+    "path": "results/general/three_column_two_edge_transport_correction/VERIFICATION.md",
+    "sha256": "37256adb229f6e4da713ee4edb0d84eecda2d07cff3adc726142fc2034e74c43",
+    "incorrect_phrase": "unique-sign center gives positive force-gap denominators"
+  },
+  "correct_statement": "At positive center both raw denominators positive; negative center both negative. Always nonzero same sign; positive only after positive-to-negative edge orientation. Nonnegative weights and positive ratios are unchanged.",
+  "clarification": {
+    "path": "results/general/three_column_two_edge_transport_correction/SIGNED_DENOMINATOR_CLARIFICATION.md",
+    "sha256": "476594b93f7aa105dc47de927be3990628e82c95dfb904169589ff8a7597697e"
+  },
+  "mathematical_source_correct_and_unchanged": true,
+  "old_receipts_unchanged": true,
+  "no_execution": true
+}

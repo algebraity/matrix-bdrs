@@ -1,0 +1,62 @@
+{
+  "recorded_utc": "2026-11-17T17:26:57.137180+00:00",
+  "status": "FROZEN_ANALYTIC_ALL_RANK_TWO_GROUP_QUIET_BLOCK_AND_ACTUAL_WITHIN_GROUP_INFORMATION_CONVERGENCE",
+  "proof_lines": 253,
+  "sections": 7,
+  "independent_full_peer_gates": 3,
+  "files": {
+    "proofs/general/two_group_quiet_clock_convergence/PROOF.md": "86383580f1abf7de873543f00e4e7dcf9bb560a5006e2605351ada545d803812",
+    "results/general/two_group_quiet_clock_convergence/AUTHOR_SOURCE_RECORD.json": "dde50f6ea3b914d815161a0ab7f9d31599fcf1ef57893f1a4d9503c178153228",
+    "results/general/two_group_quiet_clock_convergence/AGENT2_ANALYTIC_AUDIT.json": "07f198484e2246980891724436a3f4a735bc6751e8229311bc033d794d50674c",
+    "results/general/two_group_quiet_clock_convergence/AGENT3_ANALYTIC_AUDIT.json": "d055267489d67df5daacb15da4ce7fa0b1a25403d5c53c25085b6da0d5c6ccbd",
+    "results/general/two_group_quiet_clock_convergence/AGENT4_ANALYTIC_AUDIT.json": "114db889467670176a5f82467871fd964263c045ecc817a4ecf96d089e5b9d06",
+    "results/general/two_group_quiet_clock_convergence/REPORT.md": "c97ae90d9a5dbed478a10058be71f91036fbfb2fb2230b628e150578548733f5",
+    "results/general/two_group_quiet_clock_convergence/VERIFICATION.md": "423fab3aa2e890d91f3561a68cce898fed6af3e9ae4744b82f96942ebe016b1c",
+    "results/general/two_group_quiet_clock_convergence/FINAL_MATH_GATES.json": "e12a054a0544328f5b260eb7cd1ac94a496935524865fc42f498f72bd46b1d9b",
+    "results/general/two_group_quiet_clock_convergence/PUBLIC_SOURCE_EQUIVALENCE.json": "d0916214e5654c93c01e1ddafe5445d3e6f0880a24c5e7c069c5228ba15493ad",
+    "proofs/2xn/global_arc_reflection/CHORD_ENERGY_GLOBAL_CONVERGENCE.md": "5b53d553d7bbe857000ea9549ea763da257b8036d7d6a3d7cdced8189f31d85e",
+    "results/2xn/global_arc_reflection/CHORD_GLOBAL_REPORT.md": "5ccd98bebd5e72ae39537bdc0323c701af1462066766ff09d23297180efac05b",
+    "results/2xn/global_arc_reflection/CHORD_LEAN_SOURCE_MANIFEST.json": "26a2170fecbc88d0baa4973f6e09474677a8aac2b58b22fa64953ce75cb17ae1",
+    "proofs/4xn/vanishing_temporal_null_convergence/PROOF.md": "fca4ae0aa6d03785749e3aa10c5f0076211f961b68d4b5f730d20bfd7ca82e43",
+    "results/general/row_clock_convergence_reductions/ANALYTIC_SOURCE_MANIFEST.json": "ec79889423c61fa7fc0aa3224bfe3a575b5e2f9ca703e0f6254001f29d430beb",
+    "results/general/row_clock_convergence_reductions/FINAL_MATH_GATES.json": "c31c3c26acd4628b39dad7c24ca4cd7b91e1c91bf688fa5bec39d7c99ae04a0d"
+  },
+  "source_aliases": {
+    "proofs/general/two_group_quiet_clock_convergence/PROOF.md": ".work/root-two-group-quiet-clock-block-convergence.md",
+    "results/general/two_group_quiet_clock_convergence/AUTHOR_SOURCE_RECORD.json": ".work/root-two-group-quiet-clock-block-convergence-author-check.json",
+    "results/general/two_group_quiet_clock_convergence/AGENT2_ANALYTIC_AUDIT.json": ".work/agent2-two-group-quiet-clock-block-convergence-audit.json",
+    "results/general/two_group_quiet_clock_convergence/AGENT3_ANALYTIC_AUDIT.json": ".work/agent3-two-group-quiet-clock-block-convergence-audit.json",
+    "results/general/two_group_quiet_clock_convergence/AGENT4_ANALYTIC_AUDIT.json": ".work/agent4-two-group-quiet-clock-block-convergence-audit.json"
+  },
+  "direct_dependencies": [
+    {
+      "path": "proofs/2xn/global_arc_reflection/CHORD_ENERGY_GLOBAL_CONVERGENCE.md",
+      "sha256": "5b53d553d7bbe857000ea9549ea763da257b8036d7d6a3d7cdced8189f31d85e"
+    },
+    {
+      "path": "results/2xn/global_arc_reflection/CHORD_GLOBAL_REPORT.md",
+      "sha256": "5ccd98bebd5e72ae39537bdc0323c701af1462066766ff09d23297180efac05b"
+    },
+    {
+      "path": "results/2xn/global_arc_reflection/CHORD_LEAN_SOURCE_MANIFEST.json",
+      "sha256": "26a2170fecbc88d0baa4973f6e09474677a8aac2b58b22fa64953ce75cb17ae1"
+    },
+    {
+      "path": "proofs/4xn/vanishing_temporal_null_convergence/PROOF.md",
+      "sha256": "fca4ae0aa6d03785749e3aa10c5f0076211f961b68d4b5f730d20bfd7ca82e43"
+    },
+    {
+      "path": "results/general/row_clock_convergence_reductions/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "ec79889423c61fa7fc0aa3224bfe3a575b5e2f9ca703e0f6254001f29d430beb"
+    },
+    {
+      "path": "results/general/row_clock_convergence_reductions/FINAL_MATH_GATES.json",
+      "sha256": "c31c3c26acd4628b39dad7c24ca4cd7b91e1c91bf688fa5bec39d7c99ae04a0d"
+    }
+  ],
+  "specialized_Lean": "PENDING",
+  "scope": "Any positive shape/rank,<=2fixedrowgroups,quietblockorvanishingaverageactualwithin-groupinformation=>wholeoriginalconvergence. Conditionsnotautomatic;universalminimum5OPEN.",
+  "preservation": "Publication creates only new paths; direct prior dependency hashes checked and previous frozen packet retained unchanged.",
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "global_thread_goal": "ACTIVE"
+}

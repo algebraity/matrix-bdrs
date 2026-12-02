@@ -1,0 +1,20 @@
+{
+  "recorded_utc": "2026-11-17T09:23:21.058363+00:00",
+  "reviewer": "Agent3",
+  "status": "PASS_EXACT_PUBLIC_SOURCE_REPIN_OF_EXISTING_FULL_172_LINE_MATH_AUDIT",
+  "public_source": {
+    "path": "proofs/general/heterogeneous_delayed_storage_increase/PROOF.md",
+    "sha256": "e5621eb2e4b07ac83ca8a503a6a6679567424e904c564a8d5cb15a51f5928018"
+  },
+  "private_source": {
+    "path": ".work/agent2-heterogeneous-actual-trace-guard.md",
+    "sha256": "e5621eb2e4b07ac83ca8a503a6a6679567424e904c564a8d5cb15a51f5928018"
+  },
+  "byte_identical": true,
+  "authoritative_full_audit": {
+    "path": "results/general/heterogeneous_delayed_storage_increase/AGENT3_ANALYTIC_AUDIT.json",
+    "sha256": "79db9b40e462414cc609e5af5c138bc8289e23fceea6deea021ad3f0c4d4170f"
+  },
+  "full_audit_bytes_preserved": true,
+  "new_execution": false
+}

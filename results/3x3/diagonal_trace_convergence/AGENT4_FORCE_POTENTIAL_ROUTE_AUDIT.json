@@ -1,0 +1,56 @@
+{
+  "status": "PASS_FULL_THREE_SECTION_BEFORE_CODE_MATH_AND_ACTUAL_SOURCE_API_GATE",
+  "reviewer": "Agent4",
+  "reviewed_utc": "2026-11-17T04:49:34.868350+00:00",
+  "pins": [
+    {
+      "path": "proofs/3x3/diagonal_trace_convergence/FORCE_POTENTIAL_IMPLEMENTATION_ROUTE.md",
+      "sha256": "3e5bf339fdd8d631105672fb5cedfc2184ef6f59c2aa3b7812407e127b4bb2cf",
+      "lines": 86
+    },
+    {
+      "path": "lean/3x3/diagonal_trace_convergence/TraceActualEnergy.lean",
+      "sha256": "3b5de179d830e5f3ae993a46928d647683d708494321feb80d74b2aea24d0d92",
+      "lines": 104
+    },
+    {
+      "path": "lean/3x3/diagonal_trace_convergence/TraceProjectiveMap.lean",
+      "sha256": "877f44399ebd16f762f7a50bef9f013e111ced2083bba1bc5a4d510db86dc354",
+      "lines": 102
+    },
+    {
+      "path": "lean/3x3/diagonal_trace_convergence/TraceRowRatios.lean",
+      "sha256": "5a607781438c60920ab334a49e495591749975050e763bd73a4c4558f851e1d5",
+      "lines": 136
+    },
+    {
+      "path": "lean/3x3/diagonal_trace_convergence/TraceFlow.lean",
+      "sha256": "61848797da19c73693362a4b6af1c2ac5d46606b8554ac75e66b9c7bf8e17aec",
+      "lines": 174
+    },
+    {
+      "path": "lean/3x3/diagonal_trace_convergence/TraceSoftmaxTaylor.lean",
+      "sha256": "5c1827ed23f0b018125aff24963ba4f2ddc7931dbd7ca83a757a4e7128a96b3e",
+      "lines": 63
+    },
+    {
+      "path": "lean/3x3/diagonal_trace_convergence/TraceParameters.lean",
+      "sha256": "0d33d68d5a929665d2a8a92254780b99d887d1cd4fa05c794374fc95e0e90160",
+      "lines": 129
+    },
+    {
+      "path": "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean",
+      "sha256": "913897ef7c56dd16d8aac7d5d42b2bb465871443eb6fc7d5232f57fadd3f7164",
+      "lines": 114
+    }
+  ],
+  "checks": [
+    "Entire 86-line route read and challenged against the actual source bodies, not an abstract probability substitute.",
+    "Actual g is derived mean-zero; global Taylor9/4 plus d<=1/16 gives normG<=2d and sum abs(rawnu-1)<=6d. Relaxation to12d is valid and matches the frozen detector interface.",
+    "actual_off_flow_bound requires only hK,positive actual profile,hdiag; exact same-posterior cycle bounds give Eoff<=12d+9beta<=tau/64 from d<=tau/1536 and beta<=tau/1152. No hidden row-ratio or history premise.",
+    "Each produced posterior row has Aii+ei=1 and actual Aii=1/(1+Ri), so ei(1+Ri)=Ri. Since0<=ei<=Eoff<1/2, Ri<=2ei. Every denominator is controlled; summing gives sum bare Ri<=2Eoff without an extra dimension factor.",
+    "Output z-g has shift norm<=d<1/4, so the existing rowOffRatio_add_bound gives sum output Ri<=4Eoff. Exact actual potential row-log identity and log(1+Ri)<=Ri give actual Woutput<=8V<=32Eoff<=tau/2.",
+    "Named top may take only actual hK,hdiag,hcrit,z and force<=d. No supplied incoming/outgoing velocity, terminal entry, compact state, artificial posterior, work budget or eventual-smallness condition enters. Constants351/8ee remain unchanged."
+  ],
+  "execution": "Complete proof read, actual source/API reads and hashes only. No implementation, compiler, control, solver, interval or numerical execution."
+}

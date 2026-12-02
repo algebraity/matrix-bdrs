@@ -1,0 +1,18 @@
+{
+  "recorded_utc": "2026-11-17T01:16:39.500304+00:00",
+  "scope": "Complete signed-residual ordinary-chart mathematics before specialized code; all three full gates closed. Centered signed extension separate and not yet authorized by this manifest.",
+  "files": {
+    "proofs/general/finite_iterate_convergence_certificate/PROOF.md": "5349e18ca2fb622294ed9c1135debd3c739311e0cbd583b8e9bba1f293ee8849",
+    "proofs/general/finite_iterate_convergence_certificate/DYADIC_INFINITY_ROUTE.md": "27357a72c1e5fc797b95629888cb7fb452f55fe1bee0cbe38432672e3e55ab71",
+    "proofs/general/finite_iterate_convergence_certificate/ADAPTIVE_COVER_ROUTE.md": "8e56ff2b0300f23bb98159df22261f20a9ca84e75d823facf141440bb4fd270d",
+    "proofs/general/finite_iterate_convergence_certificate/CALIBRATION_ROUTE.md": "6a89a0750d9908366858e6caf84336446394fa17c117885323ab1f31f817b4e2",
+    "proofs/general/finite_iterate_convergence_certificate/SIGNED_RESIDUAL_CHART.md": "400d26dea43757fb3cb22d29fa27fe70bb17cf1473730c8bb7d7707d91abcf4d"
+  },
+  "full_mathematical_reviews": {
+    "ROOT_SIGNED_RESIDUAL_CHART_AUDIT.json": "c032cc2f57063a646b0a3348fc0f93a2cd41633c5fb4b0e02585e345fa01ef0a",
+    "AGENT3_SIGNED_RESIDUAL_AUDIT.json": "e2bd4edf1617154987d4b313482b64291cb1ec80b5ecc9f608500bedc6079fbe",
+    "AGENT4_SIGNED_RESIDUAL_CHART_AUDIT.json": "fb98bd1ded4cc83e994d6d3f2b9fac7085b84ab5a1623af3115fb40f84a837dc"
+  },
+  "actual_convergence_certificate": false,
+  "complete_physical_Lean_client": false
+}

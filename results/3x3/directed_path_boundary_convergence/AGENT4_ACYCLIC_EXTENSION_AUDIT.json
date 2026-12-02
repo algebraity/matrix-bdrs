@@ -1,0 +1,22 @@
+{
+  "recorded_utc": "2026-11-17T07:12:13.491005+00:00",
+  "reviewer": "agent4_literature",
+  "status": "PASS_ENTIRE_PAPER_MATHEMATICAL_SEMANTIC_AND_LITERAL_HISTORY_GATE",
+  "proof": "proofs/3x3/directed_path_boundary_convergence/ACYCLIC_SUPPORT_EXTENSION.md",
+  "sha256": "4177699627f74f7007a24e69b990ce3825f971a1d72ff7c269beca1218b59343",
+  "lines": 208,
+  "checks": [
+    "All produced identities rederived for K_d: C/z2=1-v-dq>0 and z1>0 give 2v+dq<1; m1=B/(1-u), w=v+q and both strong wall domains follow with stated small q,dq guards.",
+    "Exact outer r update includes d*q*k. For d>0, monotone positive outer sequences under no crossing force q->0 by vanishing increments, contradicting positive nondecreasing q. d=0 uses the fully reviewed path proof. One crossing gives exponential q and bare b independently of middle velocity.",
+    "At actual current bare input alpha*beta<b and gamma<=db; eta=sqrt b+db has summable total. Always discarding the shortcut loses <eta mass; retaining adjacent edges at eta leaves at most ONE wall and <2eta total discarded row/column mass.",
+    "Exact next-edge u12=beta/nu2+qplus, qplus<=b binds temporal memory to THIS actual projection. Arbitrary-old-pair wall storage and same-past full-log-segment comparison retain their guards; no following-threshold relation or fabricated wall past is required.",
+    "Current-fast identity plus next log4 reserve and nonfast100eta/a0+32b allowance yield actual summable Gamma budget. Column AM-GM forces all alpha,beta,gamma->0, hence direct SAME-output matrix I without positive limiting factors.",
+    "Topological simultaneous permutation and positive row/column gauges cover every three-node acyclic support. Explicit E normalizes both path edges and yields fixed d=b/(ac). Remaining supports are the already solved identity/wall/fork/star with honest produced prefix; gauges cancel in the literal output. Uniform original total rescales to C/3 I.",
+    "No cyclic support, finite positive factors, positive-epsilon transfer, uniform crossing time/impulse constant or unrestricted positive theorem is inferred."
+  ],
+  "dependency_pins": {
+    "proofs/3x3/directed_path_boundary_convergence/PROOF.md": "2ece2c629b90e9dad391c1f45dd1fee3b641911a2a27cd048793887380b830c4",
+    "proofs/general/two_reversible_row_metrics/ACTUAL_TREE_SWITCH_KINETIC_PAYMENT.md": "e122ca353e7d00628b5cd7160225133a714323ea466f30d359d1ddb4775b7e02"
+  },
+  "execution": "Paper-only full review; no code/compiler/solver/control/numerical execution."
+}

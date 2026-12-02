@@ -1,0 +1,1116 @@
+{
+  "recorded_utc": "2026-11-18T00:25:52.354608+00:00",
+  "scope": "Selected nine late analytic proof bodies with author records, three full peer reviews each and final gate records. Direct dependencies verified at original locations; this is NOT a self-contained transitive proof/import closure or specialized Lean certification. All original .work/repository sources remain preserved.",
+  "source_count": 9,
+  "review_record_file_count": 45,
+  "sources": [
+    {
+      "title": "An honest plateau has zero root Port and a positive normalized whole reset",
+      "verification": "Three complete independent analytic reviews; specialized Lean NOT claimed",
+      "original_source": {
+        "path": ".work/agent2-actual-plateau-weak-root-reset-and-column-marginal-limit.md",
+        "sha256": "5e4b1ed3bea4c1313a61dd5a6239550d5f9ed42dee1490cb03e0dd6fedbff8b2",
+        "lines": 356
+      },
+      "archived_source": {
+        "path": "proofs/general/campaign_closeout_20261118_support/agent2-actual-plateau-weak-root-reset-and-column-marginal-limit.md",
+        "sha256": "5e4b1ed3bea4c1313a61dd5a6239550d5f9ed42dee1490cb03e0dd6fedbff8b2",
+        "bytes": 15156,
+        "lines": 356
+      },
+      "author_and_review_records": [
+        {
+          "original": {
+            "path": ".work/agent2-actual-plateau-weak-root-reset-and-column-marginal-limit-source-check.json",
+            "sha256": "674c9cdd386c951838d2833b8ff185e700cb038af16a2ac7aa3a7f545f930a3a",
+            "bytes": 5598,
+            "lines": 78
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent2-actual-plateau-weak-root-reset-and-column-marginal-limit-source-check.json",
+            "sha256": "674c9cdd386c951838d2833b8ff185e700cb038af16a2ac7aa3a7f545f930a3a",
+            "bytes": 5598,
+            "lines": 78
+          }
+        },
+        {
+          "original": {
+            "path": ".work/agent2-actual-plateau-weak-root-reset-and-column-marginal-limit-final-gates.json",
+            "sha256": "15275e1f154bffa6ef6f1afc98cfbedac414e96b20626e96c887bb3d537b6168",
+            "bytes": 2038,
+            "lines": 39
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent2-actual-plateau-weak-root-reset-and-column-marginal-limit-final-gates.json",
+            "sha256": "15275e1f154bffa6ef6f1afc98cfbedac414e96b20626e96c887bb3d537b6168",
+            "bytes": 2038,
+            "lines": 39
+          }
+        },
+        {
+          "original": {
+            "path": ".work/root-actual-plateau-weak-root-reset-and-column-marginal-limit-audit.json",
+            "sha256": "e5c9145a87d761b0fe1f83df9b4d65da820b675fb295527d8815fc24cdf5f967",
+            "bytes": 6287,
+            "lines": 89
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/root-actual-plateau-weak-root-reset-and-column-marginal-limit-audit.json",
+            "sha256": "e5c9145a87d761b0fe1f83df9b4d65da820b675fb295527d8815fc24cdf5f967",
+            "bytes": 6287,
+            "lines": 89
+          }
+        },
+        {
+          "original": {
+            "path": ".work/agent3-actual-plateau-weak-root-reset-and-column-marginal-limit-audit.json",
+            "sha256": "e3526c280d006861711efc395b52a7f3a71b589166ad5fbd85b9b9d36d7c89bd",
+            "bytes": 7813,
+            "lines": 91
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent3-actual-plateau-weak-root-reset-and-column-marginal-limit-audit.json",
+            "sha256": "e3526c280d006861711efc395b52a7f3a71b589166ad5fbd85b9b9d36d7c89bd",
+            "bytes": 7813,
+            "lines": 91
+          }
+        },
+        {
+          "original": {
+            "path": ".work/agent4-actual-plateau-weak-root-reset-and-column-marginal-limit-audit.json",
+            "sha256": "ff5449f0843bd9865311a88fd27764783efd4adec620d99963dfab58bec81d85",
+            "bytes": 6316,
+            "lines": 100
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent4-actual-plateau-weak-root-reset-and-column-marginal-limit-audit.json",
+            "sha256": "ff5449f0843bd9865311a88fd27764783efd4adec620d99963dfab58bec81d85",
+            "bytes": 6316,
+            "lines": 100
+          }
+        }
+      ],
+      "direct_dependency_pins_verified": [
+        {
+          "path": ".work/root-four-direction-balanced-label-lift-and-half-root-work.md",
+          "sha256": "febdb9c2d11e4b42a2355405bd49e5c61166feda2d5b7e6bb38bf82cf460cd59",
+          "lines": 431
+        },
+        {
+          "path": ".work/agent4-weak-contrast-binary-chord-convexity-and-literal-port-gain.md",
+          "sha256": "276eeb3f57c5f3c2130e7b37e5b500789045add4fa1bfada5e8b5ba9243543e9",
+          "lines": 328
+        },
+        {
+          "path": ".work/agent2-binary-chord-force-and-actual-momentum-calibration.md",
+          "sha256": "a458497b40fa12c459137f28d23dd00bfc25d850b2d4e16a052517347db67345",
+          "lines": 234
+        },
+        {
+          "path": ".work/agent4-four-row-aggregate-root-loss-and-failure-work-reduction.md",
+          "sha256": "24215108839b55874c1eca99910893a15f0f3a9e14df75be6abdb0b6675e34f2",
+          "lines": 383
+        },
+        {
+          "path": "proofs/2xn/global_arc_reflection/CHORD_ENERGY_GLOBAL_CONVERGENCE.md",
+          "sha256": "5b53d553d7bbe857000ea9549ea763da257b8036d7d6a3d7cdced8189f31d85e",
+          "lines": 411
+        },
+        {
+          "path": "proofs/general/explicit_local_basin/PROOF.md",
+          "sha256": "dee8594ee4df2459a1cc95c7119abe4cfdf437965f985c1f2d3cba0b26c3d3ce",
+          "lines": 235
+        },
+        {
+          "path": "proofs/general/local_convergence/PROOF.md",
+          "sha256": "41fc182def36d9bafeb5a5fdf7a595fda5644627290bc9c43f36b02f181bca99",
+          "lines": 238
+        }
+      ]
+    },
+    {
+      "title": "Force crossings of the actual weak roots cost an arbitrarily small share of NEXT conditional information",
+      "verification": "Three complete independent analytic reviews; specialized Lean NOT claimed",
+      "original_source": {
+        "path": ".work/agent2-soft-root-force-crossing-and-next-conditional-budget.md",
+        "sha256": "dd58816282bf6572fabeaf34fe8401116449623d9ee526cd321cb86fa548c102",
+        "lines": 387
+      },
+      "archived_source": {
+        "path": "proofs/general/campaign_closeout_20261118_support/agent2-soft-root-force-crossing-and-next-conditional-budget.md",
+        "sha256": "dd58816282bf6572fabeaf34fe8401116449623d9ee526cd321cb86fa548c102",
+        "bytes": 16261,
+        "lines": 387
+      },
+      "author_and_review_records": [
+        {
+          "original": {
+            "path": ".work/agent2-soft-root-force-crossing-and-next-conditional-budget-source-check.json",
+            "sha256": "aaa364d1ceca4f35de39eb66f5afaa0ad59c126a3b6c755b376e9e3ab9b73d79",
+            "bytes": 5209,
+            "lines": 64
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent2-soft-root-force-crossing-and-next-conditional-budget-source-check.json",
+            "sha256": "aaa364d1ceca4f35de39eb66f5afaa0ad59c126a3b6c755b376e9e3ab9b73d79",
+            "bytes": 5209,
+            "lines": 64
+          }
+        },
+        {
+          "original": {
+            "path": ".work/agent2-soft-root-force-crossing-and-next-conditional-budget-final-gates.json",
+            "sha256": "c8167a090bd531183291f1994de133362982f7c146023b7cbda17551340d589a",
+            "bytes": 1652,
+            "lines": 35
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent2-soft-root-force-crossing-and-next-conditional-budget-final-gates.json",
+            "sha256": "c8167a090bd531183291f1994de133362982f7c146023b7cbda17551340d589a",
+            "bytes": 1652,
+            "lines": 35
+          }
+        },
+        {
+          "original": {
+            "path": ".work/root-soft-root-force-crossing-and-next-conditional-budget-audit.json",
+            "sha256": "4a430adf3a2e808dab0f6592d016323073a6634a651a6c2d92dc6817dc63001e",
+            "bytes": 4499,
+            "lines": 67
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/root-soft-root-force-crossing-and-next-conditional-budget-audit.json",
+            "sha256": "4a430adf3a2e808dab0f6592d016323073a6634a651a6c2d92dc6817dc63001e",
+            "bytes": 4499,
+            "lines": 67
+          }
+        },
+        {
+          "original": {
+            "path": ".work/agent3-soft-root-force-crossing-and-next-conditional-budget-audit.json",
+            "sha256": "e4ddb8da378f66b80626e11286050979b66d4c37f78048b16e320869338784fe",
+            "bytes": 6050,
+            "lines": 48
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent3-soft-root-force-crossing-and-next-conditional-budget-audit.json",
+            "sha256": "e4ddb8da378f66b80626e11286050979b66d4c37f78048b16e320869338784fe",
+            "bytes": 6050,
+            "lines": 48
+          }
+        },
+        {
+          "original": {
+            "path": ".work/agent4-soft-root-force-crossing-and-next-conditional-budget-audit.json",
+            "sha256": "da53bd2e696e8fe78a3e82a7e3bda416a82132663f07c3b17b9ec6095f086db9",
+            "bytes": 6212,
+            "lines": 84
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent4-soft-root-force-crossing-and-next-conditional-budget-audit.json",
+            "sha256": "da53bd2e696e8fe78a3e82a7e3bda416a82132663f07c3b17b9ec6095f086db9",
+            "bytes": 6212,
+            "lines": 84
+          }
+        }
+      ],
+      "direct_dependency_pins_verified": [
+        {
+          "path": ".work/root-four-direction-balanced-label-lift-and-half-root-work.md",
+          "sha256": "febdb9c2d11e4b42a2355405bd49e5c61166feda2d5b7e6bb38bf82cf460cd59",
+          "lines": 431
+        },
+        {
+          "path": ".work/agent4-weak-contrast-binary-chord-convexity-and-literal-port-gain.md",
+          "sha256": "276eeb3f57c5f3c2130e7b37e5b500789045add4fa1bfada5e8b5ba9243543e9",
+          "lines": 328
+        },
+        {
+          "path": ".work/agent3-soft-half-root-finite-probability-and-reference-transport.md",
+          "sha256": "bf7bdf91c03c1cc86e021abcf577af2a27ef420300c7f0140acf1da52eec419b",
+          "lines": 403
+        },
+        {
+          "path": ".work/agent4-four-row-hadamard-moving-balanced-point-gain.md",
+          "sha256": "db3ec822c14e350dd33c9ad774db64932bb11f60b0888ddea70cde94468cfc98",
+          "lines": 269
+        },
+        {
+          "path": ".work/root-rank-free-logmean-conditional-work.md",
+          "sha256": "6e9f0f8f8903b21d5b6aaa9f8b18a1db4d1abfb1703a97c61c9c0aa722ba424e",
+          "lines": 192
+        },
+        {
+          "path": ".work/agent2-actual-plateau-weak-root-reset-and-column-marginal-limit.md",
+          "sha256": "5e4b1ed3bea4c1313a61dd5a6239550d5f9ed42dee1490cb03e0dd6fedbff8b2",
+          "lines": 356
+        },
+        {
+          "path": "proofs/2xn/global_arc_reflection/CHORD_ENERGY_GLOBAL_CONVERGENCE.md",
+          "sha256": "5b53d553d7bbe857000ea9549ea763da257b8036d7d6a3d7cdced8189f31d85e",
+          "lines": 411
+        }
+      ]
+    },
+    {
+      "title": "A weak fixed binary kernel contracts its input-fibre and one-sided Jensen storage",
+      "verification": "Three complete independent analytic reviews; specialized Lean NOT claimed",
+      "original_source": {
+        "path": ".work/agent2-weak-binary-input-fibre-unforced-contraction.md",
+        "sha256": "74bdcebe3e816b93d220227a6e2b3201bae64f2969604be9b38473ecf13ef106",
+        "lines": 309
+      },
+      "archived_source": {
+        "path": "proofs/general/campaign_closeout_20261118_support/agent2-weak-binary-input-fibre-unforced-contraction.md",
+        "sha256": "74bdcebe3e816b93d220227a6e2b3201bae64f2969604be9b38473ecf13ef106",
+        "bytes": 12652,
+        "lines": 309
+      },
+      "author_and_review_records": [
+        {
+          "original": {
+            "path": ".work/agent2-weak-binary-input-fibre-unforced-contraction-source-check.json",
+            "sha256": "25438b848ee5df75859bef073cd215e0576b11152bdc6093ada88564e420bcba",
+            "bytes": 4457,
+            "lines": 59
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent2-weak-binary-input-fibre-unforced-contraction-source-check.json",
+            "sha256": "25438b848ee5df75859bef073cd215e0576b11152bdc6093ada88564e420bcba",
+            "bytes": 4457,
+            "lines": 59
+          }
+        },
+        {
+          "original": {
+            "path": ".work/agent2-weak-binary-input-fibre-unforced-contraction-final-gates.json",
+            "sha256": "ab3477f3633b2e43d34ed9abb13129492027b5d1e8eec716e88ac476c07aa5cd",
+            "bytes": 1599,
+            "lines": 35
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent2-weak-binary-input-fibre-unforced-contraction-final-gates.json",
+            "sha256": "ab3477f3633b2e43d34ed9abb13129492027b5d1e8eec716e88ac476c07aa5cd",
+            "bytes": 1599,
+            "lines": 35
+          }
+        },
+        {
+          "original": {
+            "path": ".work/root-weak-binary-input-fibre-unforced-contraction-audit.json",
+            "sha256": "4162ba04d6525a2d989bd76ef24ce0047463beba56eca0c57594f08af44c3174",
+            "bytes": 4200,
+            "lines": 64
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/root-weak-binary-input-fibre-unforced-contraction-audit.json",
+            "sha256": "4162ba04d6525a2d989bd76ef24ce0047463beba56eca0c57594f08af44c3174",
+            "bytes": 4200,
+            "lines": 64
+          }
+        },
+        {
+          "original": {
+            "path": ".work/agent3-weak-binary-input-fibre-unforced-contraction-audit.json",
+            "sha256": "066e185b021392831761cb932dcff5afe80af2c528db7784220f534ba31cb4a4",
+            "bytes": 5215,
+            "lines": 45
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent3-weak-binary-input-fibre-unforced-contraction-audit.json",
+            "sha256": "066e185b021392831761cb932dcff5afe80af2c528db7784220f534ba31cb4a4",
+            "bytes": 5215,
+            "lines": 45
+          }
+        },
+        {
+          "original": {
+            "path": ".work/agent4-weak-binary-input-fibre-unforced-contraction-audit.json",
+            "sha256": "6324bcffd176b47bffe9465db92b4c3f9c523958dcda6aa2bee064369150d41f",
+            "bytes": 5032,
+            "lines": 76
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent4-weak-binary-input-fibre-unforced-contraction-audit.json",
+            "sha256": "6324bcffd176b47bffe9465db92b4c3f9c523958dcda6aa2bee064369150d41f",
+            "bytes": 5032,
+            "lines": 76
+          }
+        }
+      ],
+      "direct_dependency_pins_verified": [
+        {
+          "path": ".work/root-moving-binary-moment-input-fibre-potential.md",
+          "sha256": "0430b31f4f882e2ddb7915d1b659eb0af1f45aa8a1b2844b05e0d1de2c25727c",
+          "lines": 241
+        },
+        {
+          "path": ".work/agent2-binary-chord-force-and-actual-momentum-calibration.md",
+          "sha256": "a458497b40fa12c459137f28d23dd00bfc25d850b2d4e16a052517347db67345",
+          "lines": 234
+        },
+        {
+          "path": ".work/agent4-weak-contrast-binary-chord-convexity-and-literal-port-gain.md",
+          "sha256": "276eeb3f57c5f3c2130e7b37e5b500789045add4fa1bfada5e8b5ba9243543e9",
+          "lines": 328
+        },
+        {
+          "path": ".work/root-four-direction-balanced-label-lift-and-half-root-work.md",
+          "sha256": "febdb9c2d11e4b42a2355405bd49e5c61166feda2d5b7e6bb38bf82cf460cd59",
+          "lines": 431
+        }
+      ]
+    },
+    {
+      "title": "The actual fixed clock has an original-r balanced product and a small-row sector",
+      "verification": "Three complete independent analytic reviews; specialized Lean NOT claimed",
+      "original_source": {
+        "path": ".work/agent3-actual-fixed-clock-balanced-product-and-small-row-sector.md",
+        "sha256": "da5ee52d92730c52dcca4e0ea4260365bb640ff738822ef6031f0ab2cdb76efe",
+        "lines": 363
+      },
+      "archived_source": {
+        "path": "proofs/general/campaign_closeout_20261118_support/agent3-actual-fixed-clock-balanced-product-and-small-row-sector.md",
+        "sha256": "da5ee52d92730c52dcca4e0ea4260365bb640ff738822ef6031f0ab2cdb76efe",
+        "bytes": 14603,
+        "lines": 363
+      },
+      "author_and_review_records": [
+        {
+          "original": {
+            "path": ".work/agent3-actual-fixed-clock-balanced-product-and-small-row-sector-source-check.json",
+            "sha256": "6a6f5e987e4bd88286dac41637aed52c2524b1e3903cba7d6cf42a2caacd7dca",
+            "bytes": 3966,
+            "lines": 45
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent3-actual-fixed-clock-balanced-product-and-small-row-sector-source-check.json",
+            "sha256": "6a6f5e987e4bd88286dac41637aed52c2524b1e3903cba7d6cf42a2caacd7dca",
+            "bytes": 3966,
+            "lines": 45
+          }
+        },
+        {
+          "original": {
+            "path": ".work/agent3-actual-fixed-clock-balanced-product-and-small-row-sector-final-gates.json",
+            "sha256": "00746f5f2327284403a75d008ad0f122303879108f94d56c6e3dd977e5dd1ccc",
+            "bytes": 2141,
+            "lines": 46
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent3-actual-fixed-clock-balanced-product-and-small-row-sector-final-gates.json",
+            "sha256": "00746f5f2327284403a75d008ad0f122303879108f94d56c6e3dd977e5dd1ccc",
+            "bytes": 2141,
+            "lines": 46
+          }
+        },
+        {
+          "original": {
+            "path": ".work/root-actual-fixed-clock-balanced-product-and-small-row-sector-audit.json",
+            "sha256": "d17f4d6d99038b85d64dc05706c917f35bd281d9f549bb28ce7f3c683f71046c",
+            "bytes": 3686,
+            "lines": 47
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/root-actual-fixed-clock-balanced-product-and-small-row-sector-audit.json",
+            "sha256": "d17f4d6d99038b85d64dc05706c917f35bd281d9f549bb28ce7f3c683f71046c",
+            "bytes": 3686,
+            "lines": 47
+          }
+        },
+        {
+          "original": {
+            "path": ".work/agent2-actual-fixed-clock-balanced-product-and-small-row-sector-audit.json",
+            "sha256": "2fc81502f319c6ee1dbcc971ac27a4a833303316e9ba3b46eb0fdcc4a0193873",
+            "bytes": 4654,
+            "lines": 49
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent2-actual-fixed-clock-balanced-product-and-small-row-sector-audit.json",
+            "sha256": "2fc81502f319c6ee1dbcc971ac27a4a833303316e9ba3b46eb0fdcc4a0193873",
+            "bytes": 4654,
+            "lines": 49
+          }
+        },
+        {
+          "original": {
+            "path": ".work/agent4-actual-fixed-clock-balanced-product-and-small-row-sector-audit.json",
+            "sha256": "e0aed6cb5a5ec310c0ee8b5c484db330b51714046507fe4e6166625cab299631",
+            "bytes": 5145,
+            "lines": 59
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent4-actual-fixed-clock-balanced-product-and-small-row-sector-audit.json",
+            "sha256": "e0aed6cb5a5ec310c0ee8b5c484db330b51714046507fe4e6166625cab299631",
+            "bytes": 5145,
+            "lines": 59
+          }
+        }
+      ],
+      "direct_dependency_pins_verified": [
+        {
+          "path": ".work/agent2-actual-normalization-clock-finite-odd-momentum-cancellation.md",
+          "sha256": "8796fe51ae5877dae6ce76ba53affef5e3235f066421febf5078811e67997afb",
+          "lines": 392
+        },
+        {
+          "path": ".work/agent4-actual-inward-row-order-fixed-clock-and-return-ledger.md",
+          "sha256": "493c393aaa44b2a5f9c371eea2f4bc303c6e8bbbff520fd3af417425558dfb1a",
+          "lines": 316
+        },
+        {
+          "path": ".work/agent3-actual-finite-even-kinetic-target-power-and-root-parity-ledger.md",
+          "sha256": "2822f73a7e088d6dd765ebe8d549d7456e7d6c32b9b96d3d350ac5d7cccde72e",
+          "lines": 338
+        }
+      ]
+    },
+    {
+      "title": "Soft half roots have finite probability control with the true odd and posterior resets",
+      "verification": "Three complete independent analytic reviews; specialized Lean NOT claimed",
+      "original_source": {
+        "path": ".work/agent3-soft-half-root-finite-probability-and-reference-transport.md",
+        "sha256": "bf7bdf91c03c1cc86e021abcf577af2a27ef420300c7f0140acf1da52eec419b",
+        "lines": 403
+      },
+      "archived_source": {
+        "path": "proofs/general/campaign_closeout_20261118_support/agent3-soft-half-root-finite-probability-and-reference-transport.md",
+        "sha256": "bf7bdf91c03c1cc86e021abcf577af2a27ef420300c7f0140acf1da52eec419b",
+        "bytes": 16471,
+        "lines": 403
+      },
+      "author_and_review_records": [
+        {
+          "original": {
+            "path": ".work/agent3-soft-half-root-finite-probability-and-reference-transport-author-check.json",
+            "sha256": "a37e2da517cc731d99a95ca0f53e70e85fe6a8d7c2b16c15c3040a34e832e8a5",
+            "bytes": 5854,
+            "lines": 71
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent3-soft-half-root-finite-probability-and-reference-transport-author-check.json",
+            "sha256": "a37e2da517cc731d99a95ca0f53e70e85fe6a8d7c2b16c15c3040a34e832e8a5",
+            "bytes": 5854,
+            "lines": 71
+          }
+        },
+        {
+          "original": {
+            "path": ".work/agent3-soft-half-root-finite-probability-and-reference-transport-final-gates.json",
+            "sha256": "343b6ab455defb0f69c9c05304e081486b8cf90955b2fbee94548064be1b8644",
+            "bytes": 1913,
+            "lines": 35
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent3-soft-half-root-finite-probability-and-reference-transport-final-gates.json",
+            "sha256": "343b6ab455defb0f69c9c05304e081486b8cf90955b2fbee94548064be1b8644",
+            "bytes": 1913,
+            "lines": 35
+          }
+        },
+        {
+          "original": {
+            "path": ".work/root-soft-half-root-finite-probability-and-reference-transport-audit.json",
+            "sha256": "8275bc8507a0318771df273286a1d9950843c69f9d75bbd1c60489b4579c6bd1",
+            "bytes": 5331,
+            "lines": 74
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/root-soft-half-root-finite-probability-and-reference-transport-audit.json",
+            "sha256": "8275bc8507a0318771df273286a1d9950843c69f9d75bbd1c60489b4579c6bd1",
+            "bytes": 5331,
+            "lines": 74
+          }
+        },
+        {
+          "original": {
+            "path": ".work/agent2-soft-half-root-finite-probability-and-reference-transport-audit.json",
+            "sha256": "ce9a05d2cdd46433fd6f69c691721e10a51e1c5d50442e8d302c6fa638186abb",
+            "bytes": 5887,
+            "lines": 75
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent2-soft-half-root-finite-probability-and-reference-transport-audit.json",
+            "sha256": "ce9a05d2cdd46433fd6f69c691721e10a51e1c5d50442e8d302c6fa638186abb",
+            "bytes": 5887,
+            "lines": 75
+          }
+        },
+        {
+          "original": {
+            "path": ".work/agent4-soft-half-root-finite-probability-and-reference-transport-audit.json",
+            "sha256": "023623125dad73e9e83c46c0c312c2173817e891cbf95037453274f6fec7881f",
+            "bytes": 6208,
+            "lines": 89
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent4-soft-half-root-finite-probability-and-reference-transport-audit.json",
+            "sha256": "023623125dad73e9e83c46c0c312c2173817e891cbf95037453274f6fec7881f",
+            "bytes": 6208,
+            "lines": 89
+          }
+        }
+      ],
+      "direct_dependency_pins_verified": [
+        {
+          "path": ".work/root-four-direction-balanced-label-lift-and-half-root-work.md",
+          "sha256": "febdb9c2d11e4b42a2355405bd49e5c61166feda2d5b7e6bb38bf82cf460cd59",
+          "lines": 431
+        },
+        {
+          "path": ".work/agent3-actual-finite-even-kinetic-target-power-and-root-parity-ledger.md",
+          "sha256": "2822f73a7e088d6dd765ebe8d549d7456e7d6c32b9b96d3d350ac5d7cccde72e",
+          "lines": 338
+        },
+        {
+          "path": ".work/agent3-binary-finite-excess-and-physical-old-root-reset.md",
+          "sha256": "1b8cf0add17975e22059f24c0850130384190bf7611ae06bb160377fc4d0a977",
+          "lines": 327
+        },
+        {
+          "path": ".work/agent2-actual-normalization-clock-finite-odd-momentum-cancellation.md",
+          "sha256": "8796fe51ae5877dae6ce76ba53affef5e3235f066421febf5078811e67997afb",
+          "lines": 392
+        },
+        {
+          "path": ".work/agent2-actual-reciprocal-row-tilt-current-metric-even-response.md",
+          "sha256": "f59647d1d06ec32e2e8ccf21eee7212d0c152cdd7b68ec415f957dc619a1fafe",
+          "lines": 279
+        },
+        {
+          "path": ".work/agent2-actual-unit-even-bregman-and-reciprocal-odd-allocation.md",
+          "sha256": "d02cb6553055d26a656d96c65e22b795ba9fb7645d53b5025ae144bf9163593e",
+          "lines": 361
+        },
+        {
+          "path": ".work/agent2-actual-frozen-future-normal-and-input-reset-unit-budget.md",
+          "sha256": "6c1433b0e28650f4cc2916758b89f9b13cdc7197f76de4a95f6e251345bae2c7",
+          "lines": 321
+        },
+        {
+          "path": ".work/agent3-four-row-matching-physical-old-rms-even-clock-gain.md",
+          "sha256": "4885ba04122d7d0a48acac2175ea9158b2a628df9ccd2e8b18b84056452baaad",
+          "lines": 302
+        }
+      ]
+    },
+    {
+      "title": "Weak binary likelihood contrast gives a convex whole column chord and a literal forced-Port gain",
+      "verification": "Three complete independent analytic reviews; specialized Lean NOT claimed",
+      "original_source": {
+        "path": ".work/agent4-weak-contrast-binary-chord-convexity-and-literal-port-gain.md",
+        "sha256": "276eeb3f57c5f3c2130e7b37e5b500789045add4fa1bfada5e8b5ba9243543e9",
+        "lines": 328,
+        "bytes": 14121
+      },
+      "archived_source": {
+        "path": "proofs/general/campaign_closeout_20261118_support/agent4-weak-contrast-binary-chord-convexity-and-literal-port-gain.md",
+        "sha256": "276eeb3f57c5f3c2130e7b37e5b500789045add4fa1bfada5e8b5ba9243543e9",
+        "bytes": 14121,
+        "lines": 328
+      },
+      "author_and_review_records": [
+        {
+          "original": {
+            "path": ".work/agent4-weak-contrast-binary-chord-convexity-and-literal-port-gain-source-check.json",
+            "sha256": "4064b1796b46d73ad468ffa89df9cc17fb79f87594f8141fb9dd39c1be076c35",
+            "bytes": 4945,
+            "lines": 67
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent4-weak-contrast-binary-chord-convexity-and-literal-port-gain-source-check.json",
+            "sha256": "4064b1796b46d73ad468ffa89df9cc17fb79f87594f8141fb9dd39c1be076c35",
+            "bytes": 4945,
+            "lines": 67
+          }
+        },
+        {
+          "original": {
+            "path": ".work/agent4-weak-contrast-binary-chord-convexity-and-literal-port-gain-final-gates.json",
+            "sha256": "cae7e6122eb2282b64115ec5ceabbe878f40f38dab9a707cb7173f21278afab9",
+            "bytes": 2921,
+            "lines": 51
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent4-weak-contrast-binary-chord-convexity-and-literal-port-gain-final-gates.json",
+            "sha256": "cae7e6122eb2282b64115ec5ceabbe878f40f38dab9a707cb7173f21278afab9",
+            "bytes": 2921,
+            "lines": 51
+          }
+        },
+        {
+          "original": {
+            "path": ".work/root-weak-contrast-binary-chord-convexity-and-literal-port-gain-audit.json",
+            "sha256": "b5e00adc21127e1619e93c06a8598c381c3a384a061959b36975243adc687c5e",
+            "bytes": 5423,
+            "lines": 66
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/root-weak-contrast-binary-chord-convexity-and-literal-port-gain-audit.json",
+            "sha256": "b5e00adc21127e1619e93c06a8598c381c3a384a061959b36975243adc687c5e",
+            "bytes": 5423,
+            "lines": 66
+          }
+        },
+        {
+          "original": {
+            "path": ".work/agent2-weak-contrast-binary-chord-convexity-and-literal-port-gain-audit.json",
+            "sha256": "72f58a4e8fcd6b3a5097014bc50f6e9f1c9370068dc39c22d3ea73f7f5e349f3",
+            "bytes": 5476,
+            "lines": 64
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent2-weak-contrast-binary-chord-convexity-and-literal-port-gain-audit.json",
+            "sha256": "72f58a4e8fcd6b3a5097014bc50f6e9f1c9370068dc39c22d3ea73f7f5e349f3",
+            "bytes": 5476,
+            "lines": 64
+          }
+        },
+        {
+          "original": {
+            "path": ".work/agent3-weak-contrast-binary-chord-convexity-and-literal-port-gain-audit.json",
+            "sha256": "5c8ff5dde3955651aa7e9bd6210237f235efb669bb33fc0c4eb88c8c8e15773d",
+            "bytes": 6465,
+            "lines": 75
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent3-weak-contrast-binary-chord-convexity-and-literal-port-gain-audit.json",
+            "sha256": "5c8ff5dde3955651aa7e9bd6210237f235efb669bb33fc0c4eb88c8c8e15773d",
+            "bytes": 6465,
+            "lines": 75
+          }
+        }
+      ],
+      "direct_dependency_pins_verified": [
+        {
+          "path": ".work/root-four-direction-balanced-label-lift-and-half-root-work.md",
+          "sha256": "febdb9c2d11e4b42a2355405bd49e5c61166feda2d5b7e6bb38bf82cf460cd59",
+          "lines": 431,
+          "bytes": 18242
+        },
+        {
+          "path": ".work/agent4-proportional-root-normalized-contrast-cubic-reset-repair.md",
+          "sha256": "f0b59f01d85f4b1cb61d9c59084ec915bd1c3dc3e0601dc95d909d8123279cea",
+          "lines": 378,
+          "bytes": 16350
+        },
+        {
+          "path": ".work/agent2-binary-chord-force-and-actual-momentum-calibration.md",
+          "sha256": "a458497b40fa12c459137f28d23dd00bfc25d850b2d4e16a052517347db67345",
+          "lines": 234,
+          "bytes": 9921
+        },
+        {
+          "path": "proofs/2xn/global_arc_reflection/CHORD_ENERGY_GLOBAL_CONVERGENCE.md",
+          "sha256": "5b53d553d7bbe857000ea9549ea763da257b8036d7d6a3d7cdced8189f31d85e",
+          "lines": 411,
+          "bytes": 16771
+        },
+        {
+          "path": ".work/agent4-four-row-aggregate-root-loss-and-failure-work-reduction.md",
+          "sha256": "24215108839b55874c1eca99910893a15f0f3a9e14df75be6abdb0b6675e34f2",
+          "lines": 383,
+          "bytes": 16391
+        },
+        {
+          "path": ".work/agent2-actual-reciprocal-row-tilt-current-metric-even-response.md",
+          "sha256": "f59647d1d06ec32e2e8ccf21eee7212d0c152cdd7b68ec415f957dc619a1fafe",
+          "lines": 279,
+          "bytes": 11280
+        }
+      ]
+    },
+    {
+      "title": "The weak-label whole reset has a leading column-potential term that cancels the frozen Port reference",
+      "verification": "Three complete independent analytic reviews; specialized Lean NOT claimed",
+      "original_source": {
+        "path": ".work/agent4-weak-label-whole-reset-and-leading-supply-cancellation.md",
+        "sha256": "f59d79053b7a5556067a713460a201931f09949696989813417aa933237300fa",
+        "lines": 335,
+        "bytes": 14558
+      },
+      "archived_source": {
+        "path": "proofs/general/campaign_closeout_20261118_support/agent4-weak-label-whole-reset-and-leading-supply-cancellation.md",
+        "sha256": "f59d79053b7a5556067a713460a201931f09949696989813417aa933237300fa",
+        "bytes": 14558,
+        "lines": 335
+      },
+      "author_and_review_records": [
+        {
+          "original": {
+            "path": ".work/agent4-weak-label-whole-reset-and-leading-supply-cancellation-source-check.json",
+            "sha256": "88f62bb2fd8b6d416d75d758cae30f485fdd63b4c98c7ac96f65e467323d375a",
+            "bytes": 5486,
+            "lines": 73
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent4-weak-label-whole-reset-and-leading-supply-cancellation-source-check.json",
+            "sha256": "88f62bb2fd8b6d416d75d758cae30f485fdd63b4c98c7ac96f65e467323d375a",
+            "bytes": 5486,
+            "lines": 73
+          }
+        },
+        {
+          "original": {
+            "path": ".work/agent4-weak-label-whole-reset-and-leading-supply-cancellation-final-gates.json",
+            "sha256": "0f2bd2b9fa1c2ac3a5910f99ca524ff7ed4215d84023bfa19724e35ff5a1f40b",
+            "bytes": 2399,
+            "lines": 45
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent4-weak-label-whole-reset-and-leading-supply-cancellation-final-gates.json",
+            "sha256": "0f2bd2b9fa1c2ac3a5910f99ca524ff7ed4215d84023bfa19724e35ff5a1f40b",
+            "bytes": 2399,
+            "lines": 45
+          }
+        },
+        {
+          "original": {
+            "path": ".work/root-weak-label-whole-reset-and-leading-supply-cancellation-audit.json",
+            "sha256": "3cf8e66fe4199f536e1463a72195d6bd4549817a6b9817f5b5656b130794911f",
+            "bytes": 5693,
+            "lines": 70
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/root-weak-label-whole-reset-and-leading-supply-cancellation-audit.json",
+            "sha256": "3cf8e66fe4199f536e1463a72195d6bd4549817a6b9817f5b5656b130794911f",
+            "bytes": 5693,
+            "lines": 70
+          }
+        },
+        {
+          "original": {
+            "path": ".work/agent2-weak-label-whole-reset-and-leading-supply-cancellation-audit.json",
+            "sha256": "c0e8cef3c7d1684d082f1b70d01bf3c1603a6d6a0d251691f8c292641bff32af",
+            "bytes": 5639,
+            "lines": 69
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent2-weak-label-whole-reset-and-leading-supply-cancellation-audit.json",
+            "sha256": "c0e8cef3c7d1684d082f1b70d01bf3c1603a6d6a0d251691f8c292641bff32af",
+            "bytes": 5639,
+            "lines": 69
+          }
+        },
+        {
+          "original": {
+            "path": ".work/agent3-weak-label-whole-reset-and-leading-supply-cancellation-audit.json",
+            "sha256": "3379c92214b6020ab543662b4dcf287d60711b4d5b9fb97ea2d6d9421b8f8684",
+            "bytes": 7172,
+            "lines": 83
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent3-weak-label-whole-reset-and-leading-supply-cancellation-audit.json",
+            "sha256": "3379c92214b6020ab543662b4dcf287d60711b4d5b9fb97ea2d6d9421b8f8684",
+            "bytes": 7172,
+            "lines": 83
+          }
+        }
+      ],
+      "direct_dependency_pins_verified": [
+        {
+          "path": ".work/root-four-direction-balanced-label-lift-and-half-root-work.md",
+          "sha256": "febdb9c2d11e4b42a2355405bd49e5c61166feda2d5b7e6bb38bf82cf460cd59",
+          "lines": 431,
+          "bytes": 18242
+        },
+        {
+          "path": ".work/agent4-weak-contrast-binary-chord-convexity-and-literal-port-gain.md",
+          "sha256": "276eeb3f57c5f3c2130e7b37e5b500789045add4fa1bfada5e8b5ba9243543e9",
+          "lines": 328,
+          "bytes": 14121
+        },
+        {
+          "path": ".work/agent4-proportional-root-normalized-contrast-cubic-reset-repair.md",
+          "sha256": "f0b59f01d85f4b1cb61d9c59084ec915bd1c3dc3e0601dc95d909d8123279cea",
+          "lines": 378,
+          "bytes": 16350
+        },
+        {
+          "path": ".work/agent2-binary-chord-force-and-actual-momentum-calibration.md",
+          "sha256": "a458497b40fa12c459137f28d23dd00bfc25d850b2d4e16a052517347db67345",
+          "lines": 234,
+          "bytes": 9921
+        },
+        {
+          "path": ".work/agent3-soft-half-root-finite-probability-and-reference-transport.md",
+          "sha256": "bf7bdf91c03c1cc86e021abcf577af2a27ef420300c7f0140acf1da52eec419b",
+          "lines": 403,
+          "bytes": 16471
+        },
+        {
+          "path": ".work/agent2-actual-plateau-weak-root-reset-and-column-marginal-limit.md",
+          "sha256": "5e4b1ed3bea4c1313a61dd5a6239550d5f9ed42dee1490cb03e0dd6fedbff8b2",
+          "lines": 356,
+          "bytes": 15156
+        },
+        {
+          "path": ".work/agent4-four-row-hadamard-moving-balanced-point-gain.md",
+          "sha256": "db3ec822c14e350dd33c9ad774db64932bb11f60b0888ddea70cde94468cfc98",
+          "lines": 269,
+          "bytes": 11308
+        }
+      ]
+    },
+    {
+      "title": "An exact positive lift gives three balanced half roots at arbitrary original targets",
+      "verification": "Three complete independent analytic reviews; specialized Lean NOT claimed",
+      "original_source": {
+        "path": ".work/root-four-direction-balanced-label-lift-and-half-root-work.md",
+        "sha256": "febdb9c2d11e4b42a2355405bd49e5c61166feda2d5b7e6bb38bf82cf460cd59",
+        "lines": 431
+      },
+      "archived_source": {
+        "path": "proofs/general/campaign_closeout_20261118_support/root-four-direction-balanced-label-lift-and-half-root-work.md",
+        "sha256": "febdb9c2d11e4b42a2355405bd49e5c61166feda2d5b7e6bb38bf82cf460cd59",
+        "bytes": 18242,
+        "lines": 431
+      },
+      "author_and_review_records": [
+        {
+          "original": {
+            "path": ".work/root-four-direction-balanced-label-lift-and-half-root-work-source-check.json",
+            "sha256": "38647102bb9d923ad0962ab16d73edcb1edcd71339a0f2a60d9504a07f7b9bbd",
+            "bytes": 4817,
+            "lines": 77
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/root-four-direction-balanced-label-lift-and-half-root-work-source-check.json",
+            "sha256": "38647102bb9d923ad0962ab16d73edcb1edcd71339a0f2a60d9504a07f7b9bbd",
+            "bytes": 4817,
+            "lines": 77
+          }
+        },
+        {
+          "original": {
+            "path": ".work/root-four-direction-balanced-label-lift-and-half-root-work-final-gates.json",
+            "sha256": "11c1788bf5870accd83fe959e791e78b3c64ecd271ead7d95948c4b8199c345c",
+            "bytes": 2423,
+            "lines": 41
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/root-four-direction-balanced-label-lift-and-half-root-work-final-gates.json",
+            "sha256": "11c1788bf5870accd83fe959e791e78b3c64ecd271ead7d95948c4b8199c345c",
+            "bytes": 2423,
+            "lines": 41
+          }
+        },
+        {
+          "original": {
+            "path": ".work/agent2-four-direction-balanced-label-lift-and-half-root-work-audit.json",
+            "sha256": "11c290b4bf34e1a7f4c50abbb7ed68e80027dfd0fe30cf9f4a061afb0cb69bca",
+            "bytes": 7005,
+            "lines": 86
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent2-four-direction-balanced-label-lift-and-half-root-work-audit.json",
+            "sha256": "11c290b4bf34e1a7f4c50abbb7ed68e80027dfd0fe30cf9f4a061afb0cb69bca",
+            "bytes": 7005,
+            "lines": 86
+          }
+        },
+        {
+          "original": {
+            "path": ".work/agent3-four-direction-balanced-label-lift-and-half-root-work-audit.json",
+            "sha256": "8847ba54e27c21bc60159601772e88c7560bc222a6c5282080aa5aed8028c104",
+            "bytes": 9095,
+            "lines": 92
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent3-four-direction-balanced-label-lift-and-half-root-work-audit.json",
+            "sha256": "8847ba54e27c21bc60159601772e88c7560bc222a6c5282080aa5aed8028c104",
+            "bytes": 9095,
+            "lines": 92
+          }
+        },
+        {
+          "original": {
+            "path": ".work/agent4-four-direction-balanced-label-lift-and-half-root-work-audit.json",
+            "sha256": "c5f6783c6f5adcbc69df40379d4329e3ed93e0de1ff181ad7c1c3c250f22b605",
+            "bytes": 7080,
+            "lines": 102
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent4-four-direction-balanced-label-lift-and-half-root-work-audit.json",
+            "sha256": "c5f6783c6f5adcbc69df40379d4329e3ed93e0de1ff181ad7c1c3c250f22b605",
+            "bytes": 7080,
+            "lines": 102
+          }
+        }
+      ],
+      "direct_dependency_pins_verified": [
+        {
+          "path": ".work/agent2-three-row-shared-copy-half-root-reduction.md",
+          "sha256": "16f07d3226b4232f78be7556bacc4bd3b185eea72fccba502eef664fb9c428f1",
+          "lines": 311
+        },
+        {
+          "path": ".work/agent4-four-row-hadamard-moving-balanced-point-gain.md",
+          "sha256": "db3ec822c14e350dd33c9ad774db64932bb11f60b0888ddea70cde94468cfc98",
+          "lines": 269
+        },
+        {
+          "path": ".work/agent4-four-row-aggregate-root-loss-and-failure-work-reduction.md",
+          "sha256": "24215108839b55874c1eca99910893a15f0f3a9e14df75be6abdb0b6675e34f2",
+          "lines": 383
+        },
+        {
+          "path": ".work/agent4-proportional-root-normalized-contrast-cubic-reset-repair.md",
+          "sha256": "f0b59f01d85f4b1cb61d9c59084ec915bd1c3dc3e0601dc95d909d8123279cea",
+          "lines": 378
+        },
+        {
+          "path": ".work/agent2-binary-chord-force-and-actual-momentum-calibration.md",
+          "sha256": "a458497b40fa12c459137f28d23dd00bfc25d850b2d4e16a052517347db67345",
+          "lines": 234
+        },
+        {
+          "path": ".work/agent3-binary-square-contraction-and-even-chord-sector.md",
+          "sha256": "9424671f99a6fadd71961516402eb46738069ec6cc1ec15bfdbf369636a5fb33",
+          "lines": 295
+        },
+        {
+          "path": "proofs/2xn/global_arc_reflection/CHORD_ENERGY_GLOBAL_CONVERGENCE.md",
+          "sha256": "5b53d553d7bbe857000ea9549ea763da257b8036d7d6a3d7cdced8189f31d85e",
+          "lines": 411
+        },
+        {
+          "path": ".work/agent3-four-row-matching-physical-old-rms-even-clock-gain.md",
+          "sha256": "4885ba04122d7d0a48acac2175ea9158b2a628df9ccd2e8b18b84056452baaad",
+          "lines": 302
+        },
+        {
+          "path": ".work/agent2-actual-frozen-future-normal-and-input-reset-unit-budget.md",
+          "sha256": "6c1433b0e28650f4cc2916758b89f9b13cdc7197f76de4a95f6e251345bae2c7",
+          "lines": 321
+        },
+        {
+          "path": ".work/agent2-actual-reciprocal-row-tilt-current-metric-even-response.md",
+          "sha256": "f59647d1d06ec32e2e8ccf21eee7212d0c152cdd7b68ec415f957dc619a1fafe",
+          "lines": 279
+        }
+      ]
+    },
+    {
+      "title": "Nonproportional half cuts retain every dominant actual direction in four-row rank three",
+      "verification": "Three complete independent analytic reviews; specialized Lean NOT claimed",
+      "original_source": {
+        "path": ".work/root-four-row-nonproportional-cut-selection-and-physical-null-graph.md",
+        "sha256": "93429092cf5c47653624949ee63f804581ba0e799f2722794fec3c69d208c6a5",
+        "lines": 283
+      },
+      "archived_source": {
+        "path": "proofs/general/campaign_closeout_20261118_support/root-four-row-nonproportional-cut-selection-and-physical-null-graph.md",
+        "sha256": "93429092cf5c47653624949ee63f804581ba0e799f2722794fec3c69d208c6a5",
+        "bytes": 12234,
+        "lines": 283
+      },
+      "author_and_review_records": [
+        {
+          "original": {
+            "path": ".work/root-four-row-nonproportional-cut-selection-and-physical-null-graph-source-check.json",
+            "sha256": "d0483816ff30c04f6d6cc5869ca92f64248b13b58517c0ea05842b236037ac9d",
+            "bytes": 4295,
+            "lines": 58
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/root-four-row-nonproportional-cut-selection-and-physical-null-graph-source-check.json",
+            "sha256": "d0483816ff30c04f6d6cc5869ca92f64248b13b58517c0ea05842b236037ac9d",
+            "bytes": 4295,
+            "lines": 58
+          }
+        },
+        {
+          "original": {
+            "path": ".work/root-four-row-nonproportional-cut-selection-and-physical-null-graph-final-gates.json",
+            "sha256": "e4cc46034841d19d2c315d04c45014a2c4c7dc0e5db651c9a9fea2f220b87dcf",
+            "bytes": 2396,
+            "lines": 39
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/root-four-row-nonproportional-cut-selection-and-physical-null-graph-final-gates.json",
+            "sha256": "e4cc46034841d19d2c315d04c45014a2c4c7dc0e5db651c9a9fea2f220b87dcf",
+            "bytes": 2396,
+            "lines": 39
+          }
+        },
+        {
+          "original": {
+            "path": ".work/agent2-four-row-nonproportional-cut-selection-and-physical-null-graph-audit.json",
+            "sha256": "35c82d5998fa70ede6e1b3f2ddd9cc36181c6a8fa4655fc0f14ca6e9b65513a1",
+            "bytes": 4931,
+            "lines": 64
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent2-four-row-nonproportional-cut-selection-and-physical-null-graph-audit.json",
+            "sha256": "35c82d5998fa70ede6e1b3f2ddd9cc36181c6a8fa4655fc0f14ca6e9b65513a1",
+            "bytes": 4931,
+            "lines": 64
+          }
+        },
+        {
+          "original": {
+            "path": ".work/agent3-four-row-nonproportional-cut-selection-and-physical-null-graph-audit.json",
+            "sha256": "5cc5183352d923c4d0d94a094be2f31019ef8739274995a7b6305cb942f10729",
+            "bytes": 5267,
+            "lines": 46
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent3-four-row-nonproportional-cut-selection-and-physical-null-graph-audit.json",
+            "sha256": "5cc5183352d923c4d0d94a094be2f31019ef8739274995a7b6305cb942f10729",
+            "bytes": 5267,
+            "lines": 46
+          }
+        },
+        {
+          "original": {
+            "path": ".work/agent4-four-row-nonproportional-cut-selection-and-physical-null-graph-audit.json",
+            "sha256": "ac31f3670177057ada025cedc7e226e1da688a0d434e2305921e4cb3150dfa33",
+            "bytes": 5539,
+            "lines": 76
+          },
+          "archive": {
+            "path": "results/general/campaign_closeout_20261118/analytic_review_records/agent4-four-row-nonproportional-cut-selection-and-physical-null-graph-audit.json",
+            "sha256": "ac31f3670177057ada025cedc7e226e1da688a0d434e2305921e4cb3150dfa33",
+            "bytes": 5539,
+            "lines": 76
+          }
+        }
+      ],
+      "direct_dependency_pins_verified": [
+        {
+          "path": ".work/root-four-direction-balanced-label-lift-and-half-root-work.md",
+          "sha256": "febdb9c2d11e4b42a2355405bd49e5c61166feda2d5b7e6bb38bf82cf460cd59",
+          "lines": 431
+        },
+        {
+          "path": ".work/agent4-four-row-hadamard-moving-balanced-point-gain.md",
+          "sha256": "db3ec822c14e350dd33c9ad774db64932bb11f60b0888ddea70cde94468cfc98",
+          "lines": 269
+        },
+        {
+          "path": ".work/agent2-three-row-shared-copy-half-root-reduction.md",
+          "sha256": "16f07d3226b4232f78be7556bacc4bd3b185eea72fccba502eef664fb9c428f1",
+          "lines": 311
+        },
+        {
+          "path": ".work/agent2-binary-chord-force-and-actual-momentum-calibration.md",
+          "sha256": "a458497b40fa12c459137f28d23dd00bfc25d850b2d4e16a052517347db67345",
+          "lines": 234
+        },
+        {
+          "path": "proofs/2xn/global_arc_reflection/CHORD_ENERGY_GLOBAL_CONVERGENCE.md",
+          "sha256": "5b53d553d7bbe857000ea9549ea763da257b8036d7d6a3d7cdced8189f31d85e",
+          "lines": 411
+        },
+        {
+          "path": "proofs/4xn/vanishing_temporal_null_convergence/PROOF.md",
+          "sha256": "fca4ae0aa6d03785749e3aa10c5f0076211f961b68d4b5f730d20bfd7ca82e43",
+          "lines": 246
+        }
+      ]
+    }
+  ],
+  "metadata_only_no_math_execution": true,
+  "original_source_mutations": false
+}

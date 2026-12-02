@@ -1,0 +1,38 @@
+{
+  "recorded_utc": "2026-11-17T14:47:09.510526+00:00",
+  "reviewer": "Agent4",
+  "status": "PASS_FULL_FOUR_SECTION_187_LINE_FINITE_LOCAL_QUARTER_ENTROPY_REVIEW",
+  "source": {
+    "path": ".work/agent2-inverse-m-quarter-entropy-local-reserve.md",
+    "sha256": "bf0194b2d142c54cc6b93c36f5a572215e73617a24286d3cf6fb296a497ec001",
+    "lines": 187
+  },
+  "hypotheses": [
+    "N>=3; fixed strictly positive symmetric stochastic P. The existence, unique-prior and expansion portions require no eigenvalue sign.",
+    "The strict local quarter-entropy conclusion additionally requires symmetric positive semidefiniteness. Radius is for this fixed P and is not uniform at reducible boundaries.",
+    "p,z are positive probability comparison vectors; enlarged all-p prior domain is not asserted to be an arbitrary physical produced set."
+  ],
+  "checks": [
+    "Direct Hessian rederivation: C_p=diag(Pp/p)-P; D2A=2 sum(z_i/p_i)(C_ph)_i^2. diag(p) C_p diag(p) is the positive complete-graph Laplacian, with kernel p. The v-dot-p=1 slice is compact after closure and all boundary approaches force A to infinity; its tangent Hessian is positive. Unique normalized minimizer follows.",
+    "At the probability minimizer, degree-zero homogeneity makes the Lagrange multiplier zero. Hessian of A/B there is Hessian(A)/B and is positive on the sum-zero tangent. The constrained implicit-function argument is valid; no global quotient convexity or inverse of P is assumed.",
+    "Independently expanded (Pp)^2/p about e: constant 1/N, linear 2Ph-h, quadratic N(Ch)^2. Multiplying by z=e+td and comparing B yields N[||Ch||^2-d.C^2h]. Completion and stationarity give exact derivative h=d/2 and log(lambda)=-N||Cd||^2 t^2/4+O(t^3).",
+    "Same actual rho=z*P(1/Pz) has exact sum N and linear term N(I-P^2)d; hence the sum-log second-order term is -N^2||(I-P^2)d||^2/2. No alternate entropy or freely chosen marginal enters.",
+    "PSD spectrum in [0,1) on the nonconstant plane gives the positive quadratic lower bound N(N-2)sigma^2/8. Smooth finite-dimensional Taylor gives a uniform directional cubic remainder for this fixed kernel, deriving the stated half-margin local inequality.",
+    "For N=3, quarter sum log(rho) equals -3K/4, so the actual delayed trace loss is at least K/4 plus 3 sigma^2||z-e||^2/16. Honest produced-prefix and physical same-P/p/z restriction are retained.",
+    "Inverse-M inclusion follows from the graph-Laplacian L=P^-1-I and positive definite I+L. Reducible binary boundaries lose the tangent invertibility/unique minimizer; no uniform-radius, global PSD sign, original global entry or numerical conclusion is inferred."
+  ],
+  "dependency_pins": [
+    {
+      "path": ".work/agent2-inverse-m-trace-quadratic-dual.md",
+      "sha256": "39f3a0781017e1867c21d53a0466e8d0548e1e7c9cf6a6eb7ca6334a7fbac898",
+      "lines": 161
+    },
+    {
+      "path": ".work/agent2-inverse-m-trace-scalar-dual.md",
+      "sha256": "c00dadeb2c610b8f6ffdcfb2703fd4b51da5b3c4d31f6b51784540395355d3a0",
+      "lines": 160
+    }
+  ],
+  "execution": "Complete manual mathematical/source review and metadata hashing only. No solver, CAS, coefficient or radius evaluation, trajectory, interval arithmetic, compiler or mathematical execution.",
+  "errors": []
+}

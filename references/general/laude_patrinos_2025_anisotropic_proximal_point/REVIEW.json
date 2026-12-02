@@ -1,0 +1,14 @@
+{
+  "reviewer": "Agent4",
+  "reviewed_utc": "2026-11-17T12:31:44.573241+00:00",
+  "status": "NOT_APPLICABLE_WITHOUT_NEW_LIFT_AND_PREMISE_PROOF",
+  "read_scope": "Primary abstract; PDF pages1-6; indexed Section4 statements/search, NOT entire31-page proof.",
+  "adopted_theorem": false,
+  "implementation_or_algorithm_change": false,
+  "premise_mismatches": [
+    "First-order resolvent input versus actual fixed unit-inertia extrapolated input.",
+    "Full-domain supercoercive prox/bijective gradient assumption versus linearly growing logsumexp acceleration penalty with bounded gradient range."
+  ],
+  "local_copy_status": "CC-BY copy attempted; DNS failure recorded in retrieval.json.",
+  "metadata_sha256": "9bc187c9646e7c985c0df9e33c97ab7c00ea2fa4efd5a35b43dfa9647b651b75"
+}

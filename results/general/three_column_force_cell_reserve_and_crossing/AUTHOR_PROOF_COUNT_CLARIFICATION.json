@@ -1,0 +1,17 @@
+{
+  "recorded_utc": "2026-11-17T15:14:54.165583+00:00",
+  "author": "Root",
+  "status": "EDITORIAL_PRIMARY_PROOF_COUNT_CLARIFICATION_OUTSIDE_UNCHANGED_FREEZE",
+  "manifest_sha256": "075043a3d164e959c338161d7fe15416559c554e96753a967f700456dbf4a3d3",
+  "clarification": {
+    "path": "results/general/three_column_force_cell_reserve_and_crossing/PROOF_COUNT_CLARIFICATION.md",
+    "sha256": "7e28f4b2fe3bf206d5dd9e0bd481910775b1e24ffe7ca730e49fb308f547aaa4"
+  },
+  "primary_proofs": 3,
+  "primary_lines": 471,
+  "historical_initial_source_lines": 155,
+  "full_peer_math_chains": 9,
+  "all29frozenpins_held": true,
+  "mathematical_or_hypothesis_delta": false,
+  "scope": "Legacyboth/twophrases referRootpair; orderedthirdproof alreadyexplicitinmanifest/report/verificationopening. No resultchange."
+}

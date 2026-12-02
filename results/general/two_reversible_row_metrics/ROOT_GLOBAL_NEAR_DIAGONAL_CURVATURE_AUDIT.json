@@ -1,0 +1,17 @@
+{
+  "recorded_utc": "2026-11-17T02:42:48.103575+00:00",
+  "reviewer": "root",
+  "status": "PASS_FULL_ANALYTIC_SOURCE_REVIEW",
+  "source": "proofs/general/two_reversible_row_metrics/GLOBAL_NEAR_DIAGONAL_CURVATURE.md",
+  "sha256": "0dfcff243573495e24c120bf0d3422e007c5e089e2397fa56c156284966fc4e3",
+  "lines_read": 203,
+  "sections_read": 6,
+  "checks": [
+    "Fixed six off-diagonal coefficients and compact posterior subsequences give either one mixed ternary row or at most two distinct binary edges; exact path SOS bounds total covariance by3/4.",
+    "Two low inputs at epsilon*a_i2 realize the sharp3/4 limit. Uniform qualitative7/8 gap does not assert global lower spectral gap or numeric epsilon0.",
+    "Actual global A has Hessian in[1/8,1], hence smooth global inverse and convex coercive W. Global softmax derivative bound gives true force error<=18g^2.",
+    "Exact actual-step convex-storage expansion pays g^2/4 whenever outgoing velocity<=1/72, with no position/incoming/force restriction. Eventual-small-velocity premise remains; no all-start near-diagonal theorem or finite-positive corner transfer follows."
+  ],
+  "numeric_or_compiler_executions": 0,
+  "unrestricted_rank_three_convergence_claimed": false
+}

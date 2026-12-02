@@ -1,0 +1,19 @@
+{
+  "recorded_utc": "2026-11-17T12:53:11.471447+00:00",
+  "reviewer": "Root",
+  "status": "PASS_FULL_MATHEMATICAL_ACTUAL_HISTORY_ORIGINAL_INTERFACE_AND_SCOPE_REVIEW",
+  "source": {
+    "path": ".work/agent4-circulant-episode-quiet-entry.md",
+    "sha256": "2b2a1b894804e814f71bf2625315b2621942af77cd7d1f7505956447cc7d9e66",
+    "lines": 147
+  },
+  "checks": [
+    "Full three-section147-line source read. Exactoriginalsimilarity/chiralBmax1, honestactualtime>=3, unchangedrawvelocities/matrixoutputs andinvariantrowodds independentlychecked.",
+    "Root465ecriterionappliedtoACTUALpositiveendpoint. Logepisode208tube givesU,V<=2rho andvelocity<=2h0; actualcurrentprofileallratios<=32/epsilon fromreference16/epsilon andexp2qtol<2.",
+    "Eachmissingentry<=delta, atmosttwoperrow. delta<=rho epsilon/64 givesomittedrowodds<=rho andfullactualrowodds<=3rho. No fakePATHpreviousrowfactor orbare-currenttest substitution.",
+    "ExactN3tau1/10368, 3rho<tau/4,3rho<1/6 and4h0\u00b2=1/16384<3tau1/3456 checkedwithstatedintegerinequalities. QuietbranchderiveswholeSAMEoriginalpositivekernelconvergence andbothoriginalC/3margins.",
+    "Otherbranchexit+conditionaloverlapworkretainedwithoutcallingweakexitpaid. Initialactualepisodeentry/globalphase/mediumamplitude/wholeitinerary stillopen. No unrestrictedallstartregion theorem claimed."
+  ],
+  "execution": "Fulltext/manualexactderivation andactualoldAPIreads; no newsolver/CAS/interval/numeric/trajectory/compiler process.",
+  "README": "Unchanged."
+}

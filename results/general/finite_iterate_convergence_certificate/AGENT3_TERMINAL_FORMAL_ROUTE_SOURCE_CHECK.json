@@ -1,0 +1,54 @@
+{
+  "recorded_utc": "2026-11-17T01:55:44.476332+00:00",
+  "status": "BEFORE-CODE COMPLETE ACTUAL LOCAL/ENTRY IMPLEMENTATION ROUTE; READY FOR FULL INDEPENDENT MATH/API REVIEW",
+  "author": "Agent3",
+  "route": "proofs/general/finite_iterate_convergence_certificate/FORMAL_TERMINAL_ENTRY_ROUTE.md",
+  "sha256": "354f8ee52625c7399cca41ba505605f51573d0ce6c72d10b21e7efd8572677f0",
+  "sections": 12,
+  "lines": 513,
+  "before_use_source_proof_pins": {
+    "proofs/general/finite_iterate_convergence_certificate/PROOF.md": "5349e18ca2fb622294ed9c1135debd3c739311e0cbd583b8e9bba1f293ee8849",
+    "proofs/general/finite_iterate_convergence_certificate/DYADIC_INFINITY_ROUTE.md": "27357a72c1e5fc797b95629888cb7fb452f55fe1bee0cbe38432672e3e55ab71",
+    "proofs/general/finite_iterate_convergence_certificate/ADAPTIVE_COVER_ROUTE.md": "8e56ff2b0300f23bb98159df22261f20a9ca84e75d823facf141440bb4fd270d",
+    "proofs/general/finite_iterate_convergence_certificate/CALIBRATION_ROUTE.md": "6a89a0750d9908366858e6caf84336446394fa17c117885323ab1f31f817b4e2",
+    "proofs/general/finite_iterate_convergence_certificate/SIGNED_RESIDUAL_CHART.md": "400d26dea43757fb3cb22d29fa27fe70bb17cf1473730c8bb7d7707d91abcf4d",
+    "proofs/general/finite_iterate_convergence_certificate/CENTERED_STATE_ENCLOSURE.md": "01d3156a8d5a28320ac765a97d9a80a67b7d73c047de5d84832d9b84e7c2ad9a",
+    "proofs/general/finite_iterate_convergence_certificate/CENTERED_SIGNED_STATE_ENCLOSURE.md": "353911f082074621baa2096dcf6eb18bb7f47897529cbc8f2ee160393da77f07",
+    "proofs/general/finite_iterate_convergence_certificate/LOCAL_TERMINAL_BOX.md": "bd63fc711b255b31b74091eb808c048467173437b9604ff582b580921ceb8ac8",
+    "proofs/general/finite_iterate_convergence_certificate/SIGNED_TERMINAL_ENTRY_ROUTE.md": "046ad536c3aa01881f988fcc0857fd2b334267c036f0dc6af449719390e62e43"
+  },
+  "preserved_frozen_packets": {
+    "results/general/rank_two_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json": {
+      "sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+      "pins": 132,
+      "every_file_unchanged": true
+    },
+    "results/general/finite_iterate_convergence_certificate/SIGNED_IMPLEMENTATION_SOURCE_MANIFEST.json": {
+      "sha256": "82b2e49c7f8278eabe86b9a95faace4b27990d41d066803f27501dd9a5dd1b70",
+      "pins": 20,
+      "every_file_unchanged": true
+    },
+    "results/general/finite_iterate_convergence_certificate/ENTRY_IMPLEMENTATION_SOURCE_MANIFEST.json": {
+      "sha256": "438dc654bcb22975b05582163954852bde96c917b258b60837cc7b7809e0b8f7",
+      "pins": 26,
+      "every_file_unchanged": true
+    }
+  },
+  "installed_primary_API_source_hashes": {
+    "Mathlib/Analysis/Calculus/MeanValue.lean": "0f10e5afeb80809192b023486b09e98939d0a6bd0920ab3882bddb41a715d947",
+    "Mathlib/Analysis/Calculus/Deriv/MeanValue.lean": "c709349e7ba8af5e2a959c1b40db6b6ba7e4b853e89afa3de30db8699d302f5d",
+    "Mathlib/Analysis/SpecialFunctions/Log/Basic.lean": "11c6334aeb0f1a4919fce9e9b4b3a4cc65d53e3f19e65b02ae79d215f07aee4d"
+  },
+  "implementation_targets": [
+    "Literal actual uniform3x3 kernel(d), common-target scaling, derived posterior state8 and parameter12 sensitivity, explicit local derivative/center drift constants.",
+    "Derived actual logA invariance,15/16 Lipschitz F^2,local fixedpoint/wholehistory attraction and literal reciprocal-symmetric I^4.",
+    "SAME signed chart/globalpositive absorber/ordinary derivative, complete finite-entry cover semantic soundness and originalK/start/bothmargins completion.",
+    "Production Python438dc refinement is explicit separate pending obligation, no PASS axiom or runtimehash proof; no concrete globaldelta claimed."
+  ],
+  "log_drift_simplification": "Use1/10001<=logT andlog(1+z0)<=z0;32z0=1/16896<1/10001. Same constants, no series.",
+  "compiler_jobs_started_for_this_task": 0,
+  "new_Lean_sources_written": 0,
+  "new_solver_or_numerical_jobs": 0,
+  "production_checker_binding_claimed": false,
+  "actual_global_entry_certificate_supplied": false
+}

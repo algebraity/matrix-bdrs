@@ -1,0 +1,56 @@
+{
+  "status": "PASS_FULL_COMBINED_ANALYTIC_THEOREM",
+  "reviewer": "Agent4",
+  "reviewed_utc": "2026-11-17T03:31:39.636698+00:00",
+  "source": "proofs/3x3/global_near_diagonal_convergence/PROOF.md",
+  "sha256": "1f8378eb0594e174b91e4734bf0601eba7808892f779bb8e2620b3133dfdf308",
+  "sections_read": 8,
+  "lines_read": 275,
+  "checks": [
+    "For every FIXED strictly positive six-coefficient array, the theorem quantifies one epsilon0>0 and every0<epsilon<epsilon0, all positive initial pairs, and all original positive auxiliaries/common positive total. No coefficient dependence on epsilon is inserted.",
+    "Each actual physical ingredient uses the SAME fixed kernel and uniform targets. Every-step current-bare Gamma loss in e122ca35 discharges the former conditional budget; every produced candidate domain, arbitrary-pair tree law, actual output approximation and support-switch charge are included.",
+    "The actual absorber and finite-block detector apply after the honest produced prefix n>=3. A terminal-avoiding N-block has entropy sum>=d^2/72, independently of periodicity or crossing itineraries.",
+    "With L>=max(1,2A), the exact ceiling gives N<=CN*L and N+1<=(CN+1)*L for CN=4096sqrt3+2. Every term of d is at least cd/L, so d^2/(288N)>=cw/L^3 with the stated positive constants.",
+    "The nonnegative fourth-order exponential bound gives L^3exp(-L^(9/10))<=24L^(-3/5) and L^3exp(-L)<=24/L. All finite coefficient domains, active support requirements and full actual per-step error fit simultaneously for EVERY sufficiently large L.",
+    "The fixed positive error is retained. Every avoiding block loses at least d^2/288 from Gamma>=log3, forcing finite terminal entry for each arbitrary start without a supplied entry or future-velocity premise.",
+    "Invariant terminal descent gives force-square summability and compactness; the SAME strictly convex proper V gives one stationary direction shared by all initial pairs, and its raw posterior has every column mass1.",
+    "The deterministic original seedQ0=1/v0,Q1=ones and common-target scaling cancellation preserve SAME K/v0/totalC. Continuous homogeneous output yields explicit positive alpha,beta and BOTH original marginsC/3.",
+    "Rank3 for all sufficiently small epsilon and unbounded pairwise contrast follow from detK->1 and the exact reciprocal epsilon-square crossratio. Unequal targets, epsilon-dependent coefficient arrays and unrestricted rank3 are explicitly excluded."
+  ],
+  "pins": [
+    {
+      "path": "proofs/3x3/global_near_diagonal_convergence/PROOF.md",
+      "sha256": "1f8378eb0594e174b91e4734bf0601eba7808892f779bb8e2620b3133dfdf308"
+    },
+    {
+      "path": "proofs/general/two_reversible_row_metrics/GLOBAL_NEAR_DIAGONAL_CURVATURE.md",
+      "sha256": "0dfcff243573495e24c120bf0d3422e007c5e089e2397fa56c156284966fc4e3"
+    },
+    {
+      "path": "proofs/general/two_reversible_row_metrics/GLOBAL_ENERGY_TERMINAL_SUBLEVEL.md",
+      "sha256": "3e4297a6fe9d42dcdf981be7ddcca79f253edd54b48a09d8d5984c5927d054d1"
+    },
+    {
+      "path": "proofs/general/two_reversible_row_metrics/NEAR_DIAGONAL_POSTERIOR_CONTROL.md",
+      "sha256": "f83ffddc451923d0beac436554e1e03053a4f3645ce60d82efdfa5cb6adf7baa"
+    },
+    {
+      "path": "proofs/general/two_reversible_row_metrics/PRODUCED_STATE_POSTERIOR_BOUNDS.md",
+      "sha256": "612c440aa4a5f25d1471f3013812d3df5bfef436294b554818617c1023bd7c26"
+    },
+    {
+      "path": "proofs/general/two_reversible_row_metrics/ACTUAL_FAST_STEP_KINETIC_PAYMENT.md",
+      "sha256": "c5628cde6035a318c35697b2df9eedac542325b6a3109542eade0764a762dfa9"
+    },
+    {
+      "path": "proofs/general/two_reversible_row_metrics/ACTUAL_TREE_SWITCH_KINETIC_PAYMENT.md",
+      "sha256": "e122ca353e7d00628b5cd7160225133a714323ea466f30d359d1ddb4775b7e02"
+    },
+    {
+      "path": "proofs/general/two_reversible_row_metrics/FINITE_BLOCK_FORCE_DETECTION.md",
+      "sha256": "984057276608de9f39e4597e377925714a271e6301c521a2b6930089221882fc"
+    }
+  ],
+  "scope": "Analytic all-positive-start convergence for every sufficiently small fixed-coefficient positive diagonal perturbation with uniform original targets. Full new specialized Lean chain and an effective epsilon radius are not asserted.",
+  "execution": "Complete source and dependency hash inspection with independent hand mathematics only; no numerical, trajectory, interval, arithmetic-control, compiler or solver execution."
+}

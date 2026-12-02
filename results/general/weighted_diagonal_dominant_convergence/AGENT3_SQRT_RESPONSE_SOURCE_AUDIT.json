@@ -1,0 +1,37 @@
+{
+  "recorded_utc": "2026-11-17T09:10:42.482802+00:00",
+  "reviewer": "Agent3",
+  "status": "PASS_FULL_FINAL_152_LINE_SCALAR_SOURCE_AND_ACTUAL_API_SEMANTICS_ROOT_CLEAN_INCREMENTAL_RECEIPT_ACKNOWLEDGED",
+  "source": {
+    "path": "lean/general/weighted_diagonal_dominant_convergence/WeightedSqrtResponse.lean",
+    "sha256": "113dc4ca24580f47b39d7306fc2094348a87f6ab5bd613a9bc7dd3c7275dc6ee",
+    "lines": 152
+  },
+  "scope": "Generic all-real scalar h and actual derivative, b>=0,V>=1/(1+b); no physical history or convergence premise.",
+  "full_body_read": true,
+  "checks": [
+    "Both quotient and sqrt radicands strictly positive on ALL real x.",
+    "Actual HasDerivAt chain and displayed raw derivative simplification, no derivative2.",
+    "Exact Q(V) difference and endpoint completed square; nonnegative bracket follows V>=1/S,S>=1.",
+    "Squared comparison uses positive S*N and square root with correct sq_le_sq orientation.",
+    "StrictMono derived from actual positive derivative, not assumed.",
+    "Both real endpoint orders in global MVT squared-gap comparison, denominator square and exact reversed differences."
+  ],
+  "root_reported_prior_incremental": {
+    "handle": 37206,
+    "actual_exit": 0,
+    "terminal_consumed": true,
+    "scope": "Prior body before three unused-tactic trims only"
+  },
+  "final_root_incremental_status": {
+    "handle": 48686,
+    "actual_exit": 0,
+    "terminal_consumed": true,
+    "reported_utc": "2026-11-17T09:10:26Z",
+    "diagnostics": 0,
+    "named_tops_exact_Std3": 4,
+    "object_sha256": "d8917f33bbbbbc64071b56967268666fe4ad2134e416ca7370ddef876679b9c1",
+    "ownership": "Root only; Agent3 did not poll or compile the helper."
+  },
+  "new_own_compiler_or_evaluation": false
+}

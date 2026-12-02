@@ -1,0 +1,42 @@
+{
+  "recorded_utc": "2026-11-17T10:45:01.262595+00:00",
+  "status": "COMPLETE_FULL_SPECIALIZED_FORMAL_CERTIFICATION_ALL_FINAL_GATES_CLOSED",
+  "manifest": {
+    "path": "results/general/weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+    "sha256": "0b99faec6905966a35e29d5e2e5daced99203709885ecdbd607d2c3870132533"
+  },
+  "counts": {
+    "new_bodies": 20,
+    "new_lines": 1936,
+    "files": 166,
+    "modules": 154,
+    "edges": 228,
+    "named_tops": 47,
+    "inherited_sources": 134,
+    "prior_entries_with_overlap": 1064
+  },
+  "scope": "ANY finite nonempty label type, arbitrary positive REAL probability weights c and 0<=a<c_i EACH, C>0: literal H_ij=c_j-a*delta_ij at BOTH ORIGINAL targets C*c, EVERY positive original auxiliary and ALL real anchored/positive cumulative pairs converge. SAME-H explicit limit C*c_i*H_ij/(1-a), positive factors and BOTH original margins. Complete signed b client covers ALL literal positive c_j+b*delta, c_i+b>0; arbitrary positive row/column gauges; matching heterogeneous J-diag(beta_i),0<beta_i<1; literal uniform J+beta I for EVERY beta>-1 in ANY finite dimension. Ordinary full rank DERIVED when the signed parameter is nonzero. No supplied scalar, axis, lower-model, energy, work, entry, rank, local basin, equilibrium, compact tail or future-history premise. General positive kernels/independent arbitrary targets remain outside scope.",
+  "all_three_independent_full_final_source_gates": true,
+  "two_independent_unchanged_whole_canonical_empty_project_cache_builds": true,
+  "both_actual_zero_terminal_handles_consumed": true,
+  "both_full_logs_and_all154objects_byte_identical": true,
+  "raw_axiom_reports": 425,
+  "unique_axiom_names": 423,
+  "all_raw_reports_allowed": true,
+  "all47_named_tops_exact_Std3": true,
+  "receipts": {
+    "results/general/weighted_diagonal_complement_convergence/AGENT3_LEAN_REBUILD.json": "bed4ece338d1a905a80f534e8fc90b0cbe603958cbe71c48ba89ea8be2f7a3a6",
+    "results/general/weighted_diagonal_complement_convergence/ROOT_LEAN_REBUILD.json": "bb1e70eba8b3fedeb140b1c064907894caae31aeb9c4cb6e360c5d0621555517",
+    "results/general/weighted_diagonal_complement_convergence/AGENT3_LEAN_SOURCE_AUDIT.json": "0f4cbf6fc9e0f69987ff9dd00f86d92c632369330f65366c31c79df39137b47d",
+    "results/general/weighted_diagonal_complement_convergence/ROOT_LEAN_SOURCE_AUDIT.json": "ef897f32dab3dd1faacbf0430aebd803fba0534c5a958992f282bbc9f49de7d6",
+    "results/general/weighted_diagonal_complement_convergence/AGENT2_LEAN_SOURCE_AUDIT.json": "f08ab0ca99335c36c1ffc0d465656ee9dfdad2f7c64ab43d2e3887693899c5ce",
+    "results/general/weighted_diagonal_complement_convergence/AGENT4_LEAN_AUDIT.json": "17ca5ae0152ddfe322da2f6adfa3f03ddb85635bfe3743d9a54f941e206a4551",
+    "results/general/weighted_diagonal_complement_convergence/AGENT4_LEAN_FROZEN_CHECK.json": "38a1b1287017a9c4af09d122c35a137d947d9ecf312361e113e6bb3de49dc23e",
+    "results/general/weighted_diagonal_complement_convergence/ROOT_FINAL_GATES.json": "9d9cd17ef65a3398e5499de7c3eee241b11dbd432fadd8ee77f9d8e78b3fc33f",
+    "results/general/weighted_diagonal_complement_convergence/AGENT3_BOTH_BUILD_RECONCILIATION.json": "883a5420996f4d26eb88e25494e240bf98f704e7dda9e1b3e7a1bf261c53ff1d"
+  },
+  "old1064_andREADME_held": true,
+  "new_source_edit_or_extra_incremental_compile_after_freeze": false,
+  "owned_live_handles": [],
+  "unrestricted_positive_kernel_convergence": "OPEN; excluded from this certified family"
+}

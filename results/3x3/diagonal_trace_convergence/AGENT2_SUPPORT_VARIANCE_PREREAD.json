@@ -1,0 +1,33 @@
+{
+  "recorded_utc": "2026-11-17T04:26:00.688729+00:00",
+  "agent": "agent2_analysis",
+  "status": "FULL_THREE_BODY_PRELIMINARY_SEMANTIC_PASS",
+  "sources": {
+    "lean/3x3/diagonal_trace_convergence/TraceCentered.lean": "874204ca4688ad4b8902c07f2a1a132e9d8ee045b97d16b24c1493417d3adb24",
+    "lean/3x3/diagonal_trace_convergence/TraceCovariance.lean": "f67de370587b312abe22da7ef00349aa514e8df4db3430d2df94e0be6ecce785",
+    "lean/3x3/diagonal_trace_convergence/TraceSupportVariance.lean": "417d6031e7818a02caa3291da700233147e5464828353e37c9a1c4ec55b13f55"
+  },
+  "lines_fully_read": {
+    "lean/3x3/diagonal_trace_convergence/TraceCentered.lean": 120,
+    "lean/3x3/diagonal_trace_convergence/TraceCovariance.lean": 139,
+    "lean/3x3/diagonal_trace_convergence/TraceSupportVariance.lean": 141
+  },
+  "checks": [
+    "Actual EuclideanSpace coordinate conversion, orthogonal centering norm identity and exact raw/centered bare and ordinary log histories",
+    "Finite covariance operator agrees with actual inner product; full support gives strict variance on mean-zero plane",
+    "Exact single-row1/2 covariance SOS and nonnegative probability guards",
+    "Pairwise binary support variance<=one-quarter squared difference; exact shared-head path-Laplacian3 norm SOS",
+    "Common-source one arbitrary covariance<=1/2, common-head two binary covariances<=3/4; graph classification is input rather than a new unproved variance axiom"
+  ],
+  "named_axiom_commands": [
+    "centered_norm_le",
+    "centeredLog_bare",
+    "centeredLog_ordinary",
+    "covariance_inner",
+    "variance_pos_mean_zero",
+    "variance_le_half",
+    "star_support_variance_bound"
+  ],
+  "no_compiler_or_project_import_or_control_or_numerical_evaluation": true,
+  "scope": "Preliminary source read at these exact hashes; full final package closure/cold reviews remain separate."
+}

@@ -1,0 +1,28 @@
+{
+  "recorded_utc": "2026-11-17T04:51:49.132153+00:00",
+  "agent": "agent2_analysis",
+  "status": "FULL_THREE_SECTION_MATHEMATICAL_AND_ACTUAL_SOURCE_API_PASS",
+  "source": "proofs/3x3/diagonal_trace_convergence/FORCE_POTENTIAL_IMPLEMENTATION_ROUTE.md",
+  "sha256": "3e5bf339fdd8d631105672fb5cedfc2184ef6f59c2aa3b7812407e127b4bb2cf",
+  "sections_fully_read": 3,
+  "lines_fully_read": 86,
+  "checks": [
+    "Actual centered force/gradient relationship and global9/4remainder on the SAME input; d<=1/16 gives||physicalGradient||<=2d and L1<=6d",
+    "Literal off-posterior flow divergence gives Eoff<=12d+9beta<=tau/64, exact12/1536+9/1152 constants",
+    "Actual diagonalAii=1/(1+R_i), ei<=1/2 and nonnegativeR yieldR_i<=2ei without a supplied row-ratio bound",
+    "Outputactualz-g and normg<=1/4 double each row ratio, V=sumlog1+R<=sumR",
+    "Actual derived W<=8V yields Woutput<=32Eoff<=tau/2",
+    "All helper assumptions positivity/diagone/EntryCriterion/forcesmall only; no history, position, velocity, entry or work premise"
+  ],
+  "actual_source_API_pins_fully_read": {
+    "lean/3x3/diagonal_trace_convergence/TraceActualEnergy.lean": "3b5de179d830e5f3ae993a46928d647683d708494321feb80d74b2aea24d0d92",
+    "lean/3x3/diagonal_trace_convergence/TraceProjectiveMap.lean": "877f44399ebd16f762f7a50bef9f013e111ced2083bba1bc5a4d510db86dc354",
+    "lean/3x3/diagonal_trace_convergence/TraceRowRatios.lean": "5a607781438c60920ab334a49e495591749975050e763bd73a4c4558f851e1d5",
+    "lean/3x3/diagonal_trace_convergence/TraceSoftmaxTaylor.lean": "5c1827ed23f0b018125aff24963ba4f2ddc7931dbd7ca83a757a4e7128a96b3e",
+    "lean/3x3/diagonal_trace_convergence/TraceParameters.lean": "0d33d68d5a929665d2a8a92254780b99d887d1cd4fa05c794374fc95e0e90160",
+    "lean/3x3/diagonal_trace_convergence/TraceFlow.lean": "61848797da19c73693362a4b6af1c2ac5d46606b8554ac75e66b9c7bf8e17aec"
+  },
+  "additional_new_API_source_bodies_fully_read": 405,
+  "no_code_or_compiler_or_module_import_or_numerical_evaluation": true,
+  "scope": "Complete before-code actual one-small-force storage route only; full family criterion formalization remains pending."
+}

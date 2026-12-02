@@ -1,0 +1,47 @@
+{
+  "recorded_utc": "2026-11-18T00:30:36.832903+00:00",
+  "owner": "Agent3",
+  "status": "PASS_VERIFICATION_CLOSEOUT_REPORT_LINKS_FROZEN_SOURCE_RECORDS_AND_OWNED_SHUTDOWN_COMPLETE",
+  "report": {
+    "path": "results/general/campaign_closeout_20261118/AGENT3_VERIFICATION_CLOSEOUT.md",
+    "sha256": "d87c5a80278180f1ee2bad6fd0114890fb5e03762f49a2c67aaf5dee538966e8",
+    "lines": 304
+  },
+  "formal_inventory": {
+    "path": "results/general/campaign_closeout_20261118/AGENT3_FORMAL_FREEZE_INVENTORY.json",
+    "sha256": "ffddbcfc7e14ae72697b641e530d2397308c9c46179b7e79366e9e0ba875b8a9",
+    "lines": 10902
+  },
+  "runtime_shutdown": {
+    "path": "results/general/campaign_closeout_20261118/AGENT3_RUNTIME_SHUTDOWN.json",
+    "sha256": "ba12929827eb53967e3db31c93ddd55e01137f2c09e2ea802deb1807682c9579",
+    "lines": 36
+  },
+  "shutdown_checkpoint": {
+    "path": ".work/agent3-current-checkpoint.json",
+    "sha256": "a0dd55a2613aa8fa6f3eacab9f78cfccbe5c470c07c9e4484505c5d922276f28",
+    "lines": 1051
+  },
+  "local_report_links_checked": 72,
+  "all_local_report_links_exist": true,
+  "principal_frozen_packages_checked": 14,
+  "source_references_checked_with_overlap": 1466,
+  "distinct_pinned_source_paths": 427,
+  "all_source_reference_digests_exact": true,
+  "Lean_manifest_catalog_count_metadata_only": 104,
+  "latest_private_analytic_gate_records_not_Lean": 10,
+  "owned_live_handles": [],
+  "last_owned_native_session49491_actual_exit0_consumed": true,
+  "no_new_research_job_or_proof_branch_after_user_close_order": true,
+  "no_consumed_handle_repolled": true,
+  "foreign_processes_inspected_or_managed": false,
+  "no_frozen_source_or_README_edit": true,
+  "README": {
+    "path": "README.md",
+    "sha256": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+    "lines": 81
+  },
+  "no_commit_or_push": true,
+  "universal_small_shape_and_at_most_four_direction_convergence": "OPEN; campaign stopped by user instruction, not mathematical completion",
+  "next_action": "End turn and stay idle."
+}

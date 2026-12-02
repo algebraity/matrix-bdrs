@@ -1,0 +1,36 @@
+{
+  "recorded_utc": "2026-11-17T15:10:57.258934+00:00",
+  "reviewer": "Agent2",
+  "status": "FULL_FOUR_SECTION_224_LINE_ACTUAL_TURNING_VERTEX_HANDOVER_MATH_HISTORY_AND_SCOPE_PASS",
+  "source": {
+    "path": ".work/agent3-three-column-turning-vertex-handover.md",
+    "sha256": "d1a32823cc9919ad60f31d10608d6001c8671796e29c2684c27ff570aa449244",
+    "lines": 224,
+    "sections": 4
+  },
+  "dependencies_read": [
+    {
+      "path": "proofs/general/three_column_force_cell_work/PROOF.md",
+      "sha256": "f4198c25202dfb401cff92d3475ac8e7502b2b1e1001fcc607f0f5ae254c46d8"
+    },
+    {
+      "path": ".work/root-three-column-third-target-force-cell-reserve.md",
+      "sha256": "07870a8c34a51dc7173069305a9d1c73d4cce13de39fd0834188a7573a21ae11"
+    }
+  ],
+  "read_scope": "All224 lines read; BOTH force orientations, centering identities, merged-target cap, turning hinge transfer, exact shared scalar minimization and every reserve allocation independently rederived. No mathematical execution.",
+  "checks": [
+    "1-2: Same actual next marginal/targets, n>=3 velocities and rank-free DP retained. Ordered same-sign i,j and oppositek give D>=E>0; relative-force order Fi/ci>=Fj/cj and merged target integrals give D>=4F for both tau signs. Positive p guards all deficit intervals.",
+    "1-2: Fixed data theta0=1-cj/[2(ci+cj)] lies strictlybetween1/2 and1; eta=theta0(1-theta0/2)>3/8. Actual theta=(Fi+Fj/2)/F>=theta0 and<=1. Uniform theta0=3/4 yields eta15/32 without an extra entropy assumption.",
+    "2: Euclidean centering gives tau*g_j=(2E-D)/3, a=(y-3x)/2 and bplus=(y+3x)/2-E=yplus/2+3xplus/2. Observed OUTGOING xplus<=0 implies a-bplus=E-3x>=D-E>=0, hence nondecreasing hinge transfer k(a)>=k(bplus). All zero/negative hinge and equal-gap cases included.",
+    "2-3: Actual force work=Fi*yplus+Fj*bplus=q*yplus+(3/2)Fj*xplus<=q*yplus, with q>0 and q/D<=1/4. Algebraic w=q/D is explicitly not a replacement physical tree edge. Scalar q_w identity and exact three-regime minimum give shared work>=qD-2q^2 at every real y.",
+    "3: D>=4F implies qD-2q^2>=FD*theta(1-theta/2)>=eta FD>=eta J, using J=FiD+FjE<=FD. No negative velocity term dropped. Adding old unshared hinge transfer and nonpositive outgoing force term pays literal OLD-incoming to NEW-outgoing energy change <=-eta J-DP.",
+    "4: Exact published new-admissible identity is DeltaE=S-J/2-DP-D_NEW; therefore S-D_NEW<=(1/2-eta)J and uniform boundJ/32. This pays SIGNED switch together with SAME damping, not just retaining one branch or assuming S<=0.",
+    "4: All four displayed remainders Hs,Hu,Hf,HJ are nonnegative by earlier exact bounds; their sum gives exact handover equality and exact S-D_NEW decomposition. Existing scalar damping is allocated once, no third-target loss doublecount.",
+    "4: Outgoing positive crossing coordinate and raw relative-force order reversal are honestly uncovered, with actual S-D retained. No whole future branch policy, finite number of crossings, arbitrary component state/target, universal entry/convergence, solver/Lean or numerical claim."
+  ],
+  "mathematical_gap_found": false,
+  "own_compiler_solver_CAS_project_import_coefficient_or_numerical_execution": false,
+  "frozen_source_or_README_edit": false,
+  "scope": "Actual ordered turning-vertex branch CHANGE pays fixed positive Jeffreys share plus SAME DP under an observed outgoing-velocity test. Persistent outgoing sign/order-reversal switching remains open."
+}

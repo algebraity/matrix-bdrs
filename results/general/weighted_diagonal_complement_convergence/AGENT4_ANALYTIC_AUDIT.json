@@ -1,0 +1,32 @@
+{
+  "reviewer": "Agent4",
+  "recorded_utc": "2026-11-17T09:31:52.823136+00:00",
+  "status": "FULL_EIGHT_SECTION_ANALYTIC_ALL_PAIRS_AND_SAME_ORIGINAL_PASS",
+  "source": "proofs/general/weighted_diagonal_complement_convergence/PROOF.md",
+  "source_sha256": "db3106d2c6209d3041a9a9bd4e1e4688f39d67f6eb85807e1d953d7fad83a160",
+  "source_lines": 338,
+  "scope": "ANY finite nonempty label set, arbitrary positive probability c,0<=a<min c,H_ij=c_j-a*delta_ij,BOTH ORIGINAL targets C*c for arbitrary C>0,all positive cumulative pairs/original auxiliaries. Exact positive gauges, full rank for a>0, matching-target heterogeneous depletion/uniform clients. Analytic only.",
+  "checks": [
+    "Literal transpose retains C*c row factors; normalized row denominators and V-a/d are positive, common C and individual c_j cancel exactly, fixed ones and both original target identities hold.",
+    "ANY-pair F3 envelope fully rederived: k=1/a-sum z>0,w_h=z_h+k/(N-1),d_h=a*sum_other w; reciprocal sum U>=1/(X+Y+Z), decreasing-in-V/U ratios, and exact cleared remainder (R-1)t[2R^2+3R+2+2(R+1)t].",
+    "Produced all-but-one 4/3 cluster fully rederived: d_i+d_j>=1,d_h<1, select smallest/second/largest, decreasing V bound and (d_j-1)(d_j-d_i)<=0 give the stated universal output cluster.",
+    "Frozen scalar N uses the same r/rho, both endpoint matrix bounds, finite supremum norm and sharp box/observation constants. ANY-pair sector remains valid after that pair ceases to be among the smaller coordinates; invariant N bootstrap gives actual permanent synchronization.",
+    "N>=4 intersection supplies a common pair at Q2,Q3. N3 five-produced-state combinatorics independently checked including ties: repeated max or ABA gives a common small pair, while ABCAB violates exact pair sign recurrence.",
+    "Exact merge retains SAME a, adds c_i+c_j, preserves weighted mean and both equal denominators, and hence the complete ordinary response and arbitrary grouped positive pair. No target mass or auxiliary-shape discrepancy enters.",
+    "N2 base is valid for all positive pairs: actual positive 2-column ordinary log derivative is strictly between0 and1 when detH=-a(1-a)!=0 (positive stochastic product, determinant positive). Its inverse force is restoring and strictly increasing, so the displayed convex implicit energy yields all-time convergence on the honest compact image tail. It is also covered by the previously closed all-rank<=2 theorem.",
+    "Positive-kernel output ratio bounds imply both-produced centered-log compact tail. Forward-invariant omega lies on the synchronized axis; exact merge plus dimension induction puts0 in omega, and the DERIVED all-pair h0 basin gives finite entry and WHOLE-history convergence.",
+    "Original Q0=1/v,Q1=ones and continuous degree-zero scaledOutput retain SAME H/v and arbitrary original C. Mstar has displayed positive factors and BOTH C*c margins. Positive gauges apply to arbitrary seeds e/v,e without a fiber-constant restriction.",
+    "Explicit inverse of P-aI, a>0, and matching depletion K diag(c)=H checked. Uniform parameter is a=alpha/N. No arbitrary target/general-kernel conclusion inferred."
+  ],
+  "reviewed_dependency_pins": {
+    "proofs/3x3/symmetric_complement_convergence/PROOF.md": "52b6b36b8a8f8ab72dfac0c9177b77d6b9488b5161022d61d916d5b66908dbdd",
+    "proofs/general/rank_two_arc_reflection/CHORD_GLOBAL_CONVERGENCE.md": "c769cd100024b83d3ee815b57239c538d4719df473ccad8002d1d2f22aa045de",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8"
+  },
+  "limits": [
+    "No new Lean, source-closure, compiler/cold-build or numerical certification is claimed.",
+    "Unrestricted positive3x3/3xn/mx3 remains open.",
+    "The proof uses a finite produced prefix and omega/induction, not a period exclusion or assumed future convergence."
+  ],
+  "execution": "Source reads, independent hand algebra and SHA authentication only."
+}

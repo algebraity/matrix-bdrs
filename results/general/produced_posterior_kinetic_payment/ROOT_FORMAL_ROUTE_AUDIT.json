@@ -1,0 +1,26 @@
+{
+  "recorded_utc": "2026-11-17T03:34:24.757997+00:00",
+  "reviewer": "root",
+  "status": "PASS_FULL_NINE_SECTION_MATHEMATICAL_AND_INSTALLED_API_BEFORE_CODE_REVIEW",
+  "source": "proofs/general/produced_posterior_kinetic_payment/FORMAL_ROUTE.md",
+  "sha256": "99aa02dea2e72f2b8886ed89d48fe6c18a095ecd3d73eab464ffe93b724313aa",
+  "lines_read": 368,
+  "sections_read": 9,
+  "checks": [
+    "Everyprincipalphysicaltop quantifiesARBITRARYpositive3x3K, positivecurrent/previousconstructorstarts ororiginalC/v; no nearI/rank/contrast/stability/convergence premise.",
+    "Actualtwo-projectionidentities derive b_i<=7/3 and entireproducedcurrentrawwindow3/7..15/7; actualS(z) binding retained, rawcolumntotal3 notprobabilitynormalization1.",
+    "Sameq/previous/K harmonicresponse followsrowDenfactorization. Tnext<=7T canusehi=T andderives allbounds; no suppliedmax/minvelocityorbarecolumnfloor needed.",
+    "ActualKL normalizationones/3,nu/3 vsrawrelativeEntropy checkedfactor3; guardedlogproduct/exp identity andJ0/logT-minusmeanlogR matchboundaryendpointstorage exactly. L>=log3 derivedentropy.",
+    "ReadactualProjectiveReduction recurrence_zero/recurrenceStep/R3_orbit/original_has_recurrence definitions. Internalvelocityk=Q(k+1)/Qk, paper n=k+1, originaltimek correct; paymentatproducedk>=1/originaltime>=1 only.",
+    "ReadAuxiliaryLogGain relativeEntropy, auxiliaryMass, positiveequal-massnonnegativity, actualauxiliaryMass_original_ratio andoriginal_step_log_gain primarytypes/bodies. Atoriginaltime t, auxiliarymass=(C/3)*rawbare_nu, soentropy/C=rawKL exactly.",
+    "ReadinstalledReal.log_mul/log_div nonzeroguards, log_le_log_iff positiveguards, log_prod and log_rpow strictpositivebase signatures; all supplied byphysicalpositivity/product.",
+    "Optional77/15,all-shape,nearI3/14,globallogJLipschitz are notsilentlyincludedinmainformalscope. Finiteledgerretains EVERY nonfastinjection. No originalconvergenceclaimfromstepinequalityalone."
+  ],
+  "primary_sources_read": [
+    "lean/general/auxiliary_log_drift/AuxiliaryLogGain.lean",
+    "lean/general/projective_reduction/ProjectiveReduction.lean",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Pow/Real.lean"
+  ],
+  "specialized_Lean_or_compiler_executions": 0
+}

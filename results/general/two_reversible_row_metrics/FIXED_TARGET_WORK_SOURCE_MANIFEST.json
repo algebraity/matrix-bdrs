@@ -1,0 +1,18 @@
+{
+  "recorded_utc": "2026-11-17T07:15:18.209474+00:00",
+  "scope": "Analytic rank-free fixed-target conditional correlation and quadratic slow-work/ONE-entry invariant terminal, every finite positive model. All three independent full mathematical review gates closed. No global-entry, unrestricted all-start convergence, evaluated numeric threshold or specialized Lean claim.",
+  "files": {
+    "proofs/general/two_reversible_row_metrics/FIXED_TARGET_CONDITIONAL_CORRELATION_BUDGET.md": "a22167dd56e45d917135c3261c0474c53965947e1f7d5ee227a04998ccc463c4",
+    "proofs/general/two_reversible_row_metrics/FIXED_TARGET_QUADRATIC_SLOW_WORK.md": "f5fdfde3700005e55bf20ab236e35d9a94c908d6e61b101916a6291e3fc0f58f",
+    "proofs/general/two_reversible_row_metrics/RANK_FREE_FIXED_TARGET_SLOW_WORK.md": "a1b46be3bf44d9abd3ac32d5b6bcc3bb73facfcd44cc96764aa50345fd108aa1",
+    "results/general/two_reversible_row_metrics/AGENT2_FIXED_TARGET_CONDITIONAL_CORRELATION_AUDIT.json": "f724744ab0dc80a1060277ad38462f35bb3c35d80d75205efabff3d957d282b4",
+    "results/general/two_reversible_row_metrics/AGENT3_FIXED_TARGET_CONDITIONAL_CORRELATION_BUDGET_AUDIT.json": "69556a873ffb46b064808337a02697d7b5d0ed30802fa626b3880b82acc5595a",
+    "results/general/two_reversible_row_metrics/ROOT_FIXED_TARGET_CORRELATION_BUDGET_AUDIT.json": "e90c19f669f3b16bec96a68d8041fbc59c226bca66f3ba8caa244ad2db1e413b",
+    "results/general/two_reversible_row_metrics/AGENT2_FIXED_TARGET_QUADRATIC_SLOW_WORK_AUDIT.json": "0341d062f1000ff839d857142aa28ed36ac4a43410a0faba3cfbeda1c4df9ab3",
+    "results/general/two_reversible_row_metrics/AGENT3_FIXED_TARGET_QUADRATIC_SLOW_WORK_AUDIT.json": "d2882fc292c9ed716363b7eee2f0c1248cc31f6a0bd1eb56c61c16075601c35b",
+    "results/general/two_reversible_row_metrics/ROOT_FIXED_TARGET_QUADRATIC_SLOW_WORK_AUDIT.json": "bc75fb609e71d30a2d7a1fe9ac5b2017867c810a6593d4cba61821b35f94b3d3",
+    "results/general/two_reversible_row_metrics/AGENT2_RANK_FREE_FIXED_TARGET_SLOW_WORK_AUDIT.json": "4089488ae63c1ae7a3ff121849c2d97d7f700f4a2f537267831b817376fae275",
+    "results/general/two_reversible_row_metrics/AGENT3_RANK_FREE_FIXED_TARGET_SLOW_WORK_AUDIT.json": "9cfd0eeadc167921e0958385ccbe41869cb74d7872b0ab0a45387175741867af",
+    "results/general/two_reversible_row_metrics/ROOT_RANK_FREE_FIXED_TARGET_SLOW_WORK_AUDIT.json": "069f699c8e9c62b9503895c5ffa22e5dd46ba73e19a4b4ebf1deb6472cd3481d"
+  }
+}

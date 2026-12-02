@@ -1,0 +1,38 @@
+{
+  "recorded_utc": "2026-11-17T08:01:34.866005+00:00",
+  "reviewer": "Agent4",
+  "status": "PASS_FULL_149_LINE_BODY_MATHEMATICAL_SEMANTIC_AND_ACTUAL_IMPORTED_API_SOURCE_GATE",
+  "source": {
+    "path": "lean/general/three_block_symmetric_complement_convergence/BlockColumnAlgebra.lean",
+    "sha256": "6150d6131ccf574c7b7cbf02c7acb2e5483c2450cfa5628a5ae7735b73a8ee57",
+    "lines": 149,
+    "imports": [
+      "PositiveColumnSplit",
+      "ProjectiveReduction"
+    ]
+  },
+  "scope": "Generic finite nonempty row/column/group types; surjective grouping and positive base, gauges, targets and ordinary input derive positive push/lift and exact ordinary response/image. Extrapolation is proved ONLY on positive lifted histories. This module supplies no arbitrary original-start, convergence, rank or whole-family certification.",
+  "checks": [
+    "Read every source body and the actual imported fiberMass/sum_fibers, ordinary rowDen/colDen/sinkhorn/extrap definitions and positivity guards. Finite type parameters are genuinely generic, with no Fin2 interface silently instantiated at Fin3.",
+    "columnMass is the sum of original individual target masses on each fiber; columnPush is sum(e_j*q_j). Surjectivity and strict positivity derive every fiber mass, push and weight positive. No unit fiber mass or equal-target premise is smuggled in.",
+    "columnWeight=c_j/(e_j*Cbar_gj) and columnLift=weight*U_gj. columnPush_lift derives G(LU)=U for ARBITRARY real U; only the positive fixed weights and nonzero Cbar are used in cancellation.",
+    "column_rowDen and column_colDen are literal finite-sum identities for arbitrary algebraic inputs. The second exposes e_j exactly once in the actual column denominator; no hidden extra gauge or target factor occurs.",
+    "column_sinkhorn_lift applies to EVERY positive original ordinary input z. The grouped ordinary target is the actual Cbar; all denominator nonzero facts are derived from hB/hr/he/hg/hz. Push and produced-image consequences follow without assuming the initial vector already lies in the image.",
+    "column_lift_extrap states L(U_(n+1))^2/L(U_n)=L(U_(n+1)^2/U_n) for a POSITIVE lifted history. Its weight and previous-coordinate cancellation is guarded. No G(extrap arbitrary Q)=extrap(GQ) statement is introduced.",
+    "All seven printed theorem names match the source and the ROOT-owned incremental receipt. Read-only authentication sees its terminal-consumed exit0 and exact standard-three-axiom lists; this review did not execute a compiler or reproduce that runtime claim.",
+    "All three before-code route gates were already closed at 802e1a8a. Final new-family source/import/driver freeze and two independent whole cold builds remain separate future obligations."
+  ],
+  "imported_api_pins": {
+    "lean/mxn/positive_column_splitting/PositiveColumnSplit.lean": "6ff3c6057f30c90a2e3e53be2fb3c1b6a16a2002aa0f714b249ec20fe4321f98",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2"
+  },
+  "root_incremental_receipt": {
+    "path": "results/general/three_block_symmetric_complement_convergence/ROOT_BLOCK_COLUMN_INCREMENTAL_STATUS.json",
+    "sha256": "553af39d47a9aa1361bf018506bd452da967a6e36b7e7daac6fe849ba5a7529a",
+    "owner": "Root",
+    "execution_by_this_reviewer": false
+  },
+  "execution": "Source/API reads, exact byte hashes and audit serialization only. No compiler, project import, control, solver, simulation or numerical evaluation."
+}

@@ -1,0 +1,26 @@
+{
+  "recorded_utc": "2026-11-17T12:38:49.465986+00:00",
+  "reviewer": "Agent2",
+  "status": "PASS_FULL_FOUR_SECTION_198_LINE_ACTUAL_RANK_FREE_TARGET_ONLY_ENERGY_ENTRY_AND_CURRENT_QUIET_POSITION_CRITERION",
+  "source": {
+    "path": ".work/root-rank-free-prox-quiet-entry.md",
+    "sha256": "465e4a5b57bca47d15db03b25ca2f737699219f6a2a3a7c6796ff6b97a145911",
+    "lines": 198
+  },
+  "full_checks": [
+    "With the positive column-log orientation, the correct convex objective is A_c(2u-uold-y)+P(y). Its negative A gradient at actual next cancels the SELECTED subgradient pnext-c of rank-free P. Strict convexity on the mean-zero plane gives unique global actual minimizer and the current competitor gives exactly (1).",
+    "Covariance>=mu Id on the mean-zero plane and global softmax covariance<=Id/2 give the stated velocity and A upper bounds. On radius R=mu/4, actual softmax minimum>=mu exp(-osc)>=mu/2, giving A>=mu||s||^2/4. Ray convexity extends the boundary barrier to every exterior point.",
+    "For N>=2, mu<=1/2 and tau=mu^4/128 give ||v||<=mu/8 and A(g)<=Q/(2mu)<=mu^3/256, below the mu^3/64 barrier. Hence outgoing ||vnext||<3mu/8<mu/2 is DERIVED from current energy.",
+    "The already proved rank-free remainder bound then gives the exact slow-work descent; induction gives future invariance and summable force squares/position loss. Smooth gradPsi at c plus original scaling completion gives SAME K positive factors/BOTH original margins, with no inverse of gradPsi.",
+    "For square diag-one uniform data, I independently checked the column theta identity. Every incoming coefficient is one nonnegative term from the corresponding CURRENT row test, so 1-(N-1)epsilon<=theta<=1.",
+    "Subtracting true off-diagonal terms from the SAME actual Kz with the derived upper z_j bound gives the lower preinput z_i factor [1-N epsilon]/[1-(N-1)epsilon]. All guards stay positive, and actual preceding bare odds<=epsilon/(1-N epsilon)<=2epsilon follow.",
+    "Exact Fenchel subtraction has the correct -KL(c||p) sign. Diag-one/uniform targets give F-cx>=0 and Fstar(c)<=0, so actual current P<=log(1+2epsilon)<=2epsilon without a substituted preinput or rank assumption.",
+    "Uniform C_c=Pi/N, epsilon<=tau/4 and current velocity norm-square<=N tau jointly give Qenergy<=tau. The avoidance velocity gap is the honest contrapositive at every n>=3 with current row tests.",
+    "Positive row gauge leaves the ordinary map and P unchanged up to cancelling F constants. Similarity gauge for chiral/PATH coordinates preserves each row odds and raw velocity, so the same actual tests are legitimate there.",
+    "This proves a one-entry quiet-slow continuation independent of kernel contrast/local curvature, not global occurrence, phase/interface coverage, large-amplitude payment or all-start convergence. One-column zero-dimensional case is separated correctly."
+  ],
+  "execution_boundary": {
+    "Agent2_import_control_solver_CAS_compiler_or_numeric_runs": 0,
+    "frozen_bytes_changed": []
+  }
+}

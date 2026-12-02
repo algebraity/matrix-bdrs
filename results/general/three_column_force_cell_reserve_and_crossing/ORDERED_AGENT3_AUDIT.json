@@ -1,0 +1,20 @@
+{
+  "recorded_utc": "2026-11-17T15:08:16.337561+00:00",
+  "reviewer": "Agent3",
+  "status": "PASS_FULL_FOUR_SECTION_162_LINE_MANUAL_ACTUAL_HISTORY_AND_BOTH_SIGNS_REVIEW",
+  "source": {
+    "path": ".work/agent4-ordered-retained-force-cell.md",
+    "sha256": "d7e9f303bd6a70645afdd0179c4df21774e0b027d9150fd10459cd4233fe0220",
+    "lines": 162
+  },
+  "checks": [
+    "For tau positive, ordered raw log forces mean f_i/c_i>=f_j/c_j. Merging their SAME fixed targets gives h_i>=log(1+delta/M) while h_k=log(1-delta/c_k); its exact unit-mass binary integral gives d_s>=4delta. For tau negative, deficit ratios have the same order, and the separate interval (M-delta,M) gives the same cap. All integration endpoints are strictly legal.",
+    "The retained shared flow is the full delta=|f_i|+|f_j|, not falsely bounded by the individual center force. The derived coefficient delta/d_s<=1/4 therefore genuinely removes the old force-fraction guard on the full raw-order half-cell.",
+    "Signed retained force power and J include the wrong negative-flow edge, with orientations checked for both tau signs. For positive wrong gap, the old scalar two-regime guard t_w>=d_w/2 gives D_w>=d_w^2/32 without any bound on the negative coefficient.",
+    "At equal raw forces d_w=0 with possibly nonzero crossing flow, the velocity gap is unchanged. The proof correctly avoids division, defines D_w=-F_w*t_w>=0 under t_w>=0, and preserves the exact power identity. Zero-flow and target-boundary cases are included where stated.",
+    "Adding both scalar identities to SAME actual Delta P cancels force powers exactly and pays Jeff/2+the NEXT-weighted physical DP plus gap reserve. No admissible-tree third-target reserve is imported to the signed tree.",
+    "Original history prefix n>=3, arbitrary targets/common normalization, all labels and both signs are retained. The ordered condition and velocity guard remain observed tests, not automatic properties or a policy. There is no general S-D sum bound, component history, numerical experiment or convergence theorem."
+  ],
+  "execution": "Complete manual source/math/history review and metadata hashing only. No solver, CAS, compiler, coefficient or trajectory evaluation.",
+  "errors": []
+}

@@ -1,0 +1,28 @@
+{
+  "recorded_utc": "2026-11-17T02:12:26.652346+00:00",
+  "reviewer": "root",
+  "status": "PASS FULL TWO-BODY MATHEMATICAL SOURCE REVIEW; UNEXECUTED",
+  "files_full_read": {
+    "code/general/finite_iterate_convergence_certificate/cofactor_graph.py": {
+      "sha256": "23f969a1d4347fc9d5a17b389079d41f74831e37db3dfdd1ca1c56dd0aab3066",
+      "lines": 139
+    },
+    "code/general/finite_iterate_convergence_certificate/check_cofactor_graph.py": {
+      "sha256": "3731340389ec9fdfb4d99d2ce52625366a0dae68d6c096a8184c41c1500fb2fe",
+      "lines": 150
+    }
+  },
+  "lines_full_read": 289,
+  "checks": [
+    "Generic all3barepartials, arbitraryrows/rweights, row-pair signs andh2fromM20/M21 correct. Optional same-K eta/minorenclosure preconditions explicit.",
+    "AllsixCORRECTED16f minor polynomials match actual indexedK; A12hasNOd1term and independent control binds regression.",
+    "Every positive kernel/weight/input,mass/D2 guard retained, no signcap/fallback. RefineOLD fullY ordinary dX only; small\u03b7E/lag unchanged.",
+    "Whole uncertain-P naturalcenterevaluation/exactsignedp+1controls use refinedOLD fullYDG forMVT; ordinaryorderedproducts useOLD operands.",
+    "Independentrawquotient controls arbitrary1..4rows, unequalweights/reverseorientation/nonunitz2; all48minorendpointvalues and\u03b70cancellation.",
+    "Independent original-profile FractionAD verifies18products288entries and128jointuncertainP/signedYvertices; coarsepositiveguard failclosed.",
+    "All289lines/dependencies read andASTparsed; no import/control/eval/diagnostic/fullcoverrunner or actualnewglobalresult yet."
+  ],
+  "old26_entry_pins_held": true,
+  "new_math13_pins_held": true,
+  "actual_global_certificate": false
+}

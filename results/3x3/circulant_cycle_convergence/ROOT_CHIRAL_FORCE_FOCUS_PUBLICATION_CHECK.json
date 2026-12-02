@@ -1,0 +1,26 @@
+{
+  "recorded_utc": "2026-11-17T08:07:12.590335+00:00",
+  "reviewer": "Root",
+  "status": "PASS_FROZEN_ANALYTIC_PUBLICATION_CHECK_AFTER_PREVIOUS_FULL_MATH_GATE",
+  "manifest": "results/3x3/circulant_cycle_convergence/CHIRAL_FORCE_FOCUS_SOURCE_MANIFEST.json",
+  "manifest_sha256": "39508e04d70becc68641475ed0522db0b57986a5cd6f71cff7eae7a9c4534cfe",
+  "source_pins_checked": 12,
+  "private_historical_provenance_checked": [
+    ".work/agent4-chiral-force-focus-initial-bac239b0.md",
+    ".work/agent4-chiral-force-focus-initial-source-record.json",
+    ".work/agent2-circulant-chiral-transport.md"
+  ],
+  "local_report_links_checked": [
+    "../../../proofs/3x3/circulant_cycle_convergence/CHIRAL_FORCE_FOCUS.md",
+    "ROOT_CHIRAL_FORCE_FOCUS_AUDIT.json",
+    "AGENT2_CHIRAL_FORCE_FOCUS_AUDIT.json",
+    "AGENT3_CHIRAL_FORCE_FOCUS_AUDIT.json",
+    "CHIRAL_FORCE_FOCUS_SOURCE_MANIFEST.json",
+    "CHIRAL_FORCE_FOCUS_REVISION.json",
+    "CHIRAL_FORCE_FOCUS_SOURCE_RECORD.json"
+  ],
+  "old_work_density18pins_held": true,
+  "README_held": true,
+  "new_compiler_solver_or_numerical_execution": false,
+  "scope": "Regular scalar integrating-factor obstruction ONLY; exact example itself converges. No BDRS counterexample, whole-history work sign or general3x3 convergence."
+}

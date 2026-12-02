@@ -1,0 +1,33 @@
+{
+  "recorded_utc": "2026-11-17T15:29:47.899886+00:00",
+  "reviewer": "Root",
+  "status": "FULL_ACTUAL_MIXED_HANDOVER_PHASE_LEDGER_PUBLICATION_MATH_SCOPE_COPIES_PINS_PRIOR_FREEZES_LINKS_PASS",
+  "manifest": {
+    "path": "results/general/three_column_outgoing_handover_mixed_reserve/ANALYTIC_SOURCE_MANIFEST.json",
+    "sha256": "9ff1047c79a384f2ad6cdee61a4d8f1ee9a02c128998b62dd6d661fb3185476f"
+  },
+  "full_REPORT_and_VERIFICATION_read": true,
+  "full168line_mathematical_history_gate": {
+    "path": ".work/root-outgoing-handover-mixed-reserve-audit.json",
+    "sha256": "4dad46f84adf169182867c462ca90719910dae888e7686dc5b3e65359c6664b0"
+  },
+  "files_checked": 17,
+  "exact_proof_author_and_three_peer_copies": 5,
+  "all_three_full_math_peer_gates": true,
+  "prior_manifests_checked": 34,
+  "prior_reference_entries_with_overlap_checked": 1730,
+  "final_local_document_links_checked": 9,
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "scope_checks": [
+    "Anypositive m-by-3/arbitrarytargets/actualorderedNEXTforceandOLD\u2192NEWfixedbranches/honestn>=3.",
+    "Alloutgoingvelocitysignshaveexactmixedr_positiveXchargeplus9X\u00b2/32andactual1.5FjX; nopureX\u00b2globalbound.",
+    "Uniformtauplusorderedphasegj>=3Fj paysforceworkbyactualcoordinatekineticdecrease; CmonotoneonlyWITHINfixedorderedphase.",
+    "NeithermonotoneCendpointfactnorboundedvelocitypayssumC orrepeatedphaseentrycharges.",
+    "UniformtauminusactualcommonKLclockretained, nofalsecoordinate-monotonicityorfreeentropycompensation.",
+    "SameoriginalK/seeds/targets/DPorientation andrankfreeP, noPsi inverse/componenthistory.",
+    "Analytic/specializedLeanpending/globalS-Dsumandcoverageopen, no solver/compiler/evaluation."
+  ],
+  "mathematical_program_solver_CAS_compiler_numeric_execution": false,
+  "metadata_integrity_only": true,
+  "errors": []
+}

@@ -1,0 +1,19 @@
+{
+  "status": "PASS EXACT VERTEX VALUE CONTROLS ONLY",
+  "started_utc": "2026-11-17T02:37:51.139465+00:00",
+  "stopped_utc": "2026-11-17T02:37:55.102432+00:00",
+  "reference_sign_cases": 4,
+  "independent_perturbation_allowance_cases": 36,
+  "reference_interior_grid_cases": 243,
+  "parameter_state_vertices_and_centers": 918,
+  "uncertain_parameter_prefix_cases": 27,
+  "guard_and_stage_zero_failures_checked": true,
+  "complete_passing_trace_evaluated": false,
+  "actual_global_convergence_instance": false,
+  "source_manifest_sha256": "dae3aa35a6a0dbd674eba48e79eaf150072d81b03b4751c85a239d68d9c53b28",
+  "all_source_pins_held_before_and_after": true,
+  "raw_stdout": ".work/vertex-controls-20261117/stdout.json",
+  "raw_stdout_sha256": "709274fcf091f5d9618b02da7d91d54b506a7dd88a755e2d6b3cff4ac8012026",
+  "owner": "root",
+  "actual_execution_completed": true
+}

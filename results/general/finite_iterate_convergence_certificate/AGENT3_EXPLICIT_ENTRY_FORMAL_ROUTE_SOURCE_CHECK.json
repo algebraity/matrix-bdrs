@@ -1,0 +1,33 @@
+{
+  "recorded_utc": "2026-11-17T02:41:56.454707+00:00",
+  "author": "Agent3",
+  "status": "COMPLETE BEFORE-CODE ROUTE; READY FOR FULL ROOT/A2/A4 REVIEW",
+  "source": "proofs/general/finite_iterate_convergence_certificate/FORMAL_EXPLICIT_DIAGONAL_ENTRY_ROUTE.md",
+  "sha256": "8cb4c667a7fe1720304515f07e10c4c0fae9c7aa4e6b6e20c3487306f5eedd1d",
+  "sections": 8,
+  "lines": 285,
+  "prerequisite_analytic_review": "AGENT3_EXPLICIT_DIAGONAL_ENTRY_AUDIT.json",
+  "all_prior_pins": [
+    {
+      "manifest": "results/general/rank_two_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+      "source_count": 132,
+      "all_unchanged": true
+    },
+    {
+      "manifest": "results/general/finite_iterate_convergence_certificate/SIGNED_IMPLEMENTATION_SOURCE_MANIFEST.json",
+      "sha256": "82b2e49c7f8278eabe86b9a95faace4b27990d41d066803f27501dd9a5dd1b70",
+      "source_count": 20,
+      "all_unchanged": true
+    },
+    {
+      "manifest": "results/general/finite_iterate_convergence_certificate/ENTRY_IMPLEMENTATION_SOURCE_MANIFEST.json",
+      "sha256": "438dc654bcb22975b05582163954852bde96c917b258b60837cc7b7809e0b8f7",
+      "source_count": 26,
+      "all_unchanged": true
+    }
+  ],
+  "new_analytic_entry_Lean_implementation_started": false,
+  "actual_local_foundation_incremental_only": true,
+  "production_checker_binding_claimed": false
+}

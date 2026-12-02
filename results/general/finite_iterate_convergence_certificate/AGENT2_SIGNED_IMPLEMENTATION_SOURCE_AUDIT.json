@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "agent": "Agent2",
+  "completed_at_utc": "2026-11-17 01:23:06 UTC",
+  "audit_kind": "full_independent_source_and_mathematical_semantics_read_before_execution",
+  "verdict": "PASS",
+  "review_packet": {
+    "path": "results/general/finite_iterate_convergence_certificate/SIGNED_IMPLEMENTATION_REVIEW_PACKET.json",
+    "sha256": "d7c01cf3aeb20110e75ea8808026928e8e2142e72838e36d998bdd16d25bd26a"
+  },
+  "new_sources_fully_read": {
+    "code/general/finite_iterate_convergence_certificate/signed_graph.py": {
+      "sha256": "97c177e4febd1b26d0e4d92e0e8b68b735d5d96359667bdee0a7d5706283c281",
+      "lines": 139
+    },
+    "code/general/finite_iterate_convergence_certificate/signed_certificate.py": {
+      "sha256": "ea8877076b95ebdde645e9843f3339f8798b22388956ef22d6d884ab3b352853",
+      "lines": 175
+    },
+    "code/general/finite_iterate_convergence_certificate/run_signed_candidate.py": {
+      "sha256": "a04b4fbd2e7e271a338a37f766af7a6fc6da208dda09c9e42515c1a519017741",
+      "lines": 143
+    },
+    "code/general/finite_iterate_convergence_certificate/check_signed_graph.py": {
+      "sha256": "c062b8e61a0702f31c7b8a39495231583300775715937551f143a76234179fa2",
+      "lines": 210
+    }
+  },
+  "dependency_sources_fully_read": {
+    "code/general/finite_iterate_convergence_certificate/dyadic.py": "f74517fb7eafb3f5f80c157c98d82ff958404512811a4dadcc37887a6d89e1e2",
+    "code/general/finite_iterate_convergence_certificate/interval_graph.py": "712b95bc6eea8bc38e420d37e435ae47e2a44c8426a6ba8cdf7be8ff8ed53582",
+    "code/general/finite_iterate_convergence_certificate/certificate.py": "5ad481129037f571810c09ac051c09065f4ba9a606659c73bdaae828e69d1432",
+    "code/general/finite_iterate_convergence_certificate/run_candidate.py": "25ff242852673656d2c7b7d2de2c1417198d53e73c6328cd272c7f05096f1ff7"
+  },
+  "source_closure": {
+    "signed_centered_math_manifest_sha256": "05cc76af9eeafdf1c28391e807476d0dea1f9e1067becf6a58e670934867fc35",
+    "all_eight_math_file_pins_checked": true,
+    "old_implementation_manifest_sha256": "f548e26fb39721b0db0b00de9f64c7a238a42aca3c4a9b2495469501962df8ff",
+    "all_eleven_old_file_pins_checked_unchanged": true,
+    "all_four_new_source_pins_match_review_packet": true
+  },
+  "semantic_checks": [
+    "The literal independent diagonal target, anchor2 and equal uniform original targets are fixed by the exact recipe. All seven input intervals must equal the entire proved source absorber; no residual state is omitted.",
+    "The graph reconstructs s,t,z, positive row masses, inverse masses, D0,D2 and the small signed eta numerator. The output is the same physical ordinary chart map, with valid global range intersections.",
+    "All four ordinary state derivatives use the exact z derivatives, fixed-parameter inverse rule and quotient rules. The positive full-chart x,y,s,t and reciprocal guards are mandatory; signed e,f,eta and zero diagonal increments are allowed.",
+    "Using the independently proved global top range to tighten X,E inside the quotient derivative is valid for every actual source parameter and full physical input rectangle. It does not differentiate the range intersection.",
+    "Signed midpoint floor and ceil match the exact p+1 center and displacement, including negative sums. The center stage receives the unchanged full independent parameter intervals.",
+    "The centered state form uses the OLD ordinary derivative over the full state rectangle, retains natural and global top intersections, and copies OLD current to the new previous state.",
+    "The return product is left multiplied by OLD DG in the proper order, retains both OLD top rows for its bottom, and never substitutes the former logarithmic companion or a center derivative. Only M-1 centered state updates are evaluated for M factors.",
+    "Exact weighted absolute width comparison, first-tie order and exact rational midpoints cover signed and zero-containing source intervals. Both closed children remain on the stack; PASS is possible only after every leaf accepts and full binary accounting succeeds.",
+    "Every row must meet the exact integer half-norm threshold. Positive-guard, node, time, depth or nondegenerate-axis failures remain inconclusive with unresolved nodes; none are discarded as accepted leaves.",
+    "The CLI rejects malformed or extra recipe fields, duplicate JSON keys, floats and constants; requires exact source and recipe hashes before and after execution; checks the required production/math dependencies; preserves terminal artifacts; and confines raw artifacts to .work.",
+    "The independent control expectations use exact Fraction dual-number differentiation through the original positive-profile map and inverse chart for entire compositions, rather than the production eta or quotient formulas.",
+    "The written control set includes point return derivatives, unequal uncertain independent parameter vertices at a point state, negative odd midpoint sums and state vertices, OLD-current copying, a failed physical guard, missing residual rejection, weighted split order, and incomplete closed-cover semantics. Its outcome has not been executed or claimed by Agent2."
+  ],
+  "execution_attribution": {
+    "new_module_imports": 0,
+    "production_or_control_module_executions": 0,
+    "interval_evaluations": 0,
+    "candidate_cells": 0,
+    "numeric_or_solver_runs": 0,
+    "compiler_runs": 0,
+    "text_and_sha256_reads_only": true
+  },
+  "scope": "Source/math gate only. The root-owned first controls, any candidate execution, independent replay and complete physical Lean certificate client remain separate. No successful convergence instance or positive global radius is supplied by this audit."
+}

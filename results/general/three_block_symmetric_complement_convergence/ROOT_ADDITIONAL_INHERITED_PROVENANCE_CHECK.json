@@ -1,0 +1,23 @@
+{
+  "recorded_utc": "2026-11-17T08:23:13.885671+00:00",
+  "reviewer": "Root",
+  "status": "PASS_ADDITIONAL_NINE_INHERITED_BODY_PROVENANCE_AND_ALL79_OLD_PACKET_PINS",
+  "current_manifest_sha256": "8aef531f417cfd7bbe7685e2e9d5d66c7949e368f9e1df7805fa0cef18a042cd",
+  "old_manifest": "results/mxn/positive_column_splitting/LEAN_ALL_SHAPES_SOURCE_MANIFEST.json",
+  "old_manifest_sha256": "572df8054054e5bc4e077345cd721a9d1b2b75a8e64a5dbe1aaa18256e09bea8",
+  "old_files_checked": 79,
+  "nine_old_inherited_bodies": [
+    "lean/2xn/no_period_five/FiveCycleOrder.lean",
+    "lean/2xn/no_period_five/TwoRowFiveOrder.lean",
+    "lean/2xn/no_period_five/TwoRowNoPeriodFive.lean",
+    "lean/2xn/no_period_five/TwoRowReciprocal.lean",
+    "lean/2xn/no_period_four/FourCycleOrder.lean",
+    "lean/2xn/no_period_four/TwoRowNoPeriodFour.lean",
+    "lean/2xn/row_ratio_reduction/TwoRowCycles.lean",
+    "lean/mxn/positive_column_splitting/PositiveColumnSplit.lean",
+    "lean/mxn/row_direction_reduction/GroupedRows.lean"
+  ],
+  "all150_inherited_Lean_have_prior_frozen_provenance": true,
+  "old_root_source_gate_183_and718_checks_held": true,
+  "new_compiler": false
+}

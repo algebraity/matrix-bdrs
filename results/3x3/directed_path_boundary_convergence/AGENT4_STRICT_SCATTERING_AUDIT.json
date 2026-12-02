@@ -1,0 +1,25 @@
+{
+  "recorded_utc": "2026-11-17T07:36:16.830781+00:00",
+  "reviewer": "agent4_literature",
+  "status": "PASS_FULL_FOUR_SECTION_211_LINE_MATHEMATICAL_SEMANTIC_AND_SAME_HISTORY_GATE",
+  "proof": "proofs/3x3/directed_path_boundary_convergence/STRICT_VELOCITY_SCATTERING.md",
+  "sha256": "3b8427523d2ecc8c6709287694cc2386dad2f0972433105c6e169e20924f8833",
+  "lines": 211,
+  "scope": "SAME nonnegative K_d=[[1,1,d],[0,1,1],[0,0,1]], every FIXED d>=0 and every positive cumulative pair. Positive finite raw velocity limits, finite total log impulse, strict r_inf>h_inf>k_inf, exponential scattering and actual whole original matrix (C/3)I at history-dependent exponential rate. Weighted supports with both path edges covered via held gauges. No missing-edge strictness, finite positive scaling factors, uniform rate/impulse bound or positive-epsilon transfer.",
+  "checks": [
+    "Closed actual summable Gamma law bounds projective velocity spread; outer r increase/k decrease and one strict crossing derive positive bounded ALL raw velocities, including middle. These are outputs, not supplied stability assumptions.",
+    "Recomputed shortcut-sensitive identities: k_n/k_prev=1-v-dq and h_n/h_prev=(1-u)(1-v-dq)/(1-2v-dq). Actual positive denominator follows from2v+dq<1. Outer increments and bounded positive velocities sum u,v,q; exact log inequality yields total middle log impulse with +2dq allowance retained.",
+    "Strict first gap: if r_inf=h_inf then strict outer gap forces w,v exponential. Exact D increment>=u-3v summed to its ZERO limit gives only the needed one-sided upper bound D_n<=B rho^n. This bounds log u increments below by a summable negative allowance, contradicting u->0. No eventual positivity of D_n is presumed.",
+    "Strict second gap: E increment=log(1-u)-log(1-2v-dq)>=2v-2u. If h_inf=k_inf then strict outer gap gives exponential u; summing to zero gives one-sided E_n<=B rho^n, contradicting w->0 through its exact log-ratio identity. Both adjacent strict gaps are derived.",
+    "Any rho strictly above the two limiting adjacent ratios gives exponential u,w, hence v and q. Literal increment equations give exponential log-velocity tails. Summing those tails proves positive finite Ahat_j and Q_n,j=Ahat_j Rinf,j^n(1+O(rho^n)), including correct finite product normalization.",
+    "Actual bare ratios u*h/r and w*k/h and physical alpha,beta,gamma preserve exponential orders; all raw column masses approach ones and the SAME literal matrix tends to I exponentially. Original common total/auxiliary and both margins retained by earlier exact canonical binding.",
+    "Fixed gauges preserve raw multiplicative velocities. Strict ordering is asserted only for supports containing BOTH successive path edges, not for identity/wall/fork/star cases. No uniform rate or boundary-to-positive transfer is silently used."
+  ],
+  "prior_frozen_packet": {
+    "path": "results/3x3/directed_path_boundary_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+    "sha256": "6e58d9fdfbc6c18026526c3ad3e898ea95f194efe96c1d371292fba46f0c1b42",
+    "files_checked": 24,
+    "mismatches": []
+  },
+  "execution": "Entire paper/identity review and read-only hashes only; no compiler, solver, control, numerical, trajectory or energy evaluation."
+}

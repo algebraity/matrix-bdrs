@@ -1,0 +1,60 @@
+{
+  "recorded_utc": "2026-11-17T13:46:46.791816+00:00",
+  "status": "EXACT_BYTE_PUBLIC_SOURCE_AND_FULL_REVIEW_EQUIVALENCE",
+  "proofs": [
+    {
+      "public": "proofs/general/three_column_sector_clients_convergence/PROOF.md",
+      "private_original": ".work/agent2-row-involution-sector-convergence.md",
+      "sha256": "fae1f3dbe9e831c61dcaaf4456cb508d9a67a066f4f3305727ae2054a9b32b46",
+      "byte_identical": true,
+      "lines": 231
+    },
+    {
+      "public": "proofs/general/three_column_sector_clients_convergence/WEIGHTED_PAIRED_RETENTIONS.md",
+      "private_original": ".work/agent2-weighted-paired-retention-sector-convergence.md",
+      "sha256": "e03dde2aa0a00ce9a1f0a0ae9c58c1055aee1a012ad82ffa37a8046e11666083",
+      "byte_identical": true,
+      "lines": 226
+    }
+  ],
+  "full_peer_receipts": [
+    {
+      "public": "results/general/three_column_sector_clients_convergence/ROOT_REFLECTED_ROWS_AUDIT.json",
+      "private_original": ".work/root-row-involution-sector-convergence-audit.json",
+      "sha256": "ed7784efed274b47e6214bcef1db886888d5e947a2aba4b0b52d4545c0ead653",
+      "byte_identical": true
+    },
+    {
+      "public": "results/general/three_column_sector_clients_convergence/AGENT3_REFLECTED_ROWS_AUDIT.json",
+      "private_original": ".work/agent3-row-involution-sector-convergence-audit.json",
+      "sha256": "53b81b239b121381a2a35db5ab6bdd89c8f2062de4a1afa51601ccda59d47070",
+      "byte_identical": true
+    },
+    {
+      "public": "results/general/three_column_sector_clients_convergence/AGENT4_REFLECTED_ROWS_AUDIT.json",
+      "private_original": ".work/agent4-row-involution-sector-convergence-audit.json",
+      "sha256": "c566ce2191f75067d1975f6bb51b175a2730310423798e794d4ac246aa62a85f",
+      "byte_identical": true
+    },
+    {
+      "public": "results/general/three_column_sector_clients_convergence/ROOT_WEIGHTED_RETENTIONS_AUDIT.json",
+      "private_original": ".work/root-weighted-paired-retention-sector-convergence-audit.json",
+      "sha256": "35160b5e8ca2563c6bccd9e509d1fce92a4308e2459fe31660fc1b89f701a32e",
+      "byte_identical": true
+    },
+    {
+      "public": "results/general/three_column_sector_clients_convergence/AGENT3_WEIGHTED_RETENTIONS_AUDIT.json",
+      "private_original": ".work/agent3-weighted-paired-retention-sector-convergence-audit.json",
+      "sha256": "f34dd7d9862a2ce0450fc95dac4d966e119b8069f93b8d78c93ae94a7645e917",
+      "byte_identical": true
+    },
+    {
+      "public": "results/general/three_column_sector_clients_convergence/AGENT4_WEIGHTED_RETENTIONS_AUDIT.json",
+      "private_original": ".work/agent4-weighted-paired-retention-sector-convergence-audit.json",
+      "sha256": "ca172bace0552d6216595db0aaa5073c59d1ef8f6ee3d44e49cf80cf8e24e679",
+      "byte_identical": true
+    }
+  ],
+  "no_source_math_delta": true,
+  "private_originals_preserved": true
+}

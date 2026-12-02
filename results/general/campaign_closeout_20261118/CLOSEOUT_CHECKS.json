@@ -1,0 +1,56 @@
+{
+  "recorded_utc": "2026-11-18T00:33:40.610139+00:00",
+  "status": "PASS_ADMINISTRATIVE_CLOSEOUT_CHECKS",
+  "metadata_only_no_mathematical_program_or_compiler_execution": true,
+  "reports": [
+    {
+      "path": "results/general/campaign_closeout_20261118/REPORT.md",
+      "sha256": "8dc48b4c84648c347ec9a0b1a792ce40ac5234db50b41f385893bc88c5204ce7",
+      "lines": 543,
+      "words": 5095,
+      "local_links_checked": 40,
+      "all_local_links_exist": true
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/AGENT2_CLOSEOUT.md",
+      "sha256": "2645005802e9c3a55b4e6e5621141061452826d1625a6e85e699acb47ccfc379",
+      "lines": 242,
+      "words": 5738,
+      "local_links_checked": 101,
+      "all_local_links_exist": true
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/AGENT3_VERIFICATION_CLOSEOUT.md",
+      "sha256": "d87c5a80278180f1ee2bad6fd0114890fb5e03762f49a2c67aaf5dee538966e8",
+      "lines": 304,
+      "words": 3110,
+      "local_links_checked": 72,
+      "all_local_links_exist": true
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/AGENT4_RESEARCH_CLOSEOUT.md",
+      "sha256": "f07ef5d42d5094609d44704e677a42671f513687f489fc56beded96ab8b975cb",
+      "lines": 172,
+      "words": 4285,
+      "local_links_checked": 37,
+      "all_local_links_exist": true
+    }
+  ],
+  "archive_index_links_checked": 11,
+  "archive_index_all_links_exist": true,
+  "analytic_sources": 9,
+  "archived_author_final_and_review_records": 45,
+  "archived_full_peer_reviews": 27,
+  "analytic_manifest_source_dependency_and_archive_hash_entries_checked": 166,
+  "analytic_all_hash_entries_exact": true,
+  "analytic_original_and_archive_bytes_equal": true,
+  "principal_formal_packages": 14,
+  "principal_formal_reference_entries_with_overlap": 1466,
+  "principal_formal_distinct_paths": 427,
+  "principal_formal_all_bytes_exact": true,
+  "README_sha256": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "README_unchanged": true,
+  "owner_report_digests_verified": 3,
+  "problems": [],
+  "limits": "Link/hash checks preserve existing evidence. No new theorem, independent mathematical proof, complete transitive archive, or fresh Lean/solver result is claimed."
+}

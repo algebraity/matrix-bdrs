@@ -1,0 +1,45 @@
+{
+  "recorded_utc": "2026-11-18T00:11:28.629328+00:00",
+  "author": "Agent3 /root/agent3_verification; actual uniform-r occurrence found by Agent3, all-target fixed-beta extension independently supplied by Root, strict reversible-pair extraction supplied by Agent4. Root explicitly requested ONE full source before any sector use.",
+  "status": "COMPLETE_PRIVATE_BEFORE_USE_ACTUAL_ALL_TARGET_FIXED_CLOCK_BALANCED_PRODUCT_SECTOR_AND_FINITE_POLARIZATION_PENDING_THREE_FULL_PEER_GATES",
+  "source": {
+    "path": ".work/agent3-actual-fixed-clock-balanced-product-and-small-row-sector.md",
+    "sha256": "da5ee52d92730c52dcca4e0ea4260365bb640ff738822ef6031f0ab2cdb76efe",
+    "lines": 363
+  },
+  "sections": 6,
+  "dependencies": [
+    {
+      "path": ".work/agent2-actual-normalization-clock-finite-odd-momentum-cancellation.md",
+      "sha256": "8796fe51ae5877dae6ce76ba53affef5e3235f066421febf5078811e67997afb",
+      "lines": 392
+    },
+    {
+      "path": ".work/agent4-actual-inward-row-order-fixed-clock-and-return-ledger.md",
+      "sha256": "493c393aaa44b2a5f9c371eea2f4bc303c6e8bbbff520fd3af417425558dfb1a",
+      "lines": 316
+    },
+    {
+      "path": ".work/agent3-actual-finite-even-kinetic-target-power-and-root-parity-ledger.md",
+      "sha256": "2822f73a7e088d6dd765ebe8d549d7456e7d6c32b9b96d3d350ac5d7cccde72e",
+      "lines": 338
+    }
+  ],
+  "manual_proof_checks": [
+    "Original all-r positive K/r/c/starts retained; honest n>=4. Scalar clock derived from actual raw Z and v acceleration, not assumed from a changed system. Fixed alpha,beta affect a work representation only.",
+    "Lx is the exact radial ordinary U Hessian secant from the derived original balancing direction. Lw is the exact ORIGINAL-r velocity log-partition Hessian secant. f=Lx x and q-1=-Dr^-1 Lw w are literal identities; radial points are not assigned generated histories.",
+    "Categorical diagonal variance<=1/4 and fixed 0<alpha,beta<4rmin make S,T strictly positive row-stochastic, Dr-reversible and stationary at the SAME original r. Product flux DrST has exact equal row/column margins r. No target-tilted raw Gram or center substitution.",
+    "alpha f dot[w+beta(q-1)]=x^T Dr[(I-ST)-(I-T)]w exactly; the second reversible term Dr(I-T)=beta Lw remains.",
+    "Finite balanced-flux simple-cycle decomposition is proved by subtracting a minimum weight and killing an edge. Complex finite geometric sums diagonalize each directed cycle; ratio abs(sin)/(1-cos)<=cot(pi/k), then weighted Cauchy gives cot(pi/m) for arbitrary original r flux.",
+    "Extracting symmetric pair minima gives exact zero-skew A0>=theta Aflow and residual Ares<=(1-theta)Aflow. Positive honest compact flux supplies fixed theta_*>0; thus rho_m=(1-theta_*)cot(pi/m)<1 through m=4. No cumulative sign follows.",
+    "Symmetric M=Aflow-beta Lw is signed. Full polarization keeps entry metric M_e at x_(e-1), exit M_(T-1) at x_(T-1), internal M_n-M_(n+1) transport, signed w^T M w and skew area. Finite cancellation and empty one-step internal sum rechecked.",
+    "Every positive Cbeta term is in the SAME fixed-beta normalization clock; no independent information copy. The strict sector only bounds actual area using actual Aflow. Its two quadratic charges, second symmetric work, all moving metrics, alpha/beta factors and arbitrary return count remain.",
+    "The construction exists for all finite m with smaller constants; a favorable sector is not declared an automatic threshold proof. Universal <=4-direction convergence, canonical target-power sign, whole root work and all-target closure remain OPEN. No special full-rank or uniform-target assumption is used."
+  ],
+  "mathematical_native_execution": false,
+  "metadata_hash_json_only": true,
+  "compiler_solver_numerical_execution": false,
+  "source_and_old_dependencies_unchanged": true,
+  "README_sha256": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "universal_at_most_four_direction_convergence": "OPEN"
+}

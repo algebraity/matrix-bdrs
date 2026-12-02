@@ -1,0 +1,25 @@
+{
+  "recorded_utc": "2026-11-17T08:16:31.966155+00:00",
+  "status": "PASS_FROZEN12_SOURCE_REPORT_AND_NAVIGATION_LINK_CHECK",
+  "manifest_sha256": "daf5b26ca6ffc542eadf83e6752d654447024ffe224995cb2df0cd2a7d589818",
+  "all12_pins_held": true,
+  "local_links_checked": [
+    "../../../proofs/3x3/fixed_target_quadratic_energy_increase/PROOF.md",
+    "../entropic_column_energy_increase/REPORT.md",
+    "../symmetric_complement_convergence/REPORT.md",
+    "AGENT2_ANALYTIC_AUDIT.json",
+    "AGENT3_ANALYTIC_AUDIT.json",
+    "AGENT4_ANALYTIC_AUDIT.json",
+    "ANALYTIC_SOURCE_MANIFEST.json",
+    "SOURCE_RECORD.json",
+    "PROBLEM.md:results/3x3/fixed_target_quadratic_energy_increase/REPORT.md",
+    "PROBLEM.md:results/general/two_reversible_row_metrics/WHOLE_HISTORY_WORK_DENSITY_REPORT.md",
+    "PROBLEM.md:results/3x3/circulant_cycle_convergence/CHIRAL_FORCE_FOCUS_REPORT.md",
+    "results/general/research_status/REPORT.md:../../3x3/fixed_target_quadratic_energy_increase/REPORT.md",
+    "results/general/research_status/REPORT.md:../two_reversible_row_metrics/WHOLE_HISTORY_WORK_DENSITY_REPORT.md",
+    "results/general/research_status/REPORT.md:../../3x3/circulant_cycle_convergence/CHIRAL_FORCE_FOCUS_REPORT.md"
+  ],
+  "README_held": true,
+  "proof_scope": "Pointwise fixed-target quadratic energy increase ONLY, no nonconvergence or cumulative budget failure.",
+  "new_experiment": false
+}

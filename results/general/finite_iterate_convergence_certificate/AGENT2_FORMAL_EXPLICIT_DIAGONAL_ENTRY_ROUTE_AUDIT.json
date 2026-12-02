@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "agent": "Agent2",
+  "completed_at_utc": "2026-11-17 02:42:13 UTC",
+  "verdict": "PASS",
+  "audit_kind": "full independent before-code mathematics and physical interface/API review",
+  "source": {
+    "path": "proofs/general/finite_iterate_convergence_certificate/FORMAL_EXPLICIT_DIAGONAL_ENTRY_ROUTE.md",
+    "sha256": "8cb4c667a7fe1720304515f07e10c4c0fae9c7aa4e6b6e20c3487306f5eedd1d",
+    "sections": 8,
+    "lines": 285
+  },
+  "analytic_source_rechecked": {
+    "path": "proofs/general/finite_iterate_convergence_certificate/EXPLICIT_DIAGONAL_ENTRY.md",
+    "sha256": "d15103ed513b1eb24a98ffabaa8aba122da25a397770ea427fdb0af155ea30f3",
+    "sections": 8,
+    "lines": 252
+  },
+  "checked": [
+    "The final top quantifies all three independent real diagonal parameters in the literal global2^-24 box, arbitrary positive original auxiliary and arbitrary common original target mass. Local stability, entry, scalar convergence and production verification are not retained as final hypotheses.",
+    "The existing actual local/signed foundation is explicitly required to elaborate and close before use. The new layer supplies the all-pairs entry property to original_uniform_converges_of_entry rather than asserting that a Python result or source hash proves it.",
+    "The literal actual bare row masses derive the finite N/D quotient, positive denominators, reciprocal identities and N-D sign. Base cofactor differentiation gives the correct positive current and negative previous derivatives; the already inspected installed scalar MVT is sufficient for the comparisons on positive intervals.",
+    "The stated F_y expression was independently obtained by combining -(b+2)/x^2+(a-1)/(2s0^2), using a=y/x^2 and b=(y+1)/(2s0^2). Thus neither derivative sign imports perturbed monotonicity or a sampled vertex rule.",
+    "Both multiplier identities for H/G, the explicit positive 10G-H decomposition and the U=1 endpoint derive the actual Phi envelope with no division by U-1 and no assumed surrogate response.",
+    "The residual beta allowance retains both residuals on the whole source box, and the independent-parameter comparison retains the same actual positive input. The lower reciprocal comparison, chi denominator guards and exact cleared chi<=1+16delta identity are correct, including delta=0.",
+    "The 91/100 recurrence is a control envelope for the same fixed-parameter physical map. Exactly two updates are needed to tighten both current and previous bounds; the nested-box induction and iterate-add composition respect this lag.",
+    "The closed form, 160 radius updates, strict power bounds, exact9*112500<2^20 comparison and residual margins give all four literal terminal coordinates after320 updates. The two-step absorber gives322 from every encoded log pair, without asserting exact finite balancing or first hitting time.",
+    "The inspected actual TerminalSignedGeometry, TerminalSignedAbsorber and TerminalOriginalBasin interfaces match the route's coordinates, eta, domains, entry quantifier and raw target cancellation. Their final use retains the same kernel, original auxiliary, positive limiting factors and both original margins C/3.",
+    "Optional correlated epsilon/rank/contrast leaves are correctly separated and cannot delay or substitute for the independent-box convergence theorem. Complete new source, axiom and two cold-build gates remain necessary; prior interval outcomes and their pending Lean implementation bindings remain unchanged."
+  ],
+  "physical_interfaces_read_as_text": [
+    "lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalSignedGeometry.lean",
+    "lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalSignedAbsorber.lean",
+    "lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalOriginalBasin.lean"
+  ],
+  "API_scope": "Finite real ring/field inequalities, scalar positive-interval MVT and Function.iterate_add_apply suffice. The latter is already used explicitly by the inspected actual original-entry helper. No bivariate inverse-function or new global dynamical API is required.",
+  "execution_attribution": {
+    "source_text_and_stdlib_hash_reads_only": true,
+    "new_Lean_sources_written": 0,
+    "compiler_runs": 0,
+    "production_or_control_imports": 0,
+    "interval_numeric_trajectory_or_solver_evaluations": 0
+  },
+  "scope": "Complete before-code route gate, not a claim that the new analytic-entry Lean chain or a Python-to-Lean verifier binding has already closed. Unrestricted positive rank-three convergence remains open."
+}

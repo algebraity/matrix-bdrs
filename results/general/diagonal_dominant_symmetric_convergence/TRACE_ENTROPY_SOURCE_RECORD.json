@@ -1,0 +1,24 @@
+{
+  "recorded_utc": "2026-11-17T08:20:29.676266+00:00",
+  "authors": [
+    "Root",
+    "Agent2"
+  ],
+  "status": "COMPLETE_BEFORE_USE_FINITE_PROOF_ALL_FULL_INDEPENDENT_GATES_PENDING",
+  "source": "proofs/general/diagonal_dominant_symmetric_convergence/TRACE_ENTROPY_INEQUALITY.md",
+  "sha256": "18ada92a2cccb2e8c6d9f8cfc119c04b763119e428d754a73a25ead533906f59",
+  "sections": 6,
+  "lines": 213,
+  "scope": "ALL finite n>=2,b>=0,ANY independent positive probability p/z: actual J+bI marginal nu yields strict trace-versus-target-entropy inequality A/B>=GM(nu), equality ONLY BOTH uniform. No convergence claim until full actual storage/history theorem.",
+  "author_checks": [
+    "Same actual K/z raw column marginal has sum n and W>=n\u00b2/(n+b).",
+    "Two exact Cauchy bounds eliminate p; the sign of t-n in dividing by B is kept.",
+    "Hold W fixed during real x interpolation. Derivative monotonic in W, exact completed square at W0 gives hprime>=n sqrt(n)/(n+b) in ALL dimensions.",
+    "Pairwise square-root gaps plus AMGM give exact p-free entropy bound. Strictness handles both bpositive and bzero, and both znonuniform and uniform z/pnonuniform.",
+    "Finite log loss continuous positive exceptuniformpair; actual globalstorage/history/original transfer belongs in separate full PROOF.md."
+  ],
+  "new_specialized_execution": false,
+  "numerical_or_symbolic_coefficient_evaluation": false,
+  "formal_Lean": "PENDING",
+  "root_unrelated_runtime": "Existing frozen three-block canonical157 replay27129 is separately owned/live; not an execution of this new finite inequality."
+}

@@ -1,0 +1,26 @@
+{
+  "recorded_utc": "2026-11-17T14:45:03.580892+00:00",
+  "reviewer": "Root",
+  "status": "FULL_FOUR_SECTION_187_LINE_UNWEAKENED_LOCAL_QUARTER_ENTROPY_MINIMIZER_TAYLOR_SCOPE_MATHEMATICAL_PASS",
+  "source": {
+    "path": ".work/agent2-inverse-m-quarter-entropy-local-reserve.md",
+    "sha256": "bf0194b2d142c54cc6b93c36f5a572215e73617a24286d3cf6fb296a497ec001",
+    "sections": 4,
+    "lines": 187
+  },
+  "read_scope": "All187 lines read; existence/uniqueness/quotientIFT, both second variations and true optimal-prior derivative independently rederived. Older original7 margin and actual partition-trace definitions reread to confirm this is the unweakened trace target and separate physical scope. No Taylor coefficients evaluated by program or CAS.",
+  "checks": [
+    "1: Positive symmetric stochasticP alone gives positivev=P^2z and coerciveB=1slice. ExactHessA fromconnected diagp C diagp Laplacian haskernelspanp. Atprobabilityminimum gradquotientfullzero byhomogeneity; tangentHessA/Bpositive, soIFT anduniqueglobalminimum givesmoothactualcomparisonprior. Noquotientconvexity orPinverse assumed.",
+    "1: Atuniformz B=1/N, CauchyA>=1/N; equalityrequiresPp=p, strictpositiveweighted-averageprinciple forcesp=e. Thuslambda(e)=1 andbothfirstderivativesofratio vanishthere.",
+    "2: Coordinateexpansion (Pp)_i^2/p_i=1/N+t(2Ph-h)_i+Nt\u00b2(Ch)_i\u00b2 checkedbyseries. Asecondcoefficient||Ch||\u00b2+d\u00b7(2P-I)h, Bsecond d\u00b7P\u00b2h, ratiosecondN[||Ch||\u00b2-d\u00b7C\u00b2h]. CompletingCsquare givesunique h=d/2; actualIFTstationarity yieldspriorDerivative d/2 withallhigh-orderdisplacements correctly absent atsecondorder.",
+    "2: Strictpositive stochasticP has simple eigen1 evenifsingularornegativeothermodes, soC invertibleonE and h=d/2 legitimate. lambda=1-Nt\u00b2||Cd||\u00b2/4+O(t\u00b3) andloglambda samequadratic independently checked.",
+    "3: Actualrho derivativeN(I-P\u00b2)d andexactsumrho=N implyentirelinearplussecond-coefficientsum cancelsinlogproduct. Resultlogprod=-N\u00b2t\u00b2||(I-P\u00b2)d||\u00b2/2. CombininggivesN/8[N||(I+P)Cd||\u00b2-2||Cd||\u00b2], preciselytruequarter threshold, notolderMinkowskisurrogate.",
+    "3: PSDP eigenvaluesonE in[0,1) implypositivequadraticgapN(N-2)sigma\u00b2/8. Smoothfinite-dimensionalTayloruniformonunitdirections givesderivedqualitativefixedPdelta andhalf-gapN(N-2)sigma\u00b2/16. Coversallpositivepriorsbecauseactualminimumlambda boundsratio. No uniformradiusinP asserted.",
+    "4: Inverse-M P yieldsL graphLaplacian andP SPD, so belongsPSDlocalscope. N3 actualGamma implicationusesONLYinstanceswithSAMEactualtraceidentity log(A/B)+K andK=-sumlogrho/3; quarterboundgivesK/4+3sigma\u00b2||z-e||\u00b2/16. ArbitraryPSD isnotdeclaredanactualmatrixhistoryclass.",
+    "4: ReducibleboundaryC losesinvertibility/uniqueprior, explicitly no uniformkernel-radius or globalPSD/actualentryconclusion. Distinctfromlocaloriginal7 surrogate and no replacementofinvalidHellingerstrengthening. No newsolver/globalconvergencetheorem."
+  ],
+  "mathematical_gap_found": false,
+  "mathematical_program_solver_CAS_compiler_numeric_or_coefficient_execution": false,
+  "metadata_source_integrity_only": true,
+  "scope": "Exact local unweakened enlarged-prior quarter-product reserve for everyfixedstrictlypositive symmetricPSD stochasticN>=3. ActualGamma consequenceonlywithitsliteralphysicaltracebindings. No globalentropy sign or all-startentry."
+}

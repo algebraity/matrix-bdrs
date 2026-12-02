@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "agent": "Agent2",
+  "completed_at_utc": "2026-11-17 03:07:39 UTC",
+  "verdict": "PASS",
+  "source": {
+    "path": "proofs/general/two_reversible_row_metrics/UNIFORM_FORK_BLOCK_TRANSFER.md",
+    "sha256": "29349da367a7a3fc1c825c276e47a0b06b2e47a0b3d7a3f51c70ed10c9d6bdc1",
+    "sections": 6,
+    "lines": 178
+  },
+  "checks": [
+    "Direct multiplication rederives all four nontrivial Kprime coefficients and the actual fixed row/column gauge conjugacy. Uniform original targets and inertial histories are retained; no transpose equivalence is used.",
+    "All four stated bare ratios are needed and sufficient for the given row allowances. Both high/high ratios are kept, while no lower low-input bound is assumed.",
+    "The row CF comparison and the three column upper/lower comparisons follow with positive denominators. In particular mL/hi<=2M+1 controls the low extra terms, and D1>=1/h1,D2>=1/h2 control the opposite high numerators.",
+    "The BF constant includes every source term. Row positivity and reciprocal column positivity persist to low-input zero in the normalized closed chart. The anchored log error is at most2epsilon BF.",
+    "The quotient2/pair6 Lipschitz bound is valid for both fixed supports. The initial error and epsilon bounds are sufficient, and r<=log2/6 controls the high/high6r extrapolated ratio error before each actual-input comparison.",
+    "Both dense produced ratios imply the four bare inequalities by the exact Ai_next=l/hi+2+hk/hi formula. Active-index bounds apply to consecutive dense reference blocks. Sparse contacts, phase matching and infinite positive-error accumulation remain open."
+  ],
+  "execution_attribution": {
+    "paper_and_stdlib_hash_reads_only": true,
+    "production_control_numeric_trajectory_or_interval_evaluations": 0,
+    "solver_or_compiler_runs": 0
+  },
+  "scope": "Complete before-use analytic gate for the conditional actual dense-fork transfer; no positive-kernel all-history coverage or convergence theorem."
+}

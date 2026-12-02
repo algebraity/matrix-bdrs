@@ -1,0 +1,47 @@
+{
+  "status": "PASS_FULL_SIX_BODY_PREREAD_PENDING_INCREMENTAL_AND_FINAL_FREEZE",
+  "reviewer": "Agent4",
+  "reviewed_utc": "2026-11-17T04:43:08.478960+00:00",
+  "pins": [
+    {
+      "path": "lean/3x3/diagonal_trace_convergence/TraceSoftmax.lean",
+      "sha256": "e8ffcda5619d56fc6c1f0161b82fe6821461cf6641b168101180895aa1c41353",
+      "lines": 89
+    },
+    {
+      "path": "lean/3x3/diagonal_trace_convergence/TraceSoftmaxTaylor.lean",
+      "sha256": "5c1827ed23f0b018125aff24963ba4f2ddc7931dbd7ca83a757a4e7128a96b3e",
+      "lines": 63
+    },
+    {
+      "path": "lean/3x3/diagonal_trace_convergence/TraceProjectiveMap.lean",
+      "sha256": "877f44399ebd16f762f7a50bef9f013e111ced2083bba1bc5a4d510db86dc354",
+      "lines": 102
+    },
+    {
+      "path": "lean/3x3/diagonal_trace_convergence/TraceActualEnergy.lean",
+      "sha256": "3b5de179d830e5f3ae993a46928d647683d708494321feb80d74b2aea24d0d92",
+      "lines": 104
+    },
+    {
+      "path": "lean/3x3/diagonal_trace_convergence/TraceEntropyFloor.lean",
+      "sha256": "37acf69a4981ca8d8fc4cdfba169cd92503f5eee6b50d4a84880b9ed04d2ff1c",
+      "lines": 144
+    },
+    {
+      "path": "lean/3x3/diagonal_trace_convergence/TraceRowRatios.lean",
+      "sha256": "5a607781438c60920ab334a49e495591749975050e763bd73a4c4558f851e1d5",
+      "lines": 136
+    }
+  ],
+  "checks": [
+    "Softmax is the literal flat-kernel posterior: actual full derivative equals covariance; exact operator half-bound gives softmax1/2-Lipschitz and covariance difference3 gives derivative3/2-Lipschitz. centeredSoftmax(centeredLog(rawmass))=rawmass-ones derives from raw total3.",
+    "Taylor integrates the vector derivative with a VARIABLE (9/2)t norm(g)^2 majorant, using explicit continuity/integrability and FTC; yields GLOBAL9/4 remainder on mean-zero forces, without small-force premise.",
+    "ProjectiveMap proves SAME-K homogeneity and exact ordinary centered-log map, physical gradient=actual centeredSoftmax(force), true continuity and literal cumulative recurrence indices. No normalizing target/kernel substitution is inserted.",
+    "ActualEnergy uses already derived storage fields and actual full force relation to prove inverse-force error18 norm(g)^2; its endpoint support at NEW output gives exact coefficient1/2-18 norm(vnext), hence every outgoing<=1/72 pays g^2/4. No incoming-smallness or false one-step strictness claim.",
+    "EntropyFloor derives full-log three-positive-mass product maximum, symmetric exponential gap and log lower bound to obtain loggap\u00b2/24. Mean-zero gap geometry then gives actual above-d force entropy>=d\u00b2/72. All positivity/unit raw total3 and d<=1/16 guards are explicit.",
+    "RowRatios proves actual row-log potential, each row offratio<=exp(V)-1, small translation growth2 and actual raw column interval[1-r,1+2r]. Exact unit-diagonal identities and full row denominator positivity are retained."
+  ],
+  "scope": "Complete source prereads only. No entire terminal/detector/original convergence closure, incremental success, final frozen source or cold build is inferred.",
+  "execution": "Entire six files read, hashes recorded and hand semantics checked. No compiler/import/control/solver/interval/numerical execution."
+}

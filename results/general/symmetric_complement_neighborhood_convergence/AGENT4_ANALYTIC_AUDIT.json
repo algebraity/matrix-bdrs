@@ -1,0 +1,30 @@
+{
+  "recorded_utc": "2026-11-17T07:00:04.216024+00:00",
+  "reviewer": "agent4_literature",
+  "status": "PASS_FULL_5_SECTION_217_LINE_MATHEMATICAL_SEMANTIC_AND_SAME_ORIGINAL_GATE",
+  "proof": "proofs/general/symmetric_complement_neighborhood_convergence/PROOF.md",
+  "sha256": "74251d4c8fdd84feaaf34fe69b8db2d8daf42670890e4588b781b0d179131dea",
+  "lines": 217,
+  "scope": "At every positive symmetric complement datum 0<=a<1 and every positive three-block lift with six block masses C/3, one ambient OPEN neighborhood of original (H,r,c) has all-pair attraction; at each equal-original-total nearby datum every positive original auxiliary gives SAME-H positive scaling convergence with BOTH individual prescribed margins. Nearby data may break symmetry, blocks and target balance. No effective radius, a=1 boundary neighborhood, universal rank-three or formal closure is claimed.",
+  "checks": [
+    "Actual current-first anchored pair and all-pairs base hypothesis are explicit. A fixed positive base column is derived for the literal complementary and lifted bases.",
+    "Only base positivity/fixed column is used by the existing derived modal pair frame. Same fixed coordinates and joint C1 continuity give a common q<1 closed ball; center drift <=(1-q)R/4 derives Banach self-map, unique local fixed point and radius R/4 displacement. No global-attraction premise is reused to prove local attraction.",
+    "Literal positive denominator ratio gives a common finite output box for all positive inputs and all nearby raw positive matrices/targets. Pair box is compact, invariant and absorbs every pair after TWO updates. Row-target perturbations retain positive-weight average bounds.",
+    "Every base point in this actual compact box has finite entry into the open R/4 ball. Continuity, finite subcover and invariance of the base R/2 ball yield ONE common entry time. Joint continuity of the SAME finite iterate transfers uniformly on the common compact box, yielding genuine N+2 entry for every nearby pair.",
+    "Ambient parameter openness permits unequal total targets at the projective-pair stage. Only the final SAME original matrix conclusion imposes equality of original target totals; at those data unchanged R1_original derives the exact fixed column and BOTH original margins. No exact fixed column for unequal totals is silently presumed.",
+    "Literal Q0=1/v,Q1=ones covers every positive ORIGINAL auxiliary for SAME H,r,c. Limit factors r/(H b),b are positive and retain the ORIGINAL possibly varying common total.",
+    "Positive block bases use their already fully reviewed ALL-pair Q2/Q3-produced-prefix theorem and p_j=3c_j/(C e_j). No original-one-slice or arbitrary-group-extrapolation shortcut is used. Nonnegative a=1 is honestly excluded from the positive local APIs.",
+    "One-column case and zero-dimensional pair space are separated honestly. No numerical radius, certificate, simulation, compiler or new formal claim follows."
+  ],
+  "source_pins": {
+    "proofs/general/symmetric_complement_neighborhood_convergence/PROOF.md": "74251d4c8fdd84feaaf34fe69b8db2d8daf42670890e4588b781b0d179131dea",
+    "proofs/3x3/symmetric_complement_convergence/PROOF.md": "52b6b36b8a8f8ab72dfac0c9177b77d6b9488b5161022d61d916d5b66908dbdd",
+    "proofs/general/three_block_symmetric_complement_convergence/PROOF.md": "6aa6fe8d7601094e9ad5122d0ecac64c175b55d84c5224faf76c1af33bc5af53",
+    "lean/general/rank_two_neighborhood_convergence/PhysicalLocalCoordinates.lean": "88a649a40fa16b15e0fc3822257a33d10fe5f206cb899f12a9cd6b06f46d545c",
+    "lean/general/rank_two_neighborhood_convergence/ConjugatedPhysicalFamily.lean": "45e7390a533f7e631634c83ced2cd9f6655f43150a750a5b44d678073299c0a2",
+    "lean/general/rank_two_neighborhood_convergence/FixedBallAttraction.lean": "4102f2e027b548cf2d5d11dc70fc3e9b64fbcc22571c12d6db15d31230913941",
+    "lean/general/rank_two_neighborhood_convergence/OriginalNeighborhood.lean": "477e9d46a3fe9015a217fa32b651617a0cfa2eff882cf4abff474c926f33026a",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8"
+  },
+  "execution": "Paper and unchanged API source review only; no compiler/solver/numerical/control execution."
+}

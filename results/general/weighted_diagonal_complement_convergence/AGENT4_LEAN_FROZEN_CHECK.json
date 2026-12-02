@@ -1,0 +1,132 @@
+{
+  "recorded_utc": "2026-11-17T10:34:28.984599+00:00",
+  "reviewer": "Agent4",
+  "status": "ALL166_SOURCE_PINS_154_MODULES_228_IMPORTS_47_PRINTS_1064_PRIOR_REFERENCES_PASS",
+  "manifest": "results/general/weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+  "sha256": "0b99faec6905966a35e29d5e2e5daced99203709885ecdbd607d2c3870132533",
+  "files": 166,
+  "modules": 154,
+  "new_bodies": 20,
+  "new_lines": 1936,
+  "inherited_bodies": 134,
+  "edges": 228,
+  "printed_named_tops": 47,
+  "direct_import_order_and_driver_equal": true,
+  "prior_entries_with_overlap": 1064,
+  "prior_checks": [
+    {
+      "manifest": "results/general/symmetric_complement_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "80a6e0440329db5ba1cb249c32a73832adaf320916f11e24ff6202b695dbd7a6",
+      "entries_checked": 153,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/3x3/symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "08a6001fc7cb630386127e5cffe2919291a57c1f05e93a979651a1d5281c4f98",
+      "entries_checked": 141,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/symmetric_complement_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "be1bda886e58d497ac9e8b56c66a17f2d4d4a90bf5faf923c16d07c9b281d841",
+      "entries_checked": 13,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/3x3/directed_path_boundary_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "6e58d9fdfbc6c18026526c3ad3e898ea95f194efe96c1d371292fba46f0c1b42",
+      "entries_checked": 24,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/3x3/diagonal_trace_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "ac1b6a6f1a72969eee0f8d792f35098dbd3759ed09bab4c9ad1ab83d992bb4c5",
+      "entries_checked": 68,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/rank_two_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+      "entries_checked": 132,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/finite_iterate_convergence_certificate/TERMINAL_ENTRY_LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c9901e6d3be7fdbafd4e775415dc01393e5f47b1865d91ec4b651f9df8dab09",
+      "entries_checked": 153,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/produced_posterior_kinetic_payment/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb",
+      "entries_checked": 26,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/three_block_symmetric_complement_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "ca79a1d36a5f1d2fe576f64a901a9227fa12e2c72347df8a43c6b0672d02ae53",
+      "entries_checked": 8,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/three_block_symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "8aef531f417cfd7bbe7685e2e9d5d66c7949e368f9e1df7805fa0cef18a042cd",
+      "entries_checked": 183,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/mxn/positive_column_splitting/LEAN_ALL_SHAPES_SOURCE_MANIFEST.json",
+      "sha256": "572df8054054e5bc4e077345cd721a9d1b2b75a8e64a5dbe1aaa18256e09bea8",
+      "entries_checked": 79,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/diagonal_dominant_symmetric_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "f519435d9461edba05dfbb2807f0336c3213fdd29a37244a2496db63a5c41380",
+      "entries_checked": 16,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/weighted_diagonal_dominant_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "dd6d79e2c6749087712d78b966f1c29be1139d35f170468e6d19d1cc19d4a429",
+      "entries_checked": 13,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/weighted_diagonal_dominant_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "b1c251027c1e561726ef6180e0852e785e7c42f99f31a9d76761cdef050e2f17",
+      "entries_checked": 41,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/weighted_diagonal_complement_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "cf04bf266ec79a059b13064c3c30c6a8ac91da1747557483ebab31c214997151",
+      "entries_checked": 14,
+      "mismatches": []
+    }
+  ],
+  "new_pins": {
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementBasin.lean": "47cd56c6df68911512124996a028e7f00cf788e453a92e8dd132d5700efeadab",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementClients.lean": "d069b7370c2cd007b1f5a9601ba19ce5cd24dce5adce67b9aaa5fe7a7f613adb",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementCommonPair.lean": "3cdac6ad62ad14ff309ed7374b717de6cf3a15d9439ec053d6ad37ca533b1951",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementCompact.lean": "8d0e00e906702b485679b16847bde7d7ccce62beb077e4c85089d27afc5e5b66",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementEnvelope.lean": "c47d44d61105904d40c4f3998d97b175dfa10ae1d31534277fe0c41d55e1c2a0",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementGauge.lean": "a8ef6f7c0f48de5e2d1fa16c1540b7b6f926837f854fa520f1d3b66f1ac1c870",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementInduction.lean": "1863ae5aec0aaef9cce8c7f4232afa57e83e27e78923b5d5564cb6548da3988f",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementLogResponse.lean": "a2c4cfc331460595f4948744a43023a59f8a7d2d67d579961e96d3877294ff59",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementLowCluster.lean": "84c4f09c9bc26fe996806d2e5080af82344c71465c19dd9480bf5275c02cadc2",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementMerge.lean": "ecf88a53bd315b5a259d73e232acf84b19f43767f25979e2d120ae751d3a5919",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementOriginal.lean": "b6eedcc4b24e33960135858e1098f0ab748e60fc2a4df5fad6a19bd37652af12",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementParameters.lean": "df74d6dfbe39371dd64ab6c1c70cd607221ddd4c1fd3ef56fba901ff2e12589d",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementProducedSynchronization.lean": "46f940983f568ac11b8f218ce35b3007ba15bca80015974ded54aaf8c59e1368",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementRank.lean": "9c1cea53646d043401f53359b12a61a338f68e128ca253ffffc92c5160198f37",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementRatioAlgebra.lean": "7b73ef4fbbae3abf4f2bab6d248a724503afb29620926d5ddc26cdf2bc3dd5a0",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementReciprocalGeometry.lean": "5ce078eb59d3771d270291ac1495d89aec9581f24c815e006ec6320fded12362",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementResponse.lean": "b4ed6ad7ff622cd816c22600f5c4cd1dd508a405d689242921da5b7d96ebf26d",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementSigned.lean": "0a7b3df63a8b4140a7a46a0357fed4e5ee14a0800eadb251ec3cd812da8a598f",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementSmallCard.lean": "3b901bf7c22f4a471f46db68d46daebfc59d8b9c3023cf7589027b6713a55473",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementSynchronization.lean": "4d6f170234051cba8d891bf14b92c0f6c2fd84fc4d83829c3c67db93db7ce551"
+  },
+  "README": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "mismatches": []
+}

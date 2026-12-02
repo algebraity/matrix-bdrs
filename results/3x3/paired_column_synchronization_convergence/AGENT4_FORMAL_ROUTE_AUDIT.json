@@ -1,0 +1,190 @@
+{
+  "reviewer": "Agent4",
+  "reviewed_utc": "2026-11-17T13:05:05.012231+00:00",
+  "status": "PASS_FULL_TWELVE_SECTION_BEFORE_CODE_MATHEMATICAL_ACTUAL_PROJECT_AND_INSTALLED_API_REVIEW",
+  "route": {
+    "path": "proofs/3x3/paired_column_synchronization_convergence/FORMAL_ROUTE.md",
+    "sha256": "0969978af7489c8d340abab868129afbf749f4879f3b15eda608e5685c2cbd6a",
+    "sections": 12,
+    "lines": 528
+  },
+  "author_source_receipt": {
+    "path": "results/3x3/paired_column_synchronization_convergence/AGENT3_FORMAL_ROUTE_SOURCE_CHECK.json",
+    "sha256": "0c409f12c60f2a03e4df389f55c813b8d00b3bafeaa63a779a5d9c7174270db4"
+  },
+  "checks": [
+    "ALL12sections/full528lines read, including separately retrieved originally truncated tail. Both canonical analytic247/149 proofs previously independently fully reviewed by Agent4.",
+    "Actual ALL-input positive/negative/zero sector derives tie and a variable gain in[0,11/16]; direct real pairStorage induction uses no Fin3 tube, low-gap or fixed-background premise.",
+    "Exact generic3-to-2 merge retains individual c0,c1, original row targets and total. Extrapolation/log/current-first semiconjugacy uses matching anchors; inverse exists ONLY on the two-state equality axis.",
+    "Installed rank_le_card_width internally derives group rank<=2. Actual rank_two_all_pairs_attracted returns ONE physical positive normalized fixed column attracting EVERY real pair through the verified KdiagQ1 bridge.",
+    "Actual universal balanced-Gram local frame has zero/nilpotent modes and no K PSD/rank field. Nonzero-center proof uses C1 derivative continuity, closed convex MVT ball, derived ZERO drift, Banach uniqueness and open pullback.",
+    "Actual positive parameter box supplies two-output compact absorption. Installed NeBot/map-filter cluster hypotheses, true tail shift and continuous gap limits produce an axis cluster. Its OWN forward attraction derives finite ORIGINAL local entry.",
+    "OriginalNeighborhood original_converges_of_all_pairs_attracted has NO rank premise; full canonical seed, log-exp/R1 chain, arbitrary original auxiliary/common total and BOTH margins directly read.",
+    "Broader a<1 half reversals handled by unconditional common-background ABS-log damping. Exact sign square and global all-real derivative magnitude give actual squared sector, including a1/ties.",
+    "Explicit sqrt root/fixed equation and normalization give literal Mstar with SAME factors/margins; enhancement/interval/rank-loss/gauge/permutation clients derived honestly.",
+    "Actual project API signatures and relevant implementation bodies read directly: pair powers/storage, rank2 arbitrary pairs/common fixed point, local frame/C1/conjugacy/fixed ball, compact absorber and cluster entry, original reconstruction.",
+    "All14 named installed API sources/declaration hypotheses/body contexts read directly: rank, genuine compact cluster, cluster composition/frequency, scalar/vector convex MVT, log/exp/div derivative guards, exact sqrt, finite-sum equivalences and iterate/tail/geometric limits.",
+    "Root owns ONLY SectorAxisMerge; Agent3 other modules. New specialized directory absent at gate. Later final-source/axiom/import/two-empty-cache obligations remain separate. General positive/chiral convergence NOT claimed."
+  ],
+  "read_scope": "Full route and actual exported project APIs/relevant complete proof bodies; previously full-reviewed unchanged primitives repinned. Named installed declarations/full hypotheses/body contexts read, without claiming every unrelated Mathlib declaration.",
+  "direct_math_pins": {
+    ".work/agent2-paired-diagonal-global-synchronization.md": "acc8ddfe02148b8a5c31219adb51ca31008f9e9a6fecd1ef4740552d8a5f4631",
+    ".work/agent2-pair-symmetric-positive-global-extension.md": "ed4d7df74da9e9963845499155d97fb379adc3aa83f67e9106a6410c4f906a30",
+    "proofs/3x3/symmetric_complement_convergence/PROOF.md": "52b6b36b8a8f8ab72dfac0c9177b77d6b9488b5161022d61d916d5b66908dbdd",
+    "proofs/general/rank_two_neighborhood_convergence/PROOF.md": "c851c8119524d4dd66123787112d303a3eccd65d92eb7cec3e772feba9972f30",
+    "proofs/3x3/paired_column_synchronization_convergence/PROOF.md": "ed4d7df74da9e9963845499155d97fb379adc3aa83f67e9106a6410c4f906a30",
+    "proofs/3x3/paired_column_synchronization_convergence/SECTOR_CRITERION.md": "acc8ddfe02148b8a5c31219adb51ca31008f9e9a6fecd1ef4740552d8a5f4631"
+  },
+  "actual_project_api_pins": {
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+    "lean/general/rank_two_neighborhood_convergence/RankTwoAllPairs.lean": "7f50ed14aa40ce35a4fc8358cc40892189b3bb367b8219d18da37b1ea17794a4",
+    "lean/general/rank_two_neighborhood_convergence/RankTwoGlobalAttraction.lean": "2ff4abc3bb2c27e256f30d34f86a3f634a169e6ce949343da86bfa94e88c0ef2",
+    "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean": "994f1e0ecb38e8c5f63aee4a9444b01bdf2d74abfeeb1ec5e1cfcb5c1bbfecdf",
+    "lean/general/rank_two_neighborhood_convergence/PositiveFixedDirection.lean": "4a2c1470b9141984f8e8ea5a7474bdf540378bbd331eba0b3bbff223e5f58b9a",
+    "lean/general/rank_two_neighborhood_convergence/PhysicalLocalCoordinates.lean": "88a649a40fa16b15e0fc3822257a33d10fe5f206cb899f12a9cd6b06f46d545c",
+    "lean/general/rank_two_neighborhood_convergence/PhysicalPairSmooth.lean": "448165befdaa02aaf60c87a2da4bef07ffef6926b07bc7405732fd85ce160160",
+    "lean/general/rank_two_neighborhood_convergence/AnchoredPairDerivative.lean": "cc075332b509187a6d76ad35b946397b35b1fec3e75151c8f8fc3a86c3693104",
+    "lean/general/rank_two_neighborhood_convergence/ConjugatedPhysicalFamily.lean": "45e7390a533f7e631634c83ced2cd9f6655f43150a750a5b44d678073299c0a2",
+    "lean/general/rank_two_neighborhood_convergence/CoordinateConjugacy.lean": "383718b8e9c4dd1f7e48fec01f80b4afe15b775326f183d543ce59ee7164596c",
+    "lean/general/rank_two_neighborhood_convergence/FixedBallAttraction.lean": "4102f2e027b548cf2d5d11dc70fc3e9b64fbcc22571c12d6db15d31230913941",
+    "lean/general/rank_two_neighborhood_convergence/UniformAbsorber.lean": "03f2b6f65d5735597720e89771a16204031b67efb3d51bd6433325ca9c6cc874",
+    "lean/general/rank_two_neighborhood_convergence/ParameterBox.lean": "e3fe1f85f1f428649f850e3b831010420953242d6c3247817d5524b8f1f20e1a",
+    "lean/general/rank_two_neighborhood_convergence/OriginalNeighborhood.lean": "477e9d46a3fe9015a217fa32b651617a0cfa2eff882cf4abff474c926f33026a",
+    "lean/3x3/symmetric_complement_convergence/ComplementPairPowers.lean": "be8d3e323864d093bd227428c00c052013791a5656c87ad81d1e9791ed071613",
+    "lean/3x3/symmetric_complement_convergence/ComplementPairStorage.lean": "01ea13bbe75daae73cd60558e4eeaf142ccf134ed8275a619bb6dc65e311393b",
+    "lean/3x3/symmetric_complement_convergence/ComplementLocalBasin.lean": "968ce2895af89912e1348ca74aa2eb6eff5ba9adbd85bd39e51e294c1b931d76",
+    "lean/3x3/symmetric_complement_convergence/ComplementClusterEntry.lean": "6bfac6fcec61b5878516041750d631a1b83ae7859f508e5e247a616d4d791531",
+    "lean/3x3/symmetric_complement_convergence/ComplementAllPairs.lean": "82badd2f0ee31283193b91b4d6cd9a36d18e31586842dd391b43d3b67fa4678b",
+    "lean/3x3/symmetric_complement_convergence/ComplementOriginalConvergence.lean": "38ee00243a63383d0ce7b8f822e04aef1dd334ff06ef57bfe4ca24737ae30b46",
+    "code/general/lean/check.sh": "130172884add6046fbc2183a354c23bca6c0520d85d2d5b73d5e824f501446ff"
+  },
+  "installed_api_pins": {
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/LinearAlgebra/Matrix/Rank.lean": "0df19925c641b9d3bbec179130c5af54be7efa28955a668447e0cb51d451a284",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/Compactness/Compact.lean": "7ef84d960ea9d82555538957ff85cdfefd5e1814f626e95d5477810450c2cfd6",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/ClusterPt.lean": "97256f9659e179ee0327e4601d3d1e01b520f0d5b8981849a0cd0d97b907c848",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/MeanValue.lean": "0f10e5afeb80809192b023486b09e98939d0a6bd0920ab3882bddb41a715d947",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Deriv.lean": "09eb4a39077348d27168fdfaf02db61120690e1b87fc5d6c42fdd0c49aad994e",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean": "11c6334aeb0f1a4919fce9e9b4b3a4cc65d53e3f19e65b02ae79d215f07aee4d",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/ExpDeriv.lean": "318f03e493c1bcd208cb26130c455faf83db927659c0d9d672df56f33a9da351",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/Inv.lean": "97bf4871f60ae5571aa9e1f84be6ccdc5bb7dfbfee5517fb7c927e9d5591947d",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/Mul.lean": "16d6196abd7f8ecc721b31498c65180fb07483dd305e48224db1537e94bd60cf",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Real/Sqrt.lean": "1f19e1d6722b2f51c2cd676d0b28ede856c7915ac815b597cef4b3919040c204",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Algebra/BigOperators/Group/Finset/Defs.lean": "b39f19daf0988119572dc908b7d70c9b1b0a7c597f61e3f217acf2d8ed69ccd9",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Order/Filter/AtTopBot/Basic.lean": "936dd41357a7cf62d95006ec15d8b38d259a3f9df3214d108ee4b856b005260e",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Logic/Function/Iterate.lean": "b924373d6688ac3cde2e489a248c939650db59da633e0facccda01dd3882e5de",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecificLimits/Basic.lean": "7a5d61c23552efa7618812a47172581188948b067b59ec581f18e517b819c969"
+  },
+  "api_counts": {
+    "project": 23,
+    "installed": 14
+  },
+  "prior_frozen_checks": [
+    {
+      "manifest": "results/general/symmetric_complement_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "80a6e0440329db5ba1cb249c32a73832adaf320916f11e24ff6202b695dbd7a6",
+      "entries": 153
+    },
+    {
+      "manifest": "results/3x3/symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "08a6001fc7cb630386127e5cffe2919291a57c1f05e93a979651a1d5281c4f98",
+      "entries": 141
+    },
+    {
+      "manifest": "results/general/symmetric_complement_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "be1bda886e58d497ac9e8b56c66a17f2d4d4a90bf5faf923c16d07c9b281d841",
+      "entries": 13
+    },
+    {
+      "manifest": "results/3x3/directed_path_boundary_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "6e58d9fdfbc6c18026526c3ad3e898ea95f194efe96c1d371292fba46f0c1b42",
+      "entries": 24
+    },
+    {
+      "manifest": "results/3x3/diagonal_trace_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "ac1b6a6f1a72969eee0f8d792f35098dbd3759ed09bab4c9ad1ab83d992bb4c5",
+      "entries": 68
+    },
+    {
+      "manifest": "results/general/rank_two_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+      "entries": 132
+    },
+    {
+      "manifest": "results/general/finite_iterate_convergence_certificate/TERMINAL_ENTRY_LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c9901e6d3be7fdbafd4e775415dc01393e5f47b1865d91ec4b651f9df8dab09",
+      "entries": 153
+    },
+    {
+      "manifest": "results/general/produced_posterior_kinetic_payment/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb",
+      "entries": 26
+    },
+    {
+      "manifest": "results/general/three_block_symmetric_complement_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "ca79a1d36a5f1d2fe576f64a901a9227fa12e2c72347df8a43c6b0672d02ae53",
+      "entries": 8
+    },
+    {
+      "manifest": "results/general/three_block_symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "8aef531f417cfd7bbe7685e2e9d5d66c7949e368f9e1df7805fa0cef18a042cd",
+      "entries": 183
+    },
+    {
+      "manifest": "results/mxn/positive_column_splitting/LEAN_ALL_SHAPES_SOURCE_MANIFEST.json",
+      "sha256": "572df8054054e5bc4e077345cd721a9d1b2b75a8e64a5dbe1aaa18256e09bea8",
+      "entries": 79
+    },
+    {
+      "manifest": "results/general/diagonal_dominant_symmetric_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "f519435d9461edba05dfbb2807f0336c3213fdd29a37244a2496db63a5c41380",
+      "entries": 16
+    },
+    {
+      "manifest": "results/general/weighted_diagonal_dominant_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "dd6d79e2c6749087712d78b966f1c29be1139d35f170468e6d19d1cc19d4a429",
+      "entries": 13
+    },
+    {
+      "manifest": "results/general/weighted_diagonal_dominant_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "b1c251027c1e561726ef6180e0852e785e7c42f99f31a9d76761cdef050e2f17",
+      "entries": 41
+    },
+    {
+      "manifest": "results/general/weighted_diagonal_complement_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "cf04bf266ec79a059b13064c3c30c6a8ac91da1747557483ebab31c214997151",
+      "entries": 14
+    },
+    {
+      "manifest": "results/general/weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "0b99faec6905966a35e29d5e2e5daced99203709885ecdbd607d2c3870132533",
+      "entries": 166
+    },
+    {
+      "manifest": "results/general/proximal_quiet_entry/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "22d02541a428d10003d3c29bcefa9edab40cad1814b9517bf617b81cd48410b8",
+      "entries": 19
+    },
+    {
+      "manifest": "results/3x3/directed_path_strict_endpoint_payment/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "117ef1464af3df155323fd3d12f0aefa9ae15d0728ccc51351b5b7cac56a2e61",
+      "entries": 25
+    },
+    {
+      "manifest": "results/3x3/paired_column_synchronization_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "a04c239736f3f3c93c0c781be68f09611d56abf4c0cd2605b6914549149f5792",
+      "entries": 18
+    }
+  ],
+  "prior_reference_entries_with_overlap": 1292,
+  "additional_phase_packet_held": {
+    "path": "results/3x3/positive_cyclic_phase_payment/ANALYTIC_SOURCE_MANIFEST.json",
+    "sha256": "66c190a547afb3a2b69413bae15a948a688bf284740cf0c0f58f844bbf2891d1",
+    "pins": 46
+  },
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "new_specialized_Lean_files": [],
+  "metadata_control_note": "Initial metadata guard assumed all old manifests used dictionary files; the eight-entry block analytic manifest uses a list. This read-only schema assumption failed before writing a receipt; corrected to authenticate both explicit schemas. No mathematical source or proof check failed.",
+  "execution": "Read-only/manual mathematics and metadata hashes only; no source import, API/compiler probe, Lean, solver, CAS, interval/numerical, trajectory or control execution."
+}

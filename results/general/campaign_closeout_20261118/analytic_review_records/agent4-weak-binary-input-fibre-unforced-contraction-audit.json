@@ -1,0 +1,76 @@
+{
+  "recorded_utc": "2026-11-18T00:10:03.222608+00:00",
+  "reviewer": "Agent4 /root/agent4_literature",
+  "status": "PASS_FULL_SIX_SECTION_FIXED_NONPROPORTIONAL_WEAK_BINARY_FIBRE_AND_TRUE_ONE_SIDED_JENSEN_OWN_UNFORCED_CONTRACTION_MATH_DOMAIN_UNITS_REVIEW",
+  "source": {
+    "path": ".work/agent2-weak-binary-input-fibre-unforced-contraction.md",
+    "sha256": "74bdcebe3e816b93d220227a6e2b3201bae64f2969604be9b38473ecf13ef106",
+    "lines": 309,
+    "bytes": 12652
+  },
+  "author_receipt": {
+    "path": ".work/agent2-weak-binary-input-fibre-unforced-contraction-source-check.json",
+    "sha256": "25438b848ee5df75859bef073cd215e0576b11152bdc6093ada88564e420bcba",
+    "lines": 59,
+    "bytes": 4457
+  },
+  "dependencies_held": [
+    {
+      "path": ".work/root-moving-binary-moment-input-fibre-potential.md",
+      "sha256": "0430b31f4f882e2ddb7915d1b659eb0af1f45aa8a1b2844b05e0d1de2c25727c",
+      "lines": 241,
+      "bytes": 10507
+    },
+    {
+      "path": ".work/agent2-binary-chord-force-and-actual-momentum-calibration.md",
+      "sha256": "a458497b40fa12c459137f28d23dd00bfc25d850b2d4e16a052517347db67345",
+      "lines": 234,
+      "bytes": 9921
+    },
+    {
+      "path": ".work/agent4-weak-contrast-binary-chord-convexity-and-literal-port-gain.md",
+      "sha256": "276eeb3f57c5f3c2130e7b37e5b500789045add4fa1bfada5e8b5ba9243543e9",
+      "lines": 328,
+      "bytes": 14121
+    },
+    {
+      "path": ".work/root-four-direction-balanced-label-lift-and-half-root-work.md",
+      "sha256": "febdb9c2d11e4b42a2355405bd49e5c61166feda2d5b7e6bb38bf82cf460cd59",
+      "lines": 431,
+      "bytes": 18242
+    }
+  ],
+  "related_distinct_units_held": [
+    {
+      "path": ".work/agent2-soft-root-force-crossing-and-next-conditional-budget.md",
+      "sha256": "dd58816282bf6572fabeaf34fe8401116449623d9ee526cd321cb86fa548c102",
+      "lines": 387,
+      "bytes": 16261
+    },
+    {
+      "path": "proofs/2xn/global_arc_reflection/CHORD_ENERGY_GLOBAL_CONVERGENCE.md",
+      "sha256": "5b53d553d7bbe857000ea9549ea763da257b8036d7d6a3d7cdced8189f31d85e",
+      "lines": 411,
+      "bytes": 16771
+    }
+  ],
+  "read_scope": "Complete309 and complete author read. All normalized derivatives, ordinary image/profile domains, TV estimate, true2input response, constants and finite energy inequalities independently rederived by hand. Four direct andtwo related pins held after prior full reviews. No mathematical execution.",
+  "independent_manual_checks": [
+    "Fixednonprop positiveL/fixedhalfr/c, genuinecurrent/old physicalratios inI_L lengthd. Rowfactorsnormalize tosum1 soDentriesuniform; everypositivecolumnprofile normalizedfloorbetaY, unforcedprofileinputfloorbetaY cubed. Actual/unforced/star normalizedq margins uniformwithoutboxselfmap orminmax derivatives.",
+    "SAMEPi=Prowgap+KL(c||phat) derivative=mu/4 rederived from EcX=mu EhatX squared and projectionenvelope. It is not Ccolumn. Normalizedu=dmu has exact -u_omega=positive(sigprime/B squared) over positive(G squared/B squared), uniformly boundedabove/below onnonconstantnormalizedcompact. Pi_xixi in[a/d squared,b/d squared], no Pi modelcontinuityatprop.",
+    "ActualXi(xi,q)=log(L1.zhat/L0.zhat) withzhat=cDq/Dxi squared. Balancedpairfixed verifiedfrom ownmomenthalf. Elementarylikelihood chordbound+AMGM givesTV(pi0,pi1)<=tanh(d/4)<=d/4. Globalposteriorrange<=d/4, so0<=Xi_xi<=d squared/8 and -d squared/16<=Xi_q<=0 withsamekernelcovariancesigns.",
+    "Integrating genuine2inputpartials gives |eplus|<=d squared(3|e|+|lag|)/16 and stated squared boundd4(e squared+lag squared)/8. No fictitious Xi(2xi-q), scalaractualtrajectoryorintermediateBurg is used.",
+    "InputE lowera e squared/(2d squared)+jlag squared/2 andownoutputE upperb eplus squared/(2d squared)+(e-eplus) squared/8 usePi scalarcurvatureandTRUEJhalf=logcosh, notEVENK. Explicit9+2b and2b+1 constants checked byfinitealgebra; C d squaredcontraction andstrictloss atnonbalancedphysicalpairs followforfixedsmallpositive d.",
+    "ONEsufficientlysmallfixed431epsilon putsallCURRENTnonprop rootsinthissamefixed-modelcomparison withuniforma,b,j,C. Freezingoneunforcedstepdoesnotassumemodelconstantintime. ProportionalrootPi canretainO1normalizedreverseprojectionvalue, so no zeroextension/cutselection/domainclaimthroughd0.",
+    "This is a NEW loss provedforownEfibre, not411COLUMNloss,328COLUMNBregman,279currentpPhi or387eps squaredcrossprice. OwnfuturePort/wholemodelresetwouldrequiretheiractualdefinitions andnewbudget/unitsanalysis. No movingmodelclosure, globalenergytrial or threshold inferred."
+  ],
+  "not_claimed": [
+    "ProportionalmodelcontinuityofPi/Efibre, arbitrarymovingmodel/forcing sign or sameCOLUMNcrossingbudget",
+    "Globalconvergence/minimumfive, finitecanonicalinformation or another reserve",
+    "Native mathematical/numerical/CAS/solver/compiler execution, publication or frozen-source/README edit"
+  ],
+  "mathematical_native_execution": false,
+  "metadata_hash_JSON_only": true,
+  "README_edited": false,
+  "universal_at_most_four_row_direction_convergence": "OPEN"
+}

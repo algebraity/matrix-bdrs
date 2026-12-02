@@ -1,0 +1,13 @@
+{
+  "recorded_utc": "2026-11-18T00:24:36.038931+00:00",
+  "kind": "READ_ONLY_CLOSEOUT_PROCESS_METADATA",
+  "namespace_scope": "current tool/container process namespace, current uid only",
+  "processes_with_readable_cmdlines": 3,
+  "races_or_unreadable": 0,
+  "matching_known_team_campaign_paths": [],
+  "matches": 0,
+  "signals_sent": 0,
+  "retired_tool_handles_repolled": false,
+  "foreign_jobs_managed": false,
+  "limits": "This does not reconstruct a missing historical per-child exit receipt or inspect other owners namespaces. Combined with owner terminal-handle records and teammate attestations; no solver verdict follows."
+}

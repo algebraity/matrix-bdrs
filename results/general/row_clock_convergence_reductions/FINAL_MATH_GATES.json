@@ -1,0 +1,68 @@
+{
+  "recorded_utc": "2026-11-17T17:12:26.818997+00:00",
+  "status": "BOTH_COMPLETE_PROOFS_ALL_THREE_INDEPENDENT_FULL_MATH_HISTORY_AND_ORIGINAL_COMPLETION_GATES_PASS",
+  "proofs": [
+    {
+      "proof": {
+        "path": "proofs/general/two_group_row_clock_convergence/PROOF.md",
+        "sha256": "009540ac3419e5de3433eadf0bdaae62447e636908b1fadb4237070c6b6f4723"
+      },
+      "lines": 230,
+      "sections": 6,
+      "author": "Root",
+      "full_independent_reviewers": [
+        "Agent2",
+        "Agent3",
+        "Agent4"
+      ],
+      "receipts": [
+        {
+          "path": "results/general/row_clock_convergence_reductions/GROUP_AGENT2_ANALYTIC_AUDIT.json",
+          "sha256": "400c321f2387b450642d7468c082cbd1e9b8a9fb1858de8744ea68a861cbf7cf"
+        },
+        {
+          "path": "results/general/row_clock_convergence_reductions/GROUP_AGENT3_ANALYTIC_AUDIT.json",
+          "sha256": "29fc2c6e8fd16739b0a143a85e2a606933a7790dbbf1cc7277082733c71b6a3f"
+        },
+        {
+          "path": "results/general/row_clock_convergence_reductions/GROUP_AGENT4_ANALYTIC_AUDIT.json",
+          "sha256": "64fc76a66458366a79937e9176e5960f64ef068c46b0964ffb13898bfaafe7c9"
+        }
+      ]
+    },
+    {
+      "proof": {
+        "path": "proofs/4xn/vanishing_temporal_null_convergence/PROOF.md",
+        "sha256": "fca4ae0aa6d03785749e3aa10c5f0076211f961b68d4b5f730d20bfd7ca82e43"
+      },
+      "lines": 246,
+      "sections": 7,
+      "author": "Agent4",
+      "full_independent_reviewers": [
+        "Root",
+        "Agent2",
+        "Agent3"
+      ],
+      "receipts": [
+        {
+          "path": "results/general/row_clock_convergence_reductions/NULL_AGENT2_ANALYTIC_AUDIT.json",
+          "sha256": "975cfeeb3310d6b518488bb451899a0c4d61d90b3757cac5f71350e39725344d"
+        },
+        {
+          "path": "results/general/row_clock_convergence_reductions/NULL_AGENT3_ANALYTIC_AUDIT.json",
+          "sha256": "b2fcb7612b8d87ceb2a345a36cee73c71898b37f4ebe80e70b6437678d6323e9"
+        },
+        {
+          "path": "results/general/row_clock_convergence_reductions/NULL_ROOT_FINAL_ANALYTIC_AUDIT.json",
+          "sha256": "5dbab8237c7ac344956baced31f247e95604f547489162945dbc95c6f91902fc"
+        }
+      ],
+      "root_initial_full_review": {
+        "path": "results/general/row_clock_convergence_reductions/NULL_ROOT_INITIAL_ANALYTIC_AUDIT.json",
+        "sha256": "513914225f906619e0f6b274b95721aac3c007e1b12b94380f955d9aeb7ff02d"
+      }
+    }
+  ],
+  "specialized_Lean": "PENDING",
+  "universal_at_most_four_row_directions_convergence": "OPEN"
+}

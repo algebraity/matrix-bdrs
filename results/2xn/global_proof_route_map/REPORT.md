@@ -1,6 +1,6 @@
 # Global two-row proof route map
 
-Navigation only, Agent4, 2026-11-16 UTC. **The complete chord-force
+Navigation only, Agent4, 2026-11-17 UTC. **The complete chord-force
 analytic proof now covers ALL strictly positive finite2xn matrices,
 all positive equal-total marginals and all positive original starts.**
 Its complete specialized Lean/original binding is closed: manifest
@@ -14,6 +14,19 @@ The full-rank three-column/three-row problems remain open. Each older
 energy obstruction and route-specific unpaid budget below retains its
 stated scope; those failures do not refute the new matched chord energy
 or actual convergence. No maximum-period argument is used.
+The full symmetric family `K=J-aI`, `0<=a<=1`, now has a complete
+analytic all-start proof. Its positive-member formal chain (`a<1`,
+including `a=0`) is closed: all17 new source bodies,141 frozen files,
+21 principal tops and both independent134-module rebuilds pass.
+Joint open convergence neighborhoods around these positive bases are
+also formally closed: the separate142-module/153-file adapter and both
+independent rebuilds cover nearby nonsymmetric matrices, nonuniform
+targets and every original start, at equal original target totals.
+These results do not settle unrestricted rank three.
+[Family scope](../../3x3/symmetric_complement_convergence/REPORT.md),
+[final formal gates](../../3x3/symmetric_complement_convergence/ROOT_FINAL_GATES.json),
+[nearby nonsymmetric data and targets](../../general/symmetric_complement_neighborhood_convergence/REPORT.md),
+[neighborhood final gates](../../general/symmetric_complement_neighborhood_convergence/ROOT_FINAL_GATES.json).
 
 Use ONE physical model throughout. Put theta=rho/(1+rho),
 P_j(t)=k_j e^t/(1+k_j e^t), p=sum cP, mu=Var_c(P)/[p(1-p)],
@@ -43,6 +56,7 @@ distinct from the pair map G.
 | Row Bernoulli: V0(t)+psi_theta(t-u), psi_b(v)=log(1-b+b e^-v)+bv; reverse velocity also tested | Forward gain>29/10 on the Jensen fixture. Reverse orientation fails even at rank one from an equal-state pair, while the actual map converges immediately. | [Proof](../../../proofs/2xn/row_bernoulli_energy_obstruction/PROOF.md), [forward](../row_bernoulli_energy_obstruction/certificate.json), [exact reverse](../row_bernoulli_energy_obstruction/reversed_exact_check.json). |
 | Moving Bernoulli: V0(t)+mu(t)psi_(p(t))(t-u) | Gain>1/2 on a positive, already convergent2x2 model. The original packet proves a literal first-step binding; the later current-probability guard below also proves a positive D1 predecessor for this SAME pair. | [Plateau proof](../../../proofs/2xn/plateau_energy_obstructions/PROOF.md), [packet](../plateau_energy_obstructions/certificate.json). |
 | Current-probability kinetic **V0(t)+psi_(p(t))(t-u)**, or general-row U+K_p(v) | Distinct from the mu-weighted kinetic and old E1. The SAME certified plateau fixture gives gain>49/100 by an elementary correction bound. A newly proved rational predecessor places that pair on genuine D1 after one literal original update. No new energy evaluation was performed. | [Exact law and inherited counterguard](../../../proofs/general/two_reversible_row_metrics/CURRENT_PROBABILITY_ENERGY_GUARD.md), [finite D1/two-update binding](../../general/two_reversible_row_metrics/CURRENT_PROBABILITY_EXACT_BINDING.json). |
+| **Exact dual-column entropy energy** `E_n=KL(p_n||c)+D_Psi(p_(n-1),p_n)`, with the actual row-projection column marginals | A positive full-rank3x3 canonical history has gain>1/12294 between its third and fourth matrix outputs for every sufficiently large integer in an explicit rational family. Conditional kinetic tends to zero with a shared boundary joint; the proof retains its rational rates and actual indices. Thus pointwise `C_n<=KL(p_n||p_(n+1))` is false. No finite integer threshold or numerical energy was evaluated. This family nevertheless converges by the independent symmetric-complement theorem. Cumulative payment remains open. | [Exact physical guard](../../../proofs/3x3/entropic_column_energy_increase/PROOF.md), [scope and full analytic gates](../../3x3/entropic_column_energy_increase/REPORT.md). |
 | **Static arc energy** V0(t)+(H(t)-H(u))^2/2, H'(t)=sqrt Var_c(P(t)) | Gain>1/4 on a convergent2x2 model. In two columns, intrinsic arc length equals the centered column-log chord length; they are not different rescue candidates there. | [Plateau proof](../../../proofs/2xn/plateau_energy_obstructions/PROOF.md), [packet](../plateau_energy_obstructions/certificate.json). |
 | **Arc-coordinate diagonal contraction**: h'(x)=sqrt G_arc(x), D=h o T o h^-1 | At an attainable physical state, D'^2>51/50. This rejects D'<=1, not every arc-based energy. | [Derivative proof](../../../proofs/2xn/arc_diagonal_obstruction/PROOF.md), [certificate](../arc_diagonal_obstruction/certificate.json). |
 | **Local arc/Hankel input damping**: P(q,r)=h(F(h^-1 q,h^-1 r)), v=q-r | New accepted local identity: P(q,q-v)-D(q+v)=-D'(q)Hankel3/G_arc^3*v^3+o(v^3). Same positive physical Hankel determinant; not a new arc. Requires q±v in the arc domain and small v. No global D' bound or finite-step energy follows. | [Full proof](../../../proofs/2xn/arc_hankel_input_defect/PROOF.md). |
@@ -114,10 +128,13 @@ The accepted tools, closed chord route and remaining route-specific obligations 
   [metric caveat](../../../proofs/general/two_reversible_row_metrics/PROOF.md).
   For full-column-rank three-column data, the actual dual mirror work
   is four conditional-KL terms of the same physical row couplings.
-  Its cumulative budget remains open; a Euclidean inverse-map
+  The exact dual entropy energy has a certified analytic increase on
+  a genuine canonical positive3x3 history, so its pointwise payment
+  is false; its cumulative budget remains open. A Euclidean inverse-map
   potential is obstructed by a nonzero physical Hessian commutator.
   [Exact dual work](../../../proofs/general/two_reversible_row_metrics/ENTROPIC_COLUMN_WORK.md),
   [conditional information](../../../proofs/general/two_reversible_row_metrics/ENTROPIC_CONDITIONAL_INFORMATION.md),
+  [exact dual-energy guard](../../3x3/entropic_column_energy_increase/REPORT.md),
   [integrability guard](../../../proofs/general/two_reversible_row_metrics/ENTROPIC_CURL_GUARD.md).
   The literal two-dimensional projected-chord surface force has the
   same obstruction on an actual positive uniform-target3x3 neighborhood;
@@ -128,11 +145,24 @@ The accepted tools, closed chord route and remaining route-specific obligations 
   error covariance with a strict Gram angle. Converting the Pearson
   product estimate into a cumulative reverse-KL payment remains open.
   [Direct work report](../../general/two_reversible_row_metrics/POSTERIOR_TRANSPORT_REPORT.md).
+- **Fixed-target quadratic slow work, every positive shape and rank.**
+  `P(u)=D_Psi(c,p)` is the old fixed-target dual potential, represented
+  by a finite conjugate without inverting `grad Psi`. The distinct
+  fixed-target quadratic kinetic gives exact work and strict loss on
+  every outgoing step of Euclidean speed at most `min(c)/2`.
+  Derived local upper curvature yields a global Huber lower bound
+  for P and one invariant energy terminal for each actual model.
+  ONE entry implies SAME-original convergence; universal entry and
+  large-velocity payment remain open. The fixed-target correlation
+  identity also has a global bounded endpoint, but does not by itself
+  absorb the dual work.
+  [Rank-free work and terminal](../../../proofs/general/two_reversible_row_metrics/RANK_FREE_FIXED_TARGET_SLOW_WORK.md),
+  [bounded correlation budget](../../../proofs/general/two_reversible_row_metrics/FIXED_TARGET_CONDITIONAL_CORRELATION_BUDGET.md).
 
 The sufficient cross-ratio class<=676/25, the universal two-column
 theorem, the aligned-three-class theorem and the balanced-row all-n
-theorem have their separate formal closures. The new chord-force
-analytic theorem covers unrestricted unequal-row2xn; its full specialized
-formal closure is pending. Transposition does not identify the two
+theorem have their separate formal closures. The chord-force theorem
+covers unrestricted unequal-row2xn, with its full specialized72-module
+formal closure and both independent cold rebuilds complete. Transposition does not identify the two
 original algorithms. This map is a source navigator, not an authorization
 to change any frozen query/source or the held README verification claim.

@@ -1,0 +1,57 @@
+{
+  "recorded_utc": "2026-11-18T00:33:10.509240+00:00",
+  "owner": "Root /root",
+  "state": "CLOSED_AT_USER_REQUEST_NO_OWNED_LIVE_RESEARCH_PROCESS",
+  "owned_live_mathematical_handles": [],
+  "owned_live_compilers_solvers_or_numerics": [],
+  "ownership_inventory": {
+    "path": ".work/current-root-sessions.json",
+    "sha256": "9636e5ff9676a7c19d39d8abcf0a87399463ebd7acffa646c6738e2585c1eedb",
+    "bytes": 4295,
+    "lines": 92
+  },
+  "last_consumed_owned_native_session": {
+    "owner": "Root",
+    "status": "ACTUAL_EXIT_0_TERMINAL_CONSUMED_ONE_BOUNDED_LOGIT_MONOTONICITY_PROOF_GUIDANCE",
+    "exit_code": 0,
+    "session_id": 97934,
+    "never_repoll": true,
+    "started_utc": "2026-11-17T20:35:52.078640+00:00",
+    "native_stop_utc": "2026-11-17T20:35:58.258912+00:00",
+    "wall_seconds": 6.180273407022469,
+    "native_cpu_processes": 1,
+    "working_decimal_digits": 100,
+    "scalar_bracket_width": "1e-70",
+    "quadrature_nodes": 32,
+    "quadrature_error_certified": false,
+    "mathematical_result_certified": false,
+    "spec": ".work/root-chord-logit-monotonicity-guidance-spec.md",
+    "source": ".work/root-chord-logit-monotonicity-guidance.py",
+    "data": ".work/root-chord-logit-monotonicity-guidance.jsonl",
+    "terminal_result": ".work/root-chord-logit-monotonicity-guidance-terminal-tool-result.json",
+    "purpose": "Guide hand analysis of a proposed componentwise whole-chord-potential monotonicity; no BDRS failure/convergence claim."
+  },
+  "last_native_terminal_record": {
+    "path": ".work/root-chord-logit-monotonicity-guidance-terminal-tool-result.json",
+    "sha256": "2e50f8d3748d90b81239b26ba2a57efe1d7f46a61af63b6d93aa15b494e6fd98",
+    "bytes": 380,
+    "lines": 7
+  },
+  "previous_checkpoint_preserved": {
+    "path": ".work/ROOT_CURRENT_before_campaign_closeout_20261118.md",
+    "sha256": "3e51c46ba198b450d51fb563eb5da329eb1c0f3ecede85e75e85ad3f62023b20",
+    "bytes": 14931,
+    "lines": 61
+  },
+  "process_scan": {
+    "path": "results/general/campaign_closeout_20261118/PROCESS_SCAN.json",
+    "sha256": "fb3c54bc252aaf96165b5fe9a241dfe72e58c019ce3eb3b327104262c78ccc31",
+    "bytes": 633,
+    "lines": 13
+  },
+  "inspection_scope": "Own saved tool/session records plus the separately scoped read-only current-container metadata scan. No old handle repolled; no process signalled; foreign and Claude jobs untouched.",
+  "new_math_numerics_solver_compiler_or_proof_search_after_close_order": false,
+  "shutdown_action": "None needed: all known owned research jobs were already terminal.",
+  "mathematical_goal": "OPEN; no universal <=4-row-direction convergence theorem.",
+  "next_action": "Finish administrative verification and pause existing goal at user request; no new research."
+}

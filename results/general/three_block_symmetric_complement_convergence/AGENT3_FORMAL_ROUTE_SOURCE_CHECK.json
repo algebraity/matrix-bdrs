@@ -1,0 +1,108 @@
+{
+  "recorded_utc": "2026-11-17T07:48:06.678000+00:00",
+  "author": "Agent3",
+  "status": "COMPLETE_BEFORE_CODE_AUTHOR_MATH_AND_INSTALLED_API_READ_PASS_INDEPENDENT_ROUTE_GATES_PENDING",
+  "route": {
+    "path": "proofs/general/three_block_symmetric_complement_convergence/FORMAL_ROUTE.md",
+    "sha256": "802e1a8a5399654c189af1c44e3b5dce6040b84788e34c8604b76696e32bc712",
+    "sections": 12,
+    "lines": 366
+  },
+  "analytic_base": {
+    "path": "proofs/general/three_block_symmetric_complement_convergence/PROOF.md",
+    "sha256": "6aa6fe8d7601094e9ad5122d0ecac64c175b55d84c5224faf76c1af33bc5af53"
+  },
+  "actual_project_api_pins": {
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/mxn/row_direction_reduction/GroupedRows.lean": "61f289841b3c9f2e0d3901cc504ac46937a4b5a8898a06dcedc04db972f083a7",
+    "lean/mxn/row_direction_reduction/GroupedRowsOriginal.lean": "35189df853d60d22aa182d6ab6e6d8cfbbeaec13dbe3183d59fcfc1a3de139d8",
+    "lean/mxn/positive_column_splitting/PositiveColumnSplit.lean": "6ff3c6057f30c90a2e3e53be2fb3c1b6a16a2002aa0f714b249ec20fe4321f98",
+    "lean/mxn/two_column_directions/GroupedAlgebra.lean": "f897b6195dddabd55fb7336277595dec42e50b235923b5b87b3375e7b75b626d",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+    "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean": "994f1e0ecb38e8c5f63aee4a9444b01bdf2d74abfeeb1ec5e1cfcb5c1bbfecdf",
+    "lean/3x3/symmetric_complement_convergence/ComplementParameters.lean": "0000776adc225f36bb1b7b65347de6a53d176cd42792d9c5e9735fa7233c610e",
+    "lean/3x3/symmetric_complement_convergence/ComplementAllPairs.lean": "82badd2f0ee31283193b91b4d6cd9a36d18e31586842dd391b43d3b67fa4678b",
+    "lean/general/symmetric_complement_neighborhood_convergence/ComplementTargetScale.lean": "b1078fe97a55fa96a29080b0ae0e24c7e746ef1146f7d47ab4c8784020927003",
+    "lean/general/symmetric_complement_neighborhood_convergence/PhysicalNeighborhoodFromAllPairs.lean": "c1fd832ef992d8b93310f1e1392eb15c43c41ace648147bff058a8a3e117ae97",
+    "lean/general/rank_two_neighborhood_convergence/OriginalNeighborhood.lean": "477e9d46a3fe9015a217fa32b651617a0cfa2eff882cf4abff474c926f33026a",
+    "lean/general/symmetric_complement_neighborhood_convergence/ComplementNeighborhood.lean": "473a440fa027c25755de7cc489b920a67b59d3371fcb1bdde1bb4c6fe5a9a7c6",
+    "code/general/lean/check.sh": "130172884add6046fbc2183a354c23bca6c0520d85d2d5b73d5e824f501446ff"
+  },
+  "installed_api_pins": {
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/LinearAlgebra/Matrix/Rank.lean": "0df19925c641b9d3bbec179130c5af54be7efa28955a668447e0cb51d451a284",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean": "ebe677eb09cc7c2a51402ed26d918d01e547eb5cb00e822d6aadd63acc4ed3cd",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Order/Filter/AtTopBot/Basic.lean": "936dd41357a7cf62d95006ec15d8b38d259a3f9df3214d108ee4b856b005260e",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/Constructions.lean": "4b6e07959c1ac69c061384ddfd4ae7142991051f36afd30e130c1e02331b70aa",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/Algebra/GroupWithZero.lean": "989120f181b074fc7b65ca2416188a67eec4ae251ea29d78fc6b139a8285db2a",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean": "11c6334aeb0f1a4919fce9e9b4b3a4cc65d53e3f19e65b02ae79d215f07aee4d",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Exp.lean": "1dcb27b9ea4dbfea015fd97196f0cb6ac294633be79590dba8af8685d11b03e8"
+  },
+  "required_named_interface_checks": [
+    "GroupedRows exact finite-generic sinkhorn coalescence applies to literal d_i rows and unnormalized block row masses.",
+    "PositiveColumnSplit.sum_fibers applies generically; original_state_lift requires fiber-constant auxiliary and is explicitly NOT applied to arbitrary original starts. Existing GroupedColumns base is Fin2 and cannot instantiate Fin3.",
+    "New finite-generic column push/lift algebra derives every positive response and extrapolation identity on produced image only.",
+    "Q(n+2) produced shape yields actual shifted U_n=G(Q(n+2)), seeds G(Q2),G(Q3), and group recurrence from the original equation at n+2.",
+    "Closed complementary ALL-pair target-scale theorem at ORIGINAL C discharges group convergence; positive scalar limits are never assumed.",
+    "Direct positive normalized profile and canonical original Q0=1/v,Q1=ones feed R1_original; output_homogeneous and explicit p/Mstar give SAME H/factors/BOTH individual original margins.",
+    "Exact positive3x3 selected minor derives rank3 when a>0; no rank-only final convergence claim.",
+    "Only after the base ALL-pair theorem, closed physical_neighborhood_from_allpairs and original transfer derive lifted ambient-open neighborhoods with unrestricted nearby positive data at THEIR equal total."
+  ],
+  "prior_frozen_checks": [
+    {
+      "manifest": "results/general/symmetric_complement_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "80a6e0440329db5ba1cb249c32a73832adaf320916f11e24ff6202b695dbd7a6",
+      "entries_checked": 153,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/3x3/symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "08a6001fc7cb630386127e5cffe2919291a57c1f05e93a979651a1d5281c4f98",
+      "entries_checked": 141,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/symmetric_complement_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "be1bda886e58d497ac9e8b56c66a17f2d4d4a90bf5faf923c16d07c9b281d841",
+      "entries_checked": 13,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/3x3/directed_path_boundary_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "6e58d9fdfbc6c18026526c3ad3e898ea95f194efe96c1d371292fba46f0c1b42",
+      "entries_checked": 24,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/3x3/diagonal_trace_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "ac1b6a6f1a72969eee0f8d792f35098dbd3759ed09bab4c9ad1ab83d992bb4c5",
+      "entries_checked": 68,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/rank_two_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+      "entries_checked": 132,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/finite_iterate_convergence_certificate/TERMINAL_ENTRY_LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c9901e6d3be7fdbafd4e775415dc01393e5f47b1865d91ec4b651f9df8dab09",
+      "entries_checked": 153,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/produced_posterior_kinetic_payment/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb",
+      "entries_checked": 26,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/three_block_symmetric_complement_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "ca79a1d36a5f1d2fe576f64a901a9227fa12e2c72347df8a43c6b0672d02ae53",
+      "entries_checked": 8,
+      "mismatches": []
+    }
+  ],
+  "prior_reference_entries_checked_with_overlap": 718,
+  "implementation_status": "No new Lean source, compiler, solver, controls or numerical evaluation. Full root/Agent2/Agent4 route review requested before any specialized implementation."
+}

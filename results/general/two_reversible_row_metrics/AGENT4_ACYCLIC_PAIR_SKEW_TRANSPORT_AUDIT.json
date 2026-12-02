@@ -1,0 +1,29 @@
+{
+  "status": "PASS_FULL_ANALYTIC_BEFORE_USE",
+  "reviewer": "Agent4",
+  "reviewed_utc": "2026-11-17T04:24:03.416314+00:00",
+  "source": "proofs/general/two_reversible_row_metrics/ACYCLIC_PAIR_SKEW_TRANSPORT.md",
+  "sha256": "e7961e5b88edaa988d84939cbc17a1b21bd947a988f869c00a6569c8c2f7e518",
+  "sections_read": 3,
+  "lines_read": 154,
+  "checks": [
+    "The ordered acyclic net flow has exact divergence(X+Z,Y-X,-Y-Z), totalvariationZ+max(X,Y), and projected skew coefficient(X+Y-Z)/(2sqrt3). The TV/sqrt3 and Euclidean1/2 bounds follow with all constants and permutation orientations correct.",
+    "The abstract path example attains the TV constant; no attained strictly positive physical extremizer is asserted.",
+    "The SAME cross-time posterior Gram has Mjk/Mkj=exp(delta_j-delta_k), so every positive net edge follows a strict potential ordering. All ties vanish and no independent cycle circulation is inserted.",
+    "Exact physical marginal difference is the net divergence. Zero divergence on this acyclic flow forces every net edgezero; positivity ofM then forces a common input shift. No full-column-rank assumption is needed for this input injectivity.",
+    "Actual uniform3 normalized bare marginals equalsoftmax(g). The finite covariance norm1/2 yields pair-skew bound1/4 timesforce change and the two test norms.",
+    "The literal consecutive-velocity identityvnext=v-g cancelsv^TAv exactly, yielding the stated force-timesforcechange-timesincomingvelocity bound with honest time indices.",
+    "The exact left expression has not been identified with an unproved total energy drift, and the right sum is not claimed paid. Endpoint-only fixed-test sector control and per-step absoluteTV bounds remain distinct."
+  ],
+  "pins": [
+    {
+      "path": "proofs/general/two_reversible_row_metrics/ACYCLIC_PAIR_SKEW_TRANSPORT.md",
+      "sha256": "e7961e5b88edaa988d84939cbc17a1b21bd947a988f869c00a6569c8c2f7e518"
+    },
+    {
+      "path": "proofs/general/two_reversible_row_metrics/THREE_COLUMN_SECTOR_AND_ENDPOINT_TRANSPORT.md",
+      "sha256": "bd2e9981e7a51c4ac3271bc584a4ed2ef694f5761c1e29baea3897d52337a18e"
+    }
+  ],
+  "execution": "Complete source/hash and independent hand derivations only; no arithmetic-control, numerical, interval, compiler or solver execution."
+}

@@ -1,0 +1,25 @@
+{
+  "recorded_utc": "2026-11-17T11:00:23.157266+00:00",
+  "reviewer": "Agent2",
+  "status": "FULL_MATHEMATICAL_ACTUAL_HISTORY_CONSTANT_AND_SCOPE_PASS",
+  "source": {
+    "path": ".work/agent4-path-coarse-endpoint-payment.md",
+    "sha256": "bb6ef90797b0fa80deaee45aef8ae014d9e0b8c9c981bc26b7ca3e99d975cc1f",
+    "sections": 5,
+    "lines": 228
+  },
+  "checks": [
+    "Quiet internal transitions retain BOTH current and next q<=q0; actual nonfast nu>=a0 gives b<=a0^2/16 and eta<=a0/4, so at most one actual wall is selected with both NEXT produced guards.",
+    "For each finite quiet interval the last support is identity. The outgoing unqualified truncation is never assigned a valid wall; deletion has no positive charge, and initial interaction costs at most log4.",
+    "The exact positive outer acceleration controls eta by f>=eta/4. Its incoming/outgoing geometric portions and central-D cumulative increment telescope bound the ENTIRE nonfast quiet error sum by E0, including the unique crossing of D=-1.",
+    "Qualified band forces have both bounds because the previous q>=q0 gives the required U bound even if previous state is deep. All nonconsecutive D indices still yield the fixed finite state countNb; the only unqualified first incoming band state is explicitly included.",
+    "Strict concavity of logq allows at most one deep visit, two quiet intervals and four interfaces. Charging all band steps plus four crossing transitions and2Q safely bounds every exterior positive kinetic increase without a duration premise.",
+    "The deep case combines the actual31/32 block with exterior allowances. The no-deep case starts from the actual crossing bottleneck log108; forward velocity limits justify the quiet-tail limit.",
+    "For a two-sided incoming quiet collision strict incoming velocity limits imply the finite ordered-start conditions eventually, so the same universal Cstar passes to the limit.",
+    "This is genuine coercive large-amplitude endpoint payment with a finite allowance; exact decrease at every bounded gap and any strictly positive cyclic assembly remain open."
+  ],
+  "execution": {
+    "compiler_solver_numeric_symbolic_production_imports": 0,
+    "frozen_source_changes": []
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "status": "PASS_FINAL_PUBLICATION_COPY_SCOPE_AND_LINK_CHECK",
+  "recorded_utc": "2026-11-17T14:36:34.623784+00:00",
+  "manifest_sha256": "5a283ae8fe54f0168268ea3b5d43e22b1646ebcbfbc945801ecf75c3303e4538",
+  "all12pins_held": true,
+  "all_final_links": 11,
+  "prior_entries_held": 1609,
+  "README_held": true,
+  "scope": "Actual missing-edge transport endpoint bound only; nonlinear residualweights/all3finite edgediffs unpaid, no component processes or new convergence.",
+  "no_compiler_or_mathematical_execution": true
+}

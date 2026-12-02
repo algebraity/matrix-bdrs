@@ -1,0 +1,27 @@
+{
+  "recorded_utc": "2026-11-17T15:14:08.280958+00:00",
+  "reviewer": "Root",
+  "status": "FULL_FOUR_SECTION_224_LINE_ACTUAL_SWITCH_MINUS_DAMPING_HANDOVER_TAU_GEOMETRY_SCALAR_RESERVE_AND_SCOPE_PASS",
+  "source": {
+    "path": ".work/agent3-three-column-turning-vertex-handover.md",
+    "sha256": "d1a32823cc9919ad60f31d10608d6001c8671796e29c2684c27ff570aa449244",
+    "sections": 4,
+    "lines": 224
+  },
+  "read_scope": "Every224 line fully read. All both-sign force relations, centered outgoing-coordinate geometry, exact shared scalar lower bound, eta allocation, four nonnegative remainders and literal S-D binding independently rederived by hand. No mathematical program or compiler.",
+  "checks": [
+    "1: Sameactualrankfreepositive m-by-3/normalizedequal-totalr,c/p_next/u/v/P/Jeff/DP/n>=3, fixedEUCLIDEANcentering. Outgoingtesttau*vplus_j<=0 isobserved; notoldgapguard orautomaticturn. OLD/NEWfixedbranchesdefinedconsistentlybothcentersigns.",
+    "2: Relative-forceorderderivesFi/ci>=Fj/cj, Fi/F>=ci/(ci+cj). Same-signmergedtargetbinaryintegral givesD>=4F forbothsignswithcorrectdeficitinterval. NofalseF<=Fi bound.",
+    "2: Centeredgeometry independently solved: tau*g_j=(2E-D)/3, a=(y-3x)/2, bplus=(y+3x)/2-E=yplus/2+3xplus/2. Outgoingxplus<=0 impliesa-bplus=E-3x>=D-E>=0; unsharedhingetransferk(a)>=k(bplus) validallvelsigns/equalforces.",
+    "2: ActualforcepowerFi*yplus+Fj*bplus=q*yplus+1.5Fj*xplus, q=Fi+Fj/2; discardedlasttermnonpositiveunderobservedtest. theta=q/F>=theta0=1-cj/(2(ci+cj)), theta<=1 andq/D<=.25.",
+    "3: Algebraicscalarw=q/D isnotphysicalreplacementedge. Exactk(y)-k(y-D)-q*yplus=qD/2+D_w; all-realcompletedsquare givesD_w>=qD/2-2q\u00b2, hencefullsharedreserve>=qD-2q\u00b2. Handlesallvelocitysignswithoutdroppingwrong-signterm.",
+    "3: D>=4F givesqD-2q\u00b2>=FDtheta(1-theta/2); monotonephi on[0,1], theta0>.5 yieldseta>3/8. ActualJ=FiD+FjE<=FD givesreserve>=etaJ. Uniformtheta0=.75 andeta=15/32 independentlycomputedexactly.",
+    "3: Hinge andforceextrasplussharedreserve cancelDeltaPexactly forDIRECT OLD-current to NEW-outgoing energy, payingetaJeff+ALLactualDP. IncludesFj0/equalD=E andbothtau; noincomingbranchadmissibilityneededbeyondstatedfixedfunctions.",
+    "4: TRUEnew-admissibledampingD_NEWkeptinexactforcecellidentityEhandoverDelta=S-J/2-DP-D_NEW. ThereforeactualS-D_NEW<=(.5-eta)J, uniformJ/32. This genuinelypayssomepositiveS; doesnotsetS<=0 orignorephysicaldamping.",
+    "4: H_s,H_u,H_f,H_J eachnonnegativebytheirownprovedidentity/guard, andsumexactlygiveshandoverDelta=-etaJ-DP-sumH. NoalphaJeffreserveaddedtwice. No policycoverage/outgoingpositivevelocity/orderreversal/futureentry/globalconvergenceclaim."
+  ],
+  "mathematical_gap_found": false,
+  "mathematical_program_solver_CAS_compiler_numeric_execution": false,
+  "metadata_integrity_only": true,
+  "scope": "Generalactual m-by-3 observedorderedcrossingwithoutgoingtau*v_next,j<=0haspaidOLD\u2192NEWkinetichandover, universaleta>3/8/uniform15/32JeffplusDP. Persistentpositiveoutgoingcoordinate/raw-orderreversal andglobalpolicyremainopen."
+}

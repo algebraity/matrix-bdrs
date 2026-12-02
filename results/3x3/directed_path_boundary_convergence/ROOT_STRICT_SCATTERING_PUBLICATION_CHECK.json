@@ -1,0 +1,18 @@
+{
+  "recorded_utc": "2026-11-17T07:55:31.673273+00:00",
+  "reviewer": "Root",
+  "status": "PASS_FROZEN_PUBLICATION_CHECK_AFTER_PREVIOUS_FULL_MATHEMATICAL_GATE",
+  "manifest": "results/3x3/directed_path_boundary_convergence/STRICT_SCATTERING_SOURCE_MANIFEST.json",
+  "manifest_sha256": "f5871da6d5da52d0a1cd41e18433fce97ba7245e57d30d5dff4a807b1c120e67",
+  "all31_source_pins_held": true,
+  "all3_prior_peer_gates_held": true,
+  "all24_prior_pins_held": true,
+  "report_local_links_checked": [
+    "../../../proofs/3x3/directed_path_boundary_convergence/STRICT_VELOCITY_SCATTERING.md",
+    "STRICT_SCATTERING_SOURCE_MANIFEST.json",
+    "STRICT_SCATTERING_FINAL_GATES.json"
+  ],
+  "scope": "Fixed NONNEGATIVE Kd,path-containing gauges only. Strict outgoing velocities and exponential scattering; NO positive-epsilon transfer, uniform rate or finite positive factors.",
+  "specialized_Lean": "PENDING",
+  "new_compiler_solver_or_numerical_execution": false
+}

@@ -1,0 +1,24 @@
+{
+  "status": "PASS_FULL_ANALYTIC_WITH_FINAL_SCOPE_CLARIFICATION",
+  "reviewer": "Agent4",
+  "reviewed_utc": "2026-11-17T02:53:07.576321+00:00",
+  "source": "proofs/general/two_reversible_row_metrics/PRODUCED_STATE_POSTERIOR_BOUNDS.md",
+  "sha256": "612c440aa4a5f25d1471f3013812d3df5bfef436294b554818617c1023bd7c26",
+  "sections_read": 5,
+  "lines_read": 180,
+  "preserved_initial": {
+    "path": ".work/produced-state-posterior-bounds-initial-cb2edc0b.md",
+    "sha256": "cb2edc0bce8d228818760611f87d8307168f122e297479215cde42b0b4721901"
+  },
+  "only_delta": "Section3 explicitly restricts its unweighted harmonic velocity identities to RAW square-uniform targets r=c=(1,...,1). No algebra changed.",
+  "checked": [
+    "For arbitrary positive finite m*n K and equal-total positive targets, literal column projection followed by actual row projection at produced Qplus has Aplus_ij=r_i B_ij/b_i; this yields the contrast-independent target-only lower bound(rmin/R)c_j.",
+    "For square raw uniform weights, b_i<=n-(n-1)/n from m_j<=n and nonnegative column complements; actual produced raw marginals lie in[a_n,n-(n-1)a_n], with a_n=n/(n\u00b2-n+1).",
+    "For3x3 this is exactly3/7<=p_j<=15/7 and ratio<=5, with no input/contrast/rank restriction.",
+    "Every Q_n for n>=2 is produced; both current and previous profiles satisfy the bound for n>=3. It is not a bound on the extrapolated bare input.",
+    "In the explicitly square-uniform setting, the exact harmonic next velocity formula is obtained from the same current posterior; row means in[minR,maxR] yield7/15 and7/3 amplitude comparisons and allow log-oscillation expansion bylog5.",
+    "For fixed six positive nearI coefficients, the stated finite epsilon condition bounds off-column contributions by t=P_jj; the actual produced p_j>=3/7 then proves P_jj>=3/14 at every input position.",
+    "This quantitative current/previous bound supplies the positive-column-mass premise of the separately derived fork/star support classification; no bare-layer identification or time-fixed channel is inferred."
+  ],
+  "scope": "Actual-history structural bounds only. Fast bare inputs, positive-epsilon layer transitions and the cumulative convergence payment remain OPEN. No source code, arithmetic control, trajectory, interval, compiler or solver was executed."
+}

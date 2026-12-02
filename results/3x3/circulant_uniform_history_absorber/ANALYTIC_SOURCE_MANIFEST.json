@@ -1,0 +1,76 @@
+{
+  "recorded_utc": "2026-11-17T13:09:24.271772+00:00",
+  "status": "FROZEN_COMPLETE_ANALYTIC_S_UNIFORM_ACTUAL_CIRCULANT_HISTORY_ABSORBER",
+  "size": "3x3",
+  "kernel": "I+tP+sP^2,0<t<=1,0<=s<=t^2/2,P01=P12=P20=1",
+  "targets": "BOTHoriginaluniformC/3,arbitraryC>0;anypositiveinitialpair/auxiliary",
+  "new_proof_bodies": 1,
+  "new_proof_lines": 238,
+  "full_independent_peer_gates": 3,
+  "theorem": "Every actual history eventually stays in one fixed projective pair box Babs(t)=O(1+log(1/t)^2), independent of s/start. Positive-s actual quiet flights may use that true tail bound.",
+  "global_convergence": "NOT_CLAIMED",
+  "boundary_s_zero": "Literal nonnegative cyclic history constraint only; no positive example/zero-entry transfer claim.",
+  "specialized_Lean": "PENDING_NOT_CLAIMED",
+  "solver_period_interval_CAS_numeric_compiler": "NOT_RUN",
+  "files": {
+    "proofs/3x3/circulant_uniform_history_absorber/PROOF.md": "18bda7975c8d7504da0eb3c7ba4bad74dce42ab1425988458b79dcc29dfb8679",
+    "results/3x3/circulant_uniform_history_absorber/AGENT2_ANALYTIC_AUDIT.json": "58ff9f4cf35288bb9a364e8c11d797a5d94e87d1132a035bf640b5023ab47967",
+    "results/3x3/circulant_uniform_history_absorber/AGENT3_ANALYTIC_AUDIT.json": "173aa824ce84f1fa87a7f2e66063e6af710d3f90f61f0a138937e8ae1d7e5444",
+    "results/3x3/circulant_uniform_history_absorber/ANALYTIC_FINAL_GATES.json": "17c8cccda97a3c81b9e56d98ff8537e2129eb13d5c0047b21969be0290582785",
+    "results/3x3/circulant_uniform_history_absorber/AUTHOR_SOURCE_CHECK.json": "13059d3ce7c9a21c856c6a8926ba66462e818855417dbb63a92729e17e880339",
+    "results/3x3/circulant_uniform_history_absorber/REPORT.md": "a1b38ca141c0ee405f9ad37c6b066626f3e755181708330d84af6672d5a72052",
+    "results/3x3/circulant_uniform_history_absorber/ROOT_ANALYTIC_AUDIT.json": "931c35813bc19a4fab84e4d6c913b4170074e65d7c64e6765ad58e9f275a8ee8",
+    "results/3x3/circulant_uniform_history_absorber/VERIFICATION.md": "ddf534d221450d6cddb23b13019d766ff901981c6355c66d6aa53b564714444f",
+    "proofs/3x3/circulant_cycle_convergence/CYCLE_GEOMETRY.md": "cc9cf354cbfa03ded09be18c5e020b2ebb8efb42da49950ecdaca5988f401cee",
+    "proofs/3x3/positive_cyclic_phase_payment/ACTUAL_QUIET_FLIGHT.md": "94b68be0a5de1c6892402f654ba6a92fcd9113690e5b6c885c316e7f5d31285d",
+    "proofs/general/proximal_quiet_entry/PROOF.md": "465e4a5b57bca47d15db03b25ca2f737699219f6a2a3a7c6796ff6b97a145911",
+    "results/general/weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json": "0b99faec6905966a35e29d5e2e5daced99203709885ecdbd607d2c3870132533",
+    "results/3x3/directed_path_boundary_convergence/ANALYTIC_SOURCE_MANIFEST.json": "6e58d9fdfbc6c18026526c3ad3e898ea95f194efe96c1d371292fba46f0c1b42",
+    "results/3x3/directed_path_coercive_scattering/ANALYTIC_SOURCE_MANIFEST.json": "8d58750eb14174c0677c83a7a5b88c647f82f157a385cab375a031be25a381ae",
+    "results/3x3/directed_path_strict_endpoint_payment/ANALYTIC_SOURCE_MANIFEST.json": "117ef1464af3df155323fd3d12f0aefa9ae15d0728ccc51351b5b7cac56a2e61",
+    "results/general/proximal_quiet_entry/ANALYTIC_SOURCE_MANIFEST.json": "22d02541a428d10003d3c29bcefa9edab40cad1814b9517bf617b81cd48410b8",
+    "results/3x3/paired_column_synchronization_convergence/ANALYTIC_SOURCE_MANIFEST.json": "a04c239736f3f3c93c0c781be68f09611d56abf4c0cd2605b6914549149f5792",
+    "results/3x3/positive_cyclic_phase_payment/ANALYTIC_SOURCE_MANIFEST.json": "66c190a547afb3a2b69413bae15a948a688bf284740cf0c0f58f844bbf2891d1",
+    "results/3x3/positive_cyclic_phase_payment/ROOT_PUBLICATION_CHECK.json": "1dabcf40f74609df353779b1c4910505c8da257a439b5fa99c501c49238699f7"
+  },
+  "prior_frozen_manifests_held": [
+    {
+      "path": "results/general/weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "0b99faec6905966a35e29d5e2e5daced99203709885ecdbd607d2c3870132533",
+      "entries_unchanged": 166
+    },
+    {
+      "path": "results/3x3/directed_path_boundary_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "6e58d9fdfbc6c18026526c3ad3e898ea95f194efe96c1d371292fba46f0c1b42",
+      "entries_unchanged": 24
+    },
+    {
+      "path": "results/3x3/directed_path_coercive_scattering/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "8d58750eb14174c0677c83a7a5b88c647f82f157a385cab375a031be25a381ae",
+      "entries_unchanged": 24
+    },
+    {
+      "path": "results/3x3/directed_path_strict_endpoint_payment/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "117ef1464af3df155323fd3d12f0aefa9ae15d0728ccc51351b5b7cac56a2e61",
+      "entries_unchanged": 25
+    },
+    {
+      "path": "results/general/proximal_quiet_entry/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "22d02541a428d10003d3c29bcefa9edab40cad1814b9517bf617b81cd48410b8",
+      "entries_unchanged": 19
+    },
+    {
+      "path": "results/3x3/paired_column_synchronization_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "a04c239736f3f3c93c0c781be68f09611d56abf4c0cd2605b6914549149f5792",
+      "entries_unchanged": 18
+    },
+    {
+      "path": "results/3x3/positive_cyclic_phase_payment/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "66c190a547afb3a2b69413bae15a948a688bf284740cf0c0f58f844bbf2891d1",
+      "entries_unchanged": 46
+    }
+  ],
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "local_document_links_checked": 7,
+  "remaining": "Actual entry to paid contacts, weak exits, medium/large active work and complete positive cyclic phase assembly."
+}

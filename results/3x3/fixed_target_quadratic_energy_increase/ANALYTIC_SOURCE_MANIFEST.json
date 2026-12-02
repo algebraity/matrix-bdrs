@@ -1,0 +1,46 @@
+{
+  "recorded_utc": "2026-11-17T08:11:47.251030+00:00",
+  "status": "CLOSED_AUTHOR_AND_THREE_FULL_INDEPENDENT_ANALYTIC_ENERGY_AND_SAME_ORIGINAL_GATES",
+  "proof_sha256": "786a6cf88650e6df06fefe011e1484ff2aa2805d57e5adab28aade7b9cf7fe20",
+  "scope": "Actual post-prefix pointwise increase of exact fixed-target QUADRATIC Q on canonical positive3x3 complementary family; all fixed members converge. No nonconvergence, infinite increasing orbit or cumulative-work obstruction.",
+  "files": {
+    "proofs/3x3/fixed_target_quadratic_energy_increase/PROOF.md": "786a6cf88650e6df06fefe011e1484ff2aa2805d57e5adab28aade7b9cf7fe20",
+    "results/3x3/fixed_target_quadratic_energy_increase/SOURCE_RECORD.json": "3a05ff7c07fb082daf6c73026d15f0508c2fc048a461737269378e98d5b5002d",
+    "results/3x3/fixed_target_quadratic_energy_increase/AGENT2_ANALYTIC_AUDIT.json": "c981995241e530d54985e3a24458af2cdd940e5c6fa1d1fbdf24f70e4c264c8d",
+    "results/3x3/fixed_target_quadratic_energy_increase/AGENT3_ANALYTIC_AUDIT.json": "d0a7f30b9c390b1d3905b52cdcb1a56aa3102c9328a5f7cb9bf3386c4ead65a1",
+    "results/3x3/fixed_target_quadratic_energy_increase/AGENT4_ANALYTIC_AUDIT.json": "10db20e00fb4c4446a3b1496766851c8586589734a32cdbbad894febac224d05",
+    "results/3x3/fixed_target_quadratic_energy_increase/REPORT.md": "d5ccb3cb80a778f4835add2e8855213fe8dcc65cf3c5d4b595be510009c650c3",
+    "proofs/general/two_reversible_row_metrics/RANK_FREE_FIXED_TARGET_SLOW_WORK.md": "a1b46be3bf44d9abd3ac32d5b6bcc3bb73facfcd44cc96764aa50345fd108aa1",
+    "proofs/general/two_reversible_row_metrics/ENTROPIC_COLUMN_WORK.md": "10b98fb6cb7d93c2d7bf299c8a20f43088e71beae9953cb961fcebef33074645",
+    "proofs/general/two_reversible_row_metrics/FIXED_TARGET_CONDITIONAL_CORRELATION_BUDGET.md": "a22167dd56e45d917135c3261c0474c53965947e1f7d5ee227a04998ccc463c4",
+    "proofs/3x3/entropic_column_energy_increase/PROOF.md": "62eb03cb5a57c19f0329f4d6a7e2fb4afc3ecdd00bad74afe19c9170129e4b10",
+    "results/3x3/symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json": "08a6001fc7cb630386127e5cffe2919291a57c1f05e93a979651a1d5281c4f98",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8"
+  },
+  "file_count": 12,
+  "peer_gates": {
+    "AGENT2_ANALYTIC_AUDIT.json": {
+      "sha256": "c981995241e530d54985e3a24458af2cdd940e5c6fa1d1fbdf24f70e4c264c8d",
+      "status": "PASS_FULL_SIX_SECTION_ANALYTIC_SAME_ORIGINAL_AND_INDEX_REVIEW",
+      "recorded_utc": "2026-11-17T08:10:58.151152+00:00"
+    },
+    "AGENT3_ANALYTIC_AUDIT.json": {
+      "sha256": "d0a7f30b9c390b1d3905b52cdcb1a56aa3102c9328a5f7cb9bf3386c4ead65a1",
+      "status": "PASS_FULL_SIX_SECTION_MATHEMATICAL_EXACT_ENERGY_AND_SAME_ORIGINAL_HISTORY_REVIEW",
+      "recorded_utc": "2026-11-17T08:07:19.214214+00:00"
+    },
+    "AGENT4_ANALYTIC_AUDIT.json": {
+      "sha256": "10db20e00fb4c4446a3b1496766851c8586589734a32cdbbad894febac224d05",
+      "status": "PASS_FULL_SIX_SECTION_241_LINE_MATHEMATICAL_SAME_ORIGINAL_AND_HONEST_INDEX_GATE",
+      "recorded_utc": "2026-11-17T08:05:20.802908+00:00"
+    }
+  },
+  "inherited_formal_packet": {
+    "manifest": "results/3x3/symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+    "sha256": "08a6001fc7cb630386127e5cffe2919291a57c1f05e93a979651a1d5281c4f98",
+    "source_files_checked": 141,
+    "all_unchanged": true
+  },
+  "specialized_Lean": "PENDING",
+  "execution": "None: manual mathematical derivation/source reading/hash only. No finiteU evaluated, numerical coefficient, orbit, controls, solver or compiler."
+}

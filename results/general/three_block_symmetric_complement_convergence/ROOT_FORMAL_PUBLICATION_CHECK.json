@@ -1,0 +1,38 @@
+{
+  "recorded_utc": "2026-11-17T08:33:15.409721+00:00",
+  "status": "PASS_COMPLETE_FORMAL_PUBLICATION_SOURCE_FINAL_RECEIPTS_DOCUMENTS_AND_NAVIGATION",
+  "manifest_sha256": "8aef531f417cfd7bbe7685e2e9d5d66c7949e368f9e1df7805fa0cef18a042cd",
+  "all183_frozen_pins_held": true,
+  "both_author_and_root_final_gates_closed": true,
+  "new_documents": {
+    "results/general/three_block_symmetric_complement_convergence/FORMAL_REPORT.md": "d9c4a8927989bc49381be782d9ac303029fa2803807a1a7f61c9ba6d2c54a56a",
+    "results/general/three_block_symmetric_complement_convergence/LEAN_AUDIT.md": "99da9531550749011d0eff74a58eb14bab8b7080b5c8496763c4dd229d304c6a",
+    "proofs/general/three_block_symmetric_complement_convergence/VERIFICATION.md": "36065b96f29ce9f7772af8b0199c066c0755234d46542f6d38f3106a84bbcaee"
+  },
+  "local_links_checked": [
+    "results/general/three_block_symmetric_complement_convergence/FORMAL_REPORT.md:../../../lean/general/three_block_symmetric_complement_convergence/ThreeBlockConvergence.lean",
+    "results/general/three_block_symmetric_complement_convergence/FORMAL_REPORT.md:../../../lean/general/three_block_symmetric_complement_convergence/ThreeBlockRank.lean",
+    "results/general/three_block_symmetric_complement_convergence/FORMAL_REPORT.md:../../../lean/general/three_block_symmetric_complement_convergence/ThreeBlockNeighborhood.lean",
+    "results/general/three_block_symmetric_complement_convergence/FORMAL_REPORT.md:LEAN_SOURCE_MANIFEST.json",
+    "results/general/three_block_symmetric_complement_convergence/FORMAL_REPORT.md:ROOT_FINAL_GATES.json",
+    "results/general/three_block_symmetric_complement_convergence/FORMAL_REPORT.md:AGENT3_FINAL_GATES.json",
+    "results/general/three_block_symmetric_complement_convergence/FORMAL_REPORT.md:REPORT.md",
+    "results/general/three_block_symmetric_complement_convergence/LEAN_AUDIT.md:../../../code/general/three_block_symmetric_complement_convergence/check_lean.sh",
+    "results/general/three_block_symmetric_complement_convergence/LEAN_AUDIT.md:ROOT_LEAN_SOURCE_AUDIT.json",
+    "results/general/three_block_symmetric_complement_convergence/LEAN_AUDIT.md:AGENT2_LEAN_SOURCE_AUDIT.json",
+    "results/general/three_block_symmetric_complement_convergence/LEAN_AUDIT.md:AGENT4_LEAN_AUDIT.json",
+    "results/general/three_block_symmetric_complement_convergence/LEAN_AUDIT.md:AGENT3_LEAN_SOURCE_AUDIT.json",
+    "results/general/three_block_symmetric_complement_convergence/LEAN_AUDIT.md:AGENT3_BOTH_BUILD_RECONCILIATION.json",
+    "results/general/three_block_symmetric_complement_convergence/LEAN_AUDIT.md:ROOT_FINAL_GATES.json",
+    "results/general/three_block_symmetric_complement_convergence/LEAN_AUDIT.md:AGENT3_FINAL_GATES.json",
+    "PROBLEM.md:results/general/diagonal_dominant_symmetric_convergence/REPORT.md",
+    "PROBLEM.md:results/general/three_block_symmetric_complement_convergence/FORMAL_REPORT.md",
+    "PROBLEM.md:results/general/three_block_symmetric_complement_convergence/FORMAL_REPORT.md",
+    "results/general/research_status/REPORT.md:../three_block_symmetric_complement_convergence/FORMAL_REPORT.md",
+    "results/general/research_status/REPORT.md:../diagonal_dominant_symmetric_convergence/REPORT.md"
+  ],
+  "core16_pins_held": true,
+  "README_held": true,
+  "scope": "Actual structuredblockbase andderivedambientopennearbydata ONLY; no a1 or generalrank3 claim.",
+  "root_live_handles": []
+}

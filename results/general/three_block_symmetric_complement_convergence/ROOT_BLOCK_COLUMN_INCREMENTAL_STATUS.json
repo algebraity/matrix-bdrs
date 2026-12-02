@@ -1,0 +1,54 @@
+{
+  "recorded_utc": "2026-11-17T07:57:48.477899+00:00",
+  "owner": "Root",
+  "purpose": "NEW finite-generic block-column algebra corrected denominator unfolding",
+  "source": "lean/general/three_block_symmetric_complement_convergence/BlockColumnAlgebra.lean",
+  "source_sha256_at_start": "6150d6131ccf574c7b7cbf02c7acb2e5483c2450cfa5628a5ae7735b73a8ee57",
+  "session_id": 71998,
+  "status": "TERMINAL_CONSUMED",
+  "previous21209": "TERMINAL_EXIT1_CONSUMED",
+  "actual_exit_code": 0,
+  "consumed_utc": "2026-11-17T07:58:02.693838+00:00",
+  "source_lines": 149,
+  "object_sha256": "626939546f3fbf34b7479138228506858e51012b1b38ea0b938435d4e7e09341",
+  "object_path": ".work/lean/BlockColumnAlgebra.olean",
+  "diagnostics": [],
+  "all_actual_printed_named_axioms": {
+    "BDRS.ThreeBlockComplement.columnPush_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ThreeBlockComplement.column_rowDen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ThreeBlockComplement.column_colDen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ThreeBlockComplement.column_sinkhorn_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ThreeBlockComplement.column_push_sinkhorn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ThreeBlockComplement.column_sinkhorn_image": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BDRS.ThreeBlockComplement.column_lift_extrap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "formal_status": "Incremental module PASS only; full independent new-body gates and TWO whole canonical cold builds remain pending."
+}

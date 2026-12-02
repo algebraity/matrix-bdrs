@@ -1,0 +1,17 @@
+{
+  "status": "PASS_FULL_BODY_PREREAD_WITH_FORCE_POTENTIAL_BODY_PENDING",
+  "reviewer": "Agent4",
+  "reviewed_utc": "2026-11-17T04:54:50.664448+00:00",
+  "pin": {
+    "path": "lean/3x3/diagonal_trace_convergence/TraceDetection.lean",
+    "sha256": "fd8ddfc7faf79825fe05490975a83ff9371c8f3ec9b5a8a13b786260864427d8",
+    "lines": 66
+  },
+  "checks": [
+    "Entire actual detector body read. Tail positions and force recurrence derive finite-kinematics hypotheses on the SAME shifted block; correct FIRST outgoing state is s+1, while positions use endpoints0,N.",
+    "Given the separately proved actual_small_force_storage interface, actual storage<=tau/2 plus derived outgoing5/4096 controls energy<=tau with no hidden future-velocity or position premise.",
+    "Contraposition for a terminal-avoiding history yields an above-d force inside EVERY declared N-block; the reviewed full-log entropy floor and nonnegative other entropies give d\u00b2/72 for the FULL block.",
+    "The imported TraceForcePotential actual source body is not yet audited here. Its complete before-code route3e5b has already passed, but full family closure must review the implemented body and pin its actual dependency."
+  ],
+  "execution": "Complete source/hash and hand semantics only; no compiler/import/test/numerical execution."
+}

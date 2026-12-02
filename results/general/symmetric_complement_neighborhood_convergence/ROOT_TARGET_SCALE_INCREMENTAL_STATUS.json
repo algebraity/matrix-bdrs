@@ -1,0 +1,22 @@
+{
+  "recorded_utc": "2026-11-17T07:20:05.368519+00:00",
+  "owner": "root",
+  "status": "PASS_INCREMENTAL_ONLY",
+  "source": "lean/general/symmetric_complement_neighborhood_convergence/ComplementTargetScale.lean",
+  "sha256": "b1078fe97a55fa96a29080b0ae0e24c7e746ef1146f7d47ab4c8784020927003",
+  "lines": 55,
+  "owned_compiler_session": 59014,
+  "actual_exit_code": 0,
+  "terminal_consumed": true,
+  "log": ".work/root-complement-target-scale-v1.log",
+  "diagnostics": [],
+  "named_tops_exact_standard_three": [
+    "BDRS.ComplementNeighborhood.uniform_logColumnMap_eq",
+    "BDRS.ComplementNeighborhood.uniform_logPairMap_eq",
+    "BDRS.ComplementNeighborhood.complement_uniform_fixed_column",
+    "BDRS.ComplementNeighborhood.complement_uniform_all_pairs_attracted"
+  ],
+  "route_sha256": "fe1a9d5c1cd26541af758fb4f582f820ff9bad73f64d825e2f253e13614e83ea",
+  "all_three_saved_route_gates_preceded_code": true,
+  "whole_neighborhood_formal_theorem_claimed": false
+}

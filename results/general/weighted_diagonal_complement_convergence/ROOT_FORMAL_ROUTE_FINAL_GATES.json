@@ -1,0 +1,40 @@
+{
+  "recorded_utc": "2026-11-17T10:12:50.376367+00:00",
+  "status": "CLOSED_ALL_THREE_FULL_BEFORE_CODE_MATHEMATICS_AND_ACTUAL_API_ROUTE_GATES",
+  "route": {
+    "path": "proofs/general/weighted_diagonal_complement_convergence/FORMAL_ROUTE.md",
+    "sha256": "702cf21983984d82601e54ccd1920b097e86944c6b6bc797b558bbb607f3f5f6",
+    "lines": 568,
+    "sections": 15
+  },
+  "peers": {
+    "ROOT_FORMAL_ROUTE_AUDIT.json": {
+      "sha256": "c95c2fe58d2846637470c1833de22ab7e14a5a6b3b206361ada0037c31857d06",
+      "status": "PASS_FULL_FIFTEEN_SECTION_568_LINE_MATHEMATICS_AND_ACTUAL_PROJECT_INSTALLED_API_BEFORE_CODE_ROUTE_GATE",
+      "recorded_utc": "2026-11-17T10:12:50.376367+00:00"
+    },
+    "AGENT2_FORMAL_ROUTE_AUDIT.json": {
+      "sha256": "8f5c81834beaa06148eec6ad0abc06d1db0020f7376ae0498b9690bb485d7973",
+      "status": "PASS_FULL_FIFTEEN_SECTION_MATHEMATICAL_ACTUAL_INSTALLED_API_AND_SAME_ORIGINAL_BEFORE_CODE_REVIEW",
+      "recorded_utc": "2026-11-17T10:03:53.789434+00:00"
+    },
+    "AGENT4_FORMAL_ROUTE_AUDIT.json": {
+      "sha256": "790ba7fc2b3f4c05ee517b5c5276a277428f7d65909815c009f8d7b5f4982054",
+      "status": "FULL_15_SECTION_BEFORE_CODE_MATHEMATICAL_SEMANTIC_AND_ACTUAL_API_REVIEW_PASS",
+      "recorded_utc": "2026-11-17T10:06:39.015295+00:00"
+    }
+  },
+  "new_Lean_files_at_gate_close": [],
+  "actual_API_pins_checked": 47,
+  "old_reference_entries_held": 1064,
+  "README_held": true,
+  "ownership": {
+    "Root": [
+      "ONLY NEW WeightedComplementMerge.lean with exact Section8/9/15 interfaces",
+      "ONLY NEW WeightedComplementCommonPair.lean pure finite-label Section7/15 interface"
+    ],
+    "Agent3": "ALL other new actual response/geometry/induction/original/gauge/rank/signed clients"
+  },
+  "root_live_handles": [],
+  "next": "Implementation permitted ONLY inside full reviewed route; all final source/body/driver and TWO independent whole emptycache builds remain required for formalpromotion."
+}

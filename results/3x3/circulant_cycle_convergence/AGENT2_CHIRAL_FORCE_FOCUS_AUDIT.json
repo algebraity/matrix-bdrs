@@ -1,0 +1,30 @@
+{
+  "recorded_utc": "2026-11-17T07:57:17.714518+00:00",
+  "reviewer": "Agent2",
+  "status": "PASS_FULL_SEVEN_SECTION_ANALYTIC_AND_CORRECTED_SCOPE_REVIEW",
+  "source": "proofs/3x3/circulant_cycle_convergence/CHIRAL_FORCE_FOCUS.md",
+  "sha256": "78a33e549db88a3793163fd668ae6dc7506f30b605a0376ff86a7bad9d1441cd",
+  "sections_read": 7,
+  "lines_read": 370,
+  "archive": {
+    "path": ".work/agent4-chiral-force-focus-initial-bac239b0.md",
+    "sha256": "bac239b0e5b96b85df51dc78fe06a29d3261df80ce8bf3a55375205740cc97aa",
+    "role": "Preserved initial source with inapplicable two-row convergence citation; final replaces that argument."
+  },
+  "checks": [
+    "Recomputed C action in the fixed orthonormal plane, Im(lambda^3), mu and determinant; the SAME physical chirality has the stated orientation.",
+    "Independently derived all three finite third-moment averages, F cubic gradient B, entropy gradient coefficients, actual output inverse V and Im(beta)=Im(B)/mu^3. Bare input and actual output charts remain distinct.",
+    "Actual force composition gives Im(Cforce)=-alpha*Im(lambda^3)/(2*mu^3); the quadratic near-identity normal-form correction is purely a frequency term, so ell and the auxiliary focus sign are correct.",
+    "C3 averaging of a positive C2 scalar integrating factor removes its linear term and makes its quadratic term radial; the remaining divergence 4*m0*ell*r^2 cannot vanish. This is stronger than an unjustified nonzero-curl shortcut.",
+    "Static small-circle work and all complex coefficients at t=1/2,s=1/4 independently checked. This is an auxiliary-force obstruction, not an actual BDRS trajectory.",
+    "Final corrected Section6 recomputes exact likelihood spread8 and proves TV<=1/2 using only the displayed finite tilt inequality. Both literal U and V kernels satisfy the bound at every input, so actual ordinary log response contracts oscillation by1/4 and actual inertial pair histories contract every two steps by3/4.",
+    "Canonical original Q0=1/v,Q1=ones and unchanged R1 completion restore arbitrary original total C, positive factors and BOTH uniform margins. The two-row-only676/25 theorem is explicitly not used.",
+    "Read complete initial-to-final diff: only introductory attribution and the Section6 example-convergence justification changed. Actual coefficient, focus and integrating-factor mathematics is unchanged. Small-epsilon coefficient asymptotics and all nonconvergence limitations remain explicit."
+  ],
+  "dependency_pins": {
+    "proofs/general/two_reversible_row_metrics/RANK_FREE_FIXED_TARGET_SLOW_WORK.md": "a1b46be3bf44d9abd3ac32d5b6bcc3bb73facfcd44cc96764aa50345fd108aa1",
+    ".work/agent2-circulant-chiral-transport.md": "c075335c5086bc7cb7aeff23d0f77c2e4c93e0c8f819a6fc31cba37ec05a6fff"
+  },
+  "scope": "Actual local force/focus and positive scalar integrating-factor obstruction for strictly positive chiral circulants. One literal example has an independent all-shape overlap convergence proof. No actual BDRS cycle, unrestricted3x3 convergence, cumulative work payment, numerical evidence or formal closure is asserted.",
+  "execution": "Read-only proof/diff/source hashing and audit serialization only; no project import, numerical calculation, orbit, solver, interval control or compiler."
+}

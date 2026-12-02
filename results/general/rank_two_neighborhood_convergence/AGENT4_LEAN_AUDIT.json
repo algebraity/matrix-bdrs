@@ -1,0 +1,210 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-17T01:36:05.990436+00:00",
+  "reviewer": "Agent4",
+  "manifest_sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+  "all_29_new_source_bodies_full_read": true,
+  "new_source_lines_full_read": 2530,
+  "new_sources": {
+    "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean": {
+      "sha256": "994f1e0ecb38e8c5f63aee4a9444b01bdf2d74abfeeb1ec5e1cfcb5c1bbfecdf",
+      "lines": 123
+    },
+    "lean/general/rank_two_neighborhood_convergence/PhysicalSmoothFamily.lean": {
+      "sha256": "05253e4536d2848108c49c5e81167c523536b106d4f26c883050ac2291028c02",
+      "lines": 91
+    },
+    "lean/general/rank_two_neighborhood_convergence/PhysicalPairSmooth.lean": {
+      "sha256": "448165befdaa02aaf60c87a2da4bef07ffef6926b07bc7405732fd85ce160160",
+      "lines": 58
+    },
+    "lean/general/rank_two_neighborhood_convergence/CoordinateConjugacy.lean": {
+      "sha256": "383718b8e9c4dd1f7e48fec01f80b4afe15b775326f183d543ce59ee7164596c",
+      "lines": 54
+    },
+    "lean/general/rank_two_neighborhood_convergence/ConjugatedPhysicalFamily.lean": {
+      "sha256": "45e7390a533f7e631634c83ced2cd9f6655f43150a750a5b44d678073299c0a2",
+      "lines": 45
+    },
+    "lean/general/rank_two_neighborhood_convergence/UniformAbsorber.lean": {
+      "sha256": "03f2b6f65d5735597720e89771a16204031b67efb3d51bd6433325ca9c6cc874",
+      "lines": 127
+    },
+    "lean/general/rank_two_neighborhood_convergence/ParameterBox.lean": {
+      "sha256": "e3fe1f85f1f428649f850e3b831010420953242d6c3247817d5524b8f1f20e1a",
+      "lines": 131
+    },
+    "lean/general/rank_two_neighborhood_convergence/CompactFiniteEntry.lean": {
+      "sha256": "21807b5ee669d8f75c4987a43ba6ac56796a921611bccccc77148f2116c6acf8",
+      "lines": 64
+    },
+    "lean/general/finite_iterate_convergence_certificate/FixedPowerConvergence.lean": {
+      "sha256": "afdd3e8eabad1857d61342c8bc3dafc7586944237f409da0e5fb718d9f0ce870",
+      "lines": 104
+    },
+    "lean/general/rank_two_neighborhood_convergence/FixedBallAttraction.lean": {
+      "sha256": "4102f2e027b548cf2d5d11dc70fc3e9b64fbcc22571c12d6db15d31230913941",
+      "lines": 42
+    },
+    "lean/general/rank_two_neighborhood_convergence/GenericNeighborhood.lean": {
+      "sha256": "b3326c0a18d0aed8cd960d3931ee0a4fe3e053c76aab33e26d04e21bcb0f7ae4",
+      "lines": 105
+    },
+    "lean/general/rank_two_neighborhood_convergence/PhysicalLogDerivative.lean": {
+      "sha256": "2fbcf611dd17602e1126f6ff4bb85388895fd1bf9d2e198c0b7742d0d5be4533",
+      "lines": 80
+    },
+    "lean/general/rank_two_neighborhood_convergence/BalancedDerivative.lean": {
+      "sha256": "c233e39b4eb2f18467de319a58bb2dc00e657ad268cf642b2a1a2288a6efb072",
+      "lines": 101
+    },
+    "lean/general/rank_two_neighborhood_convergence/BalancedSymmetric.lean": {
+      "sha256": "92e6f1f387587fc7737894bca233c40fbe2d9428253b804c4544d920db8fbc6d",
+      "lines": 65
+    },
+    "lean/general/rank_two_neighborhood_convergence/PositiveStochasticSpectrum.lean": {
+      "sha256": "c3c03b3142afd9a64670ed3bb06779d8fbfa7df37f348ac61a0bf0d077003da1",
+      "lines": 67
+    },
+    "lean/general/rank_two_neighborhood_convergence/BalancedMeanZero.lean": {
+      "sha256": "6816cc9172eecbd7baa794df1f09765682150a89066540f38dbf208876f412f7",
+      "lines": 126
+    },
+    "lean/general/rank_two_neighborhood_convergence/WeightedAnchorCoordinates.lean": {
+      "sha256": "f7e6ed65994794405975d197dadf0eda7cbb692bcd8d5ff6a11f7aaab50bffae",
+      "lines": 127
+    },
+    "lean/general/rank_two_neighborhood_convergence/AnchoredPairDerivative.lean": {
+      "sha256": "cc075332b509187a6d76ad35b946397b35b1fec3e75151c8f8fc3a86c3693104",
+      "lines": 93
+    },
+    "lean/general/rank_two_neighborhood_convergence/ModalEnergy.lean": {
+      "sha256": "452b21ca9d5ef8b2c95b401398643e8fd9d45ab136b3e3d1773b1f35980075d6",
+      "lines": 90
+    },
+    "lean/general/rank_two_neighborhood_convergence/ModalCoordinates.lean": {
+      "sha256": "5695a52d22ac461299d7d4aad68476aec391d6673878dafbd461e23d3f6c5704",
+      "lines": 91
+    },
+    "lean/general/rank_two_neighborhood_convergence/BalancedSpectralCoordinates.lean": {
+      "sha256": "ea7d3fc19f1b61b22f07e1cf7b8aad1579634e0ea874d65e5c0cbfa929b652d6",
+      "lines": 85
+    },
+    "lean/general/rank_two_neighborhood_convergence/WeightedDerivativeConjugacy.lean": {
+      "sha256": "231faaf6938dbd501d7df8f5857874b7085d82ad50194765d04a60cfdca37424",
+      "lines": 120
+    },
+    "lean/general/rank_two_neighborhood_convergence/RankTwoAllPairs.lean": {
+      "sha256": "7f50ed14aa40ce35a4fc8358cc40892189b3bb367b8219d18da37b1ea17794a4",
+      "lines": 97
+    },
+    "lean/general/rank_two_neighborhood_convergence/PositiveFixedDirection.lean": {
+      "sha256": "4a2c1470b9141984f8e8ea5a7474bdf540378bbd331eba0b3bbff223e5f58b9a",
+      "lines": 83
+    },
+    "lean/general/rank_two_neighborhood_convergence/RankTwoGlobalAttraction.lean": {
+      "sha256": "2ff4abc3bb2c27e256f30d34f86a3f634a169e6ce949343da86bfa94e88c0ef2",
+      "lines": 50
+    },
+    "lean/general/rank_two_neighborhood_convergence/PhysicalLocalCoordinates.lean": {
+      "sha256": "88a649a40fa16b15e0fc3822257a33d10fe5f206cb899f12a9cd6b06f46d545c",
+      "lines": 50
+    },
+    "lean/general/rank_two_neighborhood_convergence/PhysicalNeighborhood.lean": {
+      "sha256": "6f33a5bc44945b5749a5f667c2d66bebf6c27b7fff236515edc121cb873e675d",
+      "lines": 95
+    },
+    "lean/general/rank_two_neighborhood_convergence/OriginalNeighborhood.lean": {
+      "sha256": "477e9d46a3fe9015a217fa32b651617a0cfa2eff882cf4abff474c926f33026a",
+      "lines": 82
+    },
+    "lean/general/rank_two_neighborhood_convergence/UniformNeighborhood.lean": {
+      "sha256": "51ccdb09218fdef5f72915f31bd733235da53e2c96d03bc07cc3ac9a0354832f",
+      "lines": 84
+    }
+  },
+  "per_source_semantics": {
+    "AnchoredLogDynamics": "One fixed anchored space; exact cumulative recurrence and arbitrary positive current/previous history; log limit/fixed direction without dropping original prefix.",
+    "PhysicalSmoothFamily": "Actual full raw (K,r,c,state) joint C1 derived on positive domain, including rank-deficient matrices.",
+    "PhysicalPairSmooth": "Actual CURRENT-first pair family, actual Frechet derivative and its joint continuity; no rank or equal-total hypothesis needed for projective dynamics.",
+    "CoordinateConjugacy": "Fixed continuous linear frame transports iterates, attraction, actual derivatives and operator norm bound.",
+    "ConjugatedPhysicalFamily": "Conjugated actual family is joint C1 and actual state derivative continuous with ONE base frame.",
+    "UniformAbsorber": "Uniform positive output ratios/log ball, compact convex common pair absorber after TWO updates, row target positivity sufficient.",
+    "ParameterBox": "Positive ambient open raw parameter box from finite min/max; common absorber and joint conjugated family derived on box subtype.",
+    "CompactFiniteEntry": "Finite subcover plus invariant OPEN target gives common entry time; generalized tube lemma transfers one finite iterate uniformly to nearby parameters.",
+    "FixedPowerConvergence": "Explicit conditional generic finite-power contraction helper; all residues and restricted complete closed basin handled. No arithmetic checker bound.",
+    "FixedBallAttraction": "Fixed-center Lipschitz plus small center drift DERIVE selfmap, unique attracting fixed point in half ball; no supplied nearby fixed point.",
+    "GenericNeighborhood": "Derives common local ball/center drift, compact finite entry and perturbed all-history attraction from explicit generic premises.",
+    "PhysicalLogDerivative": "Actual C1 first established, old exact directional posterior formula then identifies full Frechet log derivative and strict positive stochastic channel.",
+    "BalancedDerivative": "At literal positive balanced scaling derives reversible Gram channel from the SAME K,r,c and scaling factors.",
+    "BalancedSymmetric": "Actual channel similar via positive sqrt(c) to symmetric PSD finite Gram operator; fixed weighted constant mode proved.",
+    "PositiveStochasticSpectrum": "Strict averaging excludes eigenvalue>=1 on nonconstant real modes; positive weighted mean-zero nonzero vectors are nonconstant.",
+    "BalancedMeanZero": "Restricts actual PSD operator to sqrt(c)-orthogonal mean-zero space and derives every projective eigenvalue<1.",
+    "WeightedAnchorCoordinates": "Explicit positive weighted anchored/mean-zero linear bijection, actual total sum(c) retained, no eigenvalue division.",
+    "AnchoredPairDerivative": "Actual balanced pair derivative exactly (2A,-A;I,0) on fixed anchored space, with CURRENT-first signs/order.",
+    "ModalEnergy": "Exact modal quadratic identity/contraction, with positive d retaining l=0 nilpotent lag mode.",
+    "ModalCoordinates": "Invertible shear/sqrt scale realizes modal energy as Euclidean norm; derives strict contraction frame including zero eigenvalues.",
+    "BalancedSpectralCoordinates": "Actual self-adjoint spectral basis; max inserts0 so empty projective spectrum/one column handled; derives one fixed strict contraction frame.",
+    "WeightedDerivativeConjugacy": "Actual c-stationary channel intertwines weighted anchored and self-adjoint modal operators, then full inertial pair frame.",
+    "RankTwoAllPairs": "Applies frozen rank theorem to M=K diag(Q1), v=Q1/Q0; exact R3 output row ratios recover SAME K full arbitrary-pair profile limit.",
+    "PositiveFixedDirection": "Strict max-ratio weighted-average proof derives unique normalized positive fixed direction for every positive K.",
+    "RankTwoGlobalAttraction": "Derives one common balanced direction and attraction of EVERY anchored pair from rank<=2; no current-one slice or common-limit premise.",
+    "PhysicalLocalCoordinates": "Constructs balanced positive scaling from actual fixed column; all Gram/spectrum/local frame premises derived, independent of rank.",
+    "PhysicalNeighborhood": "Combines actual C1, fixed frame, common absorber and all-pairs base to ambient OPEN raw parameter neighborhood; nearby rank unrestricted.",
+    "OriginalNeighborhood": "Uses literal original_has_recurrence seed and R1_original, retaining SAME nearby K, arbitrary positive v, unnormalized equal-total r,c and both limiting margins.",
+    "UniformNeighborhood": "Qualitative fixed-coordinate norm radius and uniform positive thickening of any SUPPLIED COMPACT positive rank<=2 equal-total data family; nearby convergence conditional on equal totals, positivity unconditional."
+  },
+  "actual_top_scope": "Every positive ordinary rank<=2 base and positive equal-total base targets has an ambient OPEN joint raw(K,r,c) neighborhood attracting ALL actual anchored pair histories. SAME-original nearby equal-total data with arbitrary positive start converge to positive SAME-K scaling with BOTH ORIGINAL unnormalized margins. Qualitative norm radius and compact-source-family tube are included.",
+  "checked_principal_chain": [
+    "Actual all-pairs R3 gauge and strict unique fixed direction",
+    "Joint actual Frechet C1 raw parameter/state family",
+    "Balanced reversible PSD channel; projective spectrum in[0,1)",
+    "Zero-safe fixed modal frame; no positive spectral lower bound",
+    "One fixed-center ball/center drift/Banach; nearby fixed point derived",
+    "One positive common compact TWO-step absorber",
+    "Compact finite entry and joint finite-iterate transfer, all histories",
+    "Ambient openness from open positive-box subtype",
+    "SAME-original deterministic prefix and original common total",
+    "Supplied COMPACT positive rank-two family uniform distance tube"
+  ],
+  "scope_limits": [
+    "No universal full-rank-three convergence theorem",
+    "No explicit numerical radius or convergence rate",
+    "No Frobenius or smallest-singular-value formal specialization",
+    "No production interval checker/evaluation or accepted finite cover binding",
+    "FixedPowerConvergence retains explicit generic contraction hypotheses; not a physical certificate by itself",
+    "Actual original convergence concludes nearby equal-total targets; raw ambient projective theorem can include unequal totals"
+  ],
+  "driver_full_read": "code/general/rank_two_neighborhood_convergence/check_lean.sh",
+  "generic_runner_full_read": "code/general/lean/check.sh",
+  "driver_source_order_matches_all_123_modules": true,
+  "all_132_frozen_file_pins_match": true,
+  "all_180_local_import_edges_checked_and_dependency_ordered": true,
+  "all_16_declared_tops_exist_and_have_axiom_print_commands": true,
+  "no_sorry_admit_sorryAx_or_new_axiom_constant_declarations": true,
+  "allowed_axioms_manifest": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "inherited_frozen_packages_checked": [
+    {
+      "manifest": "results/general/rank_two_arc_reflection/CHORD_LEAN_SOURCE_MANIFEST.json",
+      "sha256": "3254f594d69ad1a3b8f7b23b7048f521597a743af40faac2dade5ba7c0ba1e65",
+      "prior_pins_verified": 100
+    },
+    {
+      "manifest": "results/2xn/global_arc_reflection/CHORD_LEAN_SOURCE_MANIFEST.json",
+      "sha256": "26a2170fecbc88d0baa4973f6e09474677a8aac2b58b22fa64953ce75cb17ae1",
+      "prior_pins_verified": 85
+    },
+    {
+      "manifest": "results/general/biased_tropical_limit/ABSTRACT_LEAN_SOURCE_MANIFEST.json",
+      "sha256": "405b3169d25a1fdc5d3fdc473524f8c33ecf9773d4d456a33cb0c74c6cc10aee",
+      "prior_pins_verified": 11
+    }
+  ],
+  "all_196_prior_manifest_entries_match": true,
+  "execution": "Complete source/driver/doc reads, hand mathematical/API audit and stdlib hashing/text graph checks only. No source import, compiler, Lean replay, arithmetic/interval/control/trajectory/solver execution.",
+  "compile_scope": "All incremental and independent cold-rebuild outcomes remain separately owned by Agent3/root; no new compile or axiom-check runtime claim made in this audit."
+}

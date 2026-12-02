@@ -1,0 +1,29 @@
+{
+  "recorded_utc": "2026-11-17T02:43:56.509686+00:00",
+  "reviewer": "root",
+  "status": "PASS_FULL_EIGHT_SECTION_MATH_AND_INSTALLED_API_ROUTE_REVIEW_BEFORE_ANALYTIC_ENTRY_CODE",
+  "source": "proofs/general/finite_iterate_convergence_certificate/FORMAL_EXPLICIT_DIAGONAL_ENTRY_ROUTE.md",
+  "sha256": "8cb4c667a7fe1720304515f07e10c4c0fae9c7aa4e6b6e20c3487306f5eedd1d",
+  "lines_read": 285,
+  "sections_read": 8,
+  "checks": [
+    "Final theorem requires all independent real diagonal increments<=2^-24, all positive original starts and arbitrary positive original uniform total; actual all-pairs entry is discharged by explicit322 witness.",
+    "Read actual existing TerminalOriginalBasin original_uniform_converges_of_entry signature: SAME kernel/original v/BOTH C/3 margins/positive factors, with explicit all-log-pairs entry premise. Route discharges exactly that premise.",
+    "Read actual_two_step_absorption signature: positive signedDomain, all independentd in[0delta], delta<=1/2 -> FULLsourceBox after2. No arbitrary-pair source-box assumption substituted.",
+    "Derived base physical quotient/reciprocity/monotonicity and exact N,D,H,G identities match d151. Rational positivity derives every denominator; U=1 avoids division by U-1.",
+    "Full residual beta^2 and parameter(1+delta)^2 allowance, chi polynomial/positivity and b,c comparisons agree. BOTH residual coordinates and independentdi retained.",
+    "Nested two-step envelopes/160 blocks and exact finite powers give320; actual absorption adds2 ->322; original n+1 matrix reconstruction is not called finite-time balance.",
+    "Installed monotoneOn_of_deriv_nonneg/antitoneOn_of_deriv_nonpos signatures require convexity, continuity, interior differentiability and actual derivative signs; all are supplied by positive rational physical maps.",
+    "Installed Function.iterate_add_apply/iterate_mul signatures implement actual paired iterate arithmetic. Existing actual local/signed/original foundation must fully compile and remain in final source/cold closure.",
+    "No printed Python PASS/digest/semanticcover axiom; specialized production graph binding remains separate. Prior frozen132/20/26 source packages remain unchanged."
+  ],
+  "installed_api_sources": [
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/MeanValue.lean:412",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/MeanValue.lean:481",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Logic/Function/Iterate.lean:76",
+    "lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalOriginalBasin.lean:56",
+    "lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalSignedAbsorber.lean:91"
+  ],
+  "compiler_or_numeric_executions": 0,
+  "complete_specialized_formal_result_claimed": false
+}

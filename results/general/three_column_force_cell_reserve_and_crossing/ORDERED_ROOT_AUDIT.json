@@ -1,0 +1,26 @@
+{
+  "recorded_utc": "2026-11-17T15:05:48.264717+00:00",
+  "reviewer": "Root",
+  "status": "FULL_FOUR_SECTION_162_LINE_ACTUAL_ORDERED_HALF_CELL_MERGED_TARGET_COEFFICIENT_SIGNED_EDGE_EQUAL_GAP_AND_SCOPE_PASS",
+  "source": {
+    "path": ".work/agent4-ordered-retained-force-cell.md",
+    "sha256": "d7e9f303bd6a70645afdd0179c4df21774e0b027d9150fd10459cd4233fe0220",
+    "sections": 4,
+    "lines": 162
+  },
+  "read_scope": "All162 lines read. Root independently reconstructed the merged target bound for both signs from the stated whole-marginal order before reading the source, then rederived all scalar and zero-gap powers and old-energy cancellation. No mathematical program or compiler.",
+  "checks": [
+    "1: Samephysicalpositive m-by-3/r,c/actualn>=3 Fenchelselectedp/u/v/DP, noPsi inverse ornewtarget. Oldbranchcenteri tau, nexttwoforcesi,j sameweak signandk opposite, actualdw>=0 andoldvelocitytw>=dw/2 explicit.",
+    "2: Forpositivecenter rawordergivesfi/ci>=fj/cj, hencehi>=log(1+delta/(ci+cj)); negativekexactlog(1-delta/ck), 0<delta<ck. Integral1/[t(1-t)] overck-delta..ck givesds>=4delta.",
+    "2: Fornegativecenter rawordermeans |fi|/ci>=|fj|/cj; hi<=log(1-delta/(ci+cj)), positivekexactlog(1+delta/ck), 0<delta<ci+cj. Correct complementarybinaryintegral overM-delta..M givesds>=4delta. BOTHcases deriveinflatedretainedsharedw=delta/ds<=1/4 WITHOUT falseendpointflowbound orforcefractionguard.",
+    "3: DirectsignedforcepowersandJ=Fs ds+Fw dw independentlycheckedforBOTHoldorientations. NegativeFw=-|fj| retained. Actualgapnext=t-d usesoldvelocityandNEXTrawh withcenteringcancels.",
+    "3: Ifdw>0 wrongsignedweight-a andtw>=dw/2 allowexacttwoscalarregimes. Dwrong>=beta dw\u00b2/8=dw\u00b2/32, noall-realmonotonicityclaimfornegativeweight andnomagnitudeboundused.",
+    "3: Ifdw0 doNOTdivide; wrongkineticunchanged andDwrong=-Fw tw>=0 fromtw>=0. SignedpoweridentityremainsEXACTwithFwdw0 evenwhencrossingforceisnonzero. CommonsharedidentitycancelsactualDeltaP andgivesfullJ/2+DP+Dshared+Dwrong.",
+    "4: EarlierforcefractionguardimpliesSTRICTraworder, sooldregimeincluded. Neworderconditionequivalentrelativeforcesratio<=cj/ci; uniformallowsratio<=1 vsold.5, truewholeorderedhalfcell ratherthanabsoluteamplituderadius.",
+    "4: Bothraworderandvelocityguardstillobservedhypotheses, neitherautomaticpolicy norfullS-Dbudget. AdmissiblebranchalphaJeffreserveNOTappliedtosignedoldbranch. Allsameactualtargets/past retained; noPSDretainedmass/componenthistory/futureentry/generalconvergenceclaim."
+  ],
+  "mathematical_gap_found": false,
+  "mathematical_program_solver_CAS_compiler_numeric_execution": false,
+  "metadata_integrity_only": true,
+  "scope": "Generalactual m-by-3 orderedhalf-cellstepmayretainoldfixedbranchunderobservedvelocityguard andpayfullJeff/2+DP+wronggapreserve; no automaticcrossingcoverage or globalS-Dabsorption."
+}

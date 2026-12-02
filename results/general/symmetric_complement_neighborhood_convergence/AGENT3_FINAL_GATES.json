@@ -1,0 +1,74 @@
+{
+  "recorded_utc": "2026-11-17T07:39:58.346054+00:00",
+  "status": "CLOSED_COMPLETE_FORMAL_THREE_BODY_ALL_SOURCE_GATES_AND_TWO_INDEPENDENT_EMPTY_PROJECT_CACHE_WHOLE142_REBUILDS",
+  "manifest_sha256": "80a6e0440329db5ba1cb249c32a73832adaf320916f11e24ff6202b695dbd7a6",
+  "new_source_bodies": 3,
+  "new_source_lines": 207,
+  "frozen_files_each_main_and_two_copies": 153,
+  "ordered_zero_exit_modules_and_objects_each": 142,
+  "actual_local_import_edges": 215,
+  "actual_author_terminal_session_consumed": 82282,
+  "author_actual_exit_code": 0,
+  "actual_root_terminal_session_consumed": 59447,
+  "root_actual_exit_code": 0,
+  "all_142_objects_and_whole_logs_byte_identical": true,
+  "raw_allowed_axiom_reports_each": 380,
+  "unique_allowed_axiom_reports_each": 378,
+  "named_tops_each_exact_standard_three": 7,
+  "duplicates": "Two inherited chordProjection_length_comparison_left/right reports, each repeated twice with identical allowed axiom sets.",
+  "log_sha256": "eb5536bdb72f53008f16c13908bd8f84ee4b02b7b918da2920f68b01f18cda28",
+  "author_rebuild_interval_utc": {
+    "started_utc": "2026-11-17T07:27:10.194186+00:00",
+    "stopped_utc": "2026-11-17T07:35:23.508836+00:00"
+  },
+  "root_rebuild_interval_utc": {
+    "started_utc": "2026-11-17T07:28:46.822619+00:00",
+    "stopped_utc": "2026-11-17T07:37:00.550359+00:00"
+  },
+  "references": {
+    "LEAN_SOURCE_MANIFEST.json": "80a6e0440329db5ba1cb249c32a73832adaf320916f11e24ff6202b695dbd7a6",
+    "AGENT3_LEAN_REBUILD.json": "0c4665abcac336052e660dd7ba93900612ffb23c0742781a8085858eececf192",
+    "ROOT_LEAN_REBUILD.json": "33bee2a2a3bfe16377a0e32b98403fa46b09f208f502a994c61cdbce94beb789",
+    "ROOT_FINAL_GATES.json": "3277d337a20fb8ad48837c22c244021a4cdee594e949a0b659e7119c909c0da3",
+    "AGENT3_BOTH_BUILD_RECONCILIATION.json": "18575cb070f571dc5d8ca9ab9f7cfe6d987776ba054f5eb6ebd36a7e17dc87cd",
+    "AGENT3_LEAN_SOURCE_AUDIT.json": "21f79c5ca37960a08b0d64eaabb43b3536e39adca35968eb356c5d6810547a01",
+    "ROOT_LEAN_SOURCE_AUDIT.json": "567e44f0361cad6c36e06d1237f7a7a939229342b00ad8cce4a14fa7b1fa26af",
+    "AGENT2_LEAN_SOURCE_AUDIT.json": "000ae4beddc6c3a9e5ebe35319f43397ca34e5eeae39a1a69de4c33a394a70be",
+    "AGENT4_LEAN_AUDIT.json": "f3017fdf64b07b0a696c244706648dc6438af6261b9b076342d03fcb5c4cc369",
+    "AGENT4_LEAN_SOURCE_CHECK.json": "714815cebd81c379bd677060186c23a27fbe8104dcae7aca150182623f4ddaad"
+  },
+  "scope": "For every0<=a<1,C>0 derives an ambient open neighborhood of literal Ka and uniform base targets C/3. Each nearby positive original H/r/c at THEIR arbitrary common total, and EVERY positive original auxiliary, converges to positive factors of SAME H with BOTH individual original margins. Generic adapter base premises are ALL discharged in final literal client. No rank/symmetry/uniform-target/entry/work/energy/future-tail field. a1/block-lift/numerical radius/general positive3x3 excluded.",
+  "prior_frozen_packages_held": [
+    {
+      "manifest": "results/3x3/symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "08a6001fc7cb630386127e5cffe2919291a57c1f05e93a979651a1d5281c4f98",
+      "files_checked": 141,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/rank_two_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+      "files_checked": 132,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/symmetric_complement_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "be1bda886e58d497ac9e8b56c66a17f2d4d4a90bf5faf923c16d07c9b281d841",
+      "files_checked": 13,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/finite_iterate_convergence_certificate/TERMINAL_ENTRY_LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c9901e6d3be7fdbafd4e775415dc01393e5f47b1865d91ec4b651f9df8dab09",
+      "files_checked": 153,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/produced_posterior_kinetic_payment/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb",
+      "files_checked": 26,
+      "mismatches": []
+    }
+  ],
+  "errors": []
+}

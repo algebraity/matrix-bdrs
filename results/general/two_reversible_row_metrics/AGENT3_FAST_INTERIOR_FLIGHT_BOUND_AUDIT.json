@@ -1,0 +1,18 @@
+{
+  "recorded_utc": "2026-11-17T03:02:52.286748+00:00",
+  "reviewer": "Agent3",
+  "status": "PASS FULL BEFORE-USE MATHEMATICAL AND SEMANTIC REVIEW",
+  "source": "proofs/general/two_reversible_row_metrics/FAST_INTERIOR_FLIGHT_BOUND.md",
+  "sha256": "8cdee5d4a51790560bfa79a57b09df0aced7f176500ef57ea485f9f9838a879f",
+  "sections": 5,
+  "lines": 154,
+  "checks": [
+    "Actual positive-kernel output ratio is a positive weighted mean of fixed row ratios, giving produced log-oscillator absorber B=L+2A. SAME centered inertial recurrence has velocity update vnext=v-Plognu at the actual bare input.",
+    "All six off/diagonal bare ratios<=1/M give row diagonal>=1-2/M, incoming offweights<=1/M, hence columnnu in[1-2/M,1+2/M]. Elementary logs and orthogonal projection bound actual force norm<=8/M and coordinate force gaps<=8/M.",
+    "With actual produced current/lag prefix n>=3, a fast signed coordinate velocity gap>=h persists>=h/2 through N quiet updates when M>=16N/h. N=ceil8B/h would move produced position difference by>=4B while available width is2B, contradiction. The first nonquiet input must occur earlier; total quiet impulse<=8N/M.",
+    "Failure of quiet condition gives exact actual contact log threshold L-logM-loga; it does not fix the other coordinates/star chart. Slow Euclidean velocity comparison is only a conditional entry route, not proven eventual entry.",
+    "With fixed coefficients/h, J=ceil L^.75, M=J\u00b2, R=L^.9 make quiet condition and the separately verified dense-star finite-prefix bootstrap compatible: 6^(4J+2)*epsilon*B(expR) tends0. Persistent errors, sparse/fast transitions, switching and cumulative full-history payment remain OPEN."
+  ],
+  "numeric_symbolic_solver_or_compiler_runs": 0,
+  "global_positive_kernel_convergence_claimed": false
+}

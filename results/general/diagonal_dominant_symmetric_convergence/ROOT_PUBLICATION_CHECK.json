@@ -1,0 +1,16 @@
+{
+  "recorded_utc": "2026-11-17T08:30:33.019734+00:00",
+  "reviewer": "Root",
+  "status": "PASS_FULL16_FROZEN_ANALYTIC_PUBLICATION_CHECK_AFTER_ALL_MATHEMATICAL_GATES",
+  "manifest_sha256": "f519435d9461edba05dfbb2807f0336c3213fdd29a37244a2496db63a5c41380",
+  "source_pins_checked": 16,
+  "local_report_links_checked": [
+    "../../../proofs/general/diagonal_dominant_symmetric_convergence/PROOF.md",
+    "../../../proofs/general/diagonal_dominant_symmetric_convergence/TRACE_ENTROPY_INEQUALITY.md"
+  ],
+  "old183_block_pins_held": true,
+  "README_held": true,
+  "scope": "ALLfiniteN,J+bI,b>=0,SAMEoriginaluniformtargetsC/N/anyC/everypositiveaux plusALLpairs and exactpositivegauges; no arbitrarypositive3x3/PSD/chiralinterior statement.",
+  "formal_Lean": "PENDING",
+  "new_compiler_solver_or_numerical_execution": false
+}

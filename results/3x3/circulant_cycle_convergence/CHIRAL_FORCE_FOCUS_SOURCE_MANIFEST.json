@@ -1,0 +1,42 @@
+{
+  "recorded_utc": "2026-11-17T08:02:27.616198+00:00",
+  "status": "CLOSED_ALL_THREE_INDEPENDENT_FULL_ANALYTIC_GATES_CORRECTED_FINAL_SOURCE",
+  "scope": "Actual positive uniform-target chiral circulant force, auxiliary focus and regular positive scalar integrating-factor obstruction; explicit rational example independently globally convergent by full all-shape overlap proof. No actual BDRS counterexample, global mean-work sign, cumulative payment or unrestricted convergence claim.",
+  "files": {
+    "proofs/3x3/circulant_cycle_convergence/CHIRAL_FORCE_FOCUS.md": "78a33e549db88a3793163fd668ae6dc7506f30b605a0376ff86a7bad9d1441cd",
+    "results/3x3/circulant_cycle_convergence/CHIRAL_FORCE_FOCUS_SOURCE_RECORD.json": "41ed02697ce5fc48571614d96db5a2813afdad1ba6abde84175f6e79437e40a2",
+    "results/3x3/circulant_cycle_convergence/CHIRAL_FORCE_FOCUS_REVISION.json": "a850d715340b446620f80dd4cde4671cea10cd86c221413517025dd874a70fd6",
+    "results/3x3/circulant_cycle_convergence/ROOT_CHIRAL_FORCE_FOCUS_AUDIT.json": "bef170763ef2752806457a1e81d3e15ca753e4bd77385f1507f09b03db822da5",
+    "results/3x3/circulant_cycle_convergence/AGENT2_CHIRAL_FORCE_FOCUS_AUDIT.json": "c4af537a50786bfeac464c560af29ccd6ab14112c8a59ae7341546d19bec9089",
+    "results/3x3/circulant_cycle_convergence/AGENT3_CHIRAL_FORCE_FOCUS_AUDIT.json": "7d42a3031a6f3e25f93b48f4e8ebb8be1be80b782ae90d75958a201ab3507746",
+    "proofs/general/two_reversible_row_metrics/RANK_FREE_FIXED_TARGET_SLOW_WORK.md": "a1b46be3bf44d9abd3ac32d5b6bcc3bb73facfcd44cc96764aa50345fd108aa1",
+    "proofs/general/two_reversible_row_metrics/FIXED_TARGET_CONDITIONAL_CORRELATION_BUDGET.md": "a22167dd56e45d917135c3261c0474c53965947e1f7d5ee227a04998ccc463c4",
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+    "results/3x3/circulant_cycle_convergence/CHIRAL_FORCE_FOCUS_REPORT.md": "62837f2eb6247554dbedf659f3864515250078f1cefc9875887458309042ce42"
+  },
+  "file_count": 12,
+  "private_historical_provenance": {
+    "rejected_initial_proof": {
+      "path": ".work/agent4-chiral-force-focus-initial-bac239b0.md",
+      "sha256": "bac239b0e5b96b85df51dc78fe06a29d3261df80ce8bf3a55375205740cc97aa"
+    },
+    "rejected_initial_author_record": {
+      "path": ".work/agent4-chiral-force-focus-initial-source-record.json",
+      "sha256": "68d25fb2a18f9287fa534ec5f48c7c156267619c794d4d3012bd0c22323b9af7"
+    },
+    "prior_manual_chirality_scratch": {
+      "path": ".work/agent2-circulant-chiral-transport.md",
+      "sha256": "c075335c5086bc7cb7aeff23d0f77c2e4c93e0c8f819a6fc31cba37ec05a6fff"
+    },
+    "initial_scope_application_and_symmetric_edge_coverage": "WITHDRAWN; two-row676/25 does not apply to3x3. See final revision record. No initial source is endorsed by this packet."
+  },
+  "archive_comparison": {
+    "sections1_through5_byte_identical": true,
+    "entire_linear_damping_asymptotic_and_section7_tail_byte_identical": true
+  },
+  "execution": "Proof and source review only; no numerical/symbolic coefficient evaluation, interval, solver, compiler or trajectory experiment.",
+  "specialized_Lean": "PENDING",
+  "historical_author_record": "Preserved unchanged; its pending-review status preceded the later three final PASS receipts."
+}

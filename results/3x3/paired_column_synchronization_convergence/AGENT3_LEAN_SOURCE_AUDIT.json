@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "reviewer": "Agent3",
+  "recorded_utc": "2026-11-17T13:36:14.204006+00:00",
+  "manifest": "results/3x3/paired_column_synchronization_convergence/LEAN_SOURCE_MANIFEST.json",
+  "manifest_sha256": "1f75c0bc504993c4ff167d82b903ad250d08773899772feb1723fb8b93fa130b",
+  "full_new_body_read": true,
+  "new_bodies": 11,
+  "new_lines": 1523,
+  "module_count": 136,
+  "file_count": 155,
+  "edge_count": 205,
+  "named_top_count": 36,
+  "inherited_body_count": 125,
+  "prior_entries_with_overlap": 1292,
+  "errors": [],
+  "semantic_checks": [
+    "GlobalPairSector is a literal ALL-positive-input sign-preserving gain criterion; ties derive exact output equality. Generic arbitrary finite positive row type and arbitrary positive equal-total individual targets retained.",
+    "Generic real pairStorage applies globally at actual gain0..11/16 without an old physical tube premise; exact current/previous log gaps both tend to zero for ALL real anchored pairs.",
+    "Literal positive axis merge uses K0+K1 and actual c0+c1,c2; target-weighted tied output proves exact ordinary/log/inertial semiconjugacy. Inverse is used only on BOTH current/previous axis.",
+    "Grouped rank<=2 is proved internally, and the reviewed ALL-pairs rank-two theorem supplies a common positive normalized fixed column and attraction of EVERY axis pair.",
+    "Actual positive fixed-column contraction frame and joint C1 derive a NONZERO-center full-system Banach basin; no supplied rank/PSD/stability/local-entry premise.",
+    "Actual positive two-update compact absorber gives a cluster; synchronization places BOTH cluster coordinates on axis, its own finite forward orbit converges to common fixed column, and actual cluster-neighborhood entry gives WHOLE original pair attraction.",
+    "Literal cumulative-history transfer and original constructor/R1 preserve arbitrary raw current/previous pair, SAME original kernel/auxiliary/total, positive factors and BOTH individual margins.",
+    "For concrete positive a,e BOTH scalar halves reverse when a<1; true same-input denominators, common-background damping and exact squared numerator restore sign and derive gain(abs(a-1)/(a+1))^2. Ties/allpositivee/rankloss/indefinite cases remain.",
+    "Positive explicit root R and its quadratic/unique positivity derive q, fixed profile, unique common limit and Mstar=C/(3H)diagqKdiagq; interval1/5..5 and enhancement are thin complete clients.",
+    "Gauge/permutation exact input map transforms BOTH actual arbitrary seeds; moving sigma(2) anchor uses positive limit division. SAME original H/v output is the permuted Mstar with explicit positive C*q_sigma/(3H*d),q_sigma/f and BOTH original margins.",
+    "Root source bodies240+151 fully reviewed and unchanged; own final elaboration deltas add no mathematical or scope premise. No additional reflected/weighted analytic client is formalized."
+  ],
+  "proof_verification_note": "proofs/3x3/paired_column_synchronization_convergence/VERIFICATION.md",
+  "source_check_sha256": "4415fac3c4a83f8f62fe77d5e18bac6adf135ba58a49045c7a41e4af46282a3c",
+  "final_runtime_status": "PENDING two whole canonical cold builds; no final formal promotion from incremental checks."
+}

@@ -1,0 +1,43 @@
+{
+  "recorded_utc": "2026-11-17T13:52:50.588604+00:00",
+  "status": "COMPLETE_FULL_SPECIALIZED_FORMAL_CERTIFICATION_ALL_FINAL_GATES_CLOSED",
+  "manifest": {
+    "path": "results/3x3/paired_column_synchronization_convergence/LEAN_SOURCE_MANIFEST.json",
+    "sha256": "1f75c0bc504993c4ff167d82b903ad250d08773899772feb1723fb8b93fa130b"
+  },
+  "counts": {
+    "new_bodies": 11,
+    "new_lines": 1523,
+    "files": 155,
+    "modules": 136,
+    "edges": 205,
+    "named_tops": 36,
+    "inherited_sources": 125,
+    "prior_entries_with_overlap": 1292
+  },
+  "scope": "Generic ANY positive finite nonempty-row m-by-3 kernel at positive equal-total individual targets and arbitrary real anchored/current-previous positive pair: literal ALL-input fixed-pair sign-preserving log gain in [0,11/16] implies whole SAME-history/original convergence and BOTH margins. Concrete literal K=[[a,1,1],[1,a,1],[1,1,e]], ANY a,e>0 with (abs(a-1)/(a+1))^2<=11/16, ANY original total C>0/uniform C/3 targets, ALL positive original auxiliary: criterion derived, explicit positive root/profile/scaling limit. Includes a<1, all e>0, rank loss/indefinite matrices, interval1/5<=a<=5, old positive enhancement thin client, arbitrary positive row/column gauges and simultaneous permutations. No supplied fixed point, local basin, rank, entry, work, velocity or tail premise in concrete tops. Unrestricted positive small-shape goal remains open.",
+  "all_three_independent_full_final_source_gates": true,
+  "two_independent_unchanged_whole_canonical_empty_project_cache_builds": true,
+  "both_actual_zero_terminal_handles_consumed": true,
+  "both_full_logs_and_all136objects_byte_identical": true,
+  "raw_axiom_reports": 383,
+  "unique_axiom_names": 381,
+  "all_raw_reports_allowed": true,
+  "all36_named_tops_exact_Std3": true,
+  "receipts": {
+    "results/3x3/paired_column_synchronization_convergence/AGENT3_LEAN_REBUILD.json": "853b21b51987e4c7ba629d7383c6144b0f1a5b1ca27317d011df2a0116d3d385",
+    "results/3x3/paired_column_synchronization_convergence/ROOT_LEAN_REBUILD.json": "588ff436ac690e176eca3b94770a5c913b73349f581a9c6b3b34712efb691c37",
+    "results/3x3/paired_column_synchronization_convergence/AGENT3_LEAN_SOURCE_AUDIT.json": "178480fbe57758bc1fe86754b77359b88ca58da3c503cf42d8167353004acdba",
+    "results/3x3/paired_column_synchronization_convergence/ROOT_LEAN_SOURCE_AUDIT.json": "e87e9cf552e9cbed4c72ae3cdcefca3bef5aad78bf67daa70a36b457a56d0659",
+    "results/3x3/paired_column_synchronization_convergence/AGENT2_LEAN_AUDIT.json": "8f3ef18ea99e895b8a9adb31db45309d04ef6a6281c7ab84787ab4a892bc116c",
+    "results/3x3/paired_column_synchronization_convergence/AGENT2_FROZEN_CHECK.json": "b5ac4c9a0d9f2001c13979514690bc48119507bcb082ea6696573bf2d80b472a",
+    "results/3x3/paired_column_synchronization_convergence/AGENT4_FINAL_SOURCE_AUDIT.json": "d3f77b73500c56ebcf6ae5fd17c38811b61f046959a8cf206b3b299e3ad00270",
+    "results/3x3/paired_column_synchronization_convergence/ROOT_FINAL_SOURCE_GATES.json": "e4facf1e6e4a10b36f6c9c455e25cff556bdc4b91dc64350601a1cef688aa52e",
+    "results/3x3/paired_column_synchronization_convergence/ROOT_FINAL_GATES.json": "598dc60f657a114feaa26e47c445a364f8c6e1e421dbf031143b61399e5a9704",
+    "results/3x3/paired_column_synchronization_convergence/AGENT3_BOTH_BUILD_RECONCILIATION.json": "7d4ccf1f3fe64b59d5d5a2228e762faca13dccb808066e73cba521abfe2a3881"
+  },
+  "old1292_andREADME_held": true,
+  "new_source_edit_or_extra_incremental_compile_after_freeze": false,
+  "owned_live_handles": [],
+  "unrestricted_positive_kernel_convergence": "OPEN; excluded from this certified family"
+}

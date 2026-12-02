@@ -1,0 +1,30 @@
+{
+  "recorded_utc": "2026-11-17T09:43:55.578676+00:00",
+  "author": "Root",
+  "status": "FULL_COMPLETE_BEFORE_USE_DERIVATION_AND_ALL_THREE_FULL_INDEPENDENT_MATHEMATICAL_GATES_CLOSED",
+  "source": "proofs/general/weighted_diagonal_complement_convergence/PROOF.md",
+  "sha256": "db3106d2c6209d3041a9a9bd4e1e4688f39d67f6eb85807e1d953d7fad83a160",
+  "sections": 8,
+  "lines": 338,
+  "written_before_any_new_implementation_or_experiment": true,
+  "dependency_source_pins": {
+    "proofs/3x3/symmetric_complement_convergence/PROOF.md": "52b6b36b8a8f8ab72dfac0c9177b77d6b9488b5161022d61d916d5b66908dbdd",
+    "proofs/2x2/implicit_energy/PROOF.md": "763877fff0fdae27d2af48413370bdc0258cfe20b17433612c65b5d6790e15d0",
+    "proofs/mx2/implicit_energy_extension/PROOF.md": "e18d8fd6334eecc02e38b82684654f0ebbebb219633abf3c6d24310f567319ed",
+    "proofs/general/rank_two_arc_reflection/CHORD_GLOBAL_CONVERGENCE.md": "c769cd100024b83d3ee815b57239c538d4719df473ccad8002d1d2f22aa045de",
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8"
+  },
+  "scope": "ALL finite nonempty labels, positive probability c,0<=a<each c_i,H=c_j-a delta,matching BOTHoriginalC*c,EVERYpositiveoriginalauxiliary and ALLpositivecumulativepairs. Exactoriginallimit/factors/margins,gauges,derivedrank and matching heterogeneous/uniform clients.",
+  "new_mathematics": [
+    "Literal nonuniform transpose and response; V comparison and shifted inputs derive ANY-pair F3 global envelope.",
+    "Produced all-but-one factor4/3 cluster in ANYdimension; N>=4 common pair by intersection, N3 by finite five-label argument.",
+    "Existing scalar norm gives permanent selected-pair synchronization and a DERIVED local all-pair basin in every dimension.",
+    "EXACT equal-pair merge keeps SAMEa and adds the fixed target weights, closing dimension induction with positive-kernel compact omega and actual finite basin entry.",
+    "SAME original/gauge reconstruction, arbitrary originalcommonC, both prescribedmargins and explicitpositivefactors; fullrankderived from inverse."
+  ],
+  "no_periodicity_or_unproved_future_dynamical_premise": true,
+  "execution": "Manual mathematics/source reads and source hash serialization only; no new Lean/compiler/numerics/solver/interval/control/orbit/coefficient evaluation.",
+  "specialized_Lean": "PENDING_SEPARATE_BEFORE_CODE_ROUTE_AND_ALL_FINAL_GATES"
+}

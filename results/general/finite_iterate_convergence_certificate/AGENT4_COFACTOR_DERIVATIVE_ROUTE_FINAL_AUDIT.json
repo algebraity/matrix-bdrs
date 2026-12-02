@@ -1,0 +1,30 @@
+{
+  "status": "PASS_CORRECTED_FINAL_SOURCE",
+  "utc": "2026-11-17T01:59:26.304301+00:00",
+  "reviewer": "Agent4",
+  "proof": "proofs/general/finite_iterate_convergence_certificate/COFACTOR_DERIVATIVE_ROUTE.md",
+  "sha256": "16f498ee9320eaf6325a6cea922307706d0c9db74bf9c49286a188164844fe72",
+  "sections_full_read": 6,
+  "lines_full_read": 221,
+  "old_764e_source_exact_archive_verified": ".work/cofactor-derivative-route-initial-764e5df3.md",
+  "sole_delta": "Removed erroneous -10*d1 from pair12 A; old PASS and correction receipts preserved.",
+  "prior_receipts": [
+    "AGENT4_COFACTOR_DERIVATIVE_ROUTE_AUDIT.json",
+    "AGENT4_COFACTOR_DERIVATIVE_ROUTE_CORRECTION.json"
+  ],
+  "explicit_unsimplified_minor_rederivation": {
+    "A01": "K00*K12-K10*K02=(1+d0)*(11/2)-(11/2)*10",
+    "A02": "K00*K22-K20*K02=(1+d0)*(1+d2)-10*10",
+    "A12": "K10*K22-K20*K12=(11/2)*(1+d2)-10*(11/2), independent d1",
+    "M01_pair01": "K00*K11-K10*K01=(1+d0)*(11/2+d1)-(11/2)*(11/2)",
+    "M01_pair02": "K00*K21-K20*K01=(1+d0)*(11/2)-10*(11/2)",
+    "M01_pair12": "K10*K21-K20*K11=(11/2)*(11/2)-10*(11/2+d1)"
+  },
+  "checks": [
+    "All corrected six polynomials rederived using actual matrix coordinates; A12 sign independently follows ordered fixed col0/col2 row ratios.",
+    "All six stated negative upper bounds unchanged and correct, absolute M10 bound99/2 and eta term24delta unchanged.",
+    "Full generic quotient minus/orientation, midpoint-column cancellation, four-state chain and OLD-full-Y intersection/MVT/product/guard/completeness logic retained as previously full-read."
+  ],
+  "execution": "Hand exact algebra and source/diff hashes only; no symbolic/numeric/control/interval/code import/solver/compiler run.",
+  "scope": "Corrected before-code mathematical gate. Implementation/control source and actual controls remain separate."
+}

@@ -1,0 +1,62 @@
+{
+  "recorded_utc": "2026-11-17T10:34:28.984832+00:00",
+  "reviewer": "Agent4",
+  "status": "FULL20_NEW_BODY_1936_LINE_MATHEMATICAL_SEMANTIC_ACTUAL_API_AND_FROZEN_SOURCE_GATE_PASS",
+  "manifest": {
+    "path": "results/general/weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+    "sha256": "0b99faec6905966a35e29d5e2e5daced99203709885ecdbd607d2c3870132533"
+  },
+  "extent": {
+    "new_full_bodies": 20,
+    "new_full_lines": 1936,
+    "all_files_authenticated": 166,
+    "literal_closure_modules": 154,
+    "inherited_bodies_hash_equal_to_prior_full_reads": 134,
+    "local_import_edges": 228,
+    "exact_named_prints": 47,
+    "old_reference_entries_with_overlap": 1064
+  },
+  "frozen_check": {
+    "path": "results/general/weighted_diagonal_complement_convergence/AGENT4_LEAN_FROZEN_CHECK.json",
+    "sha256": "38a1b1287017a9c4af09d122c35a137d947d9ecf312361e113e6bb3de49dc23e"
+  },
+  "full_read_new_source_pins": {
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementBasin.lean": "47cd56c6df68911512124996a028e7f00cf788e453a92e8dd132d5700efeadab",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementClients.lean": "d069b7370c2cd007b1f5a9601ba19ce5cd24dce5adce67b9aaa5fe7a7f613adb",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementCommonPair.lean": "3cdac6ad62ad14ff309ed7374b717de6cf3a15d9439ec053d6ad37ca533b1951",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementCompact.lean": "8d0e00e906702b485679b16847bde7d7ccce62beb077e4c85089d27afc5e5b66",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementEnvelope.lean": "c47d44d61105904d40c4f3998d97b175dfa10ae1d31534277fe0c41d55e1c2a0",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementGauge.lean": "a8ef6f7c0f48de5e2d1fa16c1540b7b6f926837f854fa520f1d3b66f1ac1c870",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementInduction.lean": "1863ae5aec0aaef9cce8c7f4232afa57e83e27e78923b5d5564cb6548da3988f",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementLogResponse.lean": "a2c4cfc331460595f4948744a43023a59f8a7d2d67d579961e96d3877294ff59",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementLowCluster.lean": "84c4f09c9bc26fe996806d2e5080af82344c71465c19dd9480bf5275c02cadc2",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementMerge.lean": "ecf88a53bd315b5a259d73e232acf84b19f43767f25979e2d120ae751d3a5919",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementOriginal.lean": "b6eedcc4b24e33960135858e1098f0ab748e60fc2a4df5fad6a19bd37652af12",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementParameters.lean": "df74d6dfbe39371dd64ab6c1c70cd607221ddd4c1fd3ef56fba901ff2e12589d",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementProducedSynchronization.lean": "46f940983f568ac11b8f218ce35b3007ba15bca80015974ded54aaf8c59e1368",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementRank.lean": "9c1cea53646d043401f53359b12a61a338f68e128ca253ffffc92c5160198f37",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementRatioAlgebra.lean": "7b73ef4fbbae3abf4f2bab6d248a724503afb29620926d5ddc26cdf2bc3dd5a0",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementReciprocalGeometry.lean": "5ce078eb59d3771d270291ac1495d89aec9581f24c815e006ec6320fded12362",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementResponse.lean": "b4ed6ad7ff622cd816c22600f5c4cd1dd508a405d689242921da5b7d96ebf26d",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementSigned.lean": "0a7b3df63a8b4140a7a46a0357fed4e5ee14a0800eadb251ec3cd812da8a598f",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementSmallCard.lean": "3b901bf7c22f4a471f46db68d46daebfc59d8b9c3023cf7589027b6713a55473",
+    "lean/general/weighted_diagonal_complement_convergence/WeightedComplementSynchronization.lean": "4d6f170234051cba8d891bf14b92c0f6c2fd84fc4d83829c3c67db93db7ce551"
+  },
+  "findings": [
+    "Parameters/Response: actual c_j-a delta, positive real c and a<c_i, literal transpose with arbitrary positive C and positive denominators are derived. Sign/order requires a>0 explicitly; ones fixed direction and common target cancellation are exact. No positive-b dynamical result is used at a negative b.",
+    "RatioAlgebra/ReciprocalGeometry/Envelope: every third-label/finiteness/positive denominator guard is derived. Unnormalized shift q=(mean-a*sumx)/(a*(card-1)) is nonnegative and exactly gives den=a*(sumw-w_i). The actual weighted reciprocal dominates the required unweighted reciprocal sum. Two cleared comparisons give the chosen-pair F3 bound in every card>=3.",
+    "LowCluster/LogResponse: positive weighted normalization preserves ordinary ratios; every produced maximum including ties excludes only itself and all other gaps<=log4/3. Both signs/equality and the actual scalar gain<=11/16 follow from the SAME response, with the frozen dimension-free phi sector only.",
+    "Synchronization/ProducedSynchronization: actual extrapolated gap is 2*current-previous. Honest Q2..Q6 outputs and pure finite-label laws select ONE fixed pair; tail removal synchronizes both successive coordinates without any repeated-label assumption.",
+    "Basin/Compact/SmallCard: an actual open anchored pair ball is derived coordinatewise from generic scalar synchronization. Explicit positive entry/target bounds supply the TWO-step compact absorber and actual continuity. Small card derives rank<=2 internally and fixes its common attracting direction to ones by certified uniqueness. a=0 uses only the closed positive b=0 client.",
+    "CommonPair/Merge: all344 root helper lines were independently read and source-pinned. Fin3 is used only for real observation combinatorics. Generic fiber sums preserve SAME a and original C; exact continuous arbitrary-anchor lift commutes with the whole pair map/all powers. Proper subtype cardinal drop and both-coordinate preimage handle a removed anchor with no auxiliary fiber premise.",
+    "Induction: strong induction quantifies all finite types in the SAME universe. An actual synchronized-axis compact cluster has an exact smaller-model preimage; the inductive attracted orbit lifts exactly. Actual open basin+continuity and the closed generic cluster-entry lemma give finite entry of the original arbitrary pair. No supplied lower attraction/local/compact/work/entry field remains.",
+    "Original/Signed/Gauge: literal arbitrary original C,v and SAME kernel are retained through actual recurrence/R1. Both margins and positive factors of C*c_i*H_ij/(1-a) are derived. Signed b uses a=-b only in the negative branch. Gauged transpose/response/profile formulas are rederived under actual literal positivity, with no illegal positive-b gauge premise.",
+    "Rank/Clients: explicit inverse b^-1 I-[b(1+b)]^-1 P proves derived full rank for nonzero signed b. Reciprocal-weight depletion client retains its matching targets. Uniform c=1/card,b=beta/card,row gauge card gives literal J+beta I and C*K/[card*(card+beta)] for ALL beta>-1. One-label and zero-parameter branches retain valid guards.",
+    "Driver/closure: full specialized154-source order matches the manifest exactly; every local import edge is present and topological; unique module stems and every47 actual named print match. No sorry/admit/custom axiom found. Full generic check.sh was read; it uses installed dependencies and one Lean thread, does not fabricate reports or reuse a status as a theorem."
+  ],
+  "precise_scope": "Before final cold certification, this source chain proves the requested all-positive-pair/original matching-target signed diagonal family, arbitrary finite nonempty labels, real positive weights and literal positive kernels. It does not cover independent arbitrary targets or arbitrary positive full-rank chiral kernels. Boundary zero diagonal is excluded by c_i+b>0.",
+  "kernel_execution_by_reviewer": false,
+  "independent_cold_builds": "Separate root and author gates; not performed or certified by this source receipt.",
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "gaps_found": []
+}

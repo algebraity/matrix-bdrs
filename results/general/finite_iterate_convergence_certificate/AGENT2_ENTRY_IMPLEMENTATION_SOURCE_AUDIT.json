@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "agent": "Agent2",
+  "completed_at_utc": "2026-11-17 01:44:00 UTC",
+  "audit_kind": "full_independent_production_and_control_source_read_before_execution",
+  "verdict": "PASS",
+  "review_packet": {
+    "path": "results/general/finite_iterate_convergence_certificate/ENTRY_IMPLEMENTATION_REVIEW_PACKET.json",
+    "sha256": "c7f79d94326d12fdce7db43469f1b5ebdd5de25cdd478c9bc51f5e1b354961a9"
+  },
+  "new_sources_fully_read": {
+    "code/general/finite_iterate_convergence_certificate/entry_certificate.py": {
+      "sha256": "90c5578146401e19b67e644d4054be9b58e68eb3b34698d3778a3f211d052327",
+      "lines": 153
+    },
+    "code/general/finite_iterate_convergence_certificate/run_entry_candidate.py": {
+      "sha256": "f7f0a2a3231f8b07ff9d09c71dbc446c5d1c219f4a3e5641c5ddc24dd826d651",
+      "lines": 140
+    },
+    "code/general/finite_iterate_convergence_certificate/check_entry_certificate.py": {
+      "sha256": "0fd2b1ee0af3e59bbcfb58a70d9ff8b3be23b33464c56e34fa446a8ea75e93e7",
+      "lines": 142
+    }
+  },
+  "dependencies": "Previously fully read frozen dyadic, interval_sum, exact parsers and authentication helpers, signed source geometry, centered signed graph and independent original-profile Fraction dual-number controls are reused unchanged. No dependency module was imported or executed.",
+  "source_closure": {
+    "entry_mathematical_manifest_sha256": "4c9efe3b19ddbba481234554227a5b92e17c64837bfc5519181716fc1bbf2252",
+    "all_eleven_mathematical_file_pins_match": true,
+    "all_six_mathematical_review_pins_match": true,
+    "prior_signed_implementation_manifest_sha256": "82b2e49c7f8278eabe86b9a95faace4b27990d41d066803f27501dd9a5dd1b70",
+    "all_twenty_prior_file_pins_held": true,
+    "all_three_new_source_pins_match_review_packet": true
+  },
+  "semantic_checks": [
+    "The strict ENTRY schema fixes the exact local cap 2^-15, literal terminal interval [10000/10001,10001/10000], independent parameter box, full four-state signed absorber and all seven split scales. Invalid extra fields, bool stages and widened basins are rejected.",
+    "The old SignedRecipe is reused only to validate unchanged source geometry. Its dummy derivative iterate length and contraction tag are never used by entry acceptance.",
+    "All four actual positive inverse-profile functions x,s,y,t are tested with outward arithmetic, but accepted only by exact integer containment in the unrounded terminal interval. Signed residual coordinates themselves are not forced into I or positive.",
+    "Each source cell checks stages zero through N inclusively. It advances the centered actual state exactly when step<N, for N possible advances. A returned integer zero is accepted correctly; None alone means unresolved.",
+    "Parameters remain the whole same uncertain cell throughout every centered state advance. The unchanged small eta graph, full-Y OLD ordinary derivative for the state MVT, required guards and OLD-current lag copy are retained. No derivative return product is accumulated.",
+    "A successful stage is a certified upper bound for every actual entry time in its cell, not an asserted individual first hitting time. The proved invariant SAME-parameter local basin pays all future iterates.",
+    "The exact weighted absolute-width binary cover includes all seven source inputs, both closed children, source boundaries and unresolved guards. PASS requires empty stack plus full binary-tree accounting. Depth, node and time exhaustion remain inconclusive.",
+    "The maximum recorded accepted entry stage plus two is a safe global bound only upon PASS. The two extra steps represent the proved arbitrary-pair global absorption.",
+    "The CLI retains duplicate-key and float rejection, exact source/recipe authentication before and after execution, required production/math dependency checks, raw .work-only artifacts and terminal preservation. Emission validates geometry without evaluating a cell.",
+    "Independent boundary expectations are exact Fraction inequalities, including dyadic casts straddling each rational terminal endpoint. Control definitions cover current and previous affine tests, exact physical entry stages zero/one/two, too-short horizons, independent uncertain-parameter prefix vertices, OLD lag copies and incomplete-cover semantics.",
+    "The physical composition expectations come from the frozen original-profile Fraction AD implementation instead of the new entry predicate or interval state graph. No outcome of those written controls is claimed by this source-only audit."
+  ],
+  "execution_attribution": {
+    "new_module_imports": 0,
+    "production_or_control_module_runs": 0,
+    "interval_evaluations": 0,
+    "candidate_cells": 0,
+    "numeric_or_solver_runs": 0,
+    "compiler_runs": 0,
+    "text_and_standard_library_hash_reads_only": true
+  },
+  "scope": "Before-execution source/math gate only. No successful global entry cover, numerical positive radius, executed control outcome, independent replay or complete physical Lean certificate client is supplied by Agent2."
+}

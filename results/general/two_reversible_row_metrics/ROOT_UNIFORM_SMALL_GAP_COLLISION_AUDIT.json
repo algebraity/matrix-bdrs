@@ -1,0 +1,16 @@
+{
+  "recorded_utc": "2026-11-17T03:24:55.149270+00:00",
+  "reviewer": "root",
+  "status": "PASS_FULL_ANALYTIC_SOURCE_REVIEW_BEFORE_USE",
+  "source": "proofs/general/two_reversible_row_metrics/UNIFORM_SMALL_GAP_COLLISION_PAYMENT.md",
+  "sha256": "6b4413b02d3179d99abc6f2d56c25e299c531222b522f98cc71a3b9f8777edc6",
+  "lines_read": 158,
+  "sections_read": 5,
+  "independent_checks": [
+    "Completecollision fixed affectedpair changesgapby>=h. Quietpairimpulse<=216/J<=h/2 andatmostN=4J+2activeindices forceonepairlognu-gapc=h/(2N).",
+    "Exactpositive3columnsum3 productmax: productnu<=4/(exp c+2+exp(-c)), derivedfrom S\u00b2(3-S)<=4. Hence uniformpositiveKLfloorforANYh>0.",
+    "FullSTAR/FORKdiameter vsWALLaffectedgap distinction retained; finiteeventcount usesexactmatching. EndpointLipschitz2Euclidean bound independentlargevelocities makesconditionalerrorpaymentvalid; actualmatchingstillunproved."
+  ],
+  "numeric_or_compiler_executions": 0,
+  "unrestricted_rank_three_convergence_claimed": false
+}

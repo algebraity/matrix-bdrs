@@ -1,0 +1,94 @@
+{
+  "recorded_utc": "2026-11-17T04:56:23.192269+00:00",
+  "status": "PASS_FULL_FOURTEEN_BODY_MATHEMATICAL_SOURCE_PREREAD_NOT_FINAL_FAMILY_FREEZE",
+  "files": {
+    "lean/3x3/diagonal_trace_convergence/TraceCovarianceOperator.lean": {
+      "sha256": "84ac29614c6f8647bc636eb6a0a69ea7e275f10a0f5197f5dc6b905c9fdd26aa",
+      "lines": 100,
+      "full_body_read": true,
+      "semantics": "Full actual Euclidean coordinate-product bound, probability vector norm<=1, exact covarianceCLM difference3L2 and Gram one-row1/2, no Pi/L2 substitution."
+    },
+    "lean/3x3/diagonal_trace_convergence/TraceCovariancePerturbation.lean": {
+      "sha256": "5b3f8efb6866abcb2bdf3379696822d66a5e3da2b82598f80e3e97f8c5d1e0d0",
+      "lines": 97,
+      "full_body_read": true,
+      "semantics": "Exact L1 mean/secondmoment/variance perturbation3L1 with positive probability normalization and trueL2coordinate bounds."
+    },
+    "lean/3x3/diagonal_trace_convergence/TraceTruncation.lean": {
+      "sha256": "b7d9cb6cad5b606b0c58ee906c09e30a6848d3f0c65950d0f1a29dbde14ea15b",
+      "lines": 133,
+      "full_body_read": true,
+      "semantics": "Actual diagonal alwaysretained and positive, dropped<=2eta, exactL1=2drop<=4eta, actualcriterion star support passed to normalizedrows."
+    },
+    "lean/3x3/diagonal_trace_convergence/TracePhysicalPrior.lean": {
+      "sha256": "d926279dcf544431cc062b34d81888794b850622588b91616dbf37e5a32f46ff",
+      "lines": 100,
+      "full_body_read": true,
+      "semantics": "Actualw=1/rowDen derivedpositive, rowentryalpha/1 bounds derivewratio, signedtrace identity plus4chi and tracepositivity givesexactactualgrowth."
+    },
+    "lean/3x3/diagonal_trace_convergence/TraceOffAlgebra.lean": {
+      "sha256": "5e9d7213505557040ee46fa6a635968f9febb85af963267b8c09f034ba27fe91",
+      "lines": 147,
+      "full_body_read": true,
+      "semantics": "Full147line currentbodyread: exactfiniteactualdualsums/signedcirculation identity; retainsnegativef\u00b2, alpha onlyenterscoarsebound, no inverseK or arbitrarypriorusedbyactualclient."
+    },
+    "lean/3x3/diagonal_trace_convergence/TraceActualEnergy.lean": {
+      "sha256": "3b5de179d830e5f3ae993a46928d647683d708494321feb80d74b2aea24d0d92",
+      "lines": 104,
+      "full_body_read": true,
+      "semantics": "SAMEactualderivedW/inverseforce18error/endpointenergykineticexpansion; onlyconditionaloutgoingslow1/72 beforeactualterminalderivation."
+    },
+    "lean/3x3/diagonal_trace_convergence/TraceProjectiveMap.lean": {
+      "sha256": "877f44399ebd16f762f7a50bef9f013e111ced2083bba1bc5a4d510db86dc354",
+      "lines": 102,
+      "full_body_read": true,
+      "semantics": "Exact rawtoactualcenteredlogordinary/bare conjugacy, gaugeinvariancepropermeanzerobinding, physicalmasssoftmaxgradient andcontinuousactualpairmap."
+    },
+    "lean/3x3/diagonal_trace_convergence/TraceSoftmax.lean": {
+      "sha256": "e8ffcda5619d56fc6c1f0161b82fe6821461cf6641b168101180895aa1c41353",
+      "lines": 89,
+      "full_body_read": true,
+      "semantics": "Literalflatpositivekernel softmax/posterior, fullC1derivative,1/2EuclideanoperatorLip and3/2derivativeLip, actualnormalizedmasscenteredforce identities."
+    },
+    "lean/3x3/diagonal_trace_convergence/TraceSoftmaxTaylor.lean": {
+      "sha256": "5c1827ed23f0b018125aff24963ba4f2ddc7931dbd7ca83a757a4e7128a96b3e",
+      "lines": 63,
+      "full_body_read": true,
+      "semantics": "FullvectorFTC withlinear-tmajorant andEXACT1/2factor gives9/4globalremainder; meanzeroexplicit, no smallforceassumption."
+    },
+    "lean/3x3/diagonal_trace_convergence/TraceRowRatios.lean": {
+      "sha256": "5a607781438c60920ab334a49e495591749975050e763bd73a4c4558f851e1d5",
+      "lines": 136,
+      "full_body_read": true,
+      "semantics": "Literal rowOffRatio, physicalrowDen/diagposterior identities, positiveguardsexp/log, actualnormboundedshiftfactor2 andrawcolumnwindow1-r..1+2r."
+    },
+    "lean/3x3/diagonal_trace_convergence/TraceTerminal.lean": {
+      "sha256": "f674df8c9869427e20811c356f0aacf406a90f013965b621ad3f1a459e9251ee",
+      "lines": 94,
+      "full_body_read": true,
+      "semantics": "ActualE<=tau deriveskineticnorm1/128, off-ratio4E, rawlog8E, force16E, outgoing33/4096 then invariantquarterforce\u00b2loss; no suppliedeventualvelocity."
+    },
+    "lean/3x3/diagonal_trace_convergence/TraceAbsorber.lean": {
+      "sha256": "97687b782cbcafea1da5fa391bca72cbf700d0a841e38bf5c35059c84306a135",
+      "lines": 95,
+      "full_body_read": true,
+      "semantics": "ActualproducedoutputcolDenratios derivealpha/1 logdiameterB andL2radius; compactmeanzeropairset, honesthistorycurrentQk3/prevQk2 prefix."
+    },
+    "lean/3x3/diagonal_trace_convergence/TraceGamma.lean": {
+      "sha256": "7f4b975a4e9f78dc667bef9b2d603f88cd9dfdcfe952072652e9942c125c3047",
+      "lines": 89,
+      "full_body_read": true,
+      "semantics": "Literalphysicaldelayedtrace/lowerlog3/fullKL-4chi sameactualhistory; indexk currentQk2/originaltimek1; fixederrorretained, nohistorybudgetassumed."
+    },
+    "lean/3x3/diagonal_trace_convergence/TraceTerminalConvergence.lean": {
+      "sha256": "5ce1d468bf0cb71dc0ebc35a5dfd24e17012e5e79bb4ee9c83511de0de8f42e1",
+      "lines": 126,
+      "full_body_read": true,
+      "semantics": "Actualcompactterminalset andderivedinvariance; TWOzeroactualforces\u21d2sameGstationarity\u21d2Fp=p; derivesstar/wholeterminaltail fromgenericcompact2step, no suppliedequilibrium."
+    }
+  },
+  "lines": 1475,
+  "all_final_family_sources_reviewed": false,
+  "canonical_driver_closure_and_two_independent_colds_complete": false,
+  "no_unrestricted_convergence_claim": true
+}

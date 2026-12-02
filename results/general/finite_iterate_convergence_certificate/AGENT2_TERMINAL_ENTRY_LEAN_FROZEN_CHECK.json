@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "agent": "Agent2",
+  "completed_at_utc": "2026-11-17 03:02:26 UTC",
+  "verdict": "PASS",
+  "manifest": "results/general/finite_iterate_convergence_certificate/TERMINAL_ENTRY_LEAN_SOURCE_MANIFEST.json",
+  "manifest_sha256": "9c9901e6d3be7fdbafd4e775415dc01393e5f47b1865d91ec4b651f9df8dab09",
+  "full_semantic_audit": "results/general/finite_iterate_convergence_certificate/AGENT2_TERMINAL_ENTRY_LEAN_AUDIT.md",
+  "new_bodies_fully_read": 20,
+  "new_body_lines_fully_read": 2253,
+  "all_current_file_pins_checked": 153,
+  "module_count": 142,
+  "all_source_import_edges_reconstructed": 205,
+  "edge_set_matches_manifest": true,
+  "driver_order_matches_all_modules": true,
+  "driver_sha256": "82e03772156ebf48102088f00b6b1bff8f8b0d7a168e447b04b57dbe37e4248a",
+  "all_fourteen_named_top_declarations_found_once": true,
+  "all_fourteen_top_axiom_print_commands_present": true,
+  "new_body_axiom_print_command_count": 43,
+  "missing_local_imports": [],
+  "duplicate_module_basenames": [],
+  "forward_dependency_edges": [],
+  "forbidden_source_forms": [],
+  "inherited_packages_checked": [
+    {
+      "path": "results/general/rank_two_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+      "unchanged_file_pins": 132
+    },
+    {
+      "path": "results/general/finite_iterate_convergence_certificate/SIGNED_IMPLEMENTATION_SOURCE_MANIFEST.json",
+      "sha256": "82b2e49c7f8278eabe86b9a95faace4b27990d41d066803f27501dd9a5dd1b70",
+      "unchanged_file_pins": 20
+    },
+    {
+      "path": "results/general/finite_iterate_convergence_certificate/ENTRY_IMPLEMENTATION_SOURCE_MANIFEST.json",
+      "sha256": "438dc654bcb22975b05582163954852bde96c917b258b60837cc7b7809e0b8f7",
+      "unchanged_file_pins": 26
+    }
+  ],
+  "pin_mismatches": [],
+  "final_top": "BDRS.CalibrationTerminal.explicit_diagonal_original_converges",
+  "final_top_premises": "Only the literal three independent real diagonal bounds0<=d_i<=2^-24, positive original auxiliary, and positive common original target totalC. The same original positive kernel and both marginsC/3 appear in the conclusion.",
+  "derived_dynamic_entry": "320 actual signed updates from the entire signed absorber,322 from every physical log pair. The final original entry property is fully discharged, not retained as a hypothesis.",
+  "production_python_binding_claimed": false,
+  "larger_interval_radius_formally_claimed": false,
+  "execution_attribution": {
+    "read_only_source_text_and_stdlib_hash_import_graph_checks": true,
+    "Lean_compiler_or_canonical_driver_runs": 0,
+    "production_or_control_imports": 0,
+    "interval_trajectory_solver_or_numeric_evaluations": 0
+  },
+  "scope": "Full independent source/semantic/hash gate. Actual compiler/cold rebuild/axiom outputs remain separately owned by Agent3 and root. No unrestricted positive full-rank-three theorem is asserted."
+}

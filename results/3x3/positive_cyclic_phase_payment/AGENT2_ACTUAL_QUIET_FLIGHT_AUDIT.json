@@ -1,0 +1,24 @@
+{
+  "recorded_utc": "2026-11-17T12:48:20.207242+00:00",
+  "reviewer": "Agent2",
+  "status": "PASS_FULL_THREE_SECTION_144_LINE_ACTUAL_BOUNDED_QUIET_FLIGHTS_AND_BAD_HISTORY_ACTIVE_VISIT_DENSITY_ONLY",
+  "source": {
+    "path": ".work/agent4-actual-quiet-flight-duration.md",
+    "sha256": "94b68be0a5de1c6892402f654ba6a92fcd9113690e5b6c885c316e7f5d31285d",
+    "lines": 144
+  },
+  "full_checks": [
+    "Positive row normalization preserves the actual ordinary response and row-projected matrix after factor cancellation. Fixed row-entry ratio kappa gives every produced anchored/centered log oscillation<=B and Euclidean norm<R, for ALL initial pairs after honest output prefix.",
+    "Current quiet theta bounds are applied to the SAME TRUE preceding bare input. Every denominator stays positive under epsilon<=1/12; bare row odds<=epsilon/(1-3epsilon)<=2epsilon follow without inverse K.",
+    "Total off-row probability mass<=6epsilon bounds EACH actual raw column marginal error by6epsilon, logarithms by12epsilon and centered force by24epsilon. Acceleration v_j-v_(j-1) belongs to this produced CURRENT output, not its future input.",
+    "The quiet block e..e+N supplies precisely accelerations at j=e+1..e+N. Exact telescoping/averaging yields final velocity<=2R/N+24N epsilon, with no initial velocity bound.",
+    "N=1+ceil1024R and epsilon<=1/(12288N) give the two stated 1/512 terms. Final speed<=1/256 and current row cutoff<=tau/4 satisfy the actual target-only one-entry criterion; no future continuation of quietness is assumed.",
+    "Contrapositive gives one nonquiet state in EVERY honest block of N+1 for a bad history. Disjoint block counting gives lower density>=1/(N+1), without interpreting this density as work or convergence.",
+    "For positive circulant 0<s<=t<=1, fixed original row contrast is exactly1/s; the source correctly retains log(1/s), not log(1/t). Similarity gauge preserves row odds and RAW velocities, so the original tests retain meaning.",
+    "This derives genuine actual long-flight coverage only. Active contact work/interfaces/full itinerary/global convergence remain OPEN; no boundary reference or substitute force is used."
+  ],
+  "execution_boundary": {
+    "Agent2_import_control_solver_CAS_compiler_or_numeric_runs": 0,
+    "frozen_bytes_changed": []
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "recorded_utc": "2026-11-17T06:57:09.322509+00:00",
+  "reviewer": "agent4_literature",
+  "status": "PASS_FULL_17_BODY_2007_LINE_MATHEMATICAL_SEMANTIC_API_AND_FROZEN_SOURCE_GATE",
+  "manifest": "results/3x3/symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+  "manifest_sha256": "08a6001fc7cb630386127e5cffe2919291a57c1f05e93a979651a1d5281c4f98",
+  "source_check": "AGENT4_LEAN_SOURCE_CHECK.json",
+  "source_check_sha256": "93c0bf81fc6e2593619ec69a24e28cacdbb0ac4871b22e113f710889766662cd",
+  "all_new_bodies_fully_read": [
+    {
+      "path": "lean/3x3/symmetric_complement_convergence/ComplementAllPairs.lean",
+      "lines": 117,
+      "sha256": "82badd2f0ee31283193b91b4d6cd9a36d18e31586842dd391b43d3b67fa4678b"
+    },
+    {
+      "path": "lean/3x3/symmetric_complement_convergence/ComplementAxis.lean",
+      "lines": 165,
+      "sha256": "7103f9b63f0aa00a026f4c9af5f95e89be9fa065ce947f1d20fed0d245bc2d15"
+    },
+    {
+      "path": "lean/3x3/symmetric_complement_convergence/ComplementAxisScalar.lean",
+      "lines": 119,
+      "sha256": "d2420f6276c5ea8defe1e6dba185c54029fa61bd11250d8dda00279ff74ce0e8"
+    },
+    {
+      "path": "lean/3x3/symmetric_complement_convergence/ComplementClusterEntry.lean",
+      "lines": 31,
+      "sha256": "6bfac6fcec61b5878516041750d631a1b83ae7859f508e5e247a616d4d791531"
+    },
+    {
+      "path": "lean/3x3/symmetric_complement_convergence/ComplementFiveLabels.lean",
+      "lines": 109,
+      "sha256": "4585f3bee216b0d81f7b8a277277a350aff0b5dd1d2c1ad1d28a9c4f1ead73a7"
+    },
+    {
+      "path": "lean/3x3/symmetric_complement_convergence/ComplementLocalBasin.lean",
+      "lines": 120,
+      "sha256": "968ce2895af89912e1348ca74aa2eb6eff5ba9adbd85bd39e51e294c1b931d76"
+    },
+    {
+      "path": "lean/3x3/symmetric_complement_convergence/ComplementLogResponse.lean",
+      "lines": 106,
+      "sha256": "e349e3798bd382082aa9e8fc92e1ee36ac3a8c82414e877388c37a49728b6736"
+    },
+    {
+      "path": "lean/3x3/symmetric_complement_convergence/ComplementOriginalConvergence.lean",
+      "lines": 74,
+      "sha256": "38ee00243a63383d0ce7b8f822e04aef1dd334ff06ef57bfe4ca24737ae30b46"
+    },
+    {
+      "path": "lean/3x3/symmetric_complement_convergence/ComplementPairPowers.lean",
+      "lines": 235,
+      "sha256": "be8d3e323864d093bd227428c00c052013791a5656c87ad81d1e9791ed071613"
+    },
+    {
+      "path": "lean/3x3/symmetric_complement_convergence/ComplementPairStorage.lean",
+      "lines": 123,
+      "sha256": "01ea13bbe75daae73cd60558e4eeaf142ccf134ed8275a619bb6dc65e311393b"
+    },
+    {
+      "path": "lean/3x3/symmetric_complement_convergence/ComplementParameters.lean",
+      "lines": 93,
+      "sha256": "0000776adc225f36bb1b7b65347de6a53d176cd42792d9c5e9735fa7233c610e"
+    },
+    {
+      "path": "lean/3x3/symmetric_complement_convergence/ComplementProducedSynchronization.lean",
+      "lines": 71,
+      "sha256": "d72408860f7085a133f80d4496a62f074c8d93103e786ec4345e0c5c252ae30a"
+    },
+    {
+      "path": "lean/3x3/symmetric_complement_convergence/ComplementResponse.lean",
+      "lines": 109,
+      "sha256": "66dea886674eb98ecf82d9b7a659c7ac660cd581e740a4267280545a02d3bd66"
+    },
+    {
+      "path": "lean/3x3/symmetric_complement_convergence/ComplementResponseAlgebra.lean",
+      "lines": 116,
+      "sha256": "bd4db216328d69c173b4226394c412a32eef4e264fa13ddcbc00785a99df3c99"
+    },
+    {
+      "path": "lean/3x3/symmetric_complement_convergence/ComplementResponseBounds.lean",
+      "lines": 161,
+      "sha256": "f6ad3a2615ad218299b6325b9f48e5ca3796f28d13b51dd4a66b88ee0f41b891"
+    },
+    {
+      "path": "lean/3x3/symmetric_complement_convergence/ComplementSector.lean",
+      "lines": 129,
+      "sha256": "2499cbb17304853c3104201d86f86f7b2e9bbad99dd29dae8830a9325c42cb01"
+    },
+    {
+      "path": "lean/3x3/symmetric_complement_convergence/ComplementSynchronization.lean",
+      "lines": 129,
+      "sha256": "1e271dc51757575dc73804a8da4b3e23ea3c2db47725d15e73f444438d937de9"
+    }
+  ],
+  "scope": "Every strictly positive K=J-aI, 0<=a<1, every positive original auxiliary v, arbitrary positive original common total C and uniform C/3 row/column targets. All anchored pairs converge. SAME original matrices converge to C/[3(3-a)] K with positive factors and BOTH original margins. Rank-one a=0 is included; nonnegative a=1 is analytic only. No unrestricted full-rank three-row/column theorem.",
+  "checks": [
+    "Positive physical kernel/denominators and fixed ones are derived; common target scale cancels in the actual ordinary map and is restored in the original theorem.",
+    "Both exact polynomial certificates bind to literal finite Sinkhorn sums. Universal ANY-pair envelope retains arbitrary positive third input; lower-pair gap applies honestly to produced outputs with arbitrary weak/tied maxima.",
+    "Phi derivatives, convex sector, exact natural/integer logarithm comparisons, nonempty bounded real supremum storage and ALL-gain common contraction are derived. Initial-box and bare-input margins prove tube persistence before using the local gain.",
+    "Actual scalar gains are derived from the SAME physical log response. Honest Q2..Q6 and strict forward sign laws discharge five-label hypotheses, yielding ONE fixed pair synchronized through every later label switch.",
+    "Exact equal-pair axes are invariant. Literal positive Mobius coefficients derive strict monotonicity, bounded range, uniform slope<1, zero fixed point and every frozen ScalarBridge hypothesis. Arbitrary anchored axis pairs are covered via the exact positive-history bridge.",
+    "Actual fixed-column derivative frame/C1 regularity derives the open local basin through a fixed Banach ball; no local stability, scalar limit, energy, work or entry premise is supplied.",
+    "Positive actual compact tail yields a genuine cluster point. BOTH synchronized current and previous gaps vanish there; exact axis attraction and continuity yield a finite preimage-basin hit using MapClusterPt.frequently, followed by removal of a finite original tail.",
+    "The rank-one a=0 case uses the actual radius-zero absorber to obtain exact two-step attraction; it does not invoke a false positive-radius or strict-gain hypothesis.",
+    "Original convergence constructs the SAME canonical Q0=1/v,Q1=ones history, uses exact uniform-scale cancellation, exponentiates anchored logs to the positive ones profile, and applies unchanged R1_original with ORIGINAL equal-total targets. Explicit limit, positive scaling factors and both C/3 margins are proved.",
+    "All 141 frozen hashes, 134-module topological dependency order, 200 actual local import edges, 21 declared principal theorem names and exact canonical driver order checked. All 117 inherited Lean bodies retain previous frozen hashes; all four prior package manifests/132+68+153+26 pins authenticate. No sorry/admit/axiom/unsafe/native_decide/run_tac escape found in new bodies.",
+    "Entire VERIFICATION.md and common/family drivers read. Proposed scope is kept separate from pending independent whole-closure cold builds."
+  ],
+  "remaining_gates": [
+    "Author and coordinator canonical independent whole-134 cold rebuild receipts and exact allowed-axiom reconciliation remain owned by Agent3/root. This source review does not claim to have run them."
+  ],
+  "source_mutations": "None. Only these two Agent4 review receipts written.",
+  "execution": "No compiler/Lean/solver/checker/trajectory/numeric replay run."
+}

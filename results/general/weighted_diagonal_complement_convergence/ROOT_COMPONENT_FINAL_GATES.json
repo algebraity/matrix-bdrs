@@ -1,0 +1,92 @@
+{
+  "recorded_utc": "2026-11-17T10:25:51.658875+00:00",
+  "status": "CLOSED_FULL_ROOT_AUTHOR_PLUS_ALL_THREE_INDEPENDENT_COMPONENT_MATH_ACTUAL_API_FINAL_BODY_GATES_AND_CLEAN_KERNEL_PASSES",
+  "scope": "ONLY_COMMON_PAIR_76_LINES_AND_MERGE_268_LINES; WHOLE_NEGATIVE_SIGNED_FORMAL_THEOREM_PENDING",
+  "root_author_audit": {
+    "path": ".work/root-weighted-complement-component-final-source-audit.json",
+    "sha256": "c81e078d5ea2e92387576dddcbbcdd6f816755bfacf4db2e46227670cd9d5521"
+  },
+  "all_six_full_peer_component_gates": [
+    {
+      "path": ".work/agent2-weighted-complement-common-pair-source-audit.json",
+      "sha256": "0ba21f87392d13e23c4144eff62110c4b98299670dbef4b193a6b323bfbc8f89",
+      "status": "PASS_FULL_COMPONENT_BODY_MATHEMATICS_SEMANTIC_AND_ACTUAL_API_REVIEW",
+      "source": {
+        "path": "lean/general/weighted_diagonal_complement_convergence/WeightedComplementCommonPair.lean",
+        "sha256": "3cdac6ad62ad14ff309ed7374b717de6cf3a15d9439ec053d6ad37ca533b1951",
+        "lines": 76,
+        "all_body_read": true
+      }
+    },
+    {
+      "path": "results/general/weighted_diagonal_complement_convergence/AGENT3_COMMON_PAIR_SOURCE_AUDIT.json",
+      "sha256": "7d61d9f691a604454e09c343a5fec9dbe063f86987360fde9b4df6dea608dabc",
+      "status": "PASS_FULL_76_LINE_PURE_COMPONENT_MATHEMATICAL_ACTUAL_API_AND_SOURCE_REVIEW",
+      "source": {
+        "path": "lean/general/weighted_diagonal_complement_convergence/WeightedComplementCommonPair.lean",
+        "sha256": "3cdac6ad62ad14ff309ed7374b717de6cf3a15d9439ec053d6ad37ca533b1951",
+        "lines": 76
+      }
+    },
+    {
+      "path": ".work/agent4-weighted-complement-common-pair-body-audit.json",
+      "sha256": "e3f01848eea20404ecb5834469309c576ed58df5202ec7fd2a6d0399fa6e006e",
+      "status": "FULL_76_LINE_MATHEMATICAL_SEMANTIC_ACTUAL_API_SOURCE_PREREAD_PASS",
+      "source": {
+        "path": "lean/general/weighted_diagonal_complement_convergence/WeightedComplementCommonPair.lean",
+        "sha256": "3cdac6ad62ad14ff309ed7374b717de6cf3a15d9439ec053d6ad37ca533b1951",
+        "lines": 76
+      }
+    },
+    {
+      "path": ".work/agent2-weighted-complement-merge-source-audit.json",
+      "sha256": "29af9ca617d378233d0a7bc806067d259713c8a377afdea0a6dc13d0098e961e",
+      "status": "PASS_FULL_COMPONENT_SOURCE_MATHEMATICS_SEMANTIC_AND_ACTUAL_API_REVIEW",
+      "source": {
+        "path": "lean/general/weighted_diagonal_complement_convergence/WeightedComplementMerge.lean",
+        "sha256": "ecf88a53bd315b5a259d73e232acf84b19f43767f25979e2d120ae751d3a5919",
+        "lines": 268,
+        "all_body_read": true
+      }
+    },
+    {
+      "path": "results/general/weighted_diagonal_complement_convergence/AGENT3_MERGE_SOURCE_AUDIT.json",
+      "sha256": "027e60ee8421c7d89058cff4401c1850d5e8a389027c8e4fc648f54e3ad451fd",
+      "status": "PASS_FULL_268_LINE_COMPONENT_MATHEMATICS_ACTUAL_API_AND_SAME_MODEL_REVIEW",
+      "source": {
+        "path": "lean/general/weighted_diagonal_complement_convergence/WeightedComplementMerge.lean",
+        "sha256": "ecf88a53bd315b5a259d73e232acf84b19f43767f25979e2d120ae751d3a5919",
+        "lines": 268
+      }
+    },
+    {
+      "path": ".work/agent4-weighted-complement-merge-body-audit.json",
+      "sha256": "79f3064cbe662d50959ed56c63766ad61500f3b989407757606b3d91dacc2df7",
+      "status": "FULL_268_LINE_MATHEMATICAL_SEMANTIC_ACTUAL_API_SOURCE_PREREAD_PASS",
+      "source": {
+        "path": "lean/general/weighted_diagonal_complement_convergence/WeightedComplementMerge.lean",
+        "sha256": "ecf88a53bd315b5a259d73e232acf84b19f43767f25979e2d120ae751d3a5919",
+        "lines": 268
+      }
+    }
+  ],
+  "actual_clean_kernel_receipts": [
+    {
+      "path": ".work/root-complement-common-pair-attempt-2.json",
+      "sha256": "254271eb9d40b5794c30e567704bbadc701886794e1203fbbf0d4a6ece495378",
+      "session_id": 99671,
+      "exit_code": 0,
+      "status": "TERMINAL_CONSUMED"
+    },
+    {
+      "path": ".work/root-complement-merge-attempt-3.json",
+      "sha256": "8ebae0064c21119243b6fb53aec61dff8f5c3e44539170ca5b33d46300ffffc4",
+      "session_id": 39996,
+      "exit_code": 0,
+      "status": "TERMINAL_CONSUMED"
+    }
+  ],
+  "all_eight_named_tops_exact_standard_three_axioms": true,
+  "root_live": [],
+  "remaining": "Full actual basin/induction/original/gauge/signed client implementation and all final source/driver gates, then TWO independent whole canonical empty-project-cache builds and complete reconciliation."
+}

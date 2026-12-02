@@ -1,0 +1,93 @@
+{
+  "recorded_utc": "2026-11-17T03:58:10.144288+00:00",
+  "agent": "agent2_analysis",
+  "status": "PASS",
+  "kind": "Full semantic/API source read plus read-only frozen closure validation",
+  "manifest": "results/general/produced_posterior_kinetic_payment/LEAN_SOURCE_MANIFEST.json",
+  "manifest_sha256": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb",
+  "files_checked": 26,
+  "modules_checked": 21,
+  "new_bodies_fully_read": [
+    "lean/general/produced_posterior_kinetic_payment/ProducedHarmonic.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedHistoryPayment.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedKineticBounds.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedKineticEntropy.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedOriginalPayment.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorBasic.lean",
+    "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorWindow.lean"
+  ],
+  "new_lines_fully_read": 843,
+  "local_import_edges_checked": 26,
+  "named_tops_checked": [
+    "BDRS.ProducedPosterior.actual_next_posterior",
+    "BDRS.ProducedPosterior.actual_output_mass_window",
+    "BDRS.ProducedPosterior.actual_output_mass_ratio",
+    "BDRS.ProducedPosterior.actual_harmonic_velocity",
+    "BDRS.ProducedPosterior.actual_produced_trace_bound",
+    "BDRS.ProducedPosterior.kineticLog_eq_logJ0",
+    "BDRS.ProducedPosterior.kineticLog_lower",
+    "BDRS.ProducedPosterior.actual_product_KL_gain",
+    "BDRS.ProducedPosterior.actual_produced_kinetic_payment",
+    "BDRS.ProducedPosterior.actual_constructed_history_window",
+    "BDRS.ProducedPosterior.actual_constructed_history_payment",
+    "BDRS.ProducedPosterior.original_mass_from_history",
+    "BDRS.ProducedPosterior.originalKL_from_history",
+    "BDRS.ProducedPosterior.actual_original_has_produced_history",
+    "BDRS.ProducedPosterior.actual_original_uniform_kinetic_payment",
+    "BDRS.ProducedPosterior.actual_original_fast_loss",
+    "BDRS.ProducedPosterior.actual_original_KL_nonneg",
+    "BDRS.ProducedPosterior.actual_output_mass_log_osc",
+    "BDRS.ProducedPosterior.harmonic_velocity_lower",
+    "BDRS.ProducedPosterior.actual_produced_force_payment",
+    "BDRS.ProducedPosterior.actual_produced_rare_column_payment",
+    "BDRS.ProducedPosterior.actual_original_finite_ledger"
+  ],
+  "canonical_driver_fully_read": "code/general/produced_posterior_kinetic_payment/check_lean.sh",
+  "common_driver_fully_read": "code/general/lean/check.sh",
+  "inherited_packages": {
+    "results/general/finite_iterate_convergence_certificate/TERMINAL_ENTRY_LEAN_SOURCE_MANIFEST.json": {
+      "manifest_sha256": "9c9901e6d3be7fdbafd4e775415dc01393e5f47b1865d91ec4b651f9df8dab09",
+      "unchanged_files": 153
+    },
+    "results/general/auxiliary_log_drift/LEAN_ELEMENTARY_SOURCE_MANIFEST.json": {
+      "manifest_sha256": "96e0765c0a4ed292aa26f7b2537a1cb9a8a4f91432a55c7bda1249fb9b3be480",
+      "unchanged_files": 17
+    }
+  },
+  "source_hashes": {
+    "lean/general/marginal_overlap_convergence/OverlapPrimitives.lean": "09c9634b80c26624e773315fba1256b6feda376ecbcc98d27ab31b225f9d2170",
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean": "913897ef7c56dd16d8aac7d5d42b2bb465871443eb6fc7d5232f57fadd3f7164",
+    "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorBasic.lean": "45ae9e99ba3190ca09ab8fe77fc56b6634894b6bfbacc754677432ef975187df",
+    "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorWindow.lean": "ca313030964fd8299586f230caa24ab1a11124dd5e2e7af64cf7f57e7d764a8c",
+    "lean/general/produced_posterior_kinetic_payment/ProducedHarmonic.lean": "fb06d64748026261eedf7c6a25d7c00a9f20a0584476cb9d22930559da72aa23",
+    "lean/general/marginal_overlap_convergence/LogPath.lean": "213f53aa23d957572f3f86e0563bc1b67058a38c33d824284e0d903436cafb3f",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+    "lean/general/no_period_two/NoPeriodTwo.lean": "60036ca1a5f73ba133ae2fafc8c7ee62b9eb2af58bd7b88f4a2300c6f5448426",
+    "lean/general/no_period_three/NoPeriodThree.lean": "0891080af903bb50abd8f6711b932620220bd5c9d5f941f40ca4bb22a89844b6",
+    "lean/general/multiplicative_cycle_constraints/MultiplicativeCycle.lean": "c7261c34f065bba328f2057f5dfc4c18e51509bc1892b6d08e0f6fb76bd21285",
+    "lean/general/output_log_convexity/OutputLogConvexity.lean": "bda6eaef86c1a65cd9f78a795eda848be940c5bc0046ebb104ba598982640093",
+    "lean/general/transposition_four_cycle_exclusion/OutputLogEquality.lean": "9a9537ac1f491c430f7fee68ae9a447859d4949679dcc1856f81b523ccf82ef5",
+    "lean/general/auxiliary_log_drift/AuxiliaryLogGain.lean": "bae65ded76f1a5563305df1d1fb1a59265cddf453f084a6c201de5c503ba88a2",
+    "lean/general/produced_posterior_kinetic_payment/ProducedKineticEntropy.lean": "8f4c75a5fb546f5a52f687123aaf5965515a1f4549a120c107d3dab0e6f3a745",
+    "lean/general/produced_posterior_kinetic_payment/ProducedHistoryPayment.lean": "ce9b7426a2ca0120fdac5fb1ba2e62d3fc610d436ee8d4703fa8a8370890a98d",
+    "lean/general/auxiliary_log_drift/OriginalAuxiliaryGain.lean": "34a31614c48db950cbe6f5b59350a83b2a86884307b018490e8ddf6da157efcd",
+    "lean/general/produced_posterior_kinetic_payment/ProducedOriginalPayment.lean": "1bbbec48d1993e5f3d5d67d1d825860bd8bc3019ea073fa2b02dc10f28d989e2",
+    "lean/general/marginal_overlap_convergence/Oscillation.lean": "45be416513c57ef00931e0c0bd24d453775fd1b5b66f95fa9276f11506d70a93",
+    "lean/general/produced_posterior_kinetic_payment/ProducedKineticBounds.lean": "66d4a3214a8098bcf458cd81acf8434da78dcd97ccb82599c2a96520b09b8cbc",
+    "code/general/produced_posterior_kinetic_payment/check_lean.sh": "8bc019445692b406f06e486f4a7cec933b532c273b89fc4270d4e22d9da1e0d3",
+    "code/general/lean/check.sh": "130172884add6046fbc2183a354c23bca6c0520d85d2d5b73d5e824f501446ff",
+    "proofs/general/produced_posterior_kinetic_payment/FORMAL_ROUTE.md": "99aa02dea2e72f2b8886ed89d48fe6c18a095ecd3d73eab464ffe93b724313aa",
+    "proofs/general/two_reversible_row_metrics/PRODUCED_STATE_POSTERIOR_BOUNDS.md": "612c440aa4a5f25d1471f3013812d3df5bfef436294b554818617c1023bd7c26",
+    "proofs/general/two_reversible_row_metrics/ACTUAL_FAST_STEP_KINETIC_PAYMENT.md": "c5628cde6035a318c35697b2df9eedac542325b6a3109542eade0764a762dfa9"
+  },
+  "no_compile_or_module_import_or_control_or_solver_or_numerical_evaluation": true,
+  "semantic_report": "results/general/produced_posterior_kinetic_payment/AGENT2_LEAN_AUDIT.md",
+  "scope_limits": [
+    "No unrestricted convergence or infinite work budget",
+    "Payment starts at original time one",
+    "Force-CHANGE is not incoming velocity amplitude",
+    "Finite ledger retains every nonfast increase"
+  ]
+}

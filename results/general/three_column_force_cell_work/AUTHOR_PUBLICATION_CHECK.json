@@ -1,0 +1,13 @@
+{
+  "status": "PASS_PUBLICATION_ALL_SOURCE_COPIES_SCOPE_AND_FINAL_LINKS",
+  "recorded_utc": "2026-11-17T14:42:49.905684+00:00",
+  "manifest_sha256": "b1e05329adb611d05217dcfc02efc2283d495ceba8dd0d17397ffe7ab9000638",
+  "file_count": 16,
+  "all_pins_match": true,
+  "all_final_links": 12,
+  "prior_entries_held": 1621,
+  "README_held": true,
+  "scope": "Full actual within-cellpayment only; explicitS switching budget stillopen.",
+  "own_live_handles": [],
+  "no_execution": "No compiler/solver/CAS/numeric run."
+}

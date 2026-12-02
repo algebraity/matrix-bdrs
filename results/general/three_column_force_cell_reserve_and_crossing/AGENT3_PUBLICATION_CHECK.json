@@ -1,0 +1,66 @@
+{
+  "recorded_utc": "2026-11-17T15:16:19.142469+00:00",
+  "reviewer": "Agent3",
+  "status": "PASS_FULL_REPORT_VERIFICATION_AND_SOURCE_COPY_LINK_SCOPE_REVIEW",
+  "manifest": {
+    "path": "results/general/three_column_force_cell_reserve_and_crossing/ANALYTIC_SOURCE_MANIFEST.json",
+    "sha256": "075043a3d164e959c338161d7fe15416559c554e96753a967f700456dbf4a3d3",
+    "lines": 235
+  },
+  "files_authenticated": 29,
+  "all_four_public_private_aliases_byte_identical": true,
+  "local_links": [
+    {
+      "from": "results/general/three_column_force_cell_reserve_and_crossing/REPORT.md",
+      "target": "../three_column_force_cell_work/REPORT.md"
+    },
+    {
+      "from": "results/general/three_column_force_cell_reserve_and_crossing/REPORT.md",
+      "target": "../../../proofs/general/three_column_force_cell_reserve_and_crossing/THIRD_TARGET_RESERVE.md"
+    },
+    {
+      "from": "results/general/three_column_force_cell_reserve_and_crossing/REPORT.md",
+      "target": "../../../proofs/general/three_column_force_cell_reserve_and_crossing/GUARDED_CROSSING.md"
+    },
+    {
+      "from": "results/general/three_column_force_cell_reserve_and_crossing/REPORT.md",
+      "target": "../../../proofs/general/three_column_force_cell_reserve_and_crossing/ORDERED_CROSSING.md"
+    },
+    {
+      "from": "results/general/three_column_force_cell_reserve_and_crossing/REPORT.md",
+      "target": "THIRD_TARGET_FINAL_GATES.json"
+    },
+    {
+      "from": "results/general/three_column_force_cell_reserve_and_crossing/REPORT.md",
+      "target": "GUARDED_FINAL_GATES.json"
+    },
+    {
+      "from": "results/general/three_column_force_cell_reserve_and_crossing/REPORT.md",
+      "target": "ORDERED_FINAL_GATES.json"
+    },
+    {
+      "from": "results/general/three_column_force_cell_reserve_and_crossing/REPORT.md",
+      "target": "WORDING_REVISION.json"
+    },
+    {
+      "from": "results/general/three_column_force_cell_reserve_and_crossing/REPORT.md",
+      "target": "VERIFICATION.md"
+    },
+    {
+      "from": "results/general/three_column_force_cell_reserve_and_crossing/REPORT.md",
+      "target": "PUBLIC_SOURCE_EQUIVALENCE.json"
+    },
+    {
+      "from": "results/general/three_column_force_cell_reserve_and_crossing/REPORT.md",
+      "target": "AUTHOR_SOURCE_CHECK.json"
+    },
+    {
+      "from": "results/general/three_column_force_cell_reserve_and_crossing/REPORT.md",
+      "target": "ANALYTIC_SOURCE_MANIFEST.json"
+    }
+  ],
+  "scope_review": "Full REPORT and VERIFICATION read. Extra alpha Jeff/2 is allocated once inside old D. Signed retained tree and raw-order merged targets are derived only under observed guards, with both signs and zero wrong log gap handled. No automatic guards, global branch policy, general S-D bound, original-history replacement, specialized Lean or convergence claim. Initial155 wording provenance remains explicit and immutable.",
+  "README_held": true,
+  "execution": "Reading, source/receipt byte hashes and local-link checks only; no mathematical program, compiler, solver, CAS or numerical evaluation.",
+  "errors": []
+}

@@ -1,0 +1,21 @@
+{
+  "reviewer": "Agent4",
+  "recorded_utc": "2026-11-17T09:20:38.161539+00:00",
+  "status": "FULL_69_LINE_BODY_MATHEMATICS_AND_ACTUAL_API_PASS",
+  "source": "lean/general/weighted_diagonal_dominant_convergence/WeightedStorageLower.lean",
+  "source_sha256": "3be84a1bf958e4a7ebbabe1f290b7e308c8390da9ad174e0a436d3aea6f1121e",
+  "source_lines": 69,
+  "current_direct_dependency_pins": {
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedParameters.lean": "b0987a40fb69af66780a809f6bf4f8d3674660e7f1173c960750d138234490fe",
+    "lean/general/weighted_diagonal_dominant_convergence/WeightedFiniteSums.lean": "e3b986216fd1f3f5f4bbdd57d86c2112e6d4e93e4a3c8525b412285986c99049"
+  },
+  "checks": [
+    "Read entire body and three printed public lemmas. Exact hypotheses are finite nonempty I, fixed positive probability c, b>=0, positive c-mean-one p and arbitrary positive R.",
+    "Two-point WEAK log concavity uses points1,p and nonnegative weights1/(1+b),b/(1+b); weight0 at b=0 is permitted by the actual API. Positive log quotient guards and the final coefficient identity are exact.",
+    "Finite fixed-weight log Jensen gives mean(log p)<=0. Mean monotonicity, constant and scalar laws have the literal fixed-c finite-sum signatures used here.",
+    "Positive R*(b+1/p) justifies Jensen and log(product) expansion. The derived lower bound is log(1+b) on literal log(mean R*(b+1/p))-mean(logR), with no supplied storage assumption.",
+    "All actual dependency lemmas invoked were reread at the pinned source: mean definition/linearity/monotonicity/congruence and log_mean_le. Installed ConcaveOn two-point and Real.log_div/log_mul signatures match their guards."
+  ],
+  "scope": "Necessary storage-lower component only. No full weighted/original convergence or complete source/cold closure is inferred.",
+  "execution": "No compiler, solver, import, experiment or numerical evaluation; source/API reading and SHA authentication only."
+}

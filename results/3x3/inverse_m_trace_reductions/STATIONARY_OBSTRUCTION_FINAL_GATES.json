@@ -1,0 +1,24 @@
+{
+  "recorded_utc": "2026-11-17T14:43:05.666340+00:00",
+  "status": "ALL_THREE_FULL_INDEPENDENT_FINITE_MATHEMATICAL_AND_SCOPE_GATES_CLOSED",
+  "source": {
+    "path": ".work/root-three-label-trace-entropy-stationary-obstruction.md",
+    "sha256": "7dcf01ab507f96a4d3a10b3bcb538ce02c1773f6bad16ac3dacac6dfc323bd00"
+  },
+  "gates": [
+    {
+      "path": ".work/agent2-three-label-trace-entropy-stationary-obstruction-audit.json",
+      "sha256": "0838c40efd0364282171afbc9a851e38b96fb125b599dfae10a5e45770b5b247"
+    },
+    {
+      "path": ".work/agent3-three-label-trace-entropy-stationary-obstruction-audit.json",
+      "sha256": "ec3434144a70450613980b1d11fca16dc7ee848b4afc5d3fbb8deaa2e1e94925"
+    },
+    {
+      "path": ".work/agent4-three-label-trace-entropy-stationary-obstruction-audit.json",
+      "sha256": "7e158ca9a86f815e5ca801fafc8afad80d279a608cca4fca6fc9cad3b78b58f5"
+    }
+  ],
+  "entropy_sign_or_actual_orbit_convergence_claimed": false,
+  "next": "Separate canonical finite-criterion publication; no solver or specialized compiler requested."
+}

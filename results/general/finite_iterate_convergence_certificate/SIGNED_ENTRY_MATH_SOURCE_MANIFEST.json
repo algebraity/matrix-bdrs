@@ -1,0 +1,27 @@
+{
+  "recorded_utc": "2026-11-17T01:35:50.477035+00:00",
+  "scope": "All before-code full mathematical gates closed: explicit LOCAL basin plus entire seven-input signed finite-entry sufficient certificate and completeness. No concrete GLOBAL radius.",
+  "files": {
+    "proofs/general/finite_iterate_convergence_certificate/PROOF.md": "5349e18ca2fb622294ed9c1135debd3c739311e0cbd583b8e9bba1f293ee8849",
+    "proofs/general/finite_iterate_convergence_certificate/DYADIC_INFINITY_ROUTE.md": "27357a72c1e5fc797b95629888cb7fb452f55fe1bee0cbe38432672e3e55ab71",
+    "proofs/general/finite_iterate_convergence_certificate/ADAPTIVE_COVER_ROUTE.md": "8e56ff2b0300f23bb98159df22261f20a9ca84e75d823facf141440bb4fd270d",
+    "proofs/general/finite_iterate_convergence_certificate/CALIBRATION_ROUTE.md": "6a89a0750d9908366858e6caf84336446394fa17c117885323ab1f31f817b4e2",
+    "proofs/general/finite_iterate_convergence_certificate/SIGNED_RESIDUAL_CHART.md": "400d26dea43757fb3cb22d29fa27fe70bb17cf1473730c8bb7d7707d91abcf4d",
+    "proofs/general/finite_iterate_convergence_certificate/CENTERED_STATE_ENCLOSURE.md": "01d3156a8d5a28320ac765a97d9a80a67b7d73c047de5d84832d9b84e7c2ad9a",
+    "proofs/general/finite_iterate_convergence_certificate/CENTERED_SIGNED_STATE_ENCLOSURE.md": "353911f082074621baa2096dcf6eb18bb7f47897529cbc8f2ee160393da77f07",
+    "results/general/finite_iterate_convergence_certificate/SIGNED_MATH_SOURCE_MANIFEST.json": "ec199c3a1a5514b3b4110c24d87fa2ce8aa4ae0fb730e32c501300e8998446dd",
+    "results/general/finite_iterate_convergence_certificate/SIGNED_CENTERED_MATH_SOURCE_MANIFEST.json": "05cc76af9eeafdf1c28391e807476d0dea1f9e1067becf6a58e670934867fc35",
+    "proofs/general/finite_iterate_convergence_certificate/LOCAL_TERMINAL_BOX.md": "bd63fc711b255b31b74091eb808c048467173437b9604ff582b580921ceb8ac8",
+    "proofs/general/finite_iterate_convergence_certificate/SIGNED_TERMINAL_ENTRY_ROUTE.md": "046ad536c3aa01881f988fcc0857fd2b334267c036f0dc6af449719390e62e43"
+  },
+  "full_mathematical_reviews": {
+    "ROOT_LOCAL_TERMINAL_BOX_AUDIT.json": "034ff8bb123f4dd8c8feac2c9c4b85195dc0a58a79b7fd9121c0ac9e625383b8",
+    "ROOT_SIGNED_TERMINAL_ENTRY_ROUTE_AUDIT.json": "874ca8734a370c508bb6466316498412981f54a0003546e58aedee59d9de4fb9",
+    "AGENT2_LOCAL_TERMINAL_BOX_AUDIT.json": "f56b3cdc8a502d89f85c9bd4680e18c8b70109c96cb35e3144f46a4ba5ef2b6b",
+    "AGENT2_SIGNED_TERMINAL_ENTRY_AUDIT.json": "a48686be63ba9f22ad152c92a7c7a9158a0d3699f0900ef2566a30d97421f006",
+    "AGENT3_LOCAL_TERMINAL_AUDIT.json": "7da8fef51f2f3c6185ffffe1c81bbcfb0817aca9c61e1a6a6f7905ac496e8e97",
+    "AGENT3_SIGNED_TERMINAL_ENTRY_AUDIT.json": "8e75a06b236e8d723bc41cf44463d10f310e3481bdd770b3b9b4c63a754205b1"
+  },
+  "actual_global_certificate": false,
+  "complete_physical_Lean_client": false
+}

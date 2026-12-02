@@ -1,0 +1,66 @@
+{
+  "recorded_utc": "2026-11-17T07:13:19.922811+00:00",
+  "status": "PASS_FORMAL_PUBLICATION_AFTER_BOTH_FINAL_GATES",
+  "manifest_sha256": "08a6001fc7cb630386127e5cffe2919291a57c1f05e93a979651a1d5281c4f98",
+  "files_held": 141,
+  "final_documentation_links_checked": [
+    {
+      "source": "results/3x3/symmetric_complement_convergence/REPORT.md",
+      "link": "../../../proofs/3x3/symmetric_complement_convergence/PROOF.md"
+    },
+    {
+      "source": "results/3x3/symmetric_complement_convergence/REPORT.md",
+      "link": "../entropic_column_energy_increase/REPORT.md"
+    },
+    {
+      "source": "results/3x3/symmetric_complement_convergence/REPORT.md",
+      "link": "ANALYTIC_FINAL_GATES.json"
+    },
+    {
+      "source": "results/3x3/symmetric_complement_convergence/REPORT.md",
+      "link": "ANALYTIC_SOURCE_MANIFEST.json"
+    },
+    {
+      "source": "results/3x3/symmetric_complement_convergence/REPORT.md",
+      "link": "ROOT_PUBLICATION_CHECK.json"
+    },
+    {
+      "source": "results/3x3/symmetric_complement_convergence/REPORT.md",
+      "link": "../../../lean/3x3/symmetric_complement_convergence/ComplementOriginalConvergence.lean"
+    },
+    {
+      "source": "results/3x3/symmetric_complement_convergence/REPORT.md",
+      "link": "../../../proofs/3x3/symmetric_complement_convergence/VERIFICATION.md"
+    },
+    {
+      "source": "results/3x3/symmetric_complement_convergence/REPORT.md",
+      "link": "LEAN_AUDIT.md"
+    },
+    {
+      "source": "results/3x3/symmetric_complement_convergence/REPORT.md",
+      "link": "LEAN_SOURCE_MANIFEST.json"
+    },
+    {
+      "source": "results/3x3/symmetric_complement_convergence/REPORT.md",
+      "link": "../../../code/3x3/symmetric_complement_convergence/check_lean.sh"
+    },
+    {
+      "source": "results/3x3/symmetric_complement_convergence/REPORT.md",
+      "link": "AGENT3_LEAN_REBUILD.json"
+    },
+    {
+      "source": "results/3x3/symmetric_complement_convergence/REPORT.md",
+      "link": "ROOT_LEAN_REBUILD.json"
+    },
+    {
+      "source": "results/3x3/symmetric_complement_convergence/REPORT.md",
+      "link": "ROOT_FINAL_GATES.json"
+    },
+    {
+      "source": "results/3x3/symmetric_complement_convergence/REPORT.md",
+      "link": "AGENT3_FINAL_GATES.json"
+    }
+  ],
+  "README_held": true,
+  "no_frozen_source_or_compiler_rerun": true
+}

@@ -340,3 +340,231 @@ max-plus cone spanned by the rows of K, a reflect–project–translate iteratio
   queries (needs z3 or cvc5 for this account); a reduced model for the order-one 6×4 design at
   4×4; exhaustive tropical runs at 4×4 periods 5, 7, 8 and three columns at any row count at
   periods 5 and 6.
+
+## 10. Doubled search window (01:05–04:05 UTC, 17 November)
+
+Prompt, seen 01:05: "I want you to run double the searches for counterexamples for the next 3
+hours." Context at that time: the four-agent team's Lean theorem for all positive two-row
+matrices and for all matrices of rank at most two (their log, 23:03 and 23:43) means a
+counterexample needs rank at least three; the open shapes are three columns at any row count
+and three or four rows.
+
+Running from 01:10, 40 processes in total:
+
+| Processes | What | Where |
+| --: | --- | --- |
+| 20 | Exhaustive strict tropical 4×4 period-six search, 64 parts (started 21:35; 22 parts exhausted with no pattern by 01:00) | `round2_tropical/logs/exA_full.jsonl` |
+| 12 | Further exhaustive tropical searches, queued in this order: three columns at any row count, period 5, ties allowed (27 parts); 4×4 period 5 strict (16 parts); 3×3 period 8 strict; three columns at any row count, period 6, ties allowed (27 parts); 4×3 and 3×4 period 7 strict (16 + 9 parts). Each part's budget is capped so that everything stops by 04:05 | `round2_tropical/double_queue.txt`, `logs/double.jsonl` |
+| 8 | One agent lowering the largest cross-ratio: the contrast-descent recipe applied to the 12×6, 18×6 and 24×6 models, more row and column splits of the 16×6 and 32×6 points, and a direct cross-ratio objective; deadline 04:00 | `round3_crossratio/` |
+
+### 10.1 Cross-ratio agent (01:10–03:17)
+
+Finished at 03:17 with 31 point certificates in `round3_crossratio/` (its `MANIFEST.md` has all
+hashes). The coordinator re-ran the team's `check.py` at 330 digits on all 31 (31 of 31 PASS)
+and the 140-digit literal replay and the interval stability test on nine of them; the values
+agree with the agent's.
+
+**New lowest certified largest cross-ratio: 2^47.385** (33×6, saddle next to a fold), with an
+interval-certified attracting cycle at 2^47.41 on the other side of the fold. The Lean-certified
+record remains 2^64 (24×6).
+
+| Shape | Report | Largest cross-ratio | Cycle row error | Attracting | min r / min c | sha256 (first 12) |
+| :-- | :-- | --: | --: | :-- | :-- | :-- |
+| 33×6 | [results/33x6/low_cross_ratio_six_cycle](../../33x6/low_cross_ratio_six_cycle/REPORT.md) | 2^47.385 | 1.31 | no (fold) | 4.5e-14 / 0.166 | 88632ead6703 |
+| 33×6 | [results/33x6/attracting_low_cross_ratio_six_cycle](../../33x6/attracting_low_cross_ratio_six_cycle/REPORT.md) | 2^47.41 | 1.31 | certified, ρ < 0.943 | 4.4e-14 / 0.166 | 4b0dcd6b8719 |
+| 19×6 | [results/19x6/low_cross_ratio_six_cycle](../../19x6/low_cross_ratio_six_cycle/REPORT.md) | 2^47.72 | 1.35 | certified, ρ < 0.951 | 1.1e-4 / 0.142 | 2a183415f9b3 |
+| 25×6 | `round3_crossratio/interval_certificate_25x6_att.json` | 2^47.70 | 1.35 | certified, ρ < 0.954 | 1.2e-4 / 0.138 | a8a2f4c5063b |
+| 16×6 | `round3_crossratio/interval_certificate_16x6_m1.json` | 2^49.29 | 1.60 | certified, ρ < 0.9997 | 3.6e-5 / 0.023 | d61123c4ef9c |
+| 12×6 | `round3_crossratio/interval_certificate_12x6_s1.json` | 2^52.63 | 1.84 | certified (agent's run) | 4.3e-6 / 0.0019 | 6605b9bf |
+| 8×6 | `round3_crossratio/interval_certificate_8x6_s1.json` | 2^56.38 | 0.80 | certified (agent's run) | 1.2e-8 / 1.2e-5 | 47caed86 |
+
+How it was reached (agent's account): a sequential-LP minimax descent of the largest
+cross-ratio itself replaced the smooth proxy used in round 2 (worth about two powers of two);
+the team's 18×6 and 24×6 models both descend to the same 16-row cycle at 2^49.29 (their optima
+carry duplicated rows, which merge); row splits with a 2-nat perturbation followed by the
+descent reach lower basins, first 2^47.6 and then 2^47.4. Family floors where the descent
+stops, always at a fold: 7×6 2^79.8, 8×6 2^56.4, 9×6 2^92.8, 10×6 2^76.9, 11×6 2^52.8, 12×6
+2^52.6.
+
+Negative (float64 local search; excludes nothing): column splits to seven or eight columns
+gain at most 0.003 powers of two; descending the range of the double-centred log kernel makes
+the cross-ratio worse; about 118 perturbed restarts found the lowest basin rarely (3 of about
+60 from the 16-row points); restarting the descent from the attracting branch returns to the
+same fold.
+
+### 10.2 Pattern searches during the window
+
+From 03:19 the eight processes freed by the agent run a second queue of tie-allowed searches
+(`round2_tropical/double_queue2.txt`): 3×3 period 8 strict, then 3×4 and 4×3 at periods 5 and
+6 with ties allowed. Final counts for all three pattern-search jobs are appended below when
+the window closes.
+
+### 10.3 Final counts for the pattern searches (window closed 04:04 UTC)
+
+No tropical pattern was found by any search. All are floating-point LP searches in the
+infinite-contrast model with parameters in the box of size 4 (units of the largest velocity
+difference); "tied" means dominance margin zero, "strict" margin 0.0005. A part that reached
+its time cap carries no information.
+
+| Search | Parts | Exhausted | Capped | Not started | LPs | Verdict |
+| :-- | --: | --: | --: | --: | --: | :-- |
+| 4×4, period 5, strict | 16 | 16 | 0 | 0 | 37,927,655 | complete: no pattern |
+| 3×4, period 5, tied | 9 | 9 | 0 | 0 | 14,764,705 | complete: no pattern (round 2 had the strict verdict) |
+| 4×3, period 5, tied | 16 | 12 | 4 | 0 | 15,219,471 | incomplete |
+| three columns, any row count, period 5, tied | 27 | 23 | 4 | 0 | 42,528,921 | incomplete: the four largest parts did not finish in 9,000 s |
+| 4×4, period 6, strict (running since 21:35) | 64 | 49 | 10 | 0 | 383,471,693 | incomplete: 10 parts capped at 20,000 s, 5 still running at 04:04 |
+| three columns, any row count, period 6, tied | 27 | 0 | 11 | 16 | 7,111,260 | no information |
+| 3×3, period 8, strict | 1 (run twice) | 0 | 2 | 0 | 5,864,042 | no information |
+| 3×4, period 6, tied | 9 | 0 | 1 | 8 | 440,688 | no information |
+| 4×3 period 6 tied; 4×3 and 3×4 period 7 strict | 41 | 0 | 0 | 41 | 0 | not reached |
+
+The 3×3 period-8 job was in both queues and ran twice; that was a queueing slip. The second
+queue (03:19–04:04) used the eight processes freed when the cross-ratio agent finished.
+
+**State at 04:05 UTC.** Smallest certified failing shape: 5×4 (since 18:10 on 16 November).
+Lowest certified largest cross-ratio: 2^47.385 at 33×6. Five parts of the 4×4 period-six
+search are still running on five processes; nothing else of this session is running.
+
+### 10.4 The 4×4 period-six search ended (05:05 UTC)
+
+Started 21:34:44, ended 05:05:24. Of the 64 parts, 53 were exhausted with no pattern and 11
+reached the 20,000 s cap; 439,850,387 LPs in total. The capped parts are those with phase-0
+owner choices (column 0, column 3, column 1) = (0,0,0), (0,1,0), (0,1,1), (0,2,0), (0,2,1),
+(0,2,2), (0,3,0), (0,3,1), (0,3,2), (1,0,0), (1,3,0). **The search is incomplete**: it shows
+that no strict tropical 4×4 period-six pattern exists in 53 of the 64 parts, and says nothing
+about the other 11. No process of this session is running after 05:05.
+
+## 11. Continuous search (from 14:34 UTC, 17 November)
+
+Prompt, seen 14:32: "Yes, try to use 20-40 processes yourself in addition to whatever Codex is
+doing. The host should not be idle because we can still be searching for counterexamples of
+new shapes." Nothing of this session had been running since 05:05.
+
+| Processes | What | Where |
+| --: | --- | --- |
+| 28 | A resumable queue of 418 jobs, 6-hour cap each, that sub-partitions every unfinished tropical search so that completed pieces are informative. In order: three columns at any row count, period 5, ties allowed (the 4 capped parts split into 108); 4×3 period 5, ties allowed (4 capped parts split into 16); 4×4 period 6 strict (11 capped parts split into 176); 3×4 and 4×3 period 6, ties allowed (27 + 64); 3×3 period 8 strict (27). A file `queue3.STOP` stops it taking new jobs | `round2_tropical/queue3.txt`, `logs/queue3.jsonl` |
+| up to 10 | One agent building the mirror-image model, any column count for three and then four rows (the other open edge of the shape map), with controls against the known 5×4 cycles and the existing verdicts, then exhaustive runs at periods 4 to 6; deadline 20:30 | `round4_anycolumns/` |
+
+### 11.1 Refocus on four rows (14:36 UTC)
+
+Prompt, seen 14:35: "Specifically, let's try to focus on finding a counterexample with 4 rows
+to shrink the frontier. Put attention on 4x4 and then 4xn as well. You can add a few processes
+for higher column counts."
+
+The 28-process queue of 14:34 was stopped after two minutes (its 28 three-column jobs were
+killed by PID; nothing had finished) and replaced by three queues in `round2_tropical/`, each
+with a stop file (`<name>.STOP`) and a per-job cap (`<name>.cap`):
+
+| Processes | Queue | Jobs, in order |
+| --: | --- | --- |
+| 22 | `queue44.txt` | 4×4 period 6 strict: the 11 unfinished parts split into 176; 4×4 period 4 with ties allowed (16); 4×4 period 5 with ties allowed (64); 4×4 period 7 strict (256). Cap 6 h per job |
+| 4 | `queue4n.txt` | 4×5 periods 4 and 5 strict (16 + 64); 4×6 periods 4 and 5 strict (16 + 64). Cap 4 h per job |
+| 4 | `queue3c.txt` | three columns at any row count, period 5, ties allowed: the 4 unfinished parts split into 108. Cap 6 h per job |
+
+The any-column-count agent (`round4_anycolumns/`, up to 10 processes) was told at 14:37 to do
+four rows first (periods 4, 5, 6), then three rows.
+
+### 11.2 Ten processes on 5×3 (15:48 UTC)
+
+Prompt, seen 15:46: "We want to search for a 5x3 counterexample. I'd like for you to
+concentrate 10 processes onto this for the coming hours."
+
+The three-column any-row-count queue was stopped (its 4 running jobs killed by PID; 25 of its
+108 pieces had been exhausted with no pattern, 8.8 million LPs) and the 4×4 queue lowered from
+22 to 18 processes. New queue `round2_tropical/queue53.txt`, 10 processes, 6-hour cap per job,
+stop file `queue53.STOP`, log `logs/queue53.jsonl`, in this order:
+
+1. 5×3 with exactly five rows, period 5, ties allowed (25 parts);
+2. every known 5×4 tropical cycle (35 canonical patterns) with a middle column deleted,
+   searched within three pattern changes, ties allowed (70 jobs, 20-minute cap each);
+3. 5×3 period 6 strict (125 parts), then period 6 with ties allowed (125), then period 7
+   strict (125).
+
+### 11.3 Any-column-count agent report and state at 20:10 UTC
+
+**Agent (`round4_anycolumns/`, 14:35–20:07).** No tropical cycle with three or four rows was
+found; nothing was lifted or certified. It built two engines for "m rows, any number of
+columns": a mirror of the any-row-count model, and a reformulation in row-maximum coordinates
+(`bbw.py`) that was about a thousand times cheaper and was used for the runs. Controls: fixed
+point feasible; all 39 known five-row tropical cycles representable and replayed by an
+independent simulator; cycles recovered with part of the pattern free; agreement with the
+earlier verdicts at 3×3, 3×4 and 4×4 period 4; two rows give nothing at periods 4 to 6.
+From-scratch discovery of a known five-row cycle was not demonstrated.
+
+Runs, ties allowed, any column count, parameters with ρ-range at most 8 (floating-point LP
+verdicts, not proofs):
+
+| Rows | Period | Parts exhausted | LPs | Verdict |
+| :-: | :-: | --: | --: | :-- |
+| 4 | 3 | 1 of 1 | 40,483 | no pattern |
+| 4 | 4 | 256 of 256 | 13,623,176 | no pattern |
+| 4 | 5 | 0 of 625 (2 capped) | 537,081 | no information; estimated at 1e9 LPs or more |
+| 4 | 6, seeded from known 5- and 6-row cycles with rows deleted | 378 of 405 run (exact hints); 278 of 346 run (one change allowed) | 3,437,396 | no four-row cycle in the exhausted neighbourhoods |
+| 3 | 3, 4, 5 | all | 1,097; 33,260; 992,286 | no pattern |
+| 3 | 6 | 127 of 216 | 12,752,269 | partial: no pattern so far; resumable, about 25–35 cpu-hours left |
+
+**A soundness caveat it found, which applies to every `bb2.py`/`bb3.py` verdict in sections
+8.3, 10 and 11.** Those engines treat any LP status other than "optimal" as infeasible and
+prune. In the agent's own engines 6,572 of about 48 million LPs came back with a
+non-definitive status; on a clean re-solve at least 2 were feasible and 104 stayed
+unresolved. So an "exhausted" verdict from `bb2.py`/`bb3.py` may have pruned a feasible node
+with small probability. From 20:10 new jobs use `bb2s.py`, a copy that re-solves such LPs
+from scratch and reports the number left unresolved in each job's final line (checked: it
+reproduces 3×3 period 5 tied with the identical count of 190,475 LPs and no bad status).
+
+**Queues at 20:08** (no pattern anywhere):
+
+| Queue | Progress |
+| --- | --- |
+| 4×4 period 6 strict, remaining pieces | 173 of 176 exhausted, 3 running; with the 53 parts of the first run this is 4×4 period 6 strict nearly complete (322 + 440 million LPs) |
+| 4×4 period 4 with ties | 6 of 16 exhausted, 10 running |
+| 4×4 period 5 with ties | 7 running |
+| 4×5 period 4 strict | 11 of 16 exhausted (68.8 million LPs) |
+| 5×3 period 5 with ties (five rows) | 4 of 25 exhausted (54.9 million LPs), 10 running; slower than expected |
+
+**Added at 20:10:** `queue53b.txt`, 8 processes, patched engine, 235 seeded 5×3 jobs with a
+20-minute cap: the 35 known 5×4 cycles minus a middle column (three changes allowed), the 51
+known 5×5 cycles minus two middle columns (two changes), and a 6×4 cycle minus a row and a
+column (two changes), all with ties allowed. `runqx.sh` now skips a job that already has a
+result in any log, so the main 5×3 queue will not repeat them.
+
+### 11.4 Seeded 5×3 search finished; a coordinator slip lost 28 results (23:53 UTC)
+
+**Seeded 5×3 search (`queue53b`, 20:11–23:52, patched engine, ties allowed).** 235 jobs: 218
+exhausted, 17 reached the 20-minute cap, no pattern. By seed family: 5×4 cycles minus a middle
+column, three changes allowed, 60 of 70 exhausted; 5×5 cycles minus two middle columns, two
+changes allowed, 148 of 153 exhausted; a 6×4 cycle minus a row and a column, 10 of 12
+exhausted. About 97 million nodes in total. So no 5×3 tropical cycle lies within those
+distances of any known pattern, in the exhausted neighbourhoods.
+
+**Slip.** At 20:10 the coordinator rewrote the queue wrapper `runqx.sh` in place while three
+queues were using it. A shell script that is rewritten while an instance is waiting on a child
+is read from the old offset in the new file when the child returns, so every job that was in
+flight at 20:10 ended in a syntax error instead of logging its result. 28 jobs were affected:
+4×4 period 6 strict (2 pieces), 4×4 period 4 with ties (10 parts), 4×4 period 5 with ties (3),
+4×5 period 4 strict (4), 5×3 period 5 with ties (9). None of them wrote a solution file, so
+none found a pattern, but whether each was exhausted or capped is unknown and their computing
+time (roughly 100 cpu-hours) is lost. They are being re-run from 23:53 on 8 processes with the
+patched engine (`queue_redo.txt`, wrapper `runqy.sh`). Wrappers in use are no longer edited;
+new behaviour goes into a new file.
+
+**State at 23:53** (no pattern anywhere): 4×4 period 6 strict, 174 of 176 remaining pieces
+exhausted and 2 being re-run; 4×4 period 5 with ties, 20 processes; 4×5 period 4 strict, 12 of
+16 exhausted and 4 being re-run, period 5 started; 5×3 period 5 with ties, 6 of 25 exhausted,
+10 running, 9 being re-run.
+
+## 12. Pause (18 November, 02:15 UTC)
+
+Prompt, seen 02:15: "I think we need to wrap this project up / pause it for now to make room
+for a project that's going to be more impactful in the short term. I want everyone to write a
+summary of the work and the results proved and then stop."
+
+At 02:15:42 every queue was given its stop file; at 02:15:57 the 42 running search processes
+were killed by PID (20 on 4×4 period 5 with ties, 4 on 4×5 period 5, 18 on 5×3). No pattern
+had been found. Final counts are in section 3 of the
+[closeout report](../claude_closeout_20261118/REPORT.md) and in
+`round2_tropical/logs/final_counts_after_stop.json`. Since the last entry: 4×4 period 6
+strict is complete (all 176 remaining pieces exhausted, none found); 4×4 period 4 with ties is
+complete (16 of 16); 5×3 period 5 with ties reached 10 of 25 parts. The 40 killed jobs left
+a progress line in place of a result; `round2_tropical/prepare_resume.py` removes those
+records before any resumption.

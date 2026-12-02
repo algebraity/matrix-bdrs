@@ -1,0 +1,105 @@
+{
+  "recorded_utc": "2026-11-18T00:33:10.509240+00:00",
+  "user_close_order_observed_utc": "2026-11-18T00:20:25+00:00",
+  "hard_deadline_utc": "2026-11-18T00:50:25+00:00",
+  "research_state": "CLOSED_AT_USER_REQUEST",
+  "administrative_state": "COMPLETE_USER_REQUESTED_CAMPAIGN_CLOSEOUT",
+  "all_three_teammates_completed_and_idle_confirmed": true,
+  "team_owner_attested_live_research_handles": [],
+  "reports": [
+    {
+      "path": "results/general/campaign_closeout_20261118/REPORT.md",
+      "sha256": "8dc48b4c84648c347ec9a0b1a792ce40ac5234db50b41f385893bc88c5204ce7",
+      "bytes": 37575,
+      "lines": 543
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/AGENT2_CLOSEOUT.md",
+      "sha256": "2645005802e9c3a55b4e6e5621141061452826d1625a6e85e699acb47ccfc379",
+      "bytes": 50156,
+      "lines": 242
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/AGENT3_VERIFICATION_CLOSEOUT.md",
+      "sha256": "d87c5a80278180f1ee2bad6fd0114890fb5e03762f49a2c67aaf5dee538966e8",
+      "bytes": 29395,
+      "lines": 304
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/AGENT4_RESEARCH_CLOSEOUT.md",
+      "sha256": "f07ef5d42d5094609d44704e677a42671f513687f489fc56beded96ab8b975cb",
+      "bytes": 35536,
+      "lines": 172
+    }
+  ],
+  "ownership_and_shutdown_receipts": [
+    {
+      "path": "results/general/campaign_closeout_20261118/ROOT_RUNTIME_SHUTDOWN.json",
+      "sha256": "e1566221c3eaac8461425230b8969f24a5d2a35ce69ac3669a82d5e8a44ca4b4",
+      "bytes": 2736,
+      "lines": 57
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/AGENT2_CLOSEOUT_CHECK.json",
+      "sha256": "99700d44366168cf4558d41dd76487848b6ad90778aec9c3c20b6d065a467bdf",
+      "bytes": 24224,
+      "lines": 592
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/AGENT3_RUNTIME_SHUTDOWN.json",
+      "sha256": "ba12929827eb53967e3db31c93ddd55e01137f2c09e2ea802deb1807682c9579",
+      "bytes": 1987,
+      "lines": 36
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/AGENT3_CLOSEOUT_CHECK.json",
+      "sha256": "fe0a2074968e662cb1e7e97f7c9d9ed1261db31904cca18e65ae95474eb49259",
+      "bytes": 2025,
+      "lines": 47
+    },
+    {
+      "path": "results/general/campaign_closeout_20261118/AGENT4_SHUTDOWN.json",
+      "sha256": "1674669cd7a797fcd86fb2c61466b6652b1cdb42dc7b3710dbfc4d3b79b74960",
+      "bytes": 2076,
+      "lines": 42
+    }
+  ],
+  "mathematical_goal": "OPEN_NOT_ACHIEVED",
+  "goal_state": "paused",
+  "historical_runtime_limit": "The old anti-eight controller has an actual exit-130 terminal receipt but no final per-child receipt; closeout does not reconstruct or assert those old child exit codes.",
+  "foreign_jobs_managed": false,
+  "consumed_terminal_handles_repolled": false,
+  "new_research_after_close_order": false,
+  "README": {
+    "path": "README.md",
+    "sha256": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+    "bytes": 9394,
+    "lines": 81
+  },
+  "README_expected_sha256": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "frozen_proofs_and_original_review_records_edited_for_closeout": false,
+  "git_commit_or_push_performed": false,
+  "preservation": "Nine selected analytic sources and 45 author/final/peer JSON records copied byte-identically to versionable paths. Original .work and direct dependencies retained; no self-contained transitive closure or new Lean certification claimed.",
+  "restart_policy": "No automatic continuation. Further research requires a user instruction to resume.",
+  "administrative_completion_utc": "2026-11-18T00:34:50.322056+00:00",
+  "administrative_completion_eastern": "2026-11-17T19:34:50.322056-05:00",
+  "completed_before_deadline": true,
+  "seconds_from_observed_close_order_to_final_record": 865.322056,
+  "goal_state_basis": "Actual update_goal(status=paused) receipt, requested by the user closing the campaign; mathematical objective remains open.",
+  "goal_pause_receipt": {
+    "path": "results/general/campaign_closeout_20261118/GOAL_PAUSE_RECEIPT.json",
+    "sha256": "eb9ef08292dd6038facaadab14a02321c4140dad2c6874dae59945e7116056ea",
+    "bytes": 1460,
+    "lines": 13
+  },
+  "final_administrative_checks": {
+    "path": "results/general/campaign_closeout_20261118/CLOSEOUT_CHECKS.json",
+    "sha256": "e0c3671ffd83f3cf6fa9b00f66b4f7a8891d58d2d6df7a04155f53ea81550c29",
+    "bytes": 2248,
+    "lines": 56
+  },
+  "closeout_manifest_path": "results/general/campaign_closeout_20261118/CLOSEOUT_MANIFEST.json",
+  "all_four_report_local_links_checked": 250,
+  "no_unresolved_owned_research_runtime_to_poll": true,
+  "post_closeout_work": "None scheduled; team idle, goal paused. Only this administrative receipt/manifest save follows the pause."
+}

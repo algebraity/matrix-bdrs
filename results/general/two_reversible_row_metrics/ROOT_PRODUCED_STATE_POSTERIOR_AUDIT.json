@@ -1,0 +1,18 @@
+{
+  "recorded_utc": "2026-11-17T03:03:12.085708+00:00",
+  "reviewer": "root",
+  "status": "PASS_FULL_ANALYTIC_SOURCE_REVIEW_BEFORE_USE",
+  "source": "proofs/general/two_reversible_row_metrics/PRODUCED_STATE_POSTERIOR_BOUNDS.md",
+  "sha256": "612c440aa4a5f25d1471f3013812d3df5bfef436294b554818617c1023bd7c26",
+  "lines_read": 180,
+  "sections_read": 5,
+  "checks": [
+    "Read full initialcb178lines and exact scope-only2line raw-uniform clarification tofinal612. General weighted projection lower bound follows actualB rowmass<=R.",
+    "Independently derived b_i=n-sum(m_j-Aij)/m_j <=n-(n-1)/n, henceALLproduced3x3rawcolumnmasses3/7..15/7 and logosc<=log5, without kernel/contrast/rank restrictions.",
+    "Raw-uniform harmonicactual Rnext formula follows S_K(QR)/Q; exactmin/maxinputbounds give7/15..7/3 and allowoscincreasebylog5. Not a decreasingenergy.",
+    "Forfixedsixneardiagonalcoefficients, a posterior diagonal t<=1/2 and a retainedoffedge bound crossrowcolumncontributions by4epsamax\u00b2t/amin+4eps\u00b2amax\u00b2t; statedepscondition yields p_j<=2t, so t>=3/14.",
+    "CurrentQnproducedafterindex2 andBOTHcurrent/previousafter3. Bareextrapolatedinput may have vanishingcolumn; no accelerationbound/global3x3claim."
+  ],
+  "numeric_or_compiler_executions": 0,
+  "unrestricted_rank_three_convergence_claimed": false
+}

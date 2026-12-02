@@ -1,0 +1,29 @@
+{
+  "recorded_utc": "2026-11-17T06:41:34.078498+00:00",
+  "owner": "root",
+  "status": "PASS_INCREMENTAL_COMPILER_TERMINAL_EXIT0_RECOVERED_FROM_AUTHORITATIVE_WRAPPER_LEDGER",
+  "source": "lean/3x3/symmetric_complement_convergence/ComplementFiveLabels.lean",
+  "source_sha256": "4585f3bee216b0d81f7b8a277277a350aff0b5dd1d2c1ad1d28a9c4f1ead73a7",
+  "source_lines": 109,
+  "started_utc": "2026-11-17T06:36:38+00:00",
+  "stopped_utc": "2026-11-17T06:36:42+00:00",
+  "actual_exit_code": 0,
+  "exit_evidence": "results/general/provenance/AGENT3.md: unique matching check.sh start and following terminal exit0",
+  "log": ".work/root-complement-five-labels-v1.log",
+  "log_sha256": "766fa292480373c994a5a641de2cb0bae88b71ac9264ef08d09802683ebe814a",
+  "object": ".work/lean/ComplementFiveLabels.olean",
+  "object_sha256": "eb60bc52dd854e45e135ead9fd4560aa720db87273fe419f8a4f3ab020d282a6",
+  "named_tops": [
+    "BDRS.SymmetricComplement.three_label_remaining",
+    "BDRS.SymmetricComplement.five_labels_small_pair"
+  ],
+  "axioms_each": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "original_tool_session_id": null,
+  "tool_session_note": "Original tool result unavailable after compaction; terminal compiler exit recovered independently. No session was guessed, polled or restarted.",
+  "complete_original_matrix_theorem_claimed": false,
+  "whole_clean_build_claimed": false
+}

@@ -1,0 +1,77 @@
+{
+  "recorded_utc": "2026-11-17T23:19:42.121941+00:00",
+  "author": "Root /root; Agent3 contributed oldcone injectivity/prefix gauge challenge and averagedlabelSDPI, Agent4 contributed label/forcebounds and frozen-reference guard, Agent2 checked exactgaugedcopy factors",
+  "status": "COMPLETE_PRIVATE_BEFORE_USE_EXACT_ALL_TARGET_FOUR_DIRECTION_GAUGED_LABEL_LIFT_THREE_HALF_ROOTS_ACTUAL_DD_CLOCKS_ONE_BUDGET_AND_LITERAL_FAILURE_SUPPLY_PENDING_THREE_FULL_PEER_GATES",
+  "source": {
+    "path": ".work/root-four-direction-balanced-label-lift-and-half-root-work.md",
+    "sha256": "febdb9c2d11e4b42a2355405bd49e5c61166feda2d5b7e6bb38bf82cf460cd59",
+    "lines": 431
+  },
+  "sections": 9,
+  "dependencies": [
+    {
+      "path": ".work/agent2-three-row-shared-copy-half-root-reduction.md",
+      "sha256": "16f07d3226b4232f78be7556bacc4bd3b185eea72fccba502eef664fb9c428f1",
+      "lines": 311
+    },
+    {
+      "path": ".work/agent4-four-row-hadamard-moving-balanced-point-gain.md",
+      "sha256": "db3ec822c14e350dd33c9ad774db64932bb11f60b0888ddea70cde94468cfc98",
+      "lines": 269
+    },
+    {
+      "path": ".work/agent4-four-row-aggregate-root-loss-and-failure-work-reduction.md",
+      "sha256": "24215108839b55874c1eca99910893a15f0f3a9e14df75be6abdb0b6675e34f2",
+      "lines": 383
+    },
+    {
+      "path": ".work/agent4-proportional-root-normalized-contrast-cubic-reset-repair.md",
+      "sha256": "f0b59f01d85f4b1cb61d9c59084ec915bd1c3dc3e0601dc95d909d8123279cea",
+      "lines": 378
+    },
+    {
+      "path": ".work/agent2-binary-chord-force-and-actual-momentum-calibration.md",
+      "sha256": "a458497b40fa12c459137f28d23dd00bfc25d850b2d4e16a052517347db67345",
+      "lines": 234
+    },
+    {
+      "path": ".work/agent3-binary-square-contraction-and-even-chord-sector.md",
+      "sha256": "9424671f99a6fadd71961516402eb46738069ec6cc1ec15bfdbf369636a5fb33",
+      "lines": 295
+    },
+    {
+      "path": "proofs/2xn/global_arc_reflection/CHORD_ENERGY_GLOBAL_CONVERGENCE.md",
+      "sha256": "5b53d553d7bbe857000ea9549ea763da257b8036d7d6a3d7cdced8189f31d85e",
+      "lines": 411
+    },
+    {
+      "path": ".work/agent3-four-row-matching-physical-old-rms-even-clock-gain.md",
+      "sha256": "4885ba04122d7d0a48acac2175ea9158b2a628df9ccd2e8b18b84056452baaad",
+      "lines": 302
+    },
+    {
+      "path": ".work/agent2-actual-frozen-future-normal-and-input-reset-unit-budget.md",
+      "sha256": "6c1433b0e28650f4cc2916758b89f9b13cdc7197f76de4a95f6e251345bae2c7",
+      "lines": 321
+    },
+    {
+      "path": ".work/agent2-actual-reciprocal-row-tilt-current-metric-even-response.md",
+      "sha256": "f59647d1d06ec32e2e8ccf21eee7212d0c152cdd7b68ec415f957dc619a1fafe",
+      "lines": 279
+    }
+  ],
+  "manual_checks": [
+    "Fixed positive pi product uses centered originalr Hadamard labels and epsilon<=1/8. Corrected cloneK=piK and clone targetpir preserveM0 row-sum, rawordinarymap/Q/inputs and all actual factor/joint/margin histories; fullKL and canonicalconditional costs exactlyunchanged.",
+    "All three labelgroup masseshalf; coherentTheta=.5+epsAoriginalT b and actualforce epsUi. Originalr/clonedr NOTuniform. Coherentxi=4epsErb loga and frozenstep\u22122atanh tiltedmean differ, eachtrue clockhaspositiveHadamard covariance DD at arbitraryr andrank.",
+    "All frozenroot likelihood coefficients tau<=2eps<=1/4 byposteriorodds, everyphysicalposteriorrange<=tau. No binchildboundon16rowgroups.",
+    "Averaged six-output fixedlabel chi2 contraction eta<=1/90 follows exactrankone formula/orthonormalH/chi2>=l1 squared>=2l2 squared. Fisher integration gives bothKLorientations. Appliescoherentposteriors only; frozenFUTURE references retained.",
+    "PhysicalOLD halfmomentum is swappedC_l hminus; frozenfuturearith isC_l splus. Actual OLD RMS and bothproper Jensenorientations useoneexistingchain budget, not inventedtargets.",
+    "Wholehalf chord fixedlag net derivative calibration uses one-sidedJhalf=log(1+Khalf). Legalnu andphysicalposteriorrange bound both Cprime endpoints, convex Cprime implies netfactor4hbar<=1/4. Variablepositive/negativePort weights not replacedbynetconstant.",
+    "Commonzero proof includesproportionalroot OLDcone identity ratherthaninferringlag fromzero chord. Threehalfcut forcesand harmonicmoments span original4meanzerostate, giving aggregate E/Loss uniquezeroat originalstar pair atallranks.",
+    "Onlybinary VALUE continuityO(d squared) atprop andpositivecompacttrueinputs/auxinputsused. No C2inverse/model or cubic-resetextension assumed. Original localbasin unchanged; exacthalfrootledger provesfailurepositive lowermean ofSAMEPort+wholeReset, whose nonpositivity remainsOPEN."
+  ],
+  "mathematical_native_execution": false,
+  "metadata_hash_JSON_only": true,
+  "README_edited": false,
+  "universal_at_most_four_row_direction_convergence": "OPEN"
+}

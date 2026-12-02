@@ -1,0 +1,33 @@
+{
+  "recorded_utc": "2026-11-17T13:50:45.191124+00:00",
+  "author": "Root",
+  "status": "COMPLETE_EIGHT_SECTION_MATHEMATICAL_DERIVATION_AND_FULL_AUTHOR_REREAD_BEFORE_USE_PEER_GATES_PENDING",
+  "source": {
+    "path": ".work/root-row-cluster-cyclic-neighborhood.md",
+    "sha256": "1d0b462f32e66a8628a05ae84e03f8e6ab46b931844520c08521d75cce39a383",
+    "lines": 342
+  },
+  "logical_dependencies": [
+    {
+      "path": "proofs/3x3/cyclic_boundary_neighborhood_convergence/UNIFORM_ABSORBER.md",
+      "sha256": "a3871fd2db069a5a51fefd4fdcce698c4a855c80bdef9f04e48c4d17b82eea65"
+    },
+    {
+      "path": "proofs/3x3/cyclic_boundary_neighborhood_convergence/PROOF.md",
+      "sha256": "1433bfff47c95b83fe6bd57f776868acaa603245f75f62267204d55d7067adf1"
+    },
+    {
+      "path": "proofs/3x3/symmetric_complement_convergence/PROOF.md",
+      "sha256": "52b6b36b8a8f8ab72dfac0c9177b77d6b9488b5161022d61d916d5b66908dbdd"
+    },
+    {
+      "path": "proofs/general/projective_reduction/PROOF.md",
+      "sha256": "26775ce390c926c5d17a2fb89919eff99f3c0951ff4db8c02380430422b23c02"
+    }
+  ],
+  "core_new_step": "Exact SAME-input effective3row kernel from actual r_i/m_i weighted row-cluster averages, plus uniform pointwise forward-coefficient and grouped-target log error. Effective reverse coefficients may vary with input; reprove actual label/concavity absorber instead of pretending coarse autonomous dynamics.",
+  "scope": "Joint positive all-start m-by-3 neighborhoods of row lifts of I+P at ANY finite fixed rowcount/3nonemptygroups/base positive row masses summing1 PERgroup, cstarones; independent nearbyK/r/c, arbitraryoriginaltotal+aux/factors/BOTHmargins. Uniform row targets only when row groups have equal cardinality. Qualitative radius, no generalm3/transpose/formal/numeric claim.",
+  "own_program_or_solver_for_this_math": false,
+  "concurrent_unrelated_runtime": "Paired-column clean build49063 alreadyactual0consumed; not evidence for this new theorem.",
+  "next_required": "FULL independent Agent2/Agent3/Agent4 mathematical/history/target/source reviews before adoption or publication."
+}

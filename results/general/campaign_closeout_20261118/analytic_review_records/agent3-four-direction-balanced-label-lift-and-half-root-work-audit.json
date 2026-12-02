@@ -1,0 +1,92 @@
+{
+  "recorded_utc": "2026-11-17T23:25:28.451683+00:00",
+  "reviewer": "/root/agent3_verification",
+  "status": "FULL_NINE_SECTION_431_LINE_EXACT_ALL_ORIGINAL_TARGET_FOUR_DIRECTION_GAUGED_CLONE_LIFT_HALF_ROOT_CLOCKS_SDPI_NET_FORCE_AND_LITERAL_FAILURE_SUPPLY_MATH_HISTORY_PASS",
+  "source": {
+    "path": ".work/root-four-direction-balanced-label-lift-and-half-root-work.md",
+    "sha256": "febdb9c2d11e4b42a2355405bd49e5c61166feda2d5b7e6bb38bf82cf460cd59",
+    "lines": 431
+  },
+  "author": {
+    "path": ".work/root-four-direction-balanced-label-lift-and-half-root-work-source-check.json",
+    "sha256": "38647102bb9d923ad0962ab16d73edcb1edcd71339a0f2a60d9504a07f7b9bbd",
+    "lines": 77
+  },
+  "dependencies_held": [
+    {
+      "path": ".work/agent2-three-row-shared-copy-half-root-reduction.md",
+      "sha256": "16f07d3226b4232f78be7556bacc4bd3b185eea72fccba502eef664fb9c428f1",
+      "lines": 311
+    },
+    {
+      "path": ".work/agent4-four-row-hadamard-moving-balanced-point-gain.md",
+      "sha256": "db3ec822c14e350dd33c9ad774db64932bb11f60b0888ddea70cde94468cfc98",
+      "lines": 269
+    },
+    {
+      "path": ".work/agent4-four-row-aggregate-root-loss-and-failure-work-reduction.md",
+      "sha256": "24215108839b55874c1eca99910893a15f0f3a9e14df75be6abdb0b6675e34f2",
+      "lines": 383
+    },
+    {
+      "path": ".work/agent4-proportional-root-normalized-contrast-cubic-reset-repair.md",
+      "sha256": "f0b59f01d85f4b1cb61d9c59084ec915bd1c3dc3e0601dc95d909d8123279cea",
+      "lines": 378
+    },
+    {
+      "path": ".work/agent2-binary-chord-force-and-actual-momentum-calibration.md",
+      "sha256": "a458497b40fa12c459137f28d23dd00bfc25d850b2d4e16a052517347db67345",
+      "lines": 234
+    },
+    {
+      "path": ".work/agent3-binary-square-contraction-and-even-chord-sector.md",
+      "sha256": "9424671f99a6fadd71961516402eb46738069ec6cc1ec15bfdbf369636a5fb33",
+      "lines": 295
+    },
+    {
+      "path": "proofs/2xn/global_arc_reflection/CHORD_ENERGY_GLOBAL_CONVERGENCE.md",
+      "sha256": "5b53d553d7bbe857000ea9549ea763da257b8036d7d6a3d7cdced8189f31d85e",
+      "lines": 411
+    },
+    {
+      "path": ".work/agent3-four-row-matching-physical-old-rms-even-clock-gain.md",
+      "sha256": "4885ba04122d7d0a48acac2175ea9158b2a628df9ccd2e8b18b84056452baaad",
+      "lines": 302
+    },
+    {
+      "path": ".work/agent2-actual-frozen-future-normal-and-input-reset-unit-budget.md",
+      "sha256": "6c1433b0e28650f4cc2916758b89f9b13cdc7197f76de4a95f6e251345bae2c7",
+      "lines": 321
+    },
+    {
+      "path": ".work/agent2-actual-reciprocal-row-tilt-current-metric-even-response.md",
+      "sha256": "f59647d1d06ec32e2e8ccf21eee7212d0c152cdd7b68ec415f957dc619a1fafe",
+      "lines": 279
+    }
+  ],
+  "read_scope": "All431 source lines read in three bounded chunks and the complete author record read. Every displayed lift, raw history, posterior, covariance/DD, SDPI constant, clock/momentum, net force, proportional-cone and finite supply identity independently rederived by hand. All ten dependencies previously fully independently reviewed, including the full411 chord proof during383 and the current234 definitions reread during the finite EVEN work. All bytes held.",
+  "checks": [
+    "Fixed centered original-r Hadamard labels have |b|<1 and original mean0. The eight positive product probabilities sum1, every cut mass is exactlyhalf, and epsilon<=1/8 guarantees a strictly positive static split. No original target is changed to uniform.",
+    "Correct gauged clone kernel pi*K with target pi*r gives clonea=a at EVERY positive input, exact ordinary output equality including raw scales, and literal matrix splitpi fromM0. Induction preserves original Q,z,auxiliary,row/column profiles and original matrices on summing clones. Distinct positive row directions are unchanged.",
+    "Physical clone joints and posteriors are split by the SAME fixedpi at all times, so both full KL orientations and all canonical/row-conditional costs are exactly unchanged. Clone inverse velocities merely repeat originalR. Original-r Jensen,EVEN,Odd and properU values retain their original target law. No new clone reserve.",
+    "Geometric half-root definitions use fixed true target-conditional clone weights. Current output coherence L^Talpha=K^Ta is exact. CurrentTheta=.5+epsilon Aorig^T b and target mismatch e=epsilon H^T f were rederived; current root force zeros therefore observe all three original force coordinates.",
+    "Frozen kernel odds are a gauge multiple of Theta/(1-Theta). Their diameter bound yields tau<=2epsilon<=1/4, global posterior range<=tau at every scalar ratio, and tau0 for proportional roots. Binary root theorems apply to two superrows; no binary theorem is used inside the sixteen-row groups.",
+    "The coherent root coordinate is4epsilon Er(b loga); its actual increment is4epsilon H^T Cov_r H h, not unweighted h_l. Frozen future row factor ratios at the true original input give delta=-2atanh[2epsilon(E_rtilt H_l-t_l)], with exact denominator and positive row-scaled tilted covariance Jacobian.",
+    "Both covariance matrices have the original four-row six-edge Hadamard expansion and strictly positive diagonal-dominance slacks for ANY positive tiltedr. Compactness supplies finite uniform constants, and integrating the true algebraic clock from0 gives dominant-step sign/size including ties. A selected proportional root must have zero actual dominant step; no zero contrast is divided out.",
+    "The exact six-output label chi-square formula has epsilon\u00b2/3 and denominator1/4-epsilon\u00b2(b dot h)\u00b2. Weighted Cauchy gives chi2>=l1\u00b2>=2l2\u00b2 for zero-sum differences, while H is an isometry on that plane. Hence eta=2epsilon\u00b2/[3(1-4epsilon\u00b2)]<=1/90. Fisher integration gives both KL orientations with fixedT.",
+    "Fixed-label temporal contraction applies to C_l A_current and C_l A_next with their genuine common column weights. Frozen-current-model future posterior instead has Theta_g/T_g and is not C_l A_next; its separate comparison costs remain.",
+    "The true OLD half-root proper momentum is swap(C_l hminus), while true outgoing arithmetic momentum is C_l splus. Only HALF targets permit the swap without changing the projective kinetic. Exact chi-square/RMS and one-sided Jensen identities use J_r(-logR) for OLD and J_r(+logR) for arithmeticfuture; full original r is arbitrary.",
+    "For the physical half-root interval, |Theta-.5|<=tau and legal old nu is in(-2,2). Thus B_lag>=1-2tau and Cprime(nu)<=tau\u00b2/[4(1-2tau)\u00b2], while Cprime(mu)=Var_phatTheta<=tau\u00b2/4. Positive reciprocal-product convexity on the common affine support interval gives the legitimate NET234 force factor4hbar<=1/4.",
+    "The net factor acts on234 ONE-SIDED Pi+Jensen force. It is not an EVEN gradient, and its variable positive/negative Port integral is not bounded by one-quarter a signed endpoint difference. Proportional roots are zero directly; no vanishing ratio is assigned.",
+    "On the produced original row-pair domain, nonproportional zero rootloss/storage gives current balance and Bplus=Bminus. For a proportional cut, A_current^T b=0 and the exact old-cone identity Er(b/R)=sum z_old(KTa_current)(A_current^Tb) supplies the missing old constraint automatically.",
+    "The three current cut forces give originalf0 and strictU impliesx0. The three harmonic old moments give u=r/R-r Er1/R with sum0 and H^Tu0, soRconstant and xold0. Conversely the original zero pair gives every root zero. This proves aggregate uniquezero at every ordinary rank without incorrectly using a proportional column curve as an injective lag map.",
+    "Only VALUE continuity through proportional roots is needed: compact positive true/auxiliary input boxes, V=O(d\u00b2) and columnkinetic<=d\u00b2/8. No C2 inverse or cubic-reset extension is imported into the32-clone family.",
+    "Actual forcing z_next=zhat_l exp(log(Y_lold/Q_n)) has the correct raw scale because currentY_l is the original output. Whole Port and whole next-model reset give DeltaE=-Loss+Port+Reset exactly. All kappa scales are1 because each root target ishalf, and averaging1/3 shares the same budget.",
+    "Original local-basin entry is unchanged by the literal lift. A nonconvergent original history therefore stays away from zero rowpair on its compact tail, aggregateLoss has a positive lower bound, and the bounded storage endpoint yields strictly positive lower mean of the SAME averaged Port+wholeReset. This is a conditional failure criterion, not its required nonpositive mean estimate.",
+    "No full-target uniformization, root/column/probability metric exchange, binary-child tau bound, free epsilon loop gain, signed cubic replacement, native mathematical execution, minimum-five theorem, universal convergence, standalone publication, compiler or frozen-source edit is adopted."
+  ],
+  "mathematical_native_execution": false,
+  "metadata_hash_JSON_only": true,
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "universal_at_most_four_row_direction_convergence": "OPEN"
+}

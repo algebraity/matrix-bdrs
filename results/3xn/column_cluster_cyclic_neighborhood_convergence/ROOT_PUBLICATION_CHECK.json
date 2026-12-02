@@ -1,0 +1,35 @@
+{
+  "recorded_utc": "2026-11-17T14:13:46.398388+00:00",
+  "reviewer": "Root",
+  "status": "FULL_PUBLIC_REPORT_VERIFICATION_SOURCE_COPY_ALL_PINS_PRIOR_FREEZES_LINKS_AND_SCOPE_PASS",
+  "manifest": {
+    "path": "results/3xn/column_cluster_cyclic_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+    "sha256": "b0d44ec01f82874f8f28544cfd8a2ff885486b40e85150c9df48a255b2ef4994"
+  },
+  "complete_proof_review": {
+    "path": ".work/root-column-cluster-cyclic-neighborhood-audit.json",
+    "sha256": "dc716d2ae59a095d58f872ac47727e7c63f8b71a402add694a7a4be79ed35b48",
+    "all386_lines_independent_full_math_review": true
+  },
+  "full_public_REPORT_and_VERIFICATION_read": true,
+  "pinned_files_checked": 20,
+  "source_private_copy_byte_identical": true,
+  "three_review_private_copies_byte_identical": true,
+  "prior_manifests_checked": 25,
+  "prior_source_references_checked_with_overlap": 1577,
+  "local_document_links_checked": 6,
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "scope_checks": [
+    "Actual three-row Gram recurrence; both true U0/U1 and exact C semiconjugacy. No transpose algorithm.",
+    "Produced low-pair bound and actual clipped-inertia uniform tail, not arbitrary-box invariance.",
+    "Base all-pair attraction/direct zero-entry local Banach and actual finite-cover entry.",
+    "Original auxiliary/C/positive factors/both individual margins, nearby independent columns and targets.",
+    "Uniform individual columns restricted to equal three-group cardinalities; arbitrary finite grouping uses stated positive group masses.",
+    "Analytic-only, specialized Lean pending, qualitative radius, unrestricted3xn/mx3/3x3 open.",
+    "Zero coefficient comparisons are multiplier inequalities, with division only for positive summed denominators; source unchanged."
+  ],
+  "metadata_attempt_note": "Initial integrity pass stopped at Agent3 source field string-versus-dict layout before any receipt was written. Explicit layout normalization now handles all original unchanged review receipts. No mathematical source or prior receipt edited.",
+  "new_mathematical_solver_compiler_CAS_or_numerical_execution": false,
+  "metadata_integrity_execution_only": true,
+  "errors": []
+}

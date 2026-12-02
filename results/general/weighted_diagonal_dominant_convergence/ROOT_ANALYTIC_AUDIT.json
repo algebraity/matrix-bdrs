@@ -1,0 +1,33 @@
+{
+  "recorded_utc": "2026-11-17T08:33:15.409721+00:00",
+  "reviewer": "Root",
+  "status": "PASS_FULL_SIX_SECTION_281_LINE_WEIGHTED_FINITE_ACTUAL_HISTORY_AND_SAME_ORIGINAL_GATE",
+  "source": {
+    "path": "proofs/general/weighted_diagonal_dominant_convergence/PROOF.md",
+    "sha256": "3b79d19445683f2f7e0375d567198806b888d8cc368490d72976a9d87c5b66c8",
+    "sections_fully_read": 6,
+    "lines": 281
+  },
+  "checks": [
+    "ANY finite positive REAL target weights c,sum1,b>=0 and BOTH original marginsC*c are retained. KernelH=ones*c^T+bI is generally nonsymmetric. Literal H transpose and actual probability row factorc*wtilde give marginalmu=c*rho and correct fixed-target KL orientation.",
+    "Weighted mean-onep/z have exact variance pair gaps, weighted Cauchy t>=1-delta/tq>=1, reciprocal Jensen V>=1/(1+b). FixedV during MVT and direct completed-square8 give hprime>=1/(1+b), with all strict cases and b0/singleton handled. No rational label replication or confusion of unit mass with one actual label.",
+    "WeightedAMGM on sqrt rho gives exact A/B>=exp(Ec log rho) independently for ALL positivep/z, equality ONLYonespair. Finite loss continuous; no freely selected channel or current-marginal weights substituted.",
+    "Canonical PREVIOUS reciprocal row denominator from actual input yields Qn=1/[W(1+b p)]. Actual OLD andNEXT weighted traces have SAME WZ factor. Actual Rnext/R=1/rho gives signed drift exactly-L, with no entropy or radial remainder dropped.",
+    "AMGM/Jensen strictconvexlog(b+1/p) derive sharpGamma>=log(1+b) and exactprojectiveequality, no supplied lower-energy premise. Fixedcmin>0 and actualcanonicalrow factor give p>=1/B0; only after TWO actual outputs n>=3 doesbarez>=1/B0^3 hold. Strictloss/positivecompactness givesWHOLEtimep/zones.",
+    "SAME originalQ0=1/v,Q1=ones, updatek+1 versusQk+2 andactualbarek+1 are retained. Exact responsehomogeneity cancelsrawscale toC*c_i*H_ij/(1+b), explicitpositivefactors/BOTHoriginalmargins. No invertH/dualchart/localentry/work/futureslowpremise.",
+    "Positive row/column gauges giveexactS_Hprime=e^-1 S_H(e x), actualallpairseeds e/v,e andcorrectfactorsoverSAMEoriginalHprime. K=J+diag(beta_i) atmatchingc_i=1/(T beta_i),b=1/T followsfromKdiagc=H, withrightprofilec andbothmatchingmargins.",
+    "Uniformcore recoverswithc_i=1/N,b_weighted=b_uniform/N andcommoninputscale. No arbitrary independent targets, arbitrary positive/PSD kernels or generalchiral3x3 theorem is inferred."
+  ],
+  "dependency_pins_verified": {
+    "proofs/general/diagonal_dominant_symmetric_convergence/TRACE_ENTROPY_INEQUALITY.md": "18ada92a2cccb2e8c6d9f8cfc119c04b763119e428d754a73a25ead533906f59",
+    "proofs/general/diagonal_dominant_symmetric_convergence/PROOF.md": "0f21fad376061440afbd4252b3962781e085348c88842bc1b18591260746ff03",
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8"
+  },
+  "old_uniform_core16_pins_held": true,
+  "execution": "Full source and manual mathematical review then hash/audit serialization only; no new code/compiler/solver/numerical or symbolic coefficient evaluation.",
+  "formal_Lean": "PENDING",
+  "all_three_main_gates": "Root/A4 PASS at this receipt; author requests A3 full gate.",
+  "general_positive3x3_3xn_mx3": "OPEN"
+}

@@ -1,0 +1,125 @@
+{
+  "recorded_utc": "2026-11-17T07:55:08.904932+00:00",
+  "reviewer": "Root",
+  "status": "PASS_FULL_BEFORE_CODE_MATHEMATICAL_ACTUAL_PROJECT_AND_INSTALLED_API_ROUTE_GATE",
+  "route": {
+    "path": "proofs/general/three_block_symmetric_complement_convergence/FORMAL_ROUTE.md",
+    "sha256": "802e1a8a5399654c189af1c44e3b5dce6040b84788e34c8604b76696e32bc712",
+    "sections": 12,
+    "lines": 366
+  },
+  "analytic_base": {
+    "path": "proofs/general/three_block_symmetric_complement_convergence/PROOF.md",
+    "sha256": "6aa6fe8d7601094e9ad5122d0ecac64c175b55d84c5224faf76c1af33bc5af53"
+  },
+  "full_mathematical_checks": [
+    "All12 sections/366 lines fully read and independently checked; exact positive finite block-gauge family and six block target masses are the only model restrictions. No initial produced-shape restriction.",
+    "Actual finite-generic GroupedRows rowDen/colDen/sinkhorn coalescence uses literal original d gauges and original unnormalized row masses. Generic PositiveColumnSplit.sum_fibers is valid, while original_state_lift requires block-constant auxiliary and is not applied to arbitrary original starts. Existing GroupedColumns truly has Fin2 base and is not silently reused at Fin3.",
+    "New G/L algebra derives Cbar and push positivity by a witnessed positive fiber. G L=id and positive lift extrapolation have correct c/(e Cbar) weights. No push-of-ratio identity for arbitrary vectors is assumed.",
+    "Every actual Q(n+2) is first shown in the lift image. U_n=G(Q(n+2)) derives recurrence using index n+2 with honest arbitrary positive seeds GQ2/GQ3. Closed group all-pair theorem at original C applies exactly.",
+    "Group anchored-log attraction gives normalized group ratios, not convergence of raw scalar U_n0. Positive p_j0 supplies the nonzero LIMIT denominator of Tendsto.div; positive finite U_n0 permits actual ratio algebra. Exact finite prefix2 is removed. Every real pair has a positive history of SAME H.",
+    "G(p)=ones and literal rowDen H p=d_i(3-a) give fixed p. Normalized u is a positive multiple of p; actual sinkhorn/output homogeneity have all nonzero-denominator hypotheses derived. Original canonical Q0=1/v,Q1=ones and derived mass equality feed R1_original; explicit Mstar and positive original factors have BOTH individual original margins.",
+    "Rectangular rank upper bound comes from H=A*B with width3. Surjective selections give a concrete original minor diag(d) k diag(e), determinant product(d)*(3-a)*a^2*product(e)>0 only for a>0. Actual Matrix rank_submatrix_le requires no extra injectivity premise. a0 convergence remains separate.",
+    "Generic physical-neighborhood adapter is used only after actual new base ALL-pair attraction and normalized positive fixed column are proved. Nearby unrestricted positive H/r/c may break every block/gauge/mass symmetry; actual original transfer requires THEIR equal raw totals and retains SAME original H/v and BOTH margins.",
+    "No boundary a1, quantitative radius, uniform3x4 coverage, arbitrary positive rank3/circulant or unrestricted3x3 convergence claim. Source/body/freeze and TWO separate whole canonical empty-project-cache build gates remain mandatory before formal promotion."
+  ],
+  "actual_project_api_pins_verified": {
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/mxn/row_direction_reduction/GroupedRows.lean": "61f289841b3c9f2e0d3901cc504ac46937a4b5a8898a06dcedc04db972f083a7",
+    "lean/mxn/row_direction_reduction/GroupedRowsOriginal.lean": "35189df853d60d22aa182d6ab6e6d8cfbbeaec13dbe3183d59fcfc1a3de139d8",
+    "lean/mxn/positive_column_splitting/PositiveColumnSplit.lean": "6ff3c6057f30c90a2e3e53be2fb3c1b6a16a2002aa0f714b249ec20fe4321f98",
+    "lean/mxn/two_column_directions/GroupedAlgebra.lean": "f897b6195dddabd55fb7336277595dec42e50b235923b5b87b3375e7b75b626d",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+    "lean/general/rank_two_neighborhood_convergence/AnchoredLogDynamics.lean": "994f1e0ecb38e8c5f63aee4a9444b01bdf2d74abfeeb1ec5e1cfcb5c1bbfecdf",
+    "lean/3x3/symmetric_complement_convergence/ComplementParameters.lean": "0000776adc225f36bb1b7b65347de6a53d176cd42792d9c5e9735fa7233c610e",
+    "lean/3x3/symmetric_complement_convergence/ComplementAllPairs.lean": "82badd2f0ee31283193b91b4d6cd9a36d18e31586842dd391b43d3b67fa4678b",
+    "lean/general/symmetric_complement_neighborhood_convergence/ComplementTargetScale.lean": "b1078fe97a55fa96a29080b0ae0e24c7e746ef1146f7d47ab4c8784020927003",
+    "lean/general/symmetric_complement_neighborhood_convergence/PhysicalNeighborhoodFromAllPairs.lean": "c1fd832ef992d8b93310f1e1392eb15c43c41ace648147bff058a8a3e117ae97",
+    "lean/general/rank_two_neighborhood_convergence/OriginalNeighborhood.lean": "477e9d46a3fe9015a217fa32b651617a0cfa2eff882cf4abff474c926f33026a",
+    "lean/general/symmetric_complement_neighborhood_convergence/ComplementNeighborhood.lean": "473a440fa027c25755de7cc489b920a67b59d3371fcb1bdde1bb4c6fe5a9a7c6",
+    "code/general/lean/check.sh": "130172884add6046fbc2183a354c23bca6c0520d85d2d5b73d5e824f501446ff"
+  },
+  "installed_api_pins_verified": {
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/LinearAlgebra/Matrix/Rank.lean": "0df19925c641b9d3bbec179130c5af54be7efa28955a668447e0cb51d451a284",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean": "ebe677eb09cc7c2a51402ed26d918d01e547eb5cb00e822d6aadd63acc4ed3cd",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Order/Filter/AtTopBot/Basic.lean": "936dd41357a7cf62d95006ec15d8b38d259a3f9df3214d108ee4b856b005260e",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/Constructions.lean": "4b6e07959c1ac69c061384ddfd4ae7142991051f36afd30e130c1e02331b70aa",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/Algebra/GroupWithZero.lean": "989120f181b074fc7b65ca2416188a67eec4ae251ea29d78fc6b139a8285db2a",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean": "11c6334aeb0f1a4919fce9e9b4b3a4cc65d53e3f19e65b02ae79d215f07aee4d",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Exp.lean": "1dcb27b9ea4dbfea015fd97196f0cb6ac294633be79590dba8af8685d11b03e8"
+  },
+  "actual_installed_signatures_checked": [
+    "Matrix.rank_mul_le_left, rank_le_card_width, rank_submatrix_le, rank_of_det_ne_zero at actual finite real-field hypotheses",
+    "Matrix.det_fin_three, det_mul and det_diagonal",
+    "Filter.tendsto_add_atTop_iff_nat2 and tendsto_add_atTop_nat1/2",
+    "Filter.Tendsto.div takes nonzero limiting denominator; tendsto_pi_nhds and tendsto_subtype_rng",
+    "Real.continuous_exp, Real.exp_log for positive actual ratios, Real.continuousAt_log for nonzero positive profile"
+  ],
+  "prior_frozen_checks": [
+    {
+      "manifest": "results/general/symmetric_complement_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "80a6e0440329db5ba1cb249c32a73832adaf320916f11e24ff6202b695dbd7a6",
+      "entries_checked": 153,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/3x3/symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "08a6001fc7cb630386127e5cffe2919291a57c1f05e93a979651a1d5281c4f98",
+      "entries_checked": 141,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/symmetric_complement_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "be1bda886e58d497ac9e8b56c66a17f2d4d4a90bf5faf923c16d07c9b281d841",
+      "entries_checked": 13,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/3x3/directed_path_boundary_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "6e58d9fdfbc6c18026526c3ad3e898ea95f194efe96c1d371292fba46f0c1b42",
+      "entries_checked": 24,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/3x3/diagonal_trace_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "ac1b6a6f1a72969eee0f8d792f35098dbd3759ed09bab4c9ad1ab83d992bb4c5",
+      "entries_checked": 68,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/rank_two_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+      "entries_checked": 132,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/finite_iterate_convergence_certificate/TERMINAL_ENTRY_LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c9901e6d3be7fdbafd4e775415dc01393e5f47b1865d91ec4b651f9df8dab09",
+      "entries_checked": 153,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/produced_posterior_kinetic_payment/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb",
+      "entries_checked": 26,
+      "mismatches": []
+    },
+    {
+      "manifest": "results/general/three_block_symmetric_complement_convergence/ANALYTIC_SOURCE_MANIFEST.json",
+      "sha256": "ca79a1d36a5f1d2fe576f64a901a9227fa12e2c72347df8a43c6b0672d02ae53",
+      "entries_checked": 8,
+      "mismatches": []
+    }
+  ],
+  "prior_reference_entries_checked_with_overlap": 718,
+  "README_sha256": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "execution": {
+    "new_Lean_source": false,
+    "compiler": false,
+    "solver": false,
+    "interval_or_numerics": false,
+    "only_source_read_hash_and_audit_serialization": true
+  },
+  "root_runtime_live_owned_handles": [],
+  "formal_status": "Before-code route gate only; A2 gate exists, A4 full gate still required before ANY implementation."
+}

@@ -1,0 +1,27 @@
+{
+  "reviewer": "Agent4",
+  "reviewed_utc": "2026-11-17T13:25:40.337144+00:00",
+  "status": "PASS_FULL_240_LINE_COMPONENT_BODY_MATHEMATICAL_ACTUAL_API_AND_SCOPE_REVIEW",
+  "source": {
+    "path": "lean/3x3/paired_column_synchronization_convergence/SectorAxisMerge.lean",
+    "sha256": "1efcebb256d2cb0b77a84d7dabb2f1caac240763081189cfc4f7ff6c0b73324f",
+    "lines": 240
+  },
+  "dependencies": {
+    "lean/3x3/paired_column_synchronization_convergence/SectorParameters.lean": "2da23d2e42bc5bec49cc848e07ab47a9ea3292e0e9877e2e424591b25dc87320"
+  },
+  "before_code_gates": {
+    "path": "results/3x3/paired_column_synchronization_convergence/ROOT_FORMAL_ROUTE_FINAL_GATES.json",
+    "sha256": "620a2da9f2dbd7ed971e1d4c04deb38705e64c1a36c8ebc134d243c15b80d4be"
+  },
+  "checks": [
+    "Every240line body and full SectorParameters dependency directly read; actual finite nonempty row type generic, column types literallyFin3/Fin2.",
+    "Exact row/grouped-column denominators, strictly positive physical divisions, individual c0,c1 tie and cross-multiplied grouped response retain TRUE original target sum. Tie is explicitly conditional and derived by SectorParameters from the all-input criterion.",
+    "Copying coordinates commutes exactly with componentwise extrapolation. Anchor2/1 lifts are genuinely linear/continuous and preserve all anchored coordinates, with no hidden scalar normalization.",
+    "LogColumnMap, current-first PairMap and ALL finite iterate semiconjugacies use the SAME physical kernel/target response and actual exponentials.",
+    "Axis preimage supplies a grouped state ONLY for both current and previous equality states; anchor2=0 and both tie orientations checked.",
+    "All nine named source print declarations identified. Component has no convergence/rank/local/energy/auxiliary-fiber premise; final family formal closure and runtime remain separate."
+  ],
+  "root_reported_incremental": "Clean source and reported nine Std3 tops are a separate root-owned runtime receipt; reviewer did not execute or duplicate compiler.",
+  "execution": "Source/manual mathematics and metadata hashes only; no API probe, source import, Lean/compiler, solver, CAS, interval/numerical run or frozen edit."
+}

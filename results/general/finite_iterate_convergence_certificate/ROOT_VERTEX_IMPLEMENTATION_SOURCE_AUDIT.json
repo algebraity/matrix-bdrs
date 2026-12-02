@@ -1,0 +1,33 @@
+{
+  "recorded_utc": "2026-11-17T02:37:40.801955+00:00",
+  "reviewer": "root",
+  "status": "PASS_FULL_279_LINE_SOURCE_MATH_REVIEW_BEFORE_EXECUTION",
+  "new_sources": {
+    "code/general/finite_iterate_convergence_certificate/vertex_graph.py": "d8bbe030ab16aeb4fe4de49ecfa64d4ab1d9829d1f73cbd1165986abf5a24371",
+    "code/general/finite_iterate_convergence_certificate/check_vertex_graph.py": "3318da31a3b8efeb1a68aa18df4da050bacbc5910cfc6c95963039f0ece0f19a"
+  },
+  "complete_bodies_read": {
+    "vertex_graph.py": 145,
+    "check_vertex_graph.py": 134
+  },
+  "checks": [
+    "Every state vertex is an exact degenerate dyadic endpoint; actual positive natural guard and explicit e/f>=-1/2 guard precede using monotonicity. All16 are retained.",
+    "K0 reference evaluation is justified by proven relative kappa-squared error for independent exact source d in[0,delta]^3. Outward rounding/scaling encloses this bound, even when a coarse natural parameter enclosure is larger.",
+    "Only actual first output is intersected. Whole-P actual small-eta E and OLD-current lag remain unchanged. No DG, MVT, RETURN product, variable deletion or identifying independent diagonal inputs.",
+    "Full seven-input root domain is constructed by the runner; immutable tuple reuse does not correlate actual parameters. Every state list is fresh, trace indices0..N and N advances agree.",
+    "Terminal predicate uses exact inward literal I tests; guards and horizon exhaustion return INCONCLUSIVE, not PASS. One accepted leaf is the ENTIRE source box.",
+    "CLI authenticates required production/math sources, exact generated recipe and post-state source pins; exclusive .work output contains full trace and digest, with independent replay and physical Lean flags explicitly false.",
+    "Control expectations come from independent actual-profile FractionAD, not rewritten vertex formulas: signs, perturbation allowance, interior grid,918 joint corner/center cases,27 uncertain prefix cases and failclosed schema/guards."
+  ],
+  "source_closure": {
+    "prior30": true,
+    "math15_and_three_full_reviews": true,
+    "prior_neighborhood132": true
+  },
+  "execution": {
+    "new_module_imports": 0,
+    "controls": 0,
+    "whole_root_traces": 0
+  },
+  "scope": "Source gate only; no accepted global trace or new machine-certified family."
+}

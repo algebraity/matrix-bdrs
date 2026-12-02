@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "agent": "Agent2",
+  "completed_at_utc": "2026-11-17 01:34:44 UTC",
+  "audit_kind": "full_independent_before_code_analytic_read",
+  "verdict": "PASS",
+  "sources": {
+    "proofs/general/finite_iterate_convergence_certificate/SIGNED_TERMINAL_ENTRY_ROUTE.md": {
+      "sha256": "046ad536c3aa01881f988fcc0857fd2b334267c036f0dc6af449719390e62e43",
+      "sections_fully_read": 6,
+      "lines": 198
+    },
+    "proofs/general/finite_iterate_convergence_certificate/LOCAL_TERMINAL_BOX.md": {
+      "sha256": "bd63fc711b255b31b74091eb808c048467173437b9604ff582b580921ceb8ac8",
+      "lines": 177,
+      "matches_prior_full_analytic_reviewed_scratch": ".work/agent4-explicit-local-terminal-box.md"
+    }
+  },
+  "checks": [
+    "The canonical local proof hash is identical to the scratch receiving Agent2's full local-basin gate at 01:14:21 UTC. The exact parameter bound remains local delta0=2^-15, not a global claim.",
+    "Uniform original targets of common total C have the same column map as the probability targets, so the proved local basin transfers without changing the original total.",
+    "The entire independent three-parameter box and four-state signed absorber are retained. All four positive inverse-profile functions x,s,y,t must be enclosed inside the literal rational I=[10000/10001,10001/10000].",
+    "The integer comparisons 10001*l>=10000*S and 10000*u<=10001*S test the exact terminal interval, never an outward enlargement. Reciprocal symmetry of I correctly binds both current and previous physical profiles.",
+    "The cell tests every stage zero through N, with exactly N possible state advances. A successful enclosure time is an upper bound for all actual entry times in the cell, not a claim about their individual first hitting times.",
+    "The state advance retains the small eta graph, full-Y OLD ordinary derivative for MVT, unchanged uncertain parameter box at its center, all physical guards and OLD-current bottom. No derivative return product or new norm test is assumed.",
+    "Both closed children of every exact weighted-width split remain covered. Only a completely accepted finite leaf tree yields PASS; any unresolved guard or budget remains inconclusive.",
+    "Different leaf entry times are harmless because the terminal box is invariant. The safe global entry bound N+2 accounts for two-step absorption, and the same-original reconstruction preserves K, arbitrary positive auxiliary starts and both original marginals.",
+    "Completeness first fixes B_delta0. At d=0, completed rank-two all-pairs attraction and zero center drift give one uniform compact entry time into the smaller invariant open log cube. Its inverse-profile image has a strict margin inside I.",
+    "Joint continuity of that fixed finite iterate gives a small whole parameter box uniformly over the fixed thick source state box. Only then is the state absorber narrowed. Both residual directions remain included.",
+    "Finite signed graph consistency, full mesh and precision refinement detect the strict terminal margin. Fair N,delta,p,depth and budget enumeration supplies semidecision completeness without a numerical radius or successful cover."
+  ],
+  "execution_attribution": {
+    "new_module_imports": 0,
+    "entry_or_derivative_controls": 0,
+    "state_or_candidate_evaluations": 0,
+    "numeric_or_solver_runs": 0,
+    "compiler_runs": 0,
+    "source_text_hash_and_line_count_only": true
+  },
+  "scope": "Before-code paper gate only. No entry implementation, full accepted cover or positive global parameter radius is supplied by Agent2."
+}

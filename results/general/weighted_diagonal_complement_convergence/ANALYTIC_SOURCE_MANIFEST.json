@@ -1,0 +1,26 @@
+{
+  "recorded_utc": "2026-11-17T09:43:55.578676+00:00",
+  "status": "FROZEN_COMPLETE_ANALYTIC_BEFORE_IMPLEMENTATION_ALL_FULL_INDEPENDENT_GATES_CLOSED",
+  "scope": "ALL finite nonempty labels, positive probability c,0<=a<each c_i,H=c_j-a delta,matching BOTHoriginalC*c,EVERYpositiveoriginalauxiliary and ALLpositivecumulativepairs. Exactoriginallimit/factors/margins,gauges,derivedrank and matching heterogeneous/uniform clients.",
+  "new_proof_lines": 338,
+  "new_proof_sections": 8,
+  "files": {
+    "proofs/general/weighted_diagonal_complement_convergence/PROOF.md": "db3106d2c6209d3041a9a9bd4e1e4688f39d67f6eb85807e1d953d7fad83a160",
+    "proofs/3x3/symmetric_complement_convergence/PROOF.md": "52b6b36b8a8f8ab72dfac0c9177b77d6b9488b5161022d61d916d5b66908dbdd",
+    "proofs/2x2/implicit_energy/PROOF.md": "763877fff0fdae27d2af48413370bdc0258cfe20b17433612c65b5d6790e15d0",
+    "proofs/mx2/implicit_energy_extension/PROOF.md": "e18d8fd6334eecc02e38b82684654f0ebbebb219633abf3c6d24310f567319ed",
+    "proofs/general/rank_two_arc_reflection/CHORD_GLOBAL_CONVERGENCE.md": "c769cd100024b83d3ee815b57239c538d4719df473ccad8002d1d2f22aa045de",
+    "lean/general/dynamics/Cycle.lean": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f",
+    "lean/general/dynamics/Dynamics.lean": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+    "results/general/weighted_diagonal_complement_convergence/AGENT2_ANALYTIC_AUDIT.json": "09a94c9d617a87df4d222ea5f891b68108559a90bbee650dd98b2fb189c55fd6",
+    "results/general/weighted_diagonal_complement_convergence/AGENT3_ANALYTIC_AUDIT.json": "d85b25b5cb2aef8f4dcdbb9db95bcbd54d1bbdd621c1cc44f2fae95099bc5186",
+    "results/general/weighted_diagonal_complement_convergence/AGENT4_ANALYTIC_AUDIT.json": "b0d6094d298b5bc6373cf2ccaa39ffb0d13f7d871ad003b6d8806db0d78bcaf0",
+    "results/general/weighted_diagonal_complement_convergence/AUTHOR_SOURCE_CHECK.json": "a88e6bcfbb8aa32b16a02e6b88af54da908413d7c3317f40140b1d1ba65e1029",
+    "results/general/weighted_diagonal_complement_convergence/REPORT.md": "b3c5cd98ad09193b83357f2323127cf0a867da3a1db97aba02b8fdfbc48b56b3",
+    "results/general/weighted_diagonal_complement_convergence/ANALYTIC_FINAL_GATES.json": "d81695226c3b6e13970e103fec4f6bf2d3a3efada8419c67131f57ca9f12770c"
+  },
+  "new_code_or_experiment": false,
+  "specialized_Lean": "PENDING",
+  "unrestricted_small_shapes": "OPEN"
+}

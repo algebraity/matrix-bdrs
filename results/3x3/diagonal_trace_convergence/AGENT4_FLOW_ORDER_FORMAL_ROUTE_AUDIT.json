@@ -1,0 +1,36 @@
+{
+  "status": "PASS_FULL_BEFORE_CODE_MATH_AND_ACTUAL_API_GATE",
+  "reviewer": "Agent4",
+  "reviewed_utc": "2026-11-17T04:17:54.105783+00:00",
+  "source": "proofs/3x3/diagonal_trace_convergence/FLOW_ORDER_FORMAL_ROUTE.md",
+  "sha256": "d08ec2142fcbe220acbde3ffda366f41b415beafd55317794c3035d6784b49d6",
+  "sections_read": 3,
+  "lines_read": 90,
+  "checks": [
+    "The three opposite-pair conjunctions AC,BE,DF and two oriented trianglesADE,BFC are exactly all possible nonself directed cycles on3labels. The six listed negated-backward-edge triples match orders012,021,102,120,201,210.",
+    "Product bounds rule out high-edge cycles even atbeta0. Therefore a topological order exists, and every backward flow is<=beta, without a runtime sort or an external graph premise.",
+    "The exact weighted divergence is fab+2fac+fbc-fba-2fca-fcb. Subtracting it from total off-flow yields2fba+3fca+2fcb-fac, bounded above by7beta and then9beta.",
+    "Incoming-minus-outgoing divergence of the actual off-posterior flow is RAW column mass-1. Literal unit-diagonal pair and triangle products give both required cycle product bounds using actual row stochasticity.",
+    "Actual Cycle/PosteriorOverlap and the full current TraceParameters body were read: literal six-entry alpha/beta extrema, positivity, finite bounds and row-normalization identities match this helper route. No supplied channel/history or asymptotic property enters the actual specialization.",
+    "The proof will be kernel-checked with finite logical cases and ordered-ring algebra; no native_decide, external Boolean enumeration or numerical source is used as a proof premise."
+  ],
+  "pins": [
+    {
+      "path": "proofs/3x3/diagonal_trace_convergence/FLOW_ORDER_FORMAL_ROUTE.md",
+      "sha256": "d08ec2142fcbe220acbde3ffda366f41b415beafd55317794c3035d6784b49d6"
+    },
+    {
+      "path": "lean/general/marginal_overlap_convergence/PosteriorOverlap.lean",
+      "sha256": "913897ef7c56dd16d8aac7d5d42b2bb465871443eb6fc7d5232f57fadd3f7164"
+    },
+    {
+      "path": "lean/general/dynamics/Cycle.lean",
+      "sha256": "9d467fac0e4a474cde0596e6c7449f5e85eae3e7896f86b710c09209368e245f"
+    },
+    {
+      "path": "lean/3x3/diagonal_trace_convergence/TraceParameters.lean",
+      "sha256": "0d33d68d5a929665d2a8a92254780b99d887d1cd4fa05c794374fc95e0e90160"
+    }
+  ],
+  "execution": "Full source/type and hand algebra inspection only; no Boolean enumeration program, source import, compiler, arithmetic-control, numerical, interval or solver execution."
+}

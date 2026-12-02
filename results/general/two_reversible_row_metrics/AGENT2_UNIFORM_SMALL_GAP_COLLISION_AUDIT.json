@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "agent": "Agent2",
+  "completed_at_utc": "2026-11-17 03:19:25 UTC",
+  "verdict": "PASS",
+  "source": {
+    "path": "proofs/general/two_reversible_row_metrics/UNIFORM_SMALL_GAP_COLLISION_PAYMENT.md",
+    "sha256": "6b4413b02d3179d99abc6f2d56c25e299c531222b522f98cc71a3b9f8777edc6",
+    "sections": 5,
+    "lines": 158
+  },
+  "checked": [
+    "The common endpoint L storage pays the sum of actual column KL for each separately derived literal support. Complete incoming/outgoing premises and spectator identity are retained.",
+    "For any fixed h and one fixed integer J>=max(3,432/h), all quiet pair impulses sum to at most h/2, while active count is at most4J+2. The incoming/outgoing order reversal of an affected pair supplies a total signed change at least h, hence some active raw force has pair gap at least h/[2(4J+2)].",
+    "The wall's one-channel reciprocal tail and log bounds give the stated36/J quiet impulse and no hidden second-wall assumption. Full star/fork diameter is correctly replaced by affected gap for a wall.",
+    "The exact t+1/t comparison, pair-sum product bound and cubic identity give product nu<=1/D(c), hence one KL floor logD(c)/3>0. This constant is fixed after h and the chosen J and is independent of all amplitudes and phases.",
+    "Complete collision loss and matching-event finite/infinite telescoping then give the stated uniform finite count. No compactness of an unbounded scattering family is required, and no unproved actual-event matching is imported.",
+    "Endpoint L differences are bounded by oscillation of the velocity error and thus by twice its Euclidean norm, independently of velocity amplitude or common gauge. The conditional error allowance retains at least half the positive endpoint loss. The stronger1-Lipschitz bound in the actual-fast companion is compatible with this conservative factor2."
+  ],
+  "execution_attribution": {
+    "paper_and_stdlib_hash_reads_only": true,
+    "code_numeric_symbolic_interval_or_trajectory_evaluations": 0,
+    "solver_or_compiler_runs": 0
+  },
+  "scope": "Complete analytic gate for uniform nonzero-gap boundary endpoint payment and conditional endpoint robustness. No actual positive-kernel decomposition, infinite-error budget or unrestricted convergence theorem."
+}

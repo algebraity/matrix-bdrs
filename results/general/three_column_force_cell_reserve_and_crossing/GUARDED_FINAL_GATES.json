@@ -1,0 +1,47 @@
+{
+  "recorded_utc": "2026-11-17T15:02:57.725993+00:00",
+  "status": "ALL_THREE_COMPLETE_PEER_MATH_CHAINS_FINAL_SOURCE_PIN_CLOSED",
+  "source": {
+    "path": ".work/root-three-column-guarded-retained-force-cell.md",
+    "sha256": "0caf6239757ffa8e1d5e097c38e681bcecee39e67bb7c3913d832b58f8764fb5",
+    "lines": 155,
+    "sections": 4
+  },
+  "initial_source": {
+    "path": ".work/root-three-column-guarded-retained-force-cell-initial-36c1dd7d.md",
+    "sha256": "36c1dd7d9ca50b070e4a2f3fda8589d44bc4cc01795e27dcf001379b7e0a3e9a"
+  },
+  "peer_chains": {
+    "Agent2": [
+      {
+        "path": ".work/agent2-three-column-guarded-retained-force-cell-audit.json",
+        "sha256": "db9110260056b41095e8099f9ace700d2328bc654661686baf02eae3c2aaadee"
+      }
+    ],
+    "Agent3": [
+      {
+        "path": ".work/agent3-three-column-guarded-retained-force-cell-audit.json",
+        "sha256": "e1c1213a92226ad6d8d0748c6d423d3655c933e39408839176cfb7833b344042"
+      },
+      {
+        "path": ".work/agent3-three-column-guarded-retained-force-cell-final-pin-audit.json",
+        "sha256": "330606987bfda69a1ef9c23e9c1653195bd38ed02587f7c2931c07f6cceffaf2"
+      }
+    ],
+    "Agent4": [
+      {
+        "path": ".work/agent4-guarded-retained-force-cell-audit.json",
+        "sha256": "b5e520884eab6cfa13b7fee790ecf362a28b91b22c12811a73e0a1f4143b758a"
+      },
+      {
+        "path": ".work/agent4-guarded-retained-force-cell-final-pin-audit.json",
+        "sha256": "a4c7a492e316d16bb3f12fd92f6fa6a1a13ef87fc4fdb975f66c9d640c3927b9"
+      }
+    ]
+  },
+  "wording_revision": {
+    "path": ".work/root-three-column-guarded-retained-force-cell-wording-revision.json",
+    "sha256": "87eaec3e0601fca23840435e431f7daf3e11f8d405f68633d20d5e9428a98cc6"
+  },
+  "scope": "Sameactual155lineguardedretainedcell full-loss theorem; sole clarifying sentence no math delta; no globalguardpolicy orswitchsumclaim."
+}

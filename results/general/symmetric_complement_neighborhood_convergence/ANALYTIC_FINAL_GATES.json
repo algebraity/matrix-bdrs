@@ -1,0 +1,29 @@
+{
+  "recorded_utc": "2026-11-17T07:02:24.796905+00:00",
+  "all_peer_reviews_closed_utc": "2026-11-17T07:00:49.492846+00:00",
+  "status": "CLOSED_COMPLETE_ANALYTIC_ALL_THREE_FULL_INDEPENDENT_MATHEMATICAL_AND_SAME_ORIGINAL_GATES",
+  "source": "proofs/general/symmetric_complement_neighborhood_convergence/PROOF.md",
+  "source_sha256": "74251d4c8fdd84feaaf34fe69b8db2d8daf42670890e4588b781b0d179131dea",
+  "sections": 5,
+  "lines": 217,
+  "source_manifest_sha256": "be1bda886e58d497ac9e8b56c66a17f2d4d4a90bf5faf923c16d07c9b281d841",
+  "files_checked": 13,
+  "peer_gates": {
+    "AGENT2_ANALYTIC_AUDIT.json": {
+      "sha256": "8f5b6cb2ed3d5dd0f7e7bc850754e4ecc06149be3a1297df394b07128cde42f7",
+      "status": "PASS_FULL_FIVE_SECTION_MATHEMATICAL_AND_SAME_ORIGINAL_SEMANTIC_REVIEW"
+    },
+    "AGENT3_ANALYTIC_AUDIT.json": {
+      "sha256": "b894b04c30fed77b0dcdbe4beb1597752fce7f7b8586fd6322ad1834c73d2c6b",
+      "status": "PASS_FULL_FIVE_SECTION_217_LINE_INDEPENDENT_MATHEMATICAL_AND_SEMANTIC_REVIEW"
+    },
+    "AGENT4_ANALYTIC_AUDIT.json": {
+      "sha256": "1fbe65cfc0cd23dae381390bff1036512a53998d35e1d5ede6486c97a52d2507",
+      "status": "PASS_FULL_5_SECTION_217_LINE_MATHEMATICAL_SEMANTIC_AND_SAME_ORIGINAL_GATE"
+    }
+  },
+  "specialized_formal_status": "PENDING_NOT_CLAIMED",
+  "general_positive_rank_three_claimed": false,
+  "README_changed": false,
+  "no_numerical_solver_interval_compiler_execution_for_this_corollary": true
+}

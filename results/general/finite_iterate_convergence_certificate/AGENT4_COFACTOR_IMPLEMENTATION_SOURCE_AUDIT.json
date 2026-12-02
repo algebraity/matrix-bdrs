@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-17T02:11:04.887675+00:00",
+  "reviewer": "Agent4",
+  "files_full_read": {
+    "code/general/finite_iterate_convergence_certificate/cofactor_graph.py": {
+      "sha256": "23f969a1d4347fc9d5a17b389079d41f74831e37db3dfdd1ca1c56dd0aab3066",
+      "lines": 139
+    },
+    "code/general/finite_iterate_convergence_certificate/check_cofactor_graph.py": {
+      "sha256": "3731340389ec9fdfb4d99d2ce52625366a0dae68d6c096a8184c41c1500fb2fe",
+      "lines": 150
+    }
+  },
+  "new_source_lines_full_read": 289,
+  "review_packet_sha256": "840fd2421fb5d4773c60ef2b63e17744d98ae30edc8b5c785e29bfe144043323",
+  "corrected_math_manifest_sha256": "46fb39fab87c22b8e673ef2c98671ea0e3bb004c30a736b00cb538c7bf1c14a1",
+  "all_thirteen_math_pins_match": true,
+  "all_three_corrected_math_review_pins_match": true,
+  "all_old_twenty_six_entry_file_pins_held": true,
+  "all_132_neighborhood_pins_held": true,
+  "checks": {
+    "cofactor_graph.py": [
+      "calibration_minors uses CORRECTED A12 independentd1, retains d1 ONLY in appropriate M01 minors; all six formulas match actual fixed K indices.",
+      "Generic all-three-partial paired quotient has all arbitrary positive row weights/unordered pairs exactly once, correct outer minus and orientation invariance; optional eta/minors are trusted internal enclosures of SAME K, not external certificate fields.",
+      "B0=M01*z1+A*z2; B1=M10*(z0-z2)+etaCorrection*z2; B2=-(A*z0+M12*z1), M12=etaCorrection-M10, all correct for unanchored z2 and generic eta.",
+      "Positive full K/r/z and every actual reciprocal guard; inverse-first squared denominator graph is valid, no sign cap/fallback/epsilon repair.",
+      "Actual current ordinary four-state chain intersects OLD-full-Y first-row derivative before MVT; output value, E row and both OLD-current rows unchanged.",
+      "Center state evaluates WHOLE parameters via old natural graph, uses refined full-Y derivative for both top MVT rows and returns OLD actual derivative; actual ordered product retains old operands and M-1 state advances.",
+      "No production runner or implicit monkey patch changes old signed/entry graph; distinct prototype GRAPH_VERSION."
+    ],
+    "check_cofactor_graph.py": [
+      "Expected raw D quotient derivatives do not use minors/eta; one/two/three/four-row positive weighted fixtures check all3partials, reversed row order and two precisions.",
+      "All48 calibration minor corner entries checked directly from literal K; explicit d1-only A12 exactendpoint regression detects the archived error.",
+      "eta0/z0=z2 midpoint-column derivative cancels to EXACTzero even with nondyadic z1.",
+      "Independent full original-profile Fraction AD checks18orderedcompositioncases/288entries, including nonzero d1-only calibration and signed ordinary state cases.",
+      "Combined uncertain parameters and odd signed state endpoints check128jointvertices for state and whole ordinary derivative; OLD-current lag copy preserved.",
+      "Coarse one-row guard requires unresolved positive reciprocal instead of taking empty-pair zero shortcut; no complete cover or global instance asserted."
+    ]
+  },
+  "execution": "Complete289-line source/hand formula/control review plus hashes only. No prototype import, Fraction/AD/control, interval/cell/tightness diagnostic, cover, numerical trajectory, solver or compiler execution.",
+  "scope": "Before-use prototype source gate; root-owned exact controls and one scoped tightness diagnostic remain separate. No new passing cover/positive global radius."
+}

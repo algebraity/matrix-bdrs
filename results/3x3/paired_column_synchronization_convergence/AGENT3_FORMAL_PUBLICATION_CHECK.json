@@ -1,0 +1,140 @@
+{
+  "status": "PASS_SEPARATE_FORMAL_PUBLICATION_AND_FROZEN_SOURCE_SCOPE_CHECK",
+  "recorded_utc": "2026-11-17T13:54:03.120398+00:00",
+  "manifest_sha256": "1f75c0bc504993c4ff167d82b903ad250d08773899772feb1723fb8b93fa130b",
+  "all155_current_source_pins_held": true,
+  "all18_analytic_pins_held": true,
+  "prior1292_held": true,
+  "README_held": true,
+  "new_docs": {
+    "results/3x3/paired_column_synchronization_convergence/FORMAL_REPORT.md": "13683288e658d80d52087dfd1b01c5cf8ceac9b85ec44d5132d0c56a2d7952b0",
+    "results/3x3/paired_column_synchronization_convergence/LEAN_AUDIT.md": "9687451e316ca7850ec78212910309d0e8a273b9deacd20c662761dc225b64bc"
+  },
+  "all_local_links": [
+    {
+      "from": "results/3x3/paired_column_synchronization_convergence/FORMAL_REPORT.md",
+      "target": "../../../lean/3x3/paired_column_synchronization_convergence/SectorOriginal.lean",
+      "resolved": "lean/3x3/paired_column_synchronization_convergence/SectorOriginal.lean"
+    },
+    {
+      "from": "results/3x3/paired_column_synchronization_convergence/FORMAL_REPORT.md",
+      "target": "../../../lean/3x3/paired_column_synchronization_convergence/PairedClients.lean",
+      "resolved": "lean/3x3/paired_column_synchronization_convergence/PairedClients.lean"
+    },
+    {
+      "from": "results/3x3/paired_column_synchronization_convergence/FORMAL_REPORT.md",
+      "target": "../../../lean/3x3/paired_column_synchronization_convergence/PairedGauge.lean",
+      "resolved": "lean/3x3/paired_column_synchronization_convergence/PairedGauge.lean"
+    },
+    {
+      "from": "results/3x3/paired_column_synchronization_convergence/FORMAL_REPORT.md",
+      "target": "LEAN_SOURCE_MANIFEST.json",
+      "resolved": "results/3x3/paired_column_synchronization_convergence/LEAN_SOURCE_MANIFEST.json"
+    },
+    {
+      "from": "results/3x3/paired_column_synchronization_convergence/FORMAL_REPORT.md",
+      "target": "../../../code/3x3/paired_column_synchronization_convergence/check_lean.sh",
+      "resolved": "code/3x3/paired_column_synchronization_convergence/check_lean.sh"
+    },
+    {
+      "from": "results/3x3/paired_column_synchronization_convergence/FORMAL_REPORT.md",
+      "target": "AGENT3_FINAL_GATES.json",
+      "resolved": "results/3x3/paired_column_synchronization_convergence/AGENT3_FINAL_GATES.json"
+    },
+    {
+      "from": "results/3x3/paired_column_synchronization_convergence/FORMAL_REPORT.md",
+      "target": "ROOT_FINAL_GATES.json",
+      "resolved": "results/3x3/paired_column_synchronization_convergence/ROOT_FINAL_GATES.json"
+    },
+    {
+      "from": "results/3x3/paired_column_synchronization_convergence/FORMAL_REPORT.md",
+      "target": "AGENT3_BOTH_BUILD_RECONCILIATION.json",
+      "resolved": "results/3x3/paired_column_synchronization_convergence/AGENT3_BOTH_BUILD_RECONCILIATION.json"
+    },
+    {
+      "from": "results/3x3/paired_column_synchronization_convergence/FORMAL_REPORT.md",
+      "target": "LEAN_AUDIT.md",
+      "resolved": "results/3x3/paired_column_synchronization_convergence/LEAN_AUDIT.md"
+    },
+    {
+      "from": "results/3x3/paired_column_synchronization_convergence/FORMAL_REPORT.md",
+      "target": "../../../proofs/3x3/paired_column_synchronization_convergence/VERIFICATION.md",
+      "resolved": "proofs/3x3/paired_column_synchronization_convergence/VERIFICATION.md"
+    },
+    {
+      "from": "results/3x3/paired_column_synchronization_convergence/FORMAL_REPORT.md",
+      "target": "../../../proofs/3x3/paired_column_synchronization_convergence/FORMAL_ROUTE.md",
+      "resolved": "proofs/3x3/paired_column_synchronization_convergence/FORMAL_ROUTE.md"
+    },
+    {
+      "from": "results/3x3/paired_column_synchronization_convergence/LEAN_AUDIT.md",
+      "target": "LEAN_SOURCE_MANIFEST.json",
+      "resolved": "results/3x3/paired_column_synchronization_convergence/LEAN_SOURCE_MANIFEST.json"
+    },
+    {
+      "from": "results/3x3/paired_column_synchronization_convergence/LEAN_AUDIT.md",
+      "target": "ROOT_LEAN_SOURCE_AUDIT.json",
+      "resolved": "results/3x3/paired_column_synchronization_convergence/ROOT_LEAN_SOURCE_AUDIT.json"
+    },
+    {
+      "from": "results/3x3/paired_column_synchronization_convergence/LEAN_AUDIT.md",
+      "target": "AGENT2_LEAN_AUDIT.json",
+      "resolved": "results/3x3/paired_column_synchronization_convergence/AGENT2_LEAN_AUDIT.json"
+    },
+    {
+      "from": "results/3x3/paired_column_synchronization_convergence/LEAN_AUDIT.md",
+      "target": "AGENT4_FINAL_SOURCE_AUDIT.json",
+      "resolved": "results/3x3/paired_column_synchronization_convergence/AGENT4_FINAL_SOURCE_AUDIT.json"
+    },
+    {
+      "from": "results/3x3/paired_column_synchronization_convergence/LEAN_AUDIT.md",
+      "target": "AGENT3_LEAN_SOURCE_AUDIT.json",
+      "resolved": "results/3x3/paired_column_synchronization_convergence/AGENT3_LEAN_SOURCE_AUDIT.json"
+    },
+    {
+      "from": "results/3x3/paired_column_synchronization_convergence/LEAN_AUDIT.md",
+      "target": "AGENT3_LEAN_SOURCE_CHECK.json",
+      "resolved": "results/3x3/paired_column_synchronization_convergence/AGENT3_LEAN_SOURCE_CHECK.json"
+    },
+    {
+      "from": "results/3x3/paired_column_synchronization_convergence/LEAN_AUDIT.md",
+      "target": "OWNERSHIP_ADDENDUM.json",
+      "resolved": "results/3x3/paired_column_synchronization_convergence/OWNERSHIP_ADDENDUM.json"
+    },
+    {
+      "from": "results/3x3/paired_column_synchronization_convergence/LEAN_AUDIT.md",
+      "target": "AGENT3_LEAN_REBUILD.json",
+      "resolved": "results/3x3/paired_column_synchronization_convergence/AGENT3_LEAN_REBUILD.json"
+    },
+    {
+      "from": "results/3x3/paired_column_synchronization_convergence/LEAN_AUDIT.md",
+      "target": "ROOT_LEAN_REBUILD.json",
+      "resolved": "results/3x3/paired_column_synchronization_convergence/ROOT_LEAN_REBUILD.json"
+    },
+    {
+      "from": "results/3x3/paired_column_synchronization_convergence/LEAN_AUDIT.md",
+      "target": "AGENT3_BOTH_BUILD_RECONCILIATION.json",
+      "resolved": "results/3x3/paired_column_synchronization_convergence/AGENT3_BOTH_BUILD_RECONCILIATION.json"
+    },
+    {
+      "from": "results/3x3/paired_column_synchronization_convergence/LEAN_AUDIT.md",
+      "target": "AGENT3_FINAL_GATES.json",
+      "resolved": "results/3x3/paired_column_synchronization_convergence/AGENT3_FINAL_GATES.json"
+    },
+    {
+      "from": "results/3x3/paired_column_synchronization_convergence/LEAN_AUDIT.md",
+      "target": "ROOT_FINAL_GATES.json",
+      "resolved": "results/3x3/paired_column_synchronization_convergence/ROOT_FINAL_GATES.json"
+    }
+  ],
+  "link_count": 23,
+  "author_final_gate": "10bb909c70f7925beb49cd457c1d32f6fc2497787dcf2ce4900f3090e05d37c4",
+  "root_final_gate": "598dc60f657a114feaa26e47c445a364f8c6e1e421dbf031143b61399e5a9704",
+  "own_live_handles": [],
+  "both_actual_consumed_zero_handles": [
+    49491,
+    49063
+  ],
+  "new_compiler_rerun": false,
+  "scope": "Generic sector criterion and complete explicit positive paired a,e/gauge/permutation clients formal. Unrestricted small-shape convergence ACTIVE/OPEN; later analytic clients remain separate."
+}

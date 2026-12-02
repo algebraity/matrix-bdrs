@@ -1,0 +1,17 @@
+{
+  "recorded_utc": "2026-11-17T03:47:17.894813+00:00",
+  "reviewer": "root",
+  "status": "PASS_FULL_FIVE_SECTION_BEFORE_USE_EXPLICIT_THRESHOLD_REVIEW",
+  "source": "proofs/3x3/global_near_diagonal_convergence/EXPLICIT_CONVERGENCE_THRESHOLD.md",
+  "sha256": "f659d32b6f4b8936b7a6c31bf5f6a01909e2426ce7a82f81d2f94d7e6a75296c",
+  "lines_read": 217,
+  "sections_read": 5,
+  "independent_checks": [
+    "Reconstructedall8STAR+8FORK+4WALLmonomialentriesper6labelings, atmost120; mixedpositiveconstraintsplitintohalves preservesALL e122domaininequalities.",
+    "FiniteLdomain=max0,log(c/b)/p givesEVERYpositivec eps^p<=b atL>=Ldomain withp1or2. No hiddenoptimizations/search.",
+    "Explicit17ce globalcurvatureepsamax\u00b2/amin<1/82944, Lcurvcorrect. Lcut4log4/a, Lactive2logamax\u00b2/amin correctlyderivekineticeta=e^-L/4<=a/4 andstrictactivegraphcondition; Ltargetcorrect.",
+    "SameCN/cd/cw lowerboundforactualthreshold; exactexp4thordergives6144/L^4 and24/L^4, FULLerrorCe/L^4 withCe614400/a+768Cedge.",
+    "FiniteL0maxincludesallconstraintsandCe/cw+1; forEVERY0<eps<exp(-L0), kernelconditions/errorbudgethold andsameactualblockdescentforcesoriginalallstartconvergence. No computedvalue/practicalradius/newLeanclaim."
+  ],
+  "numeric_symbolic_or_compiler_executions": 0
+}

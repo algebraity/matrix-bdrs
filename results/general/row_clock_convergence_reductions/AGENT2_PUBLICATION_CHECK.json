@@ -1,0 +1,32 @@
+{
+  "recorded_utc": "2026-11-17T17:27:00.384460+00:00",
+  "reviewer": "Agent2",
+  "status": "INDEPENDENT_PUBLICATION_SCOPE_SOURCE_EQUIVALENCE_ALL_PINS_PRIOR_FREEZES_AND_LINKS_PASS",
+  "manifest": {
+    "path": "results/general/row_clock_convergence_reductions/ANALYTIC_SOURCE_MANIFEST.json",
+    "sha256": "ec79889423c61fa7fc0aa3224bfe3a575b5e2f9ca703e0f6254001f29d430beb"
+  },
+  "new_pins_checked": 23,
+  "exact_public_copies_checked": 13,
+  "prior_manifests_checked": 37,
+  "prior_reference_entries_with_overlap": 1772,
+  "local_report_links_checked": [
+    "../../../proofs/general/two_group_row_clock_convergence/PROOF.md",
+    "../../../proofs/4xn/vanishing_temporal_null_convergence/PROOF.md",
+    "../../4xn/temporal_row_compression/REPORT.md",
+    "FINAL_MATH_GATES.json",
+    "PUBLIC_SOURCE_EQUIVALENCE.json",
+    "VERIFICATION.md",
+    "ANALYTIC_SOURCE_MANIFEST.json"
+  ],
+  "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
+  "semantic_review": [
+    "Full REPORT/VERIFICATION/finalgate/equivalence records read. The230-line theorem requires actual within-group ratio LIMITS for a fixed <=2-group partition. These conditions are not asserted automatic.",
+    "The final246-line theorem is only four-row/rank3 with a fixed posterior-null vector; it derives whole original convergence from vanishing defect or a sufficiently long quiet block and records positive defect/information density of remaining failures. Moving Radon weights remain actual, not original targets.",
+    "Arbitrary original positive starts, positive equal-total targets, same original kernel/factors/BOTH margins, aperiodic coverage and honest produced prefix are explicit. Specialized Lean PENDING; universal <=4 convergence and five-direction necessity OPEN. No inherited Lean theorem is represented as formalizing these new conditional criteria.",
+    "All13 reviewed public proof/receipt copies equal their private originals byte-for-byte, including sole anchored-log clarification and historical status receipts. No source or frozen record modified."
+  ],
+  "checks_are_metadata_only": true,
+  "mathematical_program_solver_CAS_compiler_project_import_or_numerical_execution": false,
+  "errors": []
+}

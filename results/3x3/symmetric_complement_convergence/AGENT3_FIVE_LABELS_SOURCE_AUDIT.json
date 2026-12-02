@@ -1,0 +1,16 @@
+{
+  "recorded_utc": "2026-11-17T06:40:33.999148+00:00",
+  "status": "PASS_FULL_BODY_MATHEMATICAL_AND_ACTUAL_API_SOURCE_REVIEW",
+  "reviewer": "Agent3",
+  "source": "lean/3x3/symmetric_complement_convergence/ComplementFiveLabels.lean",
+  "sha256": "4585f3bee216b0d81f7b8a277277a350aff0b5dd1d2c1ad1d28a9c4f1ead73a7",
+  "lines": 109,
+  "checks": [
+    "Finite max selection is exact and uses any weak maximum, retaining all ties. Generic lower-pair predicate assumes only n<=4 and two other distinct labels.",
+    "Repeated adjacent max labels yield a shared lower pair at both frames. ABA exclusion uses ONLY negative sign-forward and weak maxima, forcing the previous TWO gaps zero; no equality-response premise required.",
+    "Three_label_remaining enumerates ONLY four Fin3 labels and their actual disequalities. It correctly yields ABCAB as the remaining five-state label word.",
+    "First AB bare gap strictly negative unless adjacent gaps both zero. Its actual negative output, fourth weak A maximum and final positive-forward rule contradict the fifth weak B maximum.",
+    "Conclusion index n<=3 and adjacentSmallPair of exact profiles is correct for the planned Q2..Q6 wrapper; no assumed pair synchronization or convergence conclusion is smuggled in."
+  ],
+  "new_compiler_or_source_edit_by_reviewer": false
+}

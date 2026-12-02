@@ -1,0 +1,16 @@
+{
+  "status": "COMPLETE_BEFORE_USE_FOR_FULL_MATH_HISTORY_GATE",
+  "recorded_utc": "2026-11-17T14:36:34.450340+00:00",
+  "source": ".work/agent3-three-column-force-cell-work-payment.md",
+  "sha256": "f4198c25202dfb401cff92d3475ac8e7502b2b1e1001fcc607f0f5ae254c46d8",
+  "sections": 4,
+  "lines": 178,
+  "actual_paid_part": "EVERY actual positive m-by-3 step selects one of SIX FIXED one-sided quadratic energies by NEXT actualforce signs. That SAME energy pays FULL Jeff/2+DP and explicit extraD>=0, no smallness/future/movingweight assumption. Signed transport reduces exactly to explicit branch-switch work plus bounded endpoint minus extraD.",
+  "remaining": "Switch work between six quadratics not proved absorbed. Infinite sign switching may occur even on convergent histories; no unrestricted convergence claim.",
+  "execution": "No solver/CAS/numerics/compiler/program mathematical evaluation, no frozen source edit.",
+  "notation_only_revision": {
+    "initial_source": ".work/agent3-force-cell-work-initial-12710986.md",
+    "initial_sha256": "12710986567b2011e4371e43268d773fa7d0b8f018a446b0d87d68f1b9bac915",
+    "delta": "One stray plus byte deleted from prose finite,+p_n->c; no mathematics, line count or scope change."
+  }
+}

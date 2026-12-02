@@ -1,0 +1,55 @@
+{
+  "recorded_utc": "2026-11-17T04:05:21.100401+00:00",
+  "status": "COMPLETE_BEFORE_CODE_ROUTE_READY_FOR_THREE_FULL_MATH_AND_INSTALLED_API_GATES",
+  "route": "proofs/3x3/diagonal_trace_convergence/FORMAL_ROUTE.md",
+  "route_sha256": "8ee62c41125a161fa469fd1a58ef72573190407fbe8f5b4b18b449f1fdd63fe6",
+  "sections": 10,
+  "lines": 433,
+  "mathematical_sources": {
+    "proofs/3x3/diagonal_trace_convergence/PROOF.md": "35135063a166b238325abe4c22277cbfcc5a14ab69ffe8005529d267045da092",
+    "proofs/3x3/global_near_diagonal_convergence/EXPLICIT_CURVATURE_BOUND.md": "17ce568014c473030256fadd2f1a11beb129acca454181c6047bf5144dc14c66",
+    "proofs/general/two_reversible_row_metrics/GLOBAL_NEAR_DIAGONAL_CURVATURE.md": "0dfcff243573495e24c120bf0d3422e007c5e089e2397fa56c156284966fc4e3",
+    "proofs/general/two_reversible_row_metrics/GLOBAL_ENERGY_TERMINAL_SUBLEVEL.md": "3e4297a6fe9d42dcdf981be7ddcca79f253edd54b48a09d8d5984c5927d054d1",
+    "proofs/general/two_reversible_row_metrics/FINITE_BLOCK_FORCE_DETECTION.md": "984057276608de9f39e4597e377925714a271e6301c521a2b6930089221882fc",
+    "proofs/general/two_reversible_row_metrics/NEAR_DIAGONAL_POSTERIOR_CONTROL.md": "f83ffddc451923d0beac436554e1e03053a4f3645ce60d82efdfa5cb6adf7baa"
+  },
+  "primary_existing_apis_read": {
+    "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+    "lean/general/produced_posterior_kinetic_payment/ProducedPosteriorBasic.lean": "45ae9e99ba3190ca09ab8fe77fc56b6634894b6bfbacc754677432ef975187df",
+    "lean/general/produced_posterior_kinetic_payment/ProducedKineticEntropy.lean": "8f4c75a5fb546f5a52f687123aaf5965515a1f4549a120c107d3dab0e6f3a745",
+    "lean/general/produced_posterior_kinetic_payment/ProducedOriginalPayment.lean": "1bbbec48d1993e5f3d5d67d1d825860bd8bc3019ea073fa2b02dc10f28d989e2",
+    "lean/general/rank_two_neighborhood_convergence/PhysicalSmoothFamily.lean": "05253e4536d2848108c49c5e81167c523536b106d4f26c883050ac2291028c02",
+    "lean/general/rank_two_neighborhood_convergence/PhysicalLogDerivative.lean": "2fbcf611dd17602e1126f6ff4bb85388895fd1bf9d2e198c0b7742d0d5be4533",
+    "lean/2xn/balanced_logit_force_energy/CompactDescent.lean": "69a2e283b689f205762a42bece001df3823e3b5031809131a4351efb2ed10a9c"
+  },
+  "installed_api_sources_inspected": {
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/MetricSpace/Contracting.lean": "078df008c514927dd5f581a458cf95f5d66823f5324173db816ddbd1bf4ebcc5",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/MeanValue.lean": "0f10e5afeb80809192b023486b09e98939d0a6bd0920ab3882bddb41a715d947",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Gradient/Basic.lean": "52a94655b439839348d23602e2e71d2b696a99b5ce45e03a21a17d602230342f",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/InnerProductSpace/PiL2.lean": "09f7411be71df0ce97a761db4551b3d9cf090fd5d771492a570dfa8b6c1de57a",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean": "3a2bb690305c3345d6c99ee2a4fcb104e3759a178f1fac41db5e721106ca14b8",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean": "85ca810c4adc1236fa7d057ff48cf7ae69d2bacf1ac2413b02ba9ac530de1e0b",
+    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/Compactness/Compact.lean": "7ef84d960ea9d82555538957ff85cdfefd5e1814f626e95d5477810450c2cfd6"
+  },
+  "prior_freezes": {
+    "results/general/finite_iterate_convergence_certificate/TERMINAL_ENTRY_LEAN_SOURCE_MANIFEST.json": {
+      "sha256": "9c9901e6d3be7fdbafd4e775415dc01393e5f47b1865d91ec4b651f9df8dab09",
+      "files": 153,
+      "all_held": true
+    },
+    "results/general/produced_posterior_kinetic_payment/LEAN_SOURCE_MANIFEST.json": {
+      "sha256": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb",
+      "files": 26,
+      "all_held": true
+    }
+  },
+  "new_lean_code_written": false,
+  "compiler_or_numerical_run": false,
+  "important_simplifications": [
+    "Actual whole-space Banach inverse of id-gradV with exact7/8 gradient Lipschitz bound.",
+    "Translated actual maximizer gives both W support inequalities; no inverse derivative, IFT, general Fenchel calculus or W differentiability needed for energy.",
+    "Terminal compact completion uses TWO-step zero-loss implies fixed point, because one-step force0 alone is not strict at every nonfixed pair. Derives existence from an actual compact cluster point, not a supplied scaling fixed point.",
+    "Final original normalized limit is passed DIRECTLY to R1_original with H and exact seed(H,v), while normalizedK is used only in the dynamical proof."
+  ],
+  "scope": "Final row-normalized positive3x3 pointwise alpha/beta/chi/N/d criterion; SAME original arbitrary positive auxiliary/C targets/both margins. No supplied curvature/energy/entry/work/future-tail final premise. New Lean implementation held until all route gates."
+}

@@ -1,0 +1,25 @@
+{
+  "recorded_utc": "2026-11-17T14:55:13.758038+00:00",
+  "status": "ALL_THREE_FULL_ACTUAL_HISTORY_MATHEMATICAL_THIRD_TARGET_RESERVE_GATES_CLOSED",
+  "source": {
+    "path": ".work/root-three-column-third-target-force-cell-reserve.md",
+    "sha256": "07870a8c34a51dc7173069305a9d1c73d4cce13de39fd0834188a7573a21ae11",
+    "lines": 154,
+    "sections": 4
+  },
+  "gates": [
+    {
+      "path": ".work/agent2-three-column-third-target-force-cell-reserve-audit.json",
+      "sha256": "00dac14d72e0865f44735d9dd64a5f5eaabafa97068952691d4351476888f4db"
+    },
+    {
+      "path": ".work/agent3-three-column-third-target-force-cell-reserve-audit.json",
+      "sha256": "cecb3381032409c75e2f905ca50782ad2dc6748ab949e775c846ba9d9fea7cdf"
+    },
+    {
+      "path": ".work/agent4-third-target-force-cell-reserve-audit.json",
+      "sha256": "ec8783839b6acc27c7c43976cf25b44869b02e06073b9e1df2558e014705367a"
+    }
+  ],
+  "scope": "Actualfixednextforce-cell extraalphaJeff/2 reserve countedonce; globalS-D switchbudgetOPEN. No generalconvergenceclaim or mathematicalexecution."
+}

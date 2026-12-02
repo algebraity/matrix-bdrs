@@ -1,0 +1,27 @@
+{
+  "recorded_utc": "2026-11-17T14:52:55.035841+00:00",
+  "status": "PROOF_AND_ALL_THREE_FULL_PEER_RECEIPTS_BYTE_IDENTICAL",
+  "copies": [
+    {
+      "public": "proofs/general/weighted_complete_mean_entropy_reserve/PROOF.md",
+      "private": ".work/agent2-weighted-complete-mean-entropy-reserve.md",
+      "sha256": "94925af22fc7c6795a003b1139179338ca2166e2bad4a6d84a7be023ad360094"
+    },
+    {
+      "public": "results/general/weighted_complete_mean_entropy_reserve/ROOT_ANALYTIC_AUDIT.json",
+      "private": ".work/root-weighted-complete-mean-entropy-reserve-audit.json",
+      "sha256": "b07c8108583a36dac55b6eb2f132fe47a684489bb1f5c304e6f2002e358f40fd"
+    },
+    {
+      "public": "results/general/weighted_complete_mean_entropy_reserve/AGENT3_ANALYTIC_AUDIT.json",
+      "private": ".work/agent3-weighted-complete-mean-entropy-reserve-audit.json",
+      "sha256": "1fbc770d5e33d96621afd859059e32d6cf4af5a973366173a02ca0d25c285d3d"
+    },
+    {
+      "public": "results/general/weighted_complete_mean_entropy_reserve/AGENT4_ANALYTIC_AUDIT.json",
+      "private": ".work/agent4-weighted-complete-mean-entropy-reserve-audit.json",
+      "sha256": "78208104c7d4b51e54164468ffa2b814a31b3d5c10ea8cb0f7b6fef3c1fc64e6"
+    }
+  ],
+  "mathematical_body_change": false
+}

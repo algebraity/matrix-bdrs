@@ -1,0 +1,25 @@
+{
+  "recorded_utc": "2026-11-17T07:35:22.944587+00:00",
+  "status": "CLOSED_ALL_THREE_FULL_BEFORE_CODE_MATHEMATICAL_AND_INSTALLED_API_GATES",
+  "route": "proofs/general/symmetric_complement_neighborhood_convergence/FORMAL_ROUTE.md",
+  "route_sha256": "fe1a9d5c1cd26541af758fb4f582f820ff9bad73f64d825e2f253e13614e83ea",
+  "sections": 10,
+  "lines": 333,
+  "all_review_gates_closed_before_code": true,
+  "latest_peer_gate_utc": "2026-11-17T07:16:44+00:00",
+  "gate_receipts": {
+    "ROOT_FORMAL_ROUTE_AUDIT.json": {
+      "sha256": "43c48e91ea9edfada86ba6e49fe9b62951c12e00db2a58eaaf9759ec3b972729",
+      "status": "PASS_FULL_TEN_SECTION_333_LINE_BEFORE_CODE_MATHEMATICAL_AND_ACTUAL_INSTALLED_API_GATE"
+    },
+    "AGENT2_FORMAL_ROUTE_AUDIT.json": {
+      "sha256": "cd0d4fcfb8dae81f00df4c8cb4b51bb11018c9e9749095745f9af50e7bf5c2cb",
+      "status": "PASS_FULL_TEN_SECTION_MATHEMATICAL_AND_INSTALLED_API_BEFORE_CODE_ROUTE_GATE"
+    },
+    "AGENT4_FORMAL_ROUTE_AUDIT.json": {
+      "sha256": "73c9b98631295fe998d9216ca7d0c21d9f26c0031bcb93e9113d37bebdff1fda",
+      "status": "PASS_FULL_TEN_SECTION_333_LINE_BEFORE_CODE_MATHEMATICAL_SEMANTIC_AND_INSTALLED_API_GATE"
+    }
+  },
+  "execution_status": "Three new bodies passed incremental kernel; finalsourcegates passed and two separate whole142 empty-project-cache builds currently running. No final formal promotion yet."
+}

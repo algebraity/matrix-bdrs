@@ -1,0 +1,17 @@
+{
+  "title": "Discrete time Toda systems",
+  "authors": [
+    "Yuri B. Suris"
+  ],
+  "identifier": "arXiv:1803.01263v1; doi:10.1088/1751-8121/aacbdc",
+  "primary_urls": [
+    "https://arxiv.org/abs/1803.01263",
+    "https://doi.org/10.1088/1751-8121/aacbdc"
+  ],
+  "read_scope": "Primary arXiv abstract and bibliographic record only, after a prior author-publication-list lead. No full-paper equations or proof inspected.",
+  "license": "No repository-redistribution permission established from the inspected record; no paper copy stored.",
+  "adoption": "No Toda map, invariant, scattering law, conjugacy or theorem adopted.",
+  "recorded_utc": "2026-11-17T14:54:47.966606+00:00",
+  "reviewer": "Agent4",
+  "execution": "Read-only primary web inspection; no mathematical program, solver or compiler."
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "created_by": "Agent2",
+  "created_at_utc": "2026-11-17T06:33:20.742208+00:00",
+  "scope": "Complete analytic actual all-positive-pair and SAME-original convergence for positive three-block complementary lifts with each individual-target row/column block mass C/3; rank3 for0<a<1. No general rank3 or specialized formal claim.",
+  "files": [
+    {
+      "path": "proofs/general/three_block_symmetric_complement_convergence/PROOF.md",
+      "sha256": "6aa6fe8d7601094e9ad5122d0ecac64c175b55d84c5224faf76c1af33bc5af53",
+      "bytes": 10304
+    },
+    {
+      "path": "proofs/3x3/symmetric_complement_convergence/PROOF.md",
+      "sha256": "52b6b36b8a8f8ab72dfac0c9177b77d6b9488b5161022d61d916d5b66908dbdd",
+      "bytes": 15072
+    },
+    {
+      "path": "lean/general/projective_reduction/ProjectiveReduction.lean",
+      "sha256": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
+      "bytes": 20831
+    },
+    {
+      "path": "lean/general/dynamics/Dynamics.lean",
+      "sha256": "4042494da1ed08b121b1fff6c7a84c9ba78d75e975379702f9bba8a869faacf2",
+      "bytes": 4400
+    },
+    {
+      "path": "results/general/three_block_symmetric_complement_convergence/ROOT_ANALYTIC_AUDIT.json",
+      "sha256": "6dd9234b9de4f477a7d6b1a27a77ef11a773accf87d9b4149941df433cf9ec67",
+      "bytes": 1523
+    },
+    {
+      "path": "results/general/three_block_symmetric_complement_convergence/AGENT3_ANALYTIC_AUDIT.json",
+      "sha256": "13081bd13370d234aedd8d550103bfec41de7ae4265a59bb1705c551075e4515",
+      "bytes": 2057
+    },
+    {
+      "path": "results/general/three_block_symmetric_complement_convergence/AGENT4_ANALYTIC_AUDIT.json",
+      "sha256": "cc6e9702d616841e829ce61694900675b232b71557a4ac8133cd76dfca5233ca",
+      "bytes": 2267
+    },
+    {
+      "path": "results/general/three_block_symmetric_complement_convergence/REPORT.md",
+      "sha256": "59bd37a638b6d802425f4dc71ae0215788b1ca1eeabe4a2fce9f2c5c284a09c6",
+      "bytes": 2521
+    }
+  ],
+  "peer_gates": [
+    "Root full six-section mathematical/SAME-original semantic PASS",
+    "Agent3 full six-section mathematical/SAME-original semantic PASS",
+    "Agent4 full six-section mathematical/SAME-original semantic PASS"
+  ],
+  "specialized_execution": false,
+  "compiler": false,
+  "solver": false,
+  "interval_or_numerical": false,
+  "formal_closure": false
+}

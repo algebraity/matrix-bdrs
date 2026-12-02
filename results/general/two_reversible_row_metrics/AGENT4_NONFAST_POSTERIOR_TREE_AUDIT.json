@@ -1,0 +1,19 @@
+{
+  "status": "PASS_FULL_ANALYTIC_BEFORE_USE",
+  "reviewer": "Agent4",
+  "reviewed_utc": "2026-11-17T03:20:55.691684+00:00",
+  "source": "proofs/general/two_reversible_row_metrics/NONFAST_POSTERIOR_TREE_REDUCTION.md",
+  "sha256": "8c6125e0fe6619e24dfe2d6b4434fdcc05650422f9fad5124beb98c87de72815",
+  "sections_read": 5,
+  "lines_read": 194,
+  "checks": [
+    "The exact epsilon*amax\u00b2/amin<eta\u00b2 condition forbids two-cycles and every directed two-edge path using SAME-input posterior ratios, giving the complete13supportalphabet without a diagonal-limit assumption.",
+    "Deleted physical posterior mass is<2eta perrow/column; retained-row renormalization yields nu-2eta<=nuG<=nu/(1-2eta) for the SAME input.",
+    "Actual nonfast nu>=a andeta<=a/4 retain all positive denominators; exact response ratios and logarithm bounds give per-coordinate4eta/a, anchored8eta/a with no bare-ratio or speed premise.",
+    "Positive diagonal and a tree support permit fixed canonical row/column gauges; actual inertial conjugacy leaves multiplicative velocities/J0 unchanged and does not transpose histories.",
+    "The fixed-tree prefix theorem applies the comparison at ACTUAL inputs and uses the reference global6Lipschitz bound, so it needs no reference threshold persistence or circular bootstrap.",
+    "Nonfast entropy<=log7 gives minnu>=1/3087 exactly from product>=1/343 and othercoordinates<=3; produced steps beyond that threshold have the separately proved exact fast payment.",
+    "The exponential threshold/scales make the conditional finite-prefix comparison consistent, while graph switching, temporal coverage and cumulative interaction payment remain explicit obligations."
+  ],
+  "scope": "Pointwise actual support reduction and conditional fixed-tree prefix only. No actual time-block coverage, summed errors or full convergence is inferred. No arithmetic/control/interval/trajectory/compiler/solver was run."
+}

@@ -1,0 +1,36 @@
+{
+  "status": "PASS_FULL_FOUR_ACTUAL_COMPLETION_BODY_PREREAD_PENDING_INCREMENTAL_FINAL_FREEZE",
+  "reviewer": "Agent4",
+  "reviewed_utc": "2026-11-17T04:58:09.321662+00:00",
+  "pins": [
+    {
+      "path": "lean/3x3/diagonal_trace_convergence/TraceForcePotential.lean",
+      "sha256": "6ff4be945c1bfe04a493eeac2fd00f950679fd08a140e94e62d27f84cce49bc1",
+      "lines": 147
+    },
+    {
+      "path": "lean/3x3/diagonal_trace_convergence/TraceFiniteEntry.lean",
+      "sha256": "55bbbf9bbb69d31e4ffa1ce5199d47ea4745e180389152b32847c56d8e901f27",
+      "lines": 61
+    },
+    {
+      "path": "lean/3x3/diagonal_trace_convergence/TraceHistoryConvergence.lean",
+      "sha256": "2678469620acea8a6cd9efe13eddcf338fce09e6a0cbf243f050e8acbf19226b",
+      "lines": 33
+    },
+    {
+      "path": "lean/3x3/diagonal_trace_convergence/TraceOriginalConvergence.lean",
+      "sha256": "cc63e1b477c9a1cb195ff9de3c506b1e2992781bdbdcc35f2a1a4ccfe4630bdf",
+      "lines": 60
+    }
+  ],
+  "checks": [
+    "ForcePotential exactly implements the fully gated3e5b route: actual Taylor yields normG<=2d, honest off-flow Eoff<=tau64, exact rowposterior-to-ratio division, output doubling and actual W<=tau2. It takes only actual kernel/criterion/current force hypotheses; this closes the implementation dependency left open in the Detection preread.",
+    "FiniteEntry telescopes the SAME full entropy-minus4chi delayedGamma on every actual N-block. Exact hcrit pays fixed error and the above-d force floor forces a positive d\u00b2/288 block drop if terminal were permanently avoided; Gamma>=log3 contradicts arbitrary many such blocks. Entry is DERIVED, no small-velocity/entry premise.",
+    "HistoryConvergence combines derived finite entry, actual invariant compact two-step convergence and honest tail shifts to obtain convergence of ALL centered cumulative Q(n), with derived mean-zero stationary direction. No periodicity or supplied stationary point.",
+    "OriginalConvergence starts from literal positive H,C,v, tests only EntryCriterion(rowNormalized H), derives normalized-kernel recurrence from SAME original H recurrence by exact row-gauge invariance, then applies actual all-history convergence. Positive normalized limit feeds frozen R1_original on H itself.",
+    "Final top restores arbitrary positive ORIGINAL common totalC and BOTH margins C/3, SAME H and SAME arbitrary positive auxiliary. Positive factors a=(C/3)/(H u),b=u are explicit. No artificial history/limit/work/terminal assumptions remain in the original top.",
+    "This is the finite sufficient351 criterion, not unrestricted positive3x3 or the improved optional quadratic circulation criterion. Whole-family final manifest/import/top/hash closure and independent cold builds remain separate pending gates."
+  ],
+  "execution": "Full four source bodies read/hash and hand mathematical semantics only. No compiler/import/control/solver/interval/numerical execution."
+}

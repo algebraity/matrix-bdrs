@@ -1,0 +1,31 @@
+{
+  "status": "PASS_ALL_FROZEN_FILES_AND_IMPORTS",
+  "reviewer": "Agent4",
+  "checked_utc": "2026-11-17T03:02:57.935389+00:00",
+  "manifest_sha256": "9c9901e6d3be7fdbafd4e775415dc01393e5f47b1865d91ec4b651f9df8dab09",
+  "all153_file_pins_match": true,
+  "all142_module_driver_order_match": true,
+  "all205_local_import_edges_match_and_are_topological": true,
+  "all20_new_bodies2253lines_full_read": true,
+  "all14_named_tops_have_axiom_reports_in_sources": true,
+  "prior_packages": [
+    {
+      "manifest": "results/general/rank_two_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json",
+      "sha256": "9c083099f0731ec3f9785ab1779aa6b159f8253617fc7388dbd184fdea14bc2c",
+      "files": 132
+    },
+    {
+      "manifest": "results/general/finite_iterate_convergence_certificate/SIGNED_IMPLEMENTATION_SOURCE_MANIFEST.json",
+      "sha256": "82b2e49c7f8278eabe86b9a95faace4b27990d41d066803f27501dd9a5dd1b70",
+      "files": 20
+    },
+    {
+      "manifest": "results/general/finite_iterate_convergence_certificate/ENTRY_IMPLEMENTATION_SOURCE_MANIFEST.json",
+      "sha256": "438dc654bcb22975b05582163954852bde96c917b258b60837cc7b7809e0b8f7",
+      "files": 26
+    }
+  ],
+  "forbidden_new_source_tokens_found": false,
+  "compiler_runs_by_reviewer": 0,
+  "cold_build_result": "Separate root/Agent3 execution gates; not inferred from this source receipt."
+}
