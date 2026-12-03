@@ -1,0 +1,253 @@
+{
+  "shape": [
+    5,
+    4
+  ],
+  "period": 10,
+  "unknowns": 6,
+  "positive_kernel_and_probability_marginals": true,
+  "positive_state_box": true,
+  "exactly_nonsingular_rational_preconditioner": true,
+  "normalized_state_radius": "1/100000000000000000000",
+  "contraction_upper": "122415859877919972396422325079624596614912785772232398530452435402586329548410359007074598466203518767310315431344821806365611267551338716727295631354112612440199644087961893314759231566472358154276539/1315033975387093376810247470720032166387584950705793464874570225767183038574270205528416634069397112806745742214044554428254858062545950965781953692662970212488805917782111149547915939471080679317823312933945344",
+  "strict_self_map": true,
+  "phase_pairs_separated": 45,
+  "phase_separation_coordinates": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      0
+    ],
+    [
+      2,
+      1,
+      0
+    ],
+    [
+      3,
+      0,
+      0
+    ],
+    [
+      3,
+      1,
+      0
+    ],
+    [
+      3,
+      2,
+      0
+    ],
+    [
+      4,
+      0,
+      0
+    ],
+    [
+      4,
+      1,
+      0
+    ],
+    [
+      4,
+      2,
+      0
+    ],
+    [
+      4,
+      3,
+      0
+    ],
+    [
+      5,
+      0,
+      0
+    ],
+    [
+      5,
+      1,
+      0
+    ],
+    [
+      5,
+      2,
+      0
+    ],
+    [
+      5,
+      3,
+      0
+    ],
+    [
+      5,
+      4,
+      0
+    ],
+    [
+      6,
+      0,
+      0
+    ],
+    [
+      6,
+      1,
+      0
+    ],
+    [
+      6,
+      2,
+      0
+    ],
+    [
+      6,
+      3,
+      0
+    ],
+    [
+      6,
+      4,
+      0
+    ],
+    [
+      6,
+      5,
+      0
+    ],
+    [
+      7,
+      0,
+      0
+    ],
+    [
+      7,
+      1,
+      0
+    ],
+    [
+      7,
+      2,
+      0
+    ],
+    [
+      7,
+      3,
+      0
+    ],
+    [
+      7,
+      4,
+      0
+    ],
+    [
+      7,
+      5,
+      0
+    ],
+    [
+      7,
+      6,
+      0
+    ],
+    [
+      8,
+      0,
+      0
+    ],
+    [
+      8,
+      1,
+      0
+    ],
+    [
+      8,
+      2,
+      0
+    ],
+    [
+      8,
+      3,
+      0
+    ],
+    [
+      8,
+      4,
+      0
+    ],
+    [
+      8,
+      5,
+      0
+    ],
+    [
+      8,
+      6,
+      0
+    ],
+    [
+      8,
+      7,
+      0
+    ],
+    [
+      9,
+      0,
+      0
+    ],
+    [
+      9,
+      1,
+      0
+    ],
+    [
+      9,
+      2,
+      0
+    ],
+    [
+      9,
+      3,
+      0
+    ],
+    [
+      9,
+      4,
+      0
+    ],
+    [
+      9,
+      5,
+      0
+    ],
+    [
+      9,
+      6,
+      0
+    ],
+    [
+      9,
+      7,
+      0
+    ],
+    [
+      9,
+      8,
+      0
+    ]
+  ],
+  "actual_input_formula": "M_ij=kernel_ij*current_root_j; last current coordinate=1",
+  "actual_auxiliary_start_formula": "v_j=current_root_j/previous_root_j; last coordinates=1",
+  "realization": "General positive projective-cycle realization; specialized full Lean binding separate",
+  "status": "PASS",
+  "started_utc": "2026-12-03T16:20:03.728527+00:00",
+  "stopped_utc": "2026-12-03T16:20:03.845135+00:00",
+  "interval_decimal_digits": 200,
+  "mpmath_version": "1.4.1",
+  "certificate_sha256": "a7a0a2ae9ebee9c6ec16e2beaee203345e4a4be4db775087ea3bb3bdba7944f9",
+  "checker_sha256": "7a4f18a5c23231a733214594f2383e917b54506d5ac9469c79f2edfa4417a511",
+  "scope": "Directed rational period-point/phase certificate; no claim that another model shares this root"
+}

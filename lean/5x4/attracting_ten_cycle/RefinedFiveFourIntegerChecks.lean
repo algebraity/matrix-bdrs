@@ -1,0 +1,73 @@
+import RefinedFiveFourData
+
+namespace BDRS.RefinedFiveFour
+open scoped BigOperators
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+
+theorem kernelNum_pos : ∀ i j, 0 < kernelNum i j := by decide +kernel
+theorem kernelDen_pos : ∀ i, 0 < kernelDen i := by decide +kernel
+theorem massNum_pos : ∀ i, 0 < massNum i := by decide +kernel
+theorem massDen_pos : 0 < massDen := by decide +kernel
+theorem mass_sum : (∑ i, massNum i) = massDen := by decide +kernel
+theorem columnNum_pos : ∀ j, 0 < columnNum j := by decide +kernel
+theorem columnDen_pos : 0 < columnDen := by decide +kernel
+theorem column_sum : (∑ j, columnNum j) = columnDen := by decide +kernel
+theorem centerNum_pos : ∀ t j, 0 < centerNum t j := by decide +kernel
+theorem centerDen_pos : ∀ t j, 0 < centerDen t j := by decide +kernel
+theorem center_anchor : ∀ t, centerNum t 3 = centerDen t 3 := by decide +kernel
+theorem inputNum_pos : ∀ t j, 0 < inputNum t j := by decide +kernel
+theorem inputDen_pos : ∀ t, 0 < inputDen t := by decide +kernel
+theorem input_cross : ∀ t j,
+    inputNum t j*(centerDen t j)^2*centerNum (t-1) j =
+      inputDen t*(centerNum t j)^2*centerDen (t-1) j := by decide +kernel
+theorem probNum_pos : ∀ t i j, 0 < probNum t i j := by decide +kernel
+theorem probDen_pos : ∀ t i, 0 < probDen t i := by decide +kernel
+theorem prob_product (t : Times) (i : Rows) (j : Cols) :
+    probNum t i j = kernelNum i j*inputNum t j := rfl
+theorem prob_sum (t : Times) (i : Rows) : (∑ j, probNum t i j) = probDen t i := rfl
+theorem p1152_pos : ∀ t i j, 1 ≤ p1152 t i j := by decide +kernel
+theorem p1152_le : ∀ t i j, p1152 t i j ≤ L1152 := by decide +kernel
+theorem p1152_round : ∀ t i j,
+    |(L1152 : ℤ)*(probNum t i j : ℤ)-(p1152 t i j : ℤ)*(probDen t i : ℤ)| ≤
+      (probDen t i : ℤ) := by decide +kernel
+theorem p96_le : ∀ t i j, p96 t i j ≤ L96 := by decide +kernel
+theorem w96_le : ∀ t i j, w96 t i j ≤ L96 := by decide +kernel
+theorem p96_lower : ∀ t i j,
+    (L96 : ℤ)*((p1152 t i j : ℤ)-1) ≥ (L1152 : ℤ)*((p96 t i j : ℤ)-slack96) := by decide +kernel
+theorem p96_upper : ∀ t i j,
+    (L96 : ℤ)*((p1152 t i j : ℤ)+1) ≤ (L1152 : ℤ)*((p96 t i j : ℤ)+slack96) := by decide +kernel
+theorem Hhat_sum : ∀ t j, Hhat t j = ∑ i, massNum i*p1152 t i j := by decide +kernel
+theorem Hhat_pos : ∀ t j, massDen < Hhat t j := by decide +kernel
+theorem w96_lower : ∀ t i j,
+    (L96 : ℤ)*(massNum i : ℤ)*((p1152 t i j : ℤ)-1) ≥
+      ((w96 t i j : ℤ)-slack96)*((Hhat t j : ℤ)+massDen) := by decide +kernel
+theorem w96_upper : ∀ t i j,
+    (L96 : ℤ)*(massNum i : ℤ)*((p1152 t i j : ℤ)+1) ≤
+      ((w96 t i j : ℤ)+slack96)*((Hhat t j : ℤ)-massDen) := by decide +kernel
+theorem prefactorNum_pos : ∀ t j, 0 < prefactorNum t j := by decide +kernel
+theorem prefactorDen_pos : ∀ t j, 0 < prefactorDen t j := by decide +kernel
+theorem prefactor_cross : ∀ t j,
+    prefactorNum t j*columnNum 3*inputNum t 3*centerNum (t+1) ⟨j.val, by omega⟩ =
+      prefactorDen t j*columnNum ⟨j.val, by omega⟩*inputNum t ⟨j.val, by omega⟩*centerDen (t+1) ⟨j.val, by omega⟩ := by decide +kernel
+theorem A_lower : ∀ t j,
+    (prefactorNum t j : ℤ)*((Hhat t 3 : ℤ)-massDen)*decimal ≥
+      (prefactorDen t j : ℤ)*((Hhat t ⟨j.val, by omega⟩ : ℤ)+massDen)*((decimal : ℤ)-1) := by decide +kernel
+theorem A_upper : ∀ t j,
+    (prefactorNum t j : ℤ)*((Hhat t 3 : ℤ)+massDen)*decimal ≤
+      (prefactorDen t j : ℤ)*((Hhat t ⟨j.val, by omega⟩ : ℤ)-massDen)*((decimal : ℤ)+1) := by decide +kernel
+
+theorem Enum_identity : ∀ o h, Enum o h =
+    (if o=h then (L96 : ℤ)^3 else 0)-∑ j, Cnum o j*Jnum j h := by decide +kernel
+theorem C_integer_bound : ∀ o, (∑ h, |Cnum o h|) ≤ 20000*(L96 : ℤ) := by decide +kernel
+theorem E_integer_bound : ∀ o, 1000000*(∑ h, |Enum o h|) ≤ (L96 : ℤ)^3 := by decide +kernel
+theorem phase_gaps : ∀ a b : Times, a ≠ b →
+    centerNum a 1*(10000000000000000000000-1)*centerDen b 1 >
+      centerNum b 1*(10000000000000000000000+1)*centerDen a 1 ∨
+    centerNum b 1*(10000000000000000000000-1)*centerDen a 1 >
+      centerNum a 1*(10000000000000000000000+1)*centerDen b 1 := by decide +kernel
+
+#print axioms Enum_identity
+#print axioms E_integer_bound
+#print axioms phase_gaps
+end BDRS.RefinedFiveFour

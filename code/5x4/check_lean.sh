@@ -71,6 +71,20 @@ sources=(
   lean/5x4/attracting_six_cycle/AttractingFiveFourReturnBounds.lean
   lean/5x4/attracting_six_cycle/AttractingFiveFourReturn.lean
   lean/5x4/attracting_six_cycle/AttractingFiveFourStability.lean
+  lean/5x4/attracting_ten_cycle/RefinedFiveFourData.lean
+  lean/5x4/attracting_ten_cycle/RefinedFiveFourIntegerChecks.lean
+  lean/5x4/attracting_ten_cycle/RefinedFiveFourProbabilities.lean
+  lean/5x4/attracting_ten_cycle/RefinedFiveFourRounding.lean
+  lean/5x4/attracting_ten_cycle/RefinedFiveFourSelectorCheck.lean
+  lean/5x4/attracting_ten_cycle/RefinedFiveFourCenterBounds.lean
+  lean/5x4/attracting_ten_cycle/RefinedFiveFourRoot.lean
+  lean/5x4/attracting_ten_cycle/RefinedFiveFourPhysical.lean
+  lean/5x4/attracting_ten_cycle/RefinedFiveFourContrast.lean
+  lean/5x4/attracting_ten_cycle/RefinedFiveFourCounterexample.lean
+  lean/5x4/attracting_ten_cycle/RefinedFiveFourReturnData.lean
+  lean/5x4/attracting_ten_cycle/RefinedFiveFourReturnBounds.lean
+  lean/5x4/attracting_ten_cycle/RefinedFiveFourReturn.lean
+  lean/5x4/attracting_ten_cycle/RefinedFiveFourStability.lean
 )
 if (( $# )); then
   sources=("$@")
