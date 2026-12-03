@@ -1,10 +1,10 @@
 # matrix-bdrs
 
-The Bregman Douglas-Rachford splitting method (BDRS), used as a matrix scaling algorithm, is known to converge for every positive matrix whose cross-ratios are all below 7+4√3 and to cycle forever on a strictly positive 36×6 matrix, and this project works in the gap between those two results. It asks where exactly BDRS can fail, measured by the shape of the matrix, the size of its cross-ratios, and the robustness of a failure to perturbations; [PROBLEM.md](PROBLEM.md) states the algorithm, the known results, the open questions and the current research status. The search is run by a four-agent team described in [PROCESS.md](PROCESS.md), and the repository is laid out around those roles: Agent 1 runs the SMT and interval searches for periodic orbits, with verification scripts in `code` and every SAT or UNSAT report in `results`; Agent 2 writes analytic proofs in `proofs`; Agent 3 formalizes each proof in `lean` and explains why the machine-checked statement matches the claim; and Agent 4 records the literature in `references`, with the two source papers kept in `resources`. Each of these directories is split into one subdirectory per matrix size studied (for example `2xn`, `7x6` or `mx2`), with matching names across `proofs`, `lean` and `results` so that a result can be traced from its report to its proof and its formalization. Every successful search ends in one of two ways: a certified periodic orbit, which shows that BDRS fails on some matrix of that shape, or a certificate that feeds into a proof of convergence.
+The Bregman Douglas-Rachford splitting method (BDRS) is an operator splitting method for optimal transport, and with zero transport cost it becomes a matrix scaling algorithm that differs from Sinkhorn's algorithm only in rescaling the current iterate instead of the original matrix. As a matrix scaling algorithm, BDRS is known to converge for every positive matrix whose cross-ratios are all below 7 + 4 sqrt(3), or about 13.93, and it is known to cycle forever on a positive 36x6 matrix. This repository works in the gap between those two results and contains complete Lean proofs of three new ones: BDRS converges for every positive matrix with two rows, it converges for every positive matrix with two columns, and it fails on a positive 5x4 matrix whose failure is stable under perturbation. [PROBLEM.md](PROBLEM.md) states the algorithm, the published results, and the open questions in full.
 
 ## The shape map
 
-✅ means BDRS converges for every positive matrix of that shape, for all positive marginals and starts; ❌ means a counterexample of that shape has a complete Lean proof; ❔ means open.
+✅ means BDRS converges for every positive matrix of that shape, for all positive marginals with equal sums and all positive starts; ❌ means a counterexample of that shape has a complete Lean proof; ❔ means open.
 
 | Rows \ Columns | 2 | 3 | 4 | 5 | 6 | 7+ |
 | :-- | :-: | :-: | :-: | :-: | :-: | :-: |
@@ -17,58 +17,21 @@ The Bregman Douglas-Rachford splitting method (BDRS), used as a matrix scaling a
 | 7 | ✅ | ❔ | ❌ | ❌ | ❌ | ❌ |
 | 8+ | ✅ | ❔ | ❌ | ❌ | ❌ | ❌ |
 
-### At most two rows or columns
+The first two rows and the first column follow from the two convergence theorems below, and the red region from the 5x4 counterexample, carried to every shape with at least 5 rows and 4 columns. Every open shape has at least 3 rows and 3 columns and either fewer than 5 rows or fewer than 4 columns.
 
-Every positive matrix with at most two rows or at most two columns converges for all positive equal-total marginals and positive starts. The two-row theorem is `BDRS.GlobalArc.original_two_row_converges` in [OriginalTwoRowConvergence.lean](lean/2xn/global_arc_reflection/OriginalTwoRowConvergence.lean); its [proof and verification](results/2xn/global_arc_reflection/CHORD_GLOBAL_REPORT.md) use a strictly decreasing chord energy and compactness to cover periodic and aperiodic histories. The [two-column theorem](lean/mx2/implicit_energy_extension/VERIFICATION.md) is independent.
+## Convergence with two rows or two columns
 
-### Six columns, seven rows
+With two columns, the state of BDRS reduces to one number, and one Sinkhorn step becomes an increasing scalar map with slope less than one. The recurrence then reads as a ball rolling in a convex potential, and its energy decreases by a fixed fraction at every step. The theorem is `BDRS.TwoColumn.two_column_bdrs_converges` in [MatrixBridge.lean](lean/mx2/implicit_energy_extension/MatrixBridge.lean), with the [written proof](proofs/mx2/implicit_energy_extension/PROOF.md) and a [verification note](lean/mx2/implicit_energy_extension/VERIFICATION.md) explaining how the formal statement matches the claim.
 
-The [7×6 example](results/7x6/compact_state_six_cycle/REPORT.md) has uniform column marginals c = 1/6, rank six and seven pairwise nonproportional rows. Its theorem is `BDRS.CompactSeven.seven_by_six_counterexample` in [CompactSevenCounterexample.lean](lean/7x6/compact_state_six_cycle/CompactSevenCounterexample.lean), and its exact K, r and root enclosure are in the [state certificate](results/7x6/compact_state_six_cycle/interval_certificate.json). The start is v ≈ (1.35e8, 1.64e15, 1.71e15, 1.6, 1.02, 1).
+With two rows, the state again reduces to one number, but the energy of the two-column proof is no longer decreasing. The proof instead places the columns on a curve of unit speed and builds an energy from chords of that curve, which strictly decreases at every state that is not fixed, and compactness then gives convergence from every start, including aperiodic ones. The theorem is `BDRS.GlobalArc.original_two_row_converges` in [OriginalTwoRowConvergence.lean](lean/2xn/global_arc_reflection/OriginalTwoRowConvergence.lean), with the [written proof](proofs/2xn/global_arc_reflection/CHORD_ENERGY_GLOBAL_CONVERGENCE.md) and a [verification note](proofs/2xn/global_arc_reflection/CHORD_VERIFICATION.md).
 
-| Row | Column 1 | Column 2 | Column 3 | Column 4 | Column 5 | Column 6 | r |
-| :-: | --: | --: | --: | --: | --: | --: | --: |
-| 1 | 5.35e-18 | 1.99e-29 | 6.20e-31 | 7.18e-59 | 3.44e-15 | 1 | 5.53e-16 |
-| 2 | 3.27e5 | 2.16e-15 | 9.64e-31 | 1.25e-46 | 5.21e-25 | 4.92e-12 | 6.93e-7 |
-| 3 | 3.22e-20 | 21.1 | 2.96e-46 | 8.99e-62 | 1.64e-44 | 9.92e-47 | 2.85e-15 |
-| 4 | 2.98e-20 | 4.17e-5 | 8.99e-5 | 8.40e-20 | 1.22e-21 | 9.15e-23 | 0.294 |
-| 5 | 2.12e-23 | 4.94e-28 | 3.00e-9 | 9.53e-9 | 6.93e-26 | 7.53e-25 | 8.97e-17 |
-| 6 | 1.21e-8 | 3.24e-17 | 1.72e-22 | 2.40e-29 | 0.995 | 0.995 | 0.0746 |
-| 7 | 6.34e-6 | 21.1 | 1.82e-29 | 1.09e-44 | 9.33e-23 | 8.77e-17 | 0.632 |
+Both theorems concern the actual BDRS updates for an arbitrary positive matrix, positive marginals with equal sums, and a positive start, and both conclude that the iterates converge to a diagonal scaling of the matrix with the prescribed row and column sums.
 
-### Five columns, seven rows
+## The 5x4 counterexample
 
-The [7×5 example](results/7x5/compact_state_six_cycle/REPORT.md) has column marginals c ≈ (4.81e-253, 2.37e-175, 1.49e-234, 1.00, 4.78e-57), rank five and seven pairwise nonproportional rows. Its theorem is `BDRS.CompactSevenFive.seven_by_five_counterexample` in [CompactSevenFiveCounterexample.lean](lean/7x5/compact_state_six_cycle/CompactSevenFiveCounterexample.lean), and its exact data are in the [state certificate](results/7x5/compact_state_six_cycle/interval_certificate.json). The start is v ≈ (770, 6.48e107, 5.72e483, 4.39e84, 1).
+The positive 5x4 matrix below, with the marginals and start given after it, makes the BDRS iterates enter a cycle of least period ten after the first update, with ten distinct matrix phases, so the algorithm never converges. The cycle is attracting: the derivative of the ten-step return map has spectral radius below 0.971, and the return map is a contraction on a neighbourhood of the cycle, so every nearby start is drawn into the cycle. Since the cycle is hyperbolic, it also persists under small changes to the matrix and marginals, so BDRS fails on an open set of inputs and starts; Lean proves the attraction, and this last step is the standard persistence argument. The largest cross-ratio of the matrix lies strictly between 2^234 and 2^235, far above the bound of about 13.93 under which convergence is known.
 
-| Row | Column 1 | Column 2 | Column 3 | Column 4 | Column 5 | r |
-| :-: | --: | --: | --: | --: | --: | --: |
-| 1 | 8.27e-199 | 2.11e-169 | 2.65e-844 | 1.17e-103 | 1.00 | 1.78e-152 |
-| 2 | 1.00 | 2.22e-376 | 1.01e-588 | 6.86e-593 | 2.24e-430 | 6.87e-208 |
-| 3 | 7.26e-812 | 1.98e-318 | 1.00 | 2.90e-546 | 7.26e-812 | 5.66e-381 |
-| 4 | 9.44e-336 | 8.88e-1048 | 1.49e-234 | 1.00 | 1.46e-171 | 8.16e-3 |
-| 5 | 6.54e-219 | 1.00 | 2.49e-664 | 2.50e-664 | 4.47e-663 | 4.65e-212 |
-| 6 | 1.77e-294 | 6.02e-114 | 1.00 | 1.18e-305 | 2.09e-474 | 1.72e-176 |
-| 7 | 1.54e-245 | 7.60e-168 | 2.19e-230 | 1.00 | 1.53e-49 | 0.992 |
-
-### Five columns, eight rows
-
-The [8×5 example](results/8x5/compact_state_six_cycle/REPORT.md) has uniform column marginals c = 1/5, rank five and eight pairwise nonproportional rows. Its theorem is `BDRS.CompactEightFive.eight_by_five_counterexample` in [CompactEightFiveCounterexample.lean](lean/8x5/compact_state_six_cycle/CompactEightFiveCounterexample.lean), and its exact data are in the [state certificate](results/8x5/compact_state_six_cycle/interval_certificate.json). The start is v ≈ (1.50e19, 1.74e25, 9.21e43, 7.66e8, 1).
-
-| Row | Column 1 | Column 2 | Column 3 | Column 4 | Column 5 | r |
-| :-: | --: | --: | --: | --: | --: | --: |
-| 1 | 1.39e-21 | 1.31e-27 | 2.90e-46 | 4.96e-30 | 1 | 2.16e-22 |
-| 2 | 2.28e25 | 8.26e-29 | 9.89e-41 | 2.82e-56 | 3.52e-61 | 7.63e-31 |
-| 3 | 1.93e-30 | 2.06e-4 | 3.51e15 | 7.42e-43 | 7.30e-51 | 5.56e-21 |
-| 4 | 6.70e-5 | 7.24e-6 | 7650 | 2.63e4 | 1.22e-19 | 3.36e-8 |
-| 5 | 2.28e25 | 66.9 | 5.01e-18 | 3.12e-31 | 4.08e-17 | 5.31e-5 |
-| 6 | 1.89e11 | 2.49e24 | 7.29e-23 | 2.09e-34 | 1.31e-37 | 1.10e-10 |
-| 7 | 2.92e8 | 1.19e14 | 3.51e15 | 1.65e-27 | 1.67e-33 | 3.53e-3 |
-| 8 | 1 | 0.992 | 0.237 | 2.24e-8 | 1 | 0.996 |
-
-### Four columns, five rows
-
-The refined 5×4 example has an attracting cycle of least period ten. Its largest cross-ratio is about 2^234.4955, and Lean verifies that it lies strictly between 2^234 and 2^235. Lean also proves ten distinct matrix phases, nonconvergence from a positive start, and a locally contracting ten-step return with spectral radius below 0.971. [Report](results/5x4/attracting_ten_cycle/REPORT.md) · [Counterexample theorem](lean/5x4/attracting_ten_cycle/RefinedFiveFourCounterexample.lean) · [Attraction theorem](lean/5x4/attracting_ten_cycle/RefinedFiveFourStability.lean)
-
-The column marginals are c ≈ (8.80e-12, 4.30e-6, 2.24e-7, 0.999995). The auxiliary start is v ≈ (4.49e25, 1.00, 6.51e9, 1). The table shows the input matrix with each row scaled to maximum one. [Exact kernel, marginals and root enclosure](results/5x4/attracting_ten_cycle/interval_certificate.json)
+The table shows the matrix with each row scaled to have largest entry 1, together with the row marginals r:
 
 | Row | Column 1 | Column 2 | Column 3 | Column 4 | r |
 | :-: | --: | --: | --: | --: | --: |
@@ -78,8 +41,48 @@ The column marginals are c ≈ (8.80e-12, 4.30e-6, 2.24e-7, 0.999995). The auxil
 | 4 | 2.23e-29 | 1 | 1.94e-41 | 3.93e-62 | 4.28e-9 |
 | 5 | 1 | 1.15e-42 | 8.69e-13 | 6.87e-56 | 3.00e-22 |
 
-This example refines the team's earlier attracting 5×4 six-cycle. A minimax linear program over tropical itineraries supplied lower-contrast seeds. Repeating selected phases and continuing the smooth shooting equations produced the ten-cycle, with a cross-ratio about 271 decimal orders smaller. [Team discovery](results/5x4/attracting_six_cycle/REPORT.md) · [How the reduction was done](results/5x4/attracting_ten_cycle/REPORT.md#how-the-reduction-was-done)
+The column marginals are c = (8.80e-12, 4.30e-6, 2.24e-7, 0.999995), and the start is v = (4.49e25, 1.00, 6.51e9, 1), all to three significant figures. The exact data are a matrix with rational entries, exact rational marginals, and an enclosure of the periodic point, stored in the [certificate](results/5x4/attracting_ten_cycle/interval_certificate.json).
 
-### Carrying the examples to larger shapes
+The proof is computer-assisted. Interval arithmetic with directed rounding proves that a period-ten point exists in a small box and that its phases are distinct, and Lean turns that point into an actual BDRS input. The theorem `BDRS.RefinedFiveFour.refined_five_by_four_counterexample` in [RefinedFiveFourCounterexample.lean](lean/5x4/attracting_ten_cycle/RefinedFiveFourCounterexample.lean) proves the period, the distinct phases, the cross-ratio bounds, and nonconvergence, and `BDRS.RefinedFiveFour.attracting_ten_cycle` in [RefinedFiveFourStability.lean](lean/5x4/attracting_ten_cycle/RefinedFiveFourStability.lean) proves the attraction. The [report](results/5x4/attracting_ten_cycle/REPORT.md) and the [verification note](lean/5x4/attracting_ten_cycle/VERIFICATION.md) give the details.
 
-A row of M with marginal rᵢ can be split into several proportional copies αₐ·(row i) with marginals αₐ·rᵢ, where the positive weights αₐ sum to one. A column can be split in the same way into copies βₐ·(column j) with marginals βₐ·cⱼ, with the start v copied onto the new columns. BDRS on the enlarged matrix then performs exactly the original updates on each copy, and adding the copies back together recovers the original iterates, so the six distinct phases, the least period six and the nonconvergence all carry over. Splitting rows of the 7×6 example gives a counterexample at every m×6 with m ≥ 7, still with uniform column marginals, and splitting its columns as well gives every shape with m ≥ 7 and n ≥ 6; the 8×5 example gives every shape with m ≥ 8 and n ≥ 5 in the same way. These [splitting lifts](results/mxn/positive_column_splitting/REPORT.md) have complete Lean proofs for both families. The [earlier 5×4 six-cycle also has Lean-checked subdivision lifts](lean/5x4/continuation_six_cycle/ContinuationFiveFourLifts.lean) to every shape with m ≥ 5 and n ≥ 4. The enlarged matrices use suitable positive marginals rather than arbitrary prescribed ones, and their copied rows and columns are proportional to the originals; a separate [conic extension](results/mxn/conic_distinct_row_extensions/REPORT.md) keeps every row direction distinct, with an analytic proof whose Lean formalization is pending.
+## Larger shapes
+
+A counterexample of one shape gives a counterexample of every larger shape. A row of the matrix can be replaced by several proportional copies whose row marginals add up to the original one, and a column can be replaced in the same way, with its entry of the start repeated; BDRS on the enlarged data then performs the original updates on each copy, so the period, the distinct phases, and the nonconvergence all carry over. In Lean, `BDRS.CounterexampleLifts.periodic_counterexample_lift` in [CounterexampleLifts.lean](lean/mxn/counterexample_lifts/CounterexampleLifts.lean) proves this for every period and every pair of larger shapes, and `BDRS.RefinedFiveFour.refined_counterexample_for_every_m_ge_five_n_ge_four` in [RefinedFiveFourLifts.lean](lean/5x4/attracting_ten_cycle/RefinedFiveFourLifts.lean) applies it to the 5x4 example, giving a counterexample of period ten at every shape with at least 5 rows and 4 columns.
+
+## Repository map
+
+The repository is organized by role and then by shape: `code`, `proofs`, `lean`, and `results` each have one subdirectory per matrix shape (such as `2xn`, `mx2`, `5x4`, or `mxn` for statements about every shape), and within a shape one subdirectory per line of work, with the same name in every role, so that a result can be traced from its report to its written proof and its formalization.
+
+| Path | Contents |
+| :-- | :-- |
+| [PROBLEM.md](PROBLEM.md) | The algorithm, the published results, and the open questions |
+| [PROCESS.md](PROCESS.md) | The roles of the AI agent team that produced the results, and its rules of evidence |
+| `code/` | Search, certification, and replay scripts, and the scripts that build the Lean proofs |
+| `proofs/` | Written analytic proofs |
+| `lean/` | Lean formalizations, each with a verification note on how the statement matches the claim |
+| `results/` | Reports, certificates, and audits for each result |
+| `results/general/provenance/` | Timestamped logs of the work of every agent and every prompt from the author |
+| `references/`, `resources/` | Literature notes and the two papers this work starts from |
+
+The results above live in these places:
+
+| Result | Lean | Written proof or report |
+| :-- | :-- | :-- |
+| Two columns | [lean/mx2/implicit_energy_extension](lean/mx2/implicit_energy_extension) | [proofs/mx2/implicit_energy_extension](proofs/mx2/implicit_energy_extension) |
+| Two rows | [lean/2xn/global_arc_reflection](lean/2xn/global_arc_reflection) | [proofs/2xn/global_arc_reflection](proofs/2xn/global_arc_reflection) |
+| 5x4 counterexample | [lean/5x4/attracting_ten_cycle](lean/5x4/attracting_ten_cycle) | [results/5x4/attracting_ten_cycle](results/5x4/attracting_ten_cycle) |
+| Larger shapes | [lean/mxn/counterexample_lifts](lean/mxn/counterexample_lifts) | This README |
+
+The other directories hold the rest of the research record, including other certified counterexamples, results that rule out particular cycles, and the audits of each result.
+
+## Checking the proofs
+
+The Lean proofs are checked one module at a time with Lean 4.35.0 against a built Mathlib project. Set `BDRS_MATHLIB_PROJECT` to that project and, if Lean is not in its `.tools` directory, `BDRS_LEAN_BIN` to the Lean binary; the compiled modules are written to `.work/lean`. From the repository root, the convergence theorems and the counterexample are checked by
+
+```sh
+bash code/mx2/implicit_energy_extension/check_lean.sh
+bash code/2xn/global_arc_reflection/check_chord_lean.sh
+bash code/5x4/check_lean.sh
+```
+
+and `bash code/5x4/attracting_ten_cycle/check.sh` replays the interval certificate of the counterexample independently of Lean, in Python with mpmath.

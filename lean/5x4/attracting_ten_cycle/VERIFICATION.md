@@ -6,6 +6,8 @@ The theorem `refined_five_by_four_counterexample` proves that a positive origina
 
 The theorem `attracting_ten_cycle` uses one shooting root for the original matrix counterexample and the attracting pair orbit. It identifies the strict derivative of the normalized ten-step return, proves complex spectral radius below $971/1000$, and identifies a neighborhood in which the rationally reparameterized return agrees with the original positive state update. On an invariant closed ball in that chart the ten-step return is $49/50$-Lipschitz, and the normalized BDRS states converge to the corresponding phase under successive ten-step returns. Exact integer checks verify both directions of the rational coordinate change and the approximating derivative product. [Derivative](RefinedFiveFourReturn.lean) · [Return bounds](RefinedFiveFourReturnBounds.lean) · [Attraction](RefinedFiveFourStability.lean)
 
+The theorem `refined_counterexample_for_every_m_ge_five_n_ge_four` carries the counterexample to every shape with at least five rows and four columns. It restates `refined_five_by_four_counterexample` as the shape-independent predicate `IsPeriodicCounterexample 10` and applies the general row and column lifts, so every lifted input also has least tail period ten and ten distinct phases. [Lifts](RefinedFiveFourLifts.lean) · [General lifts](../../mxn/counterexample_lifts/CounterexampleLifts.lean)
+
 Run the proof build and the independent directed-interval replay from the repository root.
 
     bash code/5x4/check_lean.sh

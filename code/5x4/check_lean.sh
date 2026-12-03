@@ -48,6 +48,7 @@ sources=(
   lean/mxn/row_direction_reduction/GroupedRowsOriginal.lean
   lean/general/positive_row_splitting/PositiveRowSplit.lean
   lean/mxn/positive_column_splitting/ColumnFailureLift.lean
+  lean/mxn/counterexample_lifts/CounterexampleLifts.lean
   lean/5x4/continuation_six_cycle/ContinuationFiveFourData.lean
   lean/5x4/continuation_six_cycle/ContinuationFiveFourIntegerChecks.lean
   lean/5x4/continuation_six_cycle/ContinuationFiveFourProbabilities.lean
@@ -81,6 +82,7 @@ sources=(
   lean/5x4/attracting_ten_cycle/RefinedFiveFourPhysical.lean
   lean/5x4/attracting_ten_cycle/RefinedFiveFourContrast.lean
   lean/5x4/attracting_ten_cycle/RefinedFiveFourCounterexample.lean
+  lean/5x4/attracting_ten_cycle/RefinedFiveFourLifts.lean
   lean/5x4/attracting_ten_cycle/RefinedFiveFourReturnData.lean
   lean/5x4/attracting_ten_cycle/RefinedFiveFourReturnBounds.lean
   lean/5x4/attracting_ten_cycle/RefinedFiveFourReturn.lean
