@@ -1,11 +1,12 @@
-"""Run the chunk modules with at most WORKERS concurrent Lean processes.
+"""Run the chunk modules with at most WORKERS concurrent Lean processes (default 9).
 
-Memory: each process gets Lean's -M limit and a 20 GB address-space backstop, and no new
-process starts while the total resident memory of running checks exceeds RSS_START_LIMIT.
+Memory: each process gets Lean's -M 2400 limit (the largest module peaks at about 2.3 GB), no new
+process starts while the total resident memory of running checks exceeds RSS_START_LIMIT_KB, and
+a watchdog kills and requeues the largest check if the total exceeds KILL_LIMIT_KB. An
+address-space limit is not used, because Lean then fails to create its threads.
 """
 import json
 import os
-import resource
 import subprocess
 import sys
 import time
@@ -15,15 +16,11 @@ ROOT = Path(__file__).resolve().parents[3]
 HERE = Path(os.environ.get('BDRS_CR43_BUILD', ROOT / '.work/lean/cross_ratio_43_convergence'))
 MATHLIB = Path(os.environ.get('BDRS_MATHLIB_PROJECT', ROOT / '.lean'))
 LEAN = os.environ.get('BDRS_LEAN_BIN', str(MATHLIB / '.tools/lean-4.35.0-linux/bin/lean'))
-WORKERS = int(sys.argv[1]) if len(sys.argv) > 1 else 8
+WORKERS = int(sys.argv[1]) if len(sys.argv) > 1 else 9
 GEN = ROOT / 'lean/general/cross_ratio_43_convergence/certificate'
-RSS_START_LIMIT_KB = 12_000_000
-KILL_LIMIT_KB = 14_500_000
+RSS_START_LIMIT_KB = 16_000_000
+KILL_LIMIT_KB = 20_000_000
 LOG = HERE / 'run_chunks.log'
-
-
-def limit():
-    pass
 
 
 def rss_kb(pid):
@@ -72,7 +69,7 @@ def main():
             proc = subprocess.Popen(
                 ['/usr/bin/time', '-f', 'Elapsed %e s, peak RSS %M KiB', LEAN, '-j', '1', '-M', '2400',
                  '-o', str(HERE / 'build' / f'{mod}.olean'), str(GEN / f'{mod}.lean')],
-                stdout=fh, stderr=subprocess.STDOUT, env=env, cwd=HERE, preexec_fn=limit)
+                stdout=fh, stderr=subprocess.STDOUT, env=env, cwd=HERE)
             running[mod] = (proc, time.time(), fh)
             log(f'launch {mod} (running rss {total} KiB)')
         time.sleep(1)

@@ -908,8 +908,9 @@ term. The momentum view matches the second-order recurrence used below.
 | No period-3 orbits | Every positive matrix, any shape | Full projective-gauge Lean theorem independently rebuilt |
 | No period-4 or period-5 two-row orbits | Every positive 2×n matrix, any finite column count | Full projective-gauge Lean theorems independently rebuilt; unrestricted convergence now follows from the separate complete chord theorem above |
 | Marginal-weighted overlap convergence | Every shape with overlap greater than 2/3 | Full original-algorithm Lean theorem independently rebuilt |
+| Convergence for cross-ratios at most 43 | Every positive matrix of any shape whose cross-ratios are all at most 43, all marginals, all starts | Complete original-algorithm Lean theorem `BDRS.CR43.cross_ratio_43_bdrs_converges`; interval certificate checked by the kernel without `native_decide` (2026-12-04); not yet independently rebuilt |
 | Fixed point is locally stable | Every positive matrix | Complete independently audited analytic proof and explicit basin; full Lean pending |
-| The 36×6 cycle repels | One matrix | Numerical observation (80-digit arithmetic); not proved |
+| The 36×6 cycle is a saddle | One matrix | Lean theorem `BDRS.Ma36.ma36_cycle_is_saddle` (2026-12-04): at the cycle, the derivative of the six-step return map in normalized log coordinates has a real eigenvalue above 2 and a positive one below 10⁻⁸, with eigenvectors in the normalized state space. The full spectrum (moduli up to 3.32) is numerical |
 
 A few literature searches found no prior version of the two-column result or of the period
 exclusions. That is not a full priority search.
