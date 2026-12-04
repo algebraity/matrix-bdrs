@@ -31,7 +31,7 @@ All three theorems concern the actual BDRS updates for an arbitrary positive mat
 
 ## The 4x3 counterexample
 
-The positive 4x3 matrix below, with the marginals and start given after it, makes the BDRS iterates enter a cycle of least period twenty-two after the first update, with twenty-two distinct matrix phases, so the algorithm never converges. The cycle is attracting: the derivative of the twenty-two-step return map has spectral radius below 0.891, and the return map is a contraction on a neighbourhood of the cycle, so every nearby start is drawn into the cycle. Since the cycle is hyperbolic, it also persists under small changes to the matrix and marginals, so BDRS fails on an open set of inputs and starts; Lean proves the attraction, and this last step is the standard persistence argument. The largest cross-ratio of the matrix lies strictly between 2^157 and 2^158, far above the bound of about 13.93 under which convergence is known.
+The positive 4x3 matrix below, with the marginals and start given after it, makes the BDRS iterates enter a cycle of least period twenty-two after the first update, with twenty-two distinct matrix phases, so the algorithm never converges. The cycle is attracting: the derivative of the twenty-two-step return map has spectral radius below 0.891, and the return map is a contraction on a neighbourhood of the cycle, so every nearby start is drawn into the cycle. Since the cycle is attracting, it also persists under small changes to the matrix, the marginals and the start, so BDRS fails on an open set of data; Lean proves both the attraction and this persistence. The largest cross-ratio of the matrix lies strictly between 2^157 and 2^158, far above the bound of about 13.93 under which convergence is known.
 
 The table shows the matrix with each row scaled to have largest entry 1, together with the row marginals r:
 
@@ -50,7 +50,7 @@ Ma's 36x6 cycle behaves differently: Lean proves that it is a saddle. In mean-no
 
 ## Larger shapes
 
-A counterexample of one shape gives a counterexample of every larger shape. A row of the matrix can be replaced by several proportional copies whose row marginals add up to the original one, and a column can be replaced in the same way, with its entry of the start repeated; BDRS on the enlarged data then performs the original updates on each copy, so the period, the distinct phases, and the nonconvergence all carry over. In Lean, `BDRS.CounterexampleLifts.periodic_counterexample_lift` in [CounterexampleLifts.lean](lean/mxn/counterexample_lifts/CounterexampleLifts.lean) proves this for every period and every pair of larger shapes, and `BDRS.ReducedFourThree.four_by_three_counterexample_for_every_m_ge_four_n_ge_three` in [ReducedFourThreeLifts.lean](lean/4x3/reduced_cross_ratio_twenty_two_cycle/ReducedFourThreeLifts.lean) applies it to the 4x3 example, giving a counterexample of period twenty-two at every shape with at least 4 rows and 3 columns.
+A counterexample of one shape gives a counterexample of every larger shape. A row of the matrix can be replaced by several proportional copies whose row marginals add up to the original one, and a column can be replaced in the same way, with its entry of the start repeated; BDRS on the enlarged data then performs the original updates on each copy, so the period, the distinct phases, and the nonconvergence all carry over. In Lean, `BDRS.CounterexampleLifts.periodic_counterexample_lift` in [CounterexampleLifts.lean](lean/mxn/counterexample_lifts/CounterexampleLifts.lean) proves this for every period and every pair of larger shapes, and `BDRS.ReducedFourThree.four_by_three_counterexample_for_every_m_ge_four_n_ge_three` in [ReducedFourThreeLifts.lean](lean/4x3/reduced_cross_ratio_twenty_two_cycle/ReducedFourThreeLifts.lean) applies it to the 4x3 example, giving a counterexample of period twenty-two at every shape with at least 4 rows and 3 columns. The splits also preserve the cross-ratios and the attraction of the cycle, with the same contraction rate, and an attracting counterexample persists on an open set of data. `BDRS.ReducedFourThree.theorem_A` in [ReducedFourThreeTheoremA.lean](lean/4x3/reduced_cross_ratio_twenty_two_cycle/ReducedFourThreeTheoremA.lean) combines these: at every shape with at least 4 rows and 3 columns there is an open set of data, perturbing the matrix, both marginals and the start, on which every cross-ratio is below 2^158 and the BDRS matrices approach twenty-two distinct limits and never converge. The general lifting and persistence theorems are in [lean/mxn/attracting_lifts](lean/mxn/attracting_lifts), with a [verification note](lean/mxn/attracting_lifts/VERIFICATION.md).
 
 ## Repository map
 
@@ -75,7 +75,7 @@ The results above live in these places:
 | Two rows | [lean/2xn/global_arc_reflection](lean/2xn/global_arc_reflection) | [proofs/2xn/global_arc_reflection](proofs/2xn/global_arc_reflection) |
 | Cross-ratio at most 43 | [lean/general/cross_ratio_43_convergence](lean/general/cross_ratio_43_convergence) | [proofs/general/cross_ratio_43_convergence](proofs/general/cross_ratio_43_convergence) |
 | 4x3 counterexample | [lean/4x3/reduced_cross_ratio_twenty_two_cycle](lean/4x3/reduced_cross_ratio_twenty_two_cycle) | [results/4x3/reduced_cross_ratio_twenty_two_cycle](results/4x3/reduced_cross_ratio_twenty_two_cycle) |
-| Larger shapes | [lean/mxn/counterexample_lifts](lean/mxn/counterexample_lifts) | This README |
+| Larger shapes | [lean/mxn/counterexample_lifts](lean/mxn/counterexample_lifts), [lean/mxn/attracting_lifts](lean/mxn/attracting_lifts) | This README |
 | 36x6 saddle | [lean/36x6/saddle_six_cycle](lean/36x6/saddle_six_cycle) | [lean/36x6/saddle_six_cycle/VERIFICATION.md](lean/36x6/saddle_six_cycle/VERIFICATION.md) |
 
 The other directories hold the rest of the research record, including other certified counterexamples, results that rule out particular cycles, and the audits of each result.
@@ -89,6 +89,7 @@ bash code/mx2/implicit_energy_extension/check_lean.sh
 bash code/2xn/global_arc_reflection/check_chord_lean.sh
 bash code/general/cross_ratio_43_convergence/check_lean.sh
 bash code/4x3/reduced_cross_ratio_twenty_two_cycle/check_lean.sh
+bash code/mxn/attracting_lifts/check_lean.sh
 bash code/36x6/saddle_six_cycle/check_lean.sh
 ```
 
