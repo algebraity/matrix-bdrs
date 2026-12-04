@@ -3192,7 +3192,7 @@
         },
         "root_final": {
           "path": "results/general/finite_iterate_convergence_certificate/ROOT_TERMINAL_ENTRY_FINAL_GATES.json",
-          "sha256": "91b703f1ac7f35b8e087e193b734448c73e2b3f68aaf06482f6369dacd6f245e",
+          "sha256": "17911a32fad86a791f00250e40868e99f3dcbaa4bd0c026c958db57c21318ff5",
           "lines": 48,
           "status": "CLOSED_COMPLETE_ACTUAL_ANALYTIC_GLOBAL_ENTRY_LEAN_THEOREM",
           "started_utc": null,
@@ -4588,7 +4588,7 @@
         },
         "agent3_final": {
           "path": "results/3x3/symmetric_complement_convergence/AGENT3_FINAL_GATES.json",
-          "sha256": "568243e154c5b487a67ff7dd2ecb962e5800198dbae2c3936a61d1fc684198d1",
+          "sha256": "b0f257d90656590111e797b6c28ca96c24aaa4efd587b2cfd648b76cfa074218",
           "lines": 85,
           "status": "CLOSED_COMPLETE_FORMAL_ALL_SOURCE_GATES_AND_TWO_INDEPENDENT_WHOLE_CANONICAL_EMPTY_PROJECT_CACHE_BUILDS",
           "started_utc": null,
@@ -4602,7 +4602,7 @@
         },
         "root_final": {
           "path": "results/3x3/symmetric_complement_convergence/ROOT_FINAL_GATES.json",
-          "sha256": "66215a6317de86d1258fd7e576c97a030f6853fe103a9999d9f75e63112e62ed",
+          "sha256": "8b64ef4eea92912a2a016098b3c8884322e99e6ce4a1d1de50833774d676b4c7",
           "lines": 641,
           "status": "CLOSED_COMPLETE_FORMAL_ALL_SOURCE_GATES_AND_TWO_INDEPENDENT_WHOLE_CANONICAL_EMPTY_PROJECT_CACHE_BUILDS",
           "started_utc": null,
@@ -5616,7 +5616,7 @@
       "family": "three_block",
       "manifest": {
         "path": "results/general/three_block_symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
-        "sha256": "8aef531f417cfd7bbe7685e2e9d5d66c7949e368f9e1df7805fa0cef18a042cd",
+        "sha256": "ddc5ff471a7c8486647770fb15285cf4f4969b48433be10c417327822b5285b4",
         "lines": 1398
       },
       "source_pin_count": 183,
@@ -6656,32 +6656,32 @@
         },
         {
           "path": "results/general/three_block_symmetric_complement_convergence/AGENT3_FORMAL_ROUTE_SOURCE_CHECK.json",
-          "expected_sha256": "dcf2ab7344a79948c37aabc2494ac96a6bea015f956dd19f273022192a0ba55c",
-          "actual_sha256": "dcf2ab7344a79948c37aabc2494ac96a6bea015f956dd19f273022192a0ba55c",
+          "expected_sha256": "5a3db71296e037534365168ae86b9ace844a5359d92784ac3b415c09d337ba68",
+          "actual_sha256": "5a3db71296e037534365168ae86b9ace844a5359d92784ac3b415c09d337ba68",
           "exact": true
         },
         {
           "path": "results/general/three_block_symmetric_complement_convergence/ROOT_FORMAL_ROUTE_FINAL_GATES.json",
-          "expected_sha256": "9ade4ee3fe9daaf5b403054eea09dbb637f1a3c507697843fc19607d21c19528",
-          "actual_sha256": "9ade4ee3fe9daaf5b403054eea09dbb637f1a3c507697843fc19607d21c19528",
+          "expected_sha256": "26708cae783d36ab3e677f12b3a9fa5a5e5c62c51811188e15725f9c005d2e26",
+          "actual_sha256": "26708cae783d36ab3e677f12b3a9fa5a5e5c62c51811188e15725f9c005d2e26",
           "exact": true
         },
         {
           "path": "results/general/three_block_symmetric_complement_convergence/ROOT_FORMAL_ROUTE_AUDIT.json",
-          "expected_sha256": "a39d0675d6e65336844c088037aa5ec1427c761968a44d4f17a6dbbba5a1f47d",
-          "actual_sha256": "a39d0675d6e65336844c088037aa5ec1427c761968a44d4f17a6dbbba5a1f47d",
+          "expected_sha256": "4fef857d6ff17912236719bf486d2505b438b6b5200be6ef5d20fae57dc81132",
+          "actual_sha256": "4fef857d6ff17912236719bf486d2505b438b6b5200be6ef5d20fae57dc81132",
           "exact": true
         },
         {
           "path": "results/general/three_block_symmetric_complement_convergence/AGENT2_FORMAL_ROUTE_AUDIT.json",
-          "expected_sha256": "52d3dc93a45b6b827ef731ee06c14aa8371da98ad78424fedc5f90d0d4e0418e",
-          "actual_sha256": "52d3dc93a45b6b827ef731ee06c14aa8371da98ad78424fedc5f90d0d4e0418e",
+          "expected_sha256": "d4ee75a5657924dc43f85f3e577e40ffc6172cbdeca0c032fc082472af59115b",
+          "actual_sha256": "d4ee75a5657924dc43f85f3e577e40ffc6172cbdeca0c032fc082472af59115b",
           "exact": true
         },
         {
           "path": "results/general/three_block_symmetric_complement_convergence/AGENT4_FORMAL_ROUTE_AUDIT.json",
-          "expected_sha256": "0ff9fd24d11e89ce058a5ded9ae2adebf8eacd23183431992f19d329504a30c9",
-          "actual_sha256": "0ff9fd24d11e89ce058a5ded9ae2adebf8eacd23183431992f19d329504a30c9",
+          "expected_sha256": "0557c96834cd5a0f8a57976f1c443a5a7fdb3542c46845468e3786225a0f7352",
+          "actual_sha256": "0557c96834cd5a0f8a57976f1c443a5a7fdb3542c46845468e3786225a0f7352",
           "exact": true
         },
         {
@@ -6732,7 +6732,7 @@
       "receipts": {
         "agent3_rebuild": {
           "path": "results/general/three_block_symmetric_complement_convergence/AGENT3_LEAN_REBUILD.json",
-          "sha256": "ab30082c321cae6d71a677b771fcf3dbf97a8cf1dfdd0e1817fb129c53a44726",
+          "sha256": "5224f1c2109abbfa5113d757ac8bc62fb4ec21718bfa4a5129603a69e9cf9d5e",
           "lines": 4366,
           "status": "PASS",
           "started_utc": "2026-11-17T08:13:00.282430+00:00",
@@ -6746,7 +6746,7 @@
         },
         "root_rebuild": {
           "path": "results/general/three_block_symmetric_complement_convergence/ROOT_LEAN_REBUILD.json",
-          "sha256": "75bc1484894645a1bc1fe8ca8adad6ba30950e17e9a49991ad199b7ce39a05d8",
+          "sha256": "26ff04bf1a5311a89df53216f7f1a077d44d2c7fe50f87c6fc79d7bb2268a807",
           "lines": 1254,
           "status": "PASS",
           "started_utc": "2026-11-17T08:13:54.274654+00:00",
@@ -6760,7 +6760,7 @@
         },
         "agent3_final": {
           "path": "results/general/three_block_symmetric_complement_convergence/AGENT3_FINAL_GATES.json",
-          "sha256": "98d27c3715832d9d290a7f1112acad2090ded3b0d86de3efb1a8f984a0979e9e",
+          "sha256": "b62d1846e418d5c9b6a1714d9c49e940f6b668ed51245114210091b9879abc8a",
           "lines": 46,
           "status": "CLOSED_COMPLETE_FORMAL_SEVEN_BODY_ALL_SOURCE_GATES_AND_TWO_INDEPENDENT_EMPTY_PROJECT_CACHE_WHOLE157_REBUILDS",
           "started_utc": null,
@@ -6774,7 +6774,7 @@
         },
         "root_final": {
           "path": "results/general/three_block_symmetric_complement_convergence/ROOT_FINAL_GATES.json",
-          "sha256": "8370b709aecd633eca05add262233fa5b7c1b05d5743367b633791ab3a4b352b",
+          "sha256": "e92c14bde0cff42acdc69aa2782ca671e8f088e94b0029587b35813cd9148937",
           "lines": 766,
           "status": "CLOSED_COMPLETE_FORMAL_ALL_SOURCE_GATES_AND_TWO_INDEPENDENT_WHOLE_CANONICAL_EMPTY_PROJECT_CACHE_BUILDS",
           "started_utc": null,
@@ -6792,7 +6792,7 @@
       "family": "weighted_dominant",
       "manifest": {
         "path": "results/general/weighted_diagonal_dominant_convergence/LEAN_SOURCE_MANIFEST.json",
-        "sha256": "b1c251027c1e561726ef6180e0852e785e7c42f99f31a9d76761cdef050e2f17",
+        "sha256": "287c14766e1c38a1417dfba369da52e84d3ce07a305faa88f9e4d9b34d0613be",
         "lines": 395
       },
       "source_pin_count": 41,
@@ -7004,44 +7004,44 @@
         },
         {
           "path": "results/general/weighted_diagonal_dominant_convergence/ANALYTIC_SOURCE_MANIFEST.json",
-          "expected_sha256": "dd6d79e2c6749087712d78b966f1c29be1139d35f170468e6d19d1cc19d4a429",
-          "actual_sha256": "dd6d79e2c6749087712d78b966f1c29be1139d35f170468e6d19d1cc19d4a429",
+          "expected_sha256": "d0c7c837fca44ec88f3d1a46ed831dfc724162025d530dac5f2d9f68f3abdcb1",
+          "actual_sha256": "d0c7c837fca44ec88f3d1a46ed831dfc724162025d530dac5f2d9f68f3abdcb1",
           "exact": true
         },
         {
           "path": "results/general/diagonal_dominant_symmetric_convergence/ANALYTIC_SOURCE_MANIFEST.json",
-          "expected_sha256": "f519435d9461edba05dfbb2807f0336c3213fdd29a37244a2496db63a5c41380",
-          "actual_sha256": "f519435d9461edba05dfbb2807f0336c3213fdd29a37244a2496db63a5c41380",
+          "expected_sha256": "56456d7606b439ba3c6cfbd5e1fe00d002df660281f8199f6e2792a8822a33e5",
+          "actual_sha256": "56456d7606b439ba3c6cfbd5e1fe00d002df660281f8199f6e2792a8822a33e5",
           "exact": true
         },
         {
           "path": "results/general/weighted_diagonal_dominant_convergence/AGENT3_FORMAL_ROUTE_SOURCE_CHECK.json",
-          "expected_sha256": "5b5e39a485ff6a75fdd21e849eefc6f1548a8fd3cff312dc3415b9a8b66ba912",
-          "actual_sha256": "5b5e39a485ff6a75fdd21e849eefc6f1548a8fd3cff312dc3415b9a8b66ba912",
+          "expected_sha256": "ba52fed452f9eceb5898bd09fbb1c716d5c38791ac4178bb3daa4ee0553173e9",
+          "actual_sha256": "ba52fed452f9eceb5898bd09fbb1c716d5c38791ac4178bb3daa4ee0553173e9",
           "exact": true
         },
         {
           "path": "results/general/weighted_diagonal_dominant_convergence/ROOT_FORMAL_ROUTE_FINAL_GATES.json",
-          "expected_sha256": "6e99ffab685c5f7cd36d468551e6c945985563533bf3f26b6e24259fe1b57b37",
-          "actual_sha256": "6e99ffab685c5f7cd36d468551e6c945985563533bf3f26b6e24259fe1b57b37",
+          "expected_sha256": "038f06d939120386fc76ddc0f5aec2fc4363f0d3e501ff6d8d1296e8a542c431",
+          "actual_sha256": "038f06d939120386fc76ddc0f5aec2fc4363f0d3e501ff6d8d1296e8a542c431",
           "exact": true
         },
         {
           "path": "results/general/weighted_diagonal_dominant_convergence/ROOT_FORMAL_ROUTE_AUDIT.json",
-          "expected_sha256": "a95aa26de1188d11ef66621b63cdedf060bf8436fe66cba59e67b334f654bcfa",
-          "actual_sha256": "a95aa26de1188d11ef66621b63cdedf060bf8436fe66cba59e67b334f654bcfa",
+          "expected_sha256": "dab0ac88b7d2a8d46353a333986d0fabc6738a558ef9805d44497d1db7c5bab4",
+          "actual_sha256": "dab0ac88b7d2a8d46353a333986d0fabc6738a558ef9805d44497d1db7c5bab4",
           "exact": true
         },
         {
           "path": "results/general/weighted_diagonal_dominant_convergence/AGENT2_FORMAL_ROUTE_AUDIT.json",
-          "expected_sha256": "3ff940b23a8458df5c143009ab4f658eb5e4f632fff13737ed39bd41bc992805",
-          "actual_sha256": "3ff940b23a8458df5c143009ab4f658eb5e4f632fff13737ed39bd41bc992805",
+          "expected_sha256": "b9d80a9a31a6a97eee9babe8849e5e9d563ed88265a9e8bfadbca106d8762787",
+          "actual_sha256": "b9d80a9a31a6a97eee9babe8849e5e9d563ed88265a9e8bfadbca106d8762787",
           "exact": true
         },
         {
           "path": "results/general/weighted_diagonal_dominant_convergence/AGENT4_FORMAL_ROUTE_AUDIT.json",
-          "expected_sha256": "946d042dab70c6a83f9cca66455bf5d4b372df6b1e96ae18f5ed7e87ceb1cb98",
-          "actual_sha256": "946d042dab70c6a83f9cca66455bf5d4b372df6b1e96ae18f5ed7e87ceb1cb98",
+          "expected_sha256": "ab99f2243c4846917c593b239b2a8ddd8454b93dfd5efdcff4824a00943f85cb",
+          "actual_sha256": "ab99f2243c4846917c593b239b2a8ddd8454b93dfd5efdcff4824a00943f85cb",
           "exact": true
         }
       ],
@@ -7056,7 +7056,7 @@
       "receipts": {
         "agent3_rebuild": {
           "path": "results/general/weighted_diagonal_dominant_convergence/AGENT3_LEAN_REBUILD.json",
-          "sha256": "9c045f6765004a104ee425ba3364d8f7b83abd1f4639e55f4d8d36c5d995ee8c",
+          "sha256": "18eb7749bc9ecc4b0b21d88a0287b5bf523de39d574eef5f1c2c3edb7d9ed209",
           "lines": 834,
           "status": "PASS",
           "started_utc": "2026-11-17T09:34:55.757827+00:00",
@@ -7070,7 +7070,7 @@
         },
         "root_rebuild": {
           "path": "results/general/weighted_diagonal_dominant_convergence/ROOT_LEAN_REBUILD.json",
-          "sha256": "32e84b6d1f7ae4d45320e72835acce7b714b95442b66fa163de1218331827ca8",
+          "sha256": "3cde3d2838f6b3c9b9a973ebd082f88aa5c13665bb7afa691065c7af273dc5fd",
           "lines": 479,
           "status": "PASS",
           "started_utc": "2026-11-17T09:39:20.017589+00:00",
@@ -7084,7 +7084,7 @@
         },
         "agent3_final": {
           "path": "results/general/weighted_diagonal_dominant_convergence/AGENT3_FINAL_GATES.json",
-          "sha256": "72a60dcc146f80c69b14da5be0efea4cee2d66e51c1993a40ff29e9cf5b41661",
+          "sha256": "864778184c8a74f27395e0cf6045117077ae73aa08c086209d4ee61294ab6b99",
           "lines": 59,
           "status": "COMPLETE_FULL_UNCONDITIONAL_WEIGHTED_ORIGINAL_AND_ALL_PAIR_LEAN_CERTIFICATION_ALL_REQUIRED_GATES_CLOSED",
           "started_utc": null,
@@ -7098,7 +7098,7 @@
         },
         "root_final": {
           "path": "results/general/weighted_diagonal_dominant_convergence/ROOT_FINAL_GATES.json",
-          "sha256": "af730266678546614db7200805f8437fa99f835b2edf3579a04a58377ea519b2",
+          "sha256": "b7c00e2f8361bd3c52ed1424e3593247073223ddde03f1074a845fa98f3005e1",
           "lines": 643,
           "status": "CLOSED_ALL_FULL_SOURCE_BODY_API_GATES_AND_TWO_INDEPENDENT_WHOLE_EMPTY_PROJECT_CACHE_KERNEL_BUILDS",
           "started_utc": null,
@@ -7116,7 +7116,7 @@
       "family": "weighted_complement",
       "manifest": {
         "path": "results/general/weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json",
-        "sha256": "0b99faec6905966a35e29d5e2e5daced99203709885ecdbd607d2c3870132533",
+        "sha256": "9277b434da1380b720de1adfafe7af4a939d2e9b5943d160dfd7390869201900",
         "lines": 1443
       },
       "source_pin_count": 166,
@@ -8078,38 +8078,38 @@
         },
         {
           "path": "results/general/weighted_diagonal_dominant_convergence/LEAN_SOURCE_MANIFEST.json",
-          "expected_sha256": "b1c251027c1e561726ef6180e0852e785e7c42f99f31a9d76761cdef050e2f17",
-          "actual_sha256": "b1c251027c1e561726ef6180e0852e785e7c42f99f31a9d76761cdef050e2f17",
+          "expected_sha256": "287c14766e1c38a1417dfba369da52e84d3ce07a305faa88f9e4d9b34d0613be",
+          "actual_sha256": "287c14766e1c38a1417dfba369da52e84d3ce07a305faa88f9e4d9b34d0613be",
           "exact": true
         },
         {
           "path": "results/general/weighted_diagonal_complement_convergence/AGENT3_FORMAL_ROUTE_SOURCE_CHECK.json",
-          "expected_sha256": "4871479e47574ff1ad6ad5c11aa43accbe4b97928a2456c509e6d1172513d63c",
-          "actual_sha256": "4871479e47574ff1ad6ad5c11aa43accbe4b97928a2456c509e6d1172513d63c",
+          "expected_sha256": "3a97a2e3a6a5e3afaed493b2345861f36c4f2412d8ed9450146cb2ea9b606243",
+          "actual_sha256": "3a97a2e3a6a5e3afaed493b2345861f36c4f2412d8ed9450146cb2ea9b606243",
           "exact": true
         },
         {
           "path": "results/general/weighted_diagonal_complement_convergence/ROOT_FORMAL_ROUTE_FINAL_GATES.json",
-          "expected_sha256": "24a514f00e161ea35c9fbc019fcbcf50252971dc4dbfa076bf211e3fe0f2eed1",
-          "actual_sha256": "24a514f00e161ea35c9fbc019fcbcf50252971dc4dbfa076bf211e3fe0f2eed1",
+          "expected_sha256": "f119010945367f1147b16c005e3e24c256faef873f2de70596b08f6042c30473",
+          "actual_sha256": "f119010945367f1147b16c005e3e24c256faef873f2de70596b08f6042c30473",
           "exact": true
         },
         {
           "path": "results/general/weighted_diagonal_complement_convergence/ROOT_FORMAL_ROUTE_AUDIT.json",
-          "expected_sha256": "c95c2fe58d2846637470c1833de22ab7e14a5a6b3b206361ada0037c31857d06",
-          "actual_sha256": "c95c2fe58d2846637470c1833de22ab7e14a5a6b3b206361ada0037c31857d06",
+          "expected_sha256": "a6cf243cb5caee9e82acc2015e2bca1fc86c7b1f6e85feb8bfdcc520a210bf8d",
+          "actual_sha256": "a6cf243cb5caee9e82acc2015e2bca1fc86c7b1f6e85feb8bfdcc520a210bf8d",
           "exact": true
         },
         {
           "path": "results/general/weighted_diagonal_complement_convergence/AGENT2_FORMAL_ROUTE_AUDIT.json",
-          "expected_sha256": "8f5c81834beaa06148eec6ad0abc06d1db0020f7376ae0498b9690bb485d7973",
-          "actual_sha256": "8f5c81834beaa06148eec6ad0abc06d1db0020f7376ae0498b9690bb485d7973",
+          "expected_sha256": "d985c66bc3c667f0c4a43355a925ebe7deb1c047f3a6fb99ae0728d89713d330",
+          "actual_sha256": "d985c66bc3c667f0c4a43355a925ebe7deb1c047f3a6fb99ae0728d89713d330",
           "exact": true
         },
         {
           "path": "results/general/weighted_diagonal_complement_convergence/AGENT4_FORMAL_ROUTE_AUDIT.json",
-          "expected_sha256": "790ba7fc2b3f4c05ee517b5c5276a277428f7d65909815c009f8d7b5f4982054",
-          "actual_sha256": "790ba7fc2b3f4c05ee517b5c5276a277428f7d65909815c009f8d7b5f4982054",
+          "expected_sha256": "4510d52308825e12b47da4f17b6a78b3bea6909c1755766383515726340dd023",
+          "actual_sha256": "4510d52308825e12b47da4f17b6a78b3bea6909c1755766383515726340dd023",
           "exact": true
         },
         {
@@ -8130,7 +8130,7 @@
       "receipts": {
         "agent3_rebuild": {
           "path": "results/general/weighted_diagonal_complement_convergence/AGENT3_LEAN_REBUILD.json",
-          "sha256": "bed4ece338d1a905a80f534e8fc90b0cbe603958cbe71c48ba89ea8be2f7a3a6",
+          "sha256": "b63f882bafd7b5072de12ce5137f9676e9e61143ec6f21c17979121a98a1f5e4",
           "lines": 4782,
           "status": "PASS",
           "started_utc": "2026-11-17T10:32:21.191862+00:00",
@@ -8144,7 +8144,7 @@
         },
         "root_rebuild": {
           "path": "results/general/weighted_diagonal_complement_convergence/ROOT_LEAN_REBUILD.json",
-          "sha256": "bb1e70eba8b3fedeb140b1c064907894caae31aeb9c4cb6e360c5d0621555517",
+          "sha256": "d4b8eb555c1ba5f0691b34e05666fedab31938859b6d96f8e58d78a38a570e39",
           "lines": 1497,
           "status": "PASS",
           "started_utc": "2026-11-17T10:34:43.863729+00:00",
@@ -8158,7 +8158,7 @@
         },
         "agent3_final": {
           "path": "results/general/weighted_diagonal_complement_convergence/AGENT3_FINAL_GATES.json",
-          "sha256": "80cf3f3f40e3140aef8378d501b284ccc290ff42e4a61c4230b4bf535936429c",
+          "sha256": "40fda4edd0f631e471e713965ee30f7c234441d939892b0ede20d888b88b0a22",
           "lines": 42,
           "status": "COMPLETE_FULL_SPECIALIZED_FORMAL_CERTIFICATION_ALL_FINAL_GATES_CLOSED",
           "started_utc": null,
@@ -8172,7 +8172,7 @@
         },
         "root_final": {
           "path": "results/general/weighted_diagonal_complement_convergence/ROOT_FINAL_GATES.json",
-          "sha256": "9d9cd17ef65a3398e5499de7c3eee241b11dbd432fadd8ee77f9d8e78b3fc33f",
+          "sha256": "30a440a0a34c9d562a68a63e2c20eb58c25f045d7e758fc44c2e5ee4ffe9dd60",
           "lines": 2165,
           "status": "CLOSED_ALL_FULL_SOURCE_BODY_API_GATES_AND_TWO_INDEPENDENT_WHOLE_EMPTY_PROJECT_CACHE_KERNEL_BUILDS",
           "started_utc": null,
@@ -8424,7 +8424,7 @@
       "family": "paired",
       "manifest": {
         "path": "results/3x3/paired_column_synchronization_convergence/LEAN_SOURCE_MANIFEST.json",
-        "sha256": "1f75c0bc504993c4ff167d82b903ad250d08773899772feb1723fb8b93fa130b",
+        "sha256": "4654bc2db97399ba9a4ef74e4d0cf6cf0837701b80b253ccbf13de00e0cb7bf0",
         "lines": 1331
       },
       "source_pin_count": 155,
@@ -9284,44 +9284,44 @@
         },
         {
           "path": "results/3x3/paired_column_synchronization_convergence/ANALYTIC_SOURCE_MANIFEST.json",
-          "expected_sha256": "a04c239736f3f3c93c0c781be68f09611d56abf4c0cd2605b6914549149f5792",
-          "actual_sha256": "a04c239736f3f3c93c0c781be68f09611d56abf4c0cd2605b6914549149f5792",
+          "expected_sha256": "e51003c3ca3e758e7d9e0162d0f254caedd099a3ff7c414ed992db08087f85c2",
+          "actual_sha256": "e51003c3ca3e758e7d9e0162d0f254caedd099a3ff7c414ed992db08087f85c2",
           "exact": true
         },
         {
           "path": "results/3x3/paired_column_synchronization_convergence/AGENT3_FORMAL_ROUTE_SOURCE_CHECK.json",
-          "expected_sha256": "0c409f12c60f2a03e4df389f55c813b8d00b3bafeaa63a779a5d9c7174270db4",
-          "actual_sha256": "0c409f12c60f2a03e4df389f55c813b8d00b3bafeaa63a779a5d9c7174270db4",
+          "expected_sha256": "7e94c99985ce473805f61256a017535c1677a094f689c8e3687331bb218407ba",
+          "actual_sha256": "7e94c99985ce473805f61256a017535c1677a094f689c8e3687331bb218407ba",
           "exact": true
         },
         {
           "path": "results/3x3/paired_column_synchronization_convergence/ROOT_FORMAL_ROUTE_FINAL_GATES.json",
-          "expected_sha256": "620a2da9f2dbd7ed971e1d4c04deb38705e64c1a36c8ebc134d243c15b80d4be",
-          "actual_sha256": "620a2da9f2dbd7ed971e1d4c04deb38705e64c1a36c8ebc134d243c15b80d4be",
+          "expected_sha256": "8a114010ac840b72604c3e16480f3107ebd4ac7aabcaf350d7242b2b7548f807",
+          "actual_sha256": "8a114010ac840b72604c3e16480f3107ebd4ac7aabcaf350d7242b2b7548f807",
           "exact": true
         },
         {
           "path": "results/3x3/paired_column_synchronization_convergence/ROOT_FORMAL_ROUTE_AUDIT.json",
-          "expected_sha256": "272011ebfed39a14fa5854f7bbf151a2899a5f58ea7fbeb1cc71857000095ad9",
-          "actual_sha256": "272011ebfed39a14fa5854f7bbf151a2899a5f58ea7fbeb1cc71857000095ad9",
+          "expected_sha256": "fe50aec238214abd65bafd71973aeb310e8ad0c4e2a9905bd122162f6d5615fa",
+          "actual_sha256": "fe50aec238214abd65bafd71973aeb310e8ad0c4e2a9905bd122162f6d5615fa",
           "exact": true
         },
         {
           "path": "results/3x3/paired_column_synchronization_convergence/AGENT2_FORMAL_ROUTE_AUDIT.json",
-          "expected_sha256": "e927889227029f6e0c9b50730d4a5dae3bf576d7821c88b02868f52f335db63b",
-          "actual_sha256": "e927889227029f6e0c9b50730d4a5dae3bf576d7821c88b02868f52f335db63b",
+          "expected_sha256": "faaf47f3f8e67f11db91ce4589baa27cd1d427990823798a2d578cf6912d1a57",
+          "actual_sha256": "faaf47f3f8e67f11db91ce4589baa27cd1d427990823798a2d578cf6912d1a57",
           "exact": true
         },
         {
           "path": "results/3x3/paired_column_synchronization_convergence/AGENT4_FORMAL_ROUTE_AUDIT.json",
-          "expected_sha256": "db344f9816bf90d0d9f461ba3117b0548a8e8e502ea0fe0740627744e09fca2e",
-          "actual_sha256": "db344f9816bf90d0d9f461ba3117b0548a8e8e502ea0fe0740627744e09fca2e",
+          "expected_sha256": "dbd263bab9240442131cbd16905256b908ea3b189154201a4a6d1effc20a8005",
+          "actual_sha256": "dbd263bab9240442131cbd16905256b908ea3b189154201a4a6d1effc20a8005",
           "exact": true
         },
         {
           "path": "results/3x3/paired_column_synchronization_convergence/OWNERSHIP_ADDENDUM.json",
-          "expected_sha256": "e88cd39be381b956dc7f31d155981f93e42e36e45487075b3ba584b023fa3974",
-          "actual_sha256": "e88cd39be381b956dc7f31d155981f93e42e36e45487075b3ba584b023fa3974",
+          "expected_sha256": "127f32a7ccf10071cae424fd65151be871e5f8078fbf650023d3f11f8d2f8140",
+          "actual_sha256": "127f32a7ccf10071cae424fd65151be871e5f8078fbf650023d3f11f8d2f8140",
           "exact": true
         },
         {
@@ -9332,8 +9332,8 @@
         },
         {
           "path": "results/3x3/paired_column_synchronization_convergence/AGENT2_HALF_LOG_SOURCE_AUDIT.json",
-          "expected_sha256": "c12024edb49149593a7432bb929953d97956b746b1c23f4e49694c8412a21073",
-          "actual_sha256": "c12024edb49149593a7432bb929953d97956b746b1c23f4e49694c8412a21073",
+          "expected_sha256": "8a3730f821bc9376e53e0b8f212e7ea282cb79bb68278bea8103764854e57b42",
+          "actual_sha256": "8a3730f821bc9376e53e0b8f212e7ea282cb79bb68278bea8103764854e57b42",
           "exact": true
         },
         {
@@ -9350,14 +9350,14 @@
         },
         {
           "path": "results/3x3/paired_column_synchronization_convergence/AGENT4_AXIS_MERGE_SOURCE_AUDIT.json",
-          "expected_sha256": "27bb1cfbb36ee44e62f0b084a7803eccfd23b08b62466a2a47d9be3ff5a2b381",
-          "actual_sha256": "27bb1cfbb36ee44e62f0b084a7803eccfd23b08b62466a2a47d9be3ff5a2b381",
+          "expected_sha256": "1f03e5c3499f279f9ab70b1918b0b0ef71726a03546c0f509a8502631f7deab3",
+          "actual_sha256": "1f03e5c3499f279f9ab70b1918b0b0ef71726a03546c0f509a8502631f7deab3",
           "exact": true
         },
         {
           "path": "results/3x3/paired_column_synchronization_convergence/AGENT4_HALF_LOG_SOURCE_AUDIT.json",
-          "expected_sha256": "ea15981a4de777e75039bcd16ab08f7b3ddd8299baa34245ce01129c4d39c53c",
-          "actual_sha256": "ea15981a4de777e75039bcd16ab08f7b3ddd8299baa34245ce01129c4d39c53c",
+          "expected_sha256": "95e3c85cf9f10ad40b71429607dc57e1259d1b447df272516de9a75cf4509bd7",
+          "actual_sha256": "95e3c85cf9f10ad40b71429607dc57e1259d1b447df272516de9a75cf4509bd7",
           "exact": true
         }
       ],
@@ -9372,7 +9372,7 @@
       "receipts": {
         "agent3_rebuild": {
           "path": "results/3x3/paired_column_synchronization_convergence/AGENT3_LEAN_REBUILD.json",
-          "sha256": "853b21b51987e4c7ba629d7383c6144b0f1a5b1ca27317d011df2a0116d3d385",
+          "sha256": "2990b5ccea71453238db07142ef05cbb6641cbc88e4024745ec84fa37ed710e8",
           "lines": 4307,
           "status": "PASS",
           "started_utc": "2026-11-17T13:39:40.508814+00:00",
@@ -9386,7 +9386,7 @@
         },
         "root_rebuild": {
           "path": "results/3x3/paired_column_synchronization_convergence/ROOT_LEAN_REBUILD.json",
-          "sha256": "588ff436ac690e176eca3b94770a5c913b73349f581a9c6b3b34712efb691c37",
+          "sha256": "267f5333bc708e89bbe3041e0c3c7a0bd0b7223b84adbace50e62cb01fb496fa",
           "lines": 10412,
           "status": "PASS",
           "started_utc": "2026-11-17T13:40:22.020Z",
@@ -9400,7 +9400,7 @@
         },
         "agent3_final": {
           "path": "results/3x3/paired_column_synchronization_convergence/AGENT3_FINAL_GATES.json",
-          "sha256": "10bb909c70f7925beb49cd457c1d32f6fc2497787dcf2ce4900f3090e05d37c4",
+          "sha256": "371c5f51959d985d8dd7f8d3e3e369fb56232e0398daadd0a7759287bf2988be",
           "lines": 43,
           "status": "COMPLETE_FULL_SPECIALIZED_FORMAL_CERTIFICATION_ALL_FINAL_GATES_CLOSED",
           "started_utc": null,
@@ -9414,7 +9414,7 @@
         },
         "root_final": {
           "path": "results/3x3/paired_column_synchronization_convergence/ROOT_FINAL_GATES.json",
-          "sha256": "598dc60f657a114feaa26e47c445a364f8c6e1e421dbf031143b61399e5a9704",
+          "sha256": "1d44272003310af8d0fdd93d99e63ccddd69cae72cbc035afe3d1fa73aaaebcb",
           "lines": 38,
           "status": "PASS_COMPLETE_SPECIALIZED_FORMAL_FAMILY_AND_GENERIC_SECTOR_ALL_REQUIRED_SOURCE_AND_TWO_CANONICAL_COLD_GATES_CLOSED",
           "started_utc": null,
@@ -9811,12 +9811,12 @@
   "additional_authoritative_records": [
     {
       "path": "results/3x3/paired_column_synchronization_convergence/AGENT3_BOTH_BUILD_RECONCILIATION.json",
-      "sha256": "7d4ccf1f3fe64b59d5d5a2228e762faca13dccb808066e73cba521abfe2a3881",
+      "sha256": "1c12c02242d3ece8303a9041886356f34e82a61e3b1fd5faa957434a7a91b14a",
       "lines": 1390
     },
     {
       "path": "results/3x3/paired_column_synchronization_convergence/ROOT_FORMAL_PUBLICATION_CHECK.json",
-      "sha256": "ebe42346bb23d8dc5a2906b23a0e9a35c68cae42cb9abcd5fe3a0d984a748552",
+      "sha256": "5a1291d964c9aad0d90711d26e62202da6ce4a4a0eeb820323ba0dda3c20ee41",
       "lines": 30
     },
     {
@@ -10198,7 +10198,7 @@
     },
     {
       "path": "results/3x3/paired_column_synchronization_convergence/LEAN_SOURCE_MANIFEST.json",
-      "sha256": "1f75c0bc504993c4ff167d82b903ad250d08773899772feb1723fb8b93fa130b",
+      "sha256": "4654bc2db97399ba9a4ef74e4d0cf6cf0837701b80b253ccbf13de00e0cb7bf0",
       "lines": 1331,
       "pinned_entries_if_files_field": 155,
       "modules_if_dependency_order": 136,
@@ -10693,7 +10693,7 @@
     },
     {
       "path": "results/general/three_block_symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
-      "sha256": "8aef531f417cfd7bbe7685e2e9d5d66c7949e368f9e1df7805fa0cef18a042cd",
+      "sha256": "ddc5ff471a7c8486647770fb15285cf4f4969b48433be10c417327822b5285b4",
       "lines": 1398,
       "pinned_entries_if_files_field": 183,
       "modules_if_dependency_order": 157,
@@ -10702,7 +10702,7 @@
     },
     {
       "path": "results/general/weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json",
-      "sha256": "0b99faec6905966a35e29d5e2e5daced99203709885ecdbd607d2c3870132533",
+      "sha256": "9277b434da1380b720de1adfafe7af4a939d2e9b5943d160dfd7390869201900",
       "lines": 1443,
       "pinned_entries_if_files_field": 166,
       "modules_if_dependency_order": 154,
@@ -10711,7 +10711,7 @@
     },
     {
       "path": "results/general/weighted_diagonal_dominant_convergence/LEAN_SOURCE_MANIFEST.json",
-      "sha256": "b1c251027c1e561726ef6180e0852e785e7c42f99f31a9d76761cdef050e2f17",
+      "sha256": "287c14766e1c38a1417dfba369da52e84d3ce07a305faa88f9e4d9b34d0613be",
       "lines": 395,
       "pinned_entries_if_files_field": 41,
       "modules_if_dependency_order": 28,

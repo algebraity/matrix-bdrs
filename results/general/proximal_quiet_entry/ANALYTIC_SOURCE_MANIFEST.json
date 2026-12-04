@@ -16,7 +16,7 @@
     "results/general/proximal_quiet_entry/REPORT.md": "33308b3740e9f19c9e7d1b9a71e7ce51000fdafa380ef13f414c38ca96bcd0b1",
     "results/general/proximal_quiet_entry/AGENT3_TIME_MARGINAL_AUDIT.json": "89e03cc0aa136d9c4c0396a2b2aa0d54f62025eed3e6c20114eaaf904ebd66da",
     "results/general/proximal_quiet_entry/AGENT3_ENTRY_AUDIT.json": "c15bda65afa3f0f3ce30a225a337187ec859bc8add6de2b0e9e2545afa052201",
-    "results/general/proximal_quiet_entry/AUTHOR_SOURCE_CHECK.json": "c1202690fdc42d951b4431fb5ec1294e78e1d1d6beaf5a53c21cb1b6ba341360",
+    "results/general/proximal_quiet_entry/AUTHOR_SOURCE_CHECK.json": "48ad0d8afde73af0b3cf81f299c1534729b40a77c6d5d9940859675e86fb9d48",
     "results/general/proximal_quiet_entry/AGENT2_ENTRY_AUDIT.json": "791d11ae7a25936032af0069af0423fd21c178b7721bba0863fc6f8425fd42d2",
     "results/general/proximal_quiet_entry/AGENT3_LOGMEAN_AUDIT.json": "58932a286e8fbc2fca718f970530c0bdfe1f80362ca98bd6c89bed40bcebebea",
     "results/general/proximal_quiet_entry/VERIFICATION.md": "31a66d0f0dabea4dc7354195442077332a15800809f48719d4a8b542bf7db133",
@@ -32,12 +32,12 @@
   "prior_frozen_manifests_held": [
     {
       "path": "results/general/weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json",
-      "sha256": "0b99faec6905966a35e29d5e2e5daced99203709885ecdbd607d2c3870132533",
+      "sha256": "9277b434da1380b720de1adfafe7af4a939d2e9b5943d160dfd7390869201900",
       "entries_unchanged": 166
     },
     {
       "path": "results/3x3/directed_path_strict_endpoint_payment/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "117ef1464af3df155323fd3d12f0aefa9ae15d0728ccc51351b5b7cac56a2e61",
+      "sha256": "fb78502fe0556a6ab54f26806e7bfcc667beef8338773db4136ab1b9217850ce",
       "entries_unchanged": 25
     }
   ],

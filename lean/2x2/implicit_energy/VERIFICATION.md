@@ -2,7 +2,7 @@
 
 The inherited `ImplicitEnergy.lean` and new `ScalarBridge.lean` use Lean
 4.35.0 (commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc) and the read-only
-mathlib dependency tree under `/hdd/math/machine-proofs-omfg`.
+mathlib dependency tree under `.lean`.
 Run `bash code/general/lean/check.sh` from the current repository root.
 All new build artifacts stay in `.work/lean`.
 

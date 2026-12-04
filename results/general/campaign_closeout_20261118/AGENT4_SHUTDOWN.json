@@ -15,14 +15,14 @@
   "closeout_execution": "Bounded file reads, hashes, JSON and Markdown only; no numerical, symbolic-mathematics, solver, interval or compiler process.",
   "report": {
     "path": "results/general/campaign_closeout_20261118/AGENT4_RESEARCH_CLOSEOUT.md",
-    "sha256": "f07ef5d42d5094609d44704e677a42671f513687f489fc56beded96ab8b975cb",
+    "sha256": "17664ae3f5535edd2a2fab45b6e49bc62db46872746f273d769926dee5cb4c08",
     "bytes": 35536,
     "lines": 172,
     "all_local_links_resolve": true
   },
   "source_inventory": {
     "path": "results/general/campaign_closeout_20261118/AGENT4_SOURCE_INVENTORY.json",
-    "sha256": "e751731f78e0ca88b508f25104ec73cfdd9eb73a25ef55a02dfd3c104fc10d49"
+    "sha256": "631e362c156b3a77151255517523e677836fb7d57e8e755765eef98d26db5931"
   },
   "README": {
     "sha256": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",

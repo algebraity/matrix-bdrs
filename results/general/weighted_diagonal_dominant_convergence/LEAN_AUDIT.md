@@ -6,7 +6,7 @@ both independent canonical cold rebuilds are closed/PASS. The
 the independent cross-copy/object/log reconciliation.
 
 The immutable [manifest](LEAN_SOURCE_MANIFEST.json) is
-`b1c251027c1e561726ef6180e0852e785e7c42f99f31a9d76761cdef050e2f17`:
+`287c14766e1c38a1417dfba369da52e84d3ce07a305faa88f9e4d9b34d0613be`:
 17 new modules, 1,915 lines, 28 complete custom modules, 11 unchanged
 inherited modules, 34 actual import edges, 41 pinned files and 45 named
 printed tops. All 1,009 prior reference entries with overlap are held.

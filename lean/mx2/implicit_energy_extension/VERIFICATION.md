@@ -8,7 +8,7 @@ exhibits strictly positive diagonal factors for the limiting scaling.
 Run `bash code/mx2/implicit_energy_extension/check_lean.sh` from the root.
 The checker rebuilds all dependencies from current source. It uses Lean
 4.35.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, and read-only
-mathlib from `/hdd/math/machine-proofs-omfg`; the dependency paths can be
+mathlib from `.lean`; the dependency paths can be
 overridden with `BDRS_MATHLIB_PROJECT` and `BDRS_LEAN_BIN`. Each Lean
 module uses one worker and writes build artifacts only in `.work/lean`.
 Module start/stop times, including exploratory failures, are in

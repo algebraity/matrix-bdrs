@@ -68,7 +68,7 @@
       "lines": 104
     },
     {
-      "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/MeanValue.lean",
+      "path": ".lean/.lake/packages/mathlib/Mathlib/Analysis/Calculus/MeanValue.lean",
       "sha256": "0f10e5afeb80809192b023486b09e98939d0a6bd0920ab3882bddb41a715d947",
       "lines": 835
     }

@@ -9,7 +9,7 @@
   },
   "dependencies": {
     ".work/agent4-path-uniform-active-core-transfer.md": "a97a30b64a0bb28f9973d1c9cae01204ee9c34b93a85be2316310d89b07c62a1",
-    ".work/agent2-path-uniform-active-core-transfer-audit.json": "cc1e9eeff4e8c2fe5f80d7b87cfd0f41df675668529098876f6fad0da24a2c5d"
+    ".work/agent2-path-uniform-active-core-transfer-audit.json": "c86973807bb738e279dda3704b3c91900d245402786d4b94e876cbbb6b1bac66"
   },
   "full_mathematical_checks": [
     "Fixed qstar gives a true current with actual bare alpha>=astar and KL>=kstar independent of smaller epsilon. The one log-concave epsilon core contains that state, so its literal full trace loss>=kstar.",

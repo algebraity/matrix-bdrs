@@ -1,0 +1,175 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Address space limit: 9765625 KiB
+Checking ReducedFourThreeTaylorPhase.lean
+Elapsed 4.87 s, peak RSS 3628756 KiB
+Checking ReducedFourThreeTaylorStep.lean
+Elapsed 21.07 s, peak RSS 3835716 KiB
+Checking ReducedFourThreeTaylorOrthant.lean
+Elapsed 3.72 s, peak RSS 3613432 KiB
+Checking ReducedFourThreeTaylorTransport.lean
+Elapsed 4.71 s, peak RSS 3641192 KiB
+Checking ReducedFourThreeTaylorBasinCore.lean
+Elapsed 8.54 s, peak RSS 3668536 KiB
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Address space limit: 9765625 KiB
+Checking ReducedFourThreeTaylor.lean
+Elapsed 10.69 s, peak RSS 3673156 KiB
+Checking ReducedFourThreeTaylorStep.lean
+Elapsed 19.57 s, peak RSS 3836956 KiB
+Checking ReducedFourThreeTaylorBasinCore.lean
+Elapsed 8.06 s, peak RSS 3669488 KiB
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Address space limit: 9765625 KiB
+Checking ReducedFourThreeTaylorNumbers.lean
+Elapsed 3.04 s, peak RSS 3610184 KiB
+Checking ReducedFourThreeTaylorPolys0.lean
+Elapsed 3.07 s, peak RSS 3602052 KiB
+Checking ReducedFourThreeTaylorPolys1.lean
+Elapsed 2.70 s, peak RSS 3602368 KiB
+Checking ReducedFourThreeTaylorPolys10.lean
+Elapsed 3.00 s, peak RSS 3604720 KiB
+Checking ReducedFourThreeTaylorPolys11.lean
+Elapsed 2.87 s, peak RSS 3601408 KiB
+Checking ReducedFourThreeTaylorPolys2.lean
+Elapsed 2.92 s, peak RSS 3602760 KiB
+Checking ReducedFourThreeTaylorPolys3.lean
+Elapsed 2.82 s, peak RSS 3601924 KiB
+Checking ReducedFourThreeTaylorPolys4.lean
+Elapsed 2.86 s, peak RSS 3604316 KiB
+Checking ReducedFourThreeTaylorPolys5.lean
+Elapsed 2.88 s, peak RSS 3602808 KiB
+Checking ReducedFourThreeTaylorPolys6.lean
+Elapsed 2.91 s, peak RSS 3602284 KiB
+Checking ReducedFourThreeTaylorPolys7.lean
+Elapsed 2.87 s, peak RSS 3602264 KiB
+Checking ReducedFourThreeTaylorPolys8.lean
+Elapsed 2.90 s, peak RSS 3601376 KiB
+Checking ReducedFourThreeTaylorPolys9.lean
+Elapsed 2.91 s, peak RSS 3603260 KiB
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Address space limit: 9765625 KiB
+Checking ReducedFourThreeTaylorCheck0.lean
+Elapsed 35.95 s, peak RSS 3594820 KiB
+Checking ReducedFourThreeTaylorCheck1.lean
+Elapsed 39.85 s, peak RSS 3595388 KiB
+Checking ReducedFourThreeTaylorCheck10.lean
+Elapsed 39.69 s, peak RSS 3599408 KiB
+Checking ReducedFourThreeTaylorCheck2.lean
+Elapsed 39.91 s, peak RSS 3595764 KiB
+Checking ReducedFourThreeTaylorCheck3.lean
+Elapsed 41.04 s, peak RSS 3592664 KiB
+Checking ReducedFourThreeTaylorCheck4.lean
+Elapsed 40.18 s, peak RSS 3594192 KiB
+Checking ReducedFourThreeTaylorCheck5.lean
+Elapsed 39.46 s, peak RSS 3597692 KiB
+Checking ReducedFourThreeTaylorCheck6.lean
+Elapsed 40.91 s, peak RSS 3595264 KiB
+Checking ReducedFourThreeTaylorCheck7.lean
+Elapsed 42.21 s, peak RSS 3593688 KiB
+Checking ReducedFourThreeTaylorCheck8.lean
+Elapsed 42.00 s, peak RSS 3597144 KiB
+Checking ReducedFourThreeTaylorCheck9.lean
+Elapsed 41.29 s, peak RSS 3596412 KiB
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Address space limit: 9765625 KiB
+Checking ReducedFourThreeTaylorData.lean
+Elapsed 16.12 s, peak RSS 3697972 KiB
+Checking ReducedFourThreeTaylorBasin.lean
+'BDRS.ReducedFourThree.reduced_four_three_taylor_basin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ taylorData_checked._native.native_decide.ax_1,
+ taylorData_checked._native.native_decide.ax_10,
+ taylorData_checked._native.native_decide.ax_11,
+ taylorData_checked._native.native_decide.ax_12,
+ taylorData_checked._native.native_decide.ax_13,
+ taylorData_checked._native.native_decide.ax_14,
+ taylorData_checked._native.native_decide.ax_15,
+ taylorData_checked._native.native_decide.ax_16,
+ taylorData_checked._native.native_decide.ax_17,
+ taylorData_checked._native.native_decide.ax_18,
+ taylorData_checked._native.native_decide.ax_19,
+ taylorData_checked._native.native_decide.ax_2,
+ taylorData_checked._native.native_decide.ax_20,
+ taylorData_checked._native.native_decide.ax_21,
+ taylorData_checked._native.native_decide.ax_22,
+ taylorData_checked._native.native_decide.ax_23,
+ taylorData_checked._native.native_decide.ax_24,
+ taylorData_checked._native.native_decide.ax_25,
+ taylorData_checked._native.native_decide.ax_26,
+ taylorData_checked._native.native_decide.ax_27,
+ taylorData_checked._native.native_decide.ax_28,
+ taylorData_checked._native.native_decide.ax_29,
+ taylorData_checked._native.native_decide.ax_3,
+ taylorData_checked._native.native_decide.ax_30,
+ taylorData_checked._native.native_decide.ax_31,
+ taylorData_checked._native.native_decide.ax_32,
+ taylorData_checked._native.native_decide.ax_33,
+ taylorData_checked._native.native_decide.ax_34,
+ taylorData_checked._native.native_decide.ax_35,
+ taylorData_checked._native.native_decide.ax_36,
+ taylorData_checked._native.native_decide.ax_37,
+ taylorData_checked._native.native_decide.ax_38,
+ taylorData_checked._native.native_decide.ax_39,
+ taylorData_checked._native.native_decide.ax_4,
+ taylorData_checked._native.native_decide.ax_40,
+ taylorData_checked._native.native_decide.ax_41,
+ taylorData_checked._native.native_decide.ax_42,
+ taylorData_checked._native.native_decide.ax_43,
+ taylorData_checked._native.native_decide.ax_44,
+ taylorData_checked._native.native_decide.ax_45,
+ taylorData_checked._native.native_decide.ax_46,
+ taylorData_checked._native.native_decide.ax_47,
+ taylorData_checked._native.native_decide.ax_48,
+ taylorData_checked._native.native_decide.ax_49,
+ taylorData_checked._native.native_decide.ax_5,
+ taylorData_checked._native.native_decide.ax_50,
+ taylorData_checked._native.native_decide.ax_6,
+ taylorData_checked._native.native_decide.ax_7,
+ taylorData_checked._native.native_decide.ax_8,
+ taylorData_checked._native.native_decide.ax_9,
+ taylor_phase_0._native.native_decide.ax_1,
+ taylor_phase_1._native.native_decide.ax_1,
+ taylor_phase_10._native.native_decide.ax_1,
+ taylor_phase_11._native.native_decide.ax_1,
+ taylor_phase_12._native.native_decide.ax_1,
+ taylor_phase_13._native.native_decide.ax_1,
+ taylor_phase_14._native.native_decide.ax_1,
+ taylor_phase_15._native.native_decide.ax_1,
+ taylor_phase_16._native.native_decide.ax_1,
+ taylor_phase_17._native.native_decide.ax_1,
+ taylor_phase_18._native.native_decide.ax_1,
+ taylor_phase_19._native.native_decide.ax_1,
+ taylor_phase_2._native.native_decide.ax_1,
+ taylor_phase_20._native.native_decide.ax_1,
+ taylor_phase_21._native.native_decide.ax_1,
+ taylor_phase_22._native.native_decide.ax_1,
+ taylor_phase_23._native.native_decide.ax_1,
+ taylor_phase_24._native.native_decide.ax_1,
+ taylor_phase_25._native.native_decide.ax_1,
+ taylor_phase_26._native.native_decide.ax_1,
+ taylor_phase_27._native.native_decide.ax_1,
+ taylor_phase_28._native.native_decide.ax_1,
+ taylor_phase_29._native.native_decide.ax_1,
+ taylor_phase_3._native.native_decide.ax_1,
+ taylor_phase_30._native.native_decide.ax_1,
+ taylor_phase_31._native.native_decide.ax_1,
+ taylor_phase_32._native.native_decide.ax_1,
+ taylor_phase_33._native.native_decide.ax_1,
+ taylor_phase_34._native.native_decide.ax_1,
+ taylor_phase_35._native.native_decide.ax_1,
+ taylor_phase_36._native.native_decide.ax_1,
+ taylor_phase_37._native.native_decide.ax_1,
+ taylor_phase_38._native.native_decide.ax_1,
+ taylor_phase_39._native.native_decide.ax_1,
+ taylor_phase_4._native.native_decide.ax_1,
+ taylor_phase_40._native.native_decide.ax_1,
+ taylor_phase_41._native.native_decide.ax_1,
+ taylor_phase_42._native.native_decide.ax_1,
+ taylor_phase_43._native.native_decide.ax_1,
+ taylor_phase_5._native.native_decide.ax_1,
+ taylor_phase_6._native.native_decide.ax_1,
+ taylor_phase_7._native.native_decide.ax_1,
+ taylor_phase_8._native.native_decide.ax_1,
+ taylor_phase_9._native.native_decide.ax_1]
+Elapsed 2.77 s, peak RSS 3620320 KiB

@@ -149,27 +149,27 @@
     },
     {
       "path": "results/3x3/paired_column_synchronization_convergence/LEAN_SOURCE_MANIFEST.json",
-      "sha256": "1f75c0bc504993c4ff167d82b903ad250d08773899772feb1723fb8b93fa130b",
+      "sha256": "4654bc2db97399ba9a4ef74e4d0cf6cf0837701b80b253ccbf13de00e0cb7bf0",
       "bytes": 75563
     },
     {
       "path": "results/3x3/cyclic_boundary_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "5dcd21f98b7dcfcb8bdfa5cc159e2ebfd6723ace74470204df5140994e300a38",
+      "sha256": "752db74c1633f4272b03d59353091fb6bee42a7e46af1f6a62896c1f840aaaa1",
       "bytes": 7916
     },
     {
       "path": "results/mx3/row_cluster_cyclic_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "b84918698119971dc7c0ecab35f04f6effaf6a81c5375bfd3c161eeb2d550fb7",
+      "sha256": "5ed5deb724f776d8e9741672240be18ada8fb91da385fae81cca6c431f7c05d6",
       "bytes": 9190
     },
     {
       "path": "results/3xn/column_cluster_cyclic_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "b0d44ec01f82874f8f28544cfd8a2ff885486b40e85150c9df48a255b2ef4994",
+      "sha256": "21176fa72ddcd1569ed36fa262865a17c4677e0ea404869347b9f545cb2b8599",
       "bytes": 10186
     },
     {
       "path": "results/general/two_group_quiet_clock_convergence/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "ad365af38bd6f32c8dc854532d97f8a7692937ff9fb73617cd6aa6b44ce9b07c",
+      "sha256": "13abb373a46a35838627a630c96d6bf4294ad1959a177e32cc2f336f5e4a5143",
       "bytes": 4776
     },
     {

@@ -3,7 +3,7 @@
   "reviewer": "Agent3",
   "recorded_utc": "2026-11-17T13:36:14.204006+00:00",
   "manifest": "results/3x3/paired_column_synchronization_convergence/LEAN_SOURCE_MANIFEST.json",
-  "manifest_sha256": "1f75c0bc504993c4ff167d82b903ad250d08773899772feb1723fb8b93fa130b",
+  "manifest_sha256": "4654bc2db97399ba9a4ef74e4d0cf6cf0837701b80b253ccbf13de00e0cb7bf0",
   "full_new_body_read": true,
   "new_bodies": 11,
   "new_lines": 1523,
@@ -226,7 +226,7 @@
     },
     {
       "manifest": "results/general/three_block_symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
-      "sha256": "8aef531f417cfd7bbe7685e2e9d5d66c7949e368f9e1df7805fa0cef18a042cd",
+      "sha256": "ddc5ff471a7c8486647770fb15285cf4f4969b48433be10c417327822b5285b4",
       "entries": 183,
       "mismatches": []
     },
@@ -238,19 +238,19 @@
     },
     {
       "manifest": "results/general/diagonal_dominant_symmetric_convergence/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "f519435d9461edba05dfbb2807f0336c3213fdd29a37244a2496db63a5c41380",
+      "sha256": "56456d7606b439ba3c6cfbd5e1fe00d002df660281f8199f6e2792a8822a33e5",
       "entries": 16,
       "mismatches": []
     },
     {
       "manifest": "results/general/weighted_diagonal_dominant_convergence/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "dd6d79e2c6749087712d78b966f1c29be1139d35f170468e6d19d1cc19d4a429",
+      "sha256": "d0c7c837fca44ec88f3d1a46ed831dfc724162025d530dac5f2d9f68f3abdcb1",
       "entries": 13,
       "mismatches": []
     },
     {
       "manifest": "results/general/weighted_diagonal_dominant_convergence/LEAN_SOURCE_MANIFEST.json",
-      "sha256": "b1c251027c1e561726ef6180e0852e785e7c42f99f31a9d76761cdef050e2f17",
+      "sha256": "287c14766e1c38a1417dfba369da52e84d3ce07a305faa88f9e4d9b34d0613be",
       "entries": 41,
       "mismatches": []
     },
@@ -262,25 +262,25 @@
     },
     {
       "manifest": "results/general/weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json",
-      "sha256": "0b99faec6905966a35e29d5e2e5daced99203709885ecdbd607d2c3870132533",
+      "sha256": "9277b434da1380b720de1adfafe7af4a939d2e9b5943d160dfd7390869201900",
       "entries": 166,
       "mismatches": []
     },
     {
       "manifest": "results/general/proximal_quiet_entry/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "22d02541a428d10003d3c29bcefa9edab40cad1814b9517bf617b81cd48410b8",
+      "sha256": "b16a41cea0487a516e34f8dfc12174a62906d89efe5805aa18faeb8a5b004923",
       "entries": 19,
       "mismatches": []
     },
     {
       "manifest": "results/3x3/directed_path_strict_endpoint_payment/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "117ef1464af3df155323fd3d12f0aefa9ae15d0728ccc51351b5b7cac56a2e61",
+      "sha256": "fb78502fe0556a6ab54f26806e7bfcc667beef8338773db4136ab1b9217850ce",
       "entries": 25,
       "mismatches": []
     },
     {
       "manifest": "results/3x3/paired_column_synchronization_convergence/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "a04c239736f3f3c93c0c781be68f09611d56abf4c0cd2605b6914549149f5792",
+      "sha256": "e51003c3ca3e758e7d9e0162d0f254caedd099a3ff7c414ed992db08087f85c2",
       "entries": 18,
       "mismatches": []
     }

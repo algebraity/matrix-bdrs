@@ -48,12 +48,12 @@
     "results/general/inverse_m_trace_duality/LOCAL_AGENT4_AUDIT.json": "bb342179512e401aa3ba2c6eddc3008521c4302a9f58e6815ec46d00f50c43f1",
     "results/general/inverse_m_trace_duality/ANALYTIC_FINAL_GATES.json": "b7c17190ee70d14faea80c95b12b0dac5ed07c147f4c1de6172c240f4a3abf9e",
     "results/general/inverse_m_trace_duality/PUBLIC_SOURCE_EQUIVALENCE.json": "0120d1e642c334a65ace4628f636a095309b9cd761708b602a7485858bc17fac",
-    "results/general/inverse_m_trace_duality/DIRECT_DEPENDENCIES.json": "c70f92dd8808ea2fa1fb7835503f4be68b6e2ca993abc0f3cdb4e38ac2db6bf8",
+    "results/general/inverse_m_trace_duality/DIRECT_DEPENDENCIES.json": "5e2d5cb5bd5ce4fee42d86837275867e4b941a47fc10c2ed74117b09a3de4877",
     "results/general/inverse_m_trace_duality/REPORT.md": "6973854ca63615943f2d087ce25b016300a4bc4d8b3dbc9f7e54468f90b9bb58",
     "results/general/inverse_m_trace_duality/VERIFICATION.md": "bcf12e6e3ba5b1a686bccac5c05833f109c41948e7b2f3990b98f2992323de8c",
     "proofs/3x3/inverse_m_trace_reductions/NORMAL_FORM.md": "0b01bc5cdc244483a07a9055d326d0add4a29e902a6430bccc279b5da260211e",
-    "results/3x3/inverse_m_trace_reductions/ANALYTIC_SOURCE_MANIFEST.json": "4fd49b6e7d838fd56f107ebb3c8a8c42261c3f4f0c903ce7a9c97559609f3bb2",
-    "results/general/inverse_m_trace_duality/AUTHOR_SOURCE_CHECK.json": "bf0cd827bd0d4daec9cd7091282ceb9816b85640fda930696c6753d1166b544d"
+    "results/3x3/inverse_m_trace_reductions/ANALYTIC_SOURCE_MANIFEST.json": "9a3bc9c0119d684739722ef8722cef5779997eed2ea8b817cb15bfbea7054e99",
+    "results/general/inverse_m_trace_duality/AUTHOR_SOURCE_CHECK.json": "7fb20ababe1727cf6e8e599d78e2b27d62faa813eeadc8082596824e6b9dcc13"
   },
   "source_aliases": {
     "proofs/general/inverse_m_trace_duality/PROOF.md": ".work/agent2-inverse-m-trace-quadratic-dual.md",
@@ -108,7 +108,7 @@
     },
     {
       "manifest": "results/general/three_block_symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
-      "sha256": "8aef531f417cfd7bbe7685e2e9d5d66c7949e368f9e1df7805fa0cef18a042cd",
+      "sha256": "ddc5ff471a7c8486647770fb15285cf4f4969b48433be10c417327822b5285b4",
       "entries_checked": 183
     },
     {
@@ -118,17 +118,17 @@
     },
     {
       "manifest": "results/general/diagonal_dominant_symmetric_convergence/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "f519435d9461edba05dfbb2807f0336c3213fdd29a37244a2496db63a5c41380",
+      "sha256": "56456d7606b439ba3c6cfbd5e1fe00d002df660281f8199f6e2792a8822a33e5",
       "entries_checked": 16
     },
     {
       "manifest": "results/general/weighted_diagonal_dominant_convergence/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "dd6d79e2c6749087712d78b966f1c29be1139d35f170468e6d19d1cc19d4a429",
+      "sha256": "d0c7c837fca44ec88f3d1a46ed831dfc724162025d530dac5f2d9f68f3abdcb1",
       "entries_checked": 13
     },
     {
       "manifest": "results/general/weighted_diagonal_dominant_convergence/LEAN_SOURCE_MANIFEST.json",
-      "sha256": "b1c251027c1e561726ef6180e0852e785e7c42f99f31a9d76761cdef050e2f17",
+      "sha256": "287c14766e1c38a1417dfba369da52e84d3ce07a305faa88f9e4d9b34d0613be",
       "entries_checked": 41
     },
     {
@@ -138,82 +138,82 @@
     },
     {
       "manifest": "results/general/weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json",
-      "sha256": "0b99faec6905966a35e29d5e2e5daced99203709885ecdbd607d2c3870132533",
+      "sha256": "9277b434da1380b720de1adfafe7af4a939d2e9b5943d160dfd7390869201900",
       "entries_checked": 166
     },
     {
       "manifest": "results/general/proximal_quiet_entry/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "22d02541a428d10003d3c29bcefa9edab40cad1814b9517bf617b81cd48410b8",
+      "sha256": "b16a41cea0487a516e34f8dfc12174a62906d89efe5805aa18faeb8a5b004923",
       "entries_checked": 19
     },
     {
       "manifest": "results/3x3/directed_path_strict_endpoint_payment/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "117ef1464af3df155323fd3d12f0aefa9ae15d0728ccc51351b5b7cac56a2e61",
+      "sha256": "fb78502fe0556a6ab54f26806e7bfcc667beef8338773db4136ab1b9217850ce",
       "entries_checked": 25
     },
     {
       "manifest": "results/3x3/paired_column_synchronization_convergence/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "a04c239736f3f3c93c0c781be68f09611d56abf4c0cd2605b6914549149f5792",
+      "sha256": "e51003c3ca3e758e7d9e0162d0f254caedd099a3ff7c414ed992db08087f85c2",
       "entries_checked": 18
     },
     {
       "manifest": "results/3x3/paired_column_synchronization_convergence/LEAN_SOURCE_MANIFEST.json",
-      "sha256": "1f75c0bc504993c4ff167d82b903ad250d08773899772feb1723fb8b93fa130b",
+      "sha256": "4654bc2db97399ba9a4ef74e4d0cf6cf0837701b80b253ccbf13de00e0cb7bf0",
       "entries_checked": 155
     },
     {
       "manifest": "results/3x3/cyclic_boundary_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "5dcd21f98b7dcfcb8bdfa5cc159e2ebfd6723ace74470204df5140994e300a38",
+      "sha256": "752db74c1633f4272b03d59353091fb6bee42a7e46af1f6a62896c1f840aaaa1",
       "entries_checked": 30
     },
     {
       "manifest": "results/3x3/positive_cyclic_phase_payment/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "66c190a547afb3a2b69413bae15a948a688bf284740cf0c0f58f844bbf2891d1",
+      "sha256": "83feed246167908961f329e8a60e6843b02b7ab64a4e67ce1061a5d4e2b88c75",
       "entries_checked": 46
     },
     {
       "manifest": "results/3x3/circulant_uniform_history_absorber/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "09a15f4bcdc92c10a95374dbcb5d64250cfc4534e0b8f0389daf515012266a7f",
+      "sha256": "bd5c9758c0add593b6ac0d25b3e36ecfdfa6b2fa46bb026dfe6c38e3dda344a6",
       "entries_checked": 19
     },
     {
       "manifest": "results/general/three_column_sector_clients_convergence/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "4ea0591ced17d96735fd6641b373b46682105825a9f7896d9109dc7d1fe50d18",
+      "sha256": "ea12f6c9f4fe56ed85d28e47abdca96b1f5caf7d2c2459d65bebe23da4a85848",
       "entries_checked": 20
     },
     {
       "manifest": "results/mx3/row_cluster_cyclic_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "b84918698119971dc7c0ecab35f04f6effaf6a81c5375bfd3c161eeb2d550fb7",
+      "sha256": "5ed5deb724f776d8e9741672240be18ada8fb91da385fae81cca6c431f7c05d6",
       "entries_checked": 15
     },
     {
       "manifest": "results/3xn/column_cluster_cyclic_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "b0d44ec01f82874f8f28544cfd8a2ff885486b40e85150c9df48a255b2ef4994",
+      "sha256": "21176fa72ddcd1569ed36fa262865a17c4677e0ea404869347b9f545cb2b8599",
       "entries_checked": 20
     },
     {
       "manifest": "results/general/rank_free_force_radial_transport_correction/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "3db8bc0b5ebbf7837382d31fc604bbbd0a71ce50357de6029fb07ab445b39f9f",
+      "sha256": "d0ac074ebcf0891a5d876294f3060bf505aca1c4bd994696e468f8f37f5eaf42",
       "entries_checked": 12
     },
     {
       "manifest": "results/general/three_column_two_edge_transport_correction/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "5a283ae8fe54f0168268ea3b5d43e22b1646ebcbfbc945801ecf75c3303e4538",
+      "sha256": "b3e0e2038f5f646dea4ed466b110a945edc9f119241f80d12b5806cacb5dfddd",
       "entries_checked": 12
     },
     {
       "manifest": "results/general/three_column_force_cell_work/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "b1e05329adb611d05217dcfc02efc2283d495ceba8dd0d17397ffe7ab9000638",
+      "sha256": "975dfb82725caeed158e0b03f250470d178eacaef73fa69514d728bb1084aa9a",
       "entries_checked": 16
     },
     {
       "manifest": "results/3x3/inverse_m_trace_reductions/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "4fd49b6e7d838fd56f107ebb3c8a8c42261c3f4f0c903ce7a9c97559609f3bb2",
+      "sha256": "9a3bc9c0119d684739722ef8722cef5779997eed2ea8b817cb15bfbea7054e99",
       "entries_checked": 16
     },
     {
       "manifest": "results/general/weighted_complete_mean_entropy_reserve/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "61692b1f04d2ac71b4f2cd69e7beec786ec77914392e8338725655386efb3559",
+      "sha256": "221319a1d6534e6e7fe24b16fa26f356d5b756e0ecf4d6045abd08ef92870fb0",
       "entries_checked": 14
     }
   ],

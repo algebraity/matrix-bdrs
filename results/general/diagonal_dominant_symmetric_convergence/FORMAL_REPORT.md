@@ -27,7 +27,7 @@ the stated factors and rank without an analytic-paper premise.
 
 The shared immutable
 [source manifest](../weighted_diagonal_dominant_convergence/LEAN_SOURCE_MANIFEST.json)
-is `b1c251027c1e561726ef6180e0852e785e7c42f99f31a9d76761cdef050e2f17`:
+is `287c14766e1c38a1417dfba369da52e84d3ce07a305faa88f9e4d9b34d0613be`:
 17 new bodies / 1,915 lines, complete 28-module closure, 41 pinned files,
 34 import edges and 45 named tops. All full independent source gates
 and two separate unchanged-canonical builds from empty project caches

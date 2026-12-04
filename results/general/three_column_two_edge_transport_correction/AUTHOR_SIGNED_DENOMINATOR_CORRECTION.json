@@ -3,7 +3,7 @@
   "status": "IMMUTABLE_PUBLICATION_PROSE_CORRECTION_NO_MATH_DELTA",
   "frozen12_manifest": {
     "path": "results/general/three_column_two_edge_transport_correction/ANALYTIC_SOURCE_MANIFEST.json",
-    "sha256": "5a283ae8fe54f0168268ea3b5d43e22b1646ebcbfbc945801ecf75c3303e4538"
+    "sha256": "b3e0e2038f5f646dea4ed466b110a945edc9f119241f80d12b5806cacb5dfddd"
   },
   "all12_bytes_held": true,
   "affected_prose": {

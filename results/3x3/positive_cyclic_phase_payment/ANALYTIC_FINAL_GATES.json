@@ -61,7 +61,7 @@
       },
       "AGENT2": {
         "path": "results/3x3/positive_cyclic_phase_payment/AGENT2_CORE_TRANSFER_AUDIT.json",
-        "sha256": "cc1e9eeff4e8c2fe5f80d7b87cfd0f41df675668529098876f6fad0da24a2c5d",
+        "sha256": "c86973807bb738e279dda3704b3c91900d245402786d4b94e876cbbb6b1bac66",
         "status": "PASS_FULL_FIVE_SECTION_216_LINE_MATHEMATICAL_ACTUAL_HISTORY_AND_FINITE_POSITIVE_KERNEL_TRANSFER_REVIEW_ONLY"
       },
       "AGENT3": {
@@ -78,7 +78,7 @@
       },
       "AGENT2": {
         "path": "results/3x3/positive_cyclic_phase_payment/AGENT2_INTERFACE_PAYMENT_AUDIT.json",
-        "sha256": "bb72ad4720b23873ebbfd90a7fb60f3594738b0dd3c5d21a1864728856de8c86",
+        "sha256": "b75e05056ac38f2d78b98c8ad2c55f4c76314c26e68184aa1016852d7dbf6cb6",
         "status": "PASS_FULL_FOUR_SECTION_163_LINE_MATHEMATICAL_ACTUAL_PAIR_AND_BOTH_INTERFACE_FINITE_POSITIVE_KERNEL_PAYMENT_REVIEW_ONLY"
       },
       "AGENT3": {

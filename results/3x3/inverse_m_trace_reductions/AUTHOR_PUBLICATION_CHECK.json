@@ -4,7 +4,7 @@
   "status": "FINAL_PUBLICATION_ALL_SIX_GATES_SIXTEEN_PINS_AND_EIGHT_LINKS_PASS",
   "manifest": {
     "path": "results/3x3/inverse_m_trace_reductions/ANALYTIC_SOURCE_MANIFEST.json",
-    "sha256": "4fd49b6e7d838fd56f107ebb3c8a8c42261c3f4f0c903ce7a9c97559609f3bb2"
+    "sha256": "9a3bc9c0119d684739722ef8722cef5779997eed2ea8b817cb15bfbea7054e99"
   },
   "files_checked": 16,
   "exact_public_private_copies_checked": 12,

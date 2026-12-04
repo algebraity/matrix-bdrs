@@ -1,7 +1,7 @@
 {
   "recorded_utc": "2026-11-17T11:01:43.186428+00:00",
   "status": "FULL_ANALYTIC_GATE_CLOSED_ALL_FOUR_BODIES_THREE_INDEPENDENT_FULL_REVIEWS_EACH",
-  "author_check_sha256": "461f7625d2b6ec8917458b7d2e7222bce7daa363aacc18c63890e13dbd8c3e49",
+  "author_check_sha256": "350034bc5c7c74529d213a39d00a98b282664cd428c8d7de06e0b56674a4f57b",
   "proof_pins": {
     "proofs/3x3/directed_path_coercive_scattering/VELOCITY_BOTTLENECK.md": "2ba8315bbbad880fecbd15cb7f4a5a61726759c59226ee0f1c34db7f9461de1d",
     "proofs/3x3/directed_path_coercive_scattering/POSTCROSS_FORCE_CONTROL.md": "330f165abc6607cdedc3109b9107364a7e96ab680782265e063479c7b7163f23",

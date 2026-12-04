@@ -25,7 +25,7 @@
       "sha256": "874204ca4688ad4b8902c07f2a1a132e9d8ee045b97d16b24c1493417d3adb24"
     },
     {
-      "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/MetricSpace/Contracting.lean",
+      "path": ".lean/.lake/packages/mathlib/Mathlib/Topology/MetricSpace/Contracting.lean",
       "sha256": "078df008c514927dd5f581a458cf95f5d66823f5324173db816ddbd1bf4ebcc5"
     }
   ],

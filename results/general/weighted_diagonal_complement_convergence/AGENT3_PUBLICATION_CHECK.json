@@ -3,7 +3,7 @@
   "status": "PASS_SEPARATE_FORMAL_DOCS_LOCAL_LINKS_AND_FROZEN_SOURCE_PUBLICATION_CHECK",
   "docs": {
     "results/general/weighted_diagonal_complement_convergence/FORMAL_REPORT.md": "a3a006684262a4f583c8e11195df304974b87db36608d1f49d2dd7e9f9caaefb",
-    "results/general/weighted_diagonal_complement_convergence/LEAN_AUDIT.md": "17bf7d0705b4a5442093f5c9dfc76f83a1f1c4bcf2cbf32cb21aae397029dd24",
+    "results/general/weighted_diagonal_complement_convergence/LEAN_AUDIT.md": "a070c279449374acac0027c4d4b4c7f6398cb8d80ba82f13f07b0f768421d479",
     "proofs/general/weighted_diagonal_complement_convergence/VERIFICATION.md": "da93b39c12b267509c2da8790f855e9ef436dffea10be5549d041834d0acf63a"
   },
   "links": [

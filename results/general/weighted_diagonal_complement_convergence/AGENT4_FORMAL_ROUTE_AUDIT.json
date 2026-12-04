@@ -10,7 +10,7 @@
   },
   "author_source_record": {
     "path": "results/general/weighted_diagonal_complement_convergence/AGENT3_FORMAL_ROUTE_SOURCE_CHECK.json",
-    "sha256": "4871479e47574ff1ad6ad5c11aa43accbe4b97928a2456c509e6d1172513d63c"
+    "sha256": "3a97a2e3a6a5e3afaed493b2345861f36c4f2412d8ed9450146cb2ea9b606243"
   },
   "analytic_base": {
     "path": "proofs/general/weighted_diagonal_complement_convergence/PROOF.md",
@@ -70,24 +70,24 @@
     "code/general/lean/check.sh": "130172884add6046fbc2183a354c23bca6c0520d85d2d5b73d5e824f501446ff"
   },
   "installed_api_pins": {
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Data/Fintype/Card.lean": "a77eb573a459ee525cfb4ac753dd05968ef2cc831d7549dc4e9036c7a90a1f00",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Data/Fintype/EquivFin.lean": "891fdb687fc067b1511701992301e28de0d4fd6ab53d74a96f51be39d5aa8f92",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Data/Finset/Card.lean": "300b99474dc58cca9b8724362a1a4673a217b2c66a0a7153ccc8eeb684ab51fa",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Data/Finset/Max.lean": "620b0e39a5a7d623087b9e9777d85281321f99c501600048c9154d42aaf01a7d",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Data/Nat/Init.lean": "ded24773f40d2499826e1fe3d245cfa10f84b31b326be122ef7a8562fb1c4d9b",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Logic/Function/Iterate.lean": "b924373d6688ac3cde2e489a248c939650db59da633e0facccda01dd3882e5de",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/LinearAlgebra/Matrix/Rank.lean": "0df19925c641b9d3bbec179130c5af54be7efa28955a668447e0cb51d451a284",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean": "ebe677eb09cc7c2a51402ed26d918d01e547eb5cb00e822d6aadd63acc4ed3cd",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/Compactness/Compact.lean": "7ef84d960ea9d82555538957ff85cdfefd5e1814f626e95d5477810450c2cfd6",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/ClusterPt.lean": "97256f9659e179ee0327e4601d3d1e01b520f0d5b8981849a0cd0d97b907c848",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/Continuous.lean": "14b6c26b5d22be63134a1bed41bcd9ae7720b1b3fc1c0798a42d71e33feb615c",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/Constructions.lean": "4b6e07959c1ac69c061384ddfd4ae7142991051f36afd30e130c1e02331b70aa",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/Algebra/GroupWithZero.lean": "989120f181b074fc7b65ca2416188a67eec4ae251ea29d78fc6b139a8285db2a",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Order/Filter/AtTopBot/Basic.lean": "936dd41357a7cf62d95006ec15d8b38d259a3f9df3214d108ee4b856b005260e",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Normed/Group/Constructions.lean": "098a249c756acb481b5ca22d6563e3f21e29dd7318689034eabaf971a12e1216",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean": "11c6334aeb0f1a4919fce9e9b4b3a4cc65d53e3f19e65b02ae79d215f07aee4d",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Exp.lean": "1dcb27b9ea4dbfea015fd97196f0cb6ac294633be79590dba8af8685d11b03e8",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Dynamics/FixedPoints/Topology.lean": "08fc9c950a0c8efc502d91c3fd49811c40e5b360946d0b4f135a9802c6d8e314"
+    ".lean/.lake/packages/mathlib/Mathlib/Data/Fintype/Card.lean": "a77eb573a459ee525cfb4ac753dd05968ef2cc831d7549dc4e9036c7a90a1f00",
+    ".lean/.lake/packages/mathlib/Mathlib/Data/Fintype/EquivFin.lean": "891fdb687fc067b1511701992301e28de0d4fd6ab53d74a96f51be39d5aa8f92",
+    ".lean/.lake/packages/mathlib/Mathlib/Data/Finset/Card.lean": "300b99474dc58cca9b8724362a1a4673a217b2c66a0a7153ccc8eeb684ab51fa",
+    ".lean/.lake/packages/mathlib/Mathlib/Data/Finset/Max.lean": "620b0e39a5a7d623087b9e9777d85281321f99c501600048c9154d42aaf01a7d",
+    ".lean/.lake/packages/mathlib/Mathlib/Data/Nat/Init.lean": "ded24773f40d2499826e1fe3d245cfa10f84b31b326be122ef7a8562fb1c4d9b",
+    ".lean/.lake/packages/mathlib/Mathlib/Logic/Function/Iterate.lean": "b924373d6688ac3cde2e489a248c939650db59da633e0facccda01dd3882e5de",
+    ".lean/.lake/packages/mathlib/Mathlib/LinearAlgebra/Matrix/Rank.lean": "0df19925c641b9d3bbec179130c5af54be7efa28955a668447e0cb51d451a284",
+    ".lean/.lake/packages/mathlib/Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean": "ebe677eb09cc7c2a51402ed26d918d01e547eb5cb00e822d6aadd63acc4ed3cd",
+    ".lean/.lake/packages/mathlib/Mathlib/Topology/Compactness/Compact.lean": "7ef84d960ea9d82555538957ff85cdfefd5e1814f626e95d5477810450c2cfd6",
+    ".lean/.lake/packages/mathlib/Mathlib/Topology/ClusterPt.lean": "97256f9659e179ee0327e4601d3d1e01b520f0d5b8981849a0cd0d97b907c848",
+    ".lean/.lake/packages/mathlib/Mathlib/Topology/Continuous.lean": "14b6c26b5d22be63134a1bed41bcd9ae7720b1b3fc1c0798a42d71e33feb615c",
+    ".lean/.lake/packages/mathlib/Mathlib/Topology/Constructions.lean": "4b6e07959c1ac69c061384ddfd4ae7142991051f36afd30e130c1e02331b70aa",
+    ".lean/.lake/packages/mathlib/Mathlib/Topology/Algebra/GroupWithZero.lean": "989120f181b074fc7b65ca2416188a67eec4ae251ea29d78fc6b139a8285db2a",
+    ".lean/.lake/packages/mathlib/Mathlib/Order/Filter/AtTopBot/Basic.lean": "936dd41357a7cf62d95006ec15d8b38d259a3f9df3214d108ee4b856b005260e",
+    ".lean/.lake/packages/mathlib/Mathlib/Analysis/Normed/Group/Constructions.lean": "098a249c756acb481b5ca22d6563e3f21e29dd7318689034eabaf971a12e1216",
+    ".lean/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean": "11c6334aeb0f1a4919fce9e9b4b3a4cc65d53e3f19e65b02ae79d215f07aee4d",
+    ".lean/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Exp.lean": "1dcb27b9ea4dbfea015fd97196f0cb6ac294633be79590dba8af8685d11b03e8",
+    ".lean/.lake/packages/mathlib/Mathlib/Dynamics/FixedPoints/Topology.lean": "08fc9c950a0c8efc502d91c3fd49811c40e5b360946d0b4f135a9802c6d8e314"
   },
   "prior_frozen_checks": [
     {
@@ -146,7 +146,7 @@
     },
     {
       "manifest": "results/general/three_block_symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
-      "sha256": "8aef531f417cfd7bbe7685e2e9d5d66c7949e368f9e1df7805fa0cef18a042cd",
+      "sha256": "ddc5ff471a7c8486647770fb15285cf4f4969b48433be10c417327822b5285b4",
       "entries_checked": 183,
       "mismatches": []
     },
@@ -158,19 +158,19 @@
     },
     {
       "manifest": "results/general/diagonal_dominant_symmetric_convergence/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "f519435d9461edba05dfbb2807f0336c3213fdd29a37244a2496db63a5c41380",
+      "sha256": "56456d7606b439ba3c6cfbd5e1fe00d002df660281f8199f6e2792a8822a33e5",
       "entries_checked": 16,
       "mismatches": []
     },
     {
       "manifest": "results/general/weighted_diagonal_dominant_convergence/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "dd6d79e2c6749087712d78b966f1c29be1139d35f170468e6d19d1cc19d4a429",
+      "sha256": "d0c7c837fca44ec88f3d1a46ed831dfc724162025d530dac5f2d9f68f3abdcb1",
       "entries_checked": 13,
       "mismatches": []
     },
     {
       "manifest": "results/general/weighted_diagonal_dominant_convergence/LEAN_SOURCE_MANIFEST.json",
-      "sha256": "b1c251027c1e561726ef6180e0852e785e7c42f99f31a9d76761cdef050e2f17",
+      "sha256": "287c14766e1c38a1417dfba369da52e84d3ce07a305faa88f9e4d9b34d0613be",
       "entries_checked": 41,
       "mismatches": []
     },

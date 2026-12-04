@@ -19,8 +19,8 @@
   "primary_sources_read": [
     "lean/general/auxiliary_log_drift/AuxiliaryLogGain.lean",
     "lean/general/projective_reduction/ProjectiveReduction.lean",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Pow/Real.lean"
+    ".lean/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean",
+    ".lean/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Pow/Real.lean"
   ],
   "specialized_Lean_or_compiler_executions": 0
 }

@@ -4,7 +4,7 @@
   "status": "INDEPENDENT_PUBLICATION_SCOPE_SOURCE_EQUIVALENCE_ALL_PINS_PRIOR_FREEZES_AND_LINKS_PASS",
   "manifest": {
     "path": "results/general/row_clock_convergence_reductions/ANALYTIC_SOURCE_MANIFEST.json",
-    "sha256": "ec79889423c61fa7fc0aa3224bfe3a575b5e2f9ca703e0f6254001f29d430beb"
+    "sha256": "fbef7dc97f1ef7b1e14ab699f0b122dac878f76e2e79c8d092909f6b00dccf00"
   },
   "new_pins_checked": 23,
   "exact_public_copies_checked": 13,

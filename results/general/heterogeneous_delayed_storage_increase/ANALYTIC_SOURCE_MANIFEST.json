@@ -20,19 +20,19 @@
     "results/general/heterogeneous_delayed_storage_increase/AGENT4_ANALYTIC_AUDIT.json": "7867db8d3ef20012f09e59e0b6e7bdf80afc17a8ec84cb7fe5c8901e5a355c9b",
     "results/general/heterogeneous_delayed_storage_increase/SOURCE_RECORD.json": "c6bfe1239c3c0f04f2dd964584f38ec23e1c1cbd8aa5df61983db6b5ceded5a7",
     "results/general/heterogeneous_delayed_storage_increase/REPORT.md": "2ef8d9e20e759528e473bb17e53d99766719a9a05c78e5a11ad6f5c6907f0743",
-    "results/general/heterogeneous_delayed_storage_increase/ANALYTIC_FINAL_GATES.json": "06dfb512f328be27dc4a346706dfb01cec27d90bd324dd1232a5b1005a316a1c",
-    "results/general/diagonal_dominant_symmetric_convergence/ANALYTIC_SOURCE_MANIFEST.json": "f519435d9461edba05dfbb2807f0336c3213fdd29a37244a2496db63a5c41380",
-    "results/general/weighted_diagonal_dominant_convergence/ANALYTIC_SOURCE_MANIFEST.json": "dd6d79e2c6749087712d78b966f1c29be1139d35f170468e6d19d1cc19d4a429"
+    "results/general/heterogeneous_delayed_storage_increase/ANALYTIC_FINAL_GATES.json": "44ac32bb304427c391b8fa06979f775515c6a8e29a6faadbf650452d38eff350",
+    "results/general/diagonal_dominant_symmetric_convergence/ANALYTIC_SOURCE_MANIFEST.json": "56456d7606b439ba3c6cfbd5e1fe00d002df660281f8199f6e2792a8822a33e5",
+    "results/general/weighted_diagonal_dominant_convergence/ANALYTIC_SOURCE_MANIFEST.json": "d0c7c837fca44ec88f3d1a46ed831dfc724162025d530dac5f2d9f68f3abdcb1"
   },
   "preserved_published_families": [
     {
       "manifest": "results/general/diagonal_dominant_symmetric_convergence/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "f519435d9461edba05dfbb2807f0336c3213fdd29a37244a2496db63a5c41380",
+      "sha256": "56456d7606b439ba3c6cfbd5e1fe00d002df660281f8199f6e2792a8822a33e5",
       "all_file_pins_held": 16
     },
     {
       "manifest": "results/general/weighted_diagonal_dominant_convergence/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "dd6d79e2c6749087712d78b966f1c29be1139d35f170468e6d19d1cc19d4a429",
+      "sha256": "d0c7c837fca44ec88f3d1a46ed831dfc724162025d530dac5f2d9f68f3abdcb1",
       "all_file_pins_held": 13
     }
   ],

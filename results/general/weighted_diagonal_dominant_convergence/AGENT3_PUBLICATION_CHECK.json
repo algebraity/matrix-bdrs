@@ -3,9 +3,9 @@
   "status": "PASS_FINAL_WEIGHTED_AND_UNIFORM_FORMAL_DOCUMENTS_ALL_LOCAL_LINKS_AND_ALL_IMMUTABLE_SOURCE_PACKETS",
   "documents": {
     "results/general/weighted_diagonal_dominant_convergence/FORMAL_REPORT.md": "844d6730f14660afc07bd0a4919c91e42365c3fac69addac307fc43680b8c3ad",
-    "results/general/weighted_diagonal_dominant_convergence/LEAN_AUDIT.md": "05827b2e0a21b588424c280aeb3f76522b47df53e88016b2ab9a192ed096e875",
-    "proofs/general/weighted_diagonal_dominant_convergence/VERIFICATION.md": "4862e4a1c58e6eb85ba77a36034dde40eab03ec3d1a9702ddccccfa119da8e21",
-    "results/general/diagonal_dominant_symmetric_convergence/FORMAL_REPORT.md": "1feb013dda8cf57d6f6b2d23bc8b81f44fab483fe2b73fb344abcdc3fb4d1f96"
+    "results/general/weighted_diagonal_dominant_convergence/LEAN_AUDIT.md": "9fcfec3be304ce95c33afa3008f0f529601aa2887b80e239b9f7c5fbb50a1c5e",
+    "proofs/general/weighted_diagonal_dominant_convergence/VERIFICATION.md": "dc522e8da41a66af3451a37317da61ecfbbacd66aea2681dd3420fec2f529a6a",
+    "results/general/diagonal_dominant_symmetric_convergence/FORMAL_REPORT.md": "a0bd2c51c7080e843cb28312f514e1838fb366c3cf6ae1c5f1d46f53d519711c"
   },
   "local_links": [
     {
@@ -159,7 +159,7 @@
   "all1009_prior_entries_held": true,
   "old_weighted13_and_uniform16_analytic_REPORT_bytes_held": true,
   "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
-  "author_final_gates_sha256": "72a60dcc146f80c69b14da5be0efea4cee2d66e51c1993a40ff29e9cf5b41661",
-  "root_final_gates_sha256": "af730266678546614db7200805f8437fa99f835b2edf3579a04a58377ea519b2",
+  "author_final_gates_sha256": "864778184c8a74f27395e0cf6045117077ae73aa08c086209d4ee61294ab6b99",
+  "root_final_gates_sha256": "b7c00e2f8361bd3c52ed1424e3593247073223ddde03f1074a845fa98f3005e1",
   "new_compiler_or_solver": false
 }

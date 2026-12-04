@@ -41,7 +41,7 @@
     {
       "source": ".work/agent4-four-row-vanishing-null-transport-source-check.json",
       "public": "results/general/row_clock_convergence_reductions/NULL_AUTHOR_SOURCE_RECORD.json",
-      "sha256": "32ff0316aa397d3350117e7d87df06f618d6c3a1b043265489e43dece29504c3",
+      "sha256": "b7bfc8a732565d7e92333930b0ccc2bc97a05282380607dd8d578e1aee5fefbf",
       "bytes": 4454
     },
     {
@@ -77,7 +77,7 @@
     {
       "source": ".work/agent4-four-row-vanishing-null-transport-source-check-initial-3828baaf.json",
       "public": "results/general/row_clock_convergence_reductions/NULL_INITIAL_AUTHOR_SOURCE_RECORD.json",
-      "sha256": "bac620ac0b4e806d406e8dba1b0c4029b638e4b74caa5f6e1c7540c1c9dfe4c2",
+      "sha256": "1e2e11e71bd51198380fd73d5d8c865efea4274192508a364df2285971e6fd89",
       "bytes": 3661
     }
   ],

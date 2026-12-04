@@ -2,7 +2,7 @@
 
 First complete successful check: 2026-11-16 01:03:35 UTC.
 Toolchain: Lean 4.35.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc,
-with read-only mathlib dependencies from `/hdd/math/machine-proofs-omfg`.
+with read-only mathlib dependencies from `.lean`.
 The checker honors `BDRS_MATHLIB_PROJECT` and `BDRS_LEAN_BIN` overrides.
 
 Run `bash code/24x6/rotating_six_cycle/check_lean.sh` from the repository root.

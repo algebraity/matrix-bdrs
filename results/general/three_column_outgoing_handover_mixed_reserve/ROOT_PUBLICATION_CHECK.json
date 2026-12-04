@@ -4,7 +4,7 @@
   "status": "FULL_ACTUAL_MIXED_HANDOVER_PHASE_LEDGER_PUBLICATION_MATH_SCOPE_COPIES_PINS_PRIOR_FREEZES_LINKS_PASS",
   "manifest": {
     "path": "results/general/three_column_outgoing_handover_mixed_reserve/ANALYTIC_SOURCE_MANIFEST.json",
-    "sha256": "9ff1047c79a384f2ad6cdee61a4d8f1ee9a02c128998b62dd6d661fb3185476f"
+    "sha256": "61b79e339151f3f9ad5fe90be1c69fc00c32ee0aa406b6fb10a7b661a1d930e5"
   },
   "full_REPORT_and_VERIFICATION_read": true,
   "full168line_mathematical_history_gate": {

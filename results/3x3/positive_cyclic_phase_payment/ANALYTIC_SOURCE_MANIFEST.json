@@ -23,8 +23,8 @@
     "results/3x3/positive_cyclic_phase_payment/AGENT2_ACTUAL_PAIR_ENTRY_AUDIT.json": "519c6e72f11b097ca75717b075f6ccbe6a003db882b31ebec4423e7f61f3d2a4",
     "results/3x3/positive_cyclic_phase_payment/AGENT2_ACTUAL_QUIET_FLIGHT_AUDIT.json": "2d223502e73828a85c9ffae307200b83b879edd7264bded106193675d9340625",
     "results/3x3/positive_cyclic_phase_payment/AGENT2_CIRCULANT_BINDING_AUDIT.json": "9043fe704f49e270c56611b0bbd446f2a50d80687159b8aec01f17b41cb48445",
-    "results/3x3/positive_cyclic_phase_payment/AGENT2_CORE_TRANSFER_AUDIT.json": "cc1e9eeff4e8c2fe5f80d7b87cfd0f41df675668529098876f6fad0da24a2c5d",
-    "results/3x3/positive_cyclic_phase_payment/AGENT2_INTERFACE_PAYMENT_AUDIT.json": "bb72ad4720b23873ebbfd90a7fb60f3594738b0dd3c5d21a1864728856de8c86",
+    "results/3x3/positive_cyclic_phase_payment/AGENT2_CORE_TRANSFER_AUDIT.json": "c86973807bb738e279dda3704b3c91900d245402786d4b94e876cbbb6b1bac66",
+    "results/3x3/positive_cyclic_phase_payment/AGENT2_INTERFACE_PAYMENT_AUDIT.json": "b75e05056ac38f2d78b98c8ad2c55f4c76314c26e68184aa1016852d7dbf6cb6",
     "results/3x3/positive_cyclic_phase_payment/AGENT2_LOGARITHMIC_EPISODE_AUDIT.json": "9677c1c2464762781bee4bf36dec9d8a59d9ec9b6e7995e39277433216364492",
     "results/3x3/positive_cyclic_phase_payment/AGENT2_PROOF_AUDIT.json": "9a29c801c82aa61c86970ca423f27144ac6c6f31df42bfcd72dc6765852100aa",
     "results/3x3/positive_cyclic_phase_payment/AGENT3_ACTUAL_PAIR_ENTRY_AUDIT.json": "9bb12c0a5f6546b96043875d638a38775bfe3806e09a5c7cc26fc2ec18ee28a5",
@@ -34,8 +34,8 @@
     "results/3x3/positive_cyclic_phase_payment/AGENT3_INTERFACE_PAYMENT_AUDIT.json": "93c7f1ab0bf94710b187bced59a2cee30120b05283fb3a07401d935bfe862747",
     "results/3x3/positive_cyclic_phase_payment/AGENT3_LOGARITHMIC_EPISODE_AUDIT.json": "d91cca908ecefdc0bb226006758976933ff3453b5ed92d070524e4c73435f2a2",
     "results/3x3/positive_cyclic_phase_payment/AGENT3_PROOF_AUDIT.json": "6b52821a9c6a58f832fafe79e42b3de2c782ef6e5dd8f57ddf236a09894db4c3",
-    "results/3x3/positive_cyclic_phase_payment/ANALYTIC_FINAL_GATES.json": "77677e6b81b5fd6a7cbc76e2a7e53a1c1a15b17ac491b63bde3b563fac19a38d",
-    "results/3x3/positive_cyclic_phase_payment/AUTHOR_SOURCE_CHECK.json": "02e235632af213171da79a9d94f1da5755589802ef4cb4c80eec59a7390c6245",
+    "results/3x3/positive_cyclic_phase_payment/ANALYTIC_FINAL_GATES.json": "ec27b99c96c397c2dfd890fcbde32b1de92606e7adce5d822c2738fb5ed182f1",
+    "results/3x3/positive_cyclic_phase_payment/AUTHOR_SOURCE_CHECK.json": "418200ea43a8b5a8d3c869585191ad1d0da97f83eb5aa0886b8c460768899fa5",
     "results/3x3/positive_cyclic_phase_payment/REPORT.md": "e1223a7d1957aed423b4e1b23f81d528ebb6d8f5633c04446dcb53e96502db49",
     "results/3x3/positive_cyclic_phase_payment/ROOT_ACTUAL_PAIR_ENTRY_AUDIT.json": "dc5857aa027f12720ca725a8385a652015defc6fad382e40c334aead498ea819",
     "results/3x3/positive_cyclic_phase_payment/ROOT_ACTUAL_QUIET_FLIGHT_AUDIT.json": "b0e492db7915ed0c2019c0559651d449fa57165c1069f2208bbde60b87cdd538",
@@ -53,17 +53,17 @@
     "proofs/general/two_reversible_row_metrics/RANK_FREE_FIXED_TARGET_SLOW_WORK.md": "a1b46be3bf44d9abd3ac32d5b6bcc3bb73facfcd44cc96764aa50345fd108aa1",
     "proofs/general/two_reversible_row_metrics/FIXED_TARGET_QUADRATIC_SLOW_WORK.md": "f5fdfde3700005e55bf20ab236e35d9a94c908d6e61b101916a6291e3fc0f58f",
     "proofs/general/two_reversible_row_metrics/ENTROPIC_CONDITIONAL_INFORMATION.md": "1314d90ebdd65eeb6ec97558fb6c6f4ebd75051120b0e58a0e2019671de15cf0",
-    "results/general/weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json": "0b99faec6905966a35e29d5e2e5daced99203709885ecdbd607d2c3870132533",
+    "results/general/weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json": "9277b434da1380b720de1adfafe7af4a939d2e9b5943d160dfd7390869201900",
     "results/3x3/directed_path_boundary_convergence/ANALYTIC_SOURCE_MANIFEST.json": "6e58d9fdfbc6c18026526c3ad3e898ea95f194efe96c1d371292fba46f0c1b42",
-    "results/3x3/directed_path_coercive_scattering/ANALYTIC_SOURCE_MANIFEST.json": "8d58750eb14174c0677c83a7a5b88c647f82f157a385cab375a031be25a381ae",
-    "results/3x3/directed_path_strict_endpoint_payment/ANALYTIC_SOURCE_MANIFEST.json": "117ef1464af3df155323fd3d12f0aefa9ae15d0728ccc51351b5b7cac56a2e61",
-    "results/general/proximal_quiet_entry/ANALYTIC_SOURCE_MANIFEST.json": "22d02541a428d10003d3c29bcefa9edab40cad1814b9517bf617b81cd48410b8",
-    "results/3x3/paired_column_synchronization_convergence/ANALYTIC_SOURCE_MANIFEST.json": "a04c239736f3f3c93c0c781be68f09611d56abf4c0cd2605b6914549149f5792"
+    "results/3x3/directed_path_coercive_scattering/ANALYTIC_SOURCE_MANIFEST.json": "4a1b6332e488db6ec49e5757c1681385270ae1cdac7697ed3e87473e53193618",
+    "results/3x3/directed_path_strict_endpoint_payment/ANALYTIC_SOURCE_MANIFEST.json": "fb78502fe0556a6ab54f26806e7bfcc667beef8338773db4136ab1b9217850ce",
+    "results/general/proximal_quiet_entry/ANALYTIC_SOURCE_MANIFEST.json": "b16a41cea0487a516e34f8dfc12174a62906d89efe5805aa18faeb8a5b004923",
+    "results/3x3/paired_column_synchronization_convergence/ANALYTIC_SOURCE_MANIFEST.json": "e51003c3ca3e758e7d9e0162d0f254caedd099a3ff7c414ed992db08087f85c2"
   },
   "prior_frozen_manifests_held": [
     {
       "path": "results/general/weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json",
-      "sha256": "0b99faec6905966a35e29d5e2e5daced99203709885ecdbd607d2c3870132533",
+      "sha256": "9277b434da1380b720de1adfafe7af4a939d2e9b5943d160dfd7390869201900",
       "entries_unchanged": 166
     },
     {
@@ -73,22 +73,22 @@
     },
     {
       "path": "results/3x3/directed_path_coercive_scattering/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "8d58750eb14174c0677c83a7a5b88c647f82f157a385cab375a031be25a381ae",
+      "sha256": "4a1b6332e488db6ec49e5757c1681385270ae1cdac7697ed3e87473e53193618",
       "entries_unchanged": 24
     },
     {
       "path": "results/3x3/directed_path_strict_endpoint_payment/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "117ef1464af3df155323fd3d12f0aefa9ae15d0728ccc51351b5b7cac56a2e61",
+      "sha256": "fb78502fe0556a6ab54f26806e7bfcc667beef8338773db4136ab1b9217850ce",
       "entries_unchanged": 25
     },
     {
       "path": "results/general/proximal_quiet_entry/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "22d02541a428d10003d3c29bcefa9edab40cad1814b9517bf617b81cd48410b8",
+      "sha256": "b16a41cea0487a516e34f8dfc12174a62906d89efe5805aa18faeb8a5b004923",
       "entries_unchanged": 19
     },
     {
       "path": "results/3x3/paired_column_synchronization_convergence/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "a04c239736f3f3c93c0c781be68f09611d56abf4c0cd2605b6914549149f5792",
+      "sha256": "e51003c3ca3e758e7d9e0162d0f254caedd099a3ff7c414ed992db08087f85c2",
       "entries_unchanged": 18
     }
   ],

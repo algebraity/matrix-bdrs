@@ -3,7 +3,7 @@
   "status": "COMPLETE_FULL_UNCONDITIONAL_WEIGHTED_ORIGINAL_AND_ALL_PAIR_LEAN_CERTIFICATION_ALL_REQUIRED_GATES_CLOSED",
   "manifest": {
     "path": "results/general/weighted_diagonal_dominant_convergence/LEAN_SOURCE_MANIFEST.json",
-    "sha256": "b1c251027c1e561726ef6180e0852e785e7c42f99f31a9d76761cdef050e2f17"
+    "sha256": "287c14766e1c38a1417dfba369da52e84d3ce07a305faa88f9e4d9b34d0613be"
   },
   "new_sources": 17,
   "new_lines": 1915,
@@ -14,23 +14,23 @@
   "allowed_raw_and_unique_axiom_reports_per_build": 67,
   "all_45_tops_exact_Std3": true,
   "full_source_gate_receipts": {
-    "ROOT_LEAN_SOURCE_AUDIT.json": "ec3d7c752ab36af2f29fcac125435cda71ec45ff8b8e3222a2fee71d5a586df2",
-    "AGENT2_LEAN_SOURCE_AUDIT.json": "65009b38e0c90d9bf11e3dc90868538bd9617a8243ae15460257abe87d658b7e",
-    "AGENT3_LEAN_SOURCE_AUDIT.json": "3c44ad6bcae070a54f95e129d1eb7c2cc8edf516f56738cfdac959c8284b985e",
-    "AGENT4_LEAN_AUDIT.json": "f20f64d61b129c440917e37f2191279caa452d2645be3332d168f113ae514345",
-    "AGENT4_LEAN_FROZEN_CHECK.json": "db5ac2ca4636eb42b0046ed82dcf31765015e1a83de372c18af78c37265f8fdf"
+    "ROOT_LEAN_SOURCE_AUDIT.json": "e2d7357388f9a572f088f0690b17aa9979213713fb68870f9c939476a0adee19",
+    "AGENT2_LEAN_SOURCE_AUDIT.json": "bf6e0af6ae1252d1c771ad913b31587062f1a4102e02bf8bad2d63ed9dd433a1",
+    "AGENT3_LEAN_SOURCE_AUDIT.json": "a43ebf2d1e99d68daa3250b5618f615da2302b9b3b26f4345df3645d5030af60",
+    "AGENT4_LEAN_AUDIT.json": "a257ef3161a8c674d982091026055f1a19c3e5ee11107fa6a2912efd23d0f3ef",
+    "AGENT4_LEAN_FROZEN_CHECK.json": "5e84c17b925787b91abec912acc66e5f3224cf6b83acbfd1f762bd2d9eceba3e"
   },
   "independent_cold_receipts": {
-    "AGENT3_LEAN_REBUILD.json": "9c045f6765004a104ee425ba3364d8f7b83abd1f4639e55f4d8d36c5d995ee8c",
-    "ROOT_LEAN_REBUILD.json": "32e84b6d1f7ae4d45320e72835acce7b714b95442b66fa163de1218331827ca8"
+    "AGENT3_LEAN_REBUILD.json": "18eb7749bc9ecc4b0b21d88a0287b5bf523de39d574eef5f1c2c3edb7d9ed209",
+    "ROOT_LEAN_REBUILD.json": "3cde3d2838f6b3c9b9a973ebd082f88aa5c13665bb7afa691065c7af273dc5fd"
   },
   "independent_both_build_reconciliation": {
     "path": "results/general/weighted_diagonal_dominant_convergence/AGENT3_BOTH_BUILD_RECONCILIATION.json",
-    "sha256": "cbb0819099d727f884007e8ca8dd42e8c119293cf407452573fee5a20fb6b81a"
+    "sha256": "4ab4d2181d7311958f9d6a975be730194e014d3e6621e21453e7f2e4af7e8b5e"
   },
   "root_final_gates": {
     "path": "results/general/weighted_diagonal_dominant_convergence/ROOT_FINAL_GATES.json",
-    "sha256": "af730266678546614db7200805f8437fa99f835b2edf3579a04a58377ea519b2"
+    "sha256": "b7c00e2f8361bd3c52ed1424e3593247073223ddde03f1074a845fa98f3005e1"
   },
   "both_logs_and_all28_objects_byte_identical": true,
   "common_log_sha256": "f9f3771462bcfd5d1e4dad66a0b07df5222c4374862dc6045854576f9a7f2997",

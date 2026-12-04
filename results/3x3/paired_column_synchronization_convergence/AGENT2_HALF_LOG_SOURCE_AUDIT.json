@@ -17,11 +17,11 @@
     "Exactly6 named tops, no extra project axioms or dynamical hypothesis. Ownership addendum splits only already-gated routeSection9 elementary math; physical response/original/global family integration and two independent empty-cache gates remain separate."
   ],
   "actual_API_pins": {
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/MeanValue.lean": "0f10e5afeb80809192b023486b09e98939d0a6bd0920ab3882bddb41a715d947",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Deriv.lean": "09eb4a39077348d27168fdfaf02db61120690e1b87fc5d6c42fdd0c49aad994e",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean": "11c6334aeb0f1a4919fce9e9b4b3a4cc65d53e3f19e65b02ae79d215f07aee4d",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/ExpDeriv.lean": "318f03e493c1bcd208cb26130c455faf83db927659c0d9d672df56f33a9da351",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/Mul.lean": "16d6196abd7f8ecc721b31498c65180fb07483dd305e48224db1537e94bd60cf"
+    ".lean/.lake/packages/mathlib/Mathlib/Analysis/Calculus/MeanValue.lean": "0f10e5afeb80809192b023486b09e98939d0a6bd0920ab3882bddb41a715d947",
+    ".lean/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Deriv.lean": "09eb4a39077348d27168fdfaf02db61120690e1b87fc5d6c42fdd0c49aad994e",
+    ".lean/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean": "11c6334aeb0f1a4919fce9e9b4b3a4cc65d53e3f19e65b02ae79d215f07aee4d",
+    ".lean/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/ExpDeriv.lean": "318f03e493c1bcd208cb26130c455faf83db927659c0d9d672df56f33a9da351",
+    ".lean/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/Mul.lean": "16d6196abd7f8ecc721b31498c65180fb07483dd305e48224db1537e94bd60cf"
   },
   "before_code_route": {
     "path": "proofs/3x3/paired_column_synchronization_convergence/FORMAL_ROUTE.md",
@@ -29,7 +29,7 @@
   },
   "ownership_addendum": {
     "path": "results/3x3/paired_column_synchronization_convergence/OWNERSHIP_ADDENDUM.json",
-    "sha256": "e88cd39be381b956dc7f31d155981f93e42e36e45487075b3ba584b023fa3974"
+    "sha256": "127f32a7ccf10071cae424fd65151be871e5f8078fbf650023d3f11f8d2f8140"
   },
   "root_incremental_receipt": {
     "path": ".work/root-paired-half-log-incremental-4-terminal.json",

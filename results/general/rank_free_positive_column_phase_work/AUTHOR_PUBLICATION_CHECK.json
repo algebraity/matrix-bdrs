@@ -4,7 +4,7 @@
   "status": "PASS_FINAL_POST_FREEZE_SOURCES_EXACT_COPIES_ALL_PRIOR_PINS_AND_LOCAL_LINKS",
   "manifest": {
     "path": "results/general/rank_free_positive_column_phase_work/ANALYTIC_SOURCE_MANIFEST.json",
-    "sha256": "8dcb83c4681708b94620c3bac4952031799637a701e3fa3dba8d0b3ff64b10d2",
+    "sha256": "a80662d3281232e67a51c06c92dc55b726b84917e86ba5dbf27886fdd9a95d1d",
     "lines": 261
   },
   "frozen_files_authenticated": 12,

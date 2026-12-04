@@ -27,22 +27,22 @@
   ],
   "actual_dependencies_and_installed_api_pins": [
     {
-      "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/ClusterPt.lean",
+      "path": ".lean/.lake/packages/mathlib/Mathlib/Topology/ClusterPt.lean",
       "sha256": "97256f9659e179ee0327e4601d3d1e01b520f0d5b8981849a0cd0d97b907c848",
       "lines": 361
     },
     {
-      "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Dynamics/FixedPoints/Topology.lean",
+      "path": ".lean/.lake/packages/mathlib/Mathlib/Dynamics/FixedPoints/Topology.lean",
       "sha256": "08fc9c950a0c8efc502d91c3fd49811c40e5b360946d0b4f135a9802c6d8e314",
       "lines": 43
     },
     {
-      "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/Instances/Nat.lean",
+      "path": ".lean/.lake/packages/mathlib/Mathlib/Topology/Instances/Nat.lean",
       "sha256": "7be8e6e7de6947007d163dddfbb044044e3d707056dcece1f222d5e237be188c",
       "lines": 69
     },
     {
-      "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Order/Filter/AtTopBot/Basic.lean",
+      "path": ".lean/.lake/packages/mathlib/Mathlib/Order/Filter/AtTopBot/Basic.lean",
       "sha256": "936dd41357a7cf62d95006ec15d8b38d259a3f9df3214d108ee4b856b005260e",
       "lines": 402
     }

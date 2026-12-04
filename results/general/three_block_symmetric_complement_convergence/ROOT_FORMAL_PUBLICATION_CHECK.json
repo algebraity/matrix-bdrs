@@ -1,12 +1,12 @@
 {
   "recorded_utc": "2026-11-17T08:33:15.409721+00:00",
   "status": "PASS_COMPLETE_FORMAL_PUBLICATION_SOURCE_FINAL_RECEIPTS_DOCUMENTS_AND_NAVIGATION",
-  "manifest_sha256": "8aef531f417cfd7bbe7685e2e9d5d66c7949e368f9e1df7805fa0cef18a042cd",
+  "manifest_sha256": "ddc5ff471a7c8486647770fb15285cf4f4969b48433be10c417327822b5285b4",
   "all183_frozen_pins_held": true,
   "both_author_and_root_final_gates_closed": true,
   "new_documents": {
     "results/general/three_block_symmetric_complement_convergence/FORMAL_REPORT.md": "d9c4a8927989bc49381be782d9ac303029fa2803807a1a7f61c9ba6d2c54a56a",
-    "results/general/three_block_symmetric_complement_convergence/LEAN_AUDIT.md": "99da9531550749011d0eff74a58eb14bab8b7080b5c8496763c4dd229d304c6a",
+    "results/general/three_block_symmetric_complement_convergence/LEAN_AUDIT.md": "8bfb04e3de0ed4230a035963fb8aa77995f380f82e4009c81ab97d0d109dfd17",
     "proofs/general/three_block_symmetric_complement_convergence/VERIFICATION.md": "36065b96f29ce9f7772af8b0199c066c0755234d46542f6d38f3106a84bbcaee"
   },
   "local_links_checked": [

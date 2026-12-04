@@ -35,9 +35,9 @@
     "lean/3x3/symmetric_complement_convergence/ComplementOriginalConvergence.lean": "38ee00243a63383d0ce7b8f822e04aef1dd334ff06ef57bfe4ca24737ae30b46"
   },
   "installed_api_source_pins": {
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/MeanValue.lean": "0f10e5afeb80809192b023486b09e98939d0a6bd0920ab3882bddb41a715d947",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/Constructions.lean": "4b6e07959c1ac69c061384ddfd4ae7142991051f36afd30e130c1e02331b70aa",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/Compactness/Compact.lean": "7ef84d960ea9d82555538957ff85cdfefd5e1814f626e95d5477810450c2cfd6"
+    ".lean/.lake/packages/mathlib/Mathlib/Analysis/Calculus/MeanValue.lean": "0f10e5afeb80809192b023486b09e98939d0a6bd0920ab3882bddb41a715d947",
+    ".lean/.lake/packages/mathlib/Mathlib/Topology/Constructions.lean": "4b6e07959c1ac69c061384ddfd4ae7142991051f36afd30e130c1e02331b70aa",
+    ".lean/.lake/packages/mathlib/Mathlib/Topology/Compactness/Compact.lean": "7ef84d960ea9d82555538957ff85cdfefd5e1814f626e95d5477810450c2cfd6"
   },
   "analytic_source": {
     "path": "proofs/general/symmetric_complement_neighborhood_convergence/PROOF.md",

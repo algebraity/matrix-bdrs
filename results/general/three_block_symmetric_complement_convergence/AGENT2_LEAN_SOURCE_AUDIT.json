@@ -3,7 +3,7 @@
   "reviewer": "Agent2",
   "status": "PASS_COMPLETE_SEVEN_BODY_SEMANTIC_ACTUAL_API_CANONICAL_DRIVER_AND_FROZEN_CLOSURE_SOURCE_GATE",
   "manifest": "results/general/three_block_symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
-  "manifest_sha256": "8aef531f417cfd7bbe7685e2e9d5d66c7949e368f9e1df7805fa0cef18a042cd",
+  "manifest_sha256": "ddc5ff471a7c8486647770fb15285cf4f4969b48433be10c417327822b5285b4",
   "new_bodies_fully_read": {
     "lean/general/three_block_symmetric_complement_convergence/ThreeBlockParameters.lean": {
       "sha256": "f5328ca3f0830b6e973622993e04915237633303d76ccbeed1661b7d26014376",

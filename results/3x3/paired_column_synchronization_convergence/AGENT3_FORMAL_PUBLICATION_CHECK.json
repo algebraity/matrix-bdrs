@@ -1,14 +1,14 @@
 {
   "status": "PASS_SEPARATE_FORMAL_PUBLICATION_AND_FROZEN_SOURCE_SCOPE_CHECK",
   "recorded_utc": "2026-11-17T13:54:03.120398+00:00",
-  "manifest_sha256": "1f75c0bc504993c4ff167d82b903ad250d08773899772feb1723fb8b93fa130b",
+  "manifest_sha256": "4654bc2db97399ba9a4ef74e4d0cf6cf0837701b80b253ccbf13de00e0cb7bf0",
   "all155_current_source_pins_held": true,
   "all18_analytic_pins_held": true,
   "prior1292_held": true,
   "README_held": true,
   "new_docs": {
     "results/3x3/paired_column_synchronization_convergence/FORMAL_REPORT.md": "13683288e658d80d52087dfd1b01c5cf8ceac9b85ec44d5132d0c56a2d7952b0",
-    "results/3x3/paired_column_synchronization_convergence/LEAN_AUDIT.md": "9687451e316ca7850ec78212910309d0e8a273b9deacd20c662761dc225b64bc"
+    "results/3x3/paired_column_synchronization_convergence/LEAN_AUDIT.md": "8953e5676ab0905a4053f7dfe4d5bc7ea4d894f699e2f4ab56b4024deca96536"
   },
   "all_local_links": [
     {
@@ -128,8 +128,8 @@
     }
   ],
   "link_count": 23,
-  "author_final_gate": "10bb909c70f7925beb49cd457c1d32f6fc2497787dcf2ce4900f3090e05d37c4",
-  "root_final_gate": "598dc60f657a114feaa26e47c445a364f8c6e1e421dbf031143b61399e5a9704",
+  "author_final_gate": "371c5f51959d985d8dd7f8d3e3e369fb56232e0398daadd0a7759287bf2988be",
+  "root_final_gate": "1d44272003310af8d0fdd93d99e63ccddd69cae72cbc035afe3d1fa73aaaebcb",
   "own_live_handles": [],
   "both_actual_consumed_zero_handles": [
     49491,

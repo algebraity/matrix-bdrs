@@ -15,7 +15,7 @@
     },
     {
       "path": "results/4xn/temporal_row_compression/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "341c3e3f4fdae9ed607dd8f078d42680d14eb5b62868f89bf9fe96b58de3db72",
+      "sha256": "a228f009b3ea3d5c7b46c70143e552bcc1a93cafb4390180e6e9ec2c5344b932",
       "lines": 268
     },
     {
@@ -47,7 +47,7 @@
   },
   "initial_author_archive": {
     "path": ".work/agent4-four-row-vanishing-null-transport-source-check-initial-3828baaf.json",
-    "sha256": "bac620ac0b4e806d406e8dba1b0c4029b638e4b74caa5f6e1c7540c1c9dfe4c2",
+    "sha256": "1e2e11e71bd51198380fd73d5d8c865efea4274192508a364df2285971e6fd89",
     "lines": 42
   }
 }

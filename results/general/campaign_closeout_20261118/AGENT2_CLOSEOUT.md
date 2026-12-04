@@ -21,7 +21,7 @@ Evidence labels in this report have distinct meanings:
 3. **Exact finite check or interval certificate:** the receipt proves its declared finite identities or inequalities. It does not establish a universal convergence theorem beyond its separately proved binding.
 4. **HAND / unadopted:** an algebraic lead or proposed synthesis without a complete reviewed proof body. These are retained for provenance only, not used as established lemmas.
 
-The chronological Agent2 record is [the analytic provenance ledger](/hdd/math/matrix-bdrs/results/general/provenance/AGENT2.md). At closeout preflight it had 5,353 lines and SHA-256 `548a4a86e40f0438e79c2608549f453323eaeecb901f576c57c7ab47e8940da2`. It is more detailed than this outcome-oriented handoff. This closeout does not rewrite that ledger or promote any held packet.
+The chronological Agent2 record is [the analytic provenance ledger](/hdd/math/matrix-bdrs/results/general/provenance/AGENT2.md). At closeout preflight it had 5,353 lines and SHA-256 `a548e05ebe096119ad16c440dc9de7ce5994d87741a292a13d816fb34a628a82`. It is more detailed than this outcome-oriented handoff. This closeout does not rewrite that ledger or promote any held packet.
 
 `README.md` remains byte-identical to SHA-256 `0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b`. No frozen proof, manifest, certificate, or formal source was edited for shutdown. No commit or push was made.
 

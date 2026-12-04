@@ -4,7 +4,7 @@
   "status": "PASS_FULL_SEVENTEEN_BODY_ACTUAL_MATHEMATICAL_SEMANTIC_API_DRIVER_AND_FROZEN_CLOSURE_SOURCE_GATE",
   "manifest": {
     "path": "results/general/weighted_diagonal_dominant_convergence/LEAN_SOURCE_MANIFEST.json",
-    "sha256": "b1c251027c1e561726ef6180e0852e785e7c42f99f31a9d76761cdef050e2f17"
+    "sha256": "287c14766e1c38a1417dfba369da52e84d3ce07a305faa88f9e4d9b34d0613be"
   },
   "counts": {
     "new_bodies_fully_read": 17,
@@ -53,13 +53,13 @@
     "proofs/general/weighted_diagonal_dominant_convergence/FORMAL_ROUTE.md": "8a4d0a08174d63f8735ef56951f084d612137ae3024a9aa2a55858f042e90b58",
     "proofs/general/diagonal_dominant_symmetric_convergence/TRACE_ENTROPY_INEQUALITY.md": "18ada92a2cccb2e8c6d9f8cfc119c04b763119e428d754a73a25ead533906f59",
     "proofs/general/diagonal_dominant_symmetric_convergence/PROOF.md": "0f21fad376061440afbd4252b3962781e085348c88842bc1b18591260746ff03",
-    "results/general/weighted_diagonal_dominant_convergence/ANALYTIC_SOURCE_MANIFEST.json": "dd6d79e2c6749087712d78b966f1c29be1139d35f170468e6d19d1cc19d4a429",
-    "results/general/diagonal_dominant_symmetric_convergence/ANALYTIC_SOURCE_MANIFEST.json": "f519435d9461edba05dfbb2807f0336c3213fdd29a37244a2496db63a5c41380",
-    "results/general/weighted_diagonal_dominant_convergence/AGENT3_FORMAL_ROUTE_SOURCE_CHECK.json": "5b5e39a485ff6a75fdd21e849eefc6f1548a8fd3cff312dc3415b9a8b66ba912",
-    "results/general/weighted_diagonal_dominant_convergence/ROOT_FORMAL_ROUTE_FINAL_GATES.json": "6e99ffab685c5f7cd36d468551e6c945985563533bf3f26b6e24259fe1b57b37",
-    "results/general/weighted_diagonal_dominant_convergence/ROOT_FORMAL_ROUTE_AUDIT.json": "a95aa26de1188d11ef66621b63cdedf060bf8436fe66cba59e67b334f654bcfa",
-    "results/general/weighted_diagonal_dominant_convergence/AGENT2_FORMAL_ROUTE_AUDIT.json": "3ff940b23a8458df5c143009ab4f658eb5e4f632fff13737ed39bd41bc992805",
-    "results/general/weighted_diagonal_dominant_convergence/AGENT4_FORMAL_ROUTE_AUDIT.json": "946d042dab70c6a83f9cca66455bf5d4b372df6b1e96ae18f5ed7e87ceb1cb98"
+    "results/general/weighted_diagonal_dominant_convergence/ANALYTIC_SOURCE_MANIFEST.json": "d0c7c837fca44ec88f3d1a46ed831dfc724162025d530dac5f2d9f68f3abdcb1",
+    "results/general/diagonal_dominant_symmetric_convergence/ANALYTIC_SOURCE_MANIFEST.json": "56456d7606b439ba3c6cfbd5e1fe00d002df660281f8199f6e2792a8822a33e5",
+    "results/general/weighted_diagonal_dominant_convergence/AGENT3_FORMAL_ROUTE_SOURCE_CHECK.json": "ba52fed452f9eceb5898bd09fbb1c716d5c38791ac4178bb3daa4ee0553173e9",
+    "results/general/weighted_diagonal_dominant_convergence/ROOT_FORMAL_ROUTE_FINAL_GATES.json": "038f06d939120386fc76ddc0f5aec2fc4363f0d3e501ff6d8d1296e8a542c431",
+    "results/general/weighted_diagonal_dominant_convergence/ROOT_FORMAL_ROUTE_AUDIT.json": "dab0ac88b7d2a8d46353a333986d0fabc6738a558ef9805d44497d1db7c5bab4",
+    "results/general/weighted_diagonal_dominant_convergence/AGENT2_FORMAL_ROUTE_AUDIT.json": "b9d80a9a31a6a97eee9babe8849e5e9d563ed88265a9e8bfadbca106d8762787",
+    "results/general/weighted_diagonal_dominant_convergence/AGENT4_FORMAL_ROUTE_AUDIT.json": "ab99f2243c4846917c593b239b2a8ddd8454b93dfd5efdcff4824a00943f85cb"
   },
   "dependency_order_rederived": [
     "lean/general/dynamics/Cycle.lean",
@@ -333,7 +333,7 @@
     },
     {
       "manifest": "results/general/three_block_symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
-      "sha256": "8aef531f417cfd7bbe7685e2e9d5d66c7949e368f9e1df7805fa0cef18a042cd",
+      "sha256": "ddc5ff471a7c8486647770fb15285cf4f4969b48433be10c417327822b5285b4",
       "entries_checked": 183,
       "mismatches": []
     },
@@ -345,13 +345,13 @@
     },
     {
       "manifest": "results/general/diagonal_dominant_symmetric_convergence/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "f519435d9461edba05dfbb2807f0336c3213fdd29a37244a2496db63a5c41380",
+      "sha256": "56456d7606b439ba3c6cfbd5e1fe00d002df660281f8199f6e2792a8822a33e5",
       "entries_checked": 16,
       "mismatches": []
     },
     {
       "manifest": "results/general/weighted_diagonal_dominant_convergence/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "dd6d79e2c6749087712d78b966f1c29be1139d35f170468e6d19d1cc19d4a429",
+      "sha256": "d0c7c837fca44ec88f3d1a46ed831dfc724162025d530dac5f2d9f68f3abdcb1",
       "entries_checked": 13,
       "mismatches": []
     }

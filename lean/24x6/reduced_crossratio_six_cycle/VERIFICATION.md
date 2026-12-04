@@ -10,7 +10,7 @@ takes several minutes with one Lean worker.
 
 Toolchain: Lean 4.35.0, commit
 eb6cafb7290e8bd5f2937522d8d804f58f02bafc, read-only mathlib under
-`/hdd/math/machine-proofs-omfg`. All new build artifacts remain in
+`.lean`. All new build artifacts remain in
 `.work/lean`; exact module starts and stops are appended to the Agent3 ledger.
 
 The new witness is separate from the earlier 24 by 6 witness and its

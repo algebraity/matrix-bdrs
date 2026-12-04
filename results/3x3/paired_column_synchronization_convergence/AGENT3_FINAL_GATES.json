@@ -3,7 +3,7 @@
   "status": "COMPLETE_FULL_SPECIALIZED_FORMAL_CERTIFICATION_ALL_FINAL_GATES_CLOSED",
   "manifest": {
     "path": "results/3x3/paired_column_synchronization_convergence/LEAN_SOURCE_MANIFEST.json",
-    "sha256": "1f75c0bc504993c4ff167d82b903ad250d08773899772feb1723fb8b93fa130b"
+    "sha256": "4654bc2db97399ba9a4ef74e4d0cf6cf0837701b80b253ccbf13de00e0cb7bf0"
   },
   "counts": {
     "new_bodies": 11,
@@ -25,16 +25,16 @@
   "all_raw_reports_allowed": true,
   "all36_named_tops_exact_Std3": true,
   "receipts": {
-    "results/3x3/paired_column_synchronization_convergence/AGENT3_LEAN_REBUILD.json": "853b21b51987e4c7ba629d7383c6144b0f1a5b1ca27317d011df2a0116d3d385",
-    "results/3x3/paired_column_synchronization_convergence/ROOT_LEAN_REBUILD.json": "588ff436ac690e176eca3b94770a5c913b73349f581a9c6b3b34712efb691c37",
-    "results/3x3/paired_column_synchronization_convergence/AGENT3_LEAN_SOURCE_AUDIT.json": "178480fbe57758bc1fe86754b77359b88ca58da3c503cf42d8167353004acdba",
-    "results/3x3/paired_column_synchronization_convergence/ROOT_LEAN_SOURCE_AUDIT.json": "e87e9cf552e9cbed4c72ae3cdcefca3bef5aad78bf67daa70a36b457a56d0659",
-    "results/3x3/paired_column_synchronization_convergence/AGENT2_LEAN_AUDIT.json": "8f3ef18ea99e895b8a9adb31db45309d04ef6a6281c7ab84787ab4a892bc116c",
-    "results/3x3/paired_column_synchronization_convergence/AGENT2_FROZEN_CHECK.json": "b5ac4c9a0d9f2001c13979514690bc48119507bcb082ea6696573bf2d80b472a",
-    "results/3x3/paired_column_synchronization_convergence/AGENT4_FINAL_SOURCE_AUDIT.json": "d3f77b73500c56ebcf6ae5fd17c38811b61f046959a8cf206b3b299e3ad00270",
-    "results/3x3/paired_column_synchronization_convergence/ROOT_FINAL_SOURCE_GATES.json": "e4facf1e6e4a10b36f6c9c455e25cff556bdc4b91dc64350601a1cef688aa52e",
-    "results/3x3/paired_column_synchronization_convergence/ROOT_FINAL_GATES.json": "598dc60f657a114feaa26e47c445a364f8c6e1e421dbf031143b61399e5a9704",
-    "results/3x3/paired_column_synchronization_convergence/AGENT3_BOTH_BUILD_RECONCILIATION.json": "7d4ccf1f3fe64b59d5d5a2228e762faca13dccb808066e73cba521abfe2a3881"
+    "results/3x3/paired_column_synchronization_convergence/AGENT3_LEAN_REBUILD.json": "2990b5ccea71453238db07142ef05cbb6641cbc88e4024745ec84fa37ed710e8",
+    "results/3x3/paired_column_synchronization_convergence/ROOT_LEAN_REBUILD.json": "267f5333bc708e89bbe3041e0c3c7a0bd0b7223b84adbace50e62cb01fb496fa",
+    "results/3x3/paired_column_synchronization_convergence/AGENT3_LEAN_SOURCE_AUDIT.json": "3c7d598b9cbf040141a8395b5bf8c8ac8698edf6344517a5900cca8bbe4ba97e",
+    "results/3x3/paired_column_synchronization_convergence/ROOT_LEAN_SOURCE_AUDIT.json": "7861c22aafd7ea3fec3cc624c385e5e47b350e615db6033ea72be85d0336c18c",
+    "results/3x3/paired_column_synchronization_convergence/AGENT2_LEAN_AUDIT.json": "c6b20e96d72937b340a1cbb97d04ef6130467bff2498f2799871086f39307c84",
+    "results/3x3/paired_column_synchronization_convergence/AGENT2_FROZEN_CHECK.json": "0da5f1ec8137a75841e9b33b78d1d3ccf1515b59ad266268a01979164f9aa57c",
+    "results/3x3/paired_column_synchronization_convergence/AGENT4_FINAL_SOURCE_AUDIT.json": "ccf57f686cbafe1628ec1842a866f716d25a2966044c1d7009b3f3c18155357c",
+    "results/3x3/paired_column_synchronization_convergence/ROOT_FINAL_SOURCE_GATES.json": "211a7e4115b90250e3cd680a7251d139bbd5ca1f520807ab835cea957bee6eca",
+    "results/3x3/paired_column_synchronization_convergence/ROOT_FINAL_GATES.json": "1d44272003310af8d0fdd93d99e63ccddd69cae72cbc035afe3d1fa73aaaebcb",
+    "results/3x3/paired_column_synchronization_convergence/AGENT3_BOTH_BUILD_RECONCILIATION.json": "1c12c02242d3ece8303a9041886356f34e82a61e3b1fd5faa957434a7a91b14a"
   },
   "old1292_andREADME_held": true,
   "new_source_edit_or_extra_incremental_compile_after_freeze": false,

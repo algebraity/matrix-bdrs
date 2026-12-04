@@ -4,7 +4,7 @@
   "status": "PASS_FULL_PUBLIC_REPORT_VERIFICATION_SEMANTICS_AND_BYTE_IDENTICAL_PREVIOUSLY_FULL_REVIEWED_THREE_PROOFS_ALL19_PINS",
   "manifest": {
     "path": "results/general/proximal_quiet_entry/ANALYTIC_SOURCE_MANIFEST.json",
-    "sha256": "22d02541a428d10003d3c29bcefa9edab40cad1814b9517bf617b81cd48410b8"
+    "sha256": "b16a41cea0487a516e34f8dfc12174a62906d89efe5805aa18faeb8a5b004923"
   },
   "all19_manifest_pins_held": true,
   "public_private_byte_identity": {

@@ -46,11 +46,11 @@
       "sha256": "bae65ded76f1a5563305df1d1fb1a59265cddf453f084a6c201de5c503ba88a2"
     },
     {
-      "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean",
+      "path": ".lean/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean",
       "sha256": "11c6334aeb0f1a4919fce9e9b4b3a4cc65d53e3f19e65b02ae79d215f07aee4d"
     },
     {
-      "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Pow/Real.lean",
+      "path": ".lean/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Pow/Real.lean",
       "sha256": "f8a26d662fb7966fa5b45aef95c8d7cf0383c9921fa3e9ee1cd2c41561e9fbfd"
     }
   ],

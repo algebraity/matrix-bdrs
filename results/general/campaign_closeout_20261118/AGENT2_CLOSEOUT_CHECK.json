@@ -6,7 +6,7 @@
   "hard_deadline_utc": "2026-11-18 00:50:25 UTC",
   "report": {
     "path": "results/general/campaign_closeout_20261118/AGENT2_CLOSEOUT.md",
-    "sha256": "2645005802e9c3a55b4e6e5621141061452826d1625a6e85e699acb47ccfc379",
+    "sha256": "4677b18cc86eacaef7e6bfe6738a8769cb8ab54b1cf3b31bacbe0034a07cce83",
     "lines": 242,
     "words": 5738
   },
@@ -455,7 +455,7 @@
     },
     {
       "path": "results/general/diagonal_dominant_symmetric_convergence/FORMAL_REPORT.md",
-      "sha256": "1feb013dda8cf57d6f6b2d23bc8b81f44fab483fe2b73fb344abcdc3fb4d1f96",
+      "sha256": "a0bd2c51c7080e843cb28312f514e1838fb366c3cf6ae1c5f1d46f53d519711c",
       "bytes": 2328
     },
     {
@@ -480,7 +480,7 @@
     },
     {
       "path": "results/general/provenance/AGENT2.md",
-      "sha256": "548a4a86e40f0438e79c2608549f453323eaeecb901f576c57c7ab47e8940da2",
+      "sha256": "a548e05ebe096119ad16c440dc9de7ce5994d87741a292a13d816fb34a628a82",
       "bytes": 324950
     },
     {

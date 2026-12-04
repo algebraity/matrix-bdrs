@@ -21,7 +21,7 @@
     "W continuity follows derivedV continuity and Y8Lip; translated candidate proves both endpoint support orientations"
   ],
   "installed_api": {
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/MetricSpace/Contracting.lean": "078df008c514927dd5f581a458cf95f5d66823f5324173db816ddbd1bf4ebcc5"
+    ".lean/.lake/packages/mathlib/Mathlib/Topology/MetricSpace/Contracting.lean": "078df008c514927dd5f581a458cf95f5d66823f5324173db816ddbd1bf4ebcc5"
   },
   "dependency": {
     "lean/3x3/diagonal_trace_convergence/TraceCentered.lean": "874204ca4688ad4b8902c07f2a1a132e9d8ee045b97d16b24c1493417d3adb24"

@@ -1,19 +1,19 @@
 {
   "recorded_utc": "2026-11-17T09:42:13.647371+00:00",
   "status": "CLOSED_ALL_FULL_SOURCE_BODY_API_GATES_AND_TWO_INDEPENDENT_WHOLE_EMPTY_PROJECT_CACHE_KERNEL_BUILDS",
-  "manifest_sha256": "b1c251027c1e561726ef6180e0852e785e7c42f99f31a9d76761cdef050e2f17",
+  "manifest_sha256": "287c14766e1c38a1417dfba369da52e84d3ce07a305faa88f9e4d9b34d0613be",
   "scope": "ANY finite nonempty label type, arbitrary positive REAL probability weights c, b>=0 and C>0: literal H_ij=c_j+b*delta_ij at BOTH ORIGINAL targets C*c, EVERY positive original auxiliary and ALL positive cumulative pairs converge. Derives exact SAME-H limit C*c_i*H_ij/(1+b), positive factors and BOTH original margins. Exact arbitrary positive row/column gauges, heterogeneous symmetric J+diag(beta_i) at matching targets proportional1/beta_i, and literal uniform J+b_uniform I on ANY finite dimension are unconditional clients. Full ordinary rank is DERIVED for b>0. No supplied scalar/energy/inverse/entry/compactness/decay/velocity/work/budget/future-history or rank-only premise. No independent arbitrary targets or unrestricted positive-kernel convergence claim.",
   "source_gates": {
     "ROOT_LEAN_SOURCE_AUDIT.json": {
-      "sha256": "ec3d7c752ab36af2f29fcac125435cda71ec45ff8b8e3222a2fee71d5a586df2",
+      "sha256": "e2d7357388f9a572f088f0690b17aa9979213713fb68870f9c939476a0adee19",
       "status": "PASS_FULL_SEVENTEEN_FINAL_BODY_1915_LINE_MATHEMATICAL_ACTUAL_API_SCOPE_AND_DRIVER_GATE"
     },
     "AGENT2_LEAN_SOURCE_AUDIT.json": {
-      "sha256": "65009b38e0c90d9bf11e3dc90868538bd9617a8243ae15460257abe87d658b7e",
+      "sha256": "bf6e0af6ae1252d1c771ad913b31587062f1a4102e02bf8bad2d63ed9dd433a1",
       "status": "PASS_FULL_SEVENTEEN_BODY_ACTUAL_MATHEMATICAL_SEMANTIC_API_DRIVER_AND_FROZEN_CLOSURE_SOURCE_GATE"
     },
     "AGENT4_LEAN_AUDIT.json": {
-      "sha256": "f20f64d61b129c440917e37f2191279caa452d2645be3332d168f113ae514345",
+      "sha256": "a257ef3161a8c674d982091026055f1a19c3e5ee11107fa6a2912efd23d0f3ef",
       "status": "FULL_FINAL_SOURCE_BODY_API_HASH_IMPORT_DRIVER_SCOPE_PASS_COLD_BUILDS_SEPARATE"
     }
   },
@@ -636,8 +636,8 @@
   "README_held": true,
   "root_live_handles": [],
   "whole_rebuild_receipt_pins": {
-    "ROOT_LEAN_REBUILD.json": "32e84b6d1f7ae4d45320e72835acce7b714b95442b66fa163de1218331827ca8",
-    "AGENT3_LEAN_REBUILD.json": "9c045f6765004a104ee425ba3364d8f7b83abd1f4639e55f4d8d36c5d995ee8c"
+    "ROOT_LEAN_REBUILD.json": "3cde3d2838f6b3c9b9a973ebd082f88aa5c13665bb7afa691065c7af273dc5fd",
+    "AGENT3_LEAN_REBUILD.json": "18eb7749bc9ecc4b0b21d88a0287b5bf523de39d574eef5f1c2c3edb7d9ed209"
   },
   "overall_research_goal": "ACTIVE; unrestricted positive3x3/3xn/mx3 remains OPEN."
 }

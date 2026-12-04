@@ -8,7 +8,7 @@ Reproduce from source with
 
 Toolchain: Lean 4.35.0, commit
 eb6cafb7290e8bd5f2937522d8d804f58f02bafc; read-only mathlib from
-`/hdd/math/machine-proofs-omfg`. The generic checker supports path overrides,
+`.lean`. The generic checker supports path overrides,
 uses one worker per module, and puts all new build artifacts in `.work/lean`.
 Exact module start/stop events are recorded in the Agent3 provenance ledger.
 

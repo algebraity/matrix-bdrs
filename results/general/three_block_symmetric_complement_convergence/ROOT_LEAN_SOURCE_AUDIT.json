@@ -2,7 +2,7 @@
   "recorded_utc": "2026-11-17T08:13:11.092750+00:00",
   "reviewer": "Root",
   "status": "PASS_FULL_ALL_SEVEN_FINAL_BODIES_MATH_ACTUAL_API_SOURCE_HASH_DRIVER_AND_SAME_ORIGINAL_SEMANTIC_GATE",
-  "manifest_sha256": "8aef531f417cfd7bbe7685e2e9d5d66c7949e368f9e1df7805fa0cef18a042cd",
+  "manifest_sha256": "ddc5ff471a7c8486647770fb15285cf4f4969b48433be10c417327822b5285b4",
   "new_bodies_fully_read": [
     {
       "path": "lean/general/three_block_symmetric_complement_convergence/ThreeBlockParameters.lean",

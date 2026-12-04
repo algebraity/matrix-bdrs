@@ -1,7 +1,7 @@
 # Semantic and runtime audit
 
 The final [frozen manifest](LEAN_SOURCE_MANIFEST.json) is
-`1f75c0bc504993c4ff167d82b903ad250d08773899772feb1723fb8b93fa130b`.
+`4654bc2db97399ba9a4ef74e4d0cf6cf0837701b80b253ccbf13de00e0cb7bf0`.
 It contains eleven new bodies with 1,523 lines and their complete
 136-module local-import closure. All 155 pinned files, 205 actual import
 edges, 36 named prints, 125 inherited bodies and 1,292 prior frozen

@@ -9,7 +9,7 @@
   },
   "dependency_packet": {
     "path": "results/3x3/directed_path_strict_endpoint_payment/ANALYTIC_SOURCE_MANIFEST.json",
-    "sha256": "117ef1464af3df155323fd3d12f0aefa9ae15d0728ccc51351b5b7cac56a2e61",
+    "sha256": "fb78502fe0556a6ab54f26806e7bfcc667beef8338773db4136ab1b9217850ce",
     "all25_source_pins_held": true
   },
   "full_mathematical_checks": [

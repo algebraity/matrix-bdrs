@@ -18,9 +18,9 @@
     "lean/general/marginal_overlap_convergence/Oscillation.lean": "45be416513c57ef00931e0c0bd24d453775fd1b5b66f95fa9276f11506d70a93"
   },
   "installed_primary_Mathlib_sources_read": {
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean": "11c6334aeb0f1a4919fce9e9b4b3a4cc65d53e3f19e65b02ae79d215f07aee4d",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Monotone.lean": "cc86b11ae2a04812ea9e4c80a63d38e3ba0b9d4c3f5962bcf281439f0fc88f7b",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Pow/Real.lean": "f8a26d662fb7966fa5b45aef95c8d7cf0383c9921fa3e9ee1cd2c41561e9fbfd"
+    ".lean/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean": "11c6334aeb0f1a4919fce9e9b4b3a4cc65d53e3f19e65b02ae79d215f07aee4d",
+    ".lean/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Monotone.lean": "cc86b11ae2a04812ea9e4c80a63d38e3ba0b9d4c3f5962bcf281439f0fc88f7b",
+    ".lean/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Pow/Real.lean": "f8a26d662fb7966fa5b45aef95c8d7cf0383c9921fa3e9ee1cd2c41561e9fbfd"
   },
   "all_prior_pins": [
     {

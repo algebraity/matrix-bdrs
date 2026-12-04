@@ -4,7 +4,7 @@
   "status": "PASS_PUBLISHED_FOUR_PROOF_COPY_IDENTITY_ALL12_PEER_GATES_AND_SCOPE_REVIEW",
   "manifest": {
     "path": "results/3x3/directed_path_coercive_scattering/ANALYTIC_SOURCE_MANIFEST.json",
-    "sha256": "8d58750eb14174c0677c83a7a5b88c647f82f157a385cab375a031be25a381ae",
+    "sha256": "4a1b6332e488db6ec49e5757c1681385270ae1cdac7697ed3e87473e53193618",
     "entries": 24
   },
   "canonical_private_body_copies": 4,

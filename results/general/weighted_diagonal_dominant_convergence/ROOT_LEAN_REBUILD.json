@@ -3,7 +3,7 @@
   "started_utc": "2026-11-17T09:39:20.017589+00:00",
   "stopped_utc": "2026-11-17T09:41:04.765706+00:00",
   "driver_process_exit_code": 0,
-  "manifest_sha256": "b1c251027c1e561726ef6180e0852e785e7c42f99f31a9d76761cdef050e2f17",
+  "manifest_sha256": "287c14766e1c38a1417dfba369da52e84d3ce07a305faa88f9e4d9b34d0613be",
   "files_checked": 41,
   "all_main_and_copied_hashes_match": true,
   "fresh_project_cache": "/hdd/math/matrix-bdrs/.work/root-weighted-cold-20261117/.work/lean",

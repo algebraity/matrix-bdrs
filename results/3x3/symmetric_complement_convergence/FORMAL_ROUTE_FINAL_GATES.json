@@ -5,7 +5,7 @@
   "route_sha256": "afd0b926f12643bf561860e496f790c424a774903c0107e802aa3364b73052fd",
   "route_sections": 12,
   "route_lines": 520,
-  "source_manifest_sha256": "c6c1e98303837482522df13f4ad1dee61e1731b5128fb8076a10c6de3ab09f32",
+  "source_manifest_sha256": "6552237002965e77938520596b0c0449c4ae759f2f19dabec857f76f14724e7a",
   "gates": {
     "ROOT_FORMAL_ROUTE_AUDIT.json": {
       "sha256": "a343101ad8d5fdb42bf2e316a63180ef593698a4a44a01e9dfa5cc54f97b349f",

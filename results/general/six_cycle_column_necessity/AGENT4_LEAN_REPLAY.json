@@ -2,7 +2,7 @@
   "status": "PASS",
   "started_utc": "2026-11-16T05:28:04.591555+00:00",
   "stopped_utc": "2026-11-16T05:28:43.291869+00:00",
-  "compiler": "/hdd/math/machine-proofs-omfg/.tools/lean-4.35.0-linux/bin/lean",
+  "compiler": ".lean/.tools/lean-4.35.0-linux/bin/lean",
   "fresh_build_directory": ".work/agent4_literature/six_column_lean_0527",
   "modules_rebuilt": 10,
   "thread_limit_per_compiler": 1,

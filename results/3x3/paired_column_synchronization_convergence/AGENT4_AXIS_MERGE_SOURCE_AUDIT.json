@@ -12,7 +12,7 @@
   },
   "before_code_gates": {
     "path": "results/3x3/paired_column_synchronization_convergence/ROOT_FORMAL_ROUTE_FINAL_GATES.json",
-    "sha256": "620a2da9f2dbd7ed971e1d4c04deb38705e64c1a36c8ebc134d243c15b80d4be"
+    "sha256": "8a114010ac840b72604c3e16480f3107ebd4ac7aabcaf350d7242b2b7548f807"
   },
   "checks": [
     "Every240line body and full SectorParameters dependency directly read; actual finite nonempty row type generic, column types literallyFin3/Fin2.",

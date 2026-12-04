@@ -11,15 +11,15 @@
   ],
   "pins": [
     {
-      "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean",
+      "path": ".lean/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean",
       "sha256": "3a2bb690305c3345d6c99ee2a4fcb104e3759a178f1fac41db5e721106ca14b8"
     },
     {
-      "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean",
+      "path": ".lean/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean",
       "sha256": "85ca810c4adc1236fa7d057ff48cf7ae69d2bacf1ac2413b02ba9ac530de1e0b"
     },
     {
-      "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+      "path": ".lean/.lake/packages/mathlib/Mathlib/Analysis/InnerProductSpace/PiL2.lean",
       "sha256": "09f7411be71df0ce97a761db4551b3d9cf090fd5d771492a570dfa8b6c1de57a"
     }
   ],

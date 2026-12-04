@@ -18,7 +18,7 @@
     "results/2xn/global_arc_reflection/CHORD_GLOBAL_REPORT.md": "5ccd98bebd5e72ae39537bdc0323c701af1462066766ff09d23297180efac05b",
     "results/2xn/global_arc_reflection/CHORD_LEAN_SOURCE_MANIFEST.json": "26a2170fecbc88d0baa4973f6e09474677a8aac2b58b22fa64953ce75cb17ae1",
     "proofs/4xn/vanishing_temporal_null_convergence/PROOF.md": "fca4ae0aa6d03785749e3aa10c5f0076211f961b68d4b5f730d20bfd7ca82e43",
-    "results/general/row_clock_convergence_reductions/ANALYTIC_SOURCE_MANIFEST.json": "ec79889423c61fa7fc0aa3224bfe3a575b5e2f9ca703e0f6254001f29d430beb",
+    "results/general/row_clock_convergence_reductions/ANALYTIC_SOURCE_MANIFEST.json": "fbef7dc97f1ef7b1e14ab699f0b122dac878f76e2e79c8d092909f6b00dccf00",
     "results/general/row_clock_convergence_reductions/FINAL_MATH_GATES.json": "c31c3c26acd4628b39dad7c24ca4cd7b91e1c91bf688fa5bec39d7c99ae04a0d"
   },
   "source_aliases": {
@@ -47,7 +47,7 @@
     },
     {
       "path": "results/general/row_clock_convergence_reductions/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "ec79889423c61fa7fc0aa3224bfe3a575b5e2f9ca703e0f6254001f29d430beb"
+      "sha256": "fbef7dc97f1ef7b1e14ab699f0b122dac878f76e2e79c8d092909f6b00dccf00"
     },
     {
       "path": "results/general/row_clock_convergence_reductions/FINAL_MATH_GATES.json",

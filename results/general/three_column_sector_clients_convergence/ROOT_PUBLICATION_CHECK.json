@@ -4,7 +4,7 @@
   "status": "PASS_FULL_INDEPENDENT_TWO_CLIENT_ANALYTIC_PUBLICATION_SOURCE_AND_SCOPE_CHECK",
   "manifest": {
     "path": "results/general/three_column_sector_clients_convergence/ANALYTIC_SOURCE_MANIFEST.json",
-    "sha256": "4ea0591ced17d96735fd6641b373b46682105825a9f7896d9109dc7d1fe50d18",
+    "sha256": "ea12f6c9f4fe56ed85d28e47abdca96b1f5caf7d2c2459d65bebe23da4a85848",
     "entries_checked": 20
   },
   "canonical_private_copies": {

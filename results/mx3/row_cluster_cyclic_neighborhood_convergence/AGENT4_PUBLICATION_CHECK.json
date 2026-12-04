@@ -4,7 +4,7 @@
   "status": "PASS_FULL_PUBLIC_REPORT_VERIFICATION_SCOPE_EXACT_COPY_FIFTEEN_PINS_AND_PRIOR_FREEZE_PUBLICATION_REVIEW",
   "manifest": {
     "path": "results/mx3/row_cluster_cyclic_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json",
-    "sha256": "b84918698119971dc7c0ecab35f04f6effaf6a81c5375bfd3c161eeb2d550fb7"
+    "sha256": "5ed5deb724f776d8e9741672240be18ada8fb91da385fae81cca6c431f7c05d6"
   },
   "files_checked": 15,
   "proof_exact_private_copy": true,
@@ -15,7 +15,7 @@
   "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
   "full_math_gate": {
     "path": ".work/agent4-row-cluster-cyclic-neighborhood-audit.json",
-    "sha256": "76059dcda304d63406435297278f873fb35ef695325c84c41142d9ed407804e2"
+    "sha256": "0b56f1fbbeb4f3e0f71a0f61fd89854b5239bc472be58c2730dd93e7a3f22464"
   },
   "scope_checks": [
     "All-start positive joint ambient neighborhood, input-dependent effective H used only at same input, actual label/concavity tail and finite-cover entry correctly described.",

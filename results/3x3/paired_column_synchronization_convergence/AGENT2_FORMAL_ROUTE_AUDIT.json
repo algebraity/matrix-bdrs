@@ -11,7 +11,7 @@
   },
   "author_receipt": {
     "path": "results/3x3/paired_column_synchronization_convergence/AGENT3_FORMAL_ROUTE_SOURCE_CHECK.json",
-    "sha256": "0c409f12c60f2a03e4df389f55c813b8d00b3bafeaa63a779a5d9c7174270db4"
+    "sha256": "7e94c99985ce473805f61256a017535c1677a094f689c8e3687331bb218407ba"
   },
   "read_scope": "Every route section/full528 body read. All23 pinned relevant project/API bodies including complete ProjectiveReduction467, PairPowers235, PairStorage123 and canonical check31 read. Installed14 source named declarations, full hypotheses and proof/body context read directly; no claim of reading unrelated Mathlib declarations.",
   "full_section_checks": [
@@ -238,72 +238,72 @@
     ],
     "installed_api_pins": [
       {
-        "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/LinearAlgebra/Matrix/Rank.lean",
+        "path": ".lean/.lake/packages/mathlib/Mathlib/LinearAlgebra/Matrix/Rank.lean",
         "sha256": "0df19925c641b9d3bbec179130c5af54be7efa28955a668447e0cb51d451a284",
         "matches": true
       },
       {
-        "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/Compactness/Compact.lean",
+        "path": ".lean/.lake/packages/mathlib/Mathlib/Topology/Compactness/Compact.lean",
         "sha256": "7ef84d960ea9d82555538957ff85cdfefd5e1814f626e95d5477810450c2cfd6",
         "matches": true
       },
       {
-        "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/ClusterPt.lean",
+        "path": ".lean/.lake/packages/mathlib/Mathlib/Topology/ClusterPt.lean",
         "sha256": "97256f9659e179ee0327e4601d3d1e01b520f0d5b8981849a0cd0d97b907c848",
         "matches": true
       },
       {
-        "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/MeanValue.lean",
+        "path": ".lean/.lake/packages/mathlib/Mathlib/Analysis/Calculus/MeanValue.lean",
         "sha256": "0f10e5afeb80809192b023486b09e98939d0a6bd0920ab3882bddb41a715d947",
         "matches": true
       },
       {
-        "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Deriv.lean",
+        "path": ".lean/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Deriv.lean",
         "sha256": "09eb4a39077348d27168fdfaf02db61120690e1b87fc5d6c42fdd0c49aad994e",
         "matches": true
       },
       {
-        "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean",
+        "path": ".lean/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean",
         "sha256": "11c6334aeb0f1a4919fce9e9b4b3a4cc65d53e3f19e65b02ae79d215f07aee4d",
         "matches": true
       },
       {
-        "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/ExpDeriv.lean",
+        "path": ".lean/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/ExpDeriv.lean",
         "sha256": "318f03e493c1bcd208cb26130c455faf83db927659c0d9d672df56f33a9da351",
         "matches": true
       },
       {
-        "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/Inv.lean",
+        "path": ".lean/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/Inv.lean",
         "sha256": "97bf4871f60ae5571aa9e1f84be6ccdc5bb7dfbfee5517fb7c927e9d5591947d",
         "matches": true
       },
       {
-        "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/Mul.lean",
+        "path": ".lean/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/Mul.lean",
         "sha256": "16d6196abd7f8ecc721b31498c65180fb07483dd305e48224db1537e94bd60cf",
         "matches": true
       },
       {
-        "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Real/Sqrt.lean",
+        "path": ".lean/.lake/packages/mathlib/Mathlib/Analysis/Real/Sqrt.lean",
         "sha256": "1f19e1d6722b2f51c2cd676d0b28ede856c7915ac815b597cef4b3919040c204",
         "matches": true
       },
       {
-        "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Algebra/BigOperators/Group/Finset/Defs.lean",
+        "path": ".lean/.lake/packages/mathlib/Mathlib/Algebra/BigOperators/Group/Finset/Defs.lean",
         "sha256": "b39f19daf0988119572dc908b7d70c9b1b0a7c597f61e3f217acf2d8ed69ccd9",
         "matches": true
       },
       {
-        "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Order/Filter/AtTopBot/Basic.lean",
+        "path": ".lean/.lake/packages/mathlib/Mathlib/Order/Filter/AtTopBot/Basic.lean",
         "sha256": "936dd41357a7cf62d95006ec15d8b38d259a3f9df3214d108ee4b856b005260e",
         "matches": true
       },
       {
-        "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Logic/Function/Iterate.lean",
+        "path": ".lean/.lake/packages/mathlib/Mathlib/Logic/Function/Iterate.lean",
         "sha256": "b924373d6688ac3cde2e489a248c939650db59da633e0facccda01dd3882e5de",
         "matches": true
       },
       {
-        "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecificLimits/Basic.lean",
+        "path": ".lean/.lake/packages/mathlib/Mathlib/Analysis/SpecificLimits/Basic.lean",
         "sha256": "7a5d61c23552efa7618812a47172581188948b067b59ec581f18e517b819c969",
         "matches": true
       }
@@ -366,7 +366,7 @@
     },
     {
       "manifest": "results/general/three_block_symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
-      "sha256": "8aef531f417cfd7bbe7685e2e9d5d66c7949e368f9e1df7805fa0cef18a042cd",
+      "sha256": "ddc5ff471a7c8486647770fb15285cf4f4969b48433be10c417327822b5285b4",
       "entries_checked": 183,
       "mismatches": []
     },
@@ -378,19 +378,19 @@
     },
     {
       "manifest": "results/general/diagonal_dominant_symmetric_convergence/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "f519435d9461edba05dfbb2807f0336c3213fdd29a37244a2496db63a5c41380",
+      "sha256": "56456d7606b439ba3c6cfbd5e1fe00d002df660281f8199f6e2792a8822a33e5",
       "entries_checked": 16,
       "mismatches": []
     },
     {
       "manifest": "results/general/weighted_diagonal_dominant_convergence/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "dd6d79e2c6749087712d78b966f1c29be1139d35f170468e6d19d1cc19d4a429",
+      "sha256": "d0c7c837fca44ec88f3d1a46ed831dfc724162025d530dac5f2d9f68f3abdcb1",
       "entries_checked": 13,
       "mismatches": []
     },
     {
       "manifest": "results/general/weighted_diagonal_dominant_convergence/LEAN_SOURCE_MANIFEST.json",
-      "sha256": "b1c251027c1e561726ef6180e0852e785e7c42f99f31a9d76761cdef050e2f17",
+      "sha256": "287c14766e1c38a1417dfba369da52e84d3ce07a305faa88f9e4d9b34d0613be",
       "entries_checked": 41,
       "mismatches": []
     },
@@ -402,25 +402,25 @@
     },
     {
       "manifest": "results/general/weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json",
-      "sha256": "0b99faec6905966a35e29d5e2e5daced99203709885ecdbd607d2c3870132533",
+      "sha256": "9277b434da1380b720de1adfafe7af4a939d2e9b5943d160dfd7390869201900",
       "entries_checked": 166,
       "mismatches": []
     },
     {
       "manifest": "results/general/proximal_quiet_entry/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "22d02541a428d10003d3c29bcefa9edab40cad1814b9517bf617b81cd48410b8",
+      "sha256": "b16a41cea0487a516e34f8dfc12174a62906d89efe5805aa18faeb8a5b004923",
       "entries_checked": 19,
       "mismatches": []
     },
     {
       "manifest": "results/3x3/directed_path_strict_endpoint_payment/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "117ef1464af3df155323fd3d12f0aefa9ae15d0728ccc51351b5b7cac56a2e61",
+      "sha256": "fb78502fe0556a6ab54f26806e7bfcc667beef8338773db4136ab1b9217850ce",
       "entries_checked": 25,
       "mismatches": []
     },
     {
       "manifest": "results/3x3/paired_column_synchronization_convergence/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "a04c239736f3f3c93c0c781be68f09611d56abf4c0cd2605b6914549149f5792",
+      "sha256": "e51003c3ca3e758e7d9e0162d0f254caedd099a3ff7c414ed992db08087f85c2",
       "entries_checked": 18,
       "mismatches": []
     }

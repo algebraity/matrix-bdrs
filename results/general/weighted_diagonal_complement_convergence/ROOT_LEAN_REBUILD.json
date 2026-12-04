@@ -3,7 +3,7 @@
   "started_utc": "2026-11-17T10:34:43.863729+00:00",
   "stopped_utc": "2026-11-17T10:43:43.937261+00:00",
   "driver_process_exit_code": 0,
-  "manifest_sha256": "0b99faec6905966a35e29d5e2e5daced99203709885ecdbd607d2c3870132533",
+  "manifest_sha256": "9277b434da1380b720de1adfafe7af4a939d2e9b5943d160dfd7390869201900",
   "files_checked": 166,
   "all_main_and_copied_hashes_match": true,
   "fresh_project_cache": "/hdd/math/matrix-bdrs/.work/root-weighted-complement-cold-20261117/.work/lean",

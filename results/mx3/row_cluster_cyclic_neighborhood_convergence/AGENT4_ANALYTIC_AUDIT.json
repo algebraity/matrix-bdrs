@@ -14,7 +14,7 @@
     "proofs/3x3/circulant_uniform_history_absorber/PROOF.md": "18bda7975c8d7504da0eb3c7ba4bad74dce42ab1425988458b79dcc29dfb8679",
     "proofs/3x3/symmetric_complement_convergence/PROOF.md": "52b6b36b8a8f8ab72dfac0c9177b77d6b9488b5161022d61d916d5b66908dbdd",
     "lean/general/projective_reduction/ProjectiveReduction.lean": "5c5dda3f0da2b633b26a60a815f1f29b168618680a4b405c63f7ce76942dcff8",
-    "results/3x3/cyclic_boundary_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json": "5dcd21f98b7dcfcb8bdfa5cc159e2ebfd6723ace74470204df5140994e300a38"
+    "results/3x3/cyclic_boundary_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json": "752db74c1633f4272b03d59353091fb6bee42a7e46af1f6a62896c1f840aaaa1"
   },
   "full_independent_checks": [
     "Finite surjective row grouping and positive rstar group masses1 give literal rectangular row-lift Kstar and exact total3 targets. Final theorem is ambient-open positive physical intersection, not all m-by-3.",

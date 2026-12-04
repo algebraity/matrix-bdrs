@@ -4,7 +4,7 @@
   "status": "PASS_FULL_SEVEN_NEW_BODY_685_LINE_SEMANTIC_AND_ACTUAL_API_SOURCE_GATE",
   "manifest": {
     "path": "results/general/three_block_symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
-    "sha256": "8aef531f417cfd7bbe7685e2e9d5d66c7949e368f9e1df7805fa0cef18a042cd"
+    "sha256": "ddc5ff471a7c8486647770fb15285cf4f4969b48433be10c417327822b5285b4"
   },
   "scope": "ALL finite positive three-block complementary lifts H_ij=d_i*(J-aI)_(pi(i),tau(j))*e_j with surjective blocks,0<=a<1,C>0 and six positive block target totalsC/3: DERIVES ALL actual positive-pair attraction from genuine Q2/Q3 seeds; SAME original H/v converges to explicit positive factors/Mstar with BOTH individual original margins. Ordinary rank3 derived for a>0. ONLY AFTER derived base attraction, ambient OPEN nearby convergence neighborhoods permit arbitrary positive nearby matrices/nonuniform targets at THEIR equal total and EVERY original positive auxiliary. No supplied scalar,energy,work,entry,local,future-tail or rank-only field; no a1/general positive3x3/3xn/mx3 claim.",
   "bodies": [
@@ -40,7 +40,7 @@
   "actual_API_reads": "Read held generic GroupedRows, PositiveColumnSplit finite sums, ComplementTargetScale exact common-C function equality, AnchoredLogDynamics arbitrary-pair/history/limit interfaces, ProjectiveReduction canonical seed/R1, physical_neighborhood_from_allpairs and original_converges_of_all_pairs_attracted. Installed finite matrix rank/determinant signatures match their before-code route pins.",
   "frozen_source_check": {
     "path": "results/general/three_block_symmetric_complement_convergence/AGENT4_LEAN_FROZEN_CHECK.json",
-    "sha256": "0a1e358663a05979013492dce66fa202ecd4cd150c3dc329d11ed1166d1026bd"
+    "sha256": "d1591e088fbfc8531e7c2d0ba3878f9f473cca6952658d2a7b3a78b749c11de9"
   },
   "root_helper_preread": {
     "path": "results/general/three_block_symmetric_complement_convergence/AGENT4_BLOCK_COLUMN_ALGEBRA_AUDIT.json",

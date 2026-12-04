@@ -1,0 +1,20 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Address space limit: 9765625 KiB
+Checking ReducedFourThreeReturn.lean
+'BDRS.ReducedFourThree.relativeStep_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BDRS.ReducedFourThree.stepJac_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BDRS.ReducedFourThree.scaledState_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elapsed 7.85 s, peak RSS 3875380 KiB
+Checking ReducedFourThreeStability.lean
+'BDRS.ReducedFourThree.attracting_twenty_two_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elapsed 4.47 s, peak RSS 3641480 KiB
+Checking ReducedFourThreeBasin.lean
+'BDRS.ReducedFourThree.reduced_four_three_basin' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elapsed 4.67 s, peak RSS 3629976 KiB
+Checking ReducedFourThreeSeed.lean
+'BDRS.ReducedFourThree.rational_seed_attracted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BDRS.ReducedFourThree.certified_attracting_twenty_two_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elapsed 3.89 s, peak RSS 3622728 KiB
+Checking ReducedFourThreeRationalStart.lean
+'BDRS.ReducedFourThree.rational_start_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elapsed 2.96 s, peak RSS 3616544 KiB

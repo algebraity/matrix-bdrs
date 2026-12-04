@@ -1,7 +1,7 @@
 # Complete formal audit of the actual three-block lift
 
 Status: **CLOSED**, 2026-11-17 UTC. Manifest
-`8aef531f417cfd7bbe7685e2e9d5d66c7949e368f9e1df7805fa0cef18a042cd`
+`ddc5ff471a7c8486647770fb15285cf4f4969b48433be10c417327822b5285b4`
 pins seven new bodies with 685 lines, 183 files, the exact 157-module
 dependency order, 237 local import edges and 25 named axiom reports.
 The unchanged canonical driver is

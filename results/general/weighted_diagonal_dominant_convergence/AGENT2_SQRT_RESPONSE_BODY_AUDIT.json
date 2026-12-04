@@ -14,10 +14,10 @@
     "Read owner48686 consumedEXIT0/zero diagnostic/four exactStd3 evidence without executing it. This is a component source review only, not a whole closure or independent cold."
   ],
   "installed_import_api_pins": {
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Sqrt.lean": "38c916b763ade8ed7174488bad31aee40735d03877a1bf9e540c1cf0107ec1ab",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/MeanValue.lean": "c709349e7ba8af5e2a959c1b40db6b6ba7e4b853e89afa3de30db8699d302f5d",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/Inv.lean": "97bf4871f60ae5571aa9e1f84be6ccdc5bb7dfbfee5517fb7c927e9d5591947d",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/Pow.lean": "b2781c21c39de75badfc2a305a9f848c32329e384bb9e9f3ea220b3b41ce10ea"
+    ".lean/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Sqrt.lean": "38c916b763ade8ed7174488bad31aee40735d03877a1bf9e540c1cf0107ec1ab",
+    ".lean/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/MeanValue.lean": "c709349e7ba8af5e2a959c1b40db6b6ba7e4b853e89afa3de30db8699d302f5d",
+    ".lean/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/Inv.lean": "97bf4871f60ae5571aa9e1f84be6ccdc5bb7dfbfee5517fb7c927e9d5591947d",
+    ".lean/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/Pow.lean": "b2781c21c39de75badfc2a305a9f848c32329e384bb9e9f3ea220b3b41ce10ea"
   },
   "closed_before_code_route": {
     "path": "proofs/general/weighted_diagonal_dominant_convergence/FORMAL_ROUTE.md",

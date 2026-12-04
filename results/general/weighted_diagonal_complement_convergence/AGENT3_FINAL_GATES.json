@@ -3,7 +3,7 @@
   "status": "COMPLETE_FULL_SPECIALIZED_FORMAL_CERTIFICATION_ALL_FINAL_GATES_CLOSED",
   "manifest": {
     "path": "results/general/weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json",
-    "sha256": "0b99faec6905966a35e29d5e2e5daced99203709885ecdbd607d2c3870132533"
+    "sha256": "9277b434da1380b720de1adfafe7af4a939d2e9b5943d160dfd7390869201900"
   },
   "counts": {
     "new_bodies": 20,
@@ -25,15 +25,15 @@
   "all_raw_reports_allowed": true,
   "all47_named_tops_exact_Std3": true,
   "receipts": {
-    "results/general/weighted_diagonal_complement_convergence/AGENT3_LEAN_REBUILD.json": "bed4ece338d1a905a80f534e8fc90b0cbe603958cbe71c48ba89ea8be2f7a3a6",
-    "results/general/weighted_diagonal_complement_convergence/ROOT_LEAN_REBUILD.json": "bb1e70eba8b3fedeb140b1c064907894caae31aeb9c4cb6e360c5d0621555517",
-    "results/general/weighted_diagonal_complement_convergence/AGENT3_LEAN_SOURCE_AUDIT.json": "0f4cbf6fc9e0f69987ff9dd00f86d92c632369330f65366c31c79df39137b47d",
-    "results/general/weighted_diagonal_complement_convergence/ROOT_LEAN_SOURCE_AUDIT.json": "ef897f32dab3dd1faacbf0430aebd803fba0534c5a958992f282bbc9f49de7d6",
-    "results/general/weighted_diagonal_complement_convergence/AGENT2_LEAN_SOURCE_AUDIT.json": "f08ab0ca99335c36c1ffc0d465656ee9dfdad2f7c64ab43d2e3887693899c5ce",
-    "results/general/weighted_diagonal_complement_convergence/AGENT4_LEAN_AUDIT.json": "17ca5ae0152ddfe322da2f6adfa3f03ddb85635bfe3743d9a54f941e206a4551",
-    "results/general/weighted_diagonal_complement_convergence/AGENT4_LEAN_FROZEN_CHECK.json": "38a1b1287017a9c4af09d122c35a137d947d9ecf312361e113e6bb3de49dc23e",
-    "results/general/weighted_diagonal_complement_convergence/ROOT_FINAL_GATES.json": "9d9cd17ef65a3398e5499de7c3eee241b11dbd432fadd8ee77f9d8e78b3fc33f",
-    "results/general/weighted_diagonal_complement_convergence/AGENT3_BOTH_BUILD_RECONCILIATION.json": "883a5420996f4d26eb88e25494e240bf98f704e7dda9e1b3e7a1bf261c53ff1d"
+    "results/general/weighted_diagonal_complement_convergence/AGENT3_LEAN_REBUILD.json": "b63f882bafd7b5072de12ce5137f9676e9e61143ec6f21c17979121a98a1f5e4",
+    "results/general/weighted_diagonal_complement_convergence/ROOT_LEAN_REBUILD.json": "d4b8eb555c1ba5f0691b34e05666fedab31938859b6d96f8e58d78a38a570e39",
+    "results/general/weighted_diagonal_complement_convergence/AGENT3_LEAN_SOURCE_AUDIT.json": "a6a6f0459bdea92ea1e1243f94b578e9c2b0a7f6f9aa395676649177ec9b31f5",
+    "results/general/weighted_diagonal_complement_convergence/ROOT_LEAN_SOURCE_AUDIT.json": "03660e8a2c80f94a4694e687a42eae71b9a04bcabd9024a86fe95f341bd2ea40",
+    "results/general/weighted_diagonal_complement_convergence/AGENT2_LEAN_SOURCE_AUDIT.json": "8b16ca7915d3a880db49cc1f8d0cdd46ef31d7e65ae25ac59d61425789c2f990",
+    "results/general/weighted_diagonal_complement_convergence/AGENT4_LEAN_AUDIT.json": "69093f40643c825ed1a824b77a3bf588df0f82d7a1af9ffa828c0b48b1895988",
+    "results/general/weighted_diagonal_complement_convergence/AGENT4_LEAN_FROZEN_CHECK.json": "fb97c67c03915efc129a849fcde575f27f927be3c9b8f64ea32a43dc683517c2",
+    "results/general/weighted_diagonal_complement_convergence/ROOT_FINAL_GATES.json": "30a440a0a34c9d562a68a63e2c20eb58c25f045d7e758fc44c2e5ee4ffe9dd60",
+    "results/general/weighted_diagonal_complement_convergence/AGENT3_BOTH_BUILD_RECONCILIATION.json": "3a0e224908e9ecdea9c87f3ae68115e211611f52961bcd4e49a5285fb574f4c0"
   },
   "old1064_andREADME_held": true,
   "new_source_edit_or_extra_incremental_compile_after_freeze": false,

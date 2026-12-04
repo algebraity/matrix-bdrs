@@ -4,12 +4,12 @@
   "status": "PASS_FULL_FORMAL_PUBLICATION_SCOPE_LINKS_ALL_FROZEN_SOURCE_AND_RUNTIME_RECEIPT_BINDING_CHECK",
   "formal_manifest": {
     "path": "results/3x3/paired_column_synchronization_convergence/LEAN_SOURCE_MANIFEST.json",
-    "sha256": "1f75c0bc504993c4ff167d82b903ad250d08773899772feb1723fb8b93fa130b",
+    "sha256": "4654bc2db97399ba9a4ef74e4d0cf6cf0837701b80b253ccbf13de00e0cb7bf0",
     "entries_checked": 155
   },
   "historical_analytic_manifest": {
     "path": "results/3x3/paired_column_synchronization_convergence/ANALYTIC_SOURCE_MANIFEST.json",
-    "sha256": "a04c239736f3f3c93c0c781be68f09611d56abf4c0cd2605b6914549149f5792",
+    "sha256": "e51003c3ca3e758e7d9e0162d0f254caedd099a3ff7c414ed992db08087f85c2",
     "entries_checked": 18
   },
   "direct_FORMAL_REPORT_and_LEAN_AUDIT_read_in_full": true,
@@ -18,11 +18,11 @@
   "scope": "Complete generic m-by-3 ALLinputsectorcriterion and broadpositivea,e/originalC+aux/explicitfactors/BOTHmargins/interval/enhancement/gauges/permutations. No hiddendynamicpremise; later analytic clients/zeroentryendpoint/general smallshapes not formalized by this packet.",
   "root_runtime_final_gate": {
     "path": "results/3x3/paired_column_synchronization_convergence/ROOT_FINAL_GATES.json",
-    "sha256": "598dc60f657a114feaa26e47c445a364f8c6e1e421dbf031143b61399e5a9704"
+    "sha256": "1d44272003310af8d0fdd93d99e63ccddd69cae72cbc035afe3d1fa73aaaebcb"
   },
   "author_final_gate": {
     "path": "results/3x3/paired_column_synchronization_convergence/AGENT3_FINAL_GATES.json",
-    "sha256": "10bb909c70f7925beb49cd457c1d32f6fc2497787dcf2ce4900f3090e05d37c4"
+    "sha256": "371c5f51959d985d8dd7f8d3e3e369fb56232e0398daadd0a7759287bf2988be"
   },
   "README_sha256_held": "0323384032c0b4ab72b4fa1f704afd77fa6eb5f8b800232004c33ca1b0c6d93b",
   "additional_compiler_runs": 0,

@@ -38,7 +38,7 @@
   "actual_work_entry_and_velocity_premises": "NONE; exact delayed-trace loss, positive storage and produced compactness discharge all history requirements.",
   "preserved_prior_source_packet": {
     "manifest": "results/general/three_block_symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
-    "sha256": "8aef531f417cfd7bbe7685e2e9d5d66c7949e368f9e1df7805fa0cef18a042cd",
+    "sha256": "ddc5ff471a7c8486647770fb15285cf4f4969b48433be10c417327822b5285b4",
     "all_current_file_pins_held": 183
   },
   "specialized_Lean": "PENDING; no formal certification is promoted by analytic gates.",

@@ -39,9 +39,9 @@
     "results/3x3/directed_path_strict_endpoint_payment/AGENT3_ENHANCED_TRACE_BARRIER_AUDIT.json": "16f2afadb3fc9c6ed7464f560e8f26c1434261f017edb145d99d1d3dbe2ffb87",
     "results/3x3/directed_path_strict_endpoint_payment/AGENT3_INFORMATION_FLOOR_AUDIT.json": "624269cbcd7fde4d5ac09e1b99352536ebb8044d40d5855ff96693f12bdcadf5",
     "results/3x3/directed_path_strict_endpoint_payment/AGENT3_VANISHING_QUIET_WORK_AUDIT.json": "d76907158ec0a9bace6b07214e7bc4ac663c5f5cf829f400c9c3671a3613454d",
-    "results/3x3/directed_path_strict_endpoint_payment/ANALYTIC_FINAL_GATES.json": "6f6656f18eab9654d71d26344c1c181fc0733987aca8255bdde0a51267787810",
-    "results/3x3/directed_path_strict_endpoint_payment/AUTHOR_SOURCE_CHECK.json": "606bdd3557df52f549f63e8c5f658fbced3586648f232fb3852a79a374ef751c",
-    "results/3x3/directed_path_strict_endpoint_payment/PRIOR_COERCIVE_PUBLICATION_CHECK.json": "d4939b050dc917633137f60606cada9b590b2c9993ee61cd84f44c74e01d41ee",
+    "results/3x3/directed_path_strict_endpoint_payment/ANALYTIC_FINAL_GATES.json": "8dccef87a652ddeba0918c1bc7fd31c02fc50538c08fca4588b6185864f3dec7",
+    "results/3x3/directed_path_strict_endpoint_payment/AUTHOR_SOURCE_CHECK.json": "5f9dc41a7d606aaad96d0d02ffa69b2d6ba38b9bf6538c1ce97cd7833e871249",
+    "results/3x3/directed_path_strict_endpoint_payment/PRIOR_COERCIVE_PUBLICATION_CHECK.json": "1d2ec7918aac203b5b5228a73b2856442fa3bf928c6ae38da227fe2f5c76273c",
     "results/3x3/directed_path_strict_endpoint_payment/QUIET_SCOPE_CLARIFICATION.json": "6dd43cc498d8e2f62c620894f2ba25a7a56df36e2a8aae463abdc819dbbe7ca9",
     "results/3x3/directed_path_strict_endpoint_payment/REPORT.md": "ba5ad6b647643e47d2519184fc112d6356260197ff0f6a4928b2383b06e65269",
     "results/3x3/directed_path_strict_endpoint_payment/ROOT_ENHANCED_TRACE_BARRIER_AUDIT.json": "964219b7636d244edc59f3b83c4e1ab7f6c1bdf43ba9fe7df9268a3a75d14875",
@@ -64,12 +64,12 @@
     },
     {
       "path": "results/3x3/directed_path_coercive_scattering/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "8d58750eb14174c0677c83a7a5b88c647f82f157a385cab375a031be25a381ae",
+      "sha256": "4a1b6332e488db6ec49e5757c1681385270ae1cdac7697ed3e87473e53193618",
       "entries_unchanged": 24
     },
     {
       "path": "results/general/weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json",
-      "sha256": "0b99faec6905966a35e29d5e2e5daced99203709885ecdbd607d2c3870132533",
+      "sha256": "9277b434da1380b720de1adfafe7af4a939d2e9b5943d160dfd7390869201900",
       "entries_unchanged": 166
     }
   ],

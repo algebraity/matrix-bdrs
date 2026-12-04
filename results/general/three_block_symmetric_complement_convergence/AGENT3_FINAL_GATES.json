@@ -1,7 +1,7 @@
 {
   "recorded_utc": "2026-11-17T08:28:45.984615+00:00",
   "status": "CLOSED_COMPLETE_FORMAL_SEVEN_BODY_ALL_SOURCE_GATES_AND_TWO_INDEPENDENT_EMPTY_PROJECT_CACHE_WHOLE157_REBUILDS",
-  "manifest_sha256": "8aef531f417cfd7bbe7685e2e9d5d66c7949e368f9e1df7805fa0cef18a042cd",
+  "manifest_sha256": "ddc5ff471a7c8486647770fb15285cf4f4969b48433be10c417327822b5285b4",
   "new_source_bodies": 7,
   "new_source_lines": 685,
   "frozen_files_each_main_and_two_private_copies": 183,
@@ -29,17 +29,17 @@
   "additional_historical_reference_entries_rechecked": 79,
   "all150_inherited_Lean_prior_provenance": true,
   "references": {
-    "LEAN_SOURCE_MANIFEST.json": "8aef531f417cfd7bbe7685e2e9d5d66c7949e368f9e1df7805fa0cef18a042cd",
-    "AGENT3_LEAN_REBUILD.json": "ab30082c321cae6d71a677b771fcf3dbf97a8cf1dfdd0e1817fb129c53a44726",
-    "ROOT_LEAN_REBUILD.json": "75bc1484894645a1bc1fe8ca8adad6ba30950e17e9a49991ad199b7ce39a05d8",
-    "ROOT_FINAL_GATES.json": "8370b709aecd633eca05add262233fa5b7c1b05d5743367b633791ab3a4b352b",
-    "AGENT3_BOTH_BUILD_RECONCILIATION.json": "00aedfe0c5b710be8b09619abff1a88a1820ea5842565369d8260dc3e5f8b50d",
-    "AGENT3_LEAN_SOURCE_AUDIT.json": "8325cb372a048a10848c146e711374cf9c3722547eae29e32989a0cae85ff394",
-    "ROOT_LEAN_SOURCE_AUDIT.json": "392a4dd587ec74087ed0c76b3f8ebbd0d9e5c51dc6e2254d85f415bf4d4a0a5f",
-    "AGENT2_LEAN_SOURCE_AUDIT.json": "5a477cef88ef691e6d0048a373d289e5ffb97094696f4b8bf3463b7f84220376",
-    "AGENT4_LEAN_AUDIT.json": "14282aca4021be73d4d184f8c90fc87d6fef35c765fa8e3ef67ce8f7be6e4c5c",
-    "AGENT4_LEAN_FROZEN_CHECK.json": "0a1e358663a05979013492dce66fa202ecd4cd150c3dc329d11ed1166d1026bd",
-    "ROOT_ADDITIONAL_INHERITED_PROVENANCE_CHECK.json": "7e295ae44d6d15a46f598b64cf38059c60b46fa2e8e5bcc24e172f08f44cc6c0"
+    "LEAN_SOURCE_MANIFEST.json": "ddc5ff471a7c8486647770fb15285cf4f4969b48433be10c417327822b5285b4",
+    "AGENT3_LEAN_REBUILD.json": "5224f1c2109abbfa5113d757ac8bc62fb4ec21718bfa4a5129603a69e9cf9d5e",
+    "ROOT_LEAN_REBUILD.json": "26ff04bf1a5311a89df53216f7f1a077d44d2c7fe50f87c6fc79d7bb2268a807",
+    "ROOT_FINAL_GATES.json": "e92c14bde0cff42acdc69aa2782ca671e8f088e94b0029587b35813cd9148937",
+    "AGENT3_BOTH_BUILD_RECONCILIATION.json": "02b356f92ee6884c43ec3b8c004665d557ab6e342d19df5eb4eb01d1ac5dc17b",
+    "AGENT3_LEAN_SOURCE_AUDIT.json": "636c784685cb55294dc48aeb1d0cc6edeacf5c0d9c99c5039428c49e733d1c11",
+    "ROOT_LEAN_SOURCE_AUDIT.json": "b1fc469c1d4ec4aa38d8172664dd79b2315cdcd7457918b331288f088494fc7a",
+    "AGENT2_LEAN_SOURCE_AUDIT.json": "0c7888aed38c6b4d2277d08cdf5538544e71079afbc16a9be5b0552ccc6dc07d",
+    "AGENT4_LEAN_AUDIT.json": "4b0a31db5107aec4e3c67e83a4f0a7a38fc30a626fbd241f8c7f67b2cd64641a",
+    "AGENT4_LEAN_FROZEN_CHECK.json": "d1591e088fbfc8531e7c2d0ba3878f9f473cca6952658d2a7b3a78b749c11de9",
+    "ROOT_ADDITIONAL_INHERITED_PROVENANCE_CHECK.json": "d62b6f5982040be0a3968f870652dfa092da4f5c626532ed9a95bc1ef8343229"
   },
   "scope": "ALL actual positive-pair and SAME-original convergence for literal finite positive three-block complementary H=d*k_a(pi,tau)*e,0<=a<1,positive original r/c with six block totalsC/3. Explicit Mstar,positive factors,BOTH individual original margins. Rank3 derived for a>0. ONLY AFTER that base theorem, actual ambient-open nearby convergence for arbitrary nearby positive H/r/c at THEIR common total and EVERY original positive auxiliary. No supplied scalar/work/energy/local/entry/future-tail or rank-only premise. No a1 boundary,numerical radius or unrestricted3x3/3xn/mx3 result.",
   "errors": []

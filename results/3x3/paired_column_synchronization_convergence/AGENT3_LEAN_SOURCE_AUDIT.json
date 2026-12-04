@@ -3,7 +3,7 @@
   "reviewer": "Agent3",
   "recorded_utc": "2026-11-17T13:36:14.204006+00:00",
   "manifest": "results/3x3/paired_column_synchronization_convergence/LEAN_SOURCE_MANIFEST.json",
-  "manifest_sha256": "1f75c0bc504993c4ff167d82b903ad250d08773899772feb1723fb8b93fa130b",
+  "manifest_sha256": "4654bc2db97399ba9a4ef74e4d0cf6cf0837701b80b253ccbf13de00e0cb7bf0",
   "full_new_body_read": true,
   "new_bodies": 11,
   "new_lines": 1523,
@@ -28,6 +28,6 @@
     "Root source bodies240+151 fully reviewed and unchanged; own final elaboration deltas add no mathematical or scope premise. No additional reflected/weighted analytic client is formalized."
   ],
   "proof_verification_note": "proofs/3x3/paired_column_synchronization_convergence/VERIFICATION.md",
-  "source_check_sha256": "4415fac3c4a83f8f62fe77d5e18bac6adf135ba58a49045c7a41e4af46282a3c",
+  "source_check_sha256": "1aee66ee5fe65ed15a7b284c140b281de56eac61ba809bd547fa12813528095c",
   "final_runtime_status": "PENDING two whole canonical cold builds; no final formal promotion from incremental checks."
 }

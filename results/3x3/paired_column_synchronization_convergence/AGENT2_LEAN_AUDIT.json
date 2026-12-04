@@ -4,7 +4,7 @@
   "status": "FULL_ALL_11_BODY_1523_LINE_MATHEMATICAL_SEMANTIC_ACTUAL_API_DAG_DRIVER_AND_FROZEN_SOURCE_PASS",
   "manifest": {
     "path": "results/3x3/paired_column_synchronization_convergence/LEAN_SOURCE_MANIFEST.json",
-    "sha256": "1f75c0bc504993c4ff167d82b903ad250d08773899772feb1723fb8b93fa130b"
+    "sha256": "4654bc2db97399ba9a4ef74e4d0cf6cf0837701b80b253ccbf13de00e0cb7bf0"
   },
   "read_scope": "Every final11 body/1523 line read. Previously fully read Parameters70, Root AxisMerge240 and HalfLog151 pinned unchanged and their complete bodies refreshed before freeze. All8 other new full bodies, canonical full136-module driver, unchanged shared31-line helper and proofVERIFICATION read. Relevant inherited actual APIs and all installed named derivative/MVT/compact/iteration APIs were read in full before-code route gatee927 and retained exact. No compiler or API probe run by reviewer.",
   "body_checks": {
@@ -35,7 +35,7 @@
   },
   "static_frozen_and_driver_audit": {
     "path": "results/3x3/paired_column_synchronization_convergence/AGENT2_FROZEN_CHECK.json",
-    "sha256": "b5ac4c9a0d9f2001c13979514690bc48119507bcb082ea6696573bf2d80b472a",
+    "sha256": "0da5f1ec8137a75841e9b33b78d1d3ccf1515b59ad266268a01979164f9aa57c",
     "files": 155,
     "modules": 136,
     "new_lines": 1523,
@@ -47,7 +47,7 @@
   },
   "actual_api_gate": {
     "path": "results/3x3/paired_column_synchronization_convergence/AGENT2_FORMAL_ROUTE_AUDIT.json",
-    "sha256": "e927889227029f6e0c9b50730d4a5dae3bf576d7821c88b02868f52f335db63b"
+    "sha256": "faaf47f3f8e67f11db91ce4589baa27cd1d427990823798a2d578cf6912d1a57"
   },
   "canonical_driver": {
     "path": "code/3x3/paired_column_synchronization_convergence/check_lean.sh",

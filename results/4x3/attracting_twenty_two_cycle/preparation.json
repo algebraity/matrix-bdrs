@@ -1,0 +1,18 @@
+{
+  "started_utc": "2026-12-04T01:16:16.915869+00:00",
+  "stopped_utc": "2026-12-04T01:16:16.918862+00:00",
+  "source": "results/4x3/attracting_twenty_two_cycle/guidance.json",
+  "source_sha256": "2a0aea0b06d34dcbcf16d6890d0934073d9802df6b8a46d138908f1a99cde388",
+  "output_sha256": "817ddef930bf06f9fb3cf46bec7e92adf777db5a0b5a88499f79c63afc5467a2",
+  "preparation_sha256": "7a8dd819439a12d3d927119f25dcd0bb8c78b4c4d61ccc74f93b00f328bb6248",
+  "digits": 110,
+  "shape": [
+    4,
+    3
+  ],
+  "period": 22,
+  "positive_rational_model": true,
+  "exact_probability_marginals": true,
+  "kernel_row_maxima_exactly_one": true,
+  "scope": "Exact rationalized model and approximate state only; independent interval certification required."
+}

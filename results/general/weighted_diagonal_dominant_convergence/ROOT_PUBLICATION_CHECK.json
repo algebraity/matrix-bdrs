@@ -2,7 +2,7 @@
   "recorded_utc": "2026-11-17T08:39:08.753510+00:00",
   "reviewer": "Root",
   "status": "PASS_COMPLETE13_ANALYTIC_SOURCE_REPORT_AND_NAVIGATION_PUBLICATION_CHECK",
-  "manifest_sha256": "dd6d79e2c6749087712d78b966f1c29be1139d35f170468e6d19d1cc19d4a429",
+  "manifest_sha256": "d0c7c837fca44ec88f3d1a46ed831dfc724162025d530dac5f2d9f68f3abdcb1",
   "all13_pins_held": true,
   "old16_uniform_core_pins_held": true,
   "local_links_checked": [

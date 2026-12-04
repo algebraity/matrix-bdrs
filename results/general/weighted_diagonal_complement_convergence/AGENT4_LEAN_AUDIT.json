@@ -4,7 +4,7 @@
   "status": "FULL20_NEW_BODY_1936_LINE_MATHEMATICAL_SEMANTIC_ACTUAL_API_AND_FROZEN_SOURCE_GATE_PASS",
   "manifest": {
     "path": "results/general/weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json",
-    "sha256": "0b99faec6905966a35e29d5e2e5daced99203709885ecdbd607d2c3870132533"
+    "sha256": "9277b434da1380b720de1adfafe7af4a939d2e9b5943d160dfd7390869201900"
   },
   "extent": {
     "new_full_bodies": 20,
@@ -18,7 +18,7 @@
   },
   "frozen_check": {
     "path": "results/general/weighted_diagonal_complement_convergence/AGENT4_LEAN_FROZEN_CHECK.json",
-    "sha256": "38a1b1287017a9c4af09d122c35a137d947d9ecf312361e113e6bb3de49dc23e"
+    "sha256": "fb97c67c03915efc129a849fcde575f27f927be3c9b8f64ea32a43dc683517c2"
   },
   "full_read_new_source_pins": {
     "lean/general/weighted_diagonal_complement_convergence/WeightedComplementBasin.lean": "47cd56c6df68911512124996a028e7f00cf788e453a92e8dd132d5700efeadab",

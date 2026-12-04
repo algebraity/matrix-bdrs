@@ -4,7 +4,7 @@
   "status": "FULL_ACTUAL_SIGNED_HANDOVER_PUBLICATION_MATH_SCOPE_SOURCE_COPIES_GATES_PINS_PRIOR_FREEZES_AND_LINKS_PASS",
   "manifest": {
     "path": "results/general/three_column_turning_vertex_handover/ANALYTIC_SOURCE_MANIFEST.json",
-    "sha256": "f3199b68cb7e4581ac6783dca34cf856d44142f8fe805c5cc80ee35a0dfc053d"
+    "sha256": "1b34e7ec883bcb6f6b7a0d5860e8d7c808f7cd25114720ea5300173d2b6ed850"
   },
   "full_REPORT_and_VERIFICATION_read": true,
   "full224line_independent_math_history_gate": {

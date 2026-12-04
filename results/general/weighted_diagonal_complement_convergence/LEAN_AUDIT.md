@@ -5,7 +5,7 @@ canonical cold rebuilds are CLOSED/PASS. [Final gates](AGENT3_FINAL_GATES.json)
 pin the actual receipts and [literal reconciliation](AGENT3_BOTH_BUILD_RECONCILIATION.json).
 
 The immutable [source manifest](LEAN_SOURCE_MANIFEST.json) is
-`0b99faec6905966a35e29d5e2e5daced99203709885ecdbd607d2c3870132533`:
+`9277b434da1380b720de1adfafe7af4a939d2e9b5943d160dfd7390869201900`:
 20 new bodies / 1,936 lines, 154 complete custom modules, 134 unchanged inherited
 modules, 228 actual import edges, 166 pinned files and 47 named printed tops.
 All 1,064 prior reference entries with overlap remain authenticated.

@@ -79,25 +79,25 @@
     },
     {
       "path": "results/general/campaign_closeout_20261118/AGENT2_CLOSEOUT.md",
-      "sha256": "2645005802e9c3a55b4e6e5621141061452826d1625a6e85e699acb47ccfc379",
+      "sha256": "4677b18cc86eacaef7e6bfe6738a8769cb8ab54b1cf3b31bacbe0034a07cce83",
       "bytes": 50156,
       "lines": 242
     },
     {
       "path": "results/general/campaign_closeout_20261118/AGENT2_CLOSEOUT_CHECK.json",
-      "sha256": "99700d44366168cf4558d41dd76487848b6ad90778aec9c3c20b6d065a467bdf",
+      "sha256": "bec1c19ac936f9af2e007a2ad9ab43dc619e2a21784595ea5609bb08b01f2088",
       "bytes": 24224,
       "lines": 592
     },
     {
       "path": "results/general/campaign_closeout_20261118/AGENT3_CLOSEOUT_CHECK.json",
-      "sha256": "fe0a2074968e662cb1e7e97f7c9d9ed1261db31904cca18e65ae95474eb49259",
+      "sha256": "9d470d42ab47e40c3de577c79aad01f1e34fb1b440ecc694afad2ced483dd97c",
       "bytes": 2025,
       "lines": 47
     },
     {
       "path": "results/general/campaign_closeout_20261118/AGENT3_FORMAL_FREEZE_INVENTORY.json",
-      "sha256": "ffddbcfc7e14ae72697b641e530d2397308c9c46179b7e79366e9e0ba875b8a9",
+      "sha256": "896d537741354244fa827787b40abd4e27558f07aa118db42b98bd1486793a9b",
       "bytes": 635188,
       "lines": 10902
     },
@@ -109,25 +109,25 @@
     },
     {
       "path": "results/general/campaign_closeout_20261118/AGENT3_VERIFICATION_CLOSEOUT.md",
-      "sha256": "d87c5a80278180f1ee2bad6fd0114890fb5e03762f49a2c67aaf5dee538966e8",
+      "sha256": "fdbbca6fc9b2bc786e1d0f89667a9727f7ede47593770e8ac7a37b7ff41b7b99",
       "bytes": 29395,
       "lines": 304
     },
     {
       "path": "results/general/campaign_closeout_20261118/AGENT4_RESEARCH_CLOSEOUT.md",
-      "sha256": "f07ef5d42d5094609d44704e677a42671f513687f489fc56beded96ab8b975cb",
+      "sha256": "17664ae3f5535edd2a2fab45b6e49bc62db46872746f273d769926dee5cb4c08",
       "bytes": 35536,
       "lines": 172
     },
     {
       "path": "results/general/campaign_closeout_20261118/AGENT4_SHUTDOWN.json",
-      "sha256": "1674669cd7a797fcd86fb2c61466b6652b1cdb42dc7b3710dbfc4d3b79b74960",
+      "sha256": "a8de03eb99fd4eed2b8e05c8b9ba0cafe437ff65d069fc654adb72971e8b0263",
       "bytes": 2076,
       "lines": 42
     },
     {
       "path": "results/general/campaign_closeout_20261118/AGENT4_SOURCE_INVENTORY.json",
-      "sha256": "e751731f78e0ca88b508f25104ec73cfdd9eb73a25ef55a02dfd3c104fc10d49",
+      "sha256": "631e362c156b3a77151255517523e677836fb7d57e8e755765eef98d26db5931",
       "bytes": 10158,
       "lines": 231
     },
@@ -139,7 +139,7 @@
     },
     {
       "path": "results/general/campaign_closeout_20261118/CLOSEOUT_CHECKS.json",
-      "sha256": "e0c3671ffd83f3cf6fa9b00f66b4f7a8891d58d2d6df7a04155f53ea81550c29",
+      "sha256": "a4006473d0f7e7c354cb75f36dd474792508db2d294ab85245371b0832e71f29",
       "bytes": 2248,
       "lines": 56
     },
@@ -169,7 +169,7 @@
     },
     {
       "path": "results/general/campaign_closeout_20261118/SHUTDOWN.json",
-      "sha256": "bd6fff109e1dd81ca99de19f5ca7807e1c5a8db4172468db4ebe8d56b5c66b9c",
+      "sha256": "6f485bced7f5b7758c9e81b1f2b81836b4014056fecdbf931b54c7ae7c994dbd",
       "bytes": 4785,
       "lines": 105
     },
@@ -451,7 +451,7 @@
     },
     {
       "path": "results/general/provenance/RESEARCH_LOG.md",
-      "sha256": "b4c280e6a06647bb4be909d17015caf0e4ba713720fda4f4be2d92fc6afbcdf7",
+      "sha256": "ec2aee5bd3cbb2a32e030049a2244986096181bfb716bb533a1b802c15b7c4a9",
       "bytes": 476479,
       "lines": 1721
     },

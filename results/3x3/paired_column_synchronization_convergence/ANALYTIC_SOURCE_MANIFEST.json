@@ -21,7 +21,7 @@
     "results/3x3/paired_column_synchronization_convergence/REPORT.md": "ca035360da676dbdfecb25c3d7a40cbf55d9a38e1ff53c1579a961611005068c",
     "results/3x3/paired_column_synchronization_convergence/VERIFICATION.md": "6befc7f7937bee6d2a84218c51b6479dece86f6921ffdc09581fbbe7b9ba9bb3",
     "results/3x3/paired_column_synchronization_convergence/ANALYTIC_FINAL_GATES.json": "0ae964cf53e5b2c40f769b2f0a5e0d00c61bea079b87fac4f9eadd914687b7cd",
-    "results/3x3/paired_column_synchronization_convergence/AUTHOR_SOURCE_CHECK.json": "51ca7347b0e0ea5bccf024c910ee9819444c7806507d21e1d055bf55c2561022",
+    "results/3x3/paired_column_synchronization_convergence/AUTHOR_SOURCE_CHECK.json": "e415329beb731868ff6960b4b787079169e8f76dffb9de8a90d967ac0f377a7d",
     "proofs/3x3/symmetric_complement_convergence/PROOF.md": "52b6b36b8a8f8ab72dfac0c9177b77d6b9488b5161022d61d916d5b66908dbdd",
     "proofs/general/rank_two_arc_reflection/CHORD_GLOBAL_CONVERGENCE.md": "c769cd100024b83d3ee815b57239c538d4719df473ccad8002d1d2f22aa045de",
     "proofs/general/rank_two_neighborhood_convergence/PROOF.md": "c851c8119524d4dd66123787112d303a3eccd65d92eb7cec3e772feba9972f30",
@@ -36,17 +36,17 @@
   "prior_frozen_manifests_held": [
     {
       "path": "results/general/weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json",
-      "sha256": "0b99faec6905966a35e29d5e2e5daced99203709885ecdbd607d2c3870132533",
+      "sha256": "9277b434da1380b720de1adfafe7af4a939d2e9b5943d160dfd7390869201900",
       "entries_unchanged": 166
     },
     {
       "path": "results/3x3/directed_path_strict_endpoint_payment/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "117ef1464af3df155323fd3d12f0aefa9ae15d0728ccc51351b5b7cac56a2e61",
+      "sha256": "fb78502fe0556a6ab54f26806e7bfcc667beef8338773db4136ab1b9217850ce",
       "entries_unchanged": 25
     },
     {
       "path": "results/general/proximal_quiet_entry/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "22d02541a428d10003d3c29bcefa9edab40cad1814b9517bf617b81cd48410b8",
+      "sha256": "b16a41cea0487a516e34f8dfc12174a62906d89efe5805aa18faeb8a5b004923",
       "entries_unchanged": 19
     }
   ],

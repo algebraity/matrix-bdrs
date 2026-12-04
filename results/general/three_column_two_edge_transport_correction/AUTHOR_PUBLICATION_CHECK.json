@@ -1,7 +1,7 @@
 {
   "status": "PASS_FINAL_PUBLICATION_COPY_SCOPE_AND_LINK_CHECK",
   "recorded_utc": "2026-11-17T14:36:34.623784+00:00",
-  "manifest_sha256": "5a283ae8fe54f0168268ea3b5d43e22b1646ebcbfbc945801ecf75c3303e4538",
+  "manifest_sha256": "b3e0e2038f5f646dea4ed466b110a945edc9f119241f80d12b5806cacb5dfddd",
   "all12pins_held": true,
   "all_final_links": 11,
   "prior_entries_held": 1609,

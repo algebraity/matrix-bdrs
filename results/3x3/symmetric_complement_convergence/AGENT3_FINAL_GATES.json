@@ -50,7 +50,7 @@
       "status": "PASS_FULL_17_BODY_2007_LINE_MATHEMATICAL_SEMANTIC_SOURCE_AND_ACTUAL_API_GATE"
     },
     "AGENT2_LEAN_SOURCE_AUDIT.json": {
-      "sha256": "2e15e0bf15fb89bb26e0fd8c13569b1af2b6dd60b2da66fd1185a9570c8fd5ee",
+      "sha256": "2c6c6c21056c183d2415f9ed985a7a5b4f565fed78f0b87bb15216d6b446f9b3",
       "status": "PASS_FULL_17_BODY_MATHEMATICAL_SEMANTIC_ACTUAL_API_DRIVER_AND_FROZEN_SOURCE_GATE"
     },
     "AGENT4_LEAN_AUDIT.json": {
@@ -71,7 +71,7 @@
   "new_compiler_or_solver_execution_in_this_reconciliation": false,
   "root_final_gate": {
     "path": "results/3x3/symmetric_complement_convergence/ROOT_FINAL_GATES.json",
-    "sha256": "66215a6317de86d1258fd7e576c97a030f6853fe103a9999d9f75e63112e62ed"
+    "sha256": "8b64ef4eea92912a2a016098b3c8884322e99e6ce4a1d1de50833774d676b4c7"
   },
   "author_independent_both_build_reconciliation": {
     "all141_main_and_two_copied_hashes": true,

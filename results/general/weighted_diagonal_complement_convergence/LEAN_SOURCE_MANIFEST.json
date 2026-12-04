@@ -1160,11 +1160,11 @@
     "results/general/finite_iterate_convergence_certificate/TERMINAL_ENTRY_LEAN_SOURCE_MANIFEST.json": "9c9901e6d3be7fdbafd4e775415dc01393e5f47b1865d91ec4b651f9df8dab09",
     "results/general/produced_posterior_kinetic_payment/LEAN_SOURCE_MANIFEST.json": "de301678391e32443f741647e9973e2a7e5b2bcf9a587dcbe964ad056672d2eb",
     "results/general/three_block_symmetric_complement_convergence/ANALYTIC_SOURCE_MANIFEST.json": "ca79a1d36a5f1d2fe576f64a901a9227fa12e2c72347df8a43c6b0672d02ae53",
-    "results/general/three_block_symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json": "8aef531f417cfd7bbe7685e2e9d5d66c7949e368f9e1df7805fa0cef18a042cd",
+    "results/general/three_block_symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json": "ddc5ff471a7c8486647770fb15285cf4f4969b48433be10c417327822b5285b4",
     "results/mxn/positive_column_splitting/LEAN_ALL_SHAPES_SOURCE_MANIFEST.json": "572df8054054e5bc4e077345cd721a9d1b2b75a8e64a5dbe1aaa18256e09bea8",
-    "results/general/diagonal_dominant_symmetric_convergence/ANALYTIC_SOURCE_MANIFEST.json": "f519435d9461edba05dfbb2807f0336c3213fdd29a37244a2496db63a5c41380",
-    "results/general/weighted_diagonal_dominant_convergence/ANALYTIC_SOURCE_MANIFEST.json": "dd6d79e2c6749087712d78b966f1c29be1139d35f170468e6d19d1cc19d4a429",
-    "results/general/weighted_diagonal_dominant_convergence/LEAN_SOURCE_MANIFEST.json": "b1c251027c1e561726ef6180e0852e785e7c42f99f31a9d76761cdef050e2f17",
+    "results/general/diagonal_dominant_symmetric_convergence/ANALYTIC_SOURCE_MANIFEST.json": "56456d7606b439ba3c6cfbd5e1fe00d002df660281f8199f6e2792a8822a33e5",
+    "results/general/weighted_diagonal_dominant_convergence/ANALYTIC_SOURCE_MANIFEST.json": "d0c7c837fca44ec88f3d1a46ed831dfc724162025d530dac5f2d9f68f3abdcb1",
+    "results/general/weighted_diagonal_dominant_convergence/LEAN_SOURCE_MANIFEST.json": "287c14766e1c38a1417dfba369da52e84d3ce07a305faa88f9e4d9b34d0613be",
     "results/general/weighted_diagonal_complement_convergence/ANALYTIC_SOURCE_MANIFEST.json": "cf04bf266ec79a059b13064c3c30c6a8ac91da1747557483ebab31c214997151"
   },
   "prior_frozen_checks": [
@@ -1224,7 +1224,7 @@
     },
     {
       "manifest": "results/general/three_block_symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json",
-      "sha256": "8aef531f417cfd7bbe7685e2e9d5d66c7949e368f9e1df7805fa0cef18a042cd",
+      "sha256": "ddc5ff471a7c8486647770fb15285cf4f4969b48433be10c417327822b5285b4",
       "entries_checked": 183,
       "mismatches": []
     },
@@ -1236,19 +1236,19 @@
     },
     {
       "manifest": "results/general/diagonal_dominant_symmetric_convergence/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "f519435d9461edba05dfbb2807f0336c3213fdd29a37244a2496db63a5c41380",
+      "sha256": "56456d7606b439ba3c6cfbd5e1fe00d002df660281f8199f6e2792a8822a33e5",
       "entries_checked": 16,
       "mismatches": []
     },
     {
       "manifest": "results/general/weighted_diagonal_dominant_convergence/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "dd6d79e2c6749087712d78b966f1c29be1139d35f170468e6d19d1cc19d4a429",
+      "sha256": "d0c7c837fca44ec88f3d1a46ed831dfc724162025d530dac5f2d9f68f3abdcb1",
       "entries_checked": 13,
       "mismatches": []
     },
     {
       "manifest": "results/general/weighted_diagonal_dominant_convergence/LEAN_SOURCE_MANIFEST.json",
-      "sha256": "b1c251027c1e561726ef6180e0852e785e7c42f99f31a9d76761cdef050e2f17",
+      "sha256": "287c14766e1c38a1417dfba369da52e84d3ce07a305faa88f9e4d9b34d0613be",
       "entries_checked": 41,
       "mismatches": []
     },
@@ -1432,12 +1432,12 @@
     "proofs/general/weighted_diagonal_complement_convergence/PROOF.md": "db3106d2c6209d3041a9a9bd4e1e4688f39d67f6eb85807e1d953d7fad83a160",
     "proofs/general/weighted_diagonal_complement_convergence/FORMAL_ROUTE.md": "702cf21983984d82601e54ccd1920b097e86944c6b6bc797b558bbb607f3f5f6",
     "results/general/weighted_diagonal_complement_convergence/ANALYTIC_SOURCE_MANIFEST.json": "cf04bf266ec79a059b13064c3c30c6a8ac91da1747557483ebab31c214997151",
-    "results/general/weighted_diagonal_dominant_convergence/LEAN_SOURCE_MANIFEST.json": "b1c251027c1e561726ef6180e0852e785e7c42f99f31a9d76761cdef050e2f17",
-    "results/general/weighted_diagonal_complement_convergence/AGENT3_FORMAL_ROUTE_SOURCE_CHECK.json": "4871479e47574ff1ad6ad5c11aa43accbe4b97928a2456c509e6d1172513d63c",
-    "results/general/weighted_diagonal_complement_convergence/ROOT_FORMAL_ROUTE_FINAL_GATES.json": "24a514f00e161ea35c9fbc019fcbcf50252971dc4dbfa076bf211e3fe0f2eed1",
-    "results/general/weighted_diagonal_complement_convergence/ROOT_FORMAL_ROUTE_AUDIT.json": "c95c2fe58d2846637470c1833de22ab7e14a5a6b3b206361ada0037c31857d06",
-    "results/general/weighted_diagonal_complement_convergence/AGENT2_FORMAL_ROUTE_AUDIT.json": "8f5c81834beaa06148eec6ad0abc06d1db0020f7376ae0498b9690bb485d7973",
-    "results/general/weighted_diagonal_complement_convergence/AGENT4_FORMAL_ROUTE_AUDIT.json": "790ba7fc2b3f4c05ee517b5c5276a277428f7d65909815c009f8d7b5f4982054",
+    "results/general/weighted_diagonal_dominant_convergence/LEAN_SOURCE_MANIFEST.json": "287c14766e1c38a1417dfba369da52e84d3ce07a305faa88f9e4d9b34d0613be",
+    "results/general/weighted_diagonal_complement_convergence/AGENT3_FORMAL_ROUTE_SOURCE_CHECK.json": "3a97a2e3a6a5e3afaed493b2345861f36c4f2412d8ed9450146cb2ea9b606243",
+    "results/general/weighted_diagonal_complement_convergence/ROOT_FORMAL_ROUTE_FINAL_GATES.json": "f119010945367f1147b16c005e3e24c256faef873f2de70596b08f6042c30473",
+    "results/general/weighted_diagonal_complement_convergence/ROOT_FORMAL_ROUTE_AUDIT.json": "a6cf243cb5caee9e82acc2015e2bca1fc86c7b1f6e85feb8bfdcc520a210bf8d",
+    "results/general/weighted_diagonal_complement_convergence/AGENT2_FORMAL_ROUTE_AUDIT.json": "d985c66bc3c667f0c4a43355a925ebe7deb1c047f3a6fb99ae0728d89713d330",
+    "results/general/weighted_diagonal_complement_convergence/AGENT4_FORMAL_ROUTE_AUDIT.json": "4510d52308825e12b47da4f17b6a78b3bea6909c1755766383515726340dd023",
     "results/general/weighted_diagonal_complement_convergence/ROOT_COMPONENT_FINAL_GATES.json": "58fee2692d637ab367e750cad36cb47f7f04aefb9f0d719a1825709fd11a8c74"
   }
 }

@@ -4,7 +4,7 @@
   "status": "FULL_PUBLIC_REPORT_VERIFICATION_SOURCE_COPY_ALL_PINS_PRIOR_FREEZES_LINKS_AND_SCOPE_PASS",
   "manifest": {
     "path": "results/3xn/column_cluster_cyclic_neighborhood_convergence/ANALYTIC_SOURCE_MANIFEST.json",
-    "sha256": "b0d44ec01f82874f8f28544cfd8a2ff885486b40e85150c9df48a255b2ef4994"
+    "sha256": "21176fa72ddcd1569ed36fa262865a17c4677e0ea404869347b9f545cb2b8599"
   },
   "complete_proof_review": {
     "path": ".work/root-column-cluster-cyclic-neighborhood-audit.json",

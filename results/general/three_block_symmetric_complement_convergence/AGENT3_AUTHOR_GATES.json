@@ -1,7 +1,7 @@
 {
   "recorded_utc": "2026-11-17T08:28:45.984615+00:00",
   "status": "PASS_AUTHOR_FULL_KERNEL_AND_FINAL_BOTH_BUILD_ALL_SOURCE_RECONCILIATION",
-  "manifest_sha256": "8aef531f417cfd7bbe7685e2e9d5d66c7949e368f9e1df7805fa0cef18a042cd",
+  "manifest_sha256": "ddc5ff471a7c8486647770fb15285cf4f4969b48433be10c417327822b5285b4",
   "owned_terminal_session": 52036,
   "actual_tool_terminal_exit_code": 0,
   "actual_tool_terminal_consumed": true,
@@ -9,7 +9,7 @@
     "2026-11-17T08:13:00.282430+00:00",
     "2026-11-17T08:22:13.510311+00:00"
   ],
-  "receipt_sha256": "ab30082c321cae6d71a677b771fcf3dbf97a8cf1dfdd0e1817fb129c53a44726",
+  "receipt_sha256": "5224f1c2109abbfa5113d757ac8bc62fb4ec21718bfa4a5129603a69e9cf9d5e",
   "main_and_private_frozen_pins_rehashed": 183,
   "exact_ordered_zero_exits_and_nonempty_objects_rehashed": 157,
   "raw_allowed_report_count": 418,
@@ -28,5 +28,5 @@
   "log_sha256": "f46b0303bbf5858b7de8cc42df4786294ca2ca888699ded2a8807d7888f01e63",
   "independent_root_run": "Root27129 actual terminal EXIT0 consumed; authoritative ROOT_FINAL_GATES closes all source and whole-build gates.",
   "errors": [],
-  "root_final_gate_sha256": "8370b709aecd633eca05add262233fa5b7c1b05d5743367b633791ab3a4b352b"
+  "root_final_gate_sha256": "e92c14bde0cff42acdc69aa2782ca671e8f088e94b0029587b35813cd9148937"
 }

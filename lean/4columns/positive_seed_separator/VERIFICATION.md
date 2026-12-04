@@ -8,7 +8,7 @@ use exact real numbers and integer/rational coefficients.
 Run `bash code/4columns/positive_seed_separator/check_lean.sh`.
 Toolchain: Lean 4.35.0, commit
 eb6cafb7290e8bd5f2937522d8d804f58f02bafc, with read-only mathlib from
-`/hdd/math/machine-proofs-omfg`. One worker per module; new build
+`.lean`. One worker per module; new build
 artifacts remain in `.work/lean`. Start/stop events are appended to
 [Agent3 provenance](../../../results/general/provenance/AGENT3.md).
 

@@ -18,9 +18,9 @@
     "No printed Python PASS/digest/semanticcover axiom; specialized production graph binding remains separate. Prior frozen132/20/26 source packages remain unchanged."
   ],
   "installed_api_sources": [
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/MeanValue.lean:412",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/MeanValue.lean:481",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Logic/Function/Iterate.lean:76",
+    ".lean/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/MeanValue.lean:412",
+    ".lean/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/MeanValue.lean:481",
+    ".lean/.lake/packages/mathlib/Mathlib/Logic/Function/Iterate.lean:76",
     "lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalOriginalBasin.lean:56",
     "lean/general/finite_iterate_convergence_certificate/terminal_entry/TerminalSignedAbsorber.lean:91"
   ],

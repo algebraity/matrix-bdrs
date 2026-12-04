@@ -1,7 +1,7 @@
 # Agent 3 verification provenance
 
 - 2026-11-16 00:57:06 UTC: Began reading local PROBLEM.md, PROCESS.md, prior 2x2 and mx2 analytic proofs, prior scalar energy and general recurrence Lean sources. This is a new research session; inherited file timestamps are not new verification events.
-- 2026-11-16 00:57:46 UTC: Located read-only Lean 4.35.0 and built mathlib in `/hdd/math/machine-proofs-omfg`. Copied the four general/scalar baseline source modules into the current worktree and wrote a checker placing all new build artifacts under `.work/lean`. Exact start/stop of compilation is recorded below by that checker.
+- 2026-11-16 00:57:46 UTC: Located read-only Lean 4.35.0 and built mathlib in `.lean`. Copied the four general/scalar baseline source modules into the current worktree and wrote a checker placing all new build artifacts under `.work/lean`. Exact start/stop of compilation is recorded below by that checker.
 
 - 2026-11-16 00:57:47 UTC: Started Lean module: -R lean/general/dynamics -o .work/lean/Cycle.olean lean/general/dynamics/Cycle.lean
 

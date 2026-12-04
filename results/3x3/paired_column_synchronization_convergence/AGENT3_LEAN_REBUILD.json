@@ -3,13 +3,13 @@
   "started_utc": "2026-11-17T13:39:40.508814+00:00",
   "stopped_utc": "2026-11-17T13:47:34.531932+00:00",
   "full_source_gates_checked": {
-    "results/3x3/paired_column_synchronization_convergence/AGENT2_LEAN_AUDIT.json": "8f3ef18ea99e895b8a9adb31db45309d04ef6a6281c7ab84787ab4a892bc116c",
-    "results/3x3/paired_column_synchronization_convergence/AGENT3_LEAN_SOURCE_AUDIT.json": "178480fbe57758bc1fe86754b77359b88ca58da3c503cf42d8167353004acdba",
-    "results/3x3/paired_column_synchronization_convergence/AGENT4_FINAL_SOURCE_AUDIT.json": "d3f77b73500c56ebcf6ae5fd17c38811b61f046959a8cf206b3b299e3ad00270",
-    "results/3x3/paired_column_synchronization_convergence/ROOT_LEAN_SOURCE_AUDIT.json": "e87e9cf552e9cbed4c72ae3cdcefca3bef5aad78bf67daa70a36b457a56d0659"
+    "results/3x3/paired_column_synchronization_convergence/AGENT2_LEAN_AUDIT.json": "c6b20e96d72937b340a1cbb97d04ef6130467bff2498f2799871086f39307c84",
+    "results/3x3/paired_column_synchronization_convergence/AGENT3_LEAN_SOURCE_AUDIT.json": "3c7d598b9cbf040141a8395b5bf8c8ac8698edf6344517a5900cca8bbe4ba97e",
+    "results/3x3/paired_column_synchronization_convergence/AGENT4_FINAL_SOURCE_AUDIT.json": "ccf57f686cbafe1628ec1842a866f716d25a2966044c1d7009b3f3c18155357c",
+    "results/3x3/paired_column_synchronization_convergence/ROOT_LEAN_SOURCE_AUDIT.json": "7861c22aafd7ea3fec3cc624c385e5e47b350e615db6033ea72be85d0336c18c"
   },
   "exit_code": 0,
-  "manifest_sha256": "1f75c0bc504993c4ff167d82b903ad250d08773899772feb1723fb8b93fa130b",
+  "manifest_sha256": "4654bc2db97399ba9a4ef74e4d0cf6cf0837701b80b253ccbf13de00e0cb7bf0",
   "method": "Fresh private copy and empty project olean cache; unchanged complete canonical136 driver, one single-thread compiler at a time. Shared installed Mathlib objects read-only; no existing project objects copied. All main/copied pins, exact compiler order and exits, actual nonempty objects and named-top axiom reports checked.",
   "canonical_whole_driver_run": true,
   "private_cache_empty_before": true,

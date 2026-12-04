@@ -3,7 +3,7 @@
   "started_utc": "2026-11-17T10:32:21.191862+00:00",
   "stopped_utc": "2026-11-17T10:41:21.361240+00:00",
   "exit_code": 0,
-  "manifest_sha256": "0b99faec6905966a35e29d5e2e5daced99203709885ecdbd607d2c3870132533",
+  "manifest_sha256": "9277b434da1380b720de1adfafe7af4a939d2e9b5943d160dfd7390869201900",
   "method": "Fresh private copy and empty project olean cache; unchanged complete canonical154 driver, one single-thread compiler at a time. Shared installed Mathlib objects read-only; no existing project objects copied. All main/copied pins, exact compiler order and exits, actual nonempty objects and named-top axiom reports checked.",
   "canonical_whole_driver_run": true,
   "private_cache_empty_before": true,

@@ -61,7 +61,7 @@ verification run or compiler invocation.
 The complete file-by-file check, exact rebuild/final-gate receipt hashes,
 and a metadata catalog of 104 existing Lean-source manifests are in
 [AGENT3_FORMAL_FREEZE_INVENTORY.json](AGENT3_FORMAL_FREEZE_INVENTORY.json),
-SHA256 `ffddbcfc7e14ae72697b641e530d2397308c9c46179b7e79366e9e0ba875b8a9`.
+SHA256 `896d537741354244fa827787b40abd4e27558f07aa118db42b98bd1486793a9b`.
 Other cataloged packages were not all rebuilt or freshly re-audited at
 shutdown. Their original semantic and runtime records remain controlling.
 
@@ -81,10 +81,10 @@ overlap across inherited closures and must not be summed as unique code.
 | [Diagonal trace](../../3x3/diagonal_trace_convergence/LEAN_SOURCE_MANIFEST.json), `ac1b6a6f1a72969eee0f8d792f35098dbd3759ed09bab4c9ad1ab83d992bb4c5` | 62 / 68 / 20 | Nov17 05:04:52 / 05:08:07 |
 | [Symmetric complement](../../3x3/symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json), `08a6001fc7cb630386127e5cffe2919291a57c1f05e93a979651a1d5281c4f98` | 134 / 141 / 21 | Nov17 07:03:53 / 07:05:18 |
 | [Complement neighborhood](../symmetric_complement_neighborhood_convergence/LEAN_SOURCE_MANIFEST.json), `80a6e0440329db5ba1cb249c32a73832adaf320916f11e24ff6202b695dbd7a6` | 142 / 153 / 7 | Nov17 07:35:23 / 07:37:00 |
-| [Three-block lifts](../three_block_symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json), `8aef531f417cfd7bbe7685e2e9d5d66c7949e368f9e1df7805fa0cef18a042cd` | 157 / 183 / 25 | Nov17 08:22:13 / 08:23:07 |
-| [Weighted addition](../weighted_diagonal_dominant_convergence/LEAN_SOURCE_MANIFEST.json), `b1c251027c1e561726ef6180e0852e785e7c42f99f31a9d76761cdef050e2f17` | 28 / 41 / 45 | Nov17 09:36:40 / 09:41:04 |
-| [Weighted complement/signed](../weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json), `0b99faec6905966a35e29d5e2e5daced99203709885ecdbd607d2c3870132533` | 154 / 166 / 47 | Nov17 10:41:21 / 10:43:43 |
-| [Paired family](../../3x3/paired_column_synchronization_convergence/LEAN_SOURCE_MANIFEST.json), `1f75c0bc504993c4ff167d82b903ad250d08773899772feb1723fb8b93fa130b` | 136 / 155 / 36 | Nov17 13:47:34 / last native module13:48:12; Root terminal consumed13:48:41 |
+| [Three-block lifts](../three_block_symmetric_complement_convergence/LEAN_SOURCE_MANIFEST.json), `ddc5ff471a7c8486647770fb15285cf4f4969b48433be10c417327822b5285b4` | 157 / 183 / 25 | Nov17 08:22:13 / 08:23:07 |
+| [Weighted addition](../weighted_diagonal_dominant_convergence/LEAN_SOURCE_MANIFEST.json), `287c14766e1c38a1417dfba369da52e84d3ce07a305faa88f9e4d9b34d0613be` | 28 / 41 / 45 | Nov17 09:36:40 / 09:41:04 |
+| [Weighted complement/signed](../weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json), `9277b434da1380b720de1adfafe7af4a939d2e9b5943d160dfd7390869201900` | 154 / 166 / 47 | Nov17 10:41:21 / 10:43:43 |
+| [Paired family](../../3x3/paired_column_synchronization_convergence/LEAN_SOURCE_MANIFEST.json), `4654bc2db97399ba9a4ef74e4d0cf6cf0837701b80b253ccbf13de00e0cb7bf0` | 136 / 155 / 36 | Nov17 13:47:34 / last native module13:48:12; Root terminal consumed13:48:41 |
 
 These are the saved completed independent builds, not jobs started for
 this report. The final source, original-history API and theorem scopes
@@ -108,12 +108,12 @@ and both raw starting seeds under gauges/permutations.
 
 Authoritative final records are:
 
-* [Agent3 rebuild](../../3x3/paired_column_synchronization_convergence/AGENT3_LEAN_REBUILD.json), SHA256 `853b21b51987e4c7ba629d7383c6144b0f1a5b1ca27317d011df2a0116d3d385`.
-* [Root rebuild](../../3x3/paired_column_synchronization_convergence/ROOT_LEAN_REBUILD.json), `588ff436ac690e176eca3b94770a5c913b73349f581a9c6b3b34712efb691c37`.
-* [Independent BOTH-build reconciliation](../../3x3/paired_column_synchronization_convergence/AGENT3_BOTH_BUILD_RECONCILIATION.json), `7d4ccf1f3fe64b59d5d5a2228e762faca13dccb808066e73cba521abfe2a3881`.
-* [Agent3 final gate](../../3x3/paired_column_synchronization_convergence/AGENT3_FINAL_GATES.json), `10bb909c70f7925beb49cd457c1d32f6fc2497787dcf2ce4900f3090e05d37c4`.
-* [Root final gate](../../3x3/paired_column_synchronization_convergence/ROOT_FINAL_GATES.json), `598dc60f657a114feaa26e47c445a364f8c6e1e421dbf031143b61399e5a9704`.
-* [Root publication check](../../3x3/paired_column_synchronization_convergence/ROOT_FORMAL_PUBLICATION_CHECK.json), `ebe42346bb23d8dc5a2906b23a0e9a35c68cae42cb9abcd5fe3a0d984a748552`.
+* [Agent3 rebuild](../../3x3/paired_column_synchronization_convergence/AGENT3_LEAN_REBUILD.json), SHA256 `2990b5ccea71453238db07142ef05cbb6641cbc88e4024745ec84fa37ed710e8`.
+* [Root rebuild](../../3x3/paired_column_synchronization_convergence/ROOT_LEAN_REBUILD.json), `267f5333bc708e89bbe3041e0c3c7a0bd0b7223b84adbace50e62cb01fb496fa`.
+* [Independent BOTH-build reconciliation](../../3x3/paired_column_synchronization_convergence/AGENT3_BOTH_BUILD_RECONCILIATION.json), `1c12c02242d3ece8303a9041886356f34e82a61e3b1fd5faa957434a7a91b14a`.
+* [Agent3 final gate](../../3x3/paired_column_synchronization_convergence/AGENT3_FINAL_GATES.json), `371c5f51959d985d8dd7f8d3e3e369fb56232e0398daadd0a7759287bf2988be`.
+* [Root final gate](../../3x3/paired_column_synchronization_convergence/ROOT_FINAL_GATES.json), `1d44272003310af8d0fdd93d99e63ccddd69cae72cbc035afe3d1fa73aaaebcb`.
+* [Root publication check](../../3x3/paired_column_synchronization_convergence/ROOT_FORMAL_PUBLICATION_CHECK.json), `5a1291d964c9aad0d90711d26e62202da6ce4a4a0eeb820323ba0dda3c20ee41`.
 
 Both builds compiled every ordered module with actual zero exits and
 nonempty objects. Both main/private source copies and manifests match.

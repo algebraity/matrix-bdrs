@@ -4,7 +4,7 @@
   "status": "FULL_ACTUAL_FORCE_CELL_PUBLICATION_MATH_SCOPE_SOURCE_COPIES_GATES_PINS_PRIOR_FREEZES_AND_FINAL_LINKS_PASS",
   "manifest": {
     "path": "results/general/three_column_force_cell_work/ANALYTIC_SOURCE_MANIFEST.json",
-    "sha256": "b1e05329adb611d05217dcfc02efc2283d495ceba8dd0d17397ffe7ab9000638"
+    "sha256": "975dfb82725caeed158e0b03f250470d178eacaef73fa69514d728bb1084aa9a"
   },
   "source": {
     "path": "proofs/general/three_column_force_cell_work/PROOF.md",

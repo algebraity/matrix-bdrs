@@ -2,7 +2,7 @@
 
 The frozen specialized source is identified by
 [`LEAN_SOURCE_MANIFEST.json`](../../../results/general/weighted_diagonal_dominant_convergence/LEAN_SOURCE_MANIFEST.json),
-SHA `b1c251027c1e561726ef6180e0852e785e7c42f99f31a9d76761cdef050e2f17`.
+SHA `287c14766e1c38a1417dfba369da52e84d3ce07a305faa88f9e4d9b34d0613be`.
 It contains 17 new bodies, 1,915 lines, the complete 28-module custom
 dependency closure, 34 actual import edges and 45 named printed tops.
 All 41 frozen source/input/driver files and 1,009 prior reference entries

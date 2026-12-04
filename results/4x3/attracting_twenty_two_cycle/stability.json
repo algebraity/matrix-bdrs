@@ -1,0 +1,39 @@
+{
+ "certificate": "results/4x3/attracting_twenty_two_cycle/certificate.json",
+ "certificate_sha256": "9dbc22849e7b2293e0ec99e039c95d815cd7b8ddfcf61f23ae8c2a201d97d1bb",
+ "checker_sha256": "7a4f18a5c23231a733214594f2383e917b54506d5ac9469c79f2edfa4417a511",
+ "shape": [
+  4,
+  3
+ ],
+ "period": 22,
+ "interval_decimal_digits": 160,
+ "point_certificate": "PASS",
+ "widest_entry_of_A": "3.06e-8",
+ "numerical_multipliers_of_midpoint": [
+  "(-0.776051 - 0.455791j)",
+  "(-0.776051 + 0.455791j)",
+  "(0.0213245 - 1.81322e-57j)",
+  "(1.50647e-20 + 1.90198e-59j)"
+ ],
+ "numerical_spectral_radius": "0.9",
+ "similarity": "identity",
+ "inf_norm_upper_of_powers_1_2_4_...": [
+  "343.303",
+  "2410.31",
+  "3445.46",
+  "1783.39",
+  "1.11547e+6",
+  "1.18405e+12",
+  "1.34728e+24",
+  "1.74518e+48",
+  "2.92825e+96",
+  "8.24415e+192",
+  "6.53463e+385",
+  "4.10555e+771",
+  "1.62059e+1543"
+ ],
+ "status": "NOT CERTIFIED ATTRACTING",
+ "started_utc": "2026-12-04T01:16:18.501762+00:00",
+ "stopped_utc": "2026-12-04T01:16:18.892285+00:00"
+}

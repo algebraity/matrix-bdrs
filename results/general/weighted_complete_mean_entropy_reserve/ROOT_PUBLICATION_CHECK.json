@@ -4,7 +4,7 @@
   "status": "FULL_ACTUAL_WEIGHTED_ENTROPY_RESERVE_PUBLICATION_MATH_SCOPE_COPIES_PINS_OLD_FREEZES_AND_LINKS_PASS",
   "manifest": {
     "path": "results/general/weighted_complete_mean_entropy_reserve/ANALYTIC_SOURCE_MANIFEST.json",
-    "sha256": "61692b1f04d2ac71b4f2cd69e7beec786ec77914392e8338725655386efb3559"
+    "sha256": "221319a1d6534e6e7fe24b16fa26f356d5b756e0ecf4d6045abd08ef92870fb0"
   },
   "all229line_independent_full_math_history_gate": {
     "path": ".work/root-weighted-complete-mean-entropy-reserve-audit.json",

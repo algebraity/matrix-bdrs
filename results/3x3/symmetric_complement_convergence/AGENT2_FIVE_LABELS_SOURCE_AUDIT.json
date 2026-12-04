@@ -32,7 +32,7 @@
       "lines": 93
     },
     {
-      "path": "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Data/Finset/Max.lean",
+      "path": ".lean/.lake/packages/mathlib/Mathlib/Data/Finset/Max.lean",
       "sha256": "620b0e39a5a7d623087b9e9777d85281321f99c501600048c9154d42aaf01a7d",
       "lines": 417
     }

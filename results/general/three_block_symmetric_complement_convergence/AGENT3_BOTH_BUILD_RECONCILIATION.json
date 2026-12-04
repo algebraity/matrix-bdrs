@@ -1,7 +1,7 @@
 {
   "recorded_utc": "2026-11-17T08:28:45.984615+00:00",
   "status": "PASS_BOTH_CANONICAL157_FULL_SOURCE_TERMINAL_RAW_AXIOM_COPY_OBJECT_LOG_RECONCILIATION",
-  "manifest_sha256": "8aef531f417cfd7bbe7685e2e9d5d66c7949e368f9e1df7805fa0cef18a042cd",
+  "manifest_sha256": "ddc5ff471a7c8486647770fb15285cf4f4969b48433be10c417327822b5285b4",
   "author_terminal_session_consumed": 52036,
   "author_actual_exit_code": 0,
   "root_terminal_session_consumed": 27129,
@@ -15,8 +15,8 @@
   "exact_Std3_named_tops_each": 25,
   "source_gates": "ROOT/A2/A4/author complete seven-body685 source/API gates CLOSED",
   "receipts": {
-    "author": "ab30082c321cae6d71a677b771fcf3dbf97a8cf1dfdd0e1817fb129c53a44726",
-    "root": "75bc1484894645a1bc1fe8ca8adad6ba30950e17e9a49991ad199b7ce39a05d8"
+    "author": "5224f1c2109abbfa5113d757ac8bc62fb4ec21718bfa4a5129603a69e9cf9d5e",
+    "root": "26ff04bf1a5311a89df53216f7f1a077d44d2c7fe50f87c6fc79d7bb2268a807"
   },
   "objects_rehashed": [
     {
@@ -806,6 +806,6 @@
     }
   ],
   "errors": [],
-  "root_final_gate_sha256": "8370b709aecd633eca05add262233fa5b7c1b05d5743367b633791ab3a4b352b",
+  "root_final_gate_sha256": "e92c14bde0cff42acdc69aa2782ca671e8f088e94b0029587b35813cd9148937",
   "additional_historical79_pins_rechecked": true
 }

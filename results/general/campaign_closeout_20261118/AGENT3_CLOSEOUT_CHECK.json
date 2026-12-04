@@ -4,12 +4,12 @@
   "status": "PASS_VERIFICATION_CLOSEOUT_REPORT_LINKS_FROZEN_SOURCE_RECORDS_AND_OWNED_SHUTDOWN_COMPLETE",
   "report": {
     "path": "results/general/campaign_closeout_20261118/AGENT3_VERIFICATION_CLOSEOUT.md",
-    "sha256": "d87c5a80278180f1ee2bad6fd0114890fb5e03762f49a2c67aaf5dee538966e8",
+    "sha256": "fdbbca6fc9b2bc786e1d0f89667a9727f7ede47593770e8ac7a37b7ff41b7b99",
     "lines": 304
   },
   "formal_inventory": {
     "path": "results/general/campaign_closeout_20261118/AGENT3_FORMAL_FREEZE_INVENTORY.json",
-    "sha256": "ffddbcfc7e14ae72697b641e530d2397308c9c46179b7e79366e9e0ba875b8a9",
+    "sha256": "896d537741354244fa827787b40abd4e27558f07aa118db42b98bd1486793a9b",
     "lines": 10902
   },
   "runtime_shutdown": {

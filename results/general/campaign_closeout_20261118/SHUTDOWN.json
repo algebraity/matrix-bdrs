@@ -15,19 +15,19 @@
     },
     {
       "path": "results/general/campaign_closeout_20261118/AGENT2_CLOSEOUT.md",
-      "sha256": "2645005802e9c3a55b4e6e5621141061452826d1625a6e85e699acb47ccfc379",
+      "sha256": "4677b18cc86eacaef7e6bfe6738a8769cb8ab54b1cf3b31bacbe0034a07cce83",
       "bytes": 50156,
       "lines": 242
     },
     {
       "path": "results/general/campaign_closeout_20261118/AGENT3_VERIFICATION_CLOSEOUT.md",
-      "sha256": "d87c5a80278180f1ee2bad6fd0114890fb5e03762f49a2c67aaf5dee538966e8",
+      "sha256": "fdbbca6fc9b2bc786e1d0f89667a9727f7ede47593770e8ac7a37b7ff41b7b99",
       "bytes": 29395,
       "lines": 304
     },
     {
       "path": "results/general/campaign_closeout_20261118/AGENT4_RESEARCH_CLOSEOUT.md",
-      "sha256": "f07ef5d42d5094609d44704e677a42671f513687f489fc56beded96ab8b975cb",
+      "sha256": "17664ae3f5535edd2a2fab45b6e49bc62db46872746f273d769926dee5cb4c08",
       "bytes": 35536,
       "lines": 172
     }
@@ -41,7 +41,7 @@
     },
     {
       "path": "results/general/campaign_closeout_20261118/AGENT2_CLOSEOUT_CHECK.json",
-      "sha256": "99700d44366168cf4558d41dd76487848b6ad90778aec9c3c20b6d065a467bdf",
+      "sha256": "bec1c19ac936f9af2e007a2ad9ab43dc619e2a21784595ea5609bb08b01f2088",
       "bytes": 24224,
       "lines": 592
     },
@@ -53,13 +53,13 @@
     },
     {
       "path": "results/general/campaign_closeout_20261118/AGENT3_CLOSEOUT_CHECK.json",
-      "sha256": "fe0a2074968e662cb1e7e97f7c9d9ed1261db31904cca18e65ae95474eb49259",
+      "sha256": "9d470d42ab47e40c3de577c79aad01f1e34fb1b440ecc694afad2ced483dd97c",
       "bytes": 2025,
       "lines": 47
     },
     {
       "path": "results/general/campaign_closeout_20261118/AGENT4_SHUTDOWN.json",
-      "sha256": "1674669cd7a797fcd86fb2c61466b6652b1cdb42dc7b3710dbfc4d3b79b74960",
+      "sha256": "a8de03eb99fd4eed2b8e05c8b9ba0cafe437ff65d069fc654adb72971e8b0263",
       "bytes": 2076,
       "lines": 42
     }
@@ -94,7 +94,7 @@
   },
   "final_administrative_checks": {
     "path": "results/general/campaign_closeout_20261118/CLOSEOUT_CHECKS.json",
-    "sha256": "e0c3671ffd83f3cf6fa9b00f66b4f7a8891d58d2d6df7a04155f53ea81550c29",
+    "sha256": "a4006473d0f7e7c354cb75f36dd474792508db2d294ab85245371b0832e71f29",
     "bytes": 2248,
     "lines": 56
   },

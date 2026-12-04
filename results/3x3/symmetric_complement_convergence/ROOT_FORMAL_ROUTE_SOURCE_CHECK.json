@@ -30,16 +30,16 @@
       "lean/general/rank_two_neighborhood_convergence/AnchoredPairDerivative.lean": "cc075332b509187a6d76ad35b946397b35b1fec3e75151c8f8fc3a86c3693104"
     },
     "installed_api_source_pins": {
-      "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Convex/Deriv.lean": "a00e3e856a4a4cc557d79436ff98632ac3a8721bf1db7b91b054dddcda3a0ca7",
-      "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Convex/Function.lean": "909dc29c14a92dfe5519a0388d58dad48abe02b4947a4c7afb3d473b43d98320",
-      "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/MeanValue.lean": "c709349e7ba8af5e2a959c1b40db6b6ba7e4b853e89afa3de30db8699d302f5d",
-      "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/MeanValue.lean": "0f10e5afeb80809192b023486b09e98939d0a6bd0920ab3882bddb41a715d947",
-      "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Order/ConditionallyCompleteLattice/Basic.lean": "f464444b33d463cfa8502c20a2a8c619108b1337a9003ae430383dce22be641a",
-      "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/Compactness/Compact.lean": "7ef84d960ea9d82555538957ff85cdfefd5e1814f626e95d5477810450c2cfd6",
-      "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/ClusterPt.lean": "97256f9659e179ee0327e4601d3d1e01b520f0d5b8981849a0cd0d97b907c848",
-      "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean": "11c6334aeb0f1a4919fce9e9b4b3a4cc65d53e3f19e65b02ae79d215f07aee4d",
-      "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/SpecificLimits/Normed.lean": "eee44dfd62feb67bdf3ccc6cf57e8e101f38a7408dbb9c6347e0978ce2010d41",
-      "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Data/Finset/Max.lean": "620b0e39a5a7d623087b9e9777d85281321f99c501600048c9154d42aaf01a7d"
+      ".lean/.lake/packages/mathlib/Mathlib/Analysis/Convex/Deriv.lean": "a00e3e856a4a4cc557d79436ff98632ac3a8721bf1db7b91b054dddcda3a0ca7",
+      ".lean/.lake/packages/mathlib/Mathlib/Analysis/Convex/Function.lean": "909dc29c14a92dfe5519a0388d58dad48abe02b4947a4c7afb3d473b43d98320",
+      ".lean/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/MeanValue.lean": "c709349e7ba8af5e2a959c1b40db6b6ba7e4b853e89afa3de30db8699d302f5d",
+      ".lean/.lake/packages/mathlib/Mathlib/Analysis/Calculus/MeanValue.lean": "0f10e5afeb80809192b023486b09e98939d0a6bd0920ab3882bddb41a715d947",
+      ".lean/.lake/packages/mathlib/Mathlib/Order/ConditionallyCompleteLattice/Basic.lean": "f464444b33d463cfa8502c20a2a8c619108b1337a9003ae430383dce22be641a",
+      ".lean/.lake/packages/mathlib/Mathlib/Topology/Compactness/Compact.lean": "7ef84d960ea9d82555538957ff85cdfefd5e1814f626e95d5477810450c2cfd6",
+      ".lean/.lake/packages/mathlib/Mathlib/Topology/ClusterPt.lean": "97256f9659e179ee0327e4601d3d1e01b520f0d5b8981849a0cd0d97b907c848",
+      ".lean/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean": "11c6334aeb0f1a4919fce9e9b4b3a4cc65d53e3f19e65b02ae79d215f07aee4d",
+      ".lean/.lake/packages/mathlib/Mathlib/Analysis/SpecificLimits/Normed.lean": "eee44dfd62feb67bdf3ccc6cf57e8e101f38a7408dbb9c6347e0978ce2010d41",
+      ".lean/.lake/packages/mathlib/Mathlib/Data/Finset/Max.lean": "620b0e39a5a7d623087b9e9777d85281321f99c501600048c9154d42aaf01a7d"
     }
   },
   "prior_frozen_packages": [

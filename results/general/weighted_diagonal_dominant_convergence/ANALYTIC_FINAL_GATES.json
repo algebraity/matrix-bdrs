@@ -20,7 +20,7 @@
       "recorded_utc": "2026-11-17T08:36:30.178056+00:00"
     },
     "results/general/weighted_diagonal_dominant_convergence/AGENT4_ANALYTIC_AUDIT.json": {
-      "sha256": "36e5b30d90b55dbe50bffb44c7ae1f475ebd4380c4847b57d6a7a9b61979a6e6",
+      "sha256": "947dae9365596f7f29f3a148247d84df1c5f892ba1619e4b0ecb8882b7e3e13c",
       "status": "PASS_FULL_SIX_SECTION_281_LINE_WEIGHTED_FINITE_AND_LITERAL_ALL_HISTORY_ORIGINAL_GATE",
       "recorded_utc": "2026-11-17T08:32:33.648138+00:00"
     }
@@ -29,7 +29,7 @@
   "residual_dynamical_or_work_premise": "NONE",
   "preserved_core": {
     "manifest": "results/general/diagonal_dominant_symmetric_convergence/ANALYTIC_SOURCE_MANIFEST.json",
-    "sha256": "f519435d9461edba05dfbb2807f0336c3213fdd29a37244a2496db63a5c41380",
+    "sha256": "56456d7606b439ba3c6cfbd5e1fe00d002df660281f8199f6e2792a8822a33e5",
     "all_sixteen_pins_held": 16
   },
   "specialized_Lean": "PENDING; author is preparing a separate complete before-code weighted/uniform route.",

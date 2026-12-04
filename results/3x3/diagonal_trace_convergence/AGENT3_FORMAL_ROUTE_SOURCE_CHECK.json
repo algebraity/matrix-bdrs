@@ -23,13 +23,13 @@
     "lean/2xn/balanced_logit_force_energy/CompactDescent.lean": "69a2e283b689f205762a42bece001df3823e3b5031809131a4351efb2ed10a9c"
   },
   "installed_api_sources_inspected": {
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/MetricSpace/Contracting.lean": "078df008c514927dd5f581a458cf95f5d66823f5324173db816ddbd1bf4ebcc5",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/MeanValue.lean": "0f10e5afeb80809192b023486b09e98939d0a6bd0920ab3882bddb41a715d947",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Gradient/Basic.lean": "52a94655b439839348d23602e2e71d2b696a99b5ce45e03a21a17d602230342f",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Analysis/InnerProductSpace/PiL2.lean": "09f7411be71df0ce97a761db4551b3d9cf090fd5d771492a570dfa8b6c1de57a",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean": "3a2bb690305c3345d6c99ee2a4fcb104e3759a178f1fac41db5e721106ca14b8",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean": "85ca810c4adc1236fa7d057ff48cf7ae69d2bacf1ac2413b02ba9ac530de1e0b",
-    "/hdd/math/machine-proofs-omfg/.lake/packages/mathlib/Mathlib/Topology/Compactness/Compact.lean": "7ef84d960ea9d82555538957ff85cdfefd5e1814f626e95d5477810450c2cfd6"
+    ".lean/.lake/packages/mathlib/Mathlib/Topology/MetricSpace/Contracting.lean": "078df008c514927dd5f581a458cf95f5d66823f5324173db816ddbd1bf4ebcc5",
+    ".lean/.lake/packages/mathlib/Mathlib/Analysis/Calculus/MeanValue.lean": "0f10e5afeb80809192b023486b09e98939d0a6bd0920ab3882bddb41a715d947",
+    ".lean/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Gradient/Basic.lean": "52a94655b439839348d23602e2e71d2b696a99b5ce45e03a21a17d602230342f",
+    ".lean/.lake/packages/mathlib/Mathlib/Analysis/InnerProductSpace/PiL2.lean": "09f7411be71df0ce97a761db4551b3d9cf090fd5d771492a570dfa8b6c1de57a",
+    ".lean/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean": "3a2bb690305c3345d6c99ee2a4fcb104e3759a178f1fac41db5e721106ca14b8",
+    ".lean/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean": "85ca810c4adc1236fa7d057ff48cf7ae69d2bacf1ac2413b02ba9ac530de1e0b",
+    ".lean/.lake/packages/mathlib/Mathlib/Topology/Compactness/Compact.lean": "7ef84d960ea9d82555538957ff85cdfefd5e1814f626e95d5477810450c2cfd6"
   },
   "prior_freezes": {
     "results/general/finite_iterate_convergence_certificate/TERMINAL_ENTRY_LEAN_SOURCE_MANIFEST.json": {

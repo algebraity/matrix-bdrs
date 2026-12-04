@@ -17,26 +17,26 @@
     "results/3x3/circulant_uniform_history_absorber/AGENT2_ANALYTIC_AUDIT.json": "58ff9f4cf35288bb9a364e8c11d797a5d94e87d1132a035bf640b5023ab47967",
     "results/3x3/circulant_uniform_history_absorber/AGENT3_ANALYTIC_AUDIT.json": "173aa824ce84f1fa87a7f2e66063e6af710d3f90f61f0a138937e8ae1d7e5444",
     "results/3x3/circulant_uniform_history_absorber/ANALYTIC_FINAL_GATES.json": "17c8cccda97a3c81b9e56d98ff8537e2129eb13d5c0047b21969be0290582785",
-    "results/3x3/circulant_uniform_history_absorber/AUTHOR_SOURCE_CHECK.json": "13059d3ce7c9a21c856c6a8926ba66462e818855417dbb63a92729e17e880339",
+    "results/3x3/circulant_uniform_history_absorber/AUTHOR_SOURCE_CHECK.json": "4c2f8fac484482f1cf330dfd0148ecfb1e70fddedd58b60f32ee732e18c460c2",
     "results/3x3/circulant_uniform_history_absorber/REPORT.md": "a1b38ca141c0ee405f9ad37c6b066626f3e755181708330d84af6672d5a72052",
     "results/3x3/circulant_uniform_history_absorber/ROOT_ANALYTIC_AUDIT.json": "931c35813bc19a4fab84e4d6c913b4170074e65d7c64e6765ad58e9f275a8ee8",
     "results/3x3/circulant_uniform_history_absorber/VERIFICATION.md": "ddf534d221450d6cddb23b13019d766ff901981c6355c66d6aa53b564714444f",
     "proofs/3x3/circulant_cycle_convergence/CYCLE_GEOMETRY.md": "cc9cf354cbfa03ded09be18c5e020b2ebb8efb42da49950ecdaca5988f401cee",
     "proofs/3x3/positive_cyclic_phase_payment/ACTUAL_QUIET_FLIGHT.md": "94b68be0a5de1c6892402f654ba6a92fcd9113690e5b6c885c316e7f5d31285d",
     "proofs/general/proximal_quiet_entry/PROOF.md": "465e4a5b57bca47d15db03b25ca2f737699219f6a2a3a7c6796ff6b97a145911",
-    "results/general/weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json": "0b99faec6905966a35e29d5e2e5daced99203709885ecdbd607d2c3870132533",
+    "results/general/weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json": "9277b434da1380b720de1adfafe7af4a939d2e9b5943d160dfd7390869201900",
     "results/3x3/directed_path_boundary_convergence/ANALYTIC_SOURCE_MANIFEST.json": "6e58d9fdfbc6c18026526c3ad3e898ea95f194efe96c1d371292fba46f0c1b42",
-    "results/3x3/directed_path_coercive_scattering/ANALYTIC_SOURCE_MANIFEST.json": "8d58750eb14174c0677c83a7a5b88c647f82f157a385cab375a031be25a381ae",
-    "results/3x3/directed_path_strict_endpoint_payment/ANALYTIC_SOURCE_MANIFEST.json": "117ef1464af3df155323fd3d12f0aefa9ae15d0728ccc51351b5b7cac56a2e61",
-    "results/general/proximal_quiet_entry/ANALYTIC_SOURCE_MANIFEST.json": "22d02541a428d10003d3c29bcefa9edab40cad1814b9517bf617b81cd48410b8",
-    "results/3x3/paired_column_synchronization_convergence/ANALYTIC_SOURCE_MANIFEST.json": "a04c239736f3f3c93c0c781be68f09611d56abf4c0cd2605b6914549149f5792",
-    "results/3x3/positive_cyclic_phase_payment/ANALYTIC_SOURCE_MANIFEST.json": "66c190a547afb3a2b69413bae15a948a688bf284740cf0c0f58f844bbf2891d1",
-    "results/3x3/positive_cyclic_phase_payment/ROOT_PUBLICATION_CHECK.json": "1dabcf40f74609df353779b1c4910505c8da257a439b5fa99c501c49238699f7"
+    "results/3x3/directed_path_coercive_scattering/ANALYTIC_SOURCE_MANIFEST.json": "4a1b6332e488db6ec49e5757c1681385270ae1cdac7697ed3e87473e53193618",
+    "results/3x3/directed_path_strict_endpoint_payment/ANALYTIC_SOURCE_MANIFEST.json": "fb78502fe0556a6ab54f26806e7bfcc667beef8338773db4136ab1b9217850ce",
+    "results/general/proximal_quiet_entry/ANALYTIC_SOURCE_MANIFEST.json": "b16a41cea0487a516e34f8dfc12174a62906d89efe5805aa18faeb8a5b004923",
+    "results/3x3/paired_column_synchronization_convergence/ANALYTIC_SOURCE_MANIFEST.json": "e51003c3ca3e758e7d9e0162d0f254caedd099a3ff7c414ed992db08087f85c2",
+    "results/3x3/positive_cyclic_phase_payment/ANALYTIC_SOURCE_MANIFEST.json": "83feed246167908961f329e8a60e6843b02b7ab64a4e67ce1061a5d4e2b88c75",
+    "results/3x3/positive_cyclic_phase_payment/ROOT_PUBLICATION_CHECK.json": "e039910abacda38684c9fabf7bd2305d4fce843bbf092a65f585b9af0454f08b"
   },
   "prior_frozen_manifests_held": [
     {
       "path": "results/general/weighted_diagonal_complement_convergence/LEAN_SOURCE_MANIFEST.json",
-      "sha256": "0b99faec6905966a35e29d5e2e5daced99203709885ecdbd607d2c3870132533",
+      "sha256": "9277b434da1380b720de1adfafe7af4a939d2e9b5943d160dfd7390869201900",
       "entries_unchanged": 166
     },
     {
@@ -46,27 +46,27 @@
     },
     {
       "path": "results/3x3/directed_path_coercive_scattering/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "8d58750eb14174c0677c83a7a5b88c647f82f157a385cab375a031be25a381ae",
+      "sha256": "4a1b6332e488db6ec49e5757c1681385270ae1cdac7697ed3e87473e53193618",
       "entries_unchanged": 24
     },
     {
       "path": "results/3x3/directed_path_strict_endpoint_payment/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "117ef1464af3df155323fd3d12f0aefa9ae15d0728ccc51351b5b7cac56a2e61",
+      "sha256": "fb78502fe0556a6ab54f26806e7bfcc667beef8338773db4136ab1b9217850ce",
       "entries_unchanged": 25
     },
     {
       "path": "results/general/proximal_quiet_entry/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "22d02541a428d10003d3c29bcefa9edab40cad1814b9517bf617b81cd48410b8",
+      "sha256": "b16a41cea0487a516e34f8dfc12174a62906d89efe5805aa18faeb8a5b004923",
       "entries_unchanged": 19
     },
     {
       "path": "results/3x3/paired_column_synchronization_convergence/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "a04c239736f3f3c93c0c781be68f09611d56abf4c0cd2605b6914549149f5792",
+      "sha256": "e51003c3ca3e758e7d9e0162d0f254caedd099a3ff7c414ed992db08087f85c2",
       "entries_unchanged": 18
     },
     {
       "path": "results/3x3/positive_cyclic_phase_payment/ANALYTIC_SOURCE_MANIFEST.json",
-      "sha256": "66c190a547afb3a2b69413bae15a948a688bf284740cf0c0f58f844bbf2891d1",
+      "sha256": "83feed246167908961f329e8a60e6843b02b7ab64a4e67ce1061a5d4e2b88c75",
       "entries_unchanged": 46
     }
   ],
