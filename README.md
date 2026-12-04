@@ -19,13 +19,15 @@ The Bregman Douglas-Rachford splitting method (BDRS) is an operator splitting me
 
 The first two rows and the first column follow from the two convergence theorems below, and the red region from the 4x3 counterexample, carried to every shape with at least 4 rows and 3 columns. Every open shape has exactly 3 rows and at least 3 columns.
 
-## Convergence with two rows or two columns
+## Convergence
 
 With two columns, the state of BDRS reduces to one number, and one Sinkhorn step becomes an increasing scalar map with slope less than one. The recurrence then reads as a ball rolling in a convex potential, and its energy decreases by a fixed fraction at every step. The theorem is `BDRS.TwoColumn.two_column_bdrs_converges` in [MatrixBridge.lean](lean/mx2/implicit_energy_extension/MatrixBridge.lean), with the [written proof](proofs/mx2/implicit_energy_extension/PROOF.md) and a [verification note](lean/mx2/implicit_energy_extension/VERIFICATION.md) explaining how the formal statement matches the claim.
 
 With two rows, the state again reduces to one number, but the energy of the two-column proof is no longer decreasing. The proof instead places the columns on a curve of unit speed and builds an energy from chords of that curve, which strictly decreases at every state that is not fixed, and compactness then gives convergence from every start, including aperiodic ones. The theorem is `BDRS.GlobalArc.original_two_row_converges` in [OriginalTwoRowConvergence.lean](lean/2xn/global_arc_reflection/OriginalTwoRowConvergence.lean), with the [written proof](proofs/2xn/global_arc_reflection/CHORD_ENERGY_GLOBAL_CONVERGENCE.md) and a [verification note](proofs/2xn/global_arc_reflection/CHORD_VERIFICATION.md).
 
 Both theorems concern the actual BDRS updates for an arbitrary positive matrix, positive marginals with equal sums, and a positive start, and both conclude that the iterates converge to a diagonal scaling of the matrix with the prescribed row and column sums.
+
+A third convergence result, for matrices of every shape whose cross-ratios are small, has a complete written proof but not yet a Lean proof. If every cross-ratio of the matrix is at most 43, BDRS converges for all positive marginals with equal sums and all positive starts, which raises the known bound of about 13.93 by a factor of about three. The proof combines Birkhoff's contraction bound for positive matrices, a comparison of Hessians that makes a Legendre-dual potential smooth relative to the entropy, and an energy that decreases along the iterates. One scalar inequality in three variables is certified by interval arithmetic with directed rounding over 115,115 cells. The [written proof](proofs/general/cross_ratio_43_convergence/PROOF.tex) and its [interval verifier](code/general/cross_ratio_43_convergence/verify_cross_ratio_43.py) are in the repository. The [report](results/general/cross_ratio_43_convergence/REPORT.md) records the state of the formalization: the Lean kernel is replaying the interval certificate, and the analytic steps are not yet formalized.
 
 ## The 4x3 counterexample
 
@@ -69,6 +71,7 @@ The results above live in these places:
 | :-- | :-- | :-- |
 | Two columns | [lean/mx2/implicit_energy_extension](lean/mx2/implicit_energy_extension) | [proofs/mx2/implicit_energy_extension](proofs/mx2/implicit_energy_extension) |
 | Two rows | [lean/2xn/global_arc_reflection](lean/2xn/global_arc_reflection) | [proofs/2xn/global_arc_reflection](proofs/2xn/global_arc_reflection) |
+| Cross-ratio at most 43 (Lean in progress) | [lean/general/cross_ratio_43_convergence](lean/general/cross_ratio_43_convergence) | [proofs/general/cross_ratio_43_convergence](proofs/general/cross_ratio_43_convergence) |
 | 4x3 counterexample | [lean/4x3/reduced_cross_ratio_twenty_two_cycle](lean/4x3/reduced_cross_ratio_twenty_two_cycle) | [results/4x3/reduced_cross_ratio_twenty_two_cycle](results/4x3/reduced_cross_ratio_twenty_two_cycle) |
 | Larger shapes | [lean/mxn/counterexample_lifts](lean/mxn/counterexample_lifts) | This README |
 

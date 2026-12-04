@@ -1,0 +1,303 @@
+{
+ "budget": 40,
+ "charts": [
+  {
+   "chart": "Bn",
+   "fixedA": false,
+   "sign": -1,
+   "evals": 107,
+   "deferred": 3,
+   "max_deferred_evals": 37
+  },
+  {
+   "chart": "Bp",
+   "fixedA": false,
+   "sign": 1,
+   "evals": 116815,
+   "deferred": 4264,
+   "max_deferred_evals": 39
+  },
+  {
+   "chart": "An",
+   "fixedA": true,
+   "sign": -1,
+   "evals": 6315,
+   "deferred": 311,
+   "max_deferred_evals": 39
+  },
+  {
+   "chart": "Ap",
+   "fixedA": true,
+   "sign": 1,
+   "evals": 106989,
+   "deferred": 3871,
+   "max_deferred_evals": 39
+  }
+ ],
+ "modules": [
+  [
+   "ChunkBn0",
+   105
+  ],
+  [
+   "ChunkBp0",
+   3524
+  ],
+  [
+   "ChunkBp1",
+   3529
+  ],
+  [
+   "ChunkBp2",
+   3527
+  ],
+  [
+   "ChunkBp3",
+   3525
+  ],
+  [
+   "ChunkBp4",
+   3509
+  ],
+  [
+   "ChunkBp5",
+   3521
+  ],
+  [
+   "ChunkBp6",
+   3522
+  ],
+  [
+   "ChunkBp7",
+   3504
+  ],
+  [
+   "ChunkBp8",
+   3509
+  ],
+  [
+   "ChunkBp9",
+   3502
+  ],
+  [
+   "ChunkBp10",
+   3508
+  ],
+  [
+   "ChunkBp11",
+   3502
+  ],
+  [
+   "ChunkBp12",
+   3523
+  ],
+  [
+   "ChunkBp13",
+   3510
+  ],
+  [
+   "ChunkBp14",
+   3500
+  ],
+  [
+   "ChunkBp15",
+   3522
+  ],
+  [
+   "ChunkBp16",
+   3522
+  ],
+  [
+   "ChunkBp17",
+   3522
+  ],
+  [
+   "ChunkBp18",
+   3503
+  ],
+  [
+   "ChunkBp19",
+   3503
+  ],
+  [
+   "ChunkBp20",
+   3502
+  ],
+  [
+   "ChunkBp21",
+   3520
+  ],
+  [
+   "ChunkBp22",
+   3500
+  ],
+  [
+   "ChunkBp23",
+   3508
+  ],
+  [
+   "ChunkBp24",
+   3518
+  ],
+  [
+   "ChunkBp25",
+   3514
+  ],
+  [
+   "ChunkBp26",
+   3527
+  ],
+  [
+   "ChunkBp27",
+   3503
+  ],
+  [
+   "ChunkBp28",
+   3504
+  ],
+  [
+   "ChunkBp29",
+   3512
+  ],
+  [
+   "ChunkBp30",
+   3505
+  ],
+  [
+   "ChunkBp31",
+   3510
+  ],
+  [
+   "ChunkBp32",
+   142
+  ],
+  [
+   "ChunkAn0",
+   3504
+  ],
+  [
+   "ChunkAn1",
+   2501
+  ],
+  [
+   "ChunkAp0",
+   3507
+  ],
+  [
+   "ChunkAp1",
+   3512
+  ],
+  [
+   "ChunkAp2",
+   3520
+  ],
+  [
+   "ChunkAp3",
+   3529
+  ],
+  [
+   "ChunkAp4",
+   3515
+  ],
+  [
+   "ChunkAp5",
+   3505
+  ],
+  [
+   "ChunkAp6",
+   3508
+  ],
+  [
+   "ChunkAp7",
+   3530
+  ],
+  [
+   "ChunkAp8",
+   3506
+  ],
+  [
+   "ChunkAp9",
+   3507
+  ],
+  [
+   "ChunkAp10",
+   3522
+  ],
+  [
+   "ChunkAp11",
+   3525
+  ],
+  [
+   "ChunkAp12",
+   3514
+  ],
+  [
+   "ChunkAp13",
+   3523
+  ],
+  [
+   "ChunkAp14",
+   3511
+  ],
+  [
+   "ChunkAp15",
+   3500
+  ],
+  [
+   "ChunkAp16",
+   3523
+  ],
+  [
+   "ChunkAp17",
+   3516
+  ],
+  [
+   "ChunkAp18",
+   3530
+  ],
+  [
+   "ChunkAp19",
+   3516
+  ],
+  [
+   "ChunkAp20",
+   3530
+  ],
+  [
+   "ChunkAp21",
+   3521
+  ],
+  [
+   "ChunkAp22",
+   3512
+  ],
+  [
+   "ChunkAp23",
+   3514
+  ],
+  [
+   "ChunkAp24",
+   3510
+  ],
+  [
+   "ChunkAp25",
+   3535
+  ],
+  [
+   "ChunkAp26",
+   3521
+  ],
+  [
+   "ChunkAp27",
+   3508
+  ],
+  [
+   "ChunkAp28",
+   3520
+  ],
+  [
+   "ChunkAp29",
+   1129
+  ]
+ ]
+}

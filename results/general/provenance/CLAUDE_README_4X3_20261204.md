@@ -12,3 +12,13 @@ Claude Code (Opus 5.5) session record. Times are UTC.
 | 03:44 | `verify.py`, `check.py` and `check_posterior.py` pass at 200 digits on the copied certificate: least period 22, 231 phase pairs separated, return contraction at most 111250000001/125000000000, largest cross-ratio about 2^157.8189. The outputs match the stored records apart from timestamps. Wrote `code/4x3/reduced_cross_ratio_twenty_two_cycle/check.sh` on the model of the 5x4 replay script. |
 | 03:45 | Rewrote the README counterexample section, shape map, lifts paragraph, repository map and check commands for the 4x3 result; the matrix table, marginals and start were recomputed from the certificate to three figures. The 1/100 ball is not stated in the README. Wrote `REPORT.md` and `VERIFICATION.md` for the 4x3 result. |
 | 03:57 | The full rebuild finished: all 103 modules compiled without errors (about 1094 s of module time). The seven public theorems the README relies on list only `propext`, `Classical.choice`, `Quot.sound`; only `reduced_four_three_taylor_basin` lists `native_decide` axioms. Recorded this in `VERIFICATION.md`. |
+
+## Cross-ratio-43 convergence proof
+
+| Time | Event |
+| :-- | :-- |
+| about 04:00 | Prompt: check whether the Codex team's proof that every matrix with cross-ratio at most 43 converges is Lean-certified; if not, write and run the Lean proof under a 20 GB RAM cap. |
+| 04:00-04:30 | Found `cross_ratio_43_proof.tex` and `verify_cross_ratio_43.py` in `.work-codex-2-12-26`; no Lean formalization exists. Read the proof line by line (no gap found). The verifier passes: 115,115 cells, margin 1/1000, 38 s. |
+| 04:30-05:20 | Ported the verifier to kernel-evaluable Lean (`Checker.lean`) with guards for every soundness precondition. Compiled evaluation matches the Python counts in all four charts. A 483-evaluation kernel theorem exhausted memory at 12 GB, so the certificate was split into 8,449 theorems of at most 40 evaluations (about 1.7 GB each), in 66 modules, with a plan tree for the top levels. |
+| 05:25 | Kernel replay started: at most 7 Lean processes, `-M 2400` each, total-RSS watchdog at 14.5 GB, leaving room for analytic builds under the 20 GB cap. |
+| 05:26-05:28 | At the author's request, copied the proof (`proofs/general/cross_ratio_43_convergence/PROOF.tex`), the verifier, generator and scheduler (`code/general/cross_ratio_43_convergence`), the checker and certificate modules (`lean/general/cross_ratio_43_convergence`), and a status report (`results/general/cross_ratio_43_convergence/REPORT.md`) into the repository. The repository generator reproduces the modules byte for byte. Added a paragraph and a map row to the README convergence section that state the result is not yet Lean-certified. |

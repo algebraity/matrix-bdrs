@@ -1,0 +1,553 @@
+import CertData
+
+namespace BDRS.CR43.Checker
+set_option maxRecDepth 100000
+
+-- 39 evaluations
+theorem okAp_1_0 : cover true (1) 80 ⟨⟨379925247861719, 389666920883815⟩, ⟨96757023244288, 105553116266496⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 7 evaluations
+theorem okAp_1_1 : cover true (1) 80 ⟨⟨379925247861719, 389666920883815⟩, ⟨96757023244288, 105553116266496⟩, ⟨35184372088832, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 19 evaluations
+theorem okAp_1_2 : cover true (1) 80 ⟨⟨370183574839624, 379925247861719⟩, ⟨87960930222080, 105553116266496⟩, ⟨70368744177664, 140737488355328⟩⟩ = true := by
+  decide +kernel
+
+-- 21 evaluations
+theorem okAp_1_3 : cover true (1) 80 ⟨⟨379925247861719, 389666920883815⟩, ⟨87960930222080, 105553116266496⟩, ⟨70368744177664, 140737488355328⟩⟩ = true := by
+  decide +kernel
+
+-- 23 evaluations
+theorem okAp_1_4 : cover true (1) 80 ⟨⟨350700228795433, 370183574839624⟩, ⟨70368744177664, 105553116266496⟩, ⟨140737488355328, 281474976710656⟩⟩ = true := by
+  decide +kernel
+
+-- 25 evaluations
+theorem okAp_1_5 : cover true (1) 80 ⟨⟨370183574839624, 389666920883815⟩, ⟨70368744177664, 105553116266496⟩, ⟨140737488355328, 281474976710656⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_6 : cover true (1) 80 ⟨⟨350700228795433, 360441901817528⟩, ⟨105553116266496, 123145302310912⟩, ⟨0, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_7 : cover true (1) 80 ⟨⟨360441901817528, 370183574839624⟩, ⟨105553116266496, 123145302310912⟩, ⟨0, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 21 evaluations
+theorem okAp_1_8 : cover true (1) 80 ⟨⟨350700228795433, 370183574839624⟩, ⟨105553116266496, 123145302310912⟩, ⟨70368744177664, 140737488355328⟩⟩ = true := by
+  decide +kernel
+
+-- 19 evaluations
+theorem okAp_1_9 : cover true (1) 80 ⟨⟨350700228795433, 370183574839624⟩, ⟨123145302310912, 140737488355328⟩, ⟨0, 140737488355328⟩⟩ = true := by
+  decide +kernel
+
+-- 37 evaluations
+theorem okAp_1_10 : cover true (1) 80 ⟨⟨370183574839624, 379925247861719⟩, ⟨105553116266496, 123145302310912⟩, ⟨0, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 39 evaluations
+theorem okAp_1_11 : cover true (1) 80 ⟨⟨379925247861719, 389666920883815⟩, ⟨105553116266496, 123145302310912⟩, ⟨0, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 27 evaluations
+theorem okAp_1_12 : cover true (1) 80 ⟨⟨370183574839624, 389666920883815⟩, ⟨105553116266496, 123145302310912⟩, ⟨70368744177664, 140737488355328⟩⟩ = true := by
+  decide +kernel
+
+-- 21 evaluations
+theorem okAp_1_13 : cover true (1) 80 ⟨⟨370183574839624, 389666920883815⟩, ⟨123145302310912, 140737488355328⟩, ⟨0, 140737488355328⟩⟩ = true := by
+  decide +kernel
+
+-- 27 evaluations
+theorem okAp_1_14 : cover true (1) 80 ⟨⟨350700228795433, 389666920883815⟩, ⟨105553116266496, 140737488355328⟩, ⟨140737488355328, 281474976710656⟩⟩ = true := by
+  decide +kernel
+
+-- 19 evaluations
+theorem okAp_1_15 : cover true (1) 80 ⟨⟨389666920883815, 428633612972196⟩, ⟨0, 35184372088832⟩, ⟨0, 140737488355328⟩⟩ = true := by
+  decide +kernel
+
+-- 27 evaluations
+theorem okAp_1_16 : cover true (1) 80 ⟨⟨389666920883815, 409150266928005⟩, ⟨0, 35184372088832⟩, ⟨140737488355328, 281474976710656⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_17 : cover true (1) 80 ⟨⟨409150266928005, 428633612972196⟩, ⟨0, 35184372088832⟩, ⟨140737488355328, 281474976710656⟩⟩ = true := by
+  decide +kernel
+
+-- 15 evaluations
+theorem okAp_1_18 : cover true (1) 80 ⟨⟨389666920883815, 409150266928005⟩, ⟨35184372088832, 52776558133248⟩, ⟨0, 140737488355328⟩⟩ = true := by
+  decide +kernel
+
+-- 33 evaluations
+theorem okAp_1_19 : cover true (1) 80 ⟨⟨389666920883815, 409150266928005⟩, ⟨52776558133248, 70368744177664⟩, ⟨0, 140737488355328⟩⟩ = true := by
+  decide +kernel
+
+-- 15 evaluations
+theorem okAp_1_20 : cover true (1) 80 ⟨⟨409150266928005, 428633612972196⟩, ⟨35184372088832, 52776558133248⟩, ⟨0, 140737488355328⟩⟩ = true := by
+  decide +kernel
+
+-- 33 evaluations
+theorem okAp_1_21 : cover true (1) 80 ⟨⟨409150266928005, 428633612972196⟩, ⟨52776558133248, 70368744177664⟩, ⟨0, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 17 evaluations
+theorem okAp_1_22 : cover true (1) 80 ⟨⟨409150266928005, 428633612972196⟩, ⟨52776558133248, 70368744177664⟩, ⟨70368744177664, 140737488355328⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_23 : cover true (1) 80 ⟨⟨389666920883815, 409150266928005⟩, ⟨35184372088832, 70368744177664⟩, ⟨140737488355328, 281474976710656⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_24 : cover true (1) 80 ⟨⟨409150266928005, 428633612972196⟩, ⟨35184372088832, 70368744177664⟩, ⟨140737488355328, 281474976710656⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_25 : cover true (1) 80 ⟨⟨428633612972196, 467600305060578⟩, ⟨0, 35184372088832⟩, ⟨0, 140737488355328⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_26 : cover true (1) 80 ⟨⟨428633612972196, 448116959016387⟩, ⟨0, 35184372088832⟩, ⟨140737488355328, 281474976710656⟩⟩ = true := by
+  decide +kernel
+
+-- 35 evaluations
+theorem okAp_1_27 : cover true (1) 80 ⟨⟨448116959016387, 467600305060578⟩, ⟨0, 35184372088832⟩, ⟨140737488355328, 281474976710656⟩⟩ = true := by
+  decide +kernel
+
+-- 15 evaluations
+theorem okAp_1_28 : cover true (1) 80 ⟨⟨428633612972196, 448116959016387⟩, ⟨35184372088832, 52776558133248⟩, ⟨0, 140737488355328⟩⟩ = true := by
+  decide +kernel
+
+-- 37 evaluations
+theorem okAp_1_29 : cover true (1) 80 ⟨⟨428633612972196, 448116959016387⟩, ⟨52776558133248, 70368744177664⟩, ⟨0, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_30 : cover true (1) 80 ⟨⟨428633612972196, 448116959016387⟩, ⟨52776558133248, 70368744177664⟩, ⟨70368744177664, 140737488355328⟩⟩ = true := by
+  decide +kernel
+
+-- 15 evaluations
+theorem okAp_1_31 : cover true (1) 80 ⟨⟨448116959016387, 467600305060578⟩, ⟨35184372088832, 52776558133248⟩, ⟨0, 140737488355328⟩⟩ = true := by
+  decide +kernel
+
+-- 23 evaluations
+theorem okAp_1_32 : cover true (1) 80 ⟨⟨448116959016387, 457858632038482⟩, ⟨52776558133248, 70368744177664⟩, ⟨0, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 23 evaluations
+theorem okAp_1_33 : cover true (1) 80 ⟨⟨457858632038482, 467600305060578⟩, ⟨52776558133248, 70368744177664⟩, ⟨0, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 23 evaluations
+theorem okAp_1_34 : cover true (1) 80 ⟨⟨448116959016387, 457858632038482⟩, ⟨52776558133248, 70368744177664⟩, ⟨70368744177664, 140737488355328⟩⟩ = true := by
+  decide +kernel
+
+-- 23 evaluations
+theorem okAp_1_35 : cover true (1) 80 ⟨⟨457858632038482, 467600305060578⟩, ⟨52776558133248, 70368744177664⟩, ⟨70368744177664, 140737488355328⟩⟩ = true := by
+  decide +kernel
+
+-- 33 evaluations
+theorem okAp_1_36 : cover true (1) 80 ⟨⟨428633612972196, 448116959016387⟩, ⟨35184372088832, 70368744177664⟩, ⟨140737488355328, 281474976710656⟩⟩ = true := by
+  decide +kernel
+
+-- 15 evaluations
+theorem okAp_1_37 : cover true (1) 80 ⟨⟨448116959016387, 467600305060578⟩, ⟨35184372088832, 52776558133248⟩, ⟨140737488355328, 281474976710656⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_38 : cover true (1) 80 ⟨⟨448116959016387, 467600305060578⟩, ⟨52776558133248, 70368744177664⟩, ⟨140737488355328, 281474976710656⟩⟩ = true := by
+  decide +kernel
+
+-- 37 evaluations
+theorem okAp_1_39 : cover true (1) 80 ⟨⟨389666920883815, 399408593905910⟩, ⟨70368744177664, 87960930222080⟩, ⟨0, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 39 evaluations
+theorem okAp_1_40 : cover true (1) 80 ⟨⟨399408593905910, 409150266928005⟩, ⟨70368744177664, 87960930222080⟩, ⟨0, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 21 evaluations
+theorem okAp_1_41 : cover true (1) 80 ⟨⟨389666920883815, 399408593905910⟩, ⟨70368744177664, 87960930222080⟩, ⟨70368744177664, 140737488355328⟩⟩ = true := by
+  decide +kernel
+
+-- 25 evaluations
+theorem okAp_1_42 : cover true (1) 80 ⟨⟨399408593905910, 409150266928005⟩, ⟨70368744177664, 87960930222080⟩, ⟨70368744177664, 140737488355328⟩⟩ = true := by
+  decide +kernel
+
+-- 39 evaluations
+theorem okAp_1_43 : cover true (1) 80 ⟨⟨389666920883815, 399408593905910⟩, ⟨87960930222080, 96757023244288⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 9 evaluations
+theorem okAp_1_44 : cover true (1) 80 ⟨⟨389666920883815, 399408593905910⟩, ⟨87960930222080, 96757023244288⟩, ⟨35184372088832, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 23 evaluations
+theorem okAp_1_45 : cover true (1) 80 ⟨⟨389666920883815, 394537757394862⟩, ⟨96757023244288, 105553116266496⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 25 evaluations
+theorem okAp_1_46 : cover true (1) 80 ⟨⟨394537757394862, 399408593905910⟩, ⟨96757023244288, 105553116266496⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 11 evaluations
+theorem okAp_1_47 : cover true (1) 80 ⟨⟨389666920883815, 399408593905910⟩, ⟨96757023244288, 105553116266496⟩, ⟨35184372088832, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 25 evaluations
+theorem okAp_1_48 : cover true (1) 80 ⟨⟨399408593905910, 404279430416957⟩, ⟨87960930222080, 96757023244288⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 27 evaluations
+theorem okAp_1_49 : cover true (1) 80 ⟨⟨404279430416957, 409150266928005⟩, ⟨87960930222080, 96757023244288⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 17 evaluations
+theorem okAp_1_50 : cover true (1) 80 ⟨⟨399408593905910, 409150266928005⟩, ⟨87960930222080, 96757023244288⟩, ⟨35184372088832, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 29 evaluations
+theorem okAp_1_51 : cover true (1) 80 ⟨⟨399408593905910, 404279430416957⟩, ⟨96757023244288, 105553116266496⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_52 : cover true (1) 80 ⟨⟨404279430416957, 409150266928005⟩, ⟨96757023244288, 105553116266496⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 23 evaluations
+theorem okAp_1_53 : cover true (1) 80 ⟨⟨399408593905910, 409150266928005⟩, ⟨96757023244288, 105553116266496⟩, ⟨35184372088832, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 23 evaluations
+theorem okAp_1_54 : cover true (1) 80 ⟨⟨389666920883815, 399408593905910⟩, ⟨87960930222080, 105553116266496⟩, ⟨70368744177664, 140737488355328⟩⟩ = true := by
+  decide +kernel
+
+-- 25 evaluations
+theorem okAp_1_55 : cover true (1) 80 ⟨⟨399408593905910, 409150266928005⟩, ⟨87960930222080, 105553116266496⟩, ⟨70368744177664, 140737488355328⟩⟩ = true := by
+  decide +kernel
+
+-- 15 evaluations
+theorem okAp_1_56 : cover true (1) 80 ⟨⟨409150266928005, 418891939950100⟩, ⟨70368744177664, 79164837199872⟩, ⟨0, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_57 : cover true (1) 80 ⟨⟨409150266928005, 418891939950100⟩, ⟨79164837199872, 87960930222080⟩, ⟨0, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 15 evaluations
+theorem okAp_1_58 : cover true (1) 80 ⟨⟨418891939950100, 428633612972196⟩, ⟨70368744177664, 79164837199872⟩, ⟨0, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 35 evaluations
+theorem okAp_1_59 : cover true (1) 80 ⟨⟨418891939950100, 428633612972196⟩, ⟨79164837199872, 87960930222080⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 13 evaluations
+theorem okAp_1_60 : cover true (1) 80 ⟨⟨418891939950100, 428633612972196⟩, ⟨79164837199872, 87960930222080⟩, ⟨35184372088832, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 27 evaluations
+theorem okAp_1_61 : cover true (1) 80 ⟨⟨409150266928005, 418891939950100⟩, ⟨70368744177664, 87960930222080⟩, ⟨70368744177664, 140737488355328⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_62 : cover true (1) 80 ⟨⟨418891939950100, 428633612972196⟩, ⟨70368744177664, 87960930222080⟩, ⟨70368744177664, 140737488355328⟩⟩ = true := by
+  decide +kernel
+
+-- 29 evaluations
+theorem okAp_1_63 : cover true (1) 80 ⟨⟨409150266928005, 414021103439052⟩, ⟨87960930222080, 96757023244288⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_64 : cover true (1) 80 ⟨⟨414021103439052, 418891939950100⟩, ⟨87960930222080, 96757023244288⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 23 evaluations
+theorem okAp_1_65 : cover true (1) 80 ⟨⟨409150266928005, 418891939950100⟩, ⟨87960930222080, 96757023244288⟩, ⟨35184372088832, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_66 : cover true (1) 80 ⟨⟨409150266928005, 414021103439052⟩, ⟨96757023244288, 105553116266496⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_67 : cover true (1) 80 ⟨⟨414021103439052, 418891939950100⟩, ⟨96757023244288, 105553116266496⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 23 evaluations
+theorem okAp_1_68 : cover true (1) 80 ⟨⟨409150266928005, 418891939950100⟩, ⟨96757023244288, 105553116266496⟩, ⟨35184372088832, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_69 : cover true (1) 80 ⟨⟨418891939950100, 423762776461148⟩, ⟨87960930222080, 96757023244288⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_70 : cover true (1) 80 ⟨⟨423762776461148, 428633612972196⟩, ⟨87960930222080, 96757023244288⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 29 evaluations
+theorem okAp_1_71 : cover true (1) 80 ⟨⟨418891939950100, 428633612972196⟩, ⟨87960930222080, 96757023244288⟩, ⟨35184372088832, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_72 : cover true (1) 80 ⟨⟨418891939950100, 423762776461148⟩, ⟨96757023244288, 105553116266496⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_73 : cover true (1) 80 ⟨⟨423762776461148, 428633612972196⟩, ⟨96757023244288, 105553116266496⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 29 evaluations
+theorem okAp_1_74 : cover true (1) 80 ⟨⟨418891939950100, 428633612972196⟩, ⟨96757023244288, 105553116266496⟩, ⟨35184372088832, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 27 evaluations
+theorem okAp_1_75 : cover true (1) 80 ⟨⟨409150266928005, 418891939950100⟩, ⟨87960930222080, 105553116266496⟩, ⟨70368744177664, 140737488355328⟩⟩ = true := by
+  decide +kernel
+
+-- 27 evaluations
+theorem okAp_1_76 : cover true (1) 80 ⟨⟨418891939950100, 428633612972196⟩, ⟨87960930222080, 105553116266496⟩, ⟨70368744177664, 140737488355328⟩⟩ = true := by
+  decide +kernel
+
+-- 25 evaluations
+theorem okAp_1_77 : cover true (1) 80 ⟨⟨389666920883815, 409150266928005⟩, ⟨70368744177664, 105553116266496⟩, ⟨140737488355328, 281474976710656⟩⟩ = true := by
+  decide +kernel
+
+-- 27 evaluations
+theorem okAp_1_78 : cover true (1) 80 ⟨⟨409150266928005, 428633612972196⟩, ⟨70368744177664, 105553116266496⟩, ⟨140737488355328, 281474976710656⟩⟩ = true := by
+  decide +kernel
+
+-- 33 evaluations
+theorem okAp_1_79 : cover true (1) 80 ⟨⟨389666920883815, 399408593905910⟩, ⟨105553116266496, 114349209288704⟩, ⟨0, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 15 evaluations
+theorem okAp_1_80 : cover true (1) 80 ⟨⟨389666920883815, 399408593905910⟩, ⟨114349209288704, 123145302310912⟩, ⟨0, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 35 evaluations
+theorem okAp_1_81 : cover true (1) 80 ⟨⟨399408593905910, 409150266928005⟩, ⟨105553116266496, 114349209288704⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 7 evaluations
+theorem okAp_1_82 : cover true (1) 80 ⟨⟨399408593905910, 409150266928005⟩, ⟨105553116266496, 114349209288704⟩, ⟨35184372088832, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 15 evaluations
+theorem okAp_1_83 : cover true (1) 80 ⟨⟨399408593905910, 409150266928005⟩, ⟨114349209288704, 123145302310912⟩, ⟨0, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_84 : cover true (1) 80 ⟨⟨389666920883815, 409150266928005⟩, ⟨105553116266496, 123145302310912⟩, ⟨70368744177664, 140737488355328⟩⟩ = true := by
+  decide +kernel
+
+-- 23 evaluations
+theorem okAp_1_85 : cover true (1) 80 ⟨⟨389666920883815, 409150266928005⟩, ⟨123145302310912, 140737488355328⟩, ⟨0, 140737488355328⟩⟩ = true := by
+  decide +kernel
+
+-- 39 evaluations
+theorem okAp_1_86 : cover true (1) 80 ⟨⟨409150266928005, 418891939950100⟩, ⟨105553116266496, 114349209288704⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 11 evaluations
+theorem okAp_1_87 : cover true (1) 80 ⟨⟨409150266928005, 418891939950100⟩, ⟨105553116266496, 114349209288704⟩, ⟨35184372088832, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 15 evaluations
+theorem okAp_1_88 : cover true (1) 80 ⟨⟨409150266928005, 418891939950100⟩, ⟨114349209288704, 123145302310912⟩, ⟨0, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 23 evaluations
+theorem okAp_1_89 : cover true (1) 80 ⟨⟨418891939950100, 423762776461148⟩, ⟨105553116266496, 114349209288704⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 27 evaluations
+theorem okAp_1_90 : cover true (1) 80 ⟨⟨423762776461148, 428633612972196⟩, ⟨105553116266496, 114349209288704⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 15 evaluations
+theorem okAp_1_91 : cover true (1) 80 ⟨⟨418891939950100, 428633612972196⟩, ⟨105553116266496, 114349209288704⟩, ⟨35184372088832, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 17 evaluations
+theorem okAp_1_92 : cover true (1) 80 ⟨⟨418891939950100, 428633612972196⟩, ⟨114349209288704, 123145302310912⟩, ⟨0, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_93 : cover true (1) 80 ⟨⟨409150266928005, 428633612972196⟩, ⟨105553116266496, 123145302310912⟩, ⟨70368744177664, 140737488355328⟩⟩ = true := by
+  decide +kernel
+
+-- 25 evaluations
+theorem okAp_1_94 : cover true (1) 80 ⟨⟨409150266928005, 428633612972196⟩, ⟨123145302310912, 140737488355328⟩, ⟨0, 140737488355328⟩⟩ = true := by
+  decide +kernel
+
+-- 27 evaluations
+theorem okAp_1_95 : cover true (1) 80 ⟨⟨389666920883815, 428633612972196⟩, ⟨105553116266496, 140737488355328⟩, ⟨140737488355328, 281474976710656⟩⟩ = true := by
+  decide +kernel
+
+-- 15 evaluations
+theorem okAp_1_96 : cover true (1) 80 ⟨⟨428633612972196, 438375285994291⟩, ⟨70368744177664, 79164837199872⟩, ⟨0, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 23 evaluations
+theorem okAp_1_97 : cover true (1) 80 ⟨⟨428633612972196, 433504449483243⟩, ⟨79164837199872, 87960930222080⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 23 evaluations
+theorem okAp_1_98 : cover true (1) 80 ⟨⟨433504449483243, 438375285994291⟩, ⟨79164837199872, 87960930222080⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 15 evaluations
+theorem okAp_1_99 : cover true (1) 80 ⟨⟨428633612972196, 438375285994291⟩, ⟨79164837199872, 87960930222080⟩, ⟨35184372088832, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 19 evaluations
+theorem okAp_1_100 : cover true (1) 80 ⟨⟨438375285994291, 448116959016387⟩, ⟨70368744177664, 79164837199872⟩, ⟨0, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 27 evaluations
+theorem okAp_1_101 : cover true (1) 80 ⟨⟨438375285994291, 443246122505339⟩, ⟨79164837199872, 87960930222080⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 27 evaluations
+theorem okAp_1_102 : cover true (1) 80 ⟨⟨443246122505339, 448116959016387⟩, ⟨79164837199872, 87960930222080⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 23 evaluations
+theorem okAp_1_103 : cover true (1) 80 ⟨⟨438375285994291, 448116959016387⟩, ⟨79164837199872, 87960930222080⟩, ⟨35184372088832, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_104 : cover true (1) 80 ⟨⟨428633612972196, 438375285994291⟩, ⟨70368744177664, 87960930222080⟩, ⟨70368744177664, 140737488355328⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_105 : cover true (1) 80 ⟨⟨438375285994291, 448116959016387⟩, ⟨70368744177664, 87960930222080⟩, ⟨70368744177664, 140737488355328⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_106 : cover true (1) 80 ⟨⟨428633612972196, 433504449483243⟩, ⟨87960930222080, 96757023244288⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_107 : cover true (1) 80 ⟨⟨433504449483243, 438375285994291⟩, ⟨87960930222080, 96757023244288⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 19 evaluations
+theorem okAp_1_108 : cover true (1) 80 ⟨⟨428633612972196, 433504449483243⟩, ⟨87960930222080, 96757023244288⟩, ⟨35184372088832, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 23 evaluations
+theorem okAp_1_109 : cover true (1) 80 ⟨⟨433504449483243, 438375285994291⟩, ⟨87960930222080, 96757023244288⟩, ⟨35184372088832, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_110 : cover true (1) 80 ⟨⟨428633612972196, 433504449483243⟩, ⟨96757023244288, 105553116266496⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_111 : cover true (1) 80 ⟨⟨433504449483243, 438375285994291⟩, ⟨96757023244288, 105553116266496⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 21 evaluations
+theorem okAp_1_112 : cover true (1) 80 ⟨⟨428633612972196, 433504449483243⟩, ⟨96757023244288, 105553116266496⟩, ⟨35184372088832, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 21 evaluations
+theorem okAp_1_113 : cover true (1) 80 ⟨⟨433504449483243, 438375285994291⟩, ⟨96757023244288, 105553116266496⟩, ⟨35184372088832, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_114 : cover true (1) 80 ⟨⟨438375285994291, 443246122505339⟩, ⟨87960930222080, 96757023244288⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_115 : cover true (1) 80 ⟨⟨443246122505339, 448116959016387⟩, ⟨87960930222080, 96757023244288⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 23 evaluations
+theorem okAp_1_116 : cover true (1) 80 ⟨⟨438375285994291, 443246122505339⟩, ⟨87960930222080, 96757023244288⟩, ⟨35184372088832, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 23 evaluations
+theorem okAp_1_117 : cover true (1) 80 ⟨⟨443246122505339, 448116959016387⟩, ⟨87960930222080, 96757023244288⟩, ⟨35184372088832, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_118 : cover true (1) 80 ⟨⟨438375285994291, 443246122505339⟩, ⟨96757023244288, 105553116266496⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_119 : cover true (1) 80 ⟨⟨443246122505339, 448116959016387⟩, ⟨96757023244288, 105553116266496⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 21 evaluations
+theorem okAp_1_120 : cover true (1) 80 ⟨⟨438375285994291, 443246122505339⟩, ⟨96757023244288, 105553116266496⟩, ⟨35184372088832, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 23 evaluations
+theorem okAp_1_121 : cover true (1) 80 ⟨⟨443246122505339, 448116959016387⟩, ⟨96757023244288, 105553116266496⟩, ⟨35184372088832, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_122 : cover true (1) 80 ⟨⟨428633612972196, 438375285994291⟩, ⟨87960930222080, 105553116266496⟩, ⟨70368744177664, 140737488355328⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_123 : cover true (1) 80 ⟨⟨438375285994291, 448116959016387⟩, ⟨87960930222080, 105553116266496⟩, ⟨70368744177664, 140737488355328⟩⟩ = true := by
+  decide +kernel
+
+-- 25 evaluations
+theorem okAp_1_124 : cover true (1) 80 ⟨⟨448116959016387, 457858632038482⟩, ⟨70368744177664, 79164837199872⟩, ⟨0, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_125 : cover true (1) 80 ⟨⟨448116959016387, 452987795527434⟩, ⟨79164837199872, 87960930222080⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_126 : cover true (1) 80 ⟨⟨452987795527434, 457858632038482⟩, ⟨79164837199872, 87960930222080⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 35 evaluations
+theorem okAp_1_127 : cover true (1) 80 ⟨⟨448116959016387, 457858632038482⟩, ⟨79164837199872, 87960930222080⟩, ⟨35184372088832, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_128 : cover true (1) 80 ⟨⟨457858632038482, 467600305060578⟩, ⟨70368744177664, 79164837199872⟩, ⟨0, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_129 : cover true (1) 80 ⟨⟨457858632038482, 462729468549530⟩, ⟨79164837199872, 87960930222080⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_130 : cover true (1) 80 ⟨⟨462729468549530, 467600305060578⟩, ⟨79164837199872, 87960930222080⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+-- 17 evaluations
+theorem okAp_1_131 : cover true (1) 80 ⟨⟨457858632038482, 462729468549530⟩, ⟨79164837199872, 87960930222080⟩, ⟨35184372088832, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 23 evaluations
+theorem okAp_1_132 : cover true (1) 80 ⟨⟨462729468549530, 467600305060578⟩, ⟨79164837199872, 87960930222080⟩, ⟨35184372088832, 70368744177664⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_133 : cover true (1) 80 ⟨⟨448116959016387, 457858632038482⟩, ⟨70368744177664, 87960930222080⟩, ⟨70368744177664, 140737488355328⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_134 : cover true (1) 80 ⟨⟨457858632038482, 467600305060578⟩, ⟨70368744177664, 87960930222080⟩, ⟨70368744177664, 140737488355328⟩⟩ = true := by
+  decide +kernel
+
+-- 31 evaluations
+theorem okAp_1_135 : cover true (1) 80 ⟨⟨448116959016387, 452987795527434⟩, ⟨87960930222080, 96757023244288⟩, ⟨0, 35184372088832⟩⟩ = true := by
+  decide +kernel
+
+theorem chunkAp_1 : cellsAp_1.all (cover true (1) 80) = true := by
+  simp only [cellsAp_1, List.all_cons, List.all_nil, okAp_1_0, okAp_1_1, okAp_1_2, okAp_1_3, okAp_1_4, okAp_1_5, okAp_1_6, okAp_1_7, okAp_1_8, okAp_1_9, okAp_1_10, okAp_1_11, okAp_1_12, okAp_1_13, okAp_1_14, okAp_1_15, okAp_1_16, okAp_1_17, okAp_1_18, okAp_1_19, okAp_1_20, okAp_1_21, okAp_1_22, okAp_1_23, okAp_1_24, okAp_1_25, okAp_1_26, okAp_1_27, okAp_1_28, okAp_1_29, okAp_1_30, okAp_1_31, okAp_1_32, okAp_1_33, okAp_1_34, okAp_1_35, okAp_1_36, okAp_1_37, okAp_1_38, okAp_1_39, okAp_1_40, okAp_1_41, okAp_1_42, okAp_1_43, okAp_1_44, okAp_1_45, okAp_1_46, okAp_1_47, okAp_1_48, okAp_1_49, okAp_1_50, okAp_1_51, okAp_1_52, okAp_1_53, okAp_1_54, okAp_1_55, okAp_1_56, okAp_1_57, okAp_1_58, okAp_1_59, okAp_1_60, okAp_1_61, okAp_1_62, okAp_1_63, okAp_1_64, okAp_1_65, okAp_1_66, okAp_1_67, okAp_1_68, okAp_1_69, okAp_1_70, okAp_1_71, okAp_1_72, okAp_1_73, okAp_1_74, okAp_1_75, okAp_1_76, okAp_1_77, okAp_1_78, okAp_1_79, okAp_1_80, okAp_1_81, okAp_1_82, okAp_1_83, okAp_1_84, okAp_1_85, okAp_1_86, okAp_1_87, okAp_1_88, okAp_1_89, okAp_1_90, okAp_1_91, okAp_1_92, okAp_1_93, okAp_1_94, okAp_1_95, okAp_1_96, okAp_1_97, okAp_1_98, okAp_1_99, okAp_1_100, okAp_1_101, okAp_1_102, okAp_1_103, okAp_1_104, okAp_1_105, okAp_1_106, okAp_1_107, okAp_1_108, okAp_1_109, okAp_1_110, okAp_1_111, okAp_1_112, okAp_1_113, okAp_1_114, okAp_1_115, okAp_1_116, okAp_1_117, okAp_1_118, okAp_1_119, okAp_1_120, okAp_1_121, okAp_1_122, okAp_1_123, okAp_1_124, okAp_1_125, okAp_1_126, okAp_1_127, okAp_1_128, okAp_1_129, okAp_1_130, okAp_1_131, okAp_1_132, okAp_1_133, okAp_1_134, okAp_1_135, Bool.and_self]
+
+end BDRS.CR43.Checker
