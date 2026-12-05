@@ -1,0 +1,10 @@
+# README review against the paper draft, 2026-12-05
+
+Claude Code (Opus 5.5) session record. Times are UTC.
+
+| Time | Event |
+| :-- | :-- |
+| about 18:15 | Prompt: does the README need to be updated given the latest Lean results and the research direction and results overall? The author pasted the latest paper draft. |
+| 18:15-18:21 | Read-only review. Every link and check script named in the README exists. The README (last changed in commit 4b33937, 2026-12-04) already states every Lean result the paper relies on: m×2, 2×n, cross-ratio at most 43, the 4x3 twenty-two-cycle with attraction and basin, lifts and Theorem A, and the Ma 36x6 saddle. Found small problems: a sentence fragment in "Checking the proofs"; the shape-map note credits two theorems where three are needed (the 1×n row comes from the cross-ratio theorem); no open-questions paragraph (the 3-row conjecture, the gap between 43 and 2^157); no pointer to the paper. The files the README points to are stale: PROBLEM.md's header (2026-11-17) and its "Current progress" table (12×6 smallest, no failures known for 3–5 columns), and PROCESS.md, which describes only the original four-agent protocol. Paper statements that go beyond the Lean results, already flagged on 2026-12-04, are still in the draft. No files changed apart from this record. |
+| 18:25 | Prompt: say in the README that PROCESS.md describes the four-agent process and that PROBLEM.md was used by the agents up to the 2026-11-17 timestamp and is out of date, without changing those two files; the paper is definitive and the repository is an archive that contains the Lean results. The author will fix the paper's overclaims and credit before it is made public. |
+| 18:25 | README: replaced the sentence presenting PROBLEM.md as the full statement with a paragraph naming the paper as the definitive account and the repository as an archive that holds the Lean proofs; rewrote the PROBLEM.md and PROCESS.md rows of the repository map. PROBLEM.md and PROCESS.md unchanged. |

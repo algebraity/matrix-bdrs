@@ -1,6 +1,6 @@
 # matrix-bdrs
 
-The Bregman Douglas-Rachford splitting method (BDRS) is an operator splitting method for optimal transport, and with zero transport cost it becomes a matrix scaling algorithm that differs from Sinkhorn's algorithm only in rescaling the current iterate instead of the original matrix. As a matrix scaling algorithm, BDRS is known to converge for every positive matrix whose cross-ratios are all below 7 + 4 sqrt(3), or about 13.93, and it is known to cycle forever on a positive 36x6 matrix. This repository works in the gap between those two results and contains complete Lean proofs of four new ones: BDRS converges for every positive matrix with two rows, for every positive matrix with two columns, and for every positive matrix whose cross-ratios are all at most 43, and it fails on a positive 4x3 matrix whose failure is stable under perturbation. Lean also proves that the 36x6 cycle is a saddle, so unlike the 4x3 failure it does not attract nearby starts. [PROBLEM.md](PROBLEM.md) states the algorithm, the published results, and the open questions in full.
+The Bregman Douglas-Rachford splitting method (BDRS) is an operator splitting method for optimal transport, and with zero transport cost it becomes a matrix scaling algorithm that differs from Sinkhorn's algorithm only in rescaling the current iterate instead of the original matrix. As a matrix scaling algorithm, BDRS is known to converge for every positive matrix whose cross-ratios are all below 7 + 4 sqrt(3), or about 13.93, and it is known to cycle forever on a positive 36x6 matrix. This repository works in the gap between those two results and contains complete Lean proofs of four new ones: BDRS converges for every positive matrix with two rows, for every positive matrix with two columns, and for every positive matrix whose cross-ratios are all at most 43, and it fails on a positive 4x3 matrix whose failure is stable under perturbation. Lean also proves that the 36x6 cycle is a saddle, so unlike the 4x3 failure it does not attract nearby starts.
 
 ## The shape map
 
@@ -58,8 +58,8 @@ The repository is organized by role and then by shape: `code`, `proofs`, `lean`,
 
 | Path | Contents |
 | :-- | :-- |
-| [PROBLEM.md](PROBLEM.md) | The algorithm, the published results, and the open questions |
-| [PROCESS.md](PROCESS.md) | The roles of the AI agent team that produced the results, and its rules of evidence |
+| [PROBLEM.md](PROBLEM.md) | The problem statement and status file that the agents worked from; its last status update is from 2026-11-17 UTC, so it is out of date |
+| [PROCESS.md](PROCESS.md) | The roles and rules of evidence of the original four-agent process |
 | `code/` | Search, certification, and replay scripts, and the scripts that build the Lean proofs |
 | `proofs/` | Written analytic proofs |
 | `lean/` | Lean formalizations, each with a verification note on how the statement matches the claim |
