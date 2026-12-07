@@ -216,12 +216,23 @@ lemma row_split_phase {g : I → L} (hg : Function.Surjective g) {N : L → J �
   rw [output_grouped hN (fun _ => one_pos) hg (splitMass_pos hg hR) (fun j => Real.exp_pos _),
     groupMass_splitMass hg]
 
-/-- **Lemma 4.6, row case.** Splitting rows into positive proportional copies preserves an
-attracting counterexample, with the same period, the same cycle point and the same rate. -/
-theorem row_split_attracting {p : ℕ} {q : ℝ} {g : I → L} (hg : Function.Surjective g)
-    {N : L → J → ℝ} {R : L → ℝ} {c v : J → ℝ} (h : IsAttractingCounterexample p q N R c v) :
-    IsAttractingCounterexample p q (groupedMatrix N g (fun _ => 1)) (splitMass g R) c v := by
-  obtain ⟨hN, hR, hc, hv, hRs, hcs, hp, hq0, hq1, s, hcyc⟩ := h
+/-- Equal phases of the row-split data come from equal phases of the original data. -/
+lemma row_split_phase_eq {g : I → L} (hg : Function.Surjective g) {N : L → J → ℝ} {R : L → ℝ}
+    {c : J → ℝ} (hN : ∀ l j, 0 < N l j) (hR : ∀ l, 0 < R l) {x y : LogState J}
+    (h : phase (groupedMatrix N g (fun _ => 1)) (splitMass g R) c x =
+      phase (groupedMatrix N g (fun _ => 1)) (splitMass g R) c y) :
+    phase N R c x = phase N R c y := by
+  rw [row_split_phase hg hN hR, row_split_phase hg hN hR] at h
+  have := congrArg (push g) h
+  simpa only [push_lift hg (splitMass_pos hg hR)] using this
+
+/-- **Lemma 4.6, row case, at the cycle.** The same cycle point is an attracting cycle of the
+row-split data. -/
+theorem row_split_cycle {p : ℕ} {q : ℝ} {g : I → L} (hg : Function.Surjective g)
+    {N : L → J → ℝ} {R : L → ℝ} {c v : J → ℝ} (hN : ∀ l j, 0 < N l j) (hR : ∀ l, 0 < R l)
+    (hc : ∀ j, 0 < c j) (hv : ∀ j, 0 < v j) {s : LogState J}
+    (hcyc : IsAttractingCycle p q N R c v s) :
+    IsAttractingCycle p q (groupedMatrix N g (fun _ => 1)) (splitMass g R) c v s := by
   have hM' : ∀ i j, 0 < groupedMatrix N g (fun _ => 1) i j :=
     groupedMatrix_pos hN (fun _ => one_pos)
   have hr' := splitMass_pos hg hR
@@ -233,15 +244,41 @@ theorem row_split_attracting {p : ℕ} {q : ℝ} {g : I → L} (hg : Function.Su
     have h2 := runState_iterate hN hR hc hv 0 n
     rw [zero_add] at h1 h2
     rw [h1, h2, runState_zero hM' hr' hc hv, runState_zero hN hR hc hv, hmap]
-  refine ⟨hM', hr', hc, hv, (splitMass_sum hg R).trans hRs, hcs, hp, hq0, hq1, s, ?_, ?_, ?_, ?_⟩
+  refine ⟨?_, ?_, ?_, ?_⟩
   · rw [hmap]; exact hcyc.periodic
   · rw [hmap]; exact hcyc.rate
   · simp only [hrun]; exact hcyc.run_tendsto
-  · intro a b hab
-    simp only [hmap, row_split_phase hg hN hR] at hab
-    have := congrArg (push g) hab
-    simp only [push_lift hg hr'] at this
-    exact hcyc.phases_distinct this
+  · obtain ⟨a, b, hab⟩ := hcyc.phases_ne
+    refine ⟨a, b, fun he => hab ?_⟩
+    rw [hmap] at he
+    exact row_split_phase_eq hg hN hR he
+
+lemma row_split_phasesInjective {p : ℕ} {g : I → L} (hg : Function.Surjective g)
+    {N : L → J → ℝ} {R : L → ℝ} {c : J → ℝ} (hN : ∀ l j, 0 < N l j) (hR : ∀ l, 0 < R l)
+    {s : LogState J} (h : PhasesInjective p N R c s) :
+    PhasesInjective p (groupedMatrix N g (fun _ => 1)) (splitMass g R) c s := by
+  intro a b hab
+  simp only [row_split_stateMap hg hN (R := R) (c := c)] at hab
+  exact h (row_split_phase_eq hg hN hR hab)
+
+/-- **Lemma 4.6, row case.** Splitting rows into positive proportional copies preserves an
+attracting counterexample, with the same period, the same cycle point and the same rate. -/
+theorem row_split_attracting {p : ℕ} {q : ℝ} {g : I → L} (hg : Function.Surjective g)
+    {N : L → J → ℝ} {R : L → ℝ} {c v : J → ℝ} (h : IsAttractingCounterexample p q N R c v) :
+    IsAttractingCounterexample p q (groupedMatrix N g (fun _ => 1)) (splitMass g R) c v := by
+  obtain ⟨hN, hR, hc, hv, hRs, hcs, hp, hq0, hq1, s, hcyc⟩ := h
+  exact ⟨groupedMatrix_pos hN (fun _ => one_pos), splitMass_pos hg hR, hc, hv,
+    (splitMass_sum hg R).trans hRs, hcs, hp, hq0, hq1, s, row_split_cycle hg hN hR hc hv hcyc⟩
+
+/-- Row splits preserve an attracting counterexample with pairwise distinct phases. -/
+theorem row_split_distinct_attracting {p : ℕ} {q : ℝ} {g : I → L} (hg : Function.Surjective g)
+    {N : L → J → ℝ} {R : L → ℝ} {c v : J → ℝ}
+    (h : IsDistinctAttractingCounterexample p q N R c v) :
+    IsDistinctAttractingCounterexample p q (groupedMatrix N g (fun _ => 1)) (splitMass g R) c v := by
+  obtain ⟨hN, hR, hc, hv, hRs, hcs, hp, hq0, hq1, s, hcyc, hinj⟩ := h
+  exact ⟨groupedMatrix_pos hN (fun _ => one_pos), splitMass_pos hg hR, hc, hv,
+    (splitMass_sum hg R).trans hRs, hcs, hp, hq0, hq1, s, row_split_cycle hg hN hR hc hv hcyc,
+    row_split_phasesInjective hg hN hR hinj⟩
 
 end RowSplit
 
@@ -449,14 +486,15 @@ lemma column_split_phase (hβ : ∀ a, 0 < β a) (hsum : ∀ j, fiberMass g β j
   rw [harg, phase_add_const (matrixLift_pos hβ hM) hr]
   exact output_lift hβ hsum M r c (fun j => Real.exp (2 * s.2 j - s.1 j))
 
-/-- **Lemma 4.6, column case.** Splitting columns into positive proportional copies preserves an
-attracting counterexample with the same period and the same rate; the new cycle point is the
-image `E s` of the old one. -/
-theorem column_split_attracting {p : ℕ} {q : ℝ} (hg : Function.Surjective g)
+/-- **Lemma 4.6, column case, at the cycle.** The image `E s` of the cycle point is an
+attracting cycle of the column-split data, with the same period and rate. -/
+theorem column_split_cycle {p : ℕ} {q : ℝ} (hg : Function.Surjective g)
     (hβ : ∀ a, 0 < β a) (hsum : ∀ j, fiberMass g β j = 1)
-    {M : I → J → ℝ} {r : I → ℝ} {c v : J → ℝ} (h : IsAttractingCounterexample p q M r c v) :
-    IsAttractingCounterexample p q (matrixLift g β M) r (marginalLift g β c) (vectorLift g v) := by
-  obtain ⟨hM, hr, hc, hv, hrs, hcs, hp, hq0, hq1, s, hcyc⟩ := h
+    {M : I → J → ℝ} {r : I → ℝ} {c v : J → ℝ} (hM : ∀ i j, 0 < M i j) (hr : ∀ i, 0 < r i)
+    (hc : ∀ j, 0 < c j) (hv : ∀ j, 0 < v j) (hp : 2 ≤ p) (hq0 : 0 < q) {s : LogState J}
+    (hcyc : IsAttractingCycle p q M r c v s) :
+    IsAttractingCycle p q (matrixLift g β M) r (marginalLift g β c) (vectorLift g v)
+      (liftState g s) := by
   have hM' := matrixLift_pos (g := g) hβ hM
   have hc' := marginalLift_pos (g := g) hβ hc
   have hv' : ∀ a, 0 < vectorLift g v a := fun a => hv (g a)
@@ -480,8 +518,7 @@ theorem column_split_attracting {p : ℕ} {q : ℝ} (hg : Function.Surjective g)
     rw [liftState_apply]
     simp only [meanZero_lift_meanZero, meanZero_zero]
     rfl
-  refine ⟨hM', hr, hc', hv', hrs, (marginal_sum hsum c).trans hcs, hp, hq0, hq1, liftState g s,
-    ?_, ?_, ?_, ?_⟩
+  refine ⟨?_, ?_, ?_, ?_⟩
   · rw [hsemi, hcyc.periodic]
   · obtain ⟨D, hD, C, hC⟩ := hcyc.rate
     have hG : Differentiable ℝ (stateMap M r c) :=
@@ -492,9 +529,51 @@ theorem column_split_attracting {p : ℕ} {q : ℝ} (hg : Function.Surjective g)
     refine ⟨k₀, ?_⟩
     simp only [hrun]
     exact ((liftState g).continuous.tendsto s).comp hk₀
-  · intro a b hab
-    simp only [hsemi, column_split_phase hβ hsum hM hr] at hab
-    exact hcyc.phases_distinct (matrixLift_injective hsum hab)
+  · obtain ⟨a, b, hab⟩ := hcyc.phases_ne
+    refine ⟨a, b, fun he => hab ?_⟩
+    simp only [hsemi, column_split_phase hβ hsum hM hr] at he
+    exact matrixLift_injective hsum he
+
+lemma column_split_phasesInjective {p : ℕ} (hβ : ∀ a, 0 < β a)
+    (hsum : ∀ j, fiberMass g β j = 1) {M : I → J → ℝ} {r : I → ℝ} {c : J → ℝ}
+    (hM : ∀ i j, 0 < M i j) (hr : ∀ i, 0 < r i) (hc : ∀ j, 0 < c j) {s : LogState J}
+    (h : PhasesInjective p M r c s) :
+    PhasesInjective p (matrixLift g β M) r (marginalLift g β c) (liftState g s) := by
+  have hcomm := column_split_comm hβ hsum hM hr hc
+  have hsemi : ∀ n x, (stateMap (matrixLift g β M) r (marginalLift g β c))^[n] (liftState g x) =
+      liftState g ((stateMap M r c)^[n] x) := by
+    intro n
+    induction n with
+    | zero => intro x; rfl
+    | succ n ih => intro x; rw [Function.iterate_succ_apply, hcomm, ih, Function.iterate_succ_apply]
+  intro a b hab
+  simp only [hsemi, column_split_phase hβ hsum hM hr] at hab
+  exact h (matrixLift_injective hsum hab)
+
+/-- **Lemma 4.6, column case.** Splitting columns into positive proportional copies preserves an
+attracting counterexample with the same period and the same rate; the new cycle point is the
+image `E s` of the old one. -/
+theorem column_split_attracting {p : ℕ} {q : ℝ} (hg : Function.Surjective g)
+    (hβ : ∀ a, 0 < β a) (hsum : ∀ j, fiberMass g β j = 1)
+    {M : I → J → ℝ} {r : I → ℝ} {c v : J → ℝ} (h : IsAttractingCounterexample p q M r c v) :
+    IsAttractingCounterexample p q (matrixLift g β M) r (marginalLift g β c) (vectorLift g v) := by
+  obtain ⟨hM, hr, hc, hv, hrs, hcs, hp, hq0, hq1, s, hcyc⟩ := h
+  exact ⟨matrixLift_pos hβ hM, hr, marginalLift_pos hβ hc, fun a => hv (g a), hrs,
+    (marginal_sum hsum c).trans hcs, hp, hq0, hq1, liftState g s,
+    column_split_cycle hg hβ hsum hM hr hc hv hp hq0 hcyc⟩
+
+/-- Column splits preserve an attracting counterexample with pairwise distinct phases. -/
+theorem column_split_distinct_attracting {p : ℕ} {q : ℝ} (hg : Function.Surjective g)
+    (hβ : ∀ a, 0 < β a) (hsum : ∀ j, fiberMass g β j = 1)
+    {M : I → J → ℝ} {r : I → ℝ} {c v : J → ℝ}
+    (h : IsDistinctAttractingCounterexample p q M r c v) :
+    IsDistinctAttractingCounterexample p q (matrixLift g β M) r (marginalLift g β c)
+      (vectorLift g v) := by
+  obtain ⟨hM, hr, hc, hv, hrs, hcs, hp, hq0, hq1, s, hcyc, hinj⟩ := h
+  exact ⟨matrixLift_pos hβ hM, hr, marginalLift_pos hβ hc, fun a => hv (g a), hrs,
+    (marginal_sum hsum c).trans hcs, hp, hq0, hq1, liftState g s,
+    column_split_cycle hg hβ hsum hM hr hc hv hp hq0 hcyc,
+    column_split_phasesInjective hβ hsum hM hr hc hinj⟩
 
 end ColumnSplit
 
@@ -525,6 +604,45 @@ theorem attracting_counterexample_lift {p : ℕ} {q R R' : ℝ} {m n m' n' : ℕ
     column_split_crossRatioLT (copyWeight_pos hg) (row_split_crossRatioLT hup f),
     column_split_above hg (copyWeight_pos hg) (row_split_above hf hlow)⟩
 
+/-- The same lift for attracting counterexamples with pairwise distinct phases. -/
+theorem distinct_attracting_counterexample_lift {p : ℕ} {q R R' : ℝ} {m n m' n' : ℕ}
+    [NeZero m] [NeZero n] (hm : m ≤ m') (hn : n ≤ n') {M : Fin m → Fin n → ℝ} {r : Fin m → ℝ}
+    {c v : Fin n → ℝ} (h : IsDistinctAttractingCounterexample p q M r c v)
+    (hup : CrossRatioLT M R) (hlow : HasCrossRatioAbove M R') :
+    ∃ M' : Fin m' → Fin n' → ℝ, ∃ r' : Fin m' → ℝ, ∃ c' v' : Fin n' → ℝ,
+      IsDistinctAttractingCounterexample p q M' r' c' v' ∧ CrossRatioLT M' R ∧
+        HasCrossRatioAbove M' R' := by
+  have : NeZero m' := ⟨by have := NeZero.pos m; omega⟩
+  have : NeZero n' := ⟨by have := NeZero.pos n; omega⟩
+  let f : Fin m' → Fin m := projection (NeZero.pos m)
+  have hf : Function.Surjective f := projection_surjective (NeZero.pos m) hm
+  let g : Fin n' → Fin n := projection (NeZero.pos n)
+  have hg : Function.Surjective g := projection_surjective (NeZero.pos n) hn
+  refine ⟨matrixLift g (copyWeight g) (groupedMatrix M f (fun _ => 1)), splitMass f r,
+    marginalLift g (copyWeight g) c, vectorLift g v,
+    column_split_distinct_attracting hg (copyWeight_pos hg) (copyWeight_fiber hg)
+      (row_split_distinct_attracting hf h),
+    column_split_crossRatioLT (copyWeight_pos hg) (row_split_crossRatioLT hup f),
+    column_split_above hg (copyWeight_pos hg) (row_split_above hf hlow)⟩
+
+/-- An attracting counterexample of shape `m × n` gives one of every shape `m' × n'` with
+`m ≤ m'`, `n ≤ n'`, with the same period and rate (no cross-ratio bookkeeping). -/
+theorem attracting_counterexample_lift' {p : ℕ} {q : ℝ} {m n m' n' : ℕ} [NeZero m] [NeZero n]
+    (hm : m ≤ m') (hn : n ≤ n') {M : Fin m → Fin n → ℝ} {r : Fin m → ℝ} {c v : Fin n → ℝ}
+    (h : IsAttractingCounterexample p q M r c v) :
+    ∃ M' : Fin m' → Fin n' → ℝ, ∃ r' : Fin m' → ℝ, ∃ c' v' : Fin n' → ℝ,
+      IsAttractingCounterexample p q M' r' c' v' := by
+  have : NeZero m' := ⟨by have := NeZero.pos m; omega⟩
+  have : NeZero n' := ⟨by have := NeZero.pos n; omega⟩
+  let f : Fin m' → Fin m := projection (NeZero.pos m)
+  have hf : Function.Surjective f := projection_surjective (NeZero.pos m) hm
+  let g : Fin n' → Fin n := projection (NeZero.pos n)
+  have hg : Function.Surjective g := projection_surjective (NeZero.pos n) hn
+  exact ⟨matrixLift g (copyWeight g) (groupedMatrix M f (fun _ => 1)), splitMass f r,
+    marginalLift g (copyWeight g) c, vectorLift g v,
+    column_split_attracting hg (copyWeight_pos hg) (copyWeight_fiber hg)
+      (row_split_attracting hf h)⟩
+
 end Shapes
 
 #print axioms row_split_crossRatioLE
@@ -535,6 +653,8 @@ end Shapes
 #print axioms row_split_attracting
 #print axioms column_split_attracting
 #print axioms attracting_counterexample_lift
+#print axioms distinct_attracting_counterexample_lift
+#print axioms attracting_counterexample_lift'
 
 end
 end BDRS.Attracting

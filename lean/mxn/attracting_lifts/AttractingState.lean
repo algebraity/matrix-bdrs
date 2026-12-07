@@ -18,7 +18,9 @@ For positive data `(M, r, c, v)`, the column scaling vectors `q^k` of the BDRS r
 * `matrix_eq_phase`: `X^{n+1} = phase (runState n)`, where `phase` is the matrix produced from a
   state.
 * `IsAttractingCounterexample p q M r c v`: an attracting cycle of period `p` with contraction
-  rate `q`, approached by the actual run, with `p` distinct matrix phases.
+  rate `q`, approached by the actual run, whose `p` matrix phases are not all equal.
+* `IsDistinctAttractingCounterexample p q M r c v`: the same, with `p` pairwise distinct matrix
+  phases.
 -/
 
 namespace BDRS.Attracting
@@ -319,20 +321,32 @@ end Positive
 
 /-! ## Attracting counterexamples -/
 
+/-- The `p` matrix phases at `Φ^[i] s`, `i < p`, are pairwise distinct. -/
+def PhasesInjective (p : ℕ) (M : I → J → ℝ) (r : I → ℝ) (c : J → ℝ) (s : LogState J) : Prop :=
+  Function.Injective (fun i : Fin p => phase M r c ((stateMap M r c)^[i] s))
+
 /-- An attracting cycle of period `p` and contraction rate `q` for the data `(M, r, c, v)`, at
 the state `s`:
 * `s` is fixed by `Φ^[p]`;
 * the derivative `D` of `Φ^[p]` at `s` satisfies `‖D^k‖ ≤ C q^k` for all `k` (so its spectral
   radius is at most `q`);
 * the actual run approaches the cycle: `runState (k₀ + p j) → s` as `j → ∞`;
-* the `p` matrix phases at `Φ^[i] s`, `i < p`, are pairwise distinct. -/
+* the `p` matrix phases at `Φ^[i] s`, `i < p`, are not all equal. -/
 structure IsAttractingCycle (p : ℕ) (q : ℝ) (M : I → J → ℝ) (r : I → ℝ) (c v : J → ℝ)
     (s : LogState J) : Prop where
   periodic : (stateMap M r c)^[p] s = s
   rate : ∃ D : LogState J →L[ℝ] LogState J, HasFDerivAt ((stateMap M r c)^[p]) D s ∧
     ∃ C : ℝ, ∀ k : ℕ, ‖D ^ k‖ ≤ C * q ^ k
   run_tendsto : ∃ k₀ : ℕ, Tendsto (fun j : ℕ => runState M r c v (k₀ + p * j)) atTop (𝓝 s)
-  phases_distinct : Function.Injective (fun i : Fin p => phase M r c ((stateMap M r c)^[i] s))
+  phases_ne : ∃ a b : Fin p,
+    phase M r c ((stateMap M r c)^[a] s) ≠ phase M r c ((stateMap M r c)^[b] s)
+
+/-- Pairwise distinct phases are not all equal once `p ≥ 2`. -/
+lemma PhasesInjective.exists_ne {p : ℕ} {M : I → J → ℝ} {r : I → ℝ} {c : J → ℝ}
+    {s : LogState J} (h : PhasesInjective p M r c s) (hp : 2 ≤ p) :
+    ∃ a b : Fin p,
+      phase M r c ((stateMap M r c)^[a] s) ≠ phase M r c ((stateMap M r c)^[b] s) :=
+  ⟨⟨0, by omega⟩, ⟨1, by omega⟩, fun he => by simpa using h he⟩
 
 /-- Positive data with probability marginals and an attracting cycle of period `p ≥ 2` and
 contraction rate `q ∈ (0, 1)`. -/
@@ -342,8 +356,22 @@ def IsAttractingCounterexample (p : ℕ) (q : ℝ) (M : I → J → ℝ) (r : I 
   (∑ i, r i = 1) ∧ (∑ j, c j = 1) ∧ 2 ≤ p ∧ 0 < q ∧ q < 1 ∧
   ∃ s : LogState J, IsAttractingCycle p q M r c v s
 
+/-- An attracting counterexample whose `p` phases are pairwise distinct. -/
+def IsDistinctAttractingCounterexample (p : ℕ) (q : ℝ) (M : I → J → ℝ) (r : I → ℝ)
+    (c v : J → ℝ) : Prop :=
+  (∀ i j, 0 < M i j) ∧ (∀ i, 0 < r i) ∧ (∀ j, 0 < c j) ∧ (∀ j, 0 < v j) ∧
+  (∑ i, r i = 1) ∧ (∑ j, c j = 1) ∧ 2 ≤ p ∧ 0 < q ∧ q < 1 ∧
+  ∃ s : LogState J, IsAttractingCycle p q M r c v s ∧ PhasesInjective p M r c s
+
+lemma IsDistinctAttractingCounterexample.toAttracting {p : ℕ} {q : ℝ} {M : I → J → ℝ}
+    {r : I → ℝ} {c v : J → ℝ} (h : IsDistinctAttractingCounterexample p q M r c v) :
+    IsAttractingCounterexample p q M r c v := by
+  obtain ⟨hM, hr, hc, hv, hrs, hcs, hp, hq0, hq1, s, hcyc, -⟩ := h
+  exact ⟨hM, hr, hc, hv, hrs, hcs, hp, hq0, hq1, s, hcyc⟩
+
 #print axioms runState_succ
 #print axioms matrix_eq_phase
+#print axioms IsDistinctAttractingCounterexample.toAttracting
 
 end
 end BDRS.Attracting

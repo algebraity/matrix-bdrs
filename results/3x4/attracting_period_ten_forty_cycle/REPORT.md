@@ -60,6 +60,28 @@ match the committed files byte for byte. `mirror.py` is a bit-exact Python trans
 the Lean evaluator, which the kernel equality checks confirm. The generators are not trusted;
 only the kernel checks are.
 
+## The shape-independent predicate, lifts and persistence (2026-12-07)
+
+`lean/3x4/attracting_period_ten_forty_cycle/A34Lift.lean` proves:
+
+* `BDRS.A34.three_by_four_attracting_counterexample`: the input above satisfies
+  `BDRS.Attracting.IsAttractingCounterexample (10^40) θ M rR cR v` with `θ = fmb + feb`. The
+  cycle point is the normalized log state of `chartR us`; the derivative `D` of the
+  `10^40`-step normalized log state map satisfies `‖D^k‖ ≤ C θ^k`; the run starts on the cycle;
+  and the phases are not all equal.
+* `BDRS.A34.three_by_four_attracting_every_shape`: for every `m ≥ 3`, `n ≥ 4` there are data of
+  shape `m × n` with the same property (row and column splits, Lemma 4.6).
+* `BDRS.A34.three_by_four_theorem_A`: for every `m ≥ 3`, `n ≥ 4` there is an open set of data
+  `(M, r, c, v)`, meeting the probability-marginal data set, on which the BDRS matrices approach
+  `10^40` continuously varying positive limits that are not all equal and do not converge.
+
+The bridge from the 4-coordinate reduced state to the 6-coordinate normalized log state uses
+that, with three rows, two steps of the log state map land in the image of the reduced state
+(`psiS_HS`), and that this image map is injective (`psiS_injective`). Details are in
+`lean/mxn/attracting_lifts/VERIFICATION.md`, section "The 3×4 example". All three theorems
+depend only on `propext`, `Classical.choice` and `Quot.sound`. Check:
+`code/3x4/attracting_period_ten_forty_cycle/check_lift_lean.sh`.
+
 ## Independent checks (non-formal)
 
 * Codex's certificate replays: `attracting_three_row_cycle.py`, 26 s.
@@ -72,14 +94,15 @@ only the kernel checks are.
 
 ## Limits and caveats
 
-* **Distinct phases are not proved.** The repo's `BDRS.Attracting.IsAttractingCycle`
-  (used for Theorem A) also asks that the `p` matrix phases of one period be pairwise
-  distinct. For `p = 10^40` that means excluding every exact coincidence of row potentials
-  along the orbit. It is not proved here. Least period `10^40` is proved.
-* **Attraction is stated for the reduced BDRS state.** This is the full state up to the
-  projective gauge. It is not separately restated as "perturb `v` with `M` fixed". That
-  perturbation moves the state in a 2-dimensional slice of the 4-dimensional state space, and
-  the open basin contains a neighborhood of the cycle point in the whole space.
+* **Distinct phases are not proved.** For `p = 10^40` that would mean excluding every exact
+  coincidence of reduced row positions along the orbit; the position curve crosses itself once
+  per period, so this needs a local check at the crossing and is not done. Least period `10^40`
+  is proved. Since 2026-12-07 the repo's `BDRS.Attracting.IsAttractingCycle` only asks that the
+  phases are not all equal (`phases_ne`), which is all the lifts and persistence use; pairwise
+  distinct phases are the separate predicate `IsDistinctAttractingCounterexample`, which the
+  4×3 example satisfies and the 3×4 example is not claimed to satisfy.
+* **Attraction in the shape-independent sense** is proved in `A34Lift.lean` (see below), so the
+  reduced-chart attraction above is also attraction of the full normalized log state.
 * **The attraction is extremely weak.** The contraction per return is `1 − 1.39·10⁻³⁵`, and
   one return is `10^40` BDRS iterations.
 * **The input is extreme.** Log-entries reach `−1.07·10⁴⁴`, a column marginal is `4.7·10⁻⁴⁰`,

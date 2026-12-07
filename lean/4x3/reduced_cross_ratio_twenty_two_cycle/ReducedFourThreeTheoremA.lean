@@ -6,7 +6,7 @@ and three columns
 
 * `four_by_three_attracting_every_shape` (Lemmas 4.5 and 4.6 applied to the 4×3 example): for
   every `m ≥ 4` and `n ≥ 3` there are data of shape `m × n` that form an attracting
-  counterexample of period 22 with rate `8901/10000`, with every cross-ratio below `2^158` and
+  counterexample of period 22 with rate `8901/10000` and 22 pairwise distinct phases, with every cross-ratio below `2^158` and
   some cross-ratio above `2^157`.
 * `theorem_A` (Theorem A, through Corollary 4.7): for every `m ≥ 4` and `n ≥ 3` there is an open
   set `U` of data, meeting the data set `𝒟_{m,n}`, such that for every `θ ∈ U ∩ 𝒟_{m,n}` every
@@ -23,10 +23,10 @@ noncomputable section
 /-- **Lemmas 4.5 and 4.6 for the 4×3 example.** -/
 theorem four_by_three_attracting_every_shape {m n : ℕ} (hm : 4 ≤ m) (hn : 3 ≤ n) :
     ∃ M : Fin m → Fin n → ℝ, ∃ r' : Fin m → ℝ, ∃ c' v' : Fin n → ℝ,
-      IsAttractingCounterexample 22 (8901 / 10000) M r' c' v' ∧
+      IsDistinctAttractingCounterexample 22 (8901 / 10000) M r' c' v' ∧
       CrossRatioLT M (2 ^ 158) ∧ HasCrossRatioAbove M (2 ^ 157) := by
   obtain ⟨M, v, h, hup, hlow⟩ := four_by_three_attracting
-  exact attracting_counterexample_lift hm hn h hup hlow
+  exact distinct_attracting_counterexample_lift hm hn h hup hlow
 
 lemma isOpen_crossRatioLT {I J : Type*} [Fintype I] [Fintype J] (R : ℝ) :
     IsOpen {θ : Data I J | CrossRatioLT θ.1 R} := by
@@ -52,7 +52,7 @@ theorem theorem_A {m n : ℕ} (hm : 4 ≤ m) (hn : 3 ≤ n) :
   have : NeZero n := ⟨by omega⟩
   obtain ⟨M, r', c', v', h, hup, -⟩ := four_by_three_attracting_every_shape hm hn
   obtain ⟨U, hU, ⟨hθU, hθprob⟩, Y, hY, hall⟩ :=
-    attracting_persistence_prob (θ₀ := ((M, r', c', v') : Data (Fin m) (Fin n))) h
+    attracting_persistence_distinct_prob (θ₀ := ((M, r', c', v') : Data (Fin m) (Fin n))) h
   refine ⟨U ∩ {θ | CrossRatioLT θ.1 (2 ^ 158)}, hU.inter (isOpen_crossRatioLT _),
     ⟨(M, r', c', v'), ⟨hθU, hup⟩, hθprob⟩, Y,
     fun i => (hY i).mono fun θ hθ => ⟨hθ.1.1, hθ.2⟩, ?_⟩

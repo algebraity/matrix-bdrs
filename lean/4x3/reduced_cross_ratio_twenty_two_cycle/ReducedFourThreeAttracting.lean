@@ -243,11 +243,11 @@ end
 /-! ## The attracting counterexample -/
 
 /-- The 4×3 input `(K diag(w), r, c, v)` is an attracting counterexample of period 22 with rate
-`8901/10000` in the shape-independent sense, with every cross-ratio below `2^158` and some
-cross-ratio above `2^157`. -/
+`8901/10000` and 22 pairwise distinct phases in the shape-independent sense, with every
+cross-ratio below `2^158` and some cross-ratio above `2^157`. -/
 theorem four_by_three_attracting :
     ∃ M : Rows → Cols → ℝ, ∃ v : Cols → ℝ,
-      Attracting.IsAttractingCounterexample 22 (8901 / 10000) M r c v ∧
+      Attracting.IsDistinctAttractingCounterexample 22 (8901 / 10000) M r c v ∧
       Attracting.CrossRatioLT M (2 ^ 158) ∧ Attracting.HasCrossRatioAbove M (2 ^ 157) := by
   obtain ⟨u, hs, hF⟩ := exists_shooting_root
   have hu (h : Controls) : |u h - 1| ≤ radius := (hs h).trans (by norm_num [radius])
@@ -411,18 +411,19 @@ theorem four_by_three_attracting :
     have h := Attracting.runState_iterate hM r_pos c_pos hv 0 k
     rw [zero_add, hrun0] at h
     exact h
-  refine ⟨hper, hrate, ⟨0, ?_⟩, ?_⟩
-  · have hconst : ∀ j : ℕ, Attracting.runState M r c v (0 + 22 * j) = s0 := by
-      intro j
-      rw [hrunk, zero_add, Function.iterate_mul]
-      exact Function.iterate_fixed hper j
-    simp only [hconst]
-    exact tendsto_const_nhds
-  · intro i j hij
+  have hinj' : Attracting.PhasesInjective 22 M r c s0 := by
+    intro i j hij
     simp only at hij
     rw [← hrunk, ← hrunk, ← Attracting.matrix_eq_phase hM r_pos c_pos hv,
       ← Attracting.matrix_eq_phase hM r_pos c_pos hv] at hij
     exact hinj hij
+  refine ⟨⟨hper, hrate, ⟨0, ?_⟩, hinj'.exists_ne (by norm_num)⟩, hinj'⟩
+  have hconst : ∀ j : ℕ, Attracting.runState M r c v (0 + 22 * j) = s0 := by
+    intro j
+    rw [hrunk, zero_add, Function.iterate_mul]
+    exact Function.iterate_fixed hper j
+  simp only [hconst]
+  exact tendsto_const_nhds
 
 #print axioms four_by_three_attracting
 

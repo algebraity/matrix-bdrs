@@ -161,19 +161,23 @@ lemma uniform_contraction {N : ℕ} {θ₀ : Data I J} (hθ₀ : θ₀ ∈ posDa
 
 /-! ## The persistence theorem -/
 
-/-- **Corollary 4.7.** An attracting counterexample persists on an open set of data, with
-continuously varying, pairwise distinct limit phases. -/
-theorem attracting_persistence {p : ℕ} {q : ℝ} {θ₀ : Data I J}
-    (h : IsAttractingCounterexample p q θ₀.1 θ₀.2.1 θ₀.2.2.1 θ₀.2.2.2) :
+/-- **Corollary 4.7, at the cycle.** An attracting cycle of positive data persists on an open
+set of data, with continuously varying limit phases. The limits at `θ₀` are the cycle phases,
+listed through a bijection `τ` of the indices, and every inequality between two limits at `θ₀`
+persists on the open set. -/
+theorem attracting_persistence_cycle {p : ℕ} {q : ℝ} {θ₀ : Data I J} (hθ₀ : θ₀ ∈ posData)
+    (hp2 : 2 ≤ p) (hq0 : 0 < q) (hq1 : q < 1) {s₀ : LogState J}
+    (hcyc : IsAttractingCycle p q θ₀.1 θ₀.2.1 θ₀.2.2.1 θ₀.2.2.2 s₀) :
     ∃ U : Set (Data I J), IsOpen U ∧ θ₀ ∈ U ∧ U ⊆ posData ∧
       ∃ Y : Fin p → Data I J → I → J → ℝ, (∀ i, ContinuousOn (Y i) U) ∧
-        ∀ θ ∈ U, (∀ i a b, 0 < Y i θ a b) ∧ Function.Injective (fun i => Y i θ) ∧
+        (∃ τ : Fin p → Fin p, Function.Bijective τ ∧ ∀ i, Y i θ₀ =
+          phase θ₀.1 θ₀.2.1 θ₀.2.2.1 ((stateMap θ₀.1 θ₀.2.1 θ₀.2.2.1)^[(τ i : ℕ)] s₀)) ∧
+        ∀ θ ∈ U, (∀ i a b, 0 < Y i θ a b) ∧ (∀ a b, Y a θ₀ ≠ Y b θ₀ → Y a θ ≠ Y b θ) ∧
+          (∃ a b, Y a θ ≠ Y b θ) ∧
           (∀ i : Fin p, Tendsto (fun j : ℕ => ((bdrsStep θ.2.1 θ.2.2.1)^[p * j + i] (θ.1, θ.2.2.2)).1)
             atTop (𝓝 (Y i θ))) ∧
           ¬ ∃ X : I → J → ℝ,
             Tendsto (fun n => ((bdrsStep θ.2.1 θ.2.2.1)^[n] (θ.1, θ.2.2.2)).1) atTop (𝓝 X) := by
-  obtain ⟨hM, hr, hc, hv, -, -, hp2, hq0, hq1, s₀, hcyc⟩ := h
-  have hθ₀ : θ₀ ∈ posData := ⟨hM, hr, hc, hv⟩
   have hp : 0 < p := by omega
   obtain ⟨D, hD, C, hC⟩ := hcyc.rate
   -- A power of the derivative has norm less than one.
@@ -255,33 +259,39 @@ theorem attracting_persistence {p : ℕ} {q : ℝ} {θ₀ : Data I J}
     have h1 : ContinuousAt (fun θ' : Data I J => jointIter (ish i) (θ', sf θ')) θ :=
       jointIter_comp_continuousAt (ish i) (hVpos hθ) (hsf_cont θ hθ)
     exact jointPhase_comp_continuousAt (hVpos hθ) h1
-  -- Distinct phases at `θ₀`, and hence nearby.
-  have hY0 : Function.Injective (fun i => Y i θ₀) := by
+  -- The index bijection and the limits at `θ₀`.
+  let τ : Fin p → Fin p := fun i => ⟨ish i, hish i⟩
+  have hτinj : Function.Injective τ := by
     intro a b hab
-    have he : phase θ₀.1 θ₀.2.1 θ₀.2.2.1 ((dataMap θ₀)^[ish a] s₀) =
-        phase θ₀.1 θ₀.2.1 θ₀.2.2.1 ((dataMap θ₀)^[ish b] s₀) := by
-      have := hab; simp only [Y, hsf0] at this; exact this
-    have hi := hcyc.phases_distinct (a₁ := ⟨ish a, hish a⟩) (a₂ := ⟨ish b, hish b⟩) he
-    have hab' : ish a = ish b := congrArg Fin.val hi
+    have hab' : ish a = ish b := congrArg Fin.val hab
     have ha := htsh a
     have hb := htsh b
     rw [hab'] at ha
     exact Fin.ext (eq_of_mul_add a.2 b.2 (ha.symm.trans hb))
-  have hdist_ev : ∀ᶠ θ in 𝓝 θ₀, ∀ a b : Fin p, a ≠ b → Y a θ ≠ Y b θ := by
+  have hτ : Function.Bijective τ := ⟨hτinj, Finite.injective_iff_surjective.1 hτinj⟩
+  have hY0 : ∀ i, Y i θ₀ = phase θ₀.1 θ₀.2.1 θ₀.2.2.1
+      ((stateMap θ₀.1 θ₀.2.1 θ₀.2.2.1)^[(τ i : ℕ)] s₀) := by
+    intro i; simp only [Y, hsf0]; rfl
+  have hne0 : ∃ a b, Y a θ₀ ≠ Y b θ₀ := by
+    obtain ⟨a, b, hab⟩ := hcyc.phases_ne
+    obtain ⟨a', rfl⟩ := hτ.2 a
+    obtain ⟨b', rfl⟩ := hτ.2 b
+    exact ⟨a', b', by rw [hY0, hY0]; exact hab⟩
+  have hdist_ev : ∀ᶠ θ in 𝓝 θ₀, ∀ a b : Fin p, Y a θ₀ ≠ Y b θ₀ → Y a θ ≠ Y b θ := by
     rw [eventually_all]; intro a
     rw [eventually_all]; intro b
-    by_cases hab : a = b
+    by_cases hab : Y a θ₀ = Y b θ₀
     · exact Eventually.of_forall fun _ h => absurd hab h
     · have hpair : ContinuousAt (fun θ => (Y a θ, Y b θ)) θ₀ :=
         (hY_cont a θ₀ hθV).prodMk (hY_cont b θ₀ hθV)
       have hopen : IsOpen {u : (I → J → ℝ) × (I → J → ℝ) | u.1 ≠ u.2} :=
         isClosed_diagonal.isOpen_compl
-      exact (hpair.eventually (hopen.mem_nhds (fun he => hab (hY0 he)))).mono fun _ h _ => h
+      exact (hpair.eventually (hopen.mem_nhds hab)).mono fun _ h _ => h
   -- The open set.
   obtain ⟨U, hUsub, hUopen, hθU⟩ := _root_.mem_nhds_iff.1
     (((hper_ev.and hrun_ev).and hdist_ev).and (hVopen.mem_nhds hθV))
   refine ⟨U, hUopen, hθU, fun θ hθ => hVpos (hUsub hθ).2, Y,
-    fun i => fun θ hθ => (hY_cont i θ (hUsub hθ).2).continuousWithinAt, ?_⟩
+    fun i => fun θ hθ => (hY_cont i θ (hUsub hθ).2).continuousWithinAt, ⟨τ, hτ, hY0⟩, ?_⟩
   intro θ hθ
   obtain ⟨⟨⟨hperθ, hrunθ⟩, hdistθ⟩, hθV'⟩ := hUsub hθ
   have hpos := hVpos hθV'
@@ -289,10 +299,9 @@ theorem attracting_persistence {p : ℕ} {q : ℝ} {θ₀ : Data I J}
   have hrθ := hpos.2.1
   have hcθ := hpos.2.2.1
   have hvθ := hpos.2.2.2
-  have hinj : Function.Injective (fun i => Y i θ) := by
-    intro a b hab
-    by_contra hne
-    exact hdistθ a b hne hab
+  have hneθ : ∃ a b, Y a θ ≠ Y b θ := by
+    obtain ⟨a, b, hab⟩ := hne0
+    exact ⟨a, b, hdistθ a b hab⟩
   -- Convergence of the run along multiples of `p`.
   have hrunN : Tendsto (fun j => runState θ.1 θ.2.1 θ.2.2.1 θ.2.2.2 (k₁ + N * j)) atTop (𝓝 (sf θ)) := by
     have ht := hsft θ hθV' _ (ball_subset_closedBall hrunθ)
@@ -337,18 +346,56 @@ theorem attracting_persistence {p : ℕ} {q : ℝ} {θ₀ : Data I J}
     have e := htsh i
     rw [mul_add]
     linarith
-  refine ⟨fun i a b => phase_pos hpos _ a b, hinj, hX, ?_⟩
+  refine ⟨fun i a b => phase_pos hpos _ a b, fun a b hab => hdistθ a b hab, hneθ, hX, ?_⟩
   rintro ⟨X, hXlim⟩
   have hsub : ∀ i : Fin p, Tendsto (fun j : ℕ => ((bdrsStep θ.2.1 θ.2.2.1)^[p * j + i]
       (θ.1, θ.2.2.2)).1) atTop (𝓝 X) := by
     intro i
     refine hXlim.comp (tendsto_atTop_mono (fun j => ?_) tendsto_id)
     simp only [id]
-    nlinarith
-  have h0 := tendsto_nhds_unique (hX ⟨0, by omega⟩) (hsub ⟨0, by omega⟩)
-  have h1 := tendsto_nhds_unique (hX ⟨1, by omega⟩) (hsub ⟨1, by omega⟩)
-  have := hinj (h0.trans h1.symm)
-  simp at this
+    nlinarith [i.2]
+  obtain ⟨a, b, hab⟩ := hneθ
+  exact hab ((tendsto_nhds_unique (hX a) (hsub a)).trans (tendsto_nhds_unique (hX b) (hsub b)).symm)
+
+/-- **Corollary 4.7.** An attracting counterexample persists on an open set of data, with
+continuously varying limit phases that are not all equal; the BDRS matrices do not converge. -/
+theorem attracting_persistence {p : ℕ} {q : ℝ} {θ₀ : Data I J}
+    (h : IsAttractingCounterexample p q θ₀.1 θ₀.2.1 θ₀.2.2.1 θ₀.2.2.2) :
+    ∃ U : Set (Data I J), IsOpen U ∧ θ₀ ∈ U ∧ U ⊆ posData ∧
+      ∃ Y : Fin p → Data I J → I → J → ℝ, (∀ i, ContinuousOn (Y i) U) ∧
+        ∀ θ ∈ U, (∀ i a b, 0 < Y i θ a b) ∧ (∃ a b, Y a θ ≠ Y b θ) ∧
+          (∀ i : Fin p, Tendsto (fun j : ℕ => ((bdrsStep θ.2.1 θ.2.2.1)^[p * j + i] (θ.1, θ.2.2.2)).1)
+            atTop (𝓝 (Y i θ))) ∧
+          ¬ ∃ X : I → J → ℝ,
+            Tendsto (fun n => ((bdrsStep θ.2.1 θ.2.2.1)^[n] (θ.1, θ.2.2.2)).1) atTop (𝓝 X) := by
+  obtain ⟨hM, hr, hc, hv, -, -, hp2, hq0, hq1, s₀, hcyc⟩ := h
+  obtain ⟨U, hU, hθU, hUpos, Y, hY, -, hall⟩ :=
+    attracting_persistence_cycle ⟨hM, hr, hc, hv⟩ hp2 hq0 hq1 hcyc
+  exact ⟨U, hU, hθU, hUpos, Y, hY, fun θ hθ =>
+    ⟨(hall θ hθ).1, (hall θ hθ).2.2.1, (hall θ hθ).2.2.2⟩⟩
+
+/-- **Corollary 4.7** with pairwise distinct phases: the `p` limit phases stay pairwise distinct
+on the open set. -/
+theorem attracting_persistence_distinct {p : ℕ} {q : ℝ} {θ₀ : Data I J}
+    (h : IsDistinctAttractingCounterexample p q θ₀.1 θ₀.2.1 θ₀.2.2.1 θ₀.2.2.2) :
+    ∃ U : Set (Data I J), IsOpen U ∧ θ₀ ∈ U ∧ U ⊆ posData ∧
+      ∃ Y : Fin p → Data I J → I → J → ℝ, (∀ i, ContinuousOn (Y i) U) ∧
+        ∀ θ ∈ U, (∀ i a b, 0 < Y i θ a b) ∧ Function.Injective (fun i => Y i θ) ∧
+          (∀ i : Fin p, Tendsto (fun j : ℕ => ((bdrsStep θ.2.1 θ.2.2.1)^[p * j + i] (θ.1, θ.2.2.2)).1)
+            atTop (𝓝 (Y i θ))) ∧
+          ¬ ∃ X : I → J → ℝ,
+            Tendsto (fun n => ((bdrsStep θ.2.1 θ.2.2.1)^[n] (θ.1, θ.2.2.2)).1) atTop (𝓝 X) := by
+  obtain ⟨hM, hr, hc, hv, -, -, hp2, hq0, hq1, s₀, hcyc, hinj⟩ := h
+  obtain ⟨U, hU, hθU, hUpos, Y, hY, ⟨τ, hτ, hY0⟩, hall⟩ :=
+    attracting_persistence_cycle ⟨hM, hr, hc, hv⟩ hp2 hq0 hq1 hcyc
+  have hinj0 : Function.Injective (fun i => Y i θ₀) := by
+    intro a b hab
+    simp only [hY0] at hab
+    exact hτ.1 (hinj hab)
+  refine ⟨U, hU, hθU, hUpos, Y, hY, fun θ hθ => ⟨(hall θ hθ).1, ?_, (hall θ hθ).2.2.2⟩⟩
+  intro a b hab
+  by_contra hne
+  exact (hall θ hθ).2.1 a b (fun h0 => hne (hinj0 h0)) hab
 
 /-- **Corollary 4.7**, stated on the data set `𝒟_{m,n}` with its subspace topology: the set
 `U ∩ 𝒟_{m,n}` is open in `𝒟_{m,n}` and contains `θ₀`. -/
@@ -356,7 +403,7 @@ theorem attracting_persistence_prob {p : ℕ} {q : ℝ} {θ₀ : Data I J}
     (h : IsAttractingCounterexample p q θ₀.1 θ₀.2.1 θ₀.2.2.1 θ₀.2.2.2) :
     ∃ U : Set (Data I J), IsOpen U ∧ θ₀ ∈ U ∩ probData ∧
       ∃ Y : Fin p → Data I J → I → J → ℝ, (∀ i, ContinuousOn (Y i) (U ∩ probData)) ∧
-        ∀ θ ∈ U ∩ probData, (∀ i a b, 0 < Y i θ a b) ∧ Function.Injective (fun i => Y i θ) ∧
+        ∀ θ ∈ U ∩ probData, (∀ i a b, 0 < Y i θ a b) ∧ (∃ a b, Y a θ ≠ Y b θ) ∧
           (∀ i : Fin p, Tendsto (fun j : ℕ => ((bdrsStep θ.2.1 θ.2.2.1)^[p * j + i] (θ.1, θ.2.2.2)).1)
             atTop (𝓝 (Y i θ))) ∧
           ¬ ∃ X : I → J → ℝ,
@@ -367,8 +414,27 @@ theorem attracting_persistence_prob {p : ℕ} {q : ℝ} {θ₀ : Data I J}
   exact ⟨U, hU, ⟨hθU, hprob⟩, Y, fun i => (hY i).mono inter_subset_left,
     fun θ hθ => hall θ hθ.1⟩
 
+/-- **Corollary 4.7** on `𝒟_{m,n}`, with pairwise distinct phases. -/
+theorem attracting_persistence_distinct_prob {p : ℕ} {q : ℝ} {θ₀ : Data I J}
+    (h : IsDistinctAttractingCounterexample p q θ₀.1 θ₀.2.1 θ₀.2.2.1 θ₀.2.2.2) :
+    ∃ U : Set (Data I J), IsOpen U ∧ θ₀ ∈ U ∩ probData ∧
+      ∃ Y : Fin p → Data I J → I → J → ℝ, (∀ i, ContinuousOn (Y i) (U ∩ probData)) ∧
+        ∀ θ ∈ U ∩ probData, (∀ i a b, 0 < Y i θ a b) ∧ Function.Injective (fun i => Y i θ) ∧
+          (∀ i : Fin p, Tendsto (fun j : ℕ => ((bdrsStep θ.2.1 θ.2.2.1)^[p * j + i] (θ.1, θ.2.2.2)).1)
+            atTop (𝓝 (Y i θ))) ∧
+          ¬ ∃ X : I → J → ℝ,
+            Tendsto (fun n => ((bdrsStep θ.2.1 θ.2.2.1)^[n] (θ.1, θ.2.2.2)).1) atTop (𝓝 X) := by
+  have hprob : θ₀ ∈ probData :=
+    ⟨⟨h.1, h.2.1, h.2.2.1, h.2.2.2.1⟩, h.2.2.2.2.1, h.2.2.2.2.2.1⟩
+  obtain ⟨U, hU, hθU, -, Y, hY, hall⟩ := attracting_persistence_distinct h
+  exact ⟨U, hU, ⟨hθU, hprob⟩, Y, fun i => (hY i).mono inter_subset_left,
+    fun θ hθ => hall θ hθ.1⟩
+
+#print axioms attracting_persistence_cycle
 #print axioms attracting_persistence
+#print axioms attracting_persistence_distinct
 #print axioms attracting_persistence_prob
+#print axioms attracting_persistence_distinct_prob
 
 end
 end BDRS.Attracting
