@@ -70,15 +70,35 @@ only the kernel checks are.
   `10^40`-step normalized log state map satisfies `‖D^k‖ ≤ C θ^k`; the run starts on the cycle;
   and the phases are not all equal.
 * `BDRS.A34.three_by_four_attracting_every_shape`: for every `m ≥ 3`, `n ≥ 4` there are data of
-  shape `m × n` with the same property (row and column splits, Lemma 4.6).
+  shape `m × n` with the same property (row and column splits, Lemma 4.7).
 * `BDRS.A34.three_by_four_theorem_A`: for every `m ≥ 3`, `n ≥ 4` there is an open set of data
-  `(M, r, c, v)`, meeting the probability-marginal data set, on which the BDRS matrices approach
-  `10^40` continuously varying positive limits that are not all equal and do not converge.
+  `(M, r, c, v)`, meeting the probability-marginal data set in a set of positive Lebesgue
+  measure, on which the BDRS matrices approach `10^40` continuously varying positive limits
+  that are not all equal and do not converge.
+
+## Theorem 4.3 in one statement (2026-12-08)
+
+`BDRS.A34.three_by_four_theorem` (in `A34Lift.lean`) states the paper's Theorem 4.3 for one
+input `M = K diag(w)` (`Mw w`), `rR`, `cR`, `v`:
+
+* positivity and marginals summing to one;
+* the BDRS matrices are periodic from the first update with least period `10^40`, and they do
+  not converge;
+* the normalized log states of the run are `Φ^[n] s` for a cycle point `s`, which is an
+  attracting cycle with rate `θ = fmb + feb`;
+* `θ ≤ 1 − 1.38·10⁻³⁵` (exact rational comparison, `frame_rate_le`; the exact value is
+  `θ = 1 − 1.38668629…·10⁻³⁵`);
+* every multiplier of the cycle (complex eigenvalue of the derivative of `Φ^[10^40]` at `s`)
+  has modulus at most `1 − 1.38·10⁻³⁵` (`IsAttractingCycle.cycleRadius_le`);
+* the largest cross-ratio of `M` is exactly `exp(100000/h)` (`largestCrossRatio_Mw`).
+
+The supporting definitions (`cycleRadius`, `largestCrossRatio`, `probChart`) are in
+`lean/mxn/attracting_lifts/AttractingSpectral.lean`.
 
 The bridge from the 4-coordinate reduced state to the 6-coordinate normalized log state uses
 that, with three rows, two steps of the log state map land in the image of the reduced state
 (`psiS_HS`), and that this image map is injective (`psiS_injective`). Details are in
-`lean/mxn/attracting_lifts/VERIFICATION.md`, section "The 3×4 example". All three theorems
+`lean/mxn/attracting_lifts/VERIFICATION.md`, section "The 3×4 example". All theorems in `A34Lift.lean`
 depend only on `propext`, `Classical.choice` and `Quot.sound`. Check:
 `code/3x4/attracting_period_ten_forty_cycle/check_lift_lean.sh`.
 
@@ -103,9 +123,9 @@ depend only on `propext`, `Classical.choice` and `Quot.sound`. Check:
   4×3 example satisfies and the 3×4 example is not claimed to satisfy.
 * **Attraction in the shape-independent sense** is proved in `A34Lift.lean` (see below), so the
   reduced-chart attraction above is also attraction of the full normalized log state.
-* **The attraction is extremely weak.** The contraction per return is `1 − 1.39·10⁻³⁵`, and
+* **The attraction is extremely weak.** The contraction per return is `1 − 1.387·10⁻³⁵`, and
   one return is `10^40` BDRS iterations.
 * **The input is extreme.** Log-entries reach `−1.07·10⁴⁴`, a column marginal is `4.7·10⁻⁴⁰`,
-  and cross-ratios are about `e^(10⁴⁴)`. No floating-point run can exhibit the cycle. The
+  and the largest cross-ratio is exactly `exp(100000/h) ≈ 2^(3.08·10⁴⁴)` (proved). No floating-point run can exhibit the cycle. The
   example refutes "every positive 3×n input converges from every start". It does not refute
   conjectures with bounded cross-ratios.

@@ -21,6 +21,14 @@ Requirements: Python 3 with `mpmath` and `sympy` for the generators, and the Lea
 Mathlib project at `.lean`. The build goes to `.work/lean/a34_attracting`, which is
 git-ignored.
 
+## Lifts, Theorem 4.3 and Theorem A
+
+`code/3x4/attracting_period_ten_forty_cycle/check_lift_lean.sh` runs, into one build directory,
+`code/mxn/attracting_lifts/check_lean.sh` (generic modules, the 4×3 chain, the attracting-lift
+modules including `AttractingSpectral`, 4×3 Theorem A), then the script above, then compiles
+`A34Lift.lean` and requires every printed axiom list to be `[propext, Classical.choice,
+Quot.sound]`. Its run record is in `lean/mxn/attracting_lifts/VERIFICATION.md`.
+
 ## Clean run, 2026-12-06
 
 The run used an empty build directory and a staging copy of the final tree, and ran from

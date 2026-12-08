@@ -1,7 +1,7 @@
 import AttractingRegularity
 
 /-!
-# Persistence of an attracting counterexample (Corollary 4.7)
+# Persistence of an attracting counterexample (Corollary 4.8)
 
 If `θ₀` is an attracting counterexample with period `p`, there are an open set `U` of data
 containing `θ₀` and continuous maps `Y₀, …, Y_{p-1}` on `U` into positive matrices such that for
@@ -161,7 +161,7 @@ lemma uniform_contraction {N : ℕ} {θ₀ : Data I J} (hθ₀ : θ₀ ∈ posDa
 
 /-! ## The persistence theorem -/
 
-/-- **Corollary 4.7, at the cycle.** An attracting cycle of positive data persists on an open
+/-- **Corollary 4.8, at the cycle.** An attracting cycle of positive data persists on an open
 set of data, with continuously varying limit phases. The limits at `θ₀` are the cycle phases,
 listed through a bijection `τ` of the indices, and every inequality between two limits at `θ₀`
 persists on the open set. -/
@@ -357,7 +357,7 @@ theorem attracting_persistence_cycle {p : ℕ} {q : ℝ} {θ₀ : Data I J} (hθ
   obtain ⟨a, b, hab⟩ := hneθ
   exact hab ((tendsto_nhds_unique (hX a) (hsub a)).trans (tendsto_nhds_unique (hX b) (hsub b)).symm)
 
-/-- **Corollary 4.7.** An attracting counterexample persists on an open set of data, with
+/-- **Corollary 4.8.** An attracting counterexample persists on an open set of data, with
 continuously varying limit phases that are not all equal; the BDRS matrices do not converge. -/
 theorem attracting_persistence {p : ℕ} {q : ℝ} {θ₀ : Data I J}
     (h : IsAttractingCounterexample p q θ₀.1 θ₀.2.1 θ₀.2.2.1 θ₀.2.2.2) :
@@ -374,7 +374,7 @@ theorem attracting_persistence {p : ℕ} {q : ℝ} {θ₀ : Data I J}
   exact ⟨U, hU, hθU, hUpos, Y, hY, fun θ hθ =>
     ⟨(hall θ hθ).1, (hall θ hθ).2.2.1, (hall θ hθ).2.2.2⟩⟩
 
-/-- **Corollary 4.7** with pairwise distinct phases: the `p` limit phases stay pairwise distinct
+/-- **Corollary 4.8** with pairwise distinct phases: the `p` limit phases stay pairwise distinct
 on the open set. -/
 theorem attracting_persistence_distinct {p : ℕ} {q : ℝ} {θ₀ : Data I J}
     (h : IsDistinctAttractingCounterexample p q θ₀.1 θ₀.2.1 θ₀.2.2.1 θ₀.2.2.2) :
@@ -397,7 +397,7 @@ theorem attracting_persistence_distinct {p : ℕ} {q : ℝ} {θ₀ : Data I J}
   by_contra hne
   exact (hall θ hθ).2.1 a b (fun h0 => hne (hinj0 h0)) hab
 
-/-- **Corollary 4.7**, stated on the data set `𝒟_{m,n}` with its subspace topology: the set
+/-- **Corollary 4.8**, stated on the data set `𝒟_{m,n}` with its subspace topology: the set
 `U ∩ 𝒟_{m,n}` is open in `𝒟_{m,n}` and contains `θ₀`. -/
 theorem attracting_persistence_prob {p : ℕ} {q : ℝ} {θ₀ : Data I J}
     (h : IsAttractingCounterexample p q θ₀.1 θ₀.2.1 θ₀.2.2.1 θ₀.2.2.2) :
@@ -414,7 +414,7 @@ theorem attracting_persistence_prob {p : ℕ} {q : ℝ} {θ₀ : Data I J}
   exact ⟨U, hU, ⟨hθU, hprob⟩, Y, fun i => (hY i).mono inter_subset_left,
     fun θ hθ => hall θ hθ.1⟩
 
-/-- **Corollary 4.7** on `𝒟_{m,n}`, with pairwise distinct phases. -/
+/-- **Corollary 4.8** on `𝒟_{m,n}`, with pairwise distinct phases. -/
 theorem attracting_persistence_distinct_prob {p : ℕ} {q : ℝ} {θ₀ : Data I J}
     (h : IsDistinctAttractingCounterexample p q θ₀.1 θ₀.2.1 θ₀.2.2.1 θ₀.2.2.2) :
     ∃ U : Set (Data I J), IsOpen U ∧ θ₀ ∈ U ∩ probData ∧

@@ -1,5 +1,6 @@
 import A34Main
 import AttractingLifts
+import AttractingSpectral
 
 /-!
 # The 3×4 cycle as an attracting counterexample, and its lifts to every larger shape
@@ -408,13 +409,21 @@ lemma frame_rate_pos : (0 : ℝ) < (fmb : ℝ) + feb := by
     exact_mod_cast this
   linarith
 
-/-- **The 3×4 input is an attracting counterexample** of period `10^40` with rate
-`θ = fmb + feb = 1 - 1.39·10⁻³⁵` in the shape-independent sense of
-`BDRS.Attracting.IsAttractingCounterexample`. -/
-theorem three_by_four_attracting_counterexample :
-    ∃ M : Fin 3 → Fin 4 → ℝ, ∃ v : Fin 4 → ℝ,
-      Attracting.IsAttractingCounterexample period ((fmb : ℝ) + feb) M rR cR v := by
-  obtain ⟨us, J, -, -, -, -, -, -, -, -, hnc, hfix, -, -, hJ, hθ1, hrate⟩ :=
+/-- **The 3×4 input `(K diag(w), r, c, v)` as an attracting counterexample**, with its run: the
+BDRS matrices are periodic from the first update with least period `10^40` and do not converge,
+the normalized log states of the run are `Φ^[n] s` for a cycle point `s`, and the cycle is
+attracting with rate `θ = fmb + feb = 1 - 1.387·10⁻³⁵` in the shape-independent sense. -/
+theorem three_by_four_attracting_full :
+    ∃ w v : Fin 4 → ℝ, ∃ s : Attracting.LogState (Fin 4), (∀ j, 0 < w j) ∧ (∀ j, 0 < v j) ∧
+      (∀ n, ((bdrsStep rR cR)^[n+period+1] (Mw w, v)).1 = ((bdrsStep rR cR)^[n+1] (Mw w, v)).1) ∧
+      (∀ d, 0 < d → (∀ n, ((bdrsStep rR cR)^[n+d+1] (Mw w, v)).1 =
+        ((bdrsStep rR cR)^[n+1] (Mw w, v)).1) → period ≤ d) ∧
+      (¬ ∃ L : Fin 3 → Fin 4 → ℝ,
+        Tendsto (fun n => ((bdrsStep rR cR)^[n] (Mw w, v)).1) atTop (𝓝 L)) ∧
+      (∀ n, Attracting.runState (Mw w) rR cR v n = (Attracting.stateMap (Mw w) rR cR)^[n] s) ∧
+      Attracting.IsAttractingCounterexample period ((fmb : ℝ) + feb) (Mw w) rR cR v ∧
+      Attracting.IsAttractingCycle period ((fmb : ℝ) + feb) (Mw w) rR cR v s := by
+  obtain ⟨us, J, -, -, -, -, -, -, hperX, hleastX, hnc, hfix, -, -, hJ, hθ1, hrate⟩ :=
     three_by_four_attracting_cycle
   set θ : ℝ := (fmb : ℝ) + feb with hθ_def
   have hθ0 : 0 < θ := frame_rate_pos
@@ -578,35 +587,135 @@ theorem three_by_four_attracting_counterexample :
         _ ≤ max 1 ((‖B‖ * ‖chartL‖ * (2 * ‖mvL AR‖ * ‖mvL AiR‖) * ‖unchartL‖ * ‖Y‖) / θ) *
               θ ^ (k + 1) * ‖y‖ := by
             gcongr; exact le_max_right _ _
-  refine ⟨Mw w, v, hM, rR_pos, cR_pos, hv, rR_sum, cR_sum, ?_, hθ0, hθ1, s0, hper, hrateD,
-    ⟨0, ?_⟩, ?_⟩
-  · rw [period_val]; norm_num
-  · have hconst : ∀ j : ℕ, Attracting.runState (Mw w) rR cR v (0 + period * j) = s0 := by
-      intro j
-      rw [hrunk, zero_add, Function.iterate_mul]
-      exact Function.iterate_fixed hper j
-    simp only [hconst]
-    exact tendsto_const_nhds
-  · -- The phases are not all equal: otherwise the BDRS matrices would be eventually constant.
-    by_contra hall
-    push_neg at hall
-    have hp : 0 < period := periodN_pos
-    apply hnc'
-    refine ⟨Attracting.phase (Mw w) rR cR s0, ?_⟩
-    apply tendsto_const_nhds.congr'
-    filter_upwards [eventually_ge_atTop 1] with n hn
-    obtain ⟨m, rfl⟩ : ∃ m, n = m + 1 := ⟨n - 1, by omega⟩
-    rw [Attracting.matrix_eq_phase hM rR_pos cR_pos hv, hrunk]
-    have hmod : (Attracting.stateMap (Mw w) rR cR)^[m] s0 = (Attracting.stateMap (Mw w) rR cR)^[m % period] s0 := by
-      conv_lhs => rw [← Nat.mod_add_div m period]
-      rw [Function.iterate_add_apply, Function.iterate_mul, Function.iterate_fixed hper]
-    rw [hmod]
-    have := hall ⟨m % period, Nat.mod_lt _ hp⟩ ⟨0, hp⟩
-    simpa using this.symm
+  have hperX' : ∀ n, ((bdrsStep rR cR)^[n+period+1] (Mw w, v)).1 =
+      ((bdrsStep rR cR)^[n+1] (Mw w, v)).1 := hperX
+  have hleastX' : ∀ d, 0 < d → (∀ n, ((bdrsStep rR cR)^[n+d+1] (Mw w, v)).1 =
+      ((bdrsStep rR cR)^[n+1] (Mw w, v)).1) → period ≤ d := hleastX
+  have hcyc : Attracting.IsAttractingCycle period θ (Mw w) rR cR v s0 := by
+    refine ⟨hper, hrateD, ⟨0, ?_⟩, ?_⟩
+    · have hconst : ∀ j : ℕ, Attracting.runState (Mw w) rR cR v (0 + period * j) = s0 := by
+        intro j
+        rw [hrunk, zero_add, Function.iterate_mul]
+        exact Function.iterate_fixed hper j
+      simp only [hconst]
+      exact tendsto_const_nhds
+    · -- The phases are not all equal: otherwise the BDRS matrices would be eventually constant.
+      by_contra hall
+      push_neg at hall
+      have hp : 0 < period := periodN_pos
+      apply hnc'
+      refine ⟨Attracting.phase (Mw w) rR cR s0, ?_⟩
+      apply tendsto_const_nhds.congr'
+      filter_upwards [eventually_ge_atTop 1] with n hn
+      obtain ⟨m, rfl⟩ : ∃ m, n = m + 1 := ⟨n - 1, by omega⟩
+      rw [Attracting.matrix_eq_phase hM rR_pos cR_pos hv, hrunk]
+      have hmod : (Attracting.stateMap (Mw w) rR cR)^[m] s0 = (Attracting.stateMap (Mw w) rR cR)^[m % period] s0 := by
+        conv_lhs => rw [← Nat.mod_add_div m period]
+        rw [Function.iterate_add_apply, Function.iterate_mul, Function.iterate_fixed hper]
+      rw [hmod]
+      have := hall ⟨m % period, Nat.mod_lt _ hp⟩ ⟨0, hp⟩
+      simpa using this.symm
+  refine ⟨w, v, s0, hw, hv, hperX', hleastX', hnc', hrunk,
+    ⟨Mw_pos hw, rR_pos, cR_pos, hv, rR_sum, cR_sum, ?_, hθ0, hθ1, s0, hcyc⟩, hcyc⟩
+  rw [period_val]; norm_num
+
+/-- **The 3×4 input is an attracting counterexample** of period `10^40` with rate
+`θ = fmb + feb = 1 - 1.387·10⁻³⁵` in the shape-independent sense of
+`BDRS.Attracting.IsAttractingCounterexample`. -/
+theorem three_by_four_attracting_counterexample :
+    ∃ M : Fin 3 → Fin 4 → ℝ, ∃ v : Fin 4 → ℝ,
+      Attracting.IsAttractingCounterexample period ((fmb : ℝ) + feb) M rR cR v := by
+  obtain ⟨w, v, -, -, -, -, -, -, -, h, -⟩ := three_by_four_attracting_full
+  exact ⟨Mw w, v, h⟩
+
+/-! ## The largest cross-ratio -/
+
+lemma LR_pos : 0 < LR := div_pos (by norm_num) hR_pos
+
+lemma Kmat_le_one (i : Fin 3) (j : Fin 4) : Kmat i j ≤ 1 := by
+  unfold Kmat
+  split_ifs
+  · exact le_rfl
+  · rw [Real.exp_le_one_iff]; linarith [LR_pos]
+
+lemma exp_neg_LR_le_Kmat (i : Fin 3) (j : Fin 4) : Real.exp (-LR) ≤ Kmat i j := by
+  unfold Kmat
+  split_ifs
+  · rw [Real.exp_le_one_iff]; linarith [LR_pos]
+  · exact le_rfl
+
+lemma crossRatio_Mw {w : Fin 4 → ℝ} (hw : ∀ j, 0 < w j) (i l : Fin 3) (j k : Fin 4) :
+    Attracting.crossRatio (Mw w) i l j k = Attracting.crossRatio Kmat i l j k := by
+  unfold Attracting.crossRatio Mw
+  rw [show Kmat i j * w j * (Kmat l k * w k) = (w j * w k) * (Kmat i j * Kmat l k) by ring,
+    show Kmat i k * w k * (Kmat l j * w j) = (w j * w k) * (Kmat i k * Kmat l j) by ring,
+    mul_div_mul_left _ _ (mul_pos (hw j) (hw k)).ne']
+
+lemma exp_LR_mul : Real.exp (100000 / hR) * (Real.exp (-LR) * Real.exp (-LR)) = 1 := by
+  rw [← Real.exp_add, ← Real.exp_add]
+  have h : 100000 / hR + (-LR + -LR) = 0 := by unfold LR; ring
+  rw [h, Real.exp_zero]
+
+/-- The largest cross-ratio of `K diag(w)` is `exp(100000/h)`, attained at rows `0, 1` and
+columns `0, 1`. -/
+theorem largestCrossRatio_Mw {w : Fin 4 → ℝ} (hw : ∀ j, 0 < w j) :
+    Attracting.largestCrossRatio (Mw w) = Real.exp (100000 / hR) := by
+  apply Attracting.largestCrossRatio_eq
+  · intro i l j k
+    rw [crossRatio_Mw hw, Attracting.crossRatio,
+      div_le_iff₀ (mul_pos (Kmat_pos i k) (Kmat_pos l j))]
+    have h1 : Kmat i j * Kmat l k ≤ 1 :=
+      mul_le_one₀ (Kmat_le_one i j) (Kmat_pos l k).le (Kmat_le_one l k)
+    have h2 : Real.exp (-LR) * Real.exp (-LR) ≤ Kmat i k * Kmat l j :=
+      mul_le_mul (exp_neg_LR_le_Kmat i k) (exp_neg_LR_le_Kmat l j) (Real.exp_pos _).le
+        (Kmat_pos i k).le
+    have h3 := mul_le_mul_of_nonneg_left h2 (Real.exp_pos (100000 / hR)).le
+    rw [exp_LR_mul] at h3
+    linarith
+  · refine ⟨0, 1, 0, 1, ?_⟩
+    rw [crossRatio_Mw hw, Attracting.crossRatio]
+    have h00 : Kmat 0 0 = 1 := by unfold Kmat; rw [if_pos (by decide)]
+    have h11 : Kmat 1 1 = 1 := by unfold Kmat; rw [if_pos (by decide)]
+    have h01 : Kmat 0 1 = Real.exp (-LR) := by unfold Kmat; rw [if_neg (by decide)]
+    have h10 : Kmat 1 0 = Real.exp (-LR) := by unfold Kmat; rw [if_neg (by decide)]
+    rw [h00, h11, h01, h10, one_mul, eq_comm, eq_div_iff (mul_pos (Real.exp_pos _)
+      (Real.exp_pos _)).ne']
+    exact exp_LR_mul
+
+lemma frame_rate_le : (fmb : ℝ) + feb ≤ 1 - 138 / 10 ^ 37 := by
+  have h : (fmb + feb : ℚ) ≤ 1 - 138 / 10 ^ 37 := by unfold fmb feb; norm_num
+  have h' := (Rat.cast_le (K := ℝ)).2 h
+  push_cast at h'
+  exact h'
+
+/-- **Theorem 4.3.** For the explicit kernel `Kmat = K` (`ε = exp(-50000/h)`) and marginals
+`rR = r`, `cR = (r - h b, h)`, there are a positive column scaling `w` and a positive start `v`
+such that, for `M = K diag(w)`: the BDRS matrices are periodic from the first update with least
+period `10^40` and do not converge; the normalized log states of the run are `Φ^[n] s` for a
+cycle point `s` that is attracting with rate `fmb + feb ≤ 1 - 1.38·10⁻³⁵`; every multiplier of
+the cycle has modulus at most `1 - 1.38·10⁻³⁵`; the phases of the cycle are not all equal; and
+the largest cross-ratio of `M` is exactly `exp(100000/h)`. -/
+theorem three_by_four_theorem :
+    ∃ w v : Fin 4 → ℝ, ∃ s : Attracting.LogState (Fin 4), (∀ j, 0 < w j) ∧ (∀ j, 0 < v j) ∧
+      (∀ i, 0 < rR i) ∧ (∀ j, 0 < cR j) ∧ (∑ i, rR i = 1) ∧ (∑ j, cR j = 1) ∧
+      (∀ n, ((bdrsStep rR cR)^[n+period+1] (Mw w, v)).1 = ((bdrsStep rR cR)^[n+1] (Mw w, v)).1) ∧
+      (∀ d, 0 < d → (∀ n, ((bdrsStep rR cR)^[n+d+1] (Mw w, v)).1 =
+        ((bdrsStep rR cR)^[n+1] (Mw w, v)).1) → period ≤ d) ∧
+      (¬ ∃ L : Fin 3 → Fin 4 → ℝ,
+        Tendsto (fun n => ((bdrsStep rR cR)^[n] (Mw w, v)).1) atTop (𝓝 L)) ∧
+      (∀ n, Attracting.runState (Mw w) rR cR v n = (Attracting.stateMap (Mw w) rR cR)^[n] s) ∧
+      Attracting.IsAttractingCycle period ((fmb : ℝ) + feb) (Mw w) rR cR v s ∧
+      (fmb : ℝ) + feb ≤ 1 - 138 / 10 ^ 37 ∧
+      Attracting.cycleRadius period (Mw w) rR cR s ≤ ENNReal.ofReal (1 - 138 / 10 ^ 37) ∧
+      Attracting.largestCrossRatio (Mw w) = Real.exp (100000 / hR) := by
+  obtain ⟨w, v, s, hw, hv, hperX, hleastX, hnc, hrun, -, hcyc⟩ := three_by_four_attracting_full
+  refine ⟨w, v, s, hw, hv, rR_pos, cR_pos, rR_sum, cR_sum, hperX, hleastX, hnc, hrun, hcyc,
+    frame_rate_le, ?_, largestCrossRatio_Mw hw⟩
+  exact (hcyc.cycleRadius_le frame_rate_pos.le).trans (ENNReal.ofReal_le_ofReal frame_rate_le)
 
 /-! ## Lifts and persistence -/
 
-/-- **Lemmas 4.5 and 4.6 for the 3×4 example.** For every `m ≥ 3` and `n ≥ 4` there are data of
+/-- **Lemmas 4.5–4.7 for the 3×4 example.** For every `m ≥ 3` and `n ≥ 4` there are data of
 shape `m × n` forming an attracting counterexample of period `10^40` with rate `fmb + feb`. -/
 theorem three_by_four_attracting_every_shape {m n : ℕ} (hm : 3 ≤ m) (hn : 4 ≤ n) :
     ∃ M : Fin m → Fin n → ℝ, ∃ r' : Fin m → ℝ, ∃ c' v' : Fin n → ℝ,
@@ -617,9 +726,12 @@ theorem three_by_four_attracting_every_shape {m n : ℕ} (hm : 3 ≤ m) (hn : 4 
 /-- **Theorem A for three rows.** For every `m ≥ 3` and `n ≥ 4` there is an open set `U` of data
 meeting `𝒟_{m,n}` such that for every `θ ∈ U ∩ 𝒟_{m,n}` the BDRS matrices satisfy
 `X^{pj+i} → Y_i(θ)` (`p = 10^40`) for positive matrices `Y_i(θ)` that depend continuously on `θ`
-and are not all equal, and the BDRS matrices do not converge. -/
+and are not all equal, and the BDRS matrices do not converge. The set `U ∩ 𝒟_{m,n}` has positive
+Lebesgue measure in the coordinates `probChart`. -/
 theorem three_by_four_theorem_A {m n : ℕ} (hm : 3 ≤ m) (hn : 4 ≤ n) :
     ∃ U : Set (Attracting.Data (Fin m) (Fin n)), IsOpen U ∧ (U ∩ Attracting.probData).Nonempty ∧
+      (∀ (i₀ : Fin m) (j₀ : Fin n), 0 < MeasureTheory.volume
+        (Attracting.probChart i₀ j₀ ⁻¹' (U ∩ Attracting.probData))) ∧
       ∃ Y : Fin period → Attracting.Data (Fin m) (Fin n) → Fin m → Fin n → ℝ,
         (∀ i, ContinuousOn (Y i) (U ∩ Attracting.probData)) ∧
         ∀ θ ∈ U ∩ Attracting.probData, (∀ i a b, 0 < Y i θ a b) ∧ (∃ a b, Y a θ ≠ Y b θ) ∧
@@ -632,9 +744,13 @@ theorem three_by_four_theorem_A {m n : ℕ} (hm : 3 ≤ m) (hn : 4 ≤ n) :
   obtain ⟨M, r', c', v', h⟩ := three_by_four_attracting_every_shape hm hn
   obtain ⟨U, hU, hθ, Y, hY, hall⟩ :=
     Attracting.attracting_persistence_prob (θ₀ := ((M, r', c', v') : Attracting.Data (Fin m) (Fin n))) h
-  exact ⟨U, hU, ⟨_, hθ⟩, Y, hY, hall⟩
+  exact ⟨U, hU, ⟨_, hθ⟩, fun i₀ j₀ => Attracting.probChart_measure_pos hU ⟨_, hθ⟩ i₀ j₀, Y, hY,
+    hall⟩
 
+#print axioms three_by_four_attracting_full
 #print axioms three_by_four_attracting_counterexample
+#print axioms largestCrossRatio_Mw
+#print axioms three_by_four_theorem
 #print axioms three_by_four_attracting_every_shape
 #print axioms three_by_four_theorem_A
 

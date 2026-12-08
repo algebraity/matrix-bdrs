@@ -4,10 +4,10 @@ import CounterexampleLifts
 /-!
 # Row and column splits preserve cross-ratio bounds and attracting cycles
 
-* Lemma 4.5 (cross-ratios): splitting rows or columns into positive proportional copies keeps
+* Lemma 4.6 (cross-ratios): splitting rows or columns into positive proportional copies keeps
   every cross-ratio bound, and every cross-ratio of the original matrix is a cross-ratio of the
   split (`*_crossRatio_*`).
-* Lemma 4.6 (attraction): row splits and column splits preserve `IsAttractingCounterexample`
+* Lemma 4.7 (attraction): row splits and column splits preserve `IsAttractingCounterexample`
   with the same period and the same contraction rate (`row_split_attracting`,
   `column_split_attracting`). For a row split the state map is unchanged. For a column split
   `S(z)` is constant on each fiber of the column map, so the new state map sends every state
@@ -191,7 +191,7 @@ theorem semiconj_rate {X X' : Type*} [NormedAddCommGroup X] [NormedSpace ℝ X]
         _ ≤ max 1 (‖E‖ * C * ‖Y.comp Xd‖ / q) * q ^ (k + 1) :=
             mul_le_mul_of_nonneg_right (le_max_right _ _) (by positivity)
 
-/-! ## Row splits (Lemma 4.6, first case) -/
+/-! ## Row splits (Lemma 4.7, first case) -/
 
 section RowSplit
 open BDRS.GroupedRows BDRS.PositiveRowSplit
@@ -226,7 +226,7 @@ lemma row_split_phase_eq {g : I → L} (hg : Function.Surjective g) {N : L → J
   have := congrArg (push g) h
   simpa only [push_lift hg (splitMass_pos hg hR)] using this
 
-/-- **Lemma 4.6, row case, at the cycle.** The same cycle point is an attracting cycle of the
+/-- **Lemma 4.7, row case, at the cycle.** The same cycle point is an attracting cycle of the
 row-split data. -/
 theorem row_split_cycle {p : ℕ} {q : ℝ} {g : I → L} (hg : Function.Surjective g)
     {N : L → J → ℝ} {R : L → ℝ} {c v : J → ℝ} (hN : ∀ l j, 0 < N l j) (hR : ∀ l, 0 < R l)
@@ -261,7 +261,7 @@ lemma row_split_phasesInjective {p : ℕ} {g : I → L} (hg : Function.Surjectiv
   simp only [row_split_stateMap hg hN (R := R) (c := c)] at hab
   exact h (row_split_phase_eq hg hN hR hab)
 
-/-- **Lemma 4.6, row case.** Splitting rows into positive proportional copies preserves an
+/-- **Lemma 4.7, row case.** Splitting rows into positive proportional copies preserves an
 attracting counterexample, with the same period, the same cycle point and the same rate. -/
 theorem row_split_attracting {p : ℕ} {q : ℝ} {g : I → L} (hg : Function.Surjective g)
     {N : L → J → ℝ} {R : L → ℝ} {c v : J → ℝ} (h : IsAttractingCounterexample p q N R c v) :
@@ -282,7 +282,7 @@ theorem row_split_distinct_attracting {p : ℕ} {q : ℝ} {g : I → L} (hg : Fu
 
 end RowSplit
 
-/-! ## Column splits (Lemma 4.6, second case) -/
+/-! ## Column splits (Lemma 4.7, second case) -/
 
 section ColumnSplit
 open BDRS.PositiveColumnSplit
@@ -486,7 +486,7 @@ lemma column_split_phase (hβ : ∀ a, 0 < β a) (hsum : ∀ j, fiberMass g β j
   rw [harg, phase_add_const (matrixLift_pos hβ hM) hr]
   exact output_lift hβ hsum M r c (fun j => Real.exp (2 * s.2 j - s.1 j))
 
-/-- **Lemma 4.6, column case, at the cycle.** The image `E s` of the cycle point is an
+/-- **Lemma 4.7, column case, at the cycle.** The image `E s` of the cycle point is an
 attracting cycle of the column-split data, with the same period and rate. -/
 theorem column_split_cycle {p : ℕ} {q : ℝ} (hg : Function.Surjective g)
     (hβ : ∀ a, 0 < β a) (hsum : ∀ j, fiberMass g β j = 1)
@@ -550,7 +550,7 @@ lemma column_split_phasesInjective {p : ℕ} (hβ : ∀ a, 0 < β a)
   simp only [hsemi, column_split_phase hβ hsum hM hr] at hab
   exact h (matrixLift_injective hsum hab)
 
-/-- **Lemma 4.6, column case.** Splitting columns into positive proportional copies preserves an
+/-- **Lemma 4.7, column case.** Splitting columns into positive proportional copies preserves an
 attracting counterexample with the same period and the same rate; the new cycle point is the
 image `E s` of the old one. -/
 theorem column_split_attracting {p : ℕ} {q : ℝ} (hg : Function.Surjective g)

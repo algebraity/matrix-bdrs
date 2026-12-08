@@ -242,22 +242,27 @@ end
 
 /-! ## The attracting counterexample -/
 
-/-- The 4×3 input `(K diag(w), r, c, v)` is an attracting counterexample of period 22 with rate
-`8901/10000` and 22 pairwise distinct phases in the shape-independent sense, with every
-cross-ratio below `2^158` and some cross-ratio above `2^157`. -/
-theorem four_by_three_attracting :
-    ∃ M : Rows → Cols → ℝ, ∃ v : Cols → ℝ,
-      Attracting.IsDistinctAttractingCounterexample 22 (8901 / 10000) M r c v ∧
-      Attracting.CrossRatioLT M (2 ^ 158) ∧ Attracting.HasCrossRatioAbove M (2 ^ 157) := by
+/-- The 4×3 input `(K diag(w), r, c, v)` of `four_by_three_period_twenty_two_counterexample`,
+with the normalized log states of its run: the run starts on a cycle `s` of `Φ` (so the states
+are periodic from the start), the cycle is attracting with rate `8901/10000`, its 22 phases are
+pairwise distinct, every cross-ratio is below `2^158`, and some cross-ratio is above `2^157`. -/
+theorem four_by_three_attracting_full :
+    ∃ M : Rows → Cols → ℝ, ∃ v : Cols → ℝ, ∃ s : Attracting.LogState Cols,
+      IsFourThreeCounterexample M v ∧
+      Attracting.CrossRatioLT M (2 ^ 158) ∧ Attracting.HasCrossRatioAbove M (2 ^ 157) ∧
+      (∀ n, Attracting.runState M r c v n = (Attracting.stateMap M r c)^[n] s) ∧
+      Attracting.IsAttractingCycle 22 (8901 / 10000) M r c v s ∧
+      Attracting.PhasesInjective 22 M r c s := by
   obtain ⟨u, hs, hF⟩ := exists_shooting_root
   have hu (h : Controls) : |u h - 1| ≤ radius := (hs h).trans (by norm_num [radius])
   have ht (h : Controls) : |u h - 1| ≤ 1 / 10 ^ 32 := (hs h).trans (by norm_num)
   have hM : ∀ i j, 0 < inputMatrix u i j := inputMatrix_pos hu
   have hv : ∀ j, 0 < auxiliaryStart u j :=
     fun j => div_pos (phaseVector_pos hu 0 j) (phaseVector_pos hu (0 - 1) j)
-  obtain ⟨-, -, hcross, -, -, -, -, -, hinj, -, -⟩ := four_by_three_period_twenty_two_realization hu hF
-  refine ⟨inputMatrix u, auxiliaryStart u, ⟨hM, r_pos, c_pos, hv, r_sum, c_sum, by norm_num,
-    by norm_num, by norm_num, sStar u, ?_⟩, fun i l j h => hcross.1 i l j h, ⟨1, 3, 2, 0, hcross.2⟩⟩
+  have hreal := four_by_three_period_twenty_two_realization hu hF
+  obtain ⟨-, -, hcross, -, -, -, -, -, hinj, -, -⟩ := id hreal
+  refine ⟨inputMatrix u, auxiliaryStart u, sStar u, hreal, fun i l j h => hcross.1 i l j h,
+    ⟨1, 3, 2, 0, hcross.2⟩, ?_⟩
   set M := inputMatrix u
   set v := auxiliaryStart u
   set x0 := phaseCoords u 0
@@ -417,7 +422,7 @@ theorem four_by_three_attracting :
     rw [← hrunk, ← hrunk, ← Attracting.matrix_eq_phase hM r_pos c_pos hv,
       ← Attracting.matrix_eq_phase hM r_pos c_pos hv] at hij
     exact hinj hij
-  refine ⟨⟨hper, hrate, ⟨0, ?_⟩, hinj'.exists_ne (by norm_num)⟩, hinj'⟩
+  refine ⟨hrunk, ⟨hper, hrate, ⟨0, ?_⟩, hinj'.exists_ne (by norm_num)⟩, hinj'⟩
   have hconst : ∀ j : ℕ, Attracting.runState M r c v (0 + 22 * j) = s0 := by
     intro j
     rw [hrunk, zero_add, Function.iterate_mul]
@@ -425,6 +430,19 @@ theorem four_by_three_attracting :
   simp only [hconst]
   exact tendsto_const_nhds
 
+/-- The 4×3 input `(K diag(w), r, c, v)` is an attracting counterexample of period 22 with rate
+`8901/10000` and 22 pairwise distinct phases in the shape-independent sense, with every
+cross-ratio below `2^158` and some cross-ratio above `2^157`. -/
+theorem four_by_three_attracting :
+    ∃ M : Rows → Cols → ℝ, ∃ v : Cols → ℝ,
+      Attracting.IsDistinctAttractingCounterexample 22 (8901 / 10000) M r c v ∧
+      Attracting.CrossRatioLT M (2 ^ 158) ∧ Attracting.HasCrossRatioAbove M (2 ^ 157) := by
+  obtain ⟨M, v, s, hreal, hup, hlow, -, hcyc, hinj⟩ := four_by_three_attracting_full
+  obtain ⟨hM, hv, -, hr, hc, hrs, hcs, -⟩ := hreal
+  exact ⟨M, v, ⟨hM, hr, hc, hv, hrs, hcs, by norm_num, by norm_num, by norm_num, s, hcyc, hinj⟩,
+    hup, hlow⟩
+
+#print axioms four_by_three_attracting_full
 #print axioms four_by_three_attracting
 
 end
