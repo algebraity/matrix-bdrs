@@ -69,7 +69,7 @@ def main():
             proc = subprocess.Popen(
                 ['/usr/bin/time', '-f', 'Elapsed %e s, peak RSS %M KiB', LEAN, '-j', '1', '-M', '2400',
                  '-o', str(HERE / 'build' / f'{mod}.olean'), str(GEN / f'{mod}.lean')],
-                stdout=fh, stderr=subprocess.STDOUT, env=env, cwd=HERE)
+                stdout=fh, stderr=subprocess.STDOUT, env=env, cwd=ROOT)
             running[mod] = (proc, time.time(), fh)
             log(f'launch {mod} (running rss {total} KiB)')
         time.sleep(1)
