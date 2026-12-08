@@ -119,7 +119,7 @@ The other directories hold the rest of the research record, including other cert
 
 ## Checking the proofs
 
-The Lean proofs are checked one module at a time with Lean 4.35.0 against a built Mathlib project, using Mathlib commit `56a005855ea17e0b0958f73ec801ae140b0a1679`. Set `BDRS_MATHLIB_PROJECT` to that project (by default `.lean` in the repository root) and, if Lean is not in its `.tools` directory, `BDRS_LEAN_BIN` to the Lean binary; the compiled modules are written under `.work/lean`. From the repository root, the convergence theorems, the counterexamples, the lifts, and the expanding and contracting directions of Ma's cycle are checked by
+The Lean proofs are checked one module at a time with Lean 4.35.0 (pinned in [lean-toolchain](lean-toolchain)) against a built Mathlib project, using Mathlib commit `56a005855ea17e0b0958f73ec801ae140b0a1679`. Set `BDRS_MATHLIB_PROJECT` to that project (by default `.lean` in the repository root) and, if Lean is not in its `.tools` directory, `BDRS_LEAN_BIN` to the Lean binary; the compiled modules are written under `.work/lean`. From the repository root, the convergence theorems, the counterexamples, the lifts, and the expanding and contracting directions of Ma's cycle are checked by
 
 ```sh
 bash code/mx2/implicit_energy_extension/check_lean.sh
