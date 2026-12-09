@@ -153,4 +153,6 @@ The cross-ratio check runs at most nine Lean processes at once (pass another num
 
 ## Verification status
 
-A second agent, other than the one that wrote the proof, has rebuilt the 2-row proof (twice, each from an empty cache), the 2-column proof, and the 2026-12-04 versions of the 4x3 proof and of the lifting and persistence results. The cross-ratio theorem, the 36x6 saddle, the 3x4 counterexample, the 33x6 counterexample, the later additions to the lifting results (including [AttractingSpectral.lean](lean/mxn/attracting_lifts/AttractingSpectral.lean) and the 3x4 lifts), and Theorems A and B have so far been built only by the agent that wrote them. The dates and resource use of each build are recorded in the verification notes.
+Independent rebuilds cover the 2-row proof (twice, each from an empty cache), the 2-column proof, and the 2026-12-04 versions of the 4x3 proof and of the lifting and persistence results. Codex also rebuilt all 67 modules for the 33x6 counterexample from an empty build directory, including the current shared attracting-lift modules. [33x6 verification record](lean/33x6/attracting_low_cross_ratio_six_cycle/VERIFICATION.md#independent-rebuild)
+
+The cross-ratio theorem, the 36x6 saddle, the 3x4 counterexample and its lifts, the later 4x3-specific lifting results, and Theorems A and B have so far been built only by their authors. The dates and resource use of each build are recorded in the verification notes.

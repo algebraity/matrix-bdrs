@@ -31,4 +31,12 @@ Regenerate the exact Lean data modules from the frozen certificate. The shooting
 
     python3 code/33x6/attracting_low_cross_ratio_six_cycle/generate_lean.py
 
-On 2026-12-08, from 23:25 to 23:33 UTC, Lean 4.35.0 rebuilt all 67 modules in the proof's dependency chain into an empty build directory with `check_lean.sh`. Modules were checked one at a time, with a peak of 5.2 GB. `thirty_three_by_six_theorem`, `thirty_three_by_six_attracting_every_shape`, `thirty_three_by_six_open_failure`, `thirty_three_by_six_period_six_counterexample`, `attracting_six_cycle` and `thirty_three_by_six_counterexample_for_every_m_ge_thirty_three_n_ge_six` list `propext`, `Classical.choice`, and `Quot.sound` as their axiom dependencies. No module uses `sorry` or `native_decide`. This build was run by the agent that wrote the proof and has not yet been repeated independently.
+On 2026-12-08, from 23:25 to 23:33 UTC, the proof author used Lean 4.35.0 to rebuild all 67 modules in the proof's dependency chain into an empty build directory with `check_lean.sh`. Modules were checked one at a time, with a peak of 5.2 GB. `thirty_three_by_six_theorem`, `thirty_three_by_six_attracting_every_shape`, `thirty_three_by_six_open_failure`, `thirty_three_by_six_period_six_counterexample`, `attracting_six_cycle` and `thirty_three_by_six_counterexample_for_every_m_ge_thirty_three_n_ge_six` list `propext`, `Classical.choice`, and `Quot.sound` as their axiom dependencies. No module uses `sorry` or `native_decide`.
+
+## Independent rebuild
+
+On 2026-12-09, Codex ran `check_lean.sh` on a clean snapshot of commit `b5c1dc5589bff685e3fb14c97de928cdd57da532` with Lean 4.35.0 and the pinned Mathlib revision `56a005855ea17e0b0958f73ec801ae140b0a1679`. The build ran from 02:05:46 to 02:13:13 UTC and exited with status 0. It compiled all 67 repository modules (48 shared and 19 case-specific) one at a time into an empty build directory with `BDRS_GENERIC_BUILD` unset. Peak resident memory was 4.93 GiB in `ThirtyThreeSixDefectChecks.lean`.
+
+All 129 printed axiom lists contained only `propext`, `Classical.choice` and `Quot.sound`. The three main theorems depend on all three. A scan of the 67 Lean sources found no `sorry`, `admit`, `native_decide` or new axiom declarations. `leanchecker` also replayed `ThirtyThreeSixTheorem` and `ThirtyThreeSixLifts` against the freshly rebuilt imports successfully.
+
+Regeneration from the frozen certificate reproduced all three generated Lean files byte for byte. The direct and posterior interval replays and the stability check passed. An exact rational check of all 39,204 ordered cross-ratios confirmed that the maximum lies strictly between $2^{47}$ and $2^{48}$.

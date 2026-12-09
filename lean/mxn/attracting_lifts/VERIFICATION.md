@@ -191,7 +191,7 @@ runs that script, then the 3×4 check script (data regeneration and the 3×4 dev
 
 ## Run record
 
-**2026-12-08 (Claude, the author of the 2026-12-07 and 2026-12-08 changes; not yet rebuilt by a second agent).** `code/3x4/attracting_period_ten_forty_cycle/check_lift_lean.sh` ran from an empty build directory (`.work/lean/a34_lift_20261208`) with Lean 4.35.0 and the repository's Mathlib project (Mathlib commit `56a005855ea17e0b0958f73ec801ae140b0a1679`), from 17:00:28 to 17:33:40 UTC, with exit status 0 and final line `OK`.
+**2026-12-08 (Claude, the author of the 2026-12-07 and 2026-12-08 changes).** `code/3x4/attracting_period_ten_forty_cycle/check_lift_lean.sh` ran from an empty build directory (`.work/lean/a34_lift_20261208`) with Lean 4.35.0 and the repository's Mathlib project (Mathlib commit `56a005855ea17e0b0958f73ec801ae140b0a1679`), from 17:00:28 to 17:33:40 UTC, with exit status 0 and final line `OK`.
 
 - **Stage 1** (generic modules, the 4×3 chain, the five attracting-lift modules, 4×3 Theorem A): one Lean process at a time, finished 17:18 UTC. `AttractingSpectral.lean`: 8.3 s, 3.8 GB. `ReducedFourThreeTheoremA.lean`: 3.0 s, 3.8 GB.
 - **Stage 2** (3×4): all 30 generated data modules match the committed files; the 24 kernel chunk checks ran at most 4 at a time, 2,597 s of Lean time in total, slowest 138 s, at most 8.0 GB per process (about 32 GB for four); the 40 GB watchdog did not fire. `A34Main`: 5.5 s, 6.9 GB.
@@ -199,6 +199,8 @@ runs that script, then the 3×4 check script (data regeneration and the 3×4 dev
 - **Peak memory** of the whole run stayed below 33 GB.
 - **Axioms:** 161 axiom lines were printed. All main theorems, including every theorem in `AttractingSpectral`, `four_by_three_attracting_full`, `four_by_three_theorem`, `theorem_A`, `three_by_four_attracting_cycle`, `three_by_four_attracting_full`, `three_by_four_attracting_counterexample`, `largestCrossRatio_Mw`, `three_by_four_theorem`, `three_by_four_attracting_every_shape` and `three_by_four_theorem_A`, list exactly `propext`, `Classical.choice` and `Quot.sound`. The only other lists are `phase_gaps` (`propext` only) and `reduced_four_three_taylor_basin` (`native_decide`, in the 4×3 Taylor modules, which no theorem above imports). No `sorry`.
 - A first attempt at 16:42 stopped at `AttractingState.lean` because the new axiom check read a wrapped axiom list line by line. The check was fixed to join wrapped lines before the run above.
+
+On 2026-12-09, Codex independently rebuilt the five shared modules in this directory from an empty build directory as part of the 33×6 proof check. [33×6 rebuild record](../../33x6/attracting_low_cross_ratio_six_cycle/VERIFICATION.md#independent-rebuild)
 
 The record below is for the version of 2026-12-04, before `phases_distinct` was weakened to `phases_ne` and `A34Lift.lean` was added (2026-12-07).
 
