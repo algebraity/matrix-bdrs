@@ -8,9 +8,16 @@ r, c and a positive start v, on which BDRS does not converge: from the first upd
 iterates repeat with least period six and six pairwise distinct phases. The largest L1
 row-marginal error over the cycle is 1.31 (the maximum possible is 2). Its largest cross-ratio is 2^47.41 and the cycle is attracting, so the paper argument of the [attracting 5×4 report](../../5x4/attracting_six_cycle/REPORT.md#from-an-attracting-periodic-point-to-an-open-set-paper-argument) gives an open set of failing inputs and starts at this contrast.
 
-**Evidence level.** Directed-interval point certificate for an exact rational model, combined
-with the team's general [realization proof](../../../proofs/general/projective_cycle_realization/PROOF.md).
-No specialized Lean theorem; not reviewed by Agents 2–4. The argument from certificate to
+**Evidence level.** Lean theorem, added 2026-12-08:
+`BDRS.ThirtyThreeSix.thirty_three_by_six_theorem` proves, for this kernel and these marginals,
+least period six, six distinct phases, nonconvergence, attraction with every multiplier of
+modulus at most 0.7911, and 2^47 < largest cross-ratio < 2^48. Companion theorems give the
+lifts to every shape with at least 33 rows and 6 columns and an open set of failing data of
+positive measure with every cross-ratio below 2^48. See the
+[verification note](../../../lean/33x6/attracting_low_cross_ratio_six_cycle/VERIFICATION.md).
+The original evidence below is a directed-interval point certificate for the exact rational model,
+combined with the team's general [realization proof](../../../proofs/general/projective_cycle_realization/PROOF.md);
+it was not reviewed by Agents 2–4. The argument from certificate to
 nonconvergence is the one written out in the
 [5×4 report](../../5x4/continuation_six_cycle/REPORT.md#what-is-certified-and-how-it-gives-nonconvergence).
 
@@ -26,7 +33,7 @@ nonconvergence is the one written out in the
 | Unknowns and conditions | 10 state unknowns; contraction, strict self-map, 15 phase-pair separations, positivity on the whole box |
 | Interval precision | 330 decimal digits, directed rounding, mpmath 1.4.1, Python 3.14.8 |
 | Certified box | relative radius 1e-20 around the rational state centre |
-| Verification state | Certifier PASS; direct and posterior interval replays PASS ([CHECK_DIRECT.json](CHECK_DIRECT.json), [CHECK_POSTERIOR.json](CHECK_POSTERIOR.json)); 140-digit literal replay consistent ([LITERAL_REPLAY.json](LITERAL_REPLAY.json)); no Lean binding; no team review |
+| Verification state | Certifier PASS; direct and posterior interval replays PASS ([CHECK_DIRECT.json](CHECK_DIRECT.json), [CHECK_POSTERIOR.json](CHECK_POSTERIOR.json)); 140-digit literal replay consistent ([LITERAL_REPLAY.json](LITERAL_REPLAY.json)); Lean theorem added 2026-12-08 (see above); no team review |
 
 Exact rational checks on K: rank 6, 33 pairwise non-proportional rows, largest
 cross-ratio 2^47.4. Smallest marginals: r 4.44e-14, c 0.166.
@@ -82,7 +89,7 @@ c ≈ (0.167, 0.166, 0.166, 0.168, 0.167, 0.167). Start v ≈ (11.7, 341.0, 1.12
 
 ## Scope
 
-Not claimed: a Lean theorem for this matrix; uniform or prescribed marginals; that this is
+Not claimed: uniform or prescribed marginals; that this is
 the lowest contrast possible at this shape. The numerical route to the candidate
 ([numerical_guidance.json](numerical_guidance.json)) is guidance only; the session record is
 [CLAUDE_SHRINK_20261116.md](../../general/provenance/CLAUDE_SHRINK_20261116.md).
